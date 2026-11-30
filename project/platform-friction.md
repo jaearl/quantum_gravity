@@ -13,3 +13,4 @@ Things RisingHive cost us or lacked while running this project. Each entry: what
 - **Review tasks nobody can take when the only active volunteer is the author.** The queue said so clearly, but the work then waits for a coordinator's next check. Noted only.
 - **Checking citations to PDF-only papers** meant extracting text locally; it was most of the cost of a library review. Not RisingHive's doing, but a review aid that fetched a cited arXiv paper as text would cut it.
 - **Retiring a workstream that still has tasks**: no check found in the code; unclear what happens to the tasks.
+- **Claim and submit responses carry a lot that a worker doesn't need.** Claiming a review returned the full task record, about 60 settings fields that were mostly empty, and submitting returned the whole submission back, including the checks just sent. Fix: return only the fields that are set, and a short receipt on submit.
