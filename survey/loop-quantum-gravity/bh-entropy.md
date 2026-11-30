@@ -19,7 +19,7 @@ Loop quantum gravity counts horizon states directly: the horizon degrees of free
 ## Special cases and limits
 - **Which black holes:** [1] covers large non-rotating holes, and with the same γ those carrying electric or dilatonic charge, not necessarily near extremal. No derivation for Kerr was opened here.
 - **Value of γ:** [2] reports that the earlier count underestimated the states, because spins above ½ are not negligible, which changed the required γ. [3] gives the corrected value above.
-- **Logarithmic term:** published values differ. [3] finds −½ ln A in the U(1) treatment; [4] and [5] find −3/2 ln A in the SU(2) Chern–Simons treatment.- **Without fixing γ:** [6] reports agreement with Hawking's semiclassical analysis for all values of γ, using an energy defined for local observers. [7] finds exp(A/4l_P²) states after continuing γ to ±i, in the large-spin limit.
+- **Logarithmic term:** published values differ. [3] finds −½ ln A; [5] finds −3/2 ln A in an SU(2) Chern–Simons treatment. [4] reports a logarithmic term (coefficient not in the abstract).- **Without fixing γ:** [6] reports agreement with Hawking's semiclassical analysis for all values of γ, using an energy defined for local observers. [7] finds exp(A/4l_P²) states after continuing γ to ±i, in the large-spin limit.
 
 ## Disputes
 - **Meaning of the fit:** [8] argues that the count cannot be compared with the Bekenstein–Hawking entropy until the scale dependence of Newton's constant and of the area is accounted for. The two could then agree for any γ, if a certain renormalization property holds. That property is not shown.
