@@ -11,9 +11,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 
-KINDS = {"theorem", "established-calculation", "observational-bound", "widely-held-expectation"}
+KINDS = {"theorem", "established-calculation", "observational-bound", "measurement", "widely-held-expectation"}
 STATUSES = {"speculative", "reviewed", "replicated", "machine-checked"}
-VERDICTS = {"reproduces", "partial", "consistent", "in-tension", "not-addressed"}
+VERDICTS = {"reproduces", "partial", "consistent", "contested", "in-tension", "not-addressed"}
 
 CONSTRAINT_SECTIONS = [
     "Statement",

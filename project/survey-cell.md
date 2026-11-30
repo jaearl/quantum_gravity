@@ -9,7 +9,8 @@ Report what the published literature says, not what you think.
 - **reproduces**: derived within the approach, in published work.
 - **partial**: derived only in special cases. Say which (for example, only for supersymmetric black holes).
 - **consistent**: not derived, but no conflict is known and the approach has the ingredients.
-- **in-tension**: published work argues there is a conflict.
+- **contested**: published work argues both that there is a conflict and that there is none, and it is not settled. Give both sides.
+- **in-tension**: published work argues there is a conflict, and you found no published defence.
 - **not-addressed**: you searched and found no published work on it.
 
 Prefer `partial` to `reproduces` whenever the derivation covers only some cases.
@@ -19,7 +20,7 @@ Prefer `partial` to `reproduces` whenever the derivation covers only some cases.
 ```
 # <Approach> × <constraint id>
 
-- verdict: <one of the five>
+- verdict: <one of the six>
 
 ## Basis
 Two to six sentences on why the verdict holds.
@@ -43,6 +44,6 @@ Published criticism, with sources. "None found" if you searched and found none.
 
 ## Results to submit
 
-- `verdict`: one of the five above.
+- `verdict`: one of the six above.
 - `sources` (info): the list of sources.
 - `basis` (info): one or two sentences.

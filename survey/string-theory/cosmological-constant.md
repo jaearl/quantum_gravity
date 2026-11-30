@@ -1,9 +1,9 @@
 # String theory × cosmological-constant
 
-- verdict: in-tension
+- verdict: contested
 
 ## Basis
-Published work argues that string theory has no metastable de Sitter vacua, which would conflict with a constant Λ > 0 [4, 5]. Other published work argues the reverse [1, 2, 6], and explicit candidates exist at leading order [3]. No accepted, fully controlled vacuum with the observed value was found, so nothing is derived. The guide's `in-tension` covers "published work argues there is a conflict"; the opposing side is below. I did not choose `partial`, because [3]'s candidates are not shown to survive corrections.
+Published work argues that string theory has no metastable de Sitter vacua, which would conflict with a constant Λ > 0 [4, 5]. Other published work argues the reverse [1, 2, 6], and explicit candidates exist at leading order [3]. No accepted, fully controlled vacuum with the observed value was found, so nothing is derived. Published work argues both sides and it is not settled, so the verdict is `contested` (changed by the coordinators from the author's `in-tension` when that verdict was added to the guide). It is not `partial`, because [3]'s candidates are not shown to survive corrections.
 
 ## Sources
 1. Kachru, Kallosh, Linde & Trivedi 2003, arXiv:hep-th/0301240v2. **Abstract and introduction opened.**

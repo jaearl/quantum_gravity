@@ -1,7 +1,7 @@
 # The observed cosmological constant
 
 - id: cosmological-constant
-- kind: observational-bound
+- kind: measurement
 - status: reviewed
 
 ## Statement

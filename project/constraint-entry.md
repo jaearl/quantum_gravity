@@ -8,7 +8,7 @@ A library entry states one thing any theory of quantum gravity must reproduce or
 # <Title>
 
 - id: <id>
-- kind: theorem | established-calculation | observational-bound | widely-held-expectation
+- kind: theorem | established-calculation | observational-bound | measurement | widely-held-expectation
 - status: speculative        (coordinators update this as it is checked)
 
 ## Statement
@@ -34,13 +34,13 @@ Disputes, model dependence, how settled it is.
 
 ## Rules
 
-- **Be honest about kind.** Use `widely-held-expectation` for things most physicists expect but nobody has proved or measured.
+- **Be honest about kind.** Use `widely-held-expectation` for things most physicists expect but nobody has proved or measured. Use `measurement` for a measured value and `observational-bound` for a limit on something not seen.
 - **Numbers** need a value, its uncertainty or confidence level, and the year of the measurement. Use the most recent published bound you can find, and say if there may be a newer one.
 - **At least one primary source**, opened. For an observational bound, that is the measurement paper, not a review.
 - **Don't judge any approach here.** What string theory or loop quantum gravity says about the entry belongs in the Survey.
 
 ## Results to submit
 
-- `kind`: one of the four above.
+- `kind`: one of the five above.
 - `sources` (info): the list of sources.
 - `caveats` (info): one line.
