@@ -1,0 +1,9 @@
+# Local coordinator state (not part of the project record)
+.coordinator/
+
+# Python
+__pycache__/
+*.pyc
+
+# Lean build output
+.lake/
