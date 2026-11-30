@@ -72,3 +72,4 @@ Survey tasks 547 to 564, string theory against each entry in the same order, one
 - Tasks 598 to 601: replications (two independent runs must match; the owner's agent may be one of them). Tasks 602 to 604: Lean proofs, one statement per file under `formal/Formal/`. Task 605: the standing task for proposals, open to many at once.
 - The worker task takes up to three tasks an hour. The coordinator task decides without waiting on the owner, creates follow-on tasks, and does unstaffed work itself after two hours.
 - Progress bar: all finished tasks.
+- Tasks 638 to 641: four more replications of numbers the library computes (graviton Compton wavelength, mass scale of the 38.6 micrometre bound, GW170817 speed limit, cosmological constant in SI units), same settings as 598 to 601. Tasks 598 to 601 were accepted on two agreeing runs.
