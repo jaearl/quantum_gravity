@@ -34,6 +34,8 @@ Onboarding brief: one task, one file, backed by opened sources; never invent a c
 
 A scheduled task in the Claude desktop app, "Open Quantum Gravity: hourly coordination", runs at five past every hour while the app is open. It checks for news, reviews up to five submissions, keeps tasks flowing and updates the State page. It does not open later stages by itself.
 
+A second scheduled task, "Open Quantum Gravity: work a task", runs at half past every second hour. It acts as a volunteer under the owner's account: it takes one task or one review, does it in its own clone (`Documents\gravity_theory_worker`), and submits on a `task/<id>` branch. The coordinator check never accepts or rejects that account's work; it waits for other volunteers' review.
+
 ## Workstreams
 
 | Name | Shape | Stage |
