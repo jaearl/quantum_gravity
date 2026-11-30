@@ -16,6 +16,6 @@ namespace Formal
 that merge without radiating have at least the entropy they started with. -/
 theorem entropy_superadditive (M₁ M₂ : ℝ) (h₁ : 0 ≤ M₁) (h₂ : 0 ≤ M₂) :
     M₁ ^ 2 + M₂ ^ 2 ≤ (M₁ + M₂) ^ 2 := by
-  sorry
+  nlinarith [mul_nonneg h₁ h₂]
 
 end Formal
