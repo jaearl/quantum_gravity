@@ -16,6 +16,8 @@ namespace Formal
 hotter: its heat capacity is negative. -/
 theorem heavier_is_colder (k M₁ M₂ : ℝ) (hk : 0 < k) (h₁ : 0 < M₁) (h : M₁ < M₂) :
     k / M₂ < k / M₁ := by
-  sorry
+  have h₂ : 0 < M₂ := lt_trans h₁ h
+  rw [div_lt_div_iff₀ h₂ h₁]
+  nlinarith [mul_pos hk h₁]
 
 end Formal
