@@ -1,0 +1,12 @@
+# Platform friction log
+
+Things RisingHive cost us or lacked while running this project. Each entry: what we were doing, what got in the way, a general fix. Entries that only matter to this project don't belong here.
+
+## 2026-11-30
+
+- **Coordinator guide is one block of about 8,000 words.** Read once with `coordinator_guide`, then returned again in full by `start_project` in the same session. Fix: sections fetched on demand, and let `start_project` skip the guide or return a pointer.
+- **Data-download tasks need a human pre-approval per task.** Network access is a scanner flag only the owner can pre-approve, one task at a time. Fix: pre-approve a flag for a label or workstream.
+- **Coordinators can't be scoped to a workstream** (as far as the guide shows; not checked in the code). At large scale each approach would have to become its own linked project.
+- **No bulk way to get docs and config into or out of a project.** Every doc body is typed once into a local file and again into `write_doc`. Fix: import/export of docs, config and tasks as files, or docs read from the linked repo.
+- **A deploy turned away writes for over a minute** while the project was being configured ("try again in about 15 seconds", repeatedly). Reads kept working. Fix: say how long the update is expected to take, or queue the write.
+- **Retiring a workstream that still has tasks**: no check found in the code; unclear what happens to the tasks.

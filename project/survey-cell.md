@@ -1,0 +1,48 @@
+# Filling a survey cell
+
+A cell answers one question: what does this approach say about this library entry? It goes in `survey/<approach>/<constraint-id>.md`, under 500 words.
+
+Report what the published literature says, not what you think.
+
+## Verdicts
+
+- **reproduces**: derived within the approach, in published work.
+- **partial**: derived only in special cases. Say which (for example, only for supersymmetric black holes).
+- **consistent**: not derived, but no conflict is known and the approach has the ingredients.
+- **in-tension**: published work argues there is a conflict.
+- **not-addressed**: you searched and found no published work on it.
+
+Prefer `partial` to `reproduces` whenever the derivation covers only some cases.
+
+## Format
+
+```
+# <Approach> × <constraint id>
+
+- verdict: <one of the five>
+
+## Basis
+Two to six sentences on why the verdict holds.
+
+## Sources
+As in library entries: authors, year, title, arXiv or journal, section or
+equation, and "opened" or "not opened".
+
+## Special cases and limits
+Where the result holds and where it doesn't.
+
+## Disputes
+Published criticism, with sources. "None found" if you searched and found none.
+```
+
+## Rules
+
+- Read the library entry first; it says what counts as passing.
+- Cite proponents and critics both.
+- For `not-addressed`, say where you searched.
+
+## Results to submit
+
+- `verdict`: one of the five above.
+- `sources` (info): the list of sources.
+- `basis` (info): one or two sentences.
