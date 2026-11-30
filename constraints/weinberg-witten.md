@@ -1,0 +1,53 @@
+# The Weinberg–Witten theorem
+
+- id: weinberg-witten
+- kind: theorem
+- status: reviewed
+
+## Statement
+In a theory with a conserved stress tensor T_{μν} whose matrix elements between one-particle states are Lorentz covariant, massless particles of helicity ±2 obey
+
+**lim_{p'→p} ⟨p'|T_{μν}|p⟩ = 0** [2, Eq. 4],
+
+while carrying energy-momentum requires the limit to be p_μp_ν (relativistic normalisation) [1, Eq. 11]. So **such a theory has no massless particle of spin s > 1 that carries observable energy-momentum** [1, Eq. 14]. A graviton made from its ordinary fields, with that T_{μν}, is excluded.
+
+A companion statement, for massless particles of spin above ½ and a covariant conserved current, is not sourced here.
+
+## Why it constrains quantum gravity
+A proposal in which the graviton is a bound state or collective mode of a Lorentz-invariant, flat-space field theory must say which assumption it drops.
+
+## Sources
+1. Porrati 2008, arXiv:0804.4672v3, Sec. 2, Eqs. 10–15. Re-derives the theorem. **Opened.**
+2. Jenkins 2009, "Constraints on emergent gravity", arXiv:0904.0453v2, Secs. III–VI. Essay. **Opened.**
+3. McGady & Rodina 2014, arXiv:1311.2938v2, Sec. 5.2: an S-matrix analogue. **Opened** in part.
+4. Weinberg & Witten 1980, Phys. Lett. B 96, 59. Original. **Not opened.**
+
+## Assumptions and scope
+1. Flat space with exact Poincaré invariance, and one-particle states of definite helicity.
+2. A local T_{μν} exists and is conserved.
+3. Its matrix elements between **physical** states are Lorentz tensors. [1] calls this the crucial assumption.
+4. The momentum is ∫T_{0μ}, so the forward limit is nonzero.
+
+**Proof idea** [1]: in the frame where p' = −p in space, rotating by θ about p gives the states a phase e^{±2isθ}, but T_{μν} has only components with |m| ≤ 2. For s > 1, 2s > 2, so every matrix element vanishes (computed check).
+
+## How a theory is tested against it
+Ask which of these holds, after [2]'s list:
+
+- **(a) No stress tensor** in the underlying theory.
+- **(b) Fundamental gauge invariance**, under which T_{μν} is not invariant, as in general relativity.
+- **(c) Emergent space-time**, different from the one the underlying theory lives in, with emergent gauge invariance there.
+- **(d) Non-relativistic gravitons:** Lorentz invariance broken in the graviton sector.
+
+- **Pass:** it names one and shows that its T_{μν} behaves that way.
+- **Fail:** it keeps all four assumptions and claims a massless spin-2 state.
+- **Escape with a cost:** (d) must also pass `gw-speed`, `equivalence-principle` and Lorentz tests. [2] argues that the violation in gravity sets the size of equivalence-principle violation.
+- **Not enough:** showing that a spin-2 pole appears in some approximation, without addressing T_{μν}.
+
+## Caveats
+- **General relativity is not excluded:** its graviton stress tensor is not gauge invariant, so assumption 3 fails [1].
+- **What "emergent" covers:** the theorem limits gravitons emerging in the *same* space-time. [2] files some known examples under (a) and (c); whether a given theory belongs there is for the Survey.
+- **Massive or infrared-regulated gravitons:** the proof uses exactly massless helicity states. A tiny mass is not covered, and then `graviton-mass` applies (judgment).
+- **Curved backgrounds:** not covered directly. [2] expects a de Sitter analogue to face the same choice.
+- **Extensions:** [1] extends the argument to theories without a gauge-invariant stress tensor and concludes that massless particles interacting with gravity in Minkowski space have spin at most two.
+- **Essay:** [2] is an essay. Its size estimates for (d), and its use of cosmic-ray limits, are arguments rather than theorems.
+- **Attribution:** [4] was not opened, so its exact wording and any extra conditions are not checked.
