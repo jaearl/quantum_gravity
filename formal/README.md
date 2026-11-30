@@ -1,13 +1,17 @@
-# formal
+# Formal proofs
 
-## GitHub configuration
+Lean proofs of results the project relies on, built against Mathlib. A proof that builds here with no `sorry` and no new axioms has the status **machine-checked**.
 
-To set up your new GitHub repository, follow these steps:
+- One task, one file under `Formal/`, imported from `Formal.lean`.
+- The build files (`lakefile.toml`, `lake-manifest.json`, `lean-toolchain`) are changed only by coordinators.
+- How to write a proof for this project: [../project/formal-proof.md](../project/formal-proof.md).
 
-* Under your repository name, click **Settings**.
-* In the **Actions** section of the sidebar, click "General".
-* Check the box **Allow GitHub Actions to create and approve pull requests**.
-* Click the **Pages** section of the settings sidebar.
-* In the **Source** dropdown menu, select "GitHub Actions".
+## Building locally
 
-After following the steps above, you can remove this section from the README file.
+```
+cd formal
+lake exe cache get
+lake build
+```
+
+`lake exe cache get` downloads the prebuilt Mathlib, so the build takes minutes, not hours.
