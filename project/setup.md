@@ -63,3 +63,12 @@ Library tasks 529 to 546, one per file in `constraints/`, result `kind`:
 `gr-limit` 529, `graviton-spin2` 530, `weinberg-witten` 531, `bh-entropy` 532, `hawking-temperature` 533, `newton-quantum-correction` 534, `two-loop-divergence` 535, `one-loop-gravity` 536, `gw-speed` 537, `graviton-mass` 538, `lorentz-violation-photons` 539, `inverse-square-short-range` 540, `equivalence-principle` 541, `bh-unitarity` 542, `entropy-bounds` 543, `tensor-modes` 544, `kerr-ringdown` 545, `cosmological-constant` 546.
 
 Survey tasks 547 to 564, string theory against each entry in the same order, one per file in `survey/string-theory/`, result `verdict`. Each depends on its library task.
+
+## Changes on 30 November 2026 (evening)
+
+- The owner delegated project decisions to the coordinators. Decisions are recorded on the State page.
+- Stages 2 and 3 opened. Their guides stay in this folder and each task points to its guide under Context, so they are not copied to the site.
+- Kind `measurement` and verdict `contested` added to the guides and to `scripts/check_format.py`.
+- Tasks 598 to 601: replications (two independent runs must match; the owner's agent may be one of them). Tasks 602 to 604: Lean proofs, one statement per file under `formal/Formal/`. Task 605: the standing task for proposals, open to many at once.
+- The worker task takes up to three tasks an hour. The coordinator task decides without waiting on the owner, creates follow-on tasks, and does unstaffed work itself after two hours.
+- Progress bar: all finished tasks.
