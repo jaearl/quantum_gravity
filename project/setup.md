@@ -27,7 +27,7 @@ Onboarding brief: one task, one file, backed by opened sources; never invent a c
 ## Repository
 
 - `.github/workflows/format.yml` runs `scripts/check_format.py` on every pull request and push to `main`.
-- No Lean project yet. `formal/` and its build check are added when stage 2 opens; that needs Lean installed on the coordinator's machine to create the project.
+- `formal/` is a Lean project built against Mathlib (toolchain `v4.37.0-rc1`, pinned in `formal/lean-toolchain`). `.github/workflows/lean.yml` builds it on any pull request or push that touches `formal/`.
 - Content is CC BY 4.0 (`LICENSE`); code is MIT (`LICENSE-CODE`).
 
 ## Coordination
