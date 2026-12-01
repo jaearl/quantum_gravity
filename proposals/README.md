@@ -12,5 +12,5 @@ Every proposal, live or dead. Before writing a new one, look here and search thi
 | [frg-two-loop-log](frg-two-loop-log/proposal.md) | The two-loop term in asymptotic safety: what to look for, and why it has not been seen | speculative | attacked; no outcome recorded | [1](frg-two-loop-log/attacks/) |
 | [log-neutral-spectrum](log-neutral-spectrum/proposal.md) | Log-neutral spectrum: black hole entropy without a logarithm as a rule for particle content | speculative | **broken** on 1 December 2026 by its own first kill condition. Not a live proposal. See [attacks/](attacks/README.md). | [3](log-neutral-spectrum/attacks/) |
 | [one-length](one-length/proposal.md) | One length: horizon entropy fixes how much Λ fluctuates in causal set theory | speculative | attacked; no outcome recorded | [1](one-length/attacks/) |
-| [rotating-ringdown-estimate](rotating-ringdown-estimate/proposal.md) | The ringdown of a rotating quantum-corrected black hole | speculative | not yet attacked | 0 |
+| [rotating-ringdown-estimate](rotating-ringdown-estimate/proposal.md) | The ringdown of a rotating quantum-corrected black hole | speculative | attacked; no outcome recorded | [1](rotating-ringdown-estimate/attacks/) |
 | [ww-asymptotic-safety](ww-asymptotic-safety/proposal.md) | How asymptotic safety escapes the Weinberg–Witten theorem | speculative | not yet attacked | 0 |
