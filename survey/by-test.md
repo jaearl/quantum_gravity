@@ -226,7 +226,7 @@ Library entry: [tensor-modes](../constraints/tensor-modes.md) (observational-bou
 | [Causal dynamical triangulations](causal-dynamical-triangulations/tensor-modes.md) | not-addressed | I found no calculation of a primordial tensor spectrum, or of r, from this approach. |
 | [Causal sets](causal-sets/tensor-modes.md) | not-addressed | I found no published calculation of primordial tensor fluctuations, or of r, from causal set theory. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/tensor-modes.md) | consistent | **Scalar perturbations without inflation.** [1] finds that z = 3 scaling makes a scalar field's fluctuations scale-invariant whatever the expansion rate, for a ∝ t^p with p > 1/3, later converted to curvature perturbations by a curvaton… |
-| Supergravity | open |  |
+| [Supergravity](supergravity/tensor-modes.md) | consistent | **Inflation is built in by choosing functions.** [1] presents minimal N = 1 models that can describe any inflaton potential that vanishes at its minimum and grows away from it, and says that "one can fit any desirable choice of… |
 
 ## Black hole ringdown and the Kerr description
 
@@ -254,4 +254,4 @@ Library entry: [cosmological-constant](../constraints/cosmological-constant.md) 
 | [Causal dynamical triangulations](causal-dynamical-triangulations/cosmological-constant.md) | consistent | The approach gives the sign but not the size. |
 | [Causal sets](causal-sets/cosmological-constant.md) | contested | Sorkin argued before the 1998 measurements that Λ should fluctuate with size about 1/√V, where V is the space-time volume of the visible universe, giving about 10⁻¹²⁰ in Planck units [1, Sec. 7.1]. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/cosmological-constant.md) | consistent | **Without detailed balance, Λ is free.** In the general theory, the potential includes a constant term g₀ that controls the cosmological constant [1]. |
-| Supergravity | open |  |
+| [Supergravity](supergravity/cosmological-constant.md) | contested | **Unbroken supersymmetry doesn't help directly.** With equal bosons and fermions the one-loop contribution to the cosmological constant cancels [1, footnote 6]. |

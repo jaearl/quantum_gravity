@@ -109,3 +109,5 @@ horava-lifshitz,kerr-ringdown,partial
 horava-lifshitz,cosmological-constant,consistent
 supergravity,gw-speed,consistent
 supergravity,graviton-mass,partial
+supergravity,tensor-modes,consistent
+supergravity,cosmological-constant,contested
