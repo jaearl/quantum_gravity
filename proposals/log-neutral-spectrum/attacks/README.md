@@ -1,4 +1,4 @@
-﻿# Attacks on `log-neutral-spectrum`
+# Attacks on `log-neutral-spectrum`
 
 Outcome: **broken**. The proposal is not a live proposal.
 
@@ -10,4 +10,4 @@ Outcome: **broken**. The proposal is not a live proposal.
 
 Each attack was reviewed by the proposal's author, who confirmed the key equations in Sen's and Solodukhin's papers, recomputed the tables and reran the script. That reviewer has a conflict of interest and is the same model family as the attacker, so an independent read is still wanted.
 
-The proposal text itself is on the branch `risinghive/task-605-jaearl` (pull request 9), not on `main`.
+The proposal is [../proposal.md](../proposal.md), kept as written with its outcome marked at the top.

@@ -2,6 +2,7 @@
 
 - id: log-neutral-spectrum
 - status: speculative
+- outcome: **broken** on 1 December 2026 by its own first kill condition. Not a live proposal. See [attacks/](attacks/README.md).
 
 ## The idea
 The leading correction to a black hole's entropy, beyond a quarter of its area, is a logarithm of its size. Its coefficient does not depend on unknown high-energy physics: it is fixed by which particles are light compared with the black hole's temperature [1]. So any theory that counts black hole states must reproduce a number that particle physics determines. This proposal goes one step further and conjectures that nature's complete particle content makes that number zero for small black holes: the entropy of a Schwarzschild black hole is then exactly a quarter of its area up to terms that do not grow with size. If true, this is a rule that restricts which particles can exist.
