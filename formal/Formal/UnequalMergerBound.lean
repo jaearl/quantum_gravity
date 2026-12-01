@@ -20,6 +20,17 @@ namespace Formal
 theorem unequal_merger_bound (M₁ M₂ Mf : ℝ) (h₁ : 0 ≤ M₁) (h₂ : 0 ≤ M₂) (hf : 0 ≤ Mf)
     (harea : M₁ ^ 2 + M₂ ^ 2 ≤ Mf ^ 2) :
     M₁ + M₂ - Mf ≤ (1 - Real.sqrt 2 / 2) * (M₁ + M₂) := by
-  sorry
+  have hs2 : Real.sqrt 2 ^ 2 = 2 := Real.sq_sqrt (by norm_num)
+  have e : (Real.sqrt 2 / 2 * (M₁ + M₂)) * (Real.sqrt 2 / 2 * (M₁ + M₂)) =
+      (M₁ + M₂) ^ 2 / 2 := by
+    calc (Real.sqrt 2 / 2 * (M₁ + M₂)) * (Real.sqrt 2 / 2 * (M₁ + M₂))
+        = Real.sqrt 2 ^ 2 * (M₁ + M₂) ^ 2 / 4 := by ring
+      _ = (M₁ + M₂) ^ 2 / 2 := by rw [hs2]; ring
+  have key : Real.sqrt 2 / 2 * (M₁ + M₂) ≤ Mf := by
+    by_contra hlt
+    have hlt' := lt_of_not_ge hlt
+    have hsq := mul_self_lt_mul_self hf hlt'
+    nlinarith [hsq, e, harea, sq_nonneg (M₁ - M₂)]
+  linarith
 
 end Formal

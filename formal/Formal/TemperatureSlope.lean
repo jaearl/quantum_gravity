@@ -20,6 +20,20 @@ mass, and that derivative is negative. -/
 theorem temperature_slope (M : ℝ) (hM : 0 < M) :
     HasDerivAt (fun m : ℝ => 1 / (8 * Real.pi * m)) (-(1 / (8 * Real.pi * M ^ 2))) M ∧
       -(1 / (8 * Real.pi * M ^ 2)) < 0 := by
-  sorry
+  have hpi : 0 < Real.pi := Real.pi_pos
+  have h8 : 8 * Real.pi * M ≠ 0 := by positivity
+  refine ⟨?_, ?_⟩
+  · have h : HasDerivAt (fun m : ℝ => 8 * Real.pi * m) (8 * Real.pi) M := by
+      simpa using (hasDerivAt_id M).const_mul (8 * Real.pi)
+    have h2 : HasDerivAt (fun m : ℝ => 1 / (8 * Real.pi * m))
+        (-(8 * Real.pi) / (8 * Real.pi * M) ^ 2) M := by
+      simp only [one_div]
+      exact h.inv h8
+    refine h2.congr_deriv ?_
+    have hM' : M ≠ 0 := ne_of_gt hM
+    have hpi' : Real.pi ≠ 0 := ne_of_gt hpi
+    field_simp
+  · have : 0 < 1 / (8 * Real.pi * M ^ 2) := by positivity
+    linarith
 
 end Formal

@@ -19,6 +19,11 @@ that derivative is one: `dM = T dS`. -/
 theorem first_law (M : ℝ) (hM : 0 < M) :
     HasDerivAt (fun m : ℝ => 4 * Real.pi * m ^ 2) (8 * Real.pi * M) M ∧
       1 / (8 * Real.pi * M) * (8 * Real.pi * M) = 1 := by
-  sorry
+  refine ⟨?_, ?_⟩
+  · have h := (hasDerivAt_pow 2 M).const_mul (4 * Real.pi)
+    refine h.congr_deriv ?_
+    norm_num
+    ring
+  · exact one_div_mul_cancel (by positivity)
 
 end Formal
