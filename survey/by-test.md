@@ -58,7 +58,7 @@ Library entry: [bh-entropy](../constraints/bh-entropy.md) (established-calculati
 | [Causal dynamical triangulations](causal-dynamical-triangulations/bh-entropy.md) | not-addressed | I found no calculation of a black hole's entropy in this approach, by counting or otherwise. |
 | [Causal sets](causal-sets/bh-entropy.md) | partial | Counts of structures that straddle a horizon are proportional to its area. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/bh-entropy.md) | partial | **Static solutions of the detailed-balance family.** [1] obtains mass and entropy by the Hamiltonian method. |
-| Supergravity | open |  |
+| [Supergravity](supergravity/bh-entropy.md) | partial | **Classical area, from charges.** [1] computes the area of the horizon of N = 2 extremal black holes as an extremum of the central charge, giving a duality-invariant macroscopic entropy that depends only on electric and magnetic charges. |
 
 ## Hawking temperature and radiation
 
