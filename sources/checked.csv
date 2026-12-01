@@ -24,3 +24,9 @@ id,checked,by,date
 gr-qc/0601121,"text of Sec. 2 read by a fetch agent: 'a successful quantum gravity theory will not be unitary'",jaearl,2026-12-01
 1807.01629,"HTML v3 read by a fetch agent: Eqs. 52-53 give gauge vector and graviton the same speed, sqrt(beta)",jaearl,2026-12-01
 2011.00816,"HTML v1 introduction read by a fetch agent: same velocity for gravitational and electromagnetic waves in Minkowski and FRW; text near Eq. 39 not read",jaearl,2026-12-01
+1007.3503,"ar5iv HTML Sec. 5.4 read: Eq. 5.34 alpha1 = -4(alpha - 2 beta), both vanish at alpha = 2 beta; Eq. 5.35 bound 1e-7 to 1e-6; Eq. 5.29a graviton speed c_g^2 = 1 + beta; beta = gamma = 1, xi = 0",jaearl,2026-12-01
+1711.08845,"ar5iv HTML read by a fetch agent: Eq. 14, |beta| <~ 1e-15, from the tensor-speed bound in Eq. 13",jaearl,2026-12-01
+1003.0009,"ar5iv HTML introduction read by a fetch agent: lattice degrees of freedom 'exhibit no gauge symmetry'; gauge invariance 'entirely emergent'; fixed points at z = 2 and z = 3 only",jaearl,2026-12-01
+1505.00332,"ar5iv HTML introduction read by a fetch agent: thermality 'inevitably lost' with high-frequency dispersion, recovered when surface gravity is far below the dispersion scale",jaearl,2026-12-01
+1210.4940,"ar5iv HTML introduction read by a fetch agent: the Killing horizon 'is no longer the causal horizon, and its entropy is not of interest'",jaearl,2026-12-01
+1010.3218,"ar5iv HTML read by a fetch agent: Sec. 4.1 scalar a ghost for 1/3 < lambda < 1, unstable otherwise; Sec. 4.2 strong coupling; Sec. 3.4 the U(1) extension 'has not yet been studied extensively'",jaearl,2026-12-01
