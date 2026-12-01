@@ -23,4 +23,4 @@ Everything a theory of quantum gravity must reproduce or respect, one entry per 
 | [equivalence-principle](equivalence-principle.md) | The weak equivalence principle | observational-bound | reviewed | consistent 2, not-addressed 3 |
 | [tensor-modes](tensor-modes.md) | Bound on primordial gravitational waves | observational-bound | reviewed | partial 2, consistent 1, not-addressed 2 |
 | [kerr-ringdown](kerr-ringdown.md) | Black hole ringdown and the Kerr description | observational-bound | reviewed | consistent 3, not-addressed 2 |
-| [cosmological-constant](cosmological-constant.md) | The observed cosmological constant | measurement | reviewed | consistent 3, contested 2 |
+| [cosmological-constant](cosmological-constant.md) | The observed cosmological constant | measurement | reviewed | consistent 4, contested 2 |

@@ -236,4 +236,4 @@ Library entry: [cosmological-constant](../constraints/cosmological-constant.md) 
 | [Asymptotic safety](asymptotic-safety/cosmological-constant.md) | consistent | The measured value can be accommodated but is not predicted. |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/cosmological-constant.md) | consistent | The approach gives the sign but not the size. |
 | [Causal sets](causal-sets/cosmological-constant.md) | contested | Sorkin argued before the 1998 measurements that Λ should fluctuate with size about 1/√V, where V is the space-time volume of the visible universe, giving about 10⁻¹²⁰ in Planck units [1, Sec. 7.1]. |
-| Hořava-Lifshitz gravity | open |  |
+| [Hořava-Lifshitz gravity](horava-lifshitz/cosmological-constant.md) | consistent | **Without detailed balance, Λ is free.** In the general theory, the potential includes a constant term g₀ that controls the cosmological constant [1]. |

@@ -30,9 +30,9 @@ The table, totals and links below are rebuilt from the cell files by `scripts/bu
 | [equivalence-principle](../constraints/equivalence-principle.md) | [consistent](string-theory/equivalence-principle.md) | [not-addressed](loop-quantum-gravity/equivalence-principle.md) | [consistent](asymptotic-safety/equivalence-principle.md) | [not-addressed](causal-dynamical-triangulations/equivalence-principle.md) | [not-addressed](causal-sets/equivalence-principle.md) | open |
 | [tensor-modes](../constraints/tensor-modes.md) | [consistent](string-theory/tensor-modes.md) | [partial](loop-quantum-gravity/tensor-modes.md) | [partial](asymptotic-safety/tensor-modes.md) | [not-addressed](causal-dynamical-triangulations/tensor-modes.md) | [not-addressed](causal-sets/tensor-modes.md) | open |
 | [kerr-ringdown](../constraints/kerr-ringdown.md) | [consistent](string-theory/kerr-ringdown.md) | [consistent](loop-quantum-gravity/kerr-ringdown.md) | [consistent](asymptotic-safety/kerr-ringdown.md) | [not-addressed](causal-dynamical-triangulations/kerr-ringdown.md) | [not-addressed](causal-sets/kerr-ringdown.md) | open |
-| [cosmological-constant](../constraints/cosmological-constant.md) | [contested](string-theory/cosmological-constant.md) | [consistent](loop-quantum-gravity/cosmological-constant.md) | [consistent](asymptotic-safety/cosmological-constant.md) | [consistent](causal-dynamical-triangulations/cosmological-constant.md) | [contested](causal-sets/cosmological-constant.md) | open |
+| [cosmological-constant](../constraints/cosmological-constant.md) | [contested](string-theory/cosmological-constant.md) | [consistent](loop-quantum-gravity/cosmological-constant.md) | [consistent](asymptotic-safety/cosmological-constant.md) | [consistent](causal-dynamical-triangulations/cosmological-constant.md) | [contested](causal-sets/cosmological-constant.md) | [consistent](horava-lifshitz/cosmological-constant.md) |
 
-91 cells. Totals: reproduces 0, partial 27, consistent 26, contested 10, in-tension 0, not-addressed 28.
+92 cells. Totals: reproduces 0, partial 27, consistent 27, contested 10, in-tension 0, not-addressed 28.
 
 Tests that other cells lean on most (number of cells that refer to them): `gr-limit` (15), `graviton-spin2` (12), `lorentz-violation-photons` (9), `bh-entropy` (8), `newton-quantum-correction` (5).
 

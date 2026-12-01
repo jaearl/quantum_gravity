@@ -1,70 +1,72 @@
-# The two-loop term in asymptotic safety: what to look for, and why it has not been seen
+# The two-loop term in asymptotic safety: the known mismatch, and a route to test it
 
 - id: frg-two-loop-log
 - status: speculative
 
+*Revision of 1 December 2026, after attacks jaearl-1 and jaearl-2. Changed: the power of G, the account of local truncations, the novelty claim, and an infrared step.*
+
 ## The idea
-Perturbative gravity needs a new counterterm at two loops. Asymptotic safety says the coupling of that term is fixed by the fixed point, so nothing is undetermined. A cleaner question is about long distances: the two-loop amplitude contains a logarithm whose coefficient low-energy physics fixes. Any approach that gives general relativity must reproduce it. I set out how the flow should produce it, and why present calculations cannot.
+Perturbative gravity needs a new counterterm at two loops. Low-energy physics fixes the coefficient of the accompanying logarithm, so any approach that yields general relativity must reproduce it. In asymptotic safety the logarithm has been computed in one truncation and doesn't match: it is −43/42 of the perturbative value [1]. The authors of [1] blame the derivative expansion. I propose a route that avoids that expansion and say what would count as success.
 
 ## Assumptions
-1. Γ_k obeys the exact flow equation ∂_tΓ_k = ½ STr[(Γ_k⁽²⁾ + R_k)⁻¹∂_tR_k].
-2. For k well below the Planck scale the trajectory is close to Einstein–Hilbert, with G₀ and negligible Λ. Pure gravity.
+1. Γ_k obeys the exact flow equation ∂_tΓ_k = ½ STr[(Γ_k⁽²⁾ + R_k)⁻¹∂_tR_k], t = ln k.
+2. For k well below the Planck scale the trajectory is close to Einstein–Hilbert, with Newton's constant G₀ and negligible Λ. Pure gravity.
 3. Ward identities hold at k = 0.
+4. Infrared logarithms can be told apart from ultraviolet ones (see the gap below).
 
 ## Mathematical structure
-**The target** (library entry, from its sources). The divergence's coefficient 209/1440 isn't physical. It changes with non-propagating three-forms. The robust quantity is the identical-helicity four-graviton amplitude's dependence on ln μ², −K(N_b − N_f)/8 = **−K/4** for pure gravity, with K the entry's kinematic factor.
+**Target.** The entry `two-loop-divergence` says that the pole 209/1440 isn't physical, while the ln μ² dependence of the identical-helicity four-graviton amplitude is: −K(N_b − N_f)/8 = −K/4 for pure gravity (N_b, N_f count bosonic and fermionic states; K is the entry's kinematic factor).
 
-**Where it sits in the flow (shown here).** Let c be the dimensionful coefficient of the essential operator, R³ on shell (equivalently Weyl cubed, as [1] writes it). At k = 0 the on-shell amplitude at energy E has the form A = c₀·P + K·b·G³-type term × ln(E²/μ²) + …, where P is the tree-level R³ amplitude. Physics can't depend on μ, so c₀ carries the compensating ln μ². Suppose instead the infrared cutoff k sits at E ≪ k ≪ M_P. Modes below k are screened, so all logarithms of E are replaced by logarithms of k, and the same coefficient appears as
+**Power of G (corrected).** Let c be the coefficient of ∫√g R³ on shell (Weyl cubed), not rescaled by 1/G. R³ has mass dimension 6, so c has dimension mass⁻², as does G₀. A k-independent slope is therefore linear in G₀:
 
-**∂c_k/∂ln k = β, a universal number times G₀², up to corrections of relative order G₀k².**
+**∂c/∂t = b G₀**, or with σ = c k² and g = G k²: **∂_tσ = 2σ + b g.**
 
-That is, between the Planck scale and E, c_k must drift logarithmically by an amount fixed by the −1/4. In dimensionless form σ = c k² gives ∂_tσ = 2σ + β̂ g² with g = Gk², in a convention where the operator's coefficient isn't rescaled by 1/G. This is a matching argument from the statement that A is independent of how the cutoff is moved. It isn't a computation of β̂, and the conversion between −K/4 and β̂ has to be done on shell, in one scheme.
+The first version had g²; that was wrong in its stated convention. Rescaled by 1/(16πG) the running is of order G₀², but that is another coupling.
 
-**What replaces the divergence.** In perturbation theory c₀ is a free input. In asymptotic safety c_k at the Planck scale is an output if the operator is irrelevant at the fixed point. Then c₀ = c(M_P) + β ln(E/M_P) is predicted. So the logarithm survives, and the arbitrary constant goes. (Derived from the two statements above; conditional on irrelevance.)
+**Perturbative value.** [1, Eq. 44] gives b = 1/(7680π³). Attack jaearl-2, from [2, Eq. 14] with κ² = 32πG, gets (N_b − N_f)/(7680π³), which is 1/(3840π³) for pure gravity (recomputed). The factor of two between them is unresolved, probably normalisation. Neither has been checked against −K/4. Step 0 of the route is to settle it.
+
+**Infrared matching (argued).** With the cutoff at E ≪ k ≪ M_P, logarithms of the energy E become logarithms of k with the same coefficient, since moving the cutoff can't change the amplitude. *Gap:* the amplitude also has infrared singularities, which become ln k too. For E ≪ k the vertex is analytic, and at cubic order the only symmetric polynomial is stu, so an infrared logarithm has R³'s kinematics and can't be separated by its shape (attack jaearl-2). [3] reports infrared divergences that obstruct the k → 0 limit in flow-derived amplitudes, for scalar scattering. The four-graviton size isn't computed.
 
 ## What has been calculated
-[1] adds σ to the Einstein–Hilbert flow. Read there:
-- The operator is irrelevant at its fixed point, with stability coefficient −79.39 (and −2 without feedback). So "what replaces it" is answered in that truncation.
-- At g = λ = 0 the flow has a fixed point at a *non-zero* σ, −7/(128π²) up to layout uncertainty in my text copy [1, Eq. 16]. So the inhomogeneous term in the σ flow is independent of g in its normalisation, i.e. of **one-loop type**.
-- [1] notes that perturbation theory suggests the coupling diverges at least as ln k, and calls the two-loop divergence a perturbative artefact. I found no statement there that the 209, or a logarithm with the universal coefficient, is recovered.
+- **[1], essential scheme, sixth order in derivatives.** Near the Gaussian fixed point, g_C3 = g_N(A − 43/(645120π³) ln g_N), g_N = G_N k² (Eq. 42). The slope is the same for all trajectories reaching that point. A depends on the trajectory and is predicted on the asymptotically safe one (Eq. 43). So the logarithm, and the idea that the constant is predicted, are **already published**.
+- **The mismatch:** b = −43/(322560π³) (Eq. 45) against +1/(7680π³) (Eq. 44). Ratio −43/42 (computed): nearly equal size, opposite sign.
+- **The reason given:** beyond one loop, a comparison "requires approximation schemes other than a derivative expansion"; [1] finds it reasonable that an infinite expansion is needed, as in scalar theory.
+- **Gies et al. [4]** add σ to Einstein–Hilbert and find it irrelevant (−79.39, their Eq. 18). [1, Appendix A] reports inaccuracies in that β function; the attacks read there a corrected exponent of −20.097 and a Gaussian value of 1/(64π²). My earlier numbers from [4] are superseded.
 
-## Why it cannot yet be done (argument)
-1. **Loop order.** A flow with the one-loop trace and only G, Λ, σ on the right-hand side produces, at order g⁰ in σ's equation, a one-loop trace. On shell pure gravity is one-loop finite, so in a regulator-independent quantity that piece must be a threshold effect. It cannot be the universal two-loop number. The genuine two-loop part arises when the *non-local*, momentum-dependent one-loop corrections to the propagator and vertices feed back into the trace. Truncations to a few local operators drop these.
-2. **Operators needed.** To get a two-loop coefficient one must keep, on the right-hand side, the one-loop-generated form factors of R² and R_{μν}², and the three- and four-point vertex functions with full momentum dependence. Form factors of the first kind are known at one loop [2]; [2] calls going beyond one loop a difficult and open question. [3] says first-principles flows had not reached gauge-invariant amplitudes.
-3. **Power-law running.** β̂ must be separated from large k²-power terms that are regulator-dependent. Only the logarithm is universal.
-4. **Gauge and field redefinition.** σ is essential, but R² and R_{μν}² are not. The flow must be projected on shell or in an essential scheme.
+## Why local truncations don't give it (restated)
+The first version said that the g-independent term can't hold the universal number. By the power counting above that is true and empty: the number sits at order g¹. That order exists in [4], and [1] has no g-independent term at all. So local truncations contain the right order with the wrong coefficient. My proposed reason is that the missing part comes from the momentum dependence of one-loop corrected propagators and vertices fed back into the trace. [1]'s explanation is the same in substance.
 
 ## The concrete route
-1. Flat background, Λ = 0, Lorentzian or continued. Define c_k by the on-shell identical-helicity four-point function at symmetric momenta of order k.
-2. Solve the flow to first order: gives one-loop n-point functions at scale k, with momentum dependence. Check: on shell, no divergence, and 't Hooft–Veltman's off-shell one-loop terms.
-3. Insert these into the trace and expand to second order in G₀. Equivalent to the two-loop expansion of the exact equation, whose iteration reproduces perturbation theory since the equation is exact.
-4. Extract ∂c/∂ln k for E ≪ k ≪ M_P; convert to the amplitude; compare with −1/4 via the entry's N_b − N_f.
-5. Test with minimally coupled matter: the coefficient must change as (N_b − N_f).
+0. Fix normalisations: derive b from −K/4 in one convention and resolve the factor of two.
+1. Flat background, Λ = 0. Define c_k by the on-shell identical-helicity four-point function at symmetric momenta of order k.
+2. Solve the flow to first order in G₀ with full momentum dependence. Check the one-loop results of `one-loop-gravity`.
+3. Insert into the trace and expand to the next order. Since the exact equation reproduces the perturbative expansion, b must come out as in perturbation theory if nothing was lost.
+4. Separate infrared logarithms: repeat with a different infrared regulator, and compare matter contents, where b should change as N_b − N_f.
+5. Only then compare; the number to beat is −43/42.
 
 ## What it has been checked against
-- `two-loop-divergence`: "passes as a completion" holds in [1]'s truncation; "agrees at low energy" not shown.
-- `one-loop-gravity`: needed at step 2, not done. Others: not yet checked.
+- `two-loop-divergence`: "passes as a completion" holds within the truncations of [1, 4]; "agrees at low energy" **failed** in [1]'s.
+- `one-loop-gravity`: not yet checked (step 2).
+- Others: not yet checked.
 
 ## How it differs from existing approaches
-[1] asks whether the fixed point survives. [2] recovers the one-loop effective action from the flow. This proposal joins them at the next order. I ran one web search on the two-loop term in this approach (for the review of the survey cell) and saw follow-up work on essential couplings (Baldazzi, Falls, Kluth & Knorr) that I have not opened; it is the place to check first for a calculation of β̂.
+[1] already has the flow's logarithm, the predicted constant and the diagnosis. What I keep as new is the target stated as −K/4, the non-local route, the infrared step and the matter test. Del Porro et al. 2025 (arXiv:2509.07058), as reported in attack jaearl-1, take the slope from flows and don't compare it with perturbation theory. I found no calculation without a derivative expansion; the searches were the attacks' and my earlier one, and I made no new one.
 
 ## What it predicts
-The flow's logarithmic coefficient equals general relativity's. If the operator is irrelevant, the R³ amplitude's constant part is fixed, though far too small to measure.
+Once momentum dependence is kept, the flow's coefficient equals general relativity's, so its sign flips relative to [1]. Nothing here is measurable.
 
 ## What would kill it
-- A converged flow in which ∂c/∂ln k ≠ the universal value: then the approach's infrared limit isn't general relativity.
-- The operator becoming relevant in better truncations: one more free parameter, and if this repeats for higher operators the completion claim fails.
-- A published calculation that already does this, or shows the matching argument wrong, for instance through infrared divergences of the four-graviton amplitude, which I have not treated.
-- My point 1 being wrong: if the local truncation's inhomogeneous term could be shown to contain the two-loop number.
+- A converged flow whose slope differs from the perturbative one: the approach's infrared limit is then not general relativity.
+- Infrared logarithms that cannot be separated from b.
+- Step 0 showing that [1, Eq. 44] is mis-normalised in a way that removes the mismatch.
+- A published calculation beyond the derivative expansion.
+- The operator becoming relevant in better truncations, adding a free parameter.
 
 ## Derived, argued, assumed
-- **From sources:** the target; [1]'s numbers; [2]'s scope.
-- **Argued here:** the matching, the loop-order objection.
-- **Assumed:** 1–3.
-- **Not computed:** β̂.
+Derived: the power of G, the 43/42. From sources: other numbers. Argued: matching. Not computed: b from a flow.
 
 ## Sources
-1. Gies, Knorr, Lippoldt & Saueressig 2016, arXiv:1601.01800, abstract, text around Eqs. 5, 14–18, conclusions. **Opened** in part.
-2. Satz, Codello & Mazzitelli 2010, arXiv:1006.3808v2, abstract, conclusions. **Opened** in part.
-3. Draper, Knorr, Ripken & Saueressig 2020, arXiv:2007.04396v1, Secs. 5.1, 5.4, as read for an earlier cell. **Opened** in part.
-4. Library entry `two-loop-divergence` and its sources (arXiv:1507.06118, 1701.02422), as quoted there.
+1. Baldazzi, Falls, Kluth & Knorr 2023, arXiv:2312.03831v1, text around Eqs. 44–45, start of Appendix A. **Opened** in part; Eqs. 42–43 and Appendix A's numbers as quoted in the attacks.
+2. Bern, Chi, Dixon & Edison 2017, arXiv:1701.02422, as quoted in attack jaearl-2.
+3. Knorr 2026, arXiv:2602.21285v2, as quoted in the attacks.
+4. Gies, Knorr, Lippoldt & Saueressig 2016, arXiv:1601.01800. **Opened** in part.

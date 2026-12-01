@@ -1,23 +1,25 @@
-# Vacuum birefringence: an observable on which two approaches differ
+# Vacuum birefringence: a published loop calculation against causal sets, and why it doesn't separate the approaches
 
 - id: birefringence-separator
 - status: speculative
 
-Answers the open question in task 757. This is a comparison of published results and not a new theory, so some template sections are short.
+*Revision of 1 December 2026, after attacks jaearl-1 and jaearl-2. Changed: title, the loop row (now undetermined), the ground for ξ = 0, and the reading of Wei's limits.*
+
+Answers task 757. This is a comparison of published results and not a new theory. Its result is negative.
 
 ## The idea
-Two surveyed approaches give different numbers for how the polarisation of light rotates on its way to us. A calculation in loop quantum gravity, using a "weave" state that is not parity symmetric, gives the two circular polarisations different speeds. Causal set theory gives them the same speed. Polarised gamma rays from distant bursts measure this difference extremely well.
+Two surveyed approaches look as if they predict different rotation of polarised light on its way to us. A 1999 loop-quantum-gravity calculation, with a state that isn't parity symmetric, gives the two circular polarisations different speeds. The Lorentz invariance of causal-set sprinklings gives them the same speed. Gamma-ray polarimetry excludes the first by about fifteen orders of magnitude. But loop quantum gravity doesn't fix the size of its effect, and zero is allowed. So the data exclude a class of states, not an approach, and the observable doesn't separate the two today.
 
 ## Assumptions
-1. Dispersion relation E² = p² ± 2ξp³/M_Pl, with opposite signs for the two helicities [1].
-2. Loop quantum gravity: the weave calculation of Gambini & Pullin, with a parity-violating state [2, Eqs. 7–11].
-3. Causal sets: light propagates on a causal set sprinkled at random into Minkowski space [3, 4].
-4. The bursts' photons were linearly polarised at emission, as measured on arrival.
+1. Dispersion E² = p² ± 2ξp³/M_Pl, opposite signs for the helicities, M_Pl = 1.22 × 10¹⁹ GeV [1].
+2. Loop side: Gambini & Pullin's parity-violating weave, coefficient χ [2, Eqs. 7–11].
+3. Causal-set side: light's dynamics on a sprinkling adds no preferred frame.
+4. Bursts were linearly polarised at emission, with the redshifts the sources assume.
 
 ## Mathematical structure
-**Loop side.** [2, Eq. 11]: Ω± ≈ |k|(1 ∓ 2χ ℓ_P|k|), χ "of order one" and of either sign. Squaring, Ω² ≈ k²(1 ∓ 4χ ℓ_P k), so **ξ = 2χ** up to sign (computed, taking ℓ_P = 1/M_Pl).
+**Loop side.** Ω± ≈ |k|(1 ∓ 2χ ℓ_P|k|), so Ω² ≈ k²(1 ∓ 4χ ℓ_P k) and **ξ = 2χ** up to sign (computed, ℓ_P = 1/M_Pl).
 
-**Rotation.** Linear polarisation turns by half the phase difference, θ = 2χ ℓ_P k² D (computed; flat space, no redshift, D the distance).
+**Rotation.** θ = 2χ ℓ_P k² D (computed; flat space; D stands for F(z)/H₀ in [1]).
 
 | Photon energy | D | θ/χ (rad) |
 |---|---|---|
@@ -25,53 +27,72 @@ Two surveyed approaches give different numbers for how the polarisation of light
 | 100 keV | 3 Gpc | 7.7 × 10¹⁴ |
 | 1 MeV | 1 Gpc | 2.6 × 10¹⁶ |
 
-θ grows as k², so a band of energies is scrambled, and the net polarisation lost, unless θ varies by less than about one radian across it. At 100 keV and 1 Gpc that means χ ≲ 4 × 10⁻¹⁵, the same order as the published limits.
+Net polarisation is lost unless θ varies by less than about π/2 across the band. For 70–300 keV at 1 Gpc that gives χ ≲ 7 × 10⁻¹⁶ (attack jaearl-2; the first version's 4 × 10⁻¹⁵ used θ itself).
 
-**Causal set side.** [3] proves that a discrete structure intrinsic to a sprinkling picks out no preferred frame, and says this excludes modified dispersion relations. [4] finds the usual dispersion relation in a scalar model of light, and says the speed of photons from distant sources is unaffected. So **ξ = 0**.
+**Causal sets.** For a free massless helicity state, E² − p² is boost-invariant while p³ isn't. So E² − p² = ±2ξp³/M_Pl can hold in every frame only if ξ = 0. [3] says a sprinkling picks out no preferred frame, locally or globally, and gives no modified dispersion relations. Hence **ξ = 0**, as an inference given assumption 3. The scalar model [4] can't carry this: a scalar has no helicity, and [2] says its own effect is absent for scalars.
 
 ## The two numbers against the data
 
 | | ξ |
 |---|---|
-| Loop quantum gravity, parity-violating weave, χ ~ 1 | about 2 |
-| Causal sets | 0 |
-| Measured limit, GRB polarisation [1] | \|ξ\| < O(10⁻¹⁵) |
+| Loop quantum gravity | **undetermined**; the parity-violating weave with χ ~ 1 gives about 2, excluded; parity-invariant weaves give 0 |
+| Causal sets | 0 (inference) |
+| Measured, GRB polarisation [1] | \|ξ\| < 2 × 10⁻¹⁵, so \|χ\| ≲ 10⁻¹⁵ |
+| Best single burst in [5], 68% | < 5.2 × 10⁻¹⁷, so \|χ\| ≲ 3 × 10⁻¹⁷ |
 
-The gap is about 2 × 10¹⁵ times the sensitivity. Newer tabulated limits reach about 10⁻¹⁶–10⁻¹⁷ for single bursts [5, Table 1]; I did not check that paper's normalisation of its parameter against [1]'s. The comparison is done with existing data: the limit becomes |χ| ≲ 5 × 10⁻¹⁶.
+[5] uses [1]'s ξ and formula. Its Table 1 has twelve bursts, from 1.2 × 10⁻¹⁴ down to that value, and only one is below 10⁻¹⁶. It assumes complete polarisation at emission and estimates seven redshifts (as read in attack jaearl-2). [6] reached χ < 10⁻³ from optical and ultraviolet light. For comparison, the two helicities' speeds shift a 1 TeV photon from 1 Gpc by about 34χ s, so arrival times (`lorentz-violation-photons`) are far weaker.
 
-By contrast the arrival-time test is weak. The group speeds of the helicities differ from c by 4χℓ_P k, so a 1 TeV photon from 1 Gpc is shifted by about 34χ s (computed). That is the LHAASO route of the library's `lorentz-violation-photons`, good to |χ| of about 0.03.
+## Does loop quantum gravity commit to χ?
+No published derivation was found that fixes it (attack jaearl-1; quotations are the attack's reading unless I opened the source):
+
+| Work | What it says |
+|---|---|
+| Gambini & Pullin 1999 [2] | χ of order one, either sign; the term vanishes for parity-invariant weaves |
+| Alfaro et al. 2002 [7] | recovers the term, "with respect to a would-be semiclassical state"; its coefficients "cannot be calculated" |
+| Sahlmann & Thiemann 2002 [8] | explicit numbers that "should … not be taken too seriously" |
+| Bojowald et al. 2005 [9] | possible violations "may be blurred as an artifact of the approximation scheme" |
+| Gambini, Rastgoo & Pullin 2011 [10] | deviations "of a different type", which "do not necessarily imply" observational consequences at low energy |
+
+So ξ = 0 selects parity-invariant states, for which the two approaches agree.
 
 ## What it has been checked against
-- `lorentz-violation-photons`: consistent with its remark that polarisation tests lie outside the entry. Computed here.
+- `lorentz-violation-photons`: consistent with its remark that polarisation tests lie outside it. Computed here.
 - Other entries: not applicable.
 
 ## How it differs from existing work
-That birefringence limits exclude Gambini–Pullin at χ ~ 1 is not new: [1] and earlier papers constrain this form. New here, as far as I know, is only setting it beside the causal-set result as a separator for this scorecard. I did not search for an earlier side-by-side comparison.
+That birefringence limits exclude χ ~ 1 is old [1, 6]. Setting it beside causal sets is the only new step. I did not search for an earlier side-by-side comparison.
 
 ## What it predicts
-- A confirmed non-zero ξ at any level would contradict [3, 4].
-- A zero result, the present one, contradicts χ ~ 1 and is the causal-set number. It does not confirm causal sets, since every Lorentz-invariant theory predicts it.
+- Data at ξ = 0 leave **both** approaches standing.
+- A confirmed ξ ≠ 0 would contradict causal sets under assumption 3. It wouldn't confirm loop quantum gravity, which states no value.
+- A loop calculation that fixed χ above about 10⁻¹⁵ is already excluded.
 
-## What would kill it as a test
-1. **No commitment from loop quantum gravity.** [2] says the term vanishes for parity-invariant weaves, or on average for random orientations, and calls the paper a condition on semiclassical states. The survey cell is `contested`. So the test excludes a *scenario*, not the approach. This is the main weakness.
-2. A causal-set calculation for the real electromagnetic field that gives a dispersion. [6] hoped to find one but reports no number.
-3. A different polarisation effect: [7] builds Lorentz-invariant random fluctuations of polarisation, motivated by causal sets, and tests it on the microwave background. It is stochastic, so it depolarises rather than rotating by a fixed angle, and would need separating from θ ∝ k².
-4. The bursts' polarisation measurements turning out wrong: several have modest significance.
+## What would kill it
+1. A loop derivation that fixes χ: the negative conclusion then ends, either way.
+2. A causal-set calculation for a field with helicity that gives dispersion, breaking assumption 3. [11] hoped to find one and gives no number.
+3. Another effect, such as [12]'s Lorentz-invariant random fluctuations of polarisation, mistaken for this one. It is stochastic, unlike θ ∝ k².
+4. The bursts' polarisations being wrong; several have modest significance.
 
-## Other observables I checked
-- **Tensor-to-scalar ratio:** loop quantum cosmology 4.3 × 10⁻³, R² asymptotic safety 0.0033–0.0076, string fibre inflation 0.005–0.007 (values from the project's `tensor-modes` cells). They overlap, and each is that of the inflation model put in.
-- **Dark energy:** causal sets' everpresent Λ fluctuates at order of the critical density; other approaches in the survey take a constant. Different in kind, but the causal-set side is a random process with no fixed number, and models are disputed (`causal-sets/cosmological-constant`, pending).
-- **Gravitational-wave speed, graviton mass, short-range force, equivalence principle, ringdown:** no two approaches have published different numbers, by the survey cells.
+## Other observables checked
+Tensor-to-scalar ratios overlap and belong to the inflation models put in. Everpresent Λ has no fixed number. For gravitational-wave speed, graviton mass, short-range force, equivalence principle and ringdown, no two approaches had published different numbers (survey cells as first checked).
 
-So for the approaches *as theories*, I found no observable on which two are committed to different numbers. Birefringence is the nearest, between named calculations.
+So, for the approaches as theories, I found **no observable** on which two are committed to different numbers. That is the answer to task 757, and it means this proposal fails as a separator.
+
+## Derived, argued, assumed
+Computed: ξ = 2χ, θ, the time shift, the boost argument. From sources: limits and quotations. Assumed: 1–4.
 
 ## Sources
-1. Toma et al. 2012, "Strict Limit on CPT Violation from Polarization of γ-Ray Bursts", arXiv:1208.5288v2, abstract, Eq. 3 region. **Opened** in part.
-2. Gambini & Pullin 1999, arXiv:gr-qc/9809038v1, Eqs. 7–11, discussion. **Opened.**
-3. Bombelli, Henson & Sorkin 2006, arXiv:gr-qc/0605006v1. **Abstract opened.**
-4. Dowker, Henson & Sorkin 2010, arXiv:1009.3058v2, closing pages. **Opened** in part.
-5. Wei 2019, arXiv:1905.03413v1, abstract, Table 1. **Opened** in part.
-6. Scargle & Simić 2009, arXiv:0912.3839. **Opened** in part.
-7. Contaldi, Dowker & Philpott 2010, arXiv:1001.4545. **Abstract opened.**
+1. Toma et al. 2012, arXiv:1208.5288v2. **Opened** in part.
+2. Gambini & Pullin 1999, arXiv:gr-qc/9809038v1. **Opened.**
+3. Bombelli, Henson & Sorkin 2006, arXiv:gr-qc/0605006. **Abstract opened.**
+4. Dowker, Henson & Sorkin 2010, arXiv:1009.3058. **Opened** in part.
+5. Wei 2019, arXiv:1905.03413. **Opened** in part.
+6. Gleiser & Kozameh 2001, arXiv:gr-qc/0102093. **Abstract opened.**
+7. Alfaro, Morales-Técotl & Urrutia, arXiv:hep-th/0108061. **Abstract opened**; "cannot be calculated" from attack jaearl-1.
+8. Sahlmann & Thiemann, arXiv:gr-qc/0207031. **Abstract opened** in part; quotation from attack jaearl-1.
+9. Bojowald, Morales-Técotl & Sahlmann, arXiv:gr-qc/0411101. **Abstract opened.**
+10. Gambini, Rastgoo & Pullin, arXiv:1106.1417. **Abstract opened.**
+11. Scargle & Simić 2009, arXiv:0912.3839. **Opened** in part.
+12. Contaldi, Dowker & Philpott 2010, arXiv:1001.4545. **Abstract opened.**
 
 Arithmetic: ℓ_P = 1.616 × 10⁻³⁵ m, ħc = 1.973 × 10⁻⁷ eV m, 1 Gpc = 3.086 × 10²⁵ m; θ/χ = 2ℓ_P(E/ħc)²D; Δt/χ = 4ℓ_P(E/ħc)D/c.

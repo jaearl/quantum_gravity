@@ -11,17 +11,18 @@ The entry asks whether a theory's count of states scales with area. Asymptotic s
 3. Falls & Litim 2014, "Black hole thermodynamics under the microscope", Phys. Rev. D 89, 084002, arXiv:1212.1821, abstract, Sec. IV E. **Opened** in part.
 4. Bonanno & Reuter 2000, "Renormalization group improved black hole spacetimes", Phys. Rev. D 62, 043008, arXiv:hep-th/0002196. **Abstract opened.**
 5. Bonanno et al. 2020, "Critical reflections on asymptotically safe gravity", arXiv:2004.06810. **Abstract opened.**
+6. Laiho & Coumbe 2011, "Evidence for Asymptotic Safety from Lattice Quantum Gravity", arXiv:1104.5505v2 (DOI 10.1103/PhysRevLett.107.161301). **Abstract opened.**
 
 ## Special cases and limits
 - **The objection:** [1] says its argument is "based on black-hole domination of the high energy spectrum of gravity and not on the standard perturbative irrelevance of the gravitational coupling". The comparison is that a conformal field theory's entropy grows with energy differently from a black hole's, as [3] restates it.
 - **The reply:** [2] discusses "highly problematic semi-classical extrapolations assumed by both sides of the debate", and shows that a large class of scenarios in which the effective dimension falls at short distance leads to a blow-up of the Bekenstein–Hawking entropy. So it faults the objection without clearing the approach.
 - **Inside the approach:** [3] finds that if gravity is asymptotically safe, the black hole state function "predicts conformal scaling in the limit of small horizon area, and bounds on black hole mass and temperature", with quantum corrections to temperature, specific heat and entropy.
-- **Modified black holes:** [4] uses a running Newton constant and finds that evaporation ends in a cold remnant, with two, one or no horizons depending on the mass. Entropy, temperature and specific heat are computed as functions of mass.
-- **Large black holes:** for horizons much larger than the Planck length the corrections in [3] and [4] are small, so the area law holds there as in general relativity (my inference); see `bh-entropy`.
+- **Modified black holes:** [4] uses a running Newton constant and finds that evaporation ends in a cold remnant, with two, one or no horizons depending on the mass.
+- **Large black holes:** far above the Planck length the corrections in [3] and [4] are small, so the area law holds (my inference); see `bh-entropy`.
 - **Not found:** a statement or proof of the covariant bound for general light-sheets, or a count of microstates.
 
 ## Disputes
 - **Whether a fixed point is compatible with black hole entropy:** [1] says no; [2] says the argument does not establish it. Not settled.
 - **Proponents' direct reply:** [3, Sec. IV E] re-evaluates the argument of Aharony & Banks and of [1]. It says [1]'s scaling relation "would only be true if the radius was independent of the mass and entropy", and finds conformal scaling for black holes at the fixed point. Added after review by @codinhood.
+- **From the lattice:** [6] finds a short-distance spectral dimension near 3/2 in Euclidean dynamical triangulations and argues it may resolve the tension with holography; [2] argues reduced-dimension scenarios make the entropy blow up. Added after a second look by @codinhood.
 - **Method:** [3] and [4] insert running couplings into classical solutions. Whether that step is justified is among the open questions the proponents themselves list [5] (my reading of its abstract, which names no specifics).
-- **On the modified thermodynamics itself:** I did not search separately for challenges to [3]'s calculation (sources opened 30 November 2026).
