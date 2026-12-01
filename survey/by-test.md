@@ -158,7 +158,7 @@ Library entry: [graviton-mass](../constraints/graviton-mass.md) (observational-b
 | [Asymptotic safety](asymptotic-safety/graviton-mass.md) | consistent | Calculations in this approach find a massless graviton. |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/graviton-mass.md) | not-addressed | I found no calculation of a graviton mass, or of the dispersion of a helicity-2 mode, in this approach. |
 | [Causal sets](causal-sets/graviton-mass.md) | not-addressed | I found no published dispersion relation for gravitational waves or gravitons in causal set theory, so no mass to compare with the bound. |
-| Hořava-Lifshitz gravity | open |  |
+| [Hořava-Lifshitz gravity](horava-lifshitz/graviton-mass.md) | partial | The published dispersion relations of the tensor graviton have no mass term. |
 
 ## Energy-dependent photon speed from gamma-ray bursts
 

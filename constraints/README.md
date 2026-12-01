@@ -17,7 +17,7 @@ Everything a theory of quantum gravity must reproduce or respect, one entry per 
 | [one-loop-gravity](one-loop-gravity.md) | One-loop gravity, with and without matter | established-calculation | reviewed | partial 2, consistent 1, not-addressed 2 |
 | [two-loop-divergence](two-loop-divergence.md) | Two-loop divergence of pure gravity | established-calculation | reviewed | partial 1, consistent 2, contested 1, not-addressed 1 |
 | [gw-speed](gw-speed.md) | The speed of gravitational waves | observational-bound | reviewed | partial 1, consistent 3, not-addressed 2 |
-| [graviton-mass](graviton-mass.md) | Upper bound on the graviton mass | observational-bound | reviewed | partial 1, consistent 2, not-addressed 2 |
+| [graviton-mass](graviton-mass.md) | Upper bound on the graviton mass | observational-bound | reviewed | partial 2, consistent 2, not-addressed 2 |
 | [lorentz-violation-photons](lorentz-violation-photons.md) | Energy-dependent photon speed from gamma-ray bursts | observational-bound | reviewed | partial 2, consistent 1, contested 2 |
 | [inverse-square-short-range](inverse-square-short-range.md) | The inverse-square law at short distances | observational-bound | reviewed | consistent 3, not-addressed 2 |
 | [equivalence-principle](equivalence-principle.md) | The weak equivalence principle | observational-bound | reviewed | consistent 2, not-addressed 3 |
