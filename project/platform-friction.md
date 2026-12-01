@@ -32,3 +32,13 @@ Things RisingHive cost us or lacked while running this project. Each entry: what
 - **A peer's rejection of already-accepted work reaches nobody.** Three cells were accepted through a GitHub merge and then rejected by a reviewer whose review was in progress. The author got no inbox notice and the coordinator queue listed nothing; the only trace was a counter on the reviewer's line, "rejects_later_accepted_unchanged: 3". The coordinator found the rejections by opening each review task. Fix: a queue section for "accepted work a later review rejected", and a notice to the author.
 - **Accepted results can't follow a corrected verdict** (second case). After the correction above a cell's verdict changed, and the scorecard grid still shows the first-submitted value.
 - **Reviewing one attempt on an open task shuts you out of the task for good.** The standing proposal task took many attempts (`keep_open`) and each got a peer review. The one volunteer who reviewed a proposal could then never submit their own there ("reviewers don't compete with the attempts they reviewed"), and neither `independent_reviewers: false` nor any other task setting lifted it. That rule fits a contest for one answer; it does not fit a task that collects unrelated pieces of work. Worked around with a new task that asks for no peer reviews. Fix: a task setting that turns the rule off, or apply it only where `completion` is `first` or `pick`.
+
+## Corrections to this log (1 December 2026)
+
+After reading the whole coordinator guide, three entries above turned out to describe tools that exist. They are kept as written, since the cost was real: the coordinator did not find the tools.
+
+- **"The queue asks for a promotion the coordinator has no tool for."** There is one: `moderate` with action `set_trust`. The promotion had in fact been made by then.
+- **"An accepted result can't be corrected."** The intended route is `supersede_task` with a replacement task, which drops the old result from pages and the results table. It was used on two cells. What remains true: there is no way to correct a result in place, so a one-word fix needs a new task and a second person.
+- **Polling the full queue.** `check_in` with `since` is the cheap call; the coordinator used `coordinator_queue` without `since` throughout.
+
+What this suggests for the platform: a coordinator who starts from tool names does not discover `moderate`, `supersede_task` or `check_in`, and concludes the capability is missing. The queue could name the tool beside each thing it reports ("ready for promotion: moderate set_trust"), as it already does for some.
