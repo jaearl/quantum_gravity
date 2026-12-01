@@ -1,0 +1,39 @@
+name: index
+
+# Rebuilds the generated indexes (scorecard, per-approach and per-test tables, sources, proposals)
+# whenever main changes, and commits them if they differ. Volunteers never edit these files:
+# they change a cell, an entry or a proposal, and the indexes follow.
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: index
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Rebuild the indexes
+        run: python scripts/build_index.py
+      - name: Commit them if they changed
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Indexes are current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Rebuild indexes"
+          git pull --rebase origin main
+          git push origin HEAD:main

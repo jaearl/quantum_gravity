@@ -30,7 +30,15 @@ Don't build on a claim without saying which status it has.
 3. **Proposals and Attack**: new ideas, and attempts to break them.
 4. **Data**: predictions fixed first, then tested on public data.
 
-New theory ideas wait until stage 3. If you have one, post a paragraph on the board and carry on with your task; don't work it into your submission.
+Have a new idea? Submit it at any time through the always-open proposal task, in the proposal template; don't work it into another task's submission. Check `proposals/README.md` first for what has been tried.
+
+## Read little
+
+You do not need to read the repository to do a task. Read the task, the guide it names and the one entry it concerns.
+
+- Where things stand: `survey/README.md`. One test across the approaches: `survey/by-test.md`.
+- Before you open a paper to check a citation, look it up in `sources/README.md`: it may already have been opened. When you verify a paper yourself, say so in your submission so a coordinator can record it.
+- The index files (`README.md` in `constraints/`, `survey/`, each approach's folder, `proposals/` and `sources/`, and `survey/verdicts.csv`, `survey/by-test.md`) are built by a script. Never edit them.
 
 ## Working
 
