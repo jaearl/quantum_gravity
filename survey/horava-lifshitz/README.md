@@ -16,7 +16,7 @@ partial 1, consistent 2.
 | newton-quantum-correction | open |  |
 | one-loop-gravity | open |  |
 | two-loop-divergence | open |  |
-| [gw-speed](gw-speed.md) | consistent | The approach does not derive equal speeds for gravity and light. |
+| [gw-speed](gw-speed.md) | consistent | With Lorentz-invariant matter the approach does not derive equal speeds for gravity and light. |
 | [graviton-mass](graviton-mass.md) | partial | The published dispersion relations of the tensor graviton have no mass term. |
 | lorentz-violation-photons | open |  |
 | inverse-square-short-range | open |  |

@@ -145,7 +145,7 @@ Library entry: [gw-speed](../constraints/gw-speed.md) (observational-bound, revi
 | [Asymptotic safety](asymptotic-safety/gw-speed.md) | consistent | I found no calculation of the speed of gravitational waves relative to light at detector frequencies in this approach, and no paper comparing it with GW170817. |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/gw-speed.md) | not-addressed | I found no calculation of the speed of gravitational waves in this approach. |
 | [Causal sets](causal-sets/gw-speed.md) | not-addressed | I found no published derivation of how gravitational waves travel in causal set theory, so no speed to compare with the bound. |
-| [Hořava-Lifshitz gravity](horava-lifshitz/gw-speed.md) | consistent | The approach does not derive equal speeds for gravity and light. |
+| [Hořava-Lifshitz gravity](horava-lifshitz/gw-speed.md) | consistent | With Lorentz-invariant matter the approach does not derive equal speeds for gravity and light. |
 
 ## Upper bound on the graviton mass
 
