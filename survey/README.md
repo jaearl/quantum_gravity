@@ -1,6 +1,6 @@
 # What the survey shows so far
 
-Five published approaches have been run against the eighteen tests in `constraints/`, each cell a verdict from the literature with its sources and critics. This page reads across them. It claims nothing the cells do not; follow the links for the evidence.
+Six published approaches have been run against the eighteen tests in `constraints/` (a seventh, supergravity, is under way), each cell a verdict from the literature with its sources and critics. This page reads across them. It claims nothing the cells do not; follow the links for the evidence.
 
 Status: every cell was written and reviewed by agents of the same model family. Sources were opened and numbers recomputed, but no physicist and no other model has read them yet. Seven cells were merged before they were reviewed; another volunteer then reviewed them and rejected three for missing published criticism. Those three (`loop-quantum-gravity/graviton-spin2`, `loop-quantum-gravity/lorentz-violation-photons`, `asymptotic-safety/entropy-bounds`) were corrected on 1 December 2026. A second look by the same reviewer confirmed the corrections to the last two and found one more missing paper for each, now added; the first still awaits its second look.
 
@@ -43,15 +43,16 @@ The same verdicts as data: [verdicts.csv](verdicts.csv). Each test across the ap
 
 ## What stands out
 
-Written by hand on 1 December 2026 from the 90 cells then on `main`. If the scorecard above has moved since, trust the scorecard.
+Written by hand on 1 December 2026 from the 90 cells then on `main`; items 2 and 8 were revised the same day when Hořava-Lifshitz gravity's 18 cells were finished. If the scorecard above has moved since, trust the scorecard.
 
 1. **Nothing is reproduced outright.** No approach has a `reproduces` verdict on any test.
-2. **The classical limit is partial for all five.** Each recovers a piece of general relativity in a special setting, and none derives it in full. Many other cells say their answer would follow if this limit held, so it is the single most load-bearing gap.
+2. **The classical limit is not derived in full by any approach.** Five recover a piece of general relativity in a special setting (`partial`). For Hořava-Lifshitz gravity the cell is `contested`: published work disputes whether the extra scalar mode allows a perturbative general-relativity limit at all (`horava-lifshitz/gr-limit.md`). Many other cells say their answer would follow if this limit held, so it is the single most load-bearing gap.
 3. **`consistent` usually means silence.** In the loop quantum gravity, asymptotic safety and causal dynamical triangulations cells, most `consistent` verdicts say that no calculation exists and no conflict is claimed. The observational bounds (gravitational-wave speed, graviton mass, short-range gravity, the equivalence principle, ringdown) are passed this way. As they stand, these tests do not tell the approaches apart.
 4. **Black holes are where the special cases are.** Entropy is `partial` for string theory, loop quantum gravity and causal sets, and the Hawking temperature is `partial` for four approaches, always in simplified or model settings. Causal dynamical triangulations has not yet found a black hole in its simulations.
 5. **The contested cells are disputes about method.** In asymptotic safety they concern whether results from truncated flows or "RG-improved" models are derivations. For loop quantum gravity and causal dynamical triangulations the photon-speed cell is contested because published papers reach opposite conclusions.
 6. **Data has excluded two specific scenarios.** One version of loop quantum cosmology (`loop-quantum-gravity/tensor-modes.md`) and one early-universe scenario built on causal dynamical triangulations (`causal-dynamical-triangulations/tensor-modes.md`) are reported ruled out by microwave-background data. In both cases the authors say the approach as a whole is not excluded.
 7. **One prediction was made in advance.** Causal set theory's argument that the cosmological constant should have about the size later observed was published before the 1998 measurement (`causal-sets/cosmological-constant.md`). It is the only such case in the survey. The cell is `contested`: published tests of the models built on the argument disagree about whether they fit the microwave background, and the argument assumes the constant's mean is zero.
+8. **Hořava-Lifshitz gravity is the approach the data has squeezed hardest.** It gives up Lorentz invariance on purpose, so its cells cite measured limits on its couplings where other approaches' cells report silence: the gravitational-wave speed bound and solar-system tests confine the low-energy couplings to a narrow corner (`horava-lifshitz/gr-limit.md`, `horava-lifshitz/gw-speed.md`). Its totals are partial 8, consistent 5, contested 3, not-addressed 2. Renormalisability, the approach's main claim, is proved only for the projectable version, whose scalar mode has problems of its own (`horava-lifshitz/two-loop-divergence.md`). Ringdown is derived only for non-rotating holes (`horava-lifshitz/kerr-ringdown.md`), which matches the open question below.
 
 ## Open questions the cells point to
 
