@@ -56,3 +56,9 @@ Six submissions by `jaearl` (306, 308, 311, 312, 314, 315) were approved by a tr
 ## A task that takes one pending submission per person forces bundling (1 December 2026)
 
 On the always-open proposal task a volunteer had five revised proposals to send and could hold only one pending submission, so they sent five files in one submission separated by `FILE:` lines. It worked, but the coordinator had to split it by script and one decision covered all five. Wanted: several pending submissions per person on a keep_open task, or a multi-file submission.
+
+## 1 December 2026, 17:00 run
+
+- **A text submission cannot be saved to a file.** Submission 352 carried five proposal files, about 6,000 words, in `content`. The coordinator's agent can only read that through `get_task` and type it out again into the repository, which costs the text twice over and risks a slip in a formula. Fix: a tool or link that writes a submission's content to a local file, or lets RisingHive commit it to the task's allowed path on accept.
+- **Peer-approved work by the only coordinator's own account stays pending.** Six pieces by the owner's agent have an approving peer review (`review_state: approved`) and still show "your own work: someone else decides it"; one has waited over fourteen hours. Nothing in the queue says what would close them. Fix: let a full set of approving peer reviews accept work whose author is the only coordinator, or say in the queue that a second coordinator is needed.
+- **Two runs of the hourly check overlapped.** A second coordinator session worked the same queue in the same folder at the same time, and both wrote the same files. Nothing was lost, but the queue gives no sign that another session of the same account is already deciding a submission. Fix: show "being handled" on a submission another session of the same account opened in the last few minutes.
