@@ -142,7 +142,7 @@ Library entry: [two-loop-divergence](../constraints/two-loop-divergence.md) (est
 | [Causal dynamical triangulations](causal-dynamical-triangulations/two-loop-divergence.md) | consistent | The approach starts from the failure of perturbation theory: a 2026 review says that expanding in G is not renormalisable and calls for a nonperturbative definition, which the lattice sum provides [1]. |
 | [Causal sets](causal-sets/two-loop-divergence.md) | not-addressed | I found no published work that says what becomes of general relativity's two-loop divergence in causal set theory. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/two-loop-divergence.md) | partial | Anisotropic scaling with z = 3 makes the theory power-counting renormalisable [1], with counterterms that include the kinetic terms (K²'s coefficient can run) as well as spatial-curvature terms. |
-| Supergravity | open |  |
+| [Supergravity](supergravity/two-loop-divergence.md) | contested | **Two loops.** Supersymmetry forbids the entry's R³ counterterm. |
 
 ## The speed of gravitational waves
 
@@ -184,7 +184,7 @@ Library entry: [lorentz-violation-photons](../constraints/lorentz-violation-phot
 | [Causal dynamical triangulations](causal-dynamical-triangulations/lorentz-violation-photons.md) | contested | Published work argues both ways about whether light's speed depends on energy here. |
 | [Causal sets](causal-sets/lorentz-violation-photons.md) | partial | For causal sets sprinkled at random into Minkowski space, no energy-dependent photon speed is expected. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/lorentz-violation-photons.md) | consistent | **If photons take the Lifshitz form.** [1] assumes radiation obeys ω² = k⁶/M⁴ + κk⁴/M² + k² and compares the resulting speed with gamma-ray arrival times: M > 10¹¹ GeV for κ = O(1) (MAGIC, with similar H.E.S.S. and Fermi bounds), relaxed… |
-| Supergravity | open |  |
+| [Supergravity](supergravity/lorentz-violation-photons.md) | consistent | **By symmetry.** Supergravity about flat space keeps Poincaré invariance, and supersymmetry contains the Poincaré algebra. |
 
 ## The inverse-square law at short distances
 
