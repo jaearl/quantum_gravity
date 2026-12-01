@@ -89,6 +89,11 @@ causal-sets,equivalence-principle,not-addressed
 causal-sets,tensor-modes,not-addressed
 causal-sets,kerr-ringdown,not-addressed
 causal-sets,cosmological-constant,contested
+horava-lifshitz,gr-limit,contested
+horava-lifshitz,graviton-spin2,partial
+horava-lifshitz,weinberg-witten,partial
+horava-lifshitz,bh-entropy,partial
+horava-lifshitz,hawking-temperature,contested
 horava-lifshitz,one-loop-gravity,partial
 horava-lifshitz,gw-speed,consistent
 horava-lifshitz,graviton-mass,partial

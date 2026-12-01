@@ -15,7 +15,7 @@ Library entry: [gr-limit](../constraints/gr-limit.md) (observational-bound, revi
 | [Asymptotic safety](asymptotic-safety/gr-limit.md) | partial | The metric is the fundamental field, so the task is to find a renormalisation-group trajectory from the ultraviolet fixed point to general relativity. |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/gr-limit.md) | partial | One aspect of general relativity is recovered in simulations. |
 | [Causal sets](causal-sets/gr-limit.md) | partial | One part of the limit is derived: the form of the action, when a causal set is sprinkled into a space-time that is already given. |
-| Hořava-Lifshitz gravity | open |  |
+| [Hořava-Lifshitz gravity](horava-lifshitz/gr-limit.md) | contested | **What is claimed.** Hořava's z = 3 theory is said to flow to z = 1 with emergent light speed, Newton constant and Λ [1]. |
 | Supergravity | open |  |
 
 ## Massless spin-2 graviton and the soft-graviton theorem
@@ -29,7 +29,7 @@ Library entry: [graviton-spin2](../constraints/graviton-spin2.md) (theorem, revi
 | [Asymptotic safety](asymptotic-safety/graviton-spin2.md) | partial | The entry asks for a massless helicity-2 state without ghosts, and equal soft couplings. |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/graviton-spin2.md) | not-addressed | I found no published identification of a massless helicity-2 state in this approach, and no calculation of soft couplings. |
 | [Causal sets](causal-sets/graviton-spin2.md) | not-addressed | I found no published work that identifies a massless helicity-±2 state in causal set theory, computes a graviton propagator, or derives soft couplings. |
-| Hořava-Lifshitz gravity | open |  |
+| [Hořava-Lifshitz gravity](horava-lifshitz/graviton-spin2.md) | partial | **The tensor modes are there.** Linearising about flat space, Hořava finds a transverse-traceless tensor with two propagating physical polarisations [1, linearised analysis]. |
 | Supergravity | open |  |
 
 ## The Weinberg–Witten theorem
@@ -43,7 +43,7 @@ Library entry: [weinberg-witten](../constraints/weinberg-witten.md) (theorem, re
 | [Asymptotic safety](asymptotic-safety/weinberg-witten.md) | not-addressed | I found no published paper that applies the Weinberg–Witten theorem to asymptotic safety, for or against. |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/weinberg-witten.md) | not-addressed | I found no published paper that applies the Weinberg–Witten theorem to causal dynamical triangulations. |
 | [Causal sets](causal-sets/weinberg-witten.md) | not-addressed | I found no published work that applies the Weinberg–Witten theorem to causal set theory. |
-| Hořava-Lifshitz gravity | open |  |
+| [Hořava-Lifshitz gravity](horava-lifshitz/weinberg-witten.md) | partial | **The theorem's assumptions do not hold.** It needs exact Poincaré invariance and a Lorentz-covariant, conserved T_{μν}. |
 | Supergravity | open |  |
 
 ## Bekenstein–Hawking entropy
@@ -57,7 +57,7 @@ Library entry: [bh-entropy](../constraints/bh-entropy.md) (established-calculati
 | [Asymptotic safety](asymptotic-safety/bh-entropy.md) | contested | Published work argues both that black hole entropy rules the approach out, and that it does not. |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/bh-entropy.md) | not-addressed | I found no calculation of a black hole's entropy in this approach, by counting or otherwise. |
 | [Causal sets](causal-sets/bh-entropy.md) | partial | Counts of structures that straddle a horizon are proportional to its area. |
-| Hořava-Lifshitz gravity | open |  |
+| [Hořava-Lifshitz gravity](horava-lifshitz/bh-entropy.md) | partial | **Static solutions of the detailed-balance family.** [1] obtains mass and entropy by the Hamiltonian method. |
 | Supergravity | open |  |
 
 ## Hawking temperature and radiation
@@ -71,7 +71,7 @@ Library entry: [hawking-temperature](../constraints/hawking-temperature.md) (est
 | [Asymptotic safety](asymptotic-safety/hawking-temperature.md) | partial | The temperature is obtained for model metrics, not from the full theory. |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/hawking-temperature.md) | not-addressed | I found no calculation or measurement of Hawking radiation, or of a horizon temperature, in this approach. |
 | [Causal sets](causal-sets/hawking-temperature.md) | partial | I found no calculation of emission from a black hole on a causal set. |
-| Hořava-Lifshitz gravity | open |  |
+| [Hořava-Lifshitz gravity](horava-lifshitz/hawking-temperature.md) | contested | Black holes here have a Killing horizon and, inside it, a universal horizon that traps signals of any speed. |
 | Supergravity | open |  |
 
 ## Unitarity of black hole evaporation and the Page curve
