@@ -94,6 +94,9 @@ horava-lifshitz,graviton-spin2,partial
 horava-lifshitz,weinberg-witten,partial
 horava-lifshitz,bh-entropy,partial
 horava-lifshitz,hawking-temperature,contested
+horava-lifshitz,bh-unitarity,not-addressed
+horava-lifshitz,entropy-bounds,partial
+horava-lifshitz,newton-quantum-correction,not-addressed
 horava-lifshitz,one-loop-gravity,partial
 horava-lifshitz,gw-speed,consistent
 horava-lifshitz,graviton-mass,partial

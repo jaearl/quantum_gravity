@@ -85,7 +85,7 @@ Library entry: [bh-unitarity](../constraints/bh-unitarity.md) (widely-held-expec
 | [Asymptotic safety](asymptotic-safety/bh-unitarity.md) | consistent | I found no derivation from the theory of a final state or of the entry's S_R(t). |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/bh-unitarity.md) | not-addressed | I found no work in this approach on black hole evaporation, the entropy of radiation or a final state. |
 | [Causal sets](causal-sets/bh-unitarity.md) | not-addressed | I found no calculation of the radiation's entropy, or of the final state of an evaporating black hole, in causal set theory. |
-| Hořava-Lifshitz gravity | open |  |
+| [Hořava-Lifshitz gravity](horava-lifshitz/bh-unitarity.md) | not-addressed | I found no derivation of the radiation's entropy S_R(t), or of the final state of an evaporating black hole, in Hořava-Lifshitz gravity. **Where I looked (1 December 2026):** the text of 52 downloaded papers for "Page time/curve",… |
 | Supergravity | open |  |
 
 ## The covariant entropy bound and the holographic bound
@@ -99,7 +99,7 @@ Library entry: [entropy-bounds](../constraints/entropy-bounds.md) (widely-held-e
 | [Asymptotic safety](asymptotic-safety/entropy-bounds.md) | contested | The entry asks whether a theory's count of states scales with area. |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/entropy-bounds.md) | not-addressed | I found no test of the covariant (Bousso) bound or of the holographic principle in this approach, and no count of states by area. |
 | [Causal sets](causal-sets/entropy-bounds.md) | partial | One special case is derived. |
-| Hořava-Lifshitz gravity | open |  |
+| [Hořava-Lifshitz gravity](horava-lifshitz/entropy-bounds.md) | partial | **The main statement.** Hořava's conclusions argue that, with a preferred foliation and z > 1 at short distances, the event horizon is an emergent low-energy notion. |
 | Supergravity | open |  |
 
 ## Leading quantum correction to the Newtonian potential
@@ -113,7 +113,7 @@ Library entry: [newton-quantum-correction](../constraints/newton-quantum-correct
 | [Asymptotic safety](asymptotic-safety/newton-quantum-correction.md) | contested | Donoghue argues that present practice conflicts with explicit low-energy calculations, because the running G(k) is not the energy dependence of physical processes [1]. |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/newton-quantum-correction.md) | consistent | The coefficient 41/(10π) has not been computed, and the Newtonian potential itself has not been measured in this approach. |
 | [Causal sets](causal-sets/newton-quantum-correction.md) | not-addressed | I found no published calculation of the potential between two masses in causal set theory, so neither Newton's law nor its 41/(10π) correction has been derived. |
-| Hořava-Lifshitz gravity | open |  |
+| [Hořava-Lifshitz gravity](horava-lifshitz/newton-quantum-correction.md) | not-addressed | I found no calculation of the long-distance quantum correction to the Newtonian potential in Hořava-Lifshitz gravity. **Where I looked (1 December 2026):** - The text of 52 downloaded papers, including three reviews [1, 2, 3], the… |
 | Supergravity | open |  |
 
 ## One-loop gravity, with and without matter
