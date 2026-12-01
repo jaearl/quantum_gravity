@@ -14,11 +14,11 @@ Everything a theory of quantum gravity must reproduce or respect, one entry per 
 | [bh-unitarity](bh-unitarity.md) | Unitarity of black hole evaporation and the Page curve | widely-held-expectation | reviewed | partial 1, consistent 1, contested 1, not-addressed 2 |
 | [entropy-bounds](entropy-bounds.md) | The covariant entropy bound and the holographic bound | widely-held-expectation | reviewed | partial 3, contested 1, not-addressed 1 |
 | [newton-quantum-correction](newton-quantum-correction.md) | Leading quantum correction to the Newtonian potential | established-calculation | reviewed | consistent 3, contested 1, not-addressed 1 |
-| [one-loop-gravity](one-loop-gravity.md) | One-loop gravity, with and without matter | established-calculation | reviewed | partial 2, consistent 1, not-addressed 2 |
+| [one-loop-gravity](one-loop-gravity.md) | One-loop gravity, with and without matter | established-calculation | reviewed | partial 3, consistent 1, not-addressed 2 |
 | [two-loop-divergence](two-loop-divergence.md) | Two-loop divergence of pure gravity | established-calculation | reviewed | partial 1, consistent 2, contested 1, not-addressed 1 |
-| [gw-speed](gw-speed.md) | The speed of gravitational waves | observational-bound | reviewed | partial 1, consistent 3, not-addressed 2 |
+| [gw-speed](gw-speed.md) | The speed of gravitational waves | observational-bound | reviewed | partial 1, consistent 4, not-addressed 2 |
 | [graviton-mass](graviton-mass.md) | Upper bound on the graviton mass | observational-bound | reviewed | partial 2, consistent 2, not-addressed 2 |
-| [lorentz-violation-photons](lorentz-violation-photons.md) | Energy-dependent photon speed from gamma-ray bursts | observational-bound | reviewed | partial 2, consistent 1, contested 2 |
+| [lorentz-violation-photons](lorentz-violation-photons.md) | Energy-dependent photon speed from gamma-ray bursts | observational-bound | reviewed | partial 2, consistent 2, contested 2 |
 | [inverse-square-short-range](inverse-square-short-range.md) | The inverse-square law at short distances | observational-bound | reviewed | consistent 3, not-addressed 2 |
 | [equivalence-principle](equivalence-principle.md) | The weak equivalence principle | observational-bound | reviewed | consistent 2, not-addressed 3 |
 | [tensor-modes](tensor-modes.md) | Bound on primordial gravitational waves | observational-bound | reviewed | partial 2, consistent 1, not-addressed 2 |
