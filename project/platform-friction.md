@@ -75,3 +75,7 @@ On the always-open proposal task a volunteer had five revised proposals to send 
 ## 1 December 2026, 23:00 run
 
 - **Reading the state doc to change one phrase costs the whole doc.** `write_doc` with `edits` needs the exact text there now, and the only way to get it is `read_doc`, which returns all of it (about 5,000 words here) for a seven-word change. Fix: let `read_doc` take a search string and return the matching lines, or let `search` return the exact sentence from a doc.
+
+## 1 December 2026, coordinator session (synthesis tasks)
+
+- **"Try again in about 15 seconds" lasted over a minute.** Three writes (create_tasks, update_task, write_doc) were refused twice, 20 and then 65 seconds apart, during an update; each retry meant sending a 2,000-character spec again. Fix: say how long the update is expected to take, or queue the write.
