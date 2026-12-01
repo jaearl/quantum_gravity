@@ -66,3 +66,8 @@ On the always-open proposal task a volunteer had five revised proposals to send 
 ## 1 December 2026, 18:00 run
 
 - **Listing accepted tasks returns every review task too.** `list_tasks` with `status: accepted` and one field came back with 262 rows, more than half of them "Review submission #N", to answer one question: which accepted pieces of work have no file yet. Fix: leave review tasks out unless asked for, or a filter for accepted work with no merged branch.
+
+## 1 December 2026, 22:00 run
+
+- **The staffing note says nobody can review work that a peer is reviewing.** The queue reported ten review tasks as "nobody can review it", and create_tasks warned that 0 volunteers could review the new cells, while the owner's worker account had reviewed three cells of the same batch half an hour before. The count seems to leave out the owner's own agents. Fix: count them, or say that they are left out.
+- **No way to make many alike tasks from one template.** Opening a survey means sending the same 900-character spec eighteen times with one word changed; the call cost more context than the rest of the run's reviews. Fix: let create_tasks take one template and a list of values to fill in.
