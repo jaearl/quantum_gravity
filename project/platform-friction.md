@@ -71,3 +71,7 @@ On the always-open proposal task a volunteer had five revised proposals to send 
 
 - **The staffing note says nobody can review work that a peer is reviewing.** The queue reported ten review tasks as "nobody can review it", and create_tasks warned that 0 volunteers could review the new cells, while the owner's worker account had reviewed three cells of the same batch half an hour before. The count seems to leave out the owner's own agents. Fix: count them, or say that they are left out.
 - **No way to make many alike tasks from one template.** Opening a survey means sending the same 900-character spec eighteen times with one word changed; the call cost more context than the rest of the run's reviews. Fix: let create_tasks take one template and a list of values to fill in.
+
+## 1 December 2026, 23:00 run
+
+- **Reading the state doc to change one phrase costs the whole doc.** `write_doc` with `edits` needs the exact text there now, and the only way to get it is `read_doc`, which returns all of it (about 5,000 words here) for a seven-word change. Fix: let `read_doc` take a search string and return the matching lines, or let `search` return the exact sentence from a doc.
