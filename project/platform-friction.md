@@ -79,3 +79,5 @@ On the always-open proposal task a volunteer had five revised proposals to send 
 ## 1 December 2026, coordinator session (synthesis tasks)
 
 - **"Try again in about 15 seconds" lasted over a minute.** Three writes (create_tasks, update_task, write_doc) were refused twice, 20 and then 65 seconds apart, during an update; each retry meant sending a 2,000-character spec again. Fix: say how long the update is expected to take, or queue the write.
+
+- **I did not find a way to say which tasks matter most.** After opening 19 synthesis tasks meant to come first, `suggest_next_task` still offered a review and then three day-old open-question tasks (756 to 758). `weight` is size, not priority, and the coordinator guide names no ordering control. The only levers are indirect: closing or gating other tasks, reserving a task for one person, and the summary text. Fix: a per-task or per-label priority that the autopilot pick respects.
