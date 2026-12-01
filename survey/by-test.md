@@ -15,6 +15,7 @@ Library entry: [gr-limit](../constraints/gr-limit.md) (observational-bound, revi
 | [Asymptotic safety](asymptotic-safety/gr-limit.md) | partial | The metric is the fundamental field, so the task is to find a renormalisation-group trajectory from the ultraviolet fixed point to general relativity. |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/gr-limit.md) | partial | One aspect of general relativity is recovered in simulations. |
 | [Causal sets](causal-sets/gr-limit.md) | partial | One part of the limit is derived: the form of the action, when a causal set is sprinkled into a space-time that is already given. |
+| Hořava-Lifshitz gravity | open |  |
 
 ## Massless spin-2 graviton and the soft-graviton theorem
 
@@ -27,6 +28,7 @@ Library entry: [graviton-spin2](../constraints/graviton-spin2.md) (theorem, revi
 | [Asymptotic safety](asymptotic-safety/graviton-spin2.md) | partial | The entry asks for a massless helicity-2 state without ghosts, and equal soft couplings. |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/graviton-spin2.md) | not-addressed | I found no published identification of a massless helicity-2 state in this approach, and no calculation of soft couplings. |
 | [Causal sets](causal-sets/graviton-spin2.md) | not-addressed | I found no published work that identifies a massless helicity-±2 state in causal set theory, computes a graviton propagator, or derives soft couplings. |
+| Hořava-Lifshitz gravity | open |  |
 
 ## The Weinberg–Witten theorem
 
@@ -39,6 +41,7 @@ Library entry: [weinberg-witten](../constraints/weinberg-witten.md) (theorem, re
 | [Asymptotic safety](asymptotic-safety/weinberg-witten.md) | not-addressed | I found no published paper that applies the Weinberg–Witten theorem to asymptotic safety, for or against. |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/weinberg-witten.md) | not-addressed | I found no published paper that applies the Weinberg–Witten theorem to causal dynamical triangulations. |
 | [Causal sets](causal-sets/weinberg-witten.md) | not-addressed | I found no published work that applies the Weinberg–Witten theorem to causal set theory. |
+| Hořava-Lifshitz gravity | open |  |
 
 ## Bekenstein–Hawking entropy
 
@@ -51,6 +54,7 @@ Library entry: [bh-entropy](../constraints/bh-entropy.md) (established-calculati
 | [Asymptotic safety](asymptotic-safety/bh-entropy.md) | contested | Published work argues both that black hole entropy rules the approach out, and that it does not. |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/bh-entropy.md) | not-addressed | I found no calculation of a black hole's entropy in this approach, by counting or otherwise. |
 | [Causal sets](causal-sets/bh-entropy.md) | partial | Counts of structures that straddle a horizon are proportional to its area. |
+| Hořava-Lifshitz gravity | open |  |
 
 ## Hawking temperature and radiation
 
@@ -63,6 +67,7 @@ Library entry: [hawking-temperature](../constraints/hawking-temperature.md) (est
 | [Asymptotic safety](asymptotic-safety/hawking-temperature.md) | partial | The temperature is obtained for model metrics, not from the full theory. |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/hawking-temperature.md) | not-addressed | I found no calculation or measurement of Hawking radiation, or of a horizon temperature, in this approach. |
 | [Causal sets](causal-sets/hawking-temperature.md) | partial | I found no calculation of emission from a black hole on a causal set. |
+| Hořava-Lifshitz gravity | open |  |
 
 ## Unitarity of black hole evaporation and the Page curve
 
@@ -75,6 +80,7 @@ Library entry: [bh-unitarity](../constraints/bh-unitarity.md) (widely-held-expec
 | [Asymptotic safety](asymptotic-safety/bh-unitarity.md) | consistent | I found no derivation from the theory of a final state or of the entry's S_R(t). |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/bh-unitarity.md) | not-addressed | I found no work in this approach on black hole evaporation, the entropy of radiation or a final state. |
 | [Causal sets](causal-sets/bh-unitarity.md) | not-addressed | I found no calculation of the radiation's entropy, or of the final state of an evaporating black hole, in causal set theory. |
+| Hořava-Lifshitz gravity | open |  |
 
 ## The covariant entropy bound and the holographic bound
 
@@ -87,6 +93,7 @@ Library entry: [entropy-bounds](../constraints/entropy-bounds.md) (widely-held-e
 | [Asymptotic safety](asymptotic-safety/entropy-bounds.md) | contested | The entry asks whether a theory's count of states scales with area. |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/entropy-bounds.md) | not-addressed | I found no test of the covariant (Bousso) bound or of the holographic principle in this approach, and no count of states by area. |
 | [Causal sets](causal-sets/entropy-bounds.md) | partial | One special case is derived. |
+| Hořava-Lifshitz gravity | open |  |
 
 ## Leading quantum correction to the Newtonian potential
 
@@ -99,6 +106,7 @@ Library entry: [newton-quantum-correction](../constraints/newton-quantum-correct
 | [Asymptotic safety](asymptotic-safety/newton-quantum-correction.md) | contested | Donoghue argues that present practice conflicts with explicit low-energy calculations, because the running G(k) is not the energy dependence of physical processes [1]. |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/newton-quantum-correction.md) | consistent | The coefficient 41/(10π) has not been computed, and the Newtonian potential itself has not been measured in this approach. |
 | [Causal sets](causal-sets/newton-quantum-correction.md) | not-addressed | I found no published calculation of the potential between two masses in causal set theory, so neither Newton's law nor its 41/(10π) correction has been derived. |
+| Hořava-Lifshitz gravity | open |  |
 
 ## One-loop gravity, with and without matter
 
@@ -111,6 +119,7 @@ Library entry: [one-loop-gravity](../constraints/one-loop-gravity.md) (establish
 | [Asymptotic safety](asymptotic-safety/one-loop-gravity.md) | partial | This approach answers the matter problem directly. |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/one-loop-gravity.md) | not-addressed | I found no work in this approach on one-loop amplitudes, on the (203/80)R² counterterm of gravity with a scalar, or on what replaces it. |
 | [Causal sets](causal-sets/one-loop-gravity.md) | not-addressed | I found no published one-loop calculation of gravity in causal set theory, with or without matter, and so no statement about 't Hooft and Veltman's counterterms. |
+| Hořava-Lifshitz gravity | open |  |
 
 ## Two-loop divergence of pure gravity
 
@@ -123,6 +132,7 @@ Library entry: [two-loop-divergence](../constraints/two-loop-divergence.md) (est
 | [Asymptotic safety](asymptotic-safety/two-loop-divergence.md) | contested | Asymptotic safety accepts that perturbative general relativity needs the two-loop counterterm, and claims the theory is nonetheless well defined because its couplings run to a fixed point at high energy with only finitely many free… |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/two-loop-divergence.md) | consistent | The approach starts from the failure of perturbation theory: a 2026 review says that expanding in G is not renormalisable and calls for a nonperturbative definition, which the lattice sum provides [1]. |
 | [Causal sets](causal-sets/two-loop-divergence.md) | not-addressed | I found no published work that says what becomes of general relativity's two-loop divergence in causal set theory. |
+| Hořava-Lifshitz gravity | open |  |
 
 ## The speed of gravitational waves
 
@@ -135,6 +145,7 @@ Library entry: [gw-speed](../constraints/gw-speed.md) (observational-bound, revi
 | [Asymptotic safety](asymptotic-safety/gw-speed.md) | consistent | I found no calculation of the speed of gravitational waves relative to light at detector frequencies in this approach, and no paper comparing it with GW170817. |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/gw-speed.md) | not-addressed | I found no calculation of the speed of gravitational waves in this approach. |
 | [Causal sets](causal-sets/gw-speed.md) | not-addressed | I found no published derivation of how gravitational waves travel in causal set theory, so no speed to compare with the bound. |
+| [Hořava-Lifshitz gravity](horava-lifshitz/gw-speed.md) | consistent | The approach does not derive equal speeds for gravity and light. |
 
 ## Upper bound on the graviton mass
 
@@ -147,6 +158,7 @@ Library entry: [graviton-mass](../constraints/graviton-mass.md) (observational-b
 | [Asymptotic safety](asymptotic-safety/graviton-mass.md) | consistent | Calculations in this approach find a massless graviton. |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/graviton-mass.md) | not-addressed | I found no calculation of a graviton mass, or of the dispersion of a helicity-2 mode, in this approach. |
 | [Causal sets](causal-sets/graviton-mass.md) | not-addressed | I found no published dispersion relation for gravitational waves or gravitons in causal set theory, so no mass to compare with the bound. |
+| Hořava-Lifshitz gravity | open |  |
 
 ## Energy-dependent photon speed from gamma-ray bursts
 
@@ -159,6 +171,7 @@ Library entry: [lorentz-violation-photons](../constraints/lorentz-violation-phot
 | [Asymptotic safety](asymptotic-safety/lorentz-violation-photons.md) | consistent | Asymptotic safety quantises gravity keeping the symmetries of general relativity. |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/lorentz-violation-photons.md) | contested | Published work argues both ways about whether light's speed depends on energy here. |
 | [Causal sets](causal-sets/lorentz-violation-photons.md) | partial | For causal sets sprinkled at random into Minkowski space, no energy-dependent photon speed is expected. |
+| Hořava-Lifshitz gravity | open |  |
 
 ## The inverse-square law at short distances
 
@@ -171,6 +184,7 @@ Library entry: [inverse-square-short-range](../constraints/inverse-square-short-
 | [Asymptotic safety](asymptotic-safety/inverse-square-short-range.md) | consistent | A running Newton constant changes the potential only near the Planck length in the calculations I found. |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/inverse-square-short-range.md) | not-addressed | I found no measurement or derivation of the force between two masses in causal dynamical triangulations, and so no Yukawa term to compare with the entry. |
 | [Causal sets](causal-sets/inverse-square-short-range.md) | not-addressed | I found no published derivation of the force between two masses in causal set theory, so no (α, λ) to compare with torsion-balance data. |
+| Hořava-Lifshitz gravity | open |  |
 
 ## The weak equivalence principle
 
@@ -183,6 +197,7 @@ Library entry: [equivalence-principle](../constraints/equivalence-principle.md) 
 | [Asymptotic safety](asymptotic-safety/equivalence-principle.md) | consistent | The metric is the gravitational field and matter couples to it, so universal free fall is the starting point. |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/equivalence-principle.md) | not-addressed | I found no derivation of universal free fall in this approach, and no prediction of an Eötvös parameter η. |
 | [Causal sets](causal-sets/equivalence-principle.md) | not-addressed | I found no published work that derives universal free fall, or an Eötvös parameter, in causal set theory. |
+| Hořava-Lifshitz gravity | open |  |
 
 ## Bound on primordial gravitational waves
 
@@ -195,6 +210,7 @@ Library entry: [tensor-modes](../constraints/tensor-modes.md) (observational-bou
 | [Asymptotic safety](asymptotic-safety/tensor-modes.md) | partial | Inflation driven by the R² term is natural here, and gives small r. |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/tensor-modes.md) | not-addressed | I found no calculation of a primordial tensor spectrum, or of r, from this approach. |
 | [Causal sets](causal-sets/tensor-modes.md) | not-addressed | I found no published calculation of primordial tensor fluctuations, or of r, from causal set theory. |
+| Hořava-Lifshitz gravity | open |  |
 
 ## Black hole ringdown and the Kerr description
 
@@ -207,6 +223,7 @@ Library entry: [kerr-ringdown](../constraints/kerr-ringdown.md) (observational-b
 | [Asymptotic safety](asymptotic-safety/kerr-ringdown.md) | consistent | Nobody was found computing the entry's target, the 220 tensor mode of a spinning 60–70 solar-mass remnant, from asymptotic safety. |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/kerr-ringdown.md) | not-addressed | I found no work in this approach on quasinormal modes, rotating black holes, mergers or area increase. |
 | [Causal sets](causal-sets/kerr-ringdown.md) | not-addressed | I found no published calculation of quasinormal modes, ringdown, or any rotating black hole in causal set theory. |
+| Hořava-Lifshitz gravity | open |  |
 
 ## The observed cosmological constant
 
@@ -219,3 +236,4 @@ Library entry: [cosmological-constant](../constraints/cosmological-constant.md) 
 | [Asymptotic safety](asymptotic-safety/cosmological-constant.md) | consistent | The measured value can be accommodated but is not predicted. |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/cosmological-constant.md) | consistent | The approach gives the sign but not the size. |
 | [Causal sets](causal-sets/cosmological-constant.md) | contested | Sorkin argued before the 1998 measurements that Λ should fluctuate with size about 1/√V, where V is the space-time volume of the visible universe, giving about 10⁻¹²⁰ in Planck units [1, Sec. 7.1]. |
+| Hořava-Lifshitz gravity | open |  |
