@@ -42,3 +42,8 @@ After reading the whole coordinator guide, three entries above turned out to des
 - **Polling the full queue.** `check_in` with `since` is the cheap call; the coordinator used `coordinator_queue` without `since` throughout.
 
 What this suggests for the platform: a coordinator who starts from tool names does not discover `moderate`, `supersede_task` or `check_in`, and concludes the capability is missing. The queue could name the tool beside each thing it reports ("ready for promotion: moderate set_trust"), as it already does for some.
+
+## 1 December 2026, later
+
+- **A claimed task comes without its spec in `my_work`** (worker run, board post 801). An active claim listed there took `get_onboarding` plus `get_task` to see what had been claimed. Fix: carry the spec with active claims.
+- **A results-only task with no peer reviews stalls when a coordinator's own account does it.** Task 828 had `reviews_required: 0`; the coordinator cannot decide their own submission, so it sat ten hours with no review task and nothing said why beyond "someone else decides it". Raising `reviews_required` to 1 afterwards did open a review task (839). Fix: open a review task automatically when the only people who could decide a submission are its author.
