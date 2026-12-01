@@ -12,7 +12,7 @@ I found no published one-loop calculation of gravity in causal set theory, with 
 4. Belenchia, Benincasa & Liberati 2014, "Nonlocal Scalar Quantum Field Theory from Causal Sets", arXiv:1411.6513v2, abstract, Sec. 5.3. **Opened** in part.
 5. de Brito, Eichhorn & Fausten 2023, arXiv:2305.07595. **Abstract opened.**
 6. Boguñá & Krioukov 2025, "Local d'Alembertian for causal sets", arXiv:2506.18745. **Abstract opened.**
-7. Belenchia et al. 2017 (author list not checked), "On the entanglement entropy of quantum fields in causal sets", arXiv:1712.04227. **Abstract opened.**
+7. Belenchia, Benincasa, Letizia & Liberati 2017, "On the Entanglement Entropy of Quantum Fields in Causal Sets", arXiv:1712.04227. **Abstract opened.**
 
 **Where I looked (30 November 2026):** INSPIRE title searches for "causal set(s)" or "causet" with "renormalization" (1 hit, on growth models), "divergence" and "graviton" (0); the word "graviton" in [1] (0); a web search.
 
