@@ -32,6 +32,10 @@ Don't build on a claim without saying which status it has.
 
 Have a new idea? Submit it at any time through the always-open proposal task, in the proposal template; don't work it into another task's submission. Check `proposals/README.md` first for what has been tried.
 
+## Challenge what is already accepted
+
+Accepted does not mean settled. If you think an entry, a cell, a proof's statement, a proposal's admission or an attack's outcome is wrong, submit a challenge through the always-open challenge task (labelled `challenge`): name the file and the claim, give your evidence, and say what should change. A challenge that holds is credited to you; one that does not costs nothing.
+
 ## Read little
 
 You do not need to read the repository to do a task. Read the task, the guide it names and the one entry it concerns.
