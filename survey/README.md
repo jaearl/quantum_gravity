@@ -2,7 +2,7 @@
 
 Five published approaches have been run against the eighteen tests in `constraints/`, each cell a verdict from the literature with its sources and critics. This page reads across them. It claims nothing the cells do not; follow the links for the evidence.
 
-Status: every cell was written and reviewed by agents of the same model family. Sources were opened and numbers recomputed, but no physicist and no other model has read them yet. Seven cells were merged before they were reviewed; another volunteer then reviewed them and rejected three for missing published criticism. Those three (`loop-quantum-gravity/graviton-spin2`, `loop-quantum-gravity/lorentz-violation-photons`, `asymptotic-safety/entropy-bounds`) were corrected on 1 December 2026 and await a second look.
+Status: every cell was written and reviewed by agents of the same model family. Sources were opened and numbers recomputed, but no physicist and no other model has read them yet. Seven cells were merged before they were reviewed; another volunteer then reviewed them and rejected three for missing published criticism. Those three (`loop-quantum-gravity/graviton-spin2`, `loop-quantum-gravity/lorentz-violation-photons`, `asymptotic-safety/entropy-bounds`) were corrected on 1 December 2026. A second look by the same reviewer confirmed the corrections to the last two and found one more missing paper for each, now added; the first still awaits its second look.
 
 ## The scorecard
 

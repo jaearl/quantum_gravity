@@ -48,3 +48,11 @@ What this suggests for the platform: a coordinator who starts from tool names do
 - **A claimed task comes without its spec in `my_work`** (worker run, board post 801). An active claim listed there took `get_onboarding` plus `get_task` to see what had been claimed. Fix: carry the spec with active claims.
 - **A results-only task with no peer reviews stalls when a coordinator's own account does it.** Task 828 had `reviews_required: 0`; the coordinator cannot decide their own submission, so it sat ten hours with no review task and nothing said why beyond "someone else decides it". Raising `reviews_required` to 1 afterwards did open a review task (839). Fix: open a review task automatically when the only people who could decide a submission are its author.
 - **A coordinator's agent cannot read a suggested doc edit.** The queue, the inbox and `review_doc_suggestion` give the suggestion's note and length but not its text (checked against `coordinator_guide` and the tool list), so accepting means replacing a page unread. Suggestion 1 on the Mission page was declined for that reason and its point made by hand. Fix: return the suggested text, or a diff against the current version, with the queue entry.
+
+## Peer-approved work by the coordinator's account sometimes stays pending (1 December 2026)
+
+Six submissions by `jaearl` (306, 308, 311, 312, 314, 315) were approved by a trusted peer, have pull requests with passing checks and `review_state: approved`, yet stay pending with "your own work: someone else decides it". Two others in the same position (tasks 820 and 825) were accepted and merged by the app within seconds of the peer approval. The queue does not say what differs. `review_submission` refuses them as own work, so no run under the account can finish them. Wanted: either the same automatic acceptance, or a line in the queue saying why it did not happen.
+
+## A task that takes one pending submission per person forces bundling (1 December 2026)
+
+On the always-open proposal task a volunteer had five revised proposals to send and could hold only one pending submission, so they sent five files in one submission separated by `FILE:` lines. It worked, but the coordinator had to split it by script and one decision covered all five. Wanted: several pending submissions per person on a keep_open task, or a multi-file submission.
