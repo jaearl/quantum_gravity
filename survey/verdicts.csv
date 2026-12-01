@@ -98,11 +98,14 @@ horava-lifshitz,bh-unitarity,not-addressed
 horava-lifshitz,entropy-bounds,partial
 horava-lifshitz,newton-quantum-correction,not-addressed
 horava-lifshitz,one-loop-gravity,partial
+horava-lifshitz,two-loop-divergence,partial
 horava-lifshitz,gw-speed,consistent
 horava-lifshitz,graviton-mass,partial
 horava-lifshitz,lorentz-violation-photons,consistent
 horava-lifshitz,inverse-square-short-range,consistent
 horava-lifshitz,equivalence-principle,contested
 horava-lifshitz,tensor-modes,consistent
+horava-lifshitz,kerr-ringdown,partial
 horava-lifshitz,cosmological-constant,consistent
 supergravity,gw-speed,consistent
+supergravity,graviton-mass,partial

@@ -141,7 +141,7 @@ Library entry: [two-loop-divergence](../constraints/two-loop-divergence.md) (est
 | [Asymptotic safety](asymptotic-safety/two-loop-divergence.md) | contested | Asymptotic safety accepts that perturbative general relativity needs the two-loop counterterm, and claims the theory is nonetheless well defined because its couplings run to a fixed point at high energy with only finitely many free… |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/two-loop-divergence.md) | consistent | The approach starts from the failure of perturbation theory: a 2026 review says that expanding in G is not renormalisable and calls for a nonperturbative definition, which the lattice sum provides [1]. |
 | [Causal sets](causal-sets/two-loop-divergence.md) | not-addressed | I found no published work that says what becomes of general relativity's two-loop divergence in causal set theory. |
-| Hořava-Lifshitz gravity | open |  |
+| [Hořava-Lifshitz gravity](horava-lifshitz/two-loop-divergence.md) | partial | Anisotropic scaling with z = 3 makes the theory power-counting renormalisable [1], with counterterms that include the kinetic terms (K²'s coefficient can run) as well as spatial-curvature terms. |
 | Supergravity | open |  |
 
 ## The speed of gravitational waves
@@ -170,7 +170,7 @@ Library entry: [graviton-mass](../constraints/graviton-mass.md) (observational-b
 | [Causal dynamical triangulations](causal-dynamical-triangulations/graviton-mass.md) | not-addressed | I found no calculation of a graviton mass, or of the dispersion of a helicity-2 mode, in this approach. |
 | [Causal sets](causal-sets/graviton-mass.md) | not-addressed | I found no published dispersion relation for gravitational waves or gravitons in causal set theory, so no mass to compare with the bound. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/graviton-mass.md) | partial | The published dispersion relations of the tensor graviton have no mass term. |
-| Supergravity | open |  |
+| [Supergravity](supergravity/graviton-mass.md) | partial | Propagation passes: in flat space the graviton is a massless state whose amplitudes [1] builds from Poincaré invariance, so E² = p²c². |
 
 ## Energy-dependent photon speed from gamma-ray bursts
 
@@ -239,7 +239,7 @@ Library entry: [kerr-ringdown](../constraints/kerr-ringdown.md) (observational-b
 | [Asymptotic safety](asymptotic-safety/kerr-ringdown.md) | consistent | Nobody was found computing the entry's target, the 220 tensor mode of a spinning 60–70 solar-mass remnant, from asymptotic safety. |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/kerr-ringdown.md) | not-addressed | I found no work in this approach on quasinormal modes, rotating black holes, mergers or area increase. |
 | [Causal sets](causal-sets/kerr-ringdown.md) | not-addressed | I found no published calculation of quasinormal modes, ringdown, or any rotating black hole in causal set theory. |
-| Hořava-Lifshitz gravity | open |  |
+| [Hořava-Lifshitz gravity](horava-lifshitz/kerr-ringdown.md) | partial | For α = β = 0 (couplings singled out by gravitational-wave, solar-system and moving-black-hole constraints), odd and even metric perturbations of the static black hole obey general relativity's equations, so their quasinormal frequencies… |
 | Supergravity | open |  |
 
 ## The observed cosmological constant
