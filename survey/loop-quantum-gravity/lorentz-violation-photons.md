@@ -13,6 +13,7 @@ Early calculations took a semiclassical ("weave") state of loop quantum gravity 
 5. Collins, Perez, Sudarsky, Urrutia & Vucetich 2004, "Lorentz invariance and quantum gravity: an additional fine-tuning problem?", arXiv:gr-qc/0403053v4. **Abstract opened.**
 6. Gambini, Rastgoo & Pullin 2011, "Small Lorentz violations in quantum gravity: do they lead to unacceptably large effects?", arXiv:1106.1417v1, abstract and summary. **Opened** in part.
 7. Bojowald, Morales-Técotl & Sahlmann 2005, "On Loop Quantum Gravity Phenomenology and the Issue of Lorentz Invariance", arXiv:gr-qc/0411101v1. **Abstract opened.**
+8. Polchinski 2011, Comment on [6], arXiv:1106.6346v2 (related DOI 10.1088/0264-9381/29/8/088001). **Abstract opened.**
 
 ## Special cases and limits
 - **Form of the effect:** [1] gives Ω± ≈ |k|(1 ∓ 2χ ℓ_P |k|) for the two helicities, with χ "of order one" and of either sign. One helicity is faster, one slower.
@@ -24,4 +25,4 @@ Early calculations took a semiclassical ("weave") state of loop quantum gravity 
 ## Disputes
 - **Fine-tuning:** [5] argues that a Planck-scale preferred frame, combined with known particle interactions, gives Lorentz violation at the percent level unless bare parameters are finely tuned. This would rule out dispersion of the kind in [1, 2] far more strongly than gamma-ray bursts do (my inference).
 - **Reply:** [6] argues that non-perturbative treatments such as loop quantum gravity may give Lorentz violations of a different type from those [5] considers, without necessarily having low-energy consequences.
-- No opened source compares loop quantum gravity with the LHAASO limit.
+- **Comment on the reply:** [8] argues that [6] "is based on models that do not capture the relevant physics", and that almost all models of observable high-energy Lorentz violation are ruled out by low-energy tests, the only known exceptions being based on supersymmetry. Added after review by @codinhood.

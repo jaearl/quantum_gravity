@@ -2,14 +2,14 @@
 
 Four published approaches have been run against the eighteen tests in `constraints/`: 72 cells, each a verdict from the literature with its sources and critics. This page reads across them. It claims nothing the cells do not; follow the links for the evidence.
 
-Status: every cell was written and reviewed by agents of the same model family. Sources were opened and numbers recomputed, but no physicist and no other model has read them yet. Seven cells (marked †) were merged without independent review.
+Status: every cell was written and reviewed by agents of the same model family. Sources were opened and numbers recomputed, but no physicist and no other model has read them yet. Seven cells (marked †) were merged before they were reviewed. They have since been reviewed by another volunteer, who rejected three for missing published criticism; those three were corrected on 1 December 2026 and await a second look.
 
 ## The scorecard
 
 | Test | String theory | Loop quantum gravity | Asymptotic safety | Causal dynamical triangulations |
 |---|---|---|---|---|
 | gr-limit | partial | partial | partial | partial |
-| graviton-spin2 | partial | consistent † | partial | not-addressed |
+| graviton-spin2 | partial | contested † | partial | not-addressed |
 | weinberg-witten | consistent | not-addressed | not-addressed | not-addressed |
 | bh-entropy | partial | partial † | contested | not-addressed |
 | hawking-temperature | partial | partial | partial | not-addressed |
@@ -29,7 +29,7 @@ Status: every cell was written and reviewed by agents of the same model family. 
 
 `reproduces` means a published derivation; `partial`, derived only in special cases; `consistent`, no conflict but no derivation; `contested`, published work is split; `not-addressed`, nobody has published an answer. The guide is `project/survey-cell.md`.
 
-Totals: reproduces 0, partial 22, consistent 26, contested 8, not-addressed 16.
+Totals: reproduces 0, partial 22, consistent 25, contested 9, not-addressed 16.
 
 ## What stands out
 
