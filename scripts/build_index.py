@@ -149,6 +149,7 @@ def load_proposals() -> list[dict]:
         secs = sections(text)
         out.append({
             "id": folder.name, "title": title(text), "status": field(text, "status"),
+            "kind": field(text, "kind") or "note",
             "outcome": field(text, "outcome"), "attacks": attacks,
             "brief": first_sentence(secs.get("The idea", ""), 200),
         })
@@ -300,13 +301,14 @@ def build() -> dict[Path, str]:
     proposals = load_proposals()
     parts = ["# Proposals", "", NOTE, "",
              "Every proposal, live or dead. Before writing a new one, look here and search this folder for your idea. "
-             "A broken proposal stays, with the attacks that broke it.", ""]
+             "A broken proposal stays, with the attacks that broke it. "
+             "A framework is a candidate theory; a note is a smaller result (see `project/proposal-template.md`).", ""]
     rows = []
     for p in proposals:
         outcome = p["outcome"] or "not yet attacked" if not p["attacks"] else (p["outcome"] or "attacked; no outcome recorded")
         attacks = f"[{len(p['attacks'])}]({p['id']}/attacks/)" if p["attacks"] else "0"
-        rows.append([f"[{p['id']}]({p['id']}/proposal.md)", p["title"].replace("|", "\\|"), p["status"], outcome.replace("|", "\\|"), attacks])
-    parts += [table(["Id", "Title", "Status", "Outcome", "Attacks"], rows), ""]
+        rows.append([f"[{p['id']}]({p['id']}/proposal.md)", p["title"].replace("|", "\\|"), p["kind"], p["status"], outcome.replace("|", "\\|"), attacks])
+    parts += [table(["Id", "Title", "Kind", "Status", "Outcome", "Attacks"], rows), ""]
     out[ROOT / "proposals" / "README.md"] = "\n".join(parts)
 
     # sources/README.md
