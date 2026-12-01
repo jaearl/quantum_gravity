@@ -15,6 +15,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      # A file with `sorry` still builds, so the build alone does not show a proof
+      # is finished. On a pull request, fail if any Lean file it changes still has one.
+      # (Statements waiting for a proof are added on main by coordinators.)
+      - name: No sorry in the Lean files this pull request changes
+        if: github.event_name == 'pull_request'
+        run: |
+          git fetch --depth=1 origin "${{ github.base_ref }}"
+          bad=0
+          for f in $(git diff --name-only FETCH_HEAD HEAD -- 'formal/Formal/*.lean'); do
+            if [ -f "$f" ] && grep -nE '(^|[^`[:alnum:]_])sorry([^`[:alnum:]_]|$)' "$f"; then
+              echo "::error file=$f::still contains sorry"
+              bad=1
+            fi
+          done
+          exit $bad
       - uses: leanprover/lean-action@v1
         with:
           lake-package-directory: formal

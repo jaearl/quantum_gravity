@@ -3,7 +3,7 @@
 - verdict: partial
 
 ## Basis
-The entry asks for a derivation of the area bound on entropy, or of an area's worth of states. String theory supplies one setting where a region's physics is described by a theory on its boundary: the AdS/CFT correspondence [1]. There the count of one bit per Planck area was justified by relating infrared effects in the bulk to ultraviolet effects on the boundary [2], and entanglement entropy on the boundary is given by the area of a minimal surface in the bulk [3]. That covers anti-de Sitter space. I found no string derivation of the covariant bound for general light-sheets, or for a universe like ours with positive Λ, hence `partial`.
+The entry asks for a derivation of the area bound on entropy, or of an area's worth of states. String theory supplies one setting where a region's physics is described by a theory on its boundary: the AdS/CFT correspondence [1]. There the count of one bit per Planck area was justified by relating infrared effects in the bulk to ultraviolet effects on the boundary [2], and entanglement entropy on the boundary is proposed to be given by the area of a minimal surface in the bulk [3]. That covers anti-de Sitter space. I found no string derivation of the covariant bound for general light-sheets, or for a universe like ours with positive Λ, hence `partial`.
 
 ## Sources
 1. Maldacena 1997, "The Large N Limit of Superconformal Field Theories and Supergravity", Adv. Theor. Math. Phys. 2, 231, arXiv:hep-th/9711200. **Abstract opened.**
@@ -16,7 +16,7 @@ The entry asks for a derivation of the area bound on entropy, or of an area's wo
 8. Strominger & Vafa 1996, arXiv:hep-th/9601029v2. **Abstract opened.**
 
 ## Special cases and limits
-- **Anti-de Sitter space:** [2] says the bound of one bit per Planck area in the boundary theory "has not been justified" before it, and supplies the argument through the infrared–ultraviolet connection. [3] obtains the boundary theory's entanglement entropy from minimal-surface areas, an area law derived within the duality.
+- **Anti-de Sitter space:** [2] says the bound of one bit per Planck area in the boundary theory "has not been justified" before it, and supplies the argument through the infrared–ultraviolet connection. [3] proposes, and argues, that the boundary theory's entanglement entropy is given by minimal-surface areas: an area law within the duality.
 - **Saturation:** the microstate count of [8] gives exactly A/4 for a class of extremal black holes, so the bound is met there with equality; see the `bh-entropy` cell.
 - **General space-times:** [4] has a section asking whether string theory is holographic and calls the subject a work in progress; its screens for general space-times are a construction in general relativity, not a string result (my reading of the contents and Sec. IX).
 - **The covariant bound itself:** the proofs in the library entry use field theory or hydrodynamic assumptions. [7], which conjectures a quantum version, is likewise not a string calculation. I found none.

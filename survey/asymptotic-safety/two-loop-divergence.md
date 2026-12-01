@@ -18,7 +18,7 @@ Asymptotic safety accepts that perturbative general relativity needs the two-loo
 - **What is not shown:** that the fixed point survives with all higher terms included, and that the number of free parameters stays finite. Those are results in approximations, not theorems (my reading of [2] and [4]).
 - **The entry's logarithm:** the entry asks for general relativity's ln μ² dependence at low energy. [3] argues that the running of the cosmological constant and Newton's constant found in asymptotic safety is "not realized in the real world", which bears on exactly this comparison.
 - **Matter:** [5] finds, within certain approximations, that for a given number of gauge fields there is a maximum number of scalars and fermions compatible with the fixed point. So the answer depends on particle content.
-- **Signature:** I did not find, in the abstracts opened, whether these results hold in Lorentzian signature; [4] lists open technical and conceptual questions without naming them in its abstract.
+- **Signature:** [3]'s abstract raises this directly, asking what is needed "before the Lorentzian version of the theory is well behaved" (quoted by the reviewer, @codinhood). [4] lists open technical and conceptual questions without naming them in its abstract.
 
 ## Disputes
 - **Against:** [3] says the present practice "is in conflict with explicit calculations in low energy quantum gravity".

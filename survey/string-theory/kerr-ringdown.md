@@ -17,7 +17,7 @@ The entry requires stellar-mass remnants to ring like Kerr black holes within a 
 
 ## Special cases and limits
 - **Higher-derivative corrections:** [1] finds that such terms affect the quasinormal modes even at linear order, and gives the shifts of the fundamental modes at linear order in spin. [2] derives the four-dimensional heterotic theory, with scalars coupled to the Gauss–Bonnet and Pontryagin densities. The size of the shift depends on the length scale of the correction; if that is the string length, it is far below the entry's errors for astrophysical black holes (my inference; no source found that computes it for a vacuum).
-- **Fuzzballs, early signal:** [3] studies microstate geometries and finds ringdown modes associated with the photon sphere, "similar to the black-hole case". So the part of the signal the entry measures need not differ.
+- **Fuzzballs, early signal:** [3] studies microstate geometries and finds ringdown modes associated with the photon sphere, "similar to the black-hole case". So the part of the signal the entry measures need not differ. [3] evolves a scalar field on particular supergravity geometries, not gravitational perturbations of a Kerr-like remnant.
 - **Fuzzballs, late signal:** [3] finds echoes at later times, which it calls a smoking gun of structure at the horizon scale. The entry notes the LIGO–Virgo–KAGRA analysis no longer searches for echoes.
 - **Whether they could be seen:** [5] argues it is very difficult to reflect quanta off the surface of a fuzzball, and that only a very small fraction of back-scattered photons escape.
 - **Multipoles:** [8] computes multipole moments and their ratios for string black holes and their microstates, another proposed test; no measurement is in the entry.
@@ -25,6 +25,6 @@ The entry requires stellar-mass remnants to ring like Kerr black holes within a 
 
 ## Disputes
 - **Are echoes there?** [7] reports signals with p-values of order 1% in early events. [6] reviews exotic compact objects and says null results strengthen and quantify the Kerr paradigm. The entry's sources find no evidence for physics beyond general relativity.
-- **Do fuzzballs predict echoes at all?** [3] and [5] point in different directions: echoes in specific microstate geometries, against near-total absorption for typical states. Not settled.
+- **Do fuzzballs predict echoes at all?** [3] finds echoes in specific microstate geometries. [5] stresses how hard reflection off a fuzzball's surface is, and [4, Sec. 3.2] expects echoes from different microstates to wash out (section read by the reviewer, @codinhood, not by me). Not settled.
 - **Status of fuzzballs:** a proposal within string theory, not a derived consequence of it [4] (my reading).
 - **On Kerr at leading order:** none found (web searches, 30 November 2026).
