@@ -197,7 +197,7 @@ Library entry: [inverse-square-short-range](../constraints/inverse-square-short-
 | [Asymptotic safety](asymptotic-safety/inverse-square-short-range.md) | consistent | A running Newton constant changes the potential only near the Planck length in the calculations I found. |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/inverse-square-short-range.md) | not-addressed | I found no measurement or derivation of the force between two masses in causal dynamical triangulations, and so no Yukawa term to compare with the entry. |
 | [Causal sets](causal-sets/inverse-square-short-range.md) | not-addressed | I found no published derivation of the force between two masses in causal set theory, so no (α, λ) to compare with torsion-balance data. |
-| Hořava-Lifshitz gravity | open |  |
+| [Hořava-Lifshitz gravity](horava-lifshitz/inverse-square-short-range.md) | consistent | **What changes at short range.** Terms with four and six spatial derivatives, suppressed by a scale M⋆, alter gravity at distances below about 1/M⋆ [1]. |
 | Supergravity | open |  |
 
 ## The weak equivalence principle
@@ -211,7 +211,7 @@ Library entry: [equivalence-principle](../constraints/equivalence-principle.md) 
 | [Asymptotic safety](asymptotic-safety/equivalence-principle.md) | consistent | The metric is the gravitational field and matter couples to it, so universal free fall is the starting point. |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/equivalence-principle.md) | not-addressed | I found no derivation of universal free fall in this approach, and no prediction of an Eötvös parameter η. |
 | [Causal sets](causal-sets/equivalence-principle.md) | not-addressed | I found no published work that derives universal free fall, or an Eötvös parameter, in causal set theory. |
-| Hořava-Lifshitz gravity | open |  |
+| [Hořava-Lifshitz gravity](horava-lifshitz/equivalence-principle.md) | contested | **Proponents: it holds if matter couples universally.** - [1]: no intrinsic difficulty in a universal coupling, so universality of free fall is expected and no signal in Eötvös-type experiments. - [2] couples matter to the metric alone,… |
 | Supergravity | open |  |
 
 ## Bound on primordial gravitational waves
@@ -225,7 +225,7 @@ Library entry: [tensor-modes](../constraints/tensor-modes.md) (observational-bou
 | [Asymptotic safety](asymptotic-safety/tensor-modes.md) | partial | Inflation driven by the R² term is natural here, and gives small r. |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/tensor-modes.md) | not-addressed | I found no calculation of a primordial tensor spectrum, or of r, from this approach. |
 | [Causal sets](causal-sets/tensor-modes.md) | not-addressed | I found no published calculation of primordial tensor fluctuations, or of r, from causal set theory. |
-| Hořava-Lifshitz gravity | open |  |
+| [Hořava-Lifshitz gravity](horava-lifshitz/tensor-modes.md) | consistent | **Scalar perturbations without inflation.** [1] finds that z = 3 scaling makes a scalar field's fluctuations scale-invariant whatever the expansion rate, for a ∝ t^p with p > 1/3, later converted to curvature perturbations by a curvaton… |
 | Supergravity | open |  |
 
 ## Black hole ringdown and the Kerr description
