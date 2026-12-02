@@ -5,14 +5,14 @@
 - route: inconsistency
 
 ## What the proposal says
-"But the Λ model's authors leave each element's action unknown, so the mismatch can be read as a value for it." "**μ/√v ≈ 1/160** is what a calculation of the per-element action must give." "μ near 1/160 would turn the mismatch into agreement". And: "What I claim as new is the exact relation and the number 160."
+"But the Λ model's authors leave each element's action unknown, so the mismatch can be read as a value for it." "**μ/√v ≈ 1/160** is what a calculation of the per-element action must give." And: "What I claim as new is the exact relation and the number 160."
 
 ## 1. A μ below 1 contradicts assumption 4
 Assumption 4 takes Λ and V as conjugate and the relation as saturated. Its source states the relation as an inequality, δΛ δV/(8πG) ≥ ħ/2 [1, Eq. 3.4], and gets Eq. 3.5 from a Gaussian state, which saturates it. With δV = ℓ²√V this is δΛ ≥ 4π(ℓ_p/ℓ)²/√V, so α ≥ ½(ℓ_p/ℓ)².
 
 The proposal's μ multiplies α at fixed ℓ: α = μ/(8σ√v). At v = 1, δΛ δV/(8πG) = μ/2. So μ = 1 is the minimum the relation allows; μ = 1/160 puts the product 160 times below it. Per element, [1, Eqs. 3.10–3.11] give an action of ±αℓ²/ℓ_p²: ±½ at saturation, ±0.003 at the fitted α with ℓ = 0.603 ℓ_p.
 
-So the reading "the mismatch is a value for μ" is not open while assumption 4 stands. Kill condition 3 says as much: "a larger α worsens the mismatch". A μ below 1 needs Λ and V not to be conjugate, or the per-element picture of [2] in place of the uncertainty argument. The proposal uses both derivations at once.
+So the reading "the mismatch is a value for μ" is not open while assumption 4 stands. A μ below 1 needs Λ and V not to be conjugate, or the per-element picture of [2] in place of the uncertainty argument. The proposal uses both derivations at once.
 
 With assumption 4 kept, only v is left, and the relation does predict something: horizon molecules, conjugacy and Model 1 together need a volume 162² = 26,000 times the past light cone's, or one of the three goes.
 
@@ -34,7 +34,7 @@ All hold.
 - α = 0.0085: ℓ/ℓ_p = 7.67, σ = 14.7; the quoted ranges follow. α = 0.01–0.02: 7.07–5.00, 12.5–6.25.
 - 1.375/0.0085 = 162; squared, 26,200; across the prior, 1,375 to 55.
 - H⁴V = (4π/3)(16/1980) = 0.0338 (light-cone integral rederived); 8π/(3√0.0338) = 45.5; × 0.0085 = 0.39; 0.7/45.5 = 0.0154.
-- 0.612/58.8 = 0.0104, 4% of ¼, factor 24. 14.7/0.173 = 85.
+- 0.612/58.8 = 0.0104, 4% of ¼; 14.7/0.173 = 85.
 
 ## How fatal
 Needs a stated change. The mismatch stands.
