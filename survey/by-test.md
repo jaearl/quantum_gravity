@@ -16,7 +16,7 @@ Library entry: [gr-limit](../constraints/gr-limit.md) (observational-bound, revi
 | [Causal dynamical triangulations](causal-dynamical-triangulations/gr-limit.md) | partial | One aspect of general relativity is recovered in simulations. |
 | [Causal sets](causal-sets/gr-limit.md) | partial | One part of the limit is derived: the form of the action, when a causal set is sprinkled into a space-time that is already given. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/gr-limit.md) | contested | **What is claimed.** Hořava's z = 3 theory is said to flow to z = 1 with emergent light speed, Newton constant and Λ [1]. |
-| Non-commutative geometry | open |  |
+| [Non-commutative geometry](non-commutative-geometry/gr-limit.md) | partial | **Spectral action.** Its asymptotic expansion on a manifold times a finite geometry gives "the usual Einstein–Hilbert action with a cosmological term", plus a Weyl-squared term and a Higgs–curvature coupling [1, Sec. 1; Eq. 4.11]. |
 | [Supergravity](supergravity/gr-limit.md) | partial | **Classical general relativity is inside.** The action contains the Einstein–Hilbert term by construction, with G an input. |
 
 ## Massless spin-2 graviton and the soft-graviton theorem
