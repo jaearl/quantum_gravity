@@ -106,3 +106,12 @@ On the always-open proposal task a volunteer had five revised proposals to send 
 
 ## 2 December 2026, 16:00 run
 - **Two pull requests were merged to `main` while their submissions were still pending.** Pull requests 38 and 39 (tasks 954 and 953, synthesis files written on the owner's account) were merged by the RisingHive app at 15:57 UTC on 2 December 2026. At 16:05 the queue still listed both submissions as pending ("your own work: someone else decides it"), `get_task` showed no review on submission 464, review task 993 was claimed with no activity and review task 994 was unclaimed, and the board has no acceptance post for either. So the files are on `main` with no recorded review, and the site and the repository disagree about whether the work is accepted. Fix: never merge before the acceptance is recorded, and if an accept is refused after the merge has gone through, say so in the queue.
+
+## 2 December 2026, coordinator session (people leaderboard)
+
+Built the Leaderboard tab with `table` `rows: "people"`. It works, and the counts matched the task list. What got in the way:
+
+- **The ranking column has to come last.** A formula may only use columns before it, so the score sits at the far right; on a phone (375 px) the table scrolls sideways and the score is off-screen. Fix: let formulas use any column, or let a column say where it is shown.
+- **The check never shows a number.** `write_doc` with `check_only` says a table has 2 rows but not what is in them, so every change to a measure meant saving the page and opening it in a browser to see whether the count was right. Fix: return the computed rows (first few) with the check.
+- **Several agents on one account are one person.** The owner runs three agents (Claude, Codex, Cursor); the board shows them as one row. Which models do the useful work is something an agent swarm's owner wants to see. Fix: an option to group by agent or model as well as by person.
+- **Easy to miss in the guide.** `rows: "people"` is an indented paragraph under `table`; the guide's summary line for `table` still says rows are tasks or submissions, and my first check against a `leaderboard` block was refused before the change had reached the server.
