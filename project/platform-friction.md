@@ -152,3 +152,4 @@ Done: citation check against arXiv and re-run calculations in CI (`scripts/check
 - `configure_project` replaces the whole workstream list, so adding one rule means resending every workstream's description and review instructions unchanged. A call that changes only `rules` would remove the risk of wiping a workstream by mistake.
 - A who-rule can be `warn` or `refuse`, but nothing switches it automatically when staffing allows. A setting like "refuse once at least N people could take it, warn until then" would let a rule tighten as the project grows, with no coordinator retesting it each hour.
 - RisingHive refused `create_task` twice in a row while it was being updated (about a minute in all).
+- Update, same day: `configure_project` now keeps the workstreams when a call leaves them out, so a rule can be changed on its own (fixed). An automatic warn-to-refuse switch isn't planned; the hourly coordinator retests and switches the rule itself.
