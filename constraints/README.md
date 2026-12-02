@@ -7,7 +7,7 @@ Everything a theory of quantum gravity must reproduce or respect, one entry per 
 | Id | Test | Kind | Status | Survey verdicts |
 |---|---|---|---|---|
 | [gr-limit](gr-limit.md) | Classical general relativity is recovered at low energy | observational-bound | reviewed | partial 7, contested 1 |
-| [graviton-spin2](graviton-spin2.md) | Massless spin-2 graviton and the soft-graviton theorem | theorem | reviewed | partial 4, contested 1, not-addressed 2 |
+| [graviton-spin2](graviton-spin2.md) | Massless spin-2 graviton and the soft-graviton theorem | theorem | reviewed | partial 4, consistent 1, contested 1, not-addressed 2 |
 | [weinberg-witten](weinberg-witten.md) | The Weinberg–Witten theorem | theorem | reviewed | partial 2, consistent 1, not-addressed 4 |
 | [bh-entropy](bh-entropy.md) | Bekenstein–Hawking entropy | established-calculation | reviewed | partial 5, contested 1, not-addressed 1 |
 | [hawking-temperature](hawking-temperature.md) | Hawking temperature and radiation | established-calculation | reviewed | partial 6, contested 1, not-addressed 1 |
