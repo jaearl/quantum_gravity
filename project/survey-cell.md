@@ -41,10 +41,10 @@ Published criticism, with sources. "None found" if you searched and found none.
 - Read the library entry first; it says what counts as passing.
 - Cite proponents and critics both.
 - For `not-addressed`, say where you searched.
+- Cite equation numbers as the arXiv PDF prints them. The HTML rendering numbers them differently.
 
 ## Results to submit
 
 - `verdict`: one of the six above.
 - `sources` (info): the list of sources.
 - `basis` (info): one or two sentences.
-- Cite equation numbers as the arXiv PDF prints them. The HTML rendering numbers them differently.
