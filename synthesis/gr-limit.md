@@ -14,16 +14,15 @@
 The supergravity cell was not on `main` when this was written.
 
 ## What the failures share
-1. **The action's form is reached and the rest is put in.** In every cell G, the vacuum or the matter coupling is an input: a compactification (string), not derived (loop quantum gravity), fixed by observation (asymptotic safety), the Regge action as starting point (causal dynamical triangulations), scalar fields only (causal sets), universal coupling "by assumption" (Hořava–Lifshitz). Sourced per cell; this is the entry's own definition of `partial`.
-2. **Nobody shows that a classical space-time is what the theory's own sum produces.** The spin sum (loop quantum gravity), the sum over causal sets with its entropy problem, and a lattice universe 20 Planck lengths across with only the scale factor matched (causal dynamical triangulations) are the same open step. Sourced per cell; the grouping is my judgment.
-3. **No weak-field number is derived.** The cells for loop quantum gravity, asymptotic safety and causal sets each say no derivation of γ or β was found; causal dynamical triangulations has no Newtonian limit; string theory's is the cell's inference; Hořava–Lifshitz gets γ = β = 1 by parameter choice. Sourced.
-4. **Extra long-range fields have to be removed by hand.** The dilaton and moduli (string theory) and the extra scalar (Hořava–Lifshitz). Sourced; two approaches only.
+1. **The action's form is reached and the rest is put in.** In every cell G, the vacuum or the matter coupling is an input: a compactification (string), not derived (loop quantum gravity), fixed by observation (asymptotic safety), the Regge action as starting point (causal dynamical triangulations), scalar fields only (causal sets), universal coupling "by assumption" (Hořava–Lifshitz). Sourced per cell.
+2. **Nobody shows that a classical space-time is what the theory's own sum produces.** The spin sum (loop quantum gravity), the sum over causal sets, and a lattice universe 20 Planck lengths across (causal dynamical triangulations) are the same open step. Sourced per cell; the grouping is my judgment.
+3. **No weak-field number is derived.** Loop quantum gravity, asymptotic safety and causal sets: no derivation of γ or β found. Causal dynamical triangulations: no Newtonian limit. Hořava–Lifshitz: γ = β = 1 by parameter choice. Sourced.
+4. **Extra long-range fields have to be removed by hand.** The dilaton and moduli (string theory) and the extra scalar (Hořava–Lifshitz). Sourced.
 
 ## What is particular
-- **String theory:** needs a background to start from, which its critics say means space-time is not dynamical.
-- **Asymptotic safety:** whether a running G means anything physical is disputed, and the sign mismatch with the effective-field-theory correction is called "a clear failure of RG improvement".
+- **String theory:** needs a background to start from.
+- **Asymptotic safety:** whether a running G means anything physical is disputed.
 - **Hořava–Lifshitz:** the extra scalar may be strongly coupled exactly where general relativity should emerge.
-- **Asymptotic safety and causal dynamical triangulations:** results are Euclidean or Wick-rotated.
 
 ## What a new theory would need
 - Must show, from its own dynamics, that a four-dimensional classical space-time dominates at large scales, and name the quantity that decides it.
@@ -35,8 +34,7 @@ The supergravity cell was not on `main` when this was written.
 
 ## Leads
 - Is there one order parameter for "a classical space-time dominates" that can be evaluated in a spin sum, a sum over causal sets and a triangulation alike?
-- In any approach, has the large-distance value of G been computed from the microscopic one, as the loop quantum gravity cell warns may differ?
-- Which approach is closest to a first derived value of γ?
+- Has any approach computed the large-distance value of G from the microscopic one?
 
 ## Sources
 - `constraints/gr-limit.md`; `survey/by-test.md`, first section.
