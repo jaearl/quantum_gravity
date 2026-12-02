@@ -72,7 +72,7 @@ Library entry: [hawking-temperature](../constraints/hawking-temperature.md) (est
 | [Causal dynamical triangulations](causal-dynamical-triangulations/hawking-temperature.md) | not-addressed | I found no calculation or measurement of Hawking radiation, or of a horizon temperature, in this approach. |
 | [Causal sets](causal-sets/hawking-temperature.md) | partial | I found no calculation of emission from a black hole on a causal set. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/hawking-temperature.md) | contested | Black holes here have a Killing horizon and, inside it, a universal horizon that traps signals of any speed. |
-| Supergravity | open |  |
+| [Supergravity](supergravity/hawking-temperature.md) | partial | **The gravitino.** [1] treats emission of spin-3/2 particles as tunnelling through the horizon. |
 
 ## Unitarity of black hole evaporation and the Page curve
 
@@ -114,7 +114,7 @@ Library entry: [newton-quantum-correction](../constraints/newton-quantum-correct
 | [Causal dynamical triangulations](causal-dynamical-triangulations/newton-quantum-correction.md) | consistent | The coefficient 41/(10π) has not been computed, and the Newtonian potential itself has not been measured in this approach. |
 | [Causal sets](causal-sets/newton-quantum-correction.md) | not-addressed | I found no published calculation of the potential between two masses in causal set theory, so neither Newton's law nor its 41/(10π) correction has been derived. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/newton-quantum-correction.md) | not-addressed | I found no calculation of the long-distance quantum correction to the Newtonian potential in Hořava-Lifshitz gravity. **Where I looked (1 December 2026):** - The text of 52 downloaded papers, including three reviews [1, 2, 3], the… |
-| Supergravity | open |  |
+| [Supergravity](supergravity/newton-quantum-correction.md) | not-addressed | I found no calculation of the quantum term of the Newtonian potential, the q² ln(−q²) piece, in supergravity. **The nearest calculation.** [1] computes one-loop scattering of two half-BPS black holes in N = 8 supergravity. |
 
 ## One-loop gravity, with and without matter
 
@@ -212,7 +212,7 @@ Library entry: [equivalence-principle](../constraints/equivalence-principle.md) 
 | [Causal dynamical triangulations](causal-dynamical-triangulations/equivalence-principle.md) | not-addressed | I found no derivation of universal free fall in this approach, and no prediction of an Eötvös parameter η. |
 | [Causal sets](causal-sets/equivalence-principle.md) | not-addressed | I found no published work that derives universal free fall, or an Eötvös parameter, in causal set theory. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/equivalence-principle.md) | contested | **Proponents: it holds if matter couples universally.** - [1]: no intrinsic difficulty in a universal coupling, so universality of free fall is expected and no signal in Eötvös-type experiments. - [2] couples matter to the metric alone,… |
-| Supergravity | open |  |
+| [Supergravity](supergravity/equivalence-principle.md) | consistent | **The graviton's part passes.** [1] obtains the equivalence principle for massless particles as a corollary of locality and unitarity, including theories with spin-3/2 states. **Extended supergravity adds a violating force.** In N = 2 and… |
 
 ## Bound on primordial gravitational waves
 
