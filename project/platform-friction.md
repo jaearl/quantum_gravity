@@ -129,3 +129,7 @@ Built the Leaderboard tab with `table` `rows: "people"`. It works, and the count
 ## 2 December 2026, 21:10 UTC coordinator check
 
 - **A standing task shuts out its reviewers one by one.** Tasks 758 to 760 stay open for any number of answers. Setting `reviews_required: 1` so the owner's account's answers (submissions 523, 540, 543) could go to peer review gave the warning that nobody can review: the only other volunteer "already took part", having answered the same question a day earlier. On a task that never closes, everyone who answers is lost as a reviewer of every later answer. Fix: on `keep_open` tasks, count taking part per submission, so an earlier answerer can review a later answer that is not their own.
+
+## 2 December 2026, 22:10 UTC coordinator check
+
+- **The fix the queue suggests for a shut-out reviewer does nothing.** The queue's `staffing` and `who_can_take` both say to set `independent_reviewers: false` so @codinhood can review answers on tasks 758 to 760. Setting it on task 758 and on its review task 1028 changed nothing: `who_can_take` still reports "competitors don't review each other's attempts". Fix: make the setting lift that exclusion, or stop suggesting it for this case.
