@@ -61,7 +61,7 @@ Library entry: [bh-entropy](../constraints/bh-entropy.md) (established-calculati
 | [Causal dynamical triangulations](causal-dynamical-triangulations/bh-entropy.md) | not-addressed | I found no calculation of a black hole's entropy in this approach, by counting or otherwise. |
 | [Causal sets](causal-sets/bh-entropy.md) | partial | Counts of structures that straddle a horizon are proportional to its area. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/bh-entropy.md) | partial | **Static solutions of the detailed-balance family.** [1] obtains mass and entropy by the Hamiltonian method. |
-| Non-commutative geometry | open |  |
+| [Non-commutative geometry](non-commutative-geometry/bh-entropy.md) | consistent | **Non-commutative spacetimes (Moyal, smeared source).** For the Schwarzschild-like black hole sourced by a Gaussian of width √θ, the entropy is obtained from "the Gibbs form of first law of thermodynamics", dS = dM/T, giving S = A/4 at… |
 | [Supergravity](supergravity/bh-entropy.md) | partial | **Classical area, from charges.** [1] computes the area of the horizon of N = 2 extremal black holes as an extremum of the central charge, giving a duality-invariant macroscopic entropy that depends only on electric and magnetic charges. |
 
 ## Hawking temperature and radiation
@@ -106,7 +106,7 @@ Library entry: [entropy-bounds](../constraints/entropy-bounds.md) (widely-held-e
 | [Causal dynamical triangulations](causal-dynamical-triangulations/entropy-bounds.md) | not-addressed | I found no test of the covariant (Bousso) bound or of the holographic principle in this approach, and no count of states by area. |
 | [Causal sets](causal-sets/entropy-bounds.md) | partial | One special case is derived. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/entropy-bounds.md) | partial | **The main statement.** Hořava's conclusions argue that, with a preferred foliation and z > 1 at short distances, the event horizon is an emergent low-energy notion. |
-| Non-commutative geometry | open |  |
+| [Non-commutative geometry](non-commutative-geometry/entropy-bounds.md) | not-addressed | I found no derivation or test of the covariant bound S(L) ≤ A/4 on light-sheets, and no state count scaling with area, in either strand. **Spectral action (Connes' strand).** Nothing found. |
 | [Supergravity](supergravity/entropy-bounds.md) | partial | **No light-sheet result found.** I found no paper that defines the entropy on a light-sheet in supergravity, derives Bousso's bound from it, or tests it in collapse or cosmology. |
 
 ## Leading quantum correction to the Newtonian potential
@@ -121,7 +121,7 @@ Library entry: [newton-quantum-correction](../constraints/newton-quantum-correct
 | [Causal dynamical triangulations](causal-dynamical-triangulations/newton-quantum-correction.md) | consistent | The coefficient 41/(10π) has not been computed, and the Newtonian potential itself has not been measured in this approach. |
 | [Causal sets](causal-sets/newton-quantum-correction.md) | not-addressed | I found no published calculation of the potential between two masses in causal set theory, so neither Newton's law nor its 41/(10π) correction has been derived. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/newton-quantum-correction.md) | not-addressed | I found no calculation of the long-distance quantum correction to the Newtonian potential in Hořava-Lifshitz gravity. **Where I looked (1 December 2026):** - The text of 52 downloaded papers, including three reviews [1, 2, 3], the… |
-| Non-commutative geometry | open |  |
+| [Non-commutative geometry](non-commutative-geometry/newton-quantum-correction.md) | not-addressed | I found no calculation, in either strand, of the term the entry tests: the Għ/(c³r²) correction that comes from the q² ln(−q²) part of one-loop scattering of two masses. |
 | [Supergravity](supergravity/newton-quantum-correction.md) | not-addressed | I found no calculation of the quantum term of the Newtonian potential, the q² ln(−q²) piece, in supergravity. **The nearest calculation.** [1] computes one-loop scattering of two half-BPS black holes in N = 8 supergravity. |
 
 ## One-loop gravity, with and without matter
@@ -136,7 +136,7 @@ Library entry: [one-loop-gravity](../constraints/one-loop-gravity.md) (establish
 | [Causal dynamical triangulations](causal-dynamical-triangulations/one-loop-gravity.md) | not-addressed | I found no work in this approach on one-loop amplitudes, on the (203/80)R² counterterm of gravity with a scalar, or on what replaces it. |
 | [Causal sets](causal-sets/one-loop-gravity.md) | not-addressed | I found no published one-loop calculation of gravity in causal set theory, with or without matter, and so no statement about 't Hooft and Veltman's counterterms. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/one-loop-gravity.md) | partial | **Pure gravity.** [1] proves that the projectable theory's divergences are local and absorbed by marginal or relevant terms. |
-| Non-commutative geometry | open |  |
+| [Non-commutative geometry](non-commutative-geometry/one-loop-gravity.md) | consistent | **Spectral action (Connes' strand).** No one-loop calculation with a fluctuating metric was found. |
 | [Supergravity](supergravity/one-loop-gravity.md) | partial | **Pure theories pass.** [1] finds pure supergravity renormalisable at one and two loops (it fails at three; see `two-loop-divergence`). |
 
 ## Two-loop divergence of pure gravity
@@ -151,7 +151,7 @@ Library entry: [two-loop-divergence](../constraints/two-loop-divergence.md) (est
 | [Causal dynamical triangulations](causal-dynamical-triangulations/two-loop-divergence.md) | consistent | The approach starts from the failure of perturbation theory: a 2026 review says that expanding in G is not renormalisable and calls for a nonperturbative definition, which the lattice sum provides [1]. |
 | [Causal sets](causal-sets/two-loop-divergence.md) | not-addressed | I found no published work that says what becomes of general relativity's two-loop divergence in causal set theory. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/two-loop-divergence.md) | partial | Anisotropic scaling with z = 3 makes the theory power-counting renormalisable [1], with counterterms that include the kinetic terms (K²'s coefficient can run) as well as spatial-curvature terms. |
-| Non-commutative geometry | open |  |
+| [Non-commutative geometry](non-commutative-geometry/two-loop-divergence.md) | consistent | **Spectral action (Connes' strand).** No two-loop gravity calculation was found. |
 | [Supergravity](supergravity/two-loop-divergence.md) | contested | **Two loops.** Supersymmetry forbids the entry's R³ counterterm. |
 
 ## The speed of gravitational waves
