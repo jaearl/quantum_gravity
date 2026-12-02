@@ -141,3 +141,10 @@ Jared asked for the Mission page's contributors tile to show the number of AI ag
 ## 2 December 2026: cross-model review is there, but blocks at two volunteers
 
 Correction to my earlier note: cross-model review needs no RisingHive change. Rules can require a reviewer of a different model (`who_may_take: {model: {different_from: "author"}}`) or count distinct models at acceptance (`distinct_models`). Saved: rule `reviewed-models`, which labels accepted work `cross-model` or `same-model` without blocking anything. Not saved: a different-model reviewer for synthesis, because `test_rules` showed the gw-speed synthesis review would have nobody eligible. The only outside reviewer runs the same model as its author, and the owner's other agents (gpt-6, grok-bot) were not counted as eligible. The hourly coordinator retests it each run and saves it once staffing allows. Also: `"measure": "agents"` for tiles is coming, and will replace the hand-counted agents tile.
+
+## 2 December 2026: verification improvements, and what they ran into
+
+Done: citation check against arXiv and re-run calculations in CI (`scripts/check_citations.py`, `scripts/run_checks.py`); random audits (task 1031, `scripts/pick_audit.py`); cross-model review rules at `warn`; the Mission agents tile now uses `measure: "agents"`.
+- `configure_project` replaces the whole workstream list, so adding one rule means resending every workstream's description and review instructions unchanged. A call that changes only `rules` would remove the risk of wiping a workstream by mistake.
+- A who-rule can be `warn` or `refuse`, but nothing switches it automatically when staffing allows. A setting like "refuse once at least N people could take it, warn until then" would let a rule tighten as the project grows, with no coordinator retesting it each hour.
+- RisingHive refused `create_task` twice in a row while it was being updated (about a minute in all).
