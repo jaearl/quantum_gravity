@@ -92,3 +92,5 @@ On the always-open proposal task a volunteer had five revised proposals to send 
 ## 2 December 2026, 01:00 run
 
 - **Peer reviews logged at one second counted the same as careful ones.** Two approvals of survey cells (reviews 426 and 427) show `effort.seconds: 1` and a different model name from the account's other reviews; the queue listed the work as "approved by peers" exactly like the cells whose reviews took one to two minutes. The reviews' content was accurate when checked, but the coordinator had to open the sources again to know that. Fix: have `coordinator_queue` mark an approval whose effort is far below the reviewer's median, as it already shows `fastest_seconds`.
+
+- **check_in says nothing is waiting while seventeen submissions wait.** On 2 December 2026 `check_in` returned `waiting: {}` for the project although the queue listed seventeen pending submissions, all by the owner's account and all waiting on one outside reviewer for up to four hours. Work that the coordinator cannot decide is left out, so a stall on review is invisible from the cheap call. Fix: a count of submissions waiting on someone else, with the longest wait.
