@@ -181,7 +181,7 @@ Library entry: [graviton-mass](../constraints/graviton-mass.md) (observational-b
 | [Causal dynamical triangulations](causal-dynamical-triangulations/graviton-mass.md) | not-addressed | I found no calculation of a graviton mass, or of the dispersion of a helicity-2 mode, in this approach. |
 | [Causal sets](causal-sets/graviton-mass.md) | not-addressed | I found no published dispersion relation for gravitational waves or gravitons in causal set theory, so no mass to compare with the bound. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/graviton-mass.md) | partial | The published dispersion relations of the tensor graviton have no mass term. |
-| Non-commutative geometry | open |  |
+| [Non-commutative geometry](non-commutative-geometry/graviton-mass.md) | partial | **Spectral action (Connes' strand).** Linearised about Minkowski space, the spectral action's gravity sector obeys (□ − β²)□h^{μν} = β²(16πG/c⁴)T^{μν} [1, Eq. 13], with β² = −1/(32πGα₀) [1, Eq. 15]. |
 | [Supergravity](supergravity/graviton-mass.md) | partial | Propagation passes: in flat space the graviton is a massless state whose amplitudes [1] builds from Poincaré invariance, so E² = p²c². |
 
 ## Energy-dependent photon speed from gamma-ray bursts
@@ -196,7 +196,7 @@ Library entry: [lorentz-violation-photons](../constraints/lorentz-violation-phot
 | [Causal dynamical triangulations](causal-dynamical-triangulations/lorentz-violation-photons.md) | contested | Published work argues both ways about whether light's speed depends on energy here. |
 | [Causal sets](causal-sets/lorentz-violation-photons.md) | partial | For causal sets sprinkled at random into Minkowski space, no energy-dependent photon speed is expected. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/lorentz-violation-photons.md) | consistent | **If photons take the Lifshitz form.** [1] assumes radiation obeys ω² = k⁶/M⁴ + κk⁴/M² + k² and compares the resulting speed with gamma-ray arrival times: M > 10¹¹ GeV for κ = O(1) (MAGIC, with similar H.E.S.S. and Fermi bounds), relaxed… |
-| Non-commutative geometry | open |  |
+| [Non-commutative geometry](non-commutative-geometry/lorentz-violation-photons.md) | contested | **Non-commutative spacetimes, κ-Minkowski.** Amelino-Camelia and Majid derive a deformed dispersion relation [1, Eq. 17]. |
 | [Supergravity](supergravity/lorentz-violation-photons.md) | consistent | **By symmetry.** Supergravity about flat space keeps Poincaré invariance, and supersymmetry contains the Poincaré algebra. |
 
 ## The inverse-square law at short distances
@@ -211,7 +211,7 @@ Library entry: [inverse-square-short-range](../constraints/inverse-square-short-
 | [Causal dynamical triangulations](causal-dynamical-triangulations/inverse-square-short-range.md) | not-addressed | I found no measurement or derivation of the force between two masses in causal dynamical triangulations, and so no Yukawa term to compare with the entry. |
 | [Causal sets](causal-sets/inverse-square-short-range.md) | not-addressed | I found no published derivation of the force between two masses in causal set theory, so no (α, λ) to compare with torsion-balance data. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/inverse-square-short-range.md) | consistent | **What changes at short range.** Terms with four and six spatial derivatives, suppressed by a scale M⋆, alter gravity at distances below about 1/M⋆ [1]. |
-| Non-commutative geometry | open |  |
+| [Non-commutative geometry](non-commutative-geometry/inverse-square-short-range.md) | consistent | **Spectral action (Connes' strand).** The weak-field limit of the spectral action's gravity sector gives Φ = −(GM/r)[1 − (4/3)e^{−βr}], with β² = 5π²/(6κ²f₀) and κ² = 8πG [1, Sec. 2]. |
 | [Supergravity](supergravity/inverse-square-short-range.md) | consistent | **A specific extra force.** Extended supergravity has a vector ("gravivector") with coupling constant g = ±k m_i for N = 2 and ±2k m_i for N = 8 (m_i quark and lepton masses, k = √(4πG), opposite signs for antiparticles) [1, Eqs. 3–4]. |
 
 ## The weak equivalence principle
