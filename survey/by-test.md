@@ -76,7 +76,7 @@ Library entry: [hawking-temperature](../constraints/hawking-temperature.md) (est
 | [Causal dynamical triangulations](causal-dynamical-triangulations/hawking-temperature.md) | not-addressed | I found no calculation or measurement of Hawking radiation, or of a horizon temperature, in this approach. |
 | [Causal sets](causal-sets/hawking-temperature.md) | partial | I found no calculation of emission from a black hole on a causal set. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/hawking-temperature.md) | contested | Black holes here have a Killing horizon and, inside it, a universal horizon that traps signals of any speed. |
-| Non-commutative geometry | open |  |
+| [Non-commutative geometry](non-commutative-geometry/hawking-temperature.md) | partial | Non-commutative spacetimes, Moyal type: [1] solves Einstein's equations with a point mass smeared into a Gaussian of width √θ and takes the temperature from the surface gravity [1, Eq. 11]. |
 | [Supergravity](supergravity/hawking-temperature.md) | partial | **The gravitino.** [1] treats emission of spin-3/2 particles as tunnelling through the horizon. |
 
 ## Unitarity of black hole evaporation and the Page curve

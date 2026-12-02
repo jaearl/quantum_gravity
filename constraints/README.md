@@ -10,7 +10,7 @@ Everything a theory of quantum gravity must reproduce or respect, one entry per 
 | [graviton-spin2](graviton-spin2.md) | Massless spin-2 graviton and the soft-graviton theorem | theorem | reviewed | partial 4, contested 1, not-addressed 2 |
 | [weinberg-witten](weinberg-witten.md) | The Weinberg–Witten theorem | theorem | reviewed | partial 2, consistent 1, not-addressed 4 |
 | [bh-entropy](bh-entropy.md) | Bekenstein–Hawking entropy | established-calculation | reviewed | partial 5, contested 1, not-addressed 1 |
-| [hawking-temperature](hawking-temperature.md) | Hawking temperature and radiation | established-calculation | reviewed | partial 5, contested 1, not-addressed 1 |
+| [hawking-temperature](hawking-temperature.md) | Hawking temperature and radiation | established-calculation | reviewed | partial 6, contested 1, not-addressed 1 |
 | [bh-unitarity](bh-unitarity.md) | Unitarity of black hole evaporation and the Page curve | widely-held-expectation | reviewed | partial 1, consistent 1, contested 1, not-addressed 4 |
 | [entropy-bounds](entropy-bounds.md) | The covariant entropy bound and the holographic bound | widely-held-expectation | reviewed | partial 5, contested 1, not-addressed 1 |
 | [newton-quantum-correction](newton-quantum-correction.md) | Leading quantum correction to the Newtonian potential | established-calculation | reviewed | consistent 3, contested 1, not-addressed 3 |
