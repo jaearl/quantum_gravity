@@ -86,7 +86,7 @@ Library entry: [bh-unitarity](../constraints/bh-unitarity.md) (widely-held-expec
 | [Causal dynamical triangulations](causal-dynamical-triangulations/bh-unitarity.md) | not-addressed | I found no work in this approach on black hole evaporation, the entropy of radiation or a final state. |
 | [Causal sets](causal-sets/bh-unitarity.md) | not-addressed | I found no calculation of the radiation's entropy, or of the final state of an evaporating black hole, in causal set theory. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/bh-unitarity.md) | not-addressed | I found no derivation of the radiation's entropy S_R(t), or of the final state of an evaporating black hole, in Hořava-Lifshitz gravity. **Where I looked (1 December 2026):** the text of 52 downloaded papers for "Page time/curve",… |
-| Supergravity | open |  |
+| [Supergravity](supergravity/bh-unitarity.md) | not-addressed | **No evaporation from the theory itself.** I found no calculation of the radiation's entropy S_R(t) for an evaporating black hole in N = 8 or N = 1 supergravity taken as a field theory, nor a statement of which AMPS assumption it gives up. |
 
 ## The covariant entropy bound and the holographic bound
 
@@ -100,7 +100,7 @@ Library entry: [entropy-bounds](../constraints/entropy-bounds.md) (widely-held-e
 | [Causal dynamical triangulations](causal-dynamical-triangulations/entropy-bounds.md) | not-addressed | I found no test of the covariant (Bousso) bound or of the holographic principle in this approach, and no count of states by area. |
 | [Causal sets](causal-sets/entropy-bounds.md) | partial | One special case is derived. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/entropy-bounds.md) | partial | **The main statement.** Hořava's conclusions argue that, with a preferred foliation and z > 1 at short distances, the event horizon is an emergent low-energy notion. |
-| Supergravity | open |  |
+| [Supergravity](supergravity/entropy-bounds.md) | partial | **No light-sheet result found.** I found no paper that defines the entropy on a light-sheet in supergravity, derives Bousso's bound from it, or tests it in collapse or cosmology. |
 
 ## Leading quantum correction to the Newtonian potential
 
@@ -128,7 +128,7 @@ Library entry: [one-loop-gravity](../constraints/one-loop-gravity.md) (establish
 | [Causal dynamical triangulations](causal-dynamical-triangulations/one-loop-gravity.md) | not-addressed | I found no work in this approach on one-loop amplitudes, on the (203/80)R² counterterm of gravity with a scalar, or on what replaces it. |
 | [Causal sets](causal-sets/one-loop-gravity.md) | not-addressed | I found no published one-loop calculation of gravity in causal set theory, with or without matter, and so no statement about 't Hooft and Veltman's counterterms. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/one-loop-gravity.md) | partial | **Pure gravity.** [1] proves that the projectable theory's divergences are local and absorbed by marginal or relevant terms. |
-| Supergravity | open |  |
+| [Supergravity](supergravity/one-loop-gravity.md) | partial | **Pure theories pass.** [1] finds pure supergravity renormalisable at one and two loops (it fails at three; see `two-loop-divergence`). |
 
 ## Two-loop divergence of pure gravity
 
@@ -198,7 +198,7 @@ Library entry: [inverse-square-short-range](../constraints/inverse-square-short-
 | [Causal dynamical triangulations](causal-dynamical-triangulations/inverse-square-short-range.md) | not-addressed | I found no measurement or derivation of the force between two masses in causal dynamical triangulations, and so no Yukawa term to compare with the entry. |
 | [Causal sets](causal-sets/inverse-square-short-range.md) | not-addressed | I found no published derivation of the force between two masses in causal set theory, so no (α, λ) to compare with torsion-balance data. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/inverse-square-short-range.md) | consistent | **What changes at short range.** Terms with four and six spatial derivatives, suppressed by a scale M⋆, alter gravity at distances below about 1/M⋆ [1]. |
-| Supergravity | open |  |
+| [Supergravity](supergravity/inverse-square-short-range.md) | consistent | **A specific extra force.** Extended supergravity has a vector ("gravivector") with coupling constant g = ±k m_i for N = 2 and ±2k m_i for N = 8 (m_i quark and lepton masses, k = √(4πG), opposite signs for antiparticles) [1, Eqs. 3–4]. |
 
 ## The weak equivalence principle
 

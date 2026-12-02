@@ -109,11 +109,15 @@ horava-lifshitz,kerr-ringdown,partial
 horava-lifshitz,cosmological-constant,consistent
 supergravity,bh-entropy,partial
 supergravity,hawking-temperature,partial
+supergravity,bh-unitarity,not-addressed
+supergravity,entropy-bounds,partial
 supergravity,newton-quantum-correction,not-addressed
+supergravity,one-loop-gravity,partial
 supergravity,two-loop-divergence,contested
 supergravity,gw-speed,consistent
 supergravity,graviton-mass,partial
 supergravity,lorentz-violation-photons,consistent
+supergravity,inverse-square-short-range,consistent
 supergravity,equivalence-principle,consistent
 supergravity,tensor-modes,consistent
 supergravity,cosmological-constant,contested
