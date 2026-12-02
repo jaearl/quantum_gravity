@@ -256,7 +256,7 @@ Library entry: [kerr-ringdown](../constraints/kerr-ringdown.md) (observational-b
 | [Causal dynamical triangulations](causal-dynamical-triangulations/kerr-ringdown.md) | not-addressed | I found no work in this approach on quasinormal modes, rotating black holes, mergers or area increase. |
 | [Causal sets](causal-sets/kerr-ringdown.md) | not-addressed | I found no published calculation of quasinormal modes, ringdown, or any rotating black hole in causal set theory. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/kerr-ringdown.md) | partial | For α = β = 0 (couplings singled out by gravitational-wave, solar-system and moving-black-hole constraints), odd and even metric perturbations of the static black hole obey general relativity's equations, so their quasinormal frequencies… |
-| Non-commutative geometry | open |  |
+| [Non-commutative geometry](non-commutative-geometry/kerr-ringdown.md) | partial | **Non-commutative spacetimes (twist).** One group computes spectra with a Drinfeld twist. |
 | [Supergravity](supergravity/kerr-ringdown.md) | consistent | **Kerr and Kerr–Newman are inside.** Any solution of four-dimensional Einstein–Maxwell theory remains one in N ≥ 2 supergravity, with constant scalars and other fields zero [1]. |
 
 ## The observed cosmological constant
