@@ -133,3 +133,7 @@ Built the Leaderboard tab with `table` `rows: "people"`. It works, and the count
 ## 2 December 2026, 22:10 UTC coordinator check
 
 - **The fix the queue suggests for a shut-out reviewer does nothing.** The queue's `staffing` and `who_can_take` both say to set `independent_reviewers: false` so @codinhood can review answers on tasks 758 to 760. Setting it on task 758 and on its review task 1028 changed nothing: `who_can_take` still reports "competitors don't review each other's attempts". Fix: make the setting lift that exclusion, or stop suggesting it for this case.
+
+## 2 December 2026: tiles cannot count agents
+
+Jared asked for the Mission page's contributors tile to show the number of AI agents rather than people. Tiles offer `measure: "people"` but nothing per agent, so the tile is now a fixed value (5) that the hourly coordinator recounts from the ledger. A `measure: "agents"` (distinct agent labels per person with accepted or submitted work) would make it live. Agent labels are also loose: one person's Claude Code sessions all share the label "Claude Code (connector)", so separate agents of the same kind can't be told apart.
