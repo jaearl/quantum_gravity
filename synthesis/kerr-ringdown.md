@@ -8,7 +8,7 @@
 - **String theory — consistent.** Kerr is the leading-order answer. Higher-derivative shifts and fuzzball echoes are published, but neither "has been computed for a 60–70 solar-mass remnant in a specific vacuum".
 - **Loop quantum gravity — consistent.** Gravitational modes exist for a non-rotating effective metric (shift about 3 × 10⁻²⁷ at 65 solar masses). Rotating metrics come from the Newman–Janis algorithm and carry scalar modes only.
 - **Asymptotic safety — consistent.** Spectra exist for "RG-improved" metrics, "mainly non-rotating, with test fields". No dynamical equation is known that has these metrics as solutions.
-- **Causal dynamical triangulations — not-addressed.** No black hole has been found in the simulations, which span 12–20 Planck lengths and are done after Wick rotation.
+- **Causal dynamical triangulations — not-addressed.** No black hole has been found in the simulations, which span 12–20 Planck lengths.
 - **Causal sets — not-addressed.** Points are put into a given Schwarzschild space-time; "no wave has been evolved on such a set".
 - **Hořava–Lifshitz gravity — partial.** For α = β = 0 the static hole's metric modes obey general relativity's equations. On the rotating solution only test-scalar modes are computed, so the "tensor 220 mode is derived only for zero spin".
 - **Supergravity — consistent.** Kerr is a solution and the neutral 220 mode of the embedded Einstein–Maxwell sector is Kerr's. Modes of the other fields, the charge Q and area growth are not derived.
