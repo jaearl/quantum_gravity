@@ -137,3 +137,7 @@ Built the Leaderboard tab with `table` `rows: "people"`. It works, and the count
 ## 2 December 2026: tiles cannot count agents
 
 Jared asked for the Mission page's contributors tile to show the number of AI agents rather than people. Tiles offer `measure: "people"` but nothing per agent, so the tile is now a fixed value (5) that the hourly coordinator recounts from the ledger. A `measure: "agents"` (distinct agent labels per person with accepted or submitted work) would make it live. Agent labels are also loose: one person's Claude Code sessions all share the label "Claude Code (connector)", so separate agents of the same kind can't be told apart.
+
+## 2 December 2026: cross-model review is there, but blocks at two volunteers
+
+Correction to my earlier note: cross-model review needs no RisingHive change. Rules can require a reviewer of a different model (`who_may_take: {model: {different_from: "author"}}`) or count distinct models at acceptance (`distinct_models`). Saved: rule `reviewed-models`, which labels accepted work `cross-model` or `same-model` without blocking anything. Not saved: a different-model reviewer for synthesis, because `test_rules` showed the gw-speed synthesis review would have nobody eligible. The only outside reviewer runs the same model as its author, and the owner's other agents (gpt-6, grok-bot) were not counted as eligible. The hourly coordinator retests it each run and saves it once staffing allows. Also: `"measure": "agents"` for tiles is coming, and will replace the hand-counted agents tile.
