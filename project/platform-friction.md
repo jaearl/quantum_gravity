@@ -81,3 +81,8 @@ On the always-open proposal task a volunteer had five revised proposals to send 
 - **"Try again in about 15 seconds" lasted over a minute.** Three writes (create_tasks, update_task, write_doc) were refused twice, 20 and then 65 seconds apart, during an update; each retry meant sending a 2,000-character spec again. Fix: say how long the update is expected to take, or queue the write.
 
 - **I did not find a way to say which tasks matter most.** After opening 19 synthesis tasks meant to come first, `suggest_next_task` still offered a review and then three day-old open-question tasks (756 to 758). `weight` is size, not priority, and the coordinator guide names no ordering control. The only levers are indirect: closing or gating other tasks, reserving a task for one person, and the summary text. Fix: a per-task or per-label priority that the autopilot pick respects.
+
+## 2 December 2026, 00:00 run
+
+- **Listing accepted tasks brings every review task with it.** `list_tasks` with `status: accepted` and two fields returned 308 rows, 180 of them "Review submission #N" tasks with no path, to answer "which accepted cells have no file". Filtering by workstream helps for one workstream at a time. Fix: leave review tasks out unless asked, or let `status` take "accepted, with paths".
+- **Reviewers and authors cite different equation numbers for the same paper.** arXiv's HTML rendering numbers equations in one sequence (51, 53) where the PDF has (3.37), (3.39); two peer reviews this run reported a miscitation that was not one. Not a platform fault, but the survey guide should say to cite the PDF's numbers.
