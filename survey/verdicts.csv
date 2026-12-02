@@ -107,6 +107,8 @@ horava-lifshitz,equivalence-principle,contested
 horava-lifshitz,tensor-modes,consistent
 horava-lifshitz,kerr-ringdown,partial
 horava-lifshitz,cosmological-constant,consistent
+non-commutative-geometry,gw-speed,partial
+supergravity,graviton-spin2,partial
 supergravity,bh-entropy,partial
 supergravity,hawking-temperature,partial
 supergravity,bh-unitarity,not-addressed
@@ -120,4 +122,5 @@ supergravity,lorentz-violation-photons,consistent
 supergravity,inverse-square-short-range,consistent
 supergravity,equivalence-principle,consistent
 supergravity,tensor-modes,consistent
+supergravity,kerr-ringdown,consistent
 supergravity,cosmological-constant,contested

@@ -16,6 +16,7 @@ Library entry: [gr-limit](../constraints/gr-limit.md) (observational-bound, revi
 | [Causal dynamical triangulations](causal-dynamical-triangulations/gr-limit.md) | partial | One aspect of general relativity is recovered in simulations. |
 | [Causal sets](causal-sets/gr-limit.md) | partial | One part of the limit is derived: the form of the action, when a causal set is sprinkled into a space-time that is already given. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/gr-limit.md) | contested | **What is claimed.** Hořava's z = 3 theory is said to flow to z = 1 with emergent light speed, Newton constant and Λ [1]. |
+| Non-commutative geometry | open |  |
 | Supergravity | open |  |
 
 ## Massless spin-2 graviton and the soft-graviton theorem
@@ -30,7 +31,8 @@ Library entry: [graviton-spin2](../constraints/graviton-spin2.md) (theorem, revi
 | [Causal dynamical triangulations](causal-dynamical-triangulations/graviton-spin2.md) | not-addressed | I found no published identification of a massless helicity-2 state in this approach, and no calculation of soft couplings. |
 | [Causal sets](causal-sets/graviton-spin2.md) | not-addressed | I found no published work that identifies a massless helicity-±2 state in causal set theory, computes a graviton propagator, or derives soft couplings. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/graviton-spin2.md) | partial | **The tensor modes are there.** Linearising about flat space, Hořava finds a transverse-traceless tensor with two propagating physical polarisations [1, linearised analysis]. |
-| Supergravity | open |  |
+| Non-commutative geometry | open |  |
+| [Supergravity](supergravity/graviton-spin2.md) | partial | **Spectrum.** Supergravity has one massless state of helicity ±2 in a supermultiplet. |
 
 ## The Weinberg–Witten theorem
 
@@ -44,6 +46,7 @@ Library entry: [weinberg-witten](../constraints/weinberg-witten.md) (theorem, re
 | [Causal dynamical triangulations](causal-dynamical-triangulations/weinberg-witten.md) | not-addressed | I found no published paper that applies the Weinberg–Witten theorem to causal dynamical triangulations. |
 | [Causal sets](causal-sets/weinberg-witten.md) | not-addressed | I found no published work that applies the Weinberg–Witten theorem to causal set theory. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/weinberg-witten.md) | partial | **The theorem's assumptions do not hold.** It needs exact Poincaré invariance and a Lorentz-covariant, conserved T_{μν}. |
+| Non-commutative geometry | open |  |
 | Supergravity | open |  |
 
 ## Bekenstein–Hawking entropy
@@ -58,6 +61,7 @@ Library entry: [bh-entropy](../constraints/bh-entropy.md) (established-calculati
 | [Causal dynamical triangulations](causal-dynamical-triangulations/bh-entropy.md) | not-addressed | I found no calculation of a black hole's entropy in this approach, by counting or otherwise. |
 | [Causal sets](causal-sets/bh-entropy.md) | partial | Counts of structures that straddle a horizon are proportional to its area. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/bh-entropy.md) | partial | **Static solutions of the detailed-balance family.** [1] obtains mass and entropy by the Hamiltonian method. |
+| Non-commutative geometry | open |  |
 | [Supergravity](supergravity/bh-entropy.md) | partial | **Classical area, from charges.** [1] computes the area of the horizon of N = 2 extremal black holes as an extremum of the central charge, giving a duality-invariant macroscopic entropy that depends only on electric and magnetic charges. |
 
 ## Hawking temperature and radiation
@@ -72,6 +76,7 @@ Library entry: [hawking-temperature](../constraints/hawking-temperature.md) (est
 | [Causal dynamical triangulations](causal-dynamical-triangulations/hawking-temperature.md) | not-addressed | I found no calculation or measurement of Hawking radiation, or of a horizon temperature, in this approach. |
 | [Causal sets](causal-sets/hawking-temperature.md) | partial | I found no calculation of emission from a black hole on a causal set. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/hawking-temperature.md) | contested | Black holes here have a Killing horizon and, inside it, a universal horizon that traps signals of any speed. |
+| Non-commutative geometry | open |  |
 | [Supergravity](supergravity/hawking-temperature.md) | partial | **The gravitino.** [1] treats emission of spin-3/2 particles as tunnelling through the horizon. |
 
 ## Unitarity of black hole evaporation and the Page curve
@@ -86,6 +91,7 @@ Library entry: [bh-unitarity](../constraints/bh-unitarity.md) (widely-held-expec
 | [Causal dynamical triangulations](causal-dynamical-triangulations/bh-unitarity.md) | not-addressed | I found no work in this approach on black hole evaporation, the entropy of radiation or a final state. |
 | [Causal sets](causal-sets/bh-unitarity.md) | not-addressed | I found no calculation of the radiation's entropy, or of the final state of an evaporating black hole, in causal set theory. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/bh-unitarity.md) | not-addressed | I found no derivation of the radiation's entropy S_R(t), or of the final state of an evaporating black hole, in Hořava-Lifshitz gravity. **Where I looked (1 December 2026):** the text of 52 downloaded papers for "Page time/curve",… |
+| Non-commutative geometry | open |  |
 | [Supergravity](supergravity/bh-unitarity.md) | not-addressed | **No evaporation from the theory itself.** I found no calculation of the radiation's entropy S_R(t) for an evaporating black hole in N = 8 or N = 1 supergravity taken as a field theory, nor a statement of which AMPS assumption it gives up. |
 
 ## The covariant entropy bound and the holographic bound
@@ -100,6 +106,7 @@ Library entry: [entropy-bounds](../constraints/entropy-bounds.md) (widely-held-e
 | [Causal dynamical triangulations](causal-dynamical-triangulations/entropy-bounds.md) | not-addressed | I found no test of the covariant (Bousso) bound or of the holographic principle in this approach, and no count of states by area. |
 | [Causal sets](causal-sets/entropy-bounds.md) | partial | One special case is derived. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/entropy-bounds.md) | partial | **The main statement.** Hořava's conclusions argue that, with a preferred foliation and z > 1 at short distances, the event horizon is an emergent low-energy notion. |
+| Non-commutative geometry | open |  |
 | [Supergravity](supergravity/entropy-bounds.md) | partial | **No light-sheet result found.** I found no paper that defines the entropy on a light-sheet in supergravity, derives Bousso's bound from it, or tests it in collapse or cosmology. |
 
 ## Leading quantum correction to the Newtonian potential
@@ -114,6 +121,7 @@ Library entry: [newton-quantum-correction](../constraints/newton-quantum-correct
 | [Causal dynamical triangulations](causal-dynamical-triangulations/newton-quantum-correction.md) | consistent | The coefficient 41/(10π) has not been computed, and the Newtonian potential itself has not been measured in this approach. |
 | [Causal sets](causal-sets/newton-quantum-correction.md) | not-addressed | I found no published calculation of the potential between two masses in causal set theory, so neither Newton's law nor its 41/(10π) correction has been derived. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/newton-quantum-correction.md) | not-addressed | I found no calculation of the long-distance quantum correction to the Newtonian potential in Hořava-Lifshitz gravity. **Where I looked (1 December 2026):** - The text of 52 downloaded papers, including three reviews [1, 2, 3], the… |
+| Non-commutative geometry | open |  |
 | [Supergravity](supergravity/newton-quantum-correction.md) | not-addressed | I found no calculation of the quantum term of the Newtonian potential, the q² ln(−q²) piece, in supergravity. **The nearest calculation.** [1] computes one-loop scattering of two half-BPS black holes in N = 8 supergravity. |
 
 ## One-loop gravity, with and without matter
@@ -128,6 +136,7 @@ Library entry: [one-loop-gravity](../constraints/one-loop-gravity.md) (establish
 | [Causal dynamical triangulations](causal-dynamical-triangulations/one-loop-gravity.md) | not-addressed | I found no work in this approach on one-loop amplitudes, on the (203/80)R² counterterm of gravity with a scalar, or on what replaces it. |
 | [Causal sets](causal-sets/one-loop-gravity.md) | not-addressed | I found no published one-loop calculation of gravity in causal set theory, with or without matter, and so no statement about 't Hooft and Veltman's counterterms. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/one-loop-gravity.md) | partial | **Pure gravity.** [1] proves that the projectable theory's divergences are local and absorbed by marginal or relevant terms. |
+| Non-commutative geometry | open |  |
 | [Supergravity](supergravity/one-loop-gravity.md) | partial | **Pure theories pass.** [1] finds pure supergravity renormalisable at one and two loops (it fails at three; see `two-loop-divergence`). |
 
 ## Two-loop divergence of pure gravity
@@ -142,6 +151,7 @@ Library entry: [two-loop-divergence](../constraints/two-loop-divergence.md) (est
 | [Causal dynamical triangulations](causal-dynamical-triangulations/two-loop-divergence.md) | consistent | The approach starts from the failure of perturbation theory: a 2026 review says that expanding in G is not renormalisable and calls for a nonperturbative definition, which the lattice sum provides [1]. |
 | [Causal sets](causal-sets/two-loop-divergence.md) | not-addressed | I found no published work that says what becomes of general relativity's two-loop divergence in causal set theory. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/two-loop-divergence.md) | partial | Anisotropic scaling with z = 3 makes the theory power-counting renormalisable [1], with counterterms that include the kinetic terms (K²'s coefficient can run) as well as spatial-curvature terms. |
+| Non-commutative geometry | open |  |
 | [Supergravity](supergravity/two-loop-divergence.md) | contested | **Two loops.** Supersymmetry forbids the entry's R³ counterterm. |
 
 ## The speed of gravitational waves
@@ -156,6 +166,7 @@ Library entry: [gw-speed](../constraints/gw-speed.md) (observational-bound, revi
 | [Causal dynamical triangulations](causal-dynamical-triangulations/gw-speed.md) | not-addressed | I found no calculation of the speed of gravitational waves in this approach. |
 | [Causal sets](causal-sets/gw-speed.md) | not-addressed | I found no published derivation of how gravitational waves travel in causal set theory, so no speed to compare with the bound. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/gw-speed.md) | consistent | With Lorentz-invariant matter the approach does not derive equal speeds for gravity and light. |
+| [Non-commutative geometry](non-commutative-geometry/gw-speed.md) | partial | **Spectral action (Connes' strand).** Linearised about Minkowski space, the spectral action's gravity sector (Einstein–Hilbert plus a Weyl-squared term) gives gravitational waves with a massless mode and an extra massive mode set by β,… |
 | [Supergravity](supergravity/gw-speed.md) | consistent | **Two-derivative theories, flat vacuum.** Supergravity about flat space is Poincaré invariant with a massless graviton. |
 
 ## Upper bound on the graviton mass
@@ -170,6 +181,7 @@ Library entry: [graviton-mass](../constraints/graviton-mass.md) (observational-b
 | [Causal dynamical triangulations](causal-dynamical-triangulations/graviton-mass.md) | not-addressed | I found no calculation of a graviton mass, or of the dispersion of a helicity-2 mode, in this approach. |
 | [Causal sets](causal-sets/graviton-mass.md) | not-addressed | I found no published dispersion relation for gravitational waves or gravitons in causal set theory, so no mass to compare with the bound. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/graviton-mass.md) | partial | The published dispersion relations of the tensor graviton have no mass term. |
+| Non-commutative geometry | open |  |
 | [Supergravity](supergravity/graviton-mass.md) | partial | Propagation passes: in flat space the graviton is a massless state whose amplitudes [1] builds from Poincaré invariance, so E² = p²c². |
 
 ## Energy-dependent photon speed from gamma-ray bursts
@@ -184,6 +196,7 @@ Library entry: [lorentz-violation-photons](../constraints/lorentz-violation-phot
 | [Causal dynamical triangulations](causal-dynamical-triangulations/lorentz-violation-photons.md) | contested | Published work argues both ways about whether light's speed depends on energy here. |
 | [Causal sets](causal-sets/lorentz-violation-photons.md) | partial | For causal sets sprinkled at random into Minkowski space, no energy-dependent photon speed is expected. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/lorentz-violation-photons.md) | consistent | **If photons take the Lifshitz form.** [1] assumes radiation obeys ω² = k⁶/M⁴ + κk⁴/M² + k² and compares the resulting speed with gamma-ray arrival times: M > 10¹¹ GeV for κ = O(1) (MAGIC, with similar H.E.S.S. and Fermi bounds), relaxed… |
+| Non-commutative geometry | open |  |
 | [Supergravity](supergravity/lorentz-violation-photons.md) | consistent | **By symmetry.** Supergravity about flat space keeps Poincaré invariance, and supersymmetry contains the Poincaré algebra. |
 
 ## The inverse-square law at short distances
@@ -198,6 +211,7 @@ Library entry: [inverse-square-short-range](../constraints/inverse-square-short-
 | [Causal dynamical triangulations](causal-dynamical-triangulations/inverse-square-short-range.md) | not-addressed | I found no measurement or derivation of the force between two masses in causal dynamical triangulations, and so no Yukawa term to compare with the entry. |
 | [Causal sets](causal-sets/inverse-square-short-range.md) | not-addressed | I found no published derivation of the force between two masses in causal set theory, so no (α, λ) to compare with torsion-balance data. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/inverse-square-short-range.md) | consistent | **What changes at short range.** Terms with four and six spatial derivatives, suppressed by a scale M⋆, alter gravity at distances below about 1/M⋆ [1]. |
+| Non-commutative geometry | open |  |
 | [Supergravity](supergravity/inverse-square-short-range.md) | consistent | **A specific extra force.** Extended supergravity has a vector ("gravivector") with coupling constant g = ±k m_i for N = 2 and ±2k m_i for N = 8 (m_i quark and lepton masses, k = √(4πG), opposite signs for antiparticles) [1, Eqs. 3–4]. |
 
 ## The weak equivalence principle
@@ -212,6 +226,7 @@ Library entry: [equivalence-principle](../constraints/equivalence-principle.md) 
 | [Causal dynamical triangulations](causal-dynamical-triangulations/equivalence-principle.md) | not-addressed | I found no derivation of universal free fall in this approach, and no prediction of an Eötvös parameter η. |
 | [Causal sets](causal-sets/equivalence-principle.md) | not-addressed | I found no published work that derives universal free fall, or an Eötvös parameter, in causal set theory. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/equivalence-principle.md) | contested | **Proponents: it holds if matter couples universally.** - [1]: no intrinsic difficulty in a universal coupling, so universality of free fall is expected and no signal in Eötvös-type experiments. - [2] couples matter to the metric alone,… |
+| Non-commutative geometry | open |  |
 | [Supergravity](supergravity/equivalence-principle.md) | consistent | **The graviton's part passes.** [1] obtains the equivalence principle for massless particles as a corollary of locality and unitarity, including theories with spin-3/2 states. **Extended supergravity adds a violating force.** In N = 2 and… |
 
 ## Bound on primordial gravitational waves
@@ -226,6 +241,7 @@ Library entry: [tensor-modes](../constraints/tensor-modes.md) (observational-bou
 | [Causal dynamical triangulations](causal-dynamical-triangulations/tensor-modes.md) | not-addressed | I found no calculation of a primordial tensor spectrum, or of r, from this approach. |
 | [Causal sets](causal-sets/tensor-modes.md) | not-addressed | I found no published calculation of primordial tensor fluctuations, or of r, from causal set theory. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/tensor-modes.md) | consistent | **Scalar perturbations without inflation.** [1] finds that z = 3 scaling makes a scalar field's fluctuations scale-invariant whatever the expansion rate, for a ∝ t^p with p > 1/3, later converted to curvature perturbations by a curvaton… |
+| Non-commutative geometry | open |  |
 | [Supergravity](supergravity/tensor-modes.md) | consistent | **Inflation is built in by choosing functions.** [1] presents minimal N = 1 models that can describe any inflaton potential that vanishes at its minimum and grows away from it, and says that "one can fit any desirable choice of… |
 
 ## Black hole ringdown and the Kerr description
@@ -240,7 +256,8 @@ Library entry: [kerr-ringdown](../constraints/kerr-ringdown.md) (observational-b
 | [Causal dynamical triangulations](causal-dynamical-triangulations/kerr-ringdown.md) | not-addressed | I found no work in this approach on quasinormal modes, rotating black holes, mergers or area increase. |
 | [Causal sets](causal-sets/kerr-ringdown.md) | not-addressed | I found no published calculation of quasinormal modes, ringdown, or any rotating black hole in causal set theory. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/kerr-ringdown.md) | partial | For α = β = 0 (couplings singled out by gravitational-wave, solar-system and moving-black-hole constraints), odd and even metric perturbations of the static black hole obey general relativity's equations, so their quasinormal frequencies… |
-| Supergravity | open |  |
+| Non-commutative geometry | open |  |
+| [Supergravity](supergravity/kerr-ringdown.md) | consistent | **Kerr and Kerr–Newman are inside.** Any solution of four-dimensional Einstein–Maxwell theory remains one in N ≥ 2 supergravity, with constant scalars and other fields zero [1]. |
 
 ## The observed cosmological constant
 
@@ -254,4 +271,5 @@ Library entry: [cosmological-constant](../constraints/cosmological-constant.md) 
 | [Causal dynamical triangulations](causal-dynamical-triangulations/cosmological-constant.md) | consistent | The approach gives the sign but not the size. |
 | [Causal sets](causal-sets/cosmological-constant.md) | contested | Sorkin argued before the 1998 measurements that Λ should fluctuate with size about 1/√V, where V is the space-time volume of the visible universe, giving about 10⁻¹²⁰ in Planck units [1, Sec. 7.1]. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/cosmological-constant.md) | consistent | **Without detailed balance, Λ is free.** In the general theory, the potential includes a constant term g₀ that controls the cosmological constant [1]. |
+| Non-commutative geometry | open |  |
 | [Supergravity](supergravity/cosmological-constant.md) | contested | **Unbroken supersymmetry doesn't help directly.** With equal bosons and fermions the one-loop contribution to the cosmological constant cancels [1, footnote 6]. |
