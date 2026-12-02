@@ -107,8 +107,17 @@ horava-lifshitz,equivalence-principle,contested
 horava-lifshitz,tensor-modes,consistent
 horava-lifshitz,kerr-ringdown,partial
 horava-lifshitz,cosmological-constant,consistent
+non-commutative-geometry,gr-limit,partial
 non-commutative-geometry,gw-speed,partial
+non-commutative-geometry,graviton-mass,partial
+non-commutative-geometry,lorentz-violation-photons,contested
+non-commutative-geometry,inverse-square-short-range,consistent
+non-commutative-geometry,equivalence-principle,partial
+non-commutative-geometry,kerr-ringdown,partial
+non-commutative-geometry,cosmological-constant,consistent
+supergravity,gr-limit,partial
 supergravity,graviton-spin2,partial
+supergravity,weinberg-witten,partial
 supergravity,bh-entropy,partial
 supergravity,hawking-temperature,partial
 supergravity,bh-unitarity,not-addressed

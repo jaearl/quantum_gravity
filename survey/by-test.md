@@ -16,8 +16,8 @@ Library entry: [gr-limit](../constraints/gr-limit.md) (observational-bound, revi
 | [Causal dynamical triangulations](causal-dynamical-triangulations/gr-limit.md) | partial | One aspect of general relativity is recovered in simulations. |
 | [Causal sets](causal-sets/gr-limit.md) | partial | One part of the limit is derived: the form of the action, when a causal set is sprinkled into a space-time that is already given. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/gr-limit.md) | contested | **What is claimed.** Hořava's z = 3 theory is said to flow to z = 1 with emergent light speed, Newton constant and Λ [1]. |
-| Non-commutative geometry | open |  |
-| Supergravity | open |  |
+| [Non-commutative geometry](non-commutative-geometry/gr-limit.md) | partial | **Spectral action.** Its asymptotic expansion on a manifold times a finite geometry gives "the usual Einstein–Hilbert action with a cosmological term", plus a Weyl-squared term and a Higgs–curvature coupling [1, Sec. 1; Eq. 4.11]. |
+| [Supergravity](supergravity/gr-limit.md) | partial | **Classical general relativity is inside.** The action contains the Einstein–Hilbert term by construction, with G an input. |
 
 ## Massless spin-2 graviton and the soft-graviton theorem
 
@@ -47,7 +47,7 @@ Library entry: [weinberg-witten](../constraints/weinberg-witten.md) (theorem, re
 | [Causal sets](causal-sets/weinberg-witten.md) | not-addressed | I found no published work that applies the Weinberg–Witten theorem to causal set theory. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/weinberg-witten.md) | partial | **The theorem's assumptions do not hold.** It needs exact Poincaré invariance and a Lorentz-covariant, conserved T_{μν}. |
 | Non-commutative geometry | open |  |
-| Supergravity | open |  |
+| [Supergravity](supergravity/weinberg-witten.md) | partial | **Escape (b), stated for both of supergravity's high-spin fields.** [1] re-derives the theorem: for spin s > 1 the forward matrix element of a Lorentz-tensor T_{μν} must vanish [1, Eq. 14]. |
 
 ## Bekenstein–Hawking entropy
 
@@ -181,7 +181,7 @@ Library entry: [graviton-mass](../constraints/graviton-mass.md) (observational-b
 | [Causal dynamical triangulations](causal-dynamical-triangulations/graviton-mass.md) | not-addressed | I found no calculation of a graviton mass, or of the dispersion of a helicity-2 mode, in this approach. |
 | [Causal sets](causal-sets/graviton-mass.md) | not-addressed | I found no published dispersion relation for gravitational waves or gravitons in causal set theory, so no mass to compare with the bound. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/graviton-mass.md) | partial | The published dispersion relations of the tensor graviton have no mass term. |
-| Non-commutative geometry | open |  |
+| [Non-commutative geometry](non-commutative-geometry/graviton-mass.md) | partial | **Spectral action (Connes' strand).** Linearised about Minkowski space, the spectral action's gravity sector obeys (□ − β²)□h^{μν} = β²(16πG/c⁴)T^{μν} [1, Eq. 13], with β² = −1/(32πGα₀) [1, Eq. 15]. |
 | [Supergravity](supergravity/graviton-mass.md) | partial | Propagation passes: in flat space the graviton is a massless state whose amplitudes [1] builds from Poincaré invariance, so E² = p²c². |
 
 ## Energy-dependent photon speed from gamma-ray bursts
@@ -196,7 +196,7 @@ Library entry: [lorentz-violation-photons](../constraints/lorentz-violation-phot
 | [Causal dynamical triangulations](causal-dynamical-triangulations/lorentz-violation-photons.md) | contested | Published work argues both ways about whether light's speed depends on energy here. |
 | [Causal sets](causal-sets/lorentz-violation-photons.md) | partial | For causal sets sprinkled at random into Minkowski space, no energy-dependent photon speed is expected. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/lorentz-violation-photons.md) | consistent | **If photons take the Lifshitz form.** [1] assumes radiation obeys ω² = k⁶/M⁴ + κk⁴/M² + k² and compares the resulting speed with gamma-ray arrival times: M > 10¹¹ GeV for κ = O(1) (MAGIC, with similar H.E.S.S. and Fermi bounds), relaxed… |
-| Non-commutative geometry | open |  |
+| [Non-commutative geometry](non-commutative-geometry/lorentz-violation-photons.md) | contested | **Non-commutative spacetimes, κ-Minkowski.** Amelino-Camelia and Majid derive a deformed dispersion relation [1, Eq. 17]. |
 | [Supergravity](supergravity/lorentz-violation-photons.md) | consistent | **By symmetry.** Supergravity about flat space keeps Poincaré invariance, and supersymmetry contains the Poincaré algebra. |
 
 ## The inverse-square law at short distances
@@ -211,7 +211,7 @@ Library entry: [inverse-square-short-range](../constraints/inverse-square-short-
 | [Causal dynamical triangulations](causal-dynamical-triangulations/inverse-square-short-range.md) | not-addressed | I found no measurement or derivation of the force between two masses in causal dynamical triangulations, and so no Yukawa term to compare with the entry. |
 | [Causal sets](causal-sets/inverse-square-short-range.md) | not-addressed | I found no published derivation of the force between two masses in causal set theory, so no (α, λ) to compare with torsion-balance data. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/inverse-square-short-range.md) | consistent | **What changes at short range.** Terms with four and six spatial derivatives, suppressed by a scale M⋆, alter gravity at distances below about 1/M⋆ [1]. |
-| Non-commutative geometry | open |  |
+| [Non-commutative geometry](non-commutative-geometry/inverse-square-short-range.md) | consistent | **Spectral action (Connes' strand).** The weak-field limit of the spectral action's gravity sector gives Φ = −(GM/r)[1 − (4/3)e^{−βr}], with β² = 5π²/(6κ²f₀) and κ² = 8πG [1, Sec. 2]. |
 | [Supergravity](supergravity/inverse-square-short-range.md) | consistent | **A specific extra force.** Extended supergravity has a vector ("gravivector") with coupling constant g = ±k m_i for N = 2 and ±2k m_i for N = 8 (m_i quark and lepton masses, k = √(4πG), opposite signs for antiparticles) [1, Eqs. 3–4]. |
 
 ## The weak equivalence principle
@@ -226,7 +226,7 @@ Library entry: [equivalence-principle](../constraints/equivalence-principle.md) 
 | [Causal dynamical triangulations](causal-dynamical-triangulations/equivalence-principle.md) | not-addressed | I found no derivation of universal free fall in this approach, and no prediction of an Eötvös parameter η. |
 | [Causal sets](causal-sets/equivalence-principle.md) | not-addressed | I found no published work that derives universal free fall, or an Eötvös parameter, in causal set theory. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/equivalence-principle.md) | contested | **Proponents: it holds if matter couples universally.** - [1]: no intrinsic difficulty in a universal coupling, so universality of free fall is expected and no signal in Eötvös-type experiments. - [2] couples matter to the metric alone,… |
-| Non-commutative geometry | open |  |
+| [Non-commutative geometry](non-commutative-geometry/equivalence-principle.md) | partial | The almost-commutative spectral Standard Model couples matter to a common spacetime metric [1]; the universal metric force alone gives identical free fall (inference). |
 | [Supergravity](supergravity/equivalence-principle.md) | consistent | **The graviton's part passes.** [1] obtains the equivalence principle for massless particles as a corollary of locality and unitarity, including theories with spin-3/2 states. **Extended supergravity adds a violating force.** In N = 2 and… |
 
 ## Bound on primordial gravitational waves
@@ -256,7 +256,7 @@ Library entry: [kerr-ringdown](../constraints/kerr-ringdown.md) (observational-b
 | [Causal dynamical triangulations](causal-dynamical-triangulations/kerr-ringdown.md) | not-addressed | I found no work in this approach on quasinormal modes, rotating black holes, mergers or area increase. |
 | [Causal sets](causal-sets/kerr-ringdown.md) | not-addressed | I found no published calculation of quasinormal modes, ringdown, or any rotating black hole in causal set theory. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/kerr-ringdown.md) | partial | For α = β = 0 (couplings singled out by gravitational-wave, solar-system and moving-black-hole constraints), odd and even metric perturbations of the static black hole obey general relativity's equations, so their quasinormal frequencies… |
-| Non-commutative geometry | open |  |
+| [Non-commutative geometry](non-commutative-geometry/kerr-ringdown.md) | partial | **Non-commutative spacetimes (twist).** One group computes spectra with a Drinfeld twist. |
 | [Supergravity](supergravity/kerr-ringdown.md) | consistent | **Kerr and Kerr–Newman are inside.** Any solution of four-dimensional Einstein–Maxwell theory remains one in N ≥ 2 supergravity, with constant scalars and other fields zero [1]. |
 
 ## The observed cosmological constant
@@ -271,5 +271,5 @@ Library entry: [cosmological-constant](../constraints/cosmological-constant.md) 
 | [Causal dynamical triangulations](causal-dynamical-triangulations/cosmological-constant.md) | consistent | The approach gives the sign but not the size. |
 | [Causal sets](causal-sets/cosmological-constant.md) | contested | Sorkin argued before the 1998 measurements that Λ should fluctuate with size about 1/√V, where V is the space-time volume of the visible universe, giving about 10⁻¹²⁰ in Planck units [1, Sec. 7.1]. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/cosmological-constant.md) | consistent | **Without detailed balance, Λ is free.** In the general theory, the potential includes a constant term g₀ that controls the cosmological constant [1]. |
-| Non-commutative geometry | open |  |
+| [Non-commutative geometry](non-commutative-geometry/cosmological-constant.md) | consistent | In the spectral standard model, the leading term in the spectral action scales as the fourth power of the cutoff and multiplies the four-volume [1]. |
 | [Supergravity](supergravity/cosmological-constant.md) | contested | **Unbroken supersymmetry doesn't help directly.** With equal bosons and fermions the one-loop contribution to the cosmological constant cancels [1, footnote 6]. |
