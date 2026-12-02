@@ -108,6 +108,7 @@ horava-lifshitz,tensor-modes,consistent
 horava-lifshitz,kerr-ringdown,partial
 horava-lifshitz,cosmological-constant,consistent
 non-commutative-geometry,gw-speed,partial
+supergravity,gr-limit,partial
 supergravity,graviton-spin2,partial
 supergravity,bh-entropy,partial
 supergravity,hawking-temperature,partial

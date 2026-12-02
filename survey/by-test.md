@@ -17,7 +17,7 @@ Library entry: [gr-limit](../constraints/gr-limit.md) (observational-bound, revi
 | [Causal sets](causal-sets/gr-limit.md) | partial | One part of the limit is derived: the form of the action, when a causal set is sprinkled into a space-time that is already given. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/gr-limit.md) | contested | **What is claimed.** Hořava's z = 3 theory is said to flow to z = 1 with emergent light speed, Newton constant and Λ [1]. |
 | Non-commutative geometry | open |  |
-| Supergravity | open |  |
+| [Supergravity](supergravity/gr-limit.md) | partial | **Classical general relativity is inside.** The action contains the Einstein–Hilbert term by construction, with G an input. |
 
 ## Massless spin-2 graviton and the soft-graviton theorem
 
