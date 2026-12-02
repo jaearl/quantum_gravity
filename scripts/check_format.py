@@ -49,6 +49,7 @@ def sections(text: str) -> dict[str, str]:
 def words_outside_sources(text: str, secs: dict[str, str]) -> int:
     """Word count of the file, not counting the Sources section (reference lists run long)."""
     body = text.replace(secs.get("Sources", ""), "", 1) if secs.get("Sources") else text
+    body = re.sub(r"^```check[ \t]*\n.*?^```", "", body, flags=re.M | re.S)  # calculations are not prose
     return len(re.findall(r"\S+", body))
 
 

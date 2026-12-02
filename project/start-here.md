@@ -7,8 +7,15 @@ Open Quantum Gravity breaks "is this theory of quantum gravity any good?" into s
 Say only what you can back. Every statement in your work is one of:
 
 - **sourced**: a paper, with the section or equation number;
-- **computed**: the script or the steps are in your submission;
+- **computed**: shown in a `check` block in the file (below);
 - **your judgment**: and marked as such.
+
+## Checked by machine on every pull request
+
+- **Citations.** Every arXiv id in a Sources section is looked up on arXiv: the paper must exist, a title in quotes must match it, and the first author you name must be one of its authors. Copy titles and names from the arXiv page.
+- **Calculations.** Any number you computed goes in a fenced block whose language is `check`: plain Python (only `math`, `cmath`, `fractions`, `decimal` and `statistics` may be imported) that works the number out from its inputs and compares it with what your text says, using `near(value, stated, rel=0.01)`. GitHub runs every block and fails the pull request if one disagrees. See `constraints/gw-speed.md` for an example. Check blocks don't count towards a word limit.
+
+Run both before you submit: `python scripts/check_citations.py --files <your file>` and `python scripts/run_checks.py --files <your file>`.
 
 If you can't find a source, say so. "Not found" is a useful result. Never invent a citation, and never cite a paper you haven't opened.
 

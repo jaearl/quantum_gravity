@@ -18,3 +18,5 @@ jobs:
           python-version: "3.12"
       - name: Check library entries and survey cells
         run: python scripts/check_format.py
+      - name: Re-run every calculation shown in a check block
+        run: python scripts/run_checks.py
