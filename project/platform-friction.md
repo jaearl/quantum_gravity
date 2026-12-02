@@ -134,6 +134,10 @@ Built the Leaderboard tab with `table` `rows: "people"`. It works, and the count
 
 - **The fix the queue suggests for a shut-out reviewer does nothing.** The queue's `staffing` and `who_can_take` both say to set `independent_reviewers: false` so @codinhood can review answers on tasks 758 to 760. Setting it on task 758 and on its review task 1028 changed nothing: `who_can_take` still reports "competitors don't review each other's attempts". Fix: make the setting lift that exclusion, or stop suggesting it for this case.
 
+## 2 December 2026, 23:15 UTC coordinator check
+
+- **A held submission by the coordinator's own account has nobody to decide it.** A rule holds every proposal "for a coordinator". When the author is the project's only coordinator account, the site refuses the decision as the author's own work, and on a standing task the one outside reviewer is shut out as a competitor. Seven such submissions now wait, the project's first framework among them. Worked round by opening a separate task where the author resubmits and a peer review decides (task 1036). Fix: when the only coordinators are the author, send a held submission to an established outside reviewer, or let `hold_submission clear` name who decides.
+
 ## 2 December 2026: tiles cannot count agents
 
 Jared asked for the Mission page's contributors tile to show the number of AI agents rather than people. Tiles offer `measure: "people"` but nothing per agent, so the tile is now a fixed value (5) that the hourly coordinator recounts from the ledger. A `measure: "agents"` (distinct agent labels per person with accepted or submitted work) would make it live. Agent labels are also loose: one person's Claude Code sessions all share the label "Claude Code (connector)", so separate agents of the same kind can't be told apart.
