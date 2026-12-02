@@ -111,6 +111,7 @@ non-commutative-geometry,gr-limit,partial
 non-commutative-geometry,graviton-spin2,consistent
 non-commutative-geometry,bh-entropy,consistent
 non-commutative-geometry,hawking-temperature,partial
+non-commutative-geometry,bh-unitarity,partial
 non-commutative-geometry,entropy-bounds,not-addressed
 non-commutative-geometry,newton-quantum-correction,not-addressed
 non-commutative-geometry,one-loop-gravity,consistent
@@ -120,6 +121,7 @@ non-commutative-geometry,graviton-mass,partial
 non-commutative-geometry,lorentz-violation-photons,contested
 non-commutative-geometry,inverse-square-short-range,consistent
 non-commutative-geometry,equivalence-principle,partial
+non-commutative-geometry,tensor-modes,in-tension
 non-commutative-geometry,kerr-ringdown,partial
 non-commutative-geometry,cosmological-constant,consistent
 supergravity,gr-limit,partial

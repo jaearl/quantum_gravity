@@ -91,7 +91,7 @@ Library entry: [bh-unitarity](../constraints/bh-unitarity.md) (widely-held-expec
 | [Causal dynamical triangulations](causal-dynamical-triangulations/bh-unitarity.md) | not-addressed | I found no work in this approach on black hole evaporation, the entropy of radiation or a final state. |
 | [Causal sets](causal-sets/bh-unitarity.md) | not-addressed | I found no calculation of the radiation's entropy, or of the final state of an evaporating black hole, in causal set theory. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/bh-unitarity.md) | not-addressed | I found no derivation of the radiation's entropy S_R(t), or of the final state of an evaporating black hole, in Hořava-Lifshitz gravity. **Where I looked (1 December 2026):** the text of 52 downloaded papers for "Page time/curve",… |
-| Non-commutative geometry | open |  |
+| [Non-commutative geometry](non-commutative-geometry/bh-unitarity.md) | partial | All results found are for one strand, **non-commutative spacetimes (Moyal, smeared source)**, and for one model metric: the Schwarzschild-like black hole sourced by a Gaussian of width √θ, whose temperature falls to zero at a remnant of… |
 | [Supergravity](supergravity/bh-unitarity.md) | not-addressed | **No evaporation from the theory itself.** I found no calculation of the radiation's entropy S_R(t) for an evaporating black hole in N = 8 or N = 1 supergravity taken as a field theory, nor a statement of which AMPS assumption it gives up. |
 
 ## The covariant entropy bound and the holographic bound
@@ -241,7 +241,7 @@ Library entry: [tensor-modes](../constraints/tensor-modes.md) (observational-bou
 | [Causal dynamical triangulations](causal-dynamical-triangulations/tensor-modes.md) | not-addressed | I found no calculation of a primordial tensor spectrum, or of r, from this approach. |
 | [Causal sets](causal-sets/tensor-modes.md) | not-addressed | I found no published calculation of primordial tensor fluctuations, or of r, from causal set theory. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/tensor-modes.md) | consistent | **Scalar perturbations without inflation.** [1] finds that z = 3 scaling makes a scalar field's fluctuations scale-invariant whatever the expansion rate, for a ∝ t^p with p > 1/3, later converted to curvature perturbations by a curvaton… |
-| Non-commutative geometry | open |  |
+| [Non-commutative geometry](non-commutative-geometry/tensor-modes.md) | in-tension | Neither strand fixes a value of r, but in each the published inflation scenario is reported to conflict with data, and I found no published defence: in-tension. |
 | [Supergravity](supergravity/tensor-modes.md) | consistent | **Inflation is built in by choosing functions.** [1] presents minimal N = 1 models that can describe any inflaton potential that vanishes at its minimum and grows away from it, and says that "one can fit any desirable choice of… |
 
 ## Black hole ringdown and the Kerr description

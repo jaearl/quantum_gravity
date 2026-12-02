@@ -11,7 +11,7 @@ Everything a theory of quantum gravity must reproduce or respect, one entry per 
 | [weinberg-witten](weinberg-witten.md) | The Weinberg–Witten theorem | theorem | reviewed | partial 2, consistent 1, not-addressed 4 |
 | [bh-entropy](bh-entropy.md) | Bekenstein–Hawking entropy | established-calculation | reviewed | partial 5, consistent 1, contested 1, not-addressed 1 |
 | [hawking-temperature](hawking-temperature.md) | Hawking temperature and radiation | established-calculation | reviewed | partial 6, contested 1, not-addressed 1 |
-| [bh-unitarity](bh-unitarity.md) | Unitarity of black hole evaporation and the Page curve | widely-held-expectation | reviewed | partial 1, consistent 1, contested 1, not-addressed 4 |
+| [bh-unitarity](bh-unitarity.md) | Unitarity of black hole evaporation and the Page curve | widely-held-expectation | reviewed | partial 2, consistent 1, contested 1, not-addressed 4 |
 | [entropy-bounds](entropy-bounds.md) | The covariant entropy bound and the holographic bound | widely-held-expectation | reviewed | partial 5, contested 1, not-addressed 2 |
 | [newton-quantum-correction](newton-quantum-correction.md) | Leading quantum correction to the Newtonian potential | established-calculation | reviewed | consistent 3, contested 1, not-addressed 4 |
 | [one-loop-gravity](one-loop-gravity.md) | One-loop gravity, with and without matter | established-calculation | reviewed | partial 4, consistent 2, not-addressed 2 |
@@ -21,6 +21,6 @@ Everything a theory of quantum gravity must reproduce or respect, one entry per 
 | [lorentz-violation-photons](lorentz-violation-photons.md) | Energy-dependent photon speed from gamma-ray bursts | observational-bound | reviewed | partial 2, consistent 3, contested 3 |
 | [inverse-square-short-range](inverse-square-short-range.md) | The inverse-square law at short distances | observational-bound | reviewed | consistent 6, not-addressed 2 |
 | [equivalence-principle](equivalence-principle.md) | The weak equivalence principle | observational-bound | reviewed | partial 1, consistent 3, contested 1, not-addressed 3 |
-| [tensor-modes](tensor-modes.md) | Bound on primordial gravitational waves | observational-bound | reviewed | partial 2, consistent 3, not-addressed 2 |
+| [tensor-modes](tensor-modes.md) | Bound on primordial gravitational waves | observational-bound | reviewed | partial 2, consistent 3, in-tension 1, not-addressed 2 |
 | [kerr-ringdown](kerr-ringdown.md) | Black hole ringdown and the Kerr description | observational-bound | reviewed | partial 2, consistent 4, not-addressed 2 |
 | [cosmological-constant](cosmological-constant.md) | The observed cosmological constant | measurement | reviewed | consistent 5, contested 3 |
