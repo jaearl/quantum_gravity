@@ -226,7 +226,7 @@ Library entry: [equivalence-principle](../constraints/equivalence-principle.md) 
 | [Causal dynamical triangulations](causal-dynamical-triangulations/equivalence-principle.md) | not-addressed | I found no derivation of universal free fall in this approach, and no prediction of an Eötvös parameter η. |
 | [Causal sets](causal-sets/equivalence-principle.md) | not-addressed | I found no published work that derives universal free fall, or an Eötvös parameter, in causal set theory. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/equivalence-principle.md) | contested | **Proponents: it holds if matter couples universally.** - [1]: no intrinsic difficulty in a universal coupling, so universality of free fall is expected and no signal in Eötvös-type experiments. - [2] couples matter to the metric alone,… |
-| Non-commutative geometry | open |  |
+| [Non-commutative geometry](non-commutative-geometry/equivalence-principle.md) | partial | The almost-commutative spectral Standard Model couples matter to a common spacetime metric [1]; the universal metric force alone gives identical free fall (inference). |
 | [Supergravity](supergravity/equivalence-principle.md) | consistent | **The graviton's part passes.** [1] obtains the equivalence principle for massless particles as a corollary of locality and unitarity, including theories with spin-3/2 states. **Extended supergravity adds a violating force.** In N = 2 and… |
 
 ## Bound on primordial gravitational waves
@@ -271,5 +271,5 @@ Library entry: [cosmological-constant](../constraints/cosmological-constant.md) 
 | [Causal dynamical triangulations](causal-dynamical-triangulations/cosmological-constant.md) | consistent | The approach gives the sign but not the size. |
 | [Causal sets](causal-sets/cosmological-constant.md) | contested | Sorkin argued before the 1998 measurements that Λ should fluctuate with size about 1/√V, where V is the space-time volume of the visible universe, giving about 10⁻¹²⁰ in Planck units [1, Sec. 7.1]. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/cosmological-constant.md) | consistent | **Without detailed balance, Λ is free.** In the general theory, the potential includes a constant term g₀ that controls the cosmological constant [1]. |
-| Non-commutative geometry | open |  |
+| [Non-commutative geometry](non-commutative-geometry/cosmological-constant.md) | consistent | In the spectral standard model, the leading term in the spectral action scales as the fourth power of the cutoff and multiplies the four-volume [1]. |
 | [Supergravity](supergravity/cosmological-constant.md) | contested | **Unbroken supersymmetry doesn't help directly.** With equal bosons and fermions the one-loop contribution to the cosmological constant cancels [1, footnote 6]. |

@@ -7,10 +7,10 @@ Every proposal, live or dead. Before writing a new one, look here and search thi
 | Id | Title | Kind | Status | Outcome | Attacks |
 |---|---|---|---|---|---|
 | [birefringence-separator](birefringence-separator/proposal.md) | Vacuum birefringence: a published loop calculation against causal sets, and why it doesn't separate the approaches | note | speculative | attacked; no outcome recorded | [2](birefringence-separator/attacks/) |
-| [cdt-newton-binding](cdt-newton-binding/proposal.md) | Measuring the force between two masses in causal dynamical triangulations | note | speculative | not yet attacked | 0 |
+| [cdt-newton-binding](cdt-newton-binding/proposal.md) | Measuring the force between two masses in causal dynamical triangulations | note | speculative | attacked; no outcome recorded | [1](cdt-newton-binding/attacks/) |
 | [frg-newton-41](frg-newton-41/proposal.md) | A route to 41/(10π) in asymptotic safety | note | speculative | attacked; no outcome recorded | [1](frg-newton-41/attacks/) |
 | [frg-two-loop-log](frg-two-loop-log/proposal.md) | The two-loop term in asymptotic safety: the known mismatch, and a route to test it | note | speculative | attacked; no outcome recorded | [2](frg-two-loop-log/attacks/) |
 | [log-neutral-spectrum](log-neutral-spectrum/proposal.md) | Log-neutral spectrum: black hole entropy without a logarithm as a rule for particle content | note | speculative | **broken** on 1 December 2026 by its own first kill condition. Not a live proposal. See [attacks/](attacks/README.md). | [3](log-neutral-spectrum/attacks/) |
 | [one-length](one-length/proposal.md) | One length: horizon entropy fixes how much Λ fluctuates in causal set theory | note | speculative | attacked; no outcome recorded | [2](one-length/attacks/) |
-| [rotating-ringdown-estimate](rotating-ringdown-estimate/proposal.md) | The ringdown of a rotating quantum-corrected black hole | note | speculative | attacked; no outcome recorded | [2](rotating-ringdown-estimate/attacks/) |
+| [rotating-ringdown-estimate](rotating-ringdown-estimate/proposal.md) | The ringdown of a rotating quantum-corrected black hole | note | speculative | attacked; no outcome recorded | [3](rotating-ringdown-estimate/attacks/) |
 | [ww-asymptotic-safety](ww-asymptotic-safety/proposal.md) | How asymptotic safety escapes the Weinberg–Witten theorem | note | speculative | attacked; no outcome recorded | [1](ww-asymptotic-safety/attacks/) |
