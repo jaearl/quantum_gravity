@@ -158,3 +158,8 @@ Done: citation check against arXiv and re-run calculations in CI (`scripts/check
 
 - **Update to the 23:15 UTC note:** `hold_submission` with `clear: true` does lift a rule's hold on the coordinator account's own submission (submission 550), so a peer review can settle it. That leaves only the standing-task case, where the one outside reviewer is shut out as a competitor.
 - **Listing accepted tasks to compare with the repository costs context.** `list_tasks` with `status: accepted` returns every review task as well (417 rows, most with no path). A filter for tasks that name files (`allowed_paths` set), or `kind: work`, would cut the hourly check to a third.
+
+## 3 December 2026, 01:20 UTC coordinator check
+
+- **A task closed to one account only by its text is listed as claimable by that account** (board post 1439): attack tasks 1035 and 1045 say in their spec that the proposal's account may not take them, and `list_tasks` shows `you_can_claim: true` for it. A who-rule cannot name the author of a submission on a standing task, so the text is the only bar. Fix: let a rule or a task field name accounts kept out.
+- **`test_rules` gives `eligible_after: 1` without saying who.** Whether a rule can go from `warn` to `refuse` depends on who the one remaining reviewer is (here, a volunteer who joined an hour ago). Listing the names left eligible would settle it in one call.
