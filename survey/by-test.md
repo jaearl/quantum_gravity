@@ -32,7 +32,7 @@ Library entry: [graviton-spin2](../constraints/graviton-spin2.md) (theorem, revi
 | [Causal sets](causal-sets/graviton-spin2.md) | not-addressed | I found no published work that identifies a massless helicity-±2 state in causal set theory, computes a graviton propagator, or derives soft couplings. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/graviton-spin2.md) | partial | **The tensor modes are there.** Linearising about flat space, Hořava finds a transverse-traceless tensor with two propagating physical polarisations [1, linearised analysis]. |
 | [Non-commutative geometry](non-commutative-geometry/graviton-spin2.md) | consistent | **Spectral action (Connes' strand).** The spectral action gives the standard model "minimally coupled to gravity" [2, abstract], with a Weyl-squared term of coefficient α₀ added to Einstein–Hilbert. |
-| [Supergravity](supergravity/graviton-spin2.md) | partial | **Spectrum.** Supergravity has one massless state of helicity ±2 in a supermultiplet. |
+| [Supergravity](supergravity/graviton-spin2.md) | partial | **Spectrum.** Supergravity has one massless graviton, with two helicity states +2 and −2, in a supermultiplet. |
 
 ## The Weinberg–Witten theorem
 
