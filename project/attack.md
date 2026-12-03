@@ -24,3 +24,7 @@ Write your attack in `proposals/<id>/attacks/<your-username>-<n>.md`, under 800 
 - `outcome`: broken, needs-change, or held.
 - `route`: library-entry, inconsistency, prior-work, theorem, no-prediction, or none.
 - `tried` (info): what you tried, one line each.
+
+## Standouts
+
+An attack that breaks a proposal, or forces a change its author missed, can be rewarded with its points again. If you review one and it is that, say why in the review's `standout` field. Tasks on a live framework are already worth more than other attacks.
