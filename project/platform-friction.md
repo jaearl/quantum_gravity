@@ -190,3 +190,8 @@ Done: citation check against arXiv and re-run calculations in CI (`scripts/check
 - A pending submission pins its commit; pushing a fix to the branch doesn't move it. withdraw_submission then submit_result again works, but submit_result's error ("not claimed") doesn't point there.
 - Review tasks are created at normal priority even when the task they review is high; 1077 had to be raised by hand.
 - A compared result field over 500 characters (kill_conditions) is refused only at submit time; the earlier submission with a shorter value passed, so the limit isn't visible until it bites.
+
+## 2026-12-03: a revision accepted while a follow-up commit waited
+
+- Revision 2 of zero-action-gravity (submission 576) was accepted by peer review and merged (PR 62) while a later commit (g = 20, the unimodular graviton loop) sat on the same branch. withdraw_submission was the first thing to say it was accepted ("can't be withdrawn: it's already accepted"); the coordinator's view of its own pending work hadn't shown the verdict. The follow-up went in as revision 3 on a new task (1089), cut from `main` with the commit cherry-picked.
+- Submission 566, on task 1036 (cancelled), still shows as held. Cancelling a task doesn't clear holds on its submissions, so it sits in the held count of decisions waiting.
