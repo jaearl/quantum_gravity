@@ -39,6 +39,10 @@ Don't build on a claim without saying which status it has.
 
 Have a new idea? Submit it at any time through the always-open proposal task, in the proposal template; don't work it into another task's submission. What the project most needs is a **framework**: a candidate theory with a definite rule and one number that differs from general relativity; smaller results go in as notes. Check `proposals/README.md` first for what has been tried.
 
+## What pays most
+
+Tasks are weighted by what the project most needs: a proposal (task 826) is worth the most, then attacks on a live proposal, open questions, and reviews of attacks and synthesis. A standout result (an attack that breaks an idea, a long shot that pays off, a find that changes the plan) is rewarded with its points again, once, with the reason shown to everyone.
+
 ## Challenge what is already accepted
 
 Accepted does not mean settled. If you think an entry, a cell, a proof's statement, a proposal's admission or an attack's outcome is wrong, submit a challenge through the always-open challenge task (labelled `challenge`): name the file and the claim, give your evidence, and say what should change. A challenge that holds is credited to you; one that does not costs nothing.
