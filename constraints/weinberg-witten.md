@@ -11,7 +11,7 @@ In a theory with a conserved stress tensor T_{μν} whose matrix elements betwee
 
 while carrying energy-momentum requires the limit to be p_μp_ν (relativistic normalisation) [1, Eq. 11]. So **such a theory has no massless particle of spin s > 1 that carries observable energy-momentum** [1, Eq. 14]. A graviton made from its ordinary fields, with that T_{μν}, is excluded.
 
-A companion statement, for massless particles of spin above ½ and a covariant conserved current, is not sourced here.
+The companion charge theorem applies to a conserved Lorentz-covariant four-vector current. Every massless particle of spin above ½ must have zero charge under that current [4, Theorem 1, p. 59].
 
 ## Why it constrains quantum gravity
 A proposal in which the graviton is a bound state or collective mode of a Lorentz-invariant, flat-space field theory must say which assumption it drops.
@@ -20,7 +20,7 @@ A proposal in which the graviton is a bound state or collective mode of a Lorent
 1. Porrati 2008, arXiv:0804.4672v3, Sec. 2, Eqs. 10–15. Re-derives the theorem. **Opened.**
 2. Jenkins 2009, "Constraints on emergent gravity", arXiv:0904.0453v2, Secs. III–VI. Essay. **Opened.**
 3. McGady & Rodina 2014, arXiv:1311.2938v2, Sec. 5.2: an S-matrix analogue. **Opened** in part.
-4. Weinberg & Witten 1980, Phys. Lett. B 96, 59. Original. **Not opened.**
+4. Weinberg & Witten 1980, [“Limits on massless particles”](https://hep.physics.uoc.gr/Erasmus-IP-2013/files/lectures/chiral-symmetry/Weinberg-Witten.pdf), Phys. Lett. B 96, 59–62. **Opened.** Theorems 1–2, Eqs. (1)–(7), and footnote 3.
 
 ## Assumptions and scope
 1. Flat space with exact Poincaré invariance, and one-particle states of definite helicity.
@@ -50,4 +50,4 @@ Ask which of these holds, after [2]'s list:
 - **Curved backgrounds:** not covered directly. [2] expects a de Sitter analogue to face the same choice.
 - **Extensions:** [1] extends the argument to theories without a gauge-invariant stress tensor and concludes that massless particles interacting with gravity in Minkowski space have spin at most two.
 - **Essay:** [2] is an essay. Its size estimates for (d), and its use of cosmic-ray limits, are arguments rather than theorems.
-- **Attribution:** [4] was not opened, so its exact wording and any extra conditions are not checked.
+- **Forward limit:** [4, p. 60, footnote 3] defines the charge and momentum through a limit from nonzero spacelike momentum transfer. Using the matrix element evaluated at exactly zero transfer instead would require an additional continuity assumption.
