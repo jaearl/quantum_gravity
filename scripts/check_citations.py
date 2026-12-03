@@ -80,6 +80,7 @@ def citations(path: Path) -> list[tuple[int, str, str]]:
 
 def fetch(ids: list[str]) -> dict[str, dict]:
     got: dict[str, dict] = {}
+    asked: list[str] = []  # ids in batches arXiv answered; only these can be called missing
     for k in range(0, len(ids), 100):
         batch = ids[k:k + 100]
         url = "https://export.arxiv.org/api/query?max_results=%d&id_list=%s" % (len(batch), ",".join(batch))
@@ -96,6 +97,7 @@ def fetch(ids: list[str]) -> dict[str, dict]:
                 time.sleep(5)
         if root is None:
             continue
+        asked += batch
         for entry in root.findall(ATOM + "entry"):
             eid = entry.findtext(ATOM + "id", "")
             m = re.search(r"abs/(.+?)(v\d+)?$", eid)
@@ -106,7 +108,7 @@ def fetch(ids: list[str]) -> dict[str, dict]:
             authors = [" ".join((a.findtext(ATOM + "name") or "").split()) for a in entry.findall(ATOM + "author")]
             got[ident] = {"title": title, "authors": authors, "published": (entry.findtext(ATOM + "published") or "")[:10]}
         time.sleep(3)  # arXiv asks for a pause between calls
-    for ident in ids:
+    for ident in asked:
         got.setdefault(ident, {"missing": True})
     return got
 
