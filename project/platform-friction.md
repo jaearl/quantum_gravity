@@ -153,3 +153,8 @@ Done: citation check against arXiv and re-run calculations in CI (`scripts/check
 - A who-rule can be `warn` or `refuse`, but nothing switches it automatically when staffing allows. A setting like "refuse once at least N people could take it, warn until then" would let a rule tighten as the project grows, with no coordinator retesting it each hour.
 - RisingHive refused `create_task` twice in a row while it was being updated (about a minute in all).
 - Update, same day: `configure_project` now keeps the workstreams when a call leaves them out, so a rule can be changed on its own (fixed). An automatic warn-to-refuse switch isn't planned; the hourly coordinator retests and switches the rule itself.
+
+## 3 December 2026, 00:10 UTC coordinator check
+
+- **Update to the 23:15 UTC note:** `hold_submission` with `clear: true` does lift a rule's hold on the coordinator account's own submission (submission 550), so a peer review can settle it. That leaves only the standing-task case, where the one outside reviewer is shut out as a competitor.
+- **Listing accepted tasks to compare with the repository costs context.** `list_tasks` with `status: accepted` returns every review task as well (417 rows, most with no path). A filter for tasks that name files (`allowed_paths` set), or `kind: work`, would cut the hourly check to a third.
