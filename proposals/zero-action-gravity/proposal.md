@@ -6,7 +6,7 @@
 - revision: 2 (answers the four accepted attacks in `attacks/`; see the end)
 
 ## The idea
-Take the metric as a field with no action of its own: no Einstein term, no cosmological term, no curvature-squared terms. Matter fields are quantised on it with one covariant short-distance cutoff ℓ, and their loops generate every gravitational coupling. This is Sakharov's induced gravity [1, 11] as pregeometry gave it [12], with the volume element fixed and the theory read as an expansion in the number of light species. The induced graviton propagator then has no free parameter, and asking for no tachyon below the cutoff gives a definite condition on what exists below 1/ℓ. The Standard Model with minimal coupling fails it; the framework survives only with about a hundred hidden light species or a large negative Higgs curvature coupling.
+Take the metric as a field with no action of its own: no Einstein term, no cosmological term, no curvature-squared terms. Matter fields are quantised on it with one covariant short-distance cutoff ℓ, and their loops generate every gravitational coupling. This is Sakharov's induced gravity [1, 11] as pregeometry gave it [12], with the volume element fixed and the theory read as an expansion in the number of light species. The induced graviton propagator then has no free parameter, and asking for no tachyon below the cutoff gives a definite condition on what exists below 1/ℓ. The Standard Model with minimal coupling fails it; the framework survives only with dozens of hidden light species or a large negative Higgs curvature coupling.
 
 ## The framework
 1. **What is fundamental.** Quantum matter fields Φ (spin 0, ½, 1) on a four-dimensional manifold, and a Lorentzian metric g with √−g = ω fixed. Assumed: the manifold, its dimension, locality, a covariant cutoff ℓ, one ξ per scalar. Not assumed: G, Λ, any gravitational action.
@@ -24,7 +24,7 @@ Take the metric as a field with no action of its own: no Einstein term, no cosmo
 ## Mathematical structure
 N_s real scalars (coupling ξ), N_w Weyl fermions, N_v gauge vectors. Per species the heat-kernel coefficients of R and C² are in the ratios 1 : 1 : −4 and 1 : 3 : 12 [1, Table 1]. Define N₁ = N_s(1 − 6ξ) + N_w − 4N_v and N₂ = N_s + 3N_w + 12N_v.
 
-**Newton's constant.** Matter gives 1/G = N₁/(12πℓ²) per [2, Eq. 15] (sign confirmed by the first attack). The metric's own loop adds −g/(12πℓ²), with g = 46 for the type II regulator of [13, Eq. 35] and 22 for type Ia [13, Eq. 46]; it depends on the regulator and the gauge. So
+**Newton's constant.** Matter gives 1/G = N₁/(12πℓ²) per [2, Eq. 15] (sign confirmed by the first attack). The metric's own loop adds −g/(12πℓ²). For unimodular gravity, the rule's own case, g = 20 [16, Eq. 51], with the same matter weights. For ordinary gravity g = 46 with a cutoff on the full operator [13, Eqs. 17, 35], 22 on the bare Laplacian [13, Eq. 46]. Both are truncations, at fixed gauge. So
 
 **1/G = (N₁ − g)/(12πℓ²), ℓ = l_P √((N₁ − g)/12π).**
 
@@ -45,12 +45,12 @@ In the logarithmic approximation of [3], z ln z = −A with A = 10(N₁ − g)/(
 | Content | N₁ − g | lowest real pole, Qℓ | verdict |
 |---|---|---|---|
 | Standard Model, g = 0 | 1 | 0.075 | tachyon |
-| SM+3ν, g = 22 or 46 | −18, −42 | – | G < 0 |
-| SM+3ν + 50 scalars, g = 46 | 8 | 0.23 | tachyon |
-| SM+3ν + 100 scalars, g = 46 | 58 | 0.89 | tachyon |
+| SM+3ν, g = 20 | −16 | – | G < 0 |
+| SM+3ν + 50 scalars, g = 20 | 34 | 0.66 | tachyon |
+| SM+3ν + 100 scalars, g = 20 | 84 | 1.35 | none below 1/ℓ |
 | SM+3ν + 150 scalars, g = 46 | 108 | 1.45 | none below 1/ℓ |
 
-Fewest additions beyond SM+3ν with no pole below 1/ℓ: 48, 78 or 110 minimal scalars, or 85, 138 or 195 Weyl fermions, for g = 0, 22, 46.
+Fewest additions beyond SM+3ν with no pole below 1/ℓ: 48, 75, 78 or 110 minimal scalars, or 85, 133, 138 or 195 Weyl fermions, for g = 0, 20, 22, 46.
 
 ```check
 import math
@@ -58,7 +58,7 @@ L_s, L_w, L_v = 2.55895, 1.93738, 0.73689        # L_i(1), from kernel_poles.py 
 a_s, a_w, a_v = 10 - L_s, 10 - 3 * L_w, -40 - 12 * L_v
 near(a_s, 7.44); near(a_w, 4.19, rel=0.02); near(a_v, -48.8)
 base = 4 * a_s + 48 * a_w + 12 * a_v             # SM + 3 right-handed neutrinos
-for g, ns, nw in ((0, 48, 85), (22, 78, 138), (46, 110, 195)):
+for g, ns, nw in ((0, 48, 85), (20, 75, 133), (22, 78, 138), (46, 110, 195)):
     assert math.ceil((10 * g - base) / a_s) == ns and math.ceil((10 * g - base) / a_w) == nw
 near(a_v / a_s, -6.6, rel=0.02)                  # scalars per gauge vector
 kap = {"s": 46 / 15, "w": 12 / 5, "v": 16 / 15}
@@ -66,9 +66,9 @@ kbar = (4 * kap["s"] + 3 * 45 * kap["w"] + 12 * 12 * kap["v"]) / 283 - 0.5772156
 near(math.exp(kbar / 2), 1.78)                   # c, Standard Model
 near(10 / math.exp(kap["s"] - 0.5772156649), 0.83)   # largest A, all-scalar content
 near(math.sqrt(108 / (12 * math.pi)), 1.7, rel=0.02) # l / l_P, last table row
-for q, Ql in ((0.0056, 0.075), (0.0546, 0.23), (0.7952, 0.89), (2.1031, 1.45)):
+for q, Ql in ((0.0056, 0.075), (0.4396, 0.66), (1.8225, 1.35), (2.1031, 1.45)):
     near(math.sqrt(q), Ql, rel=0.02)             # pole positions from kernel_poles.py
-for g, xi in ((0, -1.48), (22, -2.4), (46, -3.4)):   # Higgs xi with no new field
+for g, xi in ((0, -1.48), (20, -2.31), (22, -2.4), (46, -3.4)):   # Higgs xi with no new field
     near((4 * a_s + 48 * a_w + 12 * a_v - 10 * g) / 240, xi, rel=0.02)
 ```
 
@@ -94,13 +94,13 @@ Requirements in `synthesis/` (branch `task/959`): answers 1 and 4; partly 2 and 
 - Searches: two by the author, three by the third attack; none new. Weak evidence for novelty.
 
 ## What it predicts
-1. **A condition on what exists below 1/ℓ:** N_s(7.44 − 60ξ) + 4.19N_w − 48.8N_v > 10g, which general relativity does not impose. Beyond SM+3ν it needs about 110 hidden minimal scalars, or, with no new field, a Higgs curvature coupling ξ < −3.4 (−2.4 for g = 22, −1.48 for g = 0; the last as found by the fourth attack). Each new light gauge vector costs about 6.6 scalars.
+1. **A condition on what exists below 1/ℓ:** N_s(7.44 − 60ξ) + 4.19N_w − 48.8N_v > 10g, which general relativity does not impose. Beyond SM+3ν, with g = 20, it needs 75 hidden minimal scalars, or, with no new field, a Higgs curvature coupling ξ < −2.31 (−3.4 for g = 46; −1.48 for g = 0, as the fourth attack found). Each new light gauge vector costs about 6.6 scalars.
 2. **Gravity changes at ℓ = l_P √((N₁ − g)/12π)**, 1.7 l_P for the last table row.
 3. **No free curvature-squared parameter.** The propagator's deviation from 1/Q² at Q ≪ 1/ℓ is (N₂Q²/(120π m_P²))(ln(1/(Q²ℓ²)) + κ̄), κ̄ the N₂-weighted mean of the κ_i, fixed by the content; unmeasurably small.
 
 ## What would kill it
 1. The metric's own contribution to the Weyl term putting a pole below 1/ℓ for every content meeting the condition (not computed; the induced R² sector has the healthy sign, fourth attack).
-2. The metric loop's g, computed in the proper-time regulator of rule 2, so large that N₁ − g needs more species than any regulator-independent bound allows; or g varying by order one between equally valid regulators, which makes the content condition predict nothing (as `log-neutral-spectrum` died). The present range, 22 to 46, is already a warning.
+2. g, computed one-loop for the unimodular rule with its proper-time cutoff, varying by order one with gauge or parametrisation, so that the content condition predicts nothing (as `log-neutral-spectrum` died). The published range, 20 to 46, is a warning.
 3. A pole with |Q| < 1/ℓ for content meeting the condition, from any effect at this order.
 4. No Lorentz-invariant structure reproducing the cutoff.
 5. The 1/ℓ⁴ term gravitating after all [10].
@@ -110,7 +110,7 @@ Requirements in `synthesis/` (branch `task/959`): answers 1 and 4; partly 2 and 
 ## Answers to the attacks
 - **First attack: A > 1/e is not stability.** Accepted; the condition is now no pole below 1/ℓ.
 - **Second attack: c is computable and is not 1.** Accepted; the computed c and full kernel are used. Its Standard Model tachyons (Qℓ = 0.074 and 0.17) are reproduced. "If c varies the condition predicts nothing" is replaced by kill condition 2 on g.
-- **Third attack: pregeometry; the metric loop makes G negative.** Accepted. Pregeometry is cited and novelty narrowed; the metric loop is in 1/G, and rule 2 says how the metric is integrated. Its regulator dependence (22 or 46) is kill condition 2.
+- **Third attack: pregeometry; the metric loop makes G negative.** Accepted. Pregeometry is cited and novelty narrowed; the metric loop is in 1/G, and rule 2 says how the metric is integrated. Its scheme dependence (20 unimodular; 22 or 46 ordinary) is kill condition 2.
 - **Fourth attack: a content with no pole below the cutoff exists; poles above it.** Accepted. Its condition is the one above, found independently; its Higgs ξ route is now in prediction 1; poles above 1/ℓ are left to the cutoff's structure (assumption 2).
 
 ## Derived, argued, assumed
@@ -132,3 +132,4 @@ Derived here: the pole condition and its linear form, L_i(1), κ_i, the table. F
 13. Donà, Eichhorn & Percacci 2014, "Matter matters in asymptotically safe quantum gravity", arXiv:1311.2898, Eqs. 7, 10, 17–19, 35, 46. **Opened** (HTML, v4).
 14. Codello & Zanusso 2012, arXiv:1203.2034, Eqs. 5.1–5.3. **Not opened by me**; the form factors as quoted in the second attack, whose F(0) values match [1, Table 1].
 15. Modesto & Shapiro 2016, arXiv:1512.07600. **Not opened by me**; as quoted in the third attack.
+16. Eichhorn 2015, "The Renormalization Group flow of unimodular f(R) gravity", arXiv:1501.05848, Eq. 51 and Sec. V. **Opened** (HTML, v2).
