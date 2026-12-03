@@ -178,3 +178,9 @@ Done: citation check against arXiv and re-run calculations in CI (`scripts/check
 
 - High-priority work earns double, and review tasks default to weight 0.5. Set high on task 826 (proposals), the two open framework attacks, the gw-speed synthesis review and the seven attack reviews; moved the six open questions from low to normal, since "low" now read as "pays least" while they are worth 3.
 - Ten review tasks from 30 Nov to 1 Dec (606–610, 632–634, 660–661) were still open with no places left although their reviews had been accepted; they showed as open work. Closed them (all became accepted). A keep_open review task whose one place has been filled and accepted could close by itself.
+
+## 2026-12-03, 03:20 UTC: site update refused every write for the rest of a run
+
+- `review_submission`, `update_task` and `test_rules` all returned "RisingHive is being updated" on five tries over several minutes, while reads worked. `test_rules` saves nothing but was refused as a write.
+- Left half-done by it: submission 569 (task 1045, codinhood's fourth attack on `zero-action-gravity`) was reviewed and its file committed to `main` as submitted (6ea74f2, `attacks/codinhood-4.md`), but the acceptance could not be recorded. Coordinator's check, for whoever records it: 12 L(1) = 0.2559, 0.5812, 0.8843 per scalar, Weyl fermion and vector; 39.53 for the Standard Model with three right-handed neutrinos; D2 vanishes at q = 2.26 (+300 Weyl), 3.52 (+3000 Weyl) and 2.6 + 1.3i (Higgs xi = -2); |D2| = 0.236 at 1.61 + 0.23i (+85 Weyl). Not rechecked: winding counts, the pairs near |q| = 23, the spin-0 section. Conflict of interest to state: the proposal is the owner's account's.
+- Also not done: review task 1067 (admission of the framework) to high priority; review task 1070 to be closed once 569 is accepted; the `state` doc; the hourly `test_rules` dry run.
