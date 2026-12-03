@@ -11,6 +11,14 @@ For two slow, spinless masses far apart, general relativity treated as an effect
 
 The second term is classical and depends on how the potential is defined. The third is quantum. Computed: it is about 3.4 × 10⁻⁴⁰ at r = 1 fm, so [1] calls it too small to observe.
 
+```check
+# Size of the quantum term in the bracket at r = 1 fm (CODATA 2018 constants).
+import math
+G, hbar, c = 6.67430e-11, 1.054571817e-34, 2.99792458e8   # SI
+r = 1e-15                                                 # m, 1 fm
+near(41 / (10 * math.pi) * G * hbar / (c**3 * r**2), 3.4e-40, rel=0.02)
+```
+
 ## Why it constrains quantum gravity
 The correction comes from non-analytic terms (√(−q²) and q² ln(−q²)) due to massless particles at low energy. [1] says it is uniquely predicted for any quantum theory of gravity that reduces to general relativity in that limit; [3] says the same for theories with the same low-energy degrees of freedom. It is a rare definite number to match.
 
