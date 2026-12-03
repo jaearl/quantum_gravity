@@ -1465,6 +1465,13 @@
   ],
   "published": "2014-07-22"
  },
+ "1409.2509": {
+  "title": "Emergent Gravity requires (kinematic) non-locality",
+  "authors": [
+   "Donald Marolf"
+  ],
+  "published": "2014-09-08"
+ },
  "1409.3089": {
   "title": "Enhanced Ultraviolet Cancellations in N = 5 Supergravity at Four Loop",
   "authors": [
@@ -12884,6 +12891,13 @@
   ],
   "published": "2006-07-17"
  },
+ "hep-th/0608013": {
+  "title": "Instantons and Emergent Geometry",
+  "authors": [
+   "Hyun Seok Yang"
+  ],
+  "published": "2006-08-02"
+ },
  "hep-th/0608210": {
   "title": "Loop Quantum Gravity: An Inside View",
   "authors": [
@@ -12899,6 +12913,13 @@
    "Matilde Marcolli"
   ],
   "published": "2006-10-23"
+ },
+ "hep-th/0611174": {
+  "title": "Emergent Gravity from Noncommutative Spacetime",
+  "authors": [
+   "Hyun Seok Yang"
+  ],
+  "published": "2006-11-16"
  },
  "hep-th/0702112": {
   "title": "Three-Loop Superfiniteness of N=8 Supergravity",

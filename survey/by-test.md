@@ -46,7 +46,7 @@ Library entry: [weinberg-witten](../constraints/weinberg-witten.md) (theorem, re
 | [Causal dynamical triangulations](causal-dynamical-triangulations/weinberg-witten.md) | not-addressed | I found no published paper that applies the Weinberg–Witten theorem to causal dynamical triangulations. |
 | [Causal sets](causal-sets/weinberg-witten.md) | not-addressed | I found no published work that applies the Weinberg–Witten theorem to causal set theory. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/weinberg-witten.md) | partial | **The theorem's assumptions do not hold.** It needs exact Poincaré invariance and a Lorentz-covariant, conserved T_{μν}. |
-| Non-commutative geometry | open |  |
+| [Non-commutative geometry](non-commutative-geometry/weinberg-witten.md) | contested | **Spectral action (Connes' strand).** I found no paper in this strand that names the theorem. |
 | [Supergravity](supergravity/weinberg-witten.md) | partial | **Escape (b), stated for both of supergravity's high-spin fields.** [1] re-derives the theorem: for spin s > 1 the forward matrix element of a Lorentz-tensor T_{μν} must vanish [1, Eq. 14]. |
 
 ## Bekenstein–Hawking entropy
