@@ -51,7 +51,9 @@ def report(name, Ns, Nw, Nv, xi=0.0, c=1.0):
         print(f"  c would have to be below {math.sqrt(10*N1*math.e/N2):.2f} to remove it")
     else:
         z = complex_root(A)
-        print(f"  no tachyon; nearest pole z = {z:.3f}, |Q| = {math.sqrt(abs(z))*c:.2f}/l")
+        # Re p^2 = -mu^2 Re z: negative while Re z > 0, i.e. for A < pi/2
+        print(f"  no real tachyon; complex pole z = {z:.3f}, |Q| = {math.sqrt(abs(z))*c:.2f}/l, "
+              f"Re p^2 {'< 0' if z.real > 0 else '>= 0'} (A {'<' if A < math.pi/2 else '>='} pi/2)")
 
 
 report("Standard Model", 4, 45, 12)
@@ -60,7 +62,7 @@ report("SM + 3 nu_R, Higgs xi = 1/6", 4, 48, 12, xi=1 / 6)
 for extra in range(0, 20):
     N1, N2 = 4 + 48 + extra - 48, 4 + 3 * (48 + extra) + 144
     if 10 * N1 / N2 > 1 / math.e:
-        print(f"fewest extra Weyl fermions beyond SM + 3 nu_R with no tachyon (c = 1): {extra}")
+        print(f"fewest extra Weyl fermions beyond SM + 3 nu_R with no real tachyon (c = 1): {extra}")
         report("  that content", 4, 48 + extra, 12)
         break
 for extra in range(0, 20):
@@ -68,3 +70,10 @@ for extra in range(0, 20):
     if 10 * N1 / N2 > 1 / math.e:
         print(f"fewest extra real scalars instead (c = 1): {extra}")
         break
+for kind, d1, d2 in (("Weyl fermions", 1, 3), ("real scalars", 1, 1)):
+    for extra in range(0, 500):
+        N1, N2 = 4 + extra * d1, 292 + extra * d2
+        if 10 * N1 / N2 >= math.pi / 2:
+            print(f"fewest extra {kind} beyond SM + 3 nu_R for A >= pi/2, so Re p^2 >= 0 (c = 1): {extra}")
+            break
+print(f"A >= pi/2 means N1/N2 >= pi c^2/20 = {math.pi/20:.4f} c^2")
