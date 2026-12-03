@@ -13,6 +13,29 @@ Give particle a its own coupling κ_a. Under E_{μν} → E_{μν} + Λ_μ q_ν 
 
 **Premise, not a theorem:** that gravity's low-energy excitation is such a particle.
 
+```check
+# The change of the soft factor under E -> E + Lambda q + q Lambda, worked out
+# component by component and compared with 2 Lambda . sum_a kappa_a k_a.
+# The momenta are arbitrary test values (the identity holds for any); signature (-,+,+,+).
+eta = [-1, 1, 1, 1]
+dot = lambda a, b: sum(eta[i] * a[i] * b[i] for i in range(4))
+q = [1.0, 0.0, 0.0, 1.0]                      # soft momentum, q.q = 0
+Lam = [0.3, 0.7, -0.4, 0.3]                   # Lambda.q = 0
+assert dot(q, q) == 0 and abs(dot(Lam, q)) < 1e-12
+ks = [[2.0, 0.5, 1.0, -0.3], [3.0, -1.2, 0.4, 0.9], [1.5, 0.2, -0.8, 0.6]]
+ks.append([-sum(k[i] for k in ks) for i in range(4)])    # sum_a k_a = 0
+dE = [[Lam[m] * q[n] + Lam[n] * q[m] for n in range(4)] for m in range(4)]
+low = lambda k: [eta[i] * k[i] for i in range(4)]
+def change(kappas):                           # sum_a kappa_a dE_{mu nu} k^mu k^nu / (q.k)
+    return sum(kap * sum(dE[m][n] * low(k)[m] * low(k)[n] for m in range(4) for n in range(4)) / dot(q, k)
+               for kap, k in zip(kappas, ks))
+kappas = [1.0, 0.7, 1.3, 2.1]                 # unequal couplings
+stated = 2 * dot(Lam, [sum(kap * k[i] for kap, k in zip(kappas, ks)) for i in range(4)])
+assert abs(stated) > 0.1                      # does not vanish for unequal couplings
+near(change(kappas), stated, rel=1e-9)
+near(change([1.0] * 4), 0.0, abs=1e-9)        # equal couplings: vanishes by momentum conservation
+```
+
 ## Why it constrains quantum gravity
 A Lorentz-invariant theory with a graviton must couple it universally, with nothing left to choose. A theory without one at low energy must explain why gravity looks as if it had one.
 
