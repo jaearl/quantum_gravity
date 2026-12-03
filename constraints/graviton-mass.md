@@ -49,3 +49,13 @@ The solar-system bound applies only if the theory predicts the Yukawa form, and 
 - **Priors:** [1] uses a prior flat in mass; [6] changes sixfold with prior.
 - **Pulsars:** [6] says its pulsars lie inside the Milky Way's Vainshtein radius, where its calculation is uncertain.
 - **Newer bounds:** none from gravitational-wave detectors found on 30 November 2026; [4] says the test is being revised, so one is likely (judgment).
+
+```check
+# Statement: Compton wavelength from the mass bound of [1].
+h, c, e = 6.62607015e-34, 2.99792458e8, 1.602176634e-19   # SI, exact by definition
+m_g = 1.92e-23                         # eV/c^2, [1]
+lam_km = h * c / (m_g * e) / 1e3       # lambda = h/(m_g c), km
+near(lam_km, 6.5e13, rel=0.01)
+# Caveats: [6]'s bound under a flat prior over its bound under a log-flat prior.
+near(3.1e-20 / 5.2e-21, 6, rel=0.02)   # "changes sixfold with prior"
+```
