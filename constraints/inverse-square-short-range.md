@@ -32,6 +32,19 @@ Derive the non-relativistic potential between two masses at 10 µm–10 mm. Extr
 
 Equivalents quoted by [1]: dilaton or heavy-graviton mass above 5.1 meV (computed check: ħc/38.6 µm = 5.11 meV); largest extra dimension, toroidal radius below 30 µm.
 
+```check
+from math import pi
+
+# Exact SI definitions of h (J s), c (m/s), and the electronvolt (J).
+h = 6.62607015e-34
+c = 299792458
+joules_per_eV = 1.602176634e-19
+range_m = 38.6e-6  # Lee et al. [1], gravitational-strength Yukawa bound
+rest_energy_J = h * c / (2 * pi * range_m)
+rest_energy_meV = 1000 * rest_energy_J / joules_per_eV
+near(rest_energy_meV, 5.11, abs=0.005, rel=0)
+```
+
 ## Caveats
 - **One experiment:** 38.6 µm is not independently replicated as far as I found. [4] gives HUST's 2020 gap as 210 µm, so it probes larger separations.
 - **Systematics:** the 120ω signal needed a magnetic correction of roughly 1% [1]. An earlier version of the apparatus hinted at an unidentified systematic, and that result was not published [1].
