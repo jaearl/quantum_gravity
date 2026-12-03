@@ -11,6 +11,25 @@ A stationary black hole radiates as a black body at T = κ/2π (G = c = ħ = k_B
 
 Computed: 6.2 × 10⁻⁸ K for one solar mass; it equals the 2.7255 K microwave background at about 4.5 × 10²² kg. The flux at infinity is a Planck spectrum multiplied by a frequency-dependent transmission (greybody) factor [2, Eq. 11].
 
+```check
+from math import log10, pi
+
+# SI defining constants and CODATA G: https://physics.nist.gov/cuu/Constants/
+c = 299792458             # m/s
+h = 6.62607015e-34        # J s
+k_B = 1.380649e-23        # J/K
+G = 6.67430e-11           # m^3/(kg s^2)
+# IAU 2015 Resolution B3 nominal solar mass parameter, m^3/s^2
+solar_GM = 1.3271244e20   # https://arxiv.org/abs/1510.07674
+solar_mass = solar_GM / G
+temperature_times_mass = (h / (2*pi)) * c**3 / (8*pi*G*k_B)
+near(temperature_times_mass / solar_mass, 6.2e-8, rel=0.008)
+near(temperature_times_mass / 2.7255, 4.5e22, rel=0.008)
+# The inverse surface gravity is quoted only to order of magnitude in seconds.
+inverse_kappa_seconds = 4 * solar_GM / c**3
+near(10**round(log10(inverse_kappa_seconds)), 1e-5)
+```
+
 ## Why it constrains quantum gravity
 The result uses only quantum fields outside the horizon and no gravitational field equations [1], so a theory with ordinary fields and horizons should reproduce it. It also fixes the ¼ in `bh-entropy`.
 
