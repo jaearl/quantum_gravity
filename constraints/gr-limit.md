@@ -7,6 +7,22 @@
 ## Statement
 At curvatures and energies far below the Planck scale, gravity agrees with classical general relativity in every test listed here. Its tightest radiative test, the double pulsar's orbital decay, gives observed/predicted = **0.999963 ± 0.000063** (2021; 1.3 × 10⁻⁴ at 95% confidence) [1, abstract, Eq. 48]. For slow motion and weak fields this implies Newton's V = −Gm₁m₂/r.
 
+```check
+from math import hypot
+
+# Kramer et al., Sec. VI B 2: corrected orbital decay and Eq. 47 prediction.
+# Both rates are in units of 10^-12, which cancel in the ratio.
+observed, sigma_obs = -1.247782, 0.000079
+predicted = -1.247827
+ratio = observed / predicted
+near(ratio, 0.999963, abs=1e-6, rel=0)  # inputs rounded in the paper
+for sigma_pred in (0.000006, 0.000007):
+    sigma_ratio = hypot(sigma_obs, ratio * sigma_pred) / abs(predicted)
+    near(sigma_ratio, 0.000063, abs=0.0000006, rel=0)
+    # The reported 95% precision is approximately two standard errors.
+    near(2 * sigma_ratio, 1.3e-4, abs=5e-6, rel=0)
+```
+
 "Recovered" means (judgment, after [2]):
 1. **Fields:** a metric, with any other long-range field decoupled or hidden enough to pass tests.
 2. **Action:** (2/κ²)R plus higher powers of curvature, κ² = 32πG [2, Eq. 2], whose effects are suppressed at low momentum.
