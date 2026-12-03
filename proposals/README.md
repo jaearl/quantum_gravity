@@ -14,3 +14,4 @@ Every proposal, live or dead. Before writing a new one, look here and search thi
 | [one-length](one-length/proposal.md) | One length: horizon entropy fixes how much Λ fluctuates in causal set theory | note | speculative | attacked; no outcome recorded | [2](one-length/attacks/) |
 | [rotating-ringdown-estimate](rotating-ringdown-estimate/proposal.md) | The ringdown of a rotating quantum-corrected black hole | note | speculative | attacked; no outcome recorded | [3](rotating-ringdown-estimate/attacks/) |
 | [ww-asymptotic-safety](ww-asymptotic-safety/proposal.md) | How asymptotic safety escapes the Weinberg–Witten theorem | note | speculative | attacked; no outcome recorded | [1](ww-asymptotic-safety/attacks/) |
+| [zero-action-gravity](zero-action-gravity/proposal.md) | Zero-action gravity: the metric has no action, and the loops of many light species supply all of it | framework | speculative | attacked; no outcome recorded | [4](zero-action-gravity/attacks/) |

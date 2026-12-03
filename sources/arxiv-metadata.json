@@ -152,6 +152,15 @@
   ],
   "published": "2008-02-15"
  },
+ "0803.1836": {
+  "title": "Quantum gravity at a TeV and the renormalization of Newton's constant",
+  "authors": [
+   "Xavier Calmet",
+   "Stephen D. H. Hsu",
+   "David Reeb"
+  ],
+  "published": "2008-03-12"
+ },
  "0804.3566": {
   "title": "Derivation of a Vacuum Refractive Index in a Stringy Space-Time Foam Model",
   "authors": [
@@ -951,6 +960,13 @@
   ],
   "published": "2012-02-02"
  },
+ "1202.1859": {
+  "title": "Environment-Dependent Fundamental Physical Constants in the Theory of General Inconstancy",
+  "authors": [
+   "Hidezumi Terazawa"
+  ],
+  "published": "2012-02-09"
+ },
  "1202.3780": {
   "title": "A New Class of Four-Dimensional N=1 Supergravity with Non-minimal Derivative Couplings",
   "authors": [
@@ -978,6 +994,14 @@
    "S. Meljanac"
   ],
   "published": "2012-03-07"
+ },
+ "1203.2034": {
+  "title": "On the non-local heat kernel expansion",
+  "authors": [
+   "A. Codello",
+   "O. Zanusso"
+  ],
+  "published": "2012-03-09"
  },
  "1204.5122": {
   "title": "Entropy of Non-Extremal Black Holes from Loop Gravity",
@@ -1488,6 +1512,14 @@
   ],
   "published": "2014-09-10"
  },
+ "1409.3573": {
+  "title": "A note on classical and quantum unimodular gravity",
+  "authors": [
+   "Antonio Padilla",
+   "Ippocratis D. Saltas"
+  ],
+  "published": "2014-09-11"
+ },
  "1410.0632": {
   "title": "Scale-dependent homogeneity measures for causal dynamical triangulations",
   "authors": [
@@ -1543,6 +1575,14 @@
    "J. Jurkiewicz"
   ],
   "published": "2014-11-27"
+ },
+ "1412.1895": {
+  "title": "Entanglement entropy of electromagnetic edge modes",
+  "authors": [
+   "William Donnelly",
+   "Aron C. Wall"
+  ],
+  "published": "2014-12-05"
  },
  "1412.7546": {
   "title": "SL(2,C) Chern-Simons Theory, a non-Planar Graph Operator, and 4D Loop Quantum Gravity with a Cosmological Constant: Semiclassical Geometry",
@@ -1797,6 +1837,14 @@
    "Burkhard U. W. Schwab"
   ],
   "published": "2015-12-08"
+ },
+ "1512.07600": {
+  "title": "Superrenormalizable quantum gravity with complex ghosts",
+  "authors": [
+   "Leonardo Modesto",
+   "Ilya L. Shapiro"
+  ],
+  "published": "2015-12-23"
  },
  "1512.08997": {
   "title": "Phenomenology of Causal Dynamical Triangulations",
@@ -2053,6 +2101,16 @@
    "F. F. Faria"
   ],
   "published": "2017-07-27"
+ },
+ "1708.01485": {
+  "title": "Graviton propagator, renormalization scale and black-hole like states",
+  "authors": [
+   "X. Calmet",
+   "R. Casadio",
+   "A. Yu. Kamenshchik",
+   "O. V. Teryaev"
+  ],
+  "published": "2017-08-04"
  },
  "1709.00064": {
   "title": "Suppression of non-manifold-like sets in the causal set path integral",
@@ -5317,6 +5375,15 @@
    "Jakub Gizbert-Studnicki"
   ],
   "published": "2022-07-11"
+ },
+ "2207.08499": {
+  "title": "Unimodular Gravity vs General Relativity: A status report",
+  "authors": [
+   "Raúl Carballo-Rubio",
+   "Luis J. Garay",
+   "Gerardo García-Moreno"
+  ],
+  "published": "2022-07-18"
  },
  "2209.00327": {
   "title": "Path integral suppression of badly behaved causal sets",
@@ -12194,6 +12261,13 @@
   ],
   "published": "2001-02-21"
  },
+ "gr-qc/0204062": {
+  "title": "Sakharov's induced gravity: a modern perspective",
+  "authors": [
+   "Matt Visser"
+  ],
+  "published": "2002-04-19"
+ },
  "gr-qc/0204094": {
   "title": "Runaway dilaton and equivalence principle violations",
   "authors": [
@@ -12493,6 +12567,13 @@
    "G. 't Hooft"
   ],
   "published": "1993-10-19"
+ },
+ "gr-qc/9404039": {
+  "title": "Black Hole Entropy and Induced Gravity",
+  "authors": [
+   "Ted Jacobson"
+  ],
+  "published": "1994-04-19"
  },
  "gr-qc/9603021": {
   "title": "Quasinormal modes of maximally charged black holes",
@@ -12967,6 +13048,21 @@
   ],
   "published": "1994-01-14"
  },
+ "hep-th/9503016": {
+  "title": "Black Hole Entropy and Entropy of Entanglement",
+  "authors": [
+   "Daniel Kabat"
+  ],
+  "published": "1995-03-03"
+ },
+ "hep-th/9506066": {
+  "title": "Renormalization of Black Hole Entropy and of the Gravitational Coupling Constant",
+  "authors": [
+   "Finn Larsen",
+   "Frank Wilczek"
+  ],
+  "published": "1995-06-09"
+ },
  "hep-th/9601029": {
   "title": "Microscopic Origin of the Bekenstein-Hawking Entropy",
   "authors": [
@@ -13029,6 +13125,14 @@
    "Joseph Polchinski"
   ],
   "published": "1996-12-13"
+ },
+ "hep-th/9703178": {
+  "title": "Mechanism of Generation of Black Hole Entropy in Sakharov's Induced Gravity",
+  "authors": [
+   "V. P. Frolov",
+   "D. V. Fursaev"
+  ],
+  "published": "1997-03-25"
  },
  "hep-th/9711200": {
   "title": "The Large N Limit of Superconformal Field Theories and Supergravity",
