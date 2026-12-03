@@ -38,7 +38,7 @@ q L(q) increases on 0 < q ≤ 1 for each species (computed), so there is no pole
 
 **N_s(7.44 − 60ξ) + 4.19 N_w − 48.8 N_v > 10 g.**
 
-In the logarithmic approximation of [3], z ln z = −A with A = 10(N₁ − g)/(c²N₂), c² = exp(N₂-weighted mean of κ), c = 1.78 for the Standard Model; with minimal coupling A < 0.83, so A ≥ π/2 [3, Eq. 15] is never reached. With the full kernel, the complex poles found for the last table row lie at |Q|ℓ = 3.2 and 5.9 (a scan from 20 starting points). The fourth attack finds zeros above the cutoff for every content it tried, growing at about 1/ℓ; under assumption 2 they are not claimed either way, and a structure at ℓ that kept them would kill it (kill condition 4).
+In the logarithmic approximation of [3], z ln z = −A with A = 10(N₁ − g)/(c²N₂), c² = exp(N₂-weighted mean of κ), c = 1.78 for the Standard Model; with minimal coupling A < 0.83, so A ≥ π/2 [3, Eq. 15] is never reached. With the full kernel, a 20-point scan finds only the last row's real pole (Qℓ = 1.45); with 300 added scalars and g = 0, complex poles at |Q|ℓ = 3.2 and 5.9, as the fourth attack found. The fourth attack finds zeros above the cutoff for every content tried; under assumption 2 they are not claimed either way (kill condition 4).
 
 **Numbers** (`kernel_poles.py`; ξ = 0; SM+3ν = Standard Model with three right-handed neutrinos, N_s = 4, N_w = 48, N_v = 12):
 
