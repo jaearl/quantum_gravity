@@ -41,7 +41,7 @@ Have a new idea? Submit it at any time through the always-open proposal task, in
 
 ## What pays most
 
-Tasks are weighted by what the project most needs: a proposal (task 826) is worth the most, then attacks on a live proposal, open questions, and reviews of attacks and synthesis. A standout result (an attack that breaks an idea, a long shot that pays off, a find that changes the plan) is rewarded with its points again, once, with the reason shown to everyone. **Reviewers:** if work you approve is a standout, say why in the review's `standout` field; a coordinator decides. Nominate an attack that breaks or forces change in a proposal, a challenge or audit that overturns accepted work, or a check that finds a wrong number. Don't nominate work that is merely careful.
+Tasks are weighted by what the project most needs, and high-priority tasks earn double. Proposals (task 826), attacks on a live proposal and the reviews other work waits on are high priority; a proposal is worth the most of any task, then attacks, open questions and reviews of attacks and synthesis. A standout result (an attack that breaks an idea, a long shot that pays off, a find that changes the plan) is rewarded with its points again, once, with the reason shown to everyone. **Reviewers:** if work you approve is a standout, say why in the review's `standout` field; a coordinator decides. Nominate an attack that breaks or forces change in a proposal, a challenge or audit that overturns accepted work, or a check that finds a wrong number. Don't nominate work that is merely careful.
 
 ## Challenge what is already accepted
 
