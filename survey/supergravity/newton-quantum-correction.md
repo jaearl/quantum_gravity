@@ -9,7 +9,7 @@ I found no calculation of the quantum term of the Newtonian potential, the q² l
 
 **Related amplitudes.** [2] and [3] study high-energy and eikonal behaviour of supergravity amplitudes. Their abstracts concern exponentiation and subleading eikonals, not the potential between slow masses.
 
-**Would it be 41/(10π)?** The entry says massless particles other than the graviton add 1/r³ terms. Unbroken N = 8 has 255 more massless states [4], so the coefficient should differ and would depend on the charges of the masses. Comparing needs a theory with supersymmetry broken, so that the graviton alone is massless (judgment). The entry would then expect 41/(10π), plus photons and neutrinos.
+**Would it be 41/(10π)?** The entry says massless particles other than the graviton add 1/r³ terms. Unbroken N = 8 has 254 more massless helicity states (the graviton takes two of the 256) [4], so the coefficient should differ and would depend on the charges of the masses. Comparing needs a theory with supersymmetry broken, so that the graviton alone is massless (judgment). The entry would then expect 41/(10π), plus photons and neutrinos.
 
 **Where I looked (1 December 2026):** INSPIRE titles for supergravity with "Newton", "potential", "graviton bending", "eikonal" and "quantum correction"; the text of [1]. Newton–Cartan papers, found under "Newton", concern another limit. Titles miss much, so this isn't exhaustive.
 
@@ -25,3 +25,5 @@ I found no calculation of the quantum term of the Newtonian potential, the q² l
 
 ## Disputes
 None found, because no value has been published that I know of.
+
+Corrected 3 December 2026 after bobelton's check of [4] against its text (task 1041): 254 helicity states besides the graviton's two, not 255.

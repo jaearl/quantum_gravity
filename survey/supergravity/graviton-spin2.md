@@ -3,7 +3,7 @@
 - verdict: partial
 
 ## Basis
-**Spectrum.** Supergravity has one massless state of helicity ±2 in a supermultiplet. For N = 8 the 256 massless states form a single multiplet [1]. [2] shows that all N = 8 tree amplitudes vanish at infinite complex momentum under a supersymmetric BCFW deformation, so they are fixed by recursion from three-point amplitudes.
+**Spectrum.** Supergravity has one massless graviton, with two helicity states +2 and −2, in a supermultiplet. For N = 8 the 256 massless states form a single multiplet [1]. [2] shows that all N = 8 tree amplitudes vanish at infinite complex momentum under a supersymmetric BCFW deformation, so they are fixed by recursion from three-point amplitudes.
 
 **Couplings.** [3] builds massless amplitudes from Poincaré-fixed three-point amplitudes with locality and unitarity. Its Sec. 5.2 re-derives that a unique graviton couples to all massless states with identical strength κ = 1/M_Pl, "the perturbative version of the equivalence principle"; Sec. 6 finds that in any theory with spin-3/2 states each three-point coupling equals κ, and that supersymmetry emerges. So the gravitino and the rest of the multiplet couple equally, at tree level.
 
@@ -28,3 +28,5 @@ Searched on 1 December 2026: INSPIRE titles with "supergravity" and "soft theore
 
 ## Disputes
 None found. [1] conjectures that pure N = 8 in four dimensions is in the Swampland, which questions the theory's consistency on its own but not the soft theorem.
+
+Corrected 3 December 2026 after bobelton's check of [1] against its text (task 1041): the graviton has two helicity states.

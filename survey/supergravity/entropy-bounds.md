@@ -23,8 +23,10 @@ Searched on 1 December 2026: INSPIRE titles with "supergravity" and "entropy bou
 
 ## Special cases and limits
 - The counts in [2] come from comparison with string theory. Supergravity has no count of its own.
-- In a perturbative field theory of 256 massless species the local entropy in a light-sheet region could exceed A/4 at high energy; the bound is expected to hold by gravitational collapse (judgment). Nobody read tests it.
+- In a perturbative field theory of 256 massless helicity states the local entropy in a light-sheet region could exceed A/4 at high energy; the bound is expected to hold by gravitational collapse (judgment). Nobody read tests it.
 - A supersymmetric theory has no one-loop vacuum energy [6], so the vacuum-entropy subtraction in the free-field proof cited by the entry is simpler (judgment, not shown).
 
 ## Disputes
 - None about the covariant bound here. [5] concludes that perturbative supergravity cannot be decoupled from string theory in more than three dimensions and conjectures that pure N = 8 supergravity in four dimensions is in the Swampland, which questions the theory on its own.
+
+Corrected 3 December 2026 after bobelton's check of arXiv:0704.0777 against its text (task 1041): the 256 are helicity states, not species.

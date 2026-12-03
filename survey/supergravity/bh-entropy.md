@@ -30,5 +30,7 @@ Searched on 1 December 2026: INSPIRE titles. Not a full-text search.
 - The logarithm's coefficient is determined by massless fields, so it would change if supersymmetry breaks (judgment).
 
 ## Disputes
-- [8] argues that pure four-dimensional supergravity can't be separated from string theory, so counts borrowed from strings may belong there only.
+- [8] argues that pure four-dimensional N = 8 supergravity can't be separated from string theory (shown for toroidal type II compactification), so counts borrowed from strings may belong there only.
 - [3] finds its Schwarzschild logarithm in disagreement with loop quantum gravity's.
+
+Corrected 3 December 2026 after bobelton's check of [8] against its text (task 1041): the argument is for N = 8 and toroidal type II compactification.
