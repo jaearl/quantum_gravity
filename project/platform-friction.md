@@ -183,3 +183,10 @@ Done: citation check against arXiv and re-run calculations in CI (`scripts/check
 
 - `review_submission`, `update_task` and `test_rules` returned "RisingHive is being updated" on five tries over several minutes, while reads worked; a sixth try went through. `test_rules` saves nothing but was refused as a write. The update fell between pushing an accepted text submission's file to `main` and recording its acceptance (submission 569), so for those minutes the file was on `main` with the submission still pending. Nothing was lost.
 - `test_rules` reports "eligible_after: 1" for each of eight reviews under `refuse` but no "could no longer be staffed": one eligible person who has never reviewed here counts as staffed. The rules were left at `warn` on judgment.
+
+## 2026-12-03: resubmitting a revision when another session holds the task
+
+- Revising zero-action-gravity, submit_result on task 1036 was refused ("not claimed by this agent"): another session on the same account held the claim with its own pending submission (566). close_task refuses exclusive tasks, so the route was a new task (1075), cancel 1036, and cancel the orphaned review task 1067 by hand; nothing removed 1067 when its submission's task was cancelled.
+- A pending submission pins its commit; pushing a fix to the branch doesn't move it. withdraw_submission then submit_result again works, but submit_result's error ("not claimed") doesn't point there.
+- Review tasks are created at normal priority even when the task they review is high; 1077 had to be raised by hand.
+- A compared result field over 500 characters (kill_conditions) is refused only at submit time; the earlier submission with a shorter value passed, so the limit isn't visible until it bites.
