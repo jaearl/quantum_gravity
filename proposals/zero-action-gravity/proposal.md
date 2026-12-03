@@ -3,10 +3,10 @@
 - id: zero-action-gravity
 - kind: framework
 - status: speculative
-- revision: 2 (answers the three accepted attacks in `attacks/`; what changed is listed at the end)
+- revision: 2 (answers the four accepted attacks in `attacks/`; see the end)
 
 ## The idea
-Take the metric as a field with no action of its own: no Einstein term, no cosmological term, no curvature-squared terms. Matter fields are quantised on it with one covariant short-distance cutoff ℓ, and their loops generate every gravitational coupling. This is Sakharov's induced gravity [1, 11] as pregeometry gave it [12], with the volume element fixed and the theory read as an expansion in the number of light species. The induced graviton propagator then has no free parameter, and asking for no tachyon below the cutoff gives a definite condition on what exists below 1/ℓ. The Standard Model fails it by a wide margin; the framework survives only if roughly a hundred or more light species are hidden.
+Take the metric as a field with no action of its own: no Einstein term, no cosmological term, no curvature-squared terms. Matter fields are quantised on it with one covariant short-distance cutoff ℓ, and their loops generate every gravitational coupling. This is Sakharov's induced gravity [1, 11] as pregeometry gave it [12], with the volume element fixed and the theory read as an expansion in the number of light species. The induced graviton propagator then has no free parameter, and asking for no tachyon below the cutoff gives a definite condition on what exists below 1/ℓ. The Standard Model with minimal coupling fails it; the framework survives only with about a hundred hidden light species or a large negative Higgs curvature coupling.
 
 ## The framework
 1. **What is fundamental.** Quantum matter fields Φ (spin 0, ½, 1) on a four-dimensional manifold, and a Lorentzian metric g with √−g = ω fixed. Assumed: the manifold, its dimension, locality, a covariant cutoff ℓ, one ξ per scalar. Not assumed: G, Λ, any gravitational action.
@@ -17,7 +17,7 @@ Take the metric as a field with no action of its own: no Einstein term, no cosmo
 ## Assumptions
 1. Quantum field theory in curved space-time and its heat-kernel expansion.
 2. The cutoff stands for some Lorentz-invariant structure at ℓ, not given. The framework claims nothing at momenta |Q| ≥ 1/ℓ.
-3. The number of light species is large enough that the 1/N expansion of rule 2 holds (N₁ well above 46).
+3. The 1/N expansion of rule 2 holds (N₁ well above 46).
 4. All species lighter than 1/ℓ count; masses are neglected.
 5. Euclidean action −R/(16πG) + C²/(2f²), with G > 0 and f² > 0 for a stable theory. ħ = c = 1, l_P² = G.
 
@@ -28,7 +28,7 @@ N_s real scalars (coupling ξ), N_w Weyl fermions, N_v gauge vectors. Per specie
 
 **1/G = (N₁ − g)/(12πℓ²), ℓ = l_P √((N₁ − g)/12π).**
 
-**The Weyl term.** At Euclidean momentum Q, with q = Q²ℓ², each species' induced C² kernel is F_i(0) L_i(q), where L_i(q) = ∫_q^∞ dx F_i(x)/(x F_i(0)) and F_i are the non-local heat-kernel form factors of [14, Eqs. 5.1–5.3] as combined in the second attack. At second order in curvature they give the whole one-loop matter contribution to the propagator. L_i(q) = ln(1/q) + κ_i + O(q) with κ = 46/15 − γ, 12/5 − γ, 16/15 − γ (scalar, Weyl, vector), from the second attack and reproduced here (`kernel_poles.py`). Its sign is the tachyonic one for every N₂ > 0.
+**The Weyl term.** At Euclidean momentum Q, with q = Q²ℓ², each species' induced C² kernel is F_i(0) L_i(q), L_i(q) = ∫_q^∞ dx F_i(x)/(x F_i(0)), with F_i the non-local form factors of [14, Eqs. 5.1–5.3] as combined in the second attack: the whole one-loop matter contribution to the propagator. L_i = ln(1/q) + κ_i + O(q), κ = 46/15 − γ, 12/5 − γ, 16/15 − γ (scalar, Weyl, vector; reproduced in `kernel_poles.py`). The sign is tachyonic for every N₂ > 0.
 
 **The propagator.** The spin-2 factor of [3, Eq. 3], with its logarithm replaced by the full kernel, is 1 − (N₂ G Q²/(120π)) L(q), L the N₂-weighted mean of the L_i; so poles at real Euclidean Q sit where
 
@@ -38,7 +38,7 @@ q L(q) increases on 0 < q ≤ 1 for each species (computed), so there is no pole
 
 **N_s(7.44 − 60ξ) + 4.19 N_w − 48.8 N_v > 10 g.**
 
-In the logarithmic approximation of [3] this is z ln z = −A with A = 10(N₁ − g)/(c²N₂), c² = exp(N₂-weighted mean of κ); c = 1.78 for the Standard Model. With the computed c and minimal coupling, A < 0.83 for any content, so A ≥ π/2 [3, Eq. 15] is never reached. With the full kernel, the complex poles found for the last table row lie at |Q|ℓ = 3.2 and 5.9 (a scan from 20 starting points, not a proof that none lie closer).
+In the logarithmic approximation of [3], z ln z = −A with A = 10(N₁ − g)/(c²N₂), c² = exp(N₂-weighted mean of κ), c = 1.78 for the Standard Model; with minimal coupling A < 0.83, so A ≥ π/2 [3, Eq. 15] is never reached. With the full kernel, the complex poles found for the last table row lie at |Q|ℓ = 3.2 and 5.9 (a scan from 20 starting points). The fourth attack finds zeros above the cutoff for every content it tried, growing at about 1/ℓ; under assumption 2 they are not claimed either way, and a structure at ℓ that kept them would kill it (kill condition 4).
 
 **Numbers** (`kernel_poles.py`; ξ = 0; SM+3ν = Standard Model with three right-handed neutrinos, N_s = 4, N_w = 48, N_v = 12):
 
@@ -68,15 +68,17 @@ near(10 / math.exp(kap["s"] - 0.5772156649), 0.83)   # largest A, all-scalar con
 near(math.sqrt(108 / (12 * math.pi)), 1.7, rel=0.02) # l / l_P, last table row
 for q, Ql in ((0.0056, 0.075), (0.0546, 0.23), (0.7952, 0.89), (2.1031, 1.45)):
     near(math.sqrt(q), Ql, rel=0.02)             # pole positions from kernel_poles.py
+for g, xi in ((0, -1.48), (22, -2.4), (46, -3.4)):   # Higgs xi with no new field
+    near((4 * a_s + 48 * a_w + 12 * a_v - 10 * g) / 240, xi, rel=0.02)
 ```
 
-**Cosmological term.** The (n_b − n_f)/ℓ⁴ ∫√−g term [1, Eq. 18] drops out at fixed √−g; Λ is an integration constant, not predicted.
+**Cosmological term.** The 1/ℓ⁴ term [1, Eq. 18] drops out at fixed √−g; Λ is an integration constant.
 
 ## What it has been checked against
 - `gr-limit`: partial; G derived at one loop, γ and β not computed.
-- `graviton-spin2`: passes below 1/ℓ only for content meeting the condition above; fails for the Standard Model (tachyon, first attack; ghost-like massless pole if G < 0, third attack).
+- `graviton-spin2`: passes below 1/ℓ only for content meeting the condition; fails for the minimal Standard Model (first and third attacks).
 - `weinberg-witten`: argued, escape (b); the third attack found it holds.
-- `cosmological-constant`: not passed. Λ is an integration constant [9, 10].
+- `cosmological-constant`: not passed [9, 10].
 - `bh-entropy`: partial, from sources: induced A/4G is the fields' entanglement entropy [4, 5], up to contact terms [6, 8] read as edge modes [7]; the metric's −g is not covered.
 - `newton-quantum-correction`, `one-loop-gravity`: not computed.
 - `inverse-square-short-range`, `graviton-mass`, `gw-speed`, `equivalence-principle`, `lorentz-violation-photons`: argued; no new long-range field, and Lorentz invariance and universal coupling are **inputs**. The hidden species must be invisible to collider and cosmological searches: **not checked**.
@@ -85,30 +87,31 @@ for q, Ql in ((0.0056, 0.075), (0.0546, 0.23), (0.7952, 0.89), (2.1031, 1.45)):
 Requirements in `synthesis/` (branch `task/959`): answers 1 and 4; partly 2 and 7; assumes 6; fails 3, 5, 8, 9 (observed content), 10, 11 (the cutoff is not a theory).
 
 ## How it differs from existing approaches
-- Pregeometry [12, Sec. II] is the closest earlier work: matter kinetic terms only, an auxiliary metric, and matter loops inducing 1/G and the curvature-squared coefficient from the cutoff and the number of fields. Not found there: the fixed volume element (it cancels the vacuum term with a counterterm), the propagator's poles, any condition on content.
+- Pregeometry [12, Sec. II] is the closest earlier work: an auxiliary metric, and matter loops inducing 1/G and the curvature-squared coefficient from the cutoff and the field count. Not found there: the fixed volume element, the propagator's poles, any condition on content.
 - Tomboulis 1977 (cited in [15]; not opened) resums N species in the propagator and finds complex poles. The content condition was not found.
-- [2] runs 1/G with species; [3] studies the poles for a free renormalisation scale. Here the scale is computed from the regulator, and the metric's own loop is included.
+- [2] runs 1/G with species; [3] studies the poles for a free scale. Here the scale is computed.
 - Sakharov [11] ignores the curvature-squared terms [1, Sec. 4]; [1, Sec. 6] and [8] impose finiteness sum rules. [9] notes the unimodular case.
-- Searches: two web searches by the author (2 December 2026) and three by the third attack; none new for this revision. Weak evidence for novelty.
+- Searches: two by the author, three by the third attack; none new. Weak evidence for novelty.
 
 ## What it predicts
-1. **Many hidden light species.** Below 1/ℓ there must be enough species that N_s(7.44 − 60ξ) + 4.19N_w − 48.8N_v > 10g: at least about 110 minimal scalars beyond the Standard Model with three right-handed neutrinos (g = 46). General relativity says nothing about the species count. Each new light gauge vector raises the bar by about 6.6 scalars.
-2. **Gravity changes at ℓ = l_P √((N₁ − g)/12π)**, about 1.7 l_P for the last table row.
+1. **A condition on what exists below 1/ℓ:** N_s(7.44 − 60ξ) + 4.19N_w − 48.8N_v > 10g, which general relativity does not impose. Beyond SM+3ν it needs about 110 hidden minimal scalars, or, with no new field, a Higgs curvature coupling ξ < −3.4 (−2.4 for g = 22, −1.48 for g = 0; the last as found by the fourth attack). Each new light gauge vector costs about 6.6 scalars.
+2. **Gravity changes at ℓ = l_P √((N₁ − g)/12π)**, 1.7 l_P for the last table row.
 3. **No free curvature-squared parameter.** The propagator's deviation from 1/Q² at Q ≪ 1/ℓ is (N₂Q²/(120π m_P²))(ln(1/(Q²ℓ²)) + κ̄), κ̄ the N₂-weighted mean of the κ_i, fixed by the content; unmeasurably small.
 
 ## What would kill it
-1. The metric's own contribution to the Weyl term, or the R² sector, putting a pole below 1/ℓ for every content meeting the condition. Neither is computed here.
+1. The metric's own contribution to the Weyl term putting a pole below 1/ℓ for every content meeting the condition (not computed; the induced R² sector has the healthy sign, fourth attack).
 2. The metric loop's g, computed in the proper-time regulator of rule 2, so large that N₁ − g needs more species than any regulator-independent bound allows; or g varying by order one between equally valid regulators, which makes the content condition predict nothing (as `log-neutral-spectrum` died). The present range, 22 to 46, is already a warning.
 3. A pole with |Q| < 1/ℓ for content meeting the condition, from any effect at this order.
 4. No Lorentz-invariant structure reproducing the cutoff.
 5. The 1/ℓ⁴ term gravitating after all [10].
 6. A bound on the number of light species, from cosmology or black holes, below what prediction 1 needs.
-7. An experiment showing gravity cannot entangle two masses.
+7. Gravity shown unable to entangle two masses.
 
 ## Answers to the attacks
-- **First attack: A > 1/e is not stability.** Accepted. The condition is now no pole below 1/ℓ, with the full kernel.
+- **First attack: A > 1/e is not stability.** Accepted; the condition is now no pole below 1/ℓ.
 - **Second attack: c is computable and is not 1.** Accepted; the computed c and full kernel are used. Its Standard Model tachyons (Qℓ = 0.074 and 0.17) are reproduced. "If c varies the condition predicts nothing" is replaced by kill condition 2 on g.
 - **Third attack: pregeometry; the metric loop makes G negative.** Accepted. Pregeometry is cited and novelty narrowed; the metric loop is in 1/G, and rule 2 says how the metric is integrated. Its regulator dependence (22 or 46) is kill condition 2.
+- **Fourth attack: a content with no pole below the cutoff exists; poles above it.** Accepted. Its condition is the one above, found independently; its Higgs ξ route is now in prediction 1; poles above 1/ℓ are left to the cutoff's structure (assumption 2).
 
 ## Derived, argued, assumed
 Derived here: the pole condition and its linear form, L_i(1), κ_i, the table. From sources: coefficients, form factors, g. Argued: the 1/N reading.
