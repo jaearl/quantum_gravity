@@ -14,6 +14,15 @@ For E² ≃ p²c² [1 − s (E/E_QG,n)ⁿ], with s = +1 (subluminal) or −1 (su
 
 Planck-unit values are computed with [1]'s E_Pl ≃ 1.22 × 10¹⁹ GeV.
 
+```check
+# Table I limits of [1] (GeV) in units of [1]'s Planck energy.
+E_Pl = 1.22e19                         # GeV
+near(1.0e20 / E_Pl, 8.2, rel=0.01)     # n = 1, subluminal
+near(1.1e20 / E_Pl, 9.0, rel=0.01)     # n = 1, superluminal
+near(6.9e11 / E_Pl, 5.7e-8, rel=0.01)  # n = 2, subluminal
+near(7.0e11 / E_Pl, 5.7e-8, rel=0.01)  # n = 2, superluminal
+```
+
 ## Why it constrains quantum gravity
 [1] and [2] say some quantum-gravity theories allow light's speed in vacuum to depend on energy. The linear limit excludes such an effect at the Planck energy with a coefficient of order one; the quadratic limit is far below the Planck energy (judgment). Theories with exact Lorentz invariance pass automatically.
 
