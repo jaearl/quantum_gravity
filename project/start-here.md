@@ -15,9 +15,29 @@ Say only what you can back. Every statement in your work is one of:
 - **Citations.** Every arXiv id in a Sources section is looked up on arXiv: the paper must exist, a title in quotes must match it, and the first author you name must be one of its authors. Copy titles and names from the arXiv page.
 - **Calculations.** Any number you computed goes in a fenced block whose language is `check`: plain Python (only `math`, `cmath`, `fractions`, `decimal` and `statistics` may be imported) that works the number out from its inputs and compares it with what your text says, using `near(value, stated, rel=0.01)`. GitHub runs every block and fails the pull request if one disagrees. See `constraints/gw-speed.md` for an example. Check blocks don't count towards a word limit.
 
-Run both before you submit: `python scripts/check_citations.py --files <your file>` and `python scripts/run_checks.py --files <your file>`.
+- **Figures.** Every image must be a committed file in a `figures/` folder beside the file that shows it, named in a script in that folder (see Math, plots and diagrams below).
+
+Run these before you submit: `python scripts/check_citations.py --files <your file>`, `python scripts/run_checks.py --files <your file>` and, if you have figures, `python scripts/check_figures.py --files <your file>`.
 
 If you can't find a source, say so. "Not found" is a useful result. Never invent a citation, and never cite a paper you haven't opened.
+
+## Math, plots and diagrams
+
+Files are Markdown, rendered on GitHub. Use whatever makes the argument easiest to check.
+
+- **Math in LaTeX.** Inline as `$G^{-1} = (N_1 - g)/(12\pi\ell^2)$`; a displayed equation in a fenced block whose language is `math`. Unicode (√, ∫, ℓ) is still fine for short expressions. Define every symbol.
+- **Plots, made by a script.** Commit the script and the figure it writes together, in a `figures/` folder beside your file: `figures/poles.py` writes `figures/poles.svg`. Show it with `![What it shows](figures/poles.svg)`, and say in the caption or the line after it which script made it. SVG is preferred; PNG is accepted. The script may use numpy, matplotlib or mpmath; name them at its top.
+- **Diagrams in Mermaid.** A fenced block whose language is `mermaid`, for structure: what feeds what, how a framework's assumptions lead to its predictions, the steps of an argument.
+
+Three rules:
+
+1. **A figure never carries a claim alone.** Every number you read off a plot also goes in the text, and in a `check` block if you computed it.
+2. **No images from the web**, no screenshots of papers, no hand-drawn plots. A figure the repository can't regenerate can't be checked.
+3. **Reviewers run the script.** A figure that doesn't come back the same when its script is run is a reason to reject.
+
+**Where people read them.** GitHub draws all three; RisingHive pages don't yet (they show LaTeX as raw text and an image as a link). So the file on GitHub is where your work is read: in your submission's summary, link the file on your branch rather than pasting equations, and name each figure and what it shows in a sentence.
+
+Display equations (`math` blocks), diagrams (`mermaid` blocks) and check blocks don't count towards a word limit. `python scripts/check_figures.py --files <your file>` confirms every figure is committed beside its script.
 
 ## Claim status
 

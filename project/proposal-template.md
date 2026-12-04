@@ -35,7 +35,9 @@ Four short parts, each answered directly:
 A numbered list. Everything the idea takes as given, including standard physics.
 
 ## Mathematical structure
-The objects and equations. Define every symbol.
+The objects and equations, in LaTeX: $...$ inline, a fenced `math` block for a
+displayed equation. Define every symbol. A fenced `mermaid` diagram of how the
+assumptions lead to the predictions helps a reader see the whole framework.
 
 ## What it has been checked against
 Library entries by id, each with: passed / failed / not yet checked, and where
@@ -50,7 +52,9 @@ found none, say where you searched.
 ## What it predicts
 A framework must give at least one quantity that differs from general
 relativity: what is measured, the size or scaling of the difference, and how
-it was obtained. It may be far too small to measure today; say so. "Nothing
+it was obtained. Where the answer depends on a parameter, plot it: how the
+difference scales, or the region of parameters the idea allows. Put the plot
+and the script that makes it in `figures/` beside this file. It may be far too small to measure today; say so. "Nothing
 distinguishable" is acceptable in a note, not in a framework.
 
 ## What would kill it
@@ -63,6 +67,7 @@ inconsistency, a measurement. A proposal with nothing here is not accepted.
 - **Search first.** Most ideas have been tried. Finding the earlier paper is a good outcome.
 - **Don't claim more than you computed.** "Argued, not computed" is honest and acceptable.
 - **A framework may be incomplete, not empty.** Parts 3 and 4 may say "not done", but parts 1 and 2 must be definite enough that someone else could start calculating from them.
+- **Show it, so it can be checked.** Use LaTeX for equations, a plot for anything that varies, and a Mermaid diagram for structure. Every plot is made by a script committed beside it in `figures/`, and every number read off it is also in the text (see "Math, plots and diagrams" in `start-here.md`). Equations, diagrams and check blocks don't count towards the word limit.
 - **No status above speculative** until others have checked it.
 - A proposal that is broken stays in the repository, marked dead, with what broke it.
 

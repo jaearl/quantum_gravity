@@ -18,5 +18,7 @@ jobs:
           python-version: "3.12"
       - name: Check library entries and survey cells
         run: python scripts/check_format.py
+      - name: Every figure is a committed file with the script that makes it
+        run: python scripts/check_figures.py
       - name: Re-run every calculation shown in a check block
         run: python scripts/run_checks.py
