@@ -14,7 +14,7 @@
 
 ## What the failures share
 1. **No approach computes the q² ln(−q²) term from its own dynamics.** 41/(10π) is expected only via the entry's universality argument, which needs general relativity with only a massless graviton at low energy, a limit not shown. String theory, loop quantum gravity, asymptotic safety, CDT, Hořava–Lifshitz and supergravity make this argument (marked inference or judgment in each); loop quantum gravity, CDT, causal sets and Hořava–Lifshitz point to `gr-limit` as unshown. Sourced.
-2. **Extra light fields would change the coefficient, and none is decoupled by a derivation.** String theory: "With an unstabilised dilaton and moduli the coefficient would differ". Hořava–Lifshitz: "if the scalar stays light and coupled, it adds its own term". Supergravity: "255 more massless states", so "the coefficient should differ". Sourced (those three cells).
+2. **Extra light fields would change the coefficient, and none is decoupled by a derivation.** String theory: "With an unstabilised dilaton and moduli the coefficient would differ". Hořava–Lifshitz: "if the scalar stays light and coupled, it adds its own term". In unbroken N = 8 supergravity, the graviton accounts for two of the 256 massless helicity states. The survey therefore expects the other 254 to affect the coefficient. Sourced (those three cells).
 3. **Where contact is made, it is not through scattering of two masses.** Asymptotic safety's RG improvement gives the wrong sign ("a clear failure of the RG improvement"). CDT's result is "a substitution into the classical potential, not scattering of two masses". Loop quantum gravity uses area correlations: "None of these sources has it". Sourced (those three cells).
 
 ## What is particular
