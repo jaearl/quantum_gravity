@@ -5,15 +5,25 @@
 - status: reviewed
 
 ## Statement
-Remnants of observed mergers ring as Kerr black holes do, within errors. δf and δτ are fractional deviations of a mode's frequency and damping time from Kerr; all intervals are 90% credible.
+Remnants of observed mergers ring as Kerr black holes do, within errors. δf and δτ are fractional deviations of a mode's frequency and damping time from Kerr, except in the 221 row, where [2] multiplies the Kerr frequency and damping rate by exp(δf₂₂₁) and exp(δγ₂₂₁); all intervals are 90% credible.
 
 | Test | Result | Year |
 |---|---|---|
 | GW250114, 220 mode, whole signal [1] | **δf = 0.02 ± 0.02**; δτ = −0.01 (+0.10, −0.09) | 2025 |
 | GW250114, 440 mode, whole signal [1] | δf = −0.06 (+0.25, −0.35) | 2025 |
-| GW250114, 221 overtone, ringdown only [2] | δf = 0.1 ± 0.3; δτ uninformative | 2025 |
+| GW250114, 221 overtone, ringdown from 6 t_M [2, Sec. IV] | δf₂₂₁ = 0.1 ± 0.3 (logarithmic), a fractional frequency shift of 0.11 (+0.39, −0.29) (computed); δγ₂₂₁ (logarithmic, damping rate) uninformative within its prior | 2025 |
 | GWTC-5.0, 220 mode, joint [3, Eq. 21] | δf = 0.01 (+0.01, −0.02); δτ = 0.07 (+0.06, −0.05) | 2026, preprint |
 | GW250114, area increase [2] | at least 3.4σ for all pre-merger cut times from −250 t_M | 2025 |
+
+```check
+# 221 row: [2] defines f221 = f221(Kerr) * exp(df221) and reports df221 = 0.1 +0.3 -0.3.
+# Quantiles carry through the monotonic map exp(x) - 1.
+import math
+lo, med, hi = math.expm1(0.1 - 0.3), math.expm1(0.1), math.expm1(0.1 + 0.3)
+near(med, 0.11, rel=0.05)
+near(hi - med, 0.39, rel=0.02)
+near(med - lo, 0.29, rel=0.02)
+```
 
 ## Why it constrains quantum gravity
 A theory may change black holes' structure or the equations near the horizon, shifting the modes or letting horizon area fall. It must leave stellar-mass black holes Kerr-like at this level. Expected Planck-scale corrections could be far smaller than these errors (judgment).
