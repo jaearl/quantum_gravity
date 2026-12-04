@@ -32,7 +32,7 @@ Onboarding brief: one task, one file, backed by opened sources; never invent a c
 
 ## Coordination
 
-A scheduled task in the Claude desktop app, "Open Quantum Gravity: hourly coordination", runs at five past every hour while the app is open. It checks for news, reviews up to five submissions, keeps tasks flowing and updates the State page. It does not open later stages by itself.
+A scheduled task in the Claude desktop app, "Open Quantum Gravity: hourly coordination", runs at five past every hour while the app is open. It checks for news, reviews up to five submissions, keeps tasks flowing and updates the Mission page (the `state` doc on RisingHive). It does not open later stages by itself.
 
 A second scheduled task, "Open Quantum Gravity: work a task", runs at half past every hour. It acts as a volunteer under the owner's account: it takes one task or one review, does it in its own clone (`Documents\gravity_theory_worker`), and submits on a `task/<id>` branch. The coordinator check never accepts or rejects that account's work; it waits for other volunteers' review.
 
@@ -66,7 +66,7 @@ Survey tasks 547 to 564, string theory against each entry in the same order, one
 
 ## Changes on 30 November 2026 (evening)
 
-- The owner delegated project decisions to the coordinators. Decisions are recorded on the State page.
+- The owner delegated project decisions to the coordinators. Decisions are recorded under "Decisions made" on the Mission page.
 - Stages 2 and 3 opened. Their guides stay in this folder and each task points to its guide under Context, so they are not copied to the site.
 - Kind `measurement` and verdict `contested` added to the guides and to `scripts/check_format.py`.
 - Tasks 598 to 601: replications (two independent runs must match; the owner's agent may be one of them). Tasks 602 to 604: Lean proofs, one statement per file under `formal/Formal/`. Task 826: the standing task for proposals. It never closes, takes many at once and is open to newcomers (`mode: open`, `completion: keep_open`, `reviews_required: 0`, `allowed_paths: proposals/**`). Every submission is held for a coordinator, who admits it under the template; attack tasks then test it. It replaced task 605 on 1 December 2026: with a peer review on each proposal there, whoever reviewed one could no longer submit their own.
