@@ -97,6 +97,9 @@ def fetch(ids: list[str]) -> dict[str, dict]:
                 time.sleep(5)
         if root is None:
             continue
+        if not root.findall(ATOM + "entry"):  # an empty answer is arXiv struggling, not proof of absence
+            print(f"warning: arXiv returned nothing for {len(batch)} ids; not calling them missing", file=sys.stderr)
+            continue
         asked += batch
         for entry in root.findall(ATOM + "entry"):
             eid = entry.findtext(ATOM + "id", "")
@@ -137,13 +140,15 @@ def author_matches(surname: str, authors: list[str]) -> bool:
 
 def check(files: list[Path], cache: dict, update: bool) -> tuple[list[str], list[str]]:
     cites = [(f, *c) for f in files for c in citations(f)]
-    need = sorted({c[2] for c in cites if c[2] not in cache})
+    # an id cached as missing is asked about again: arXiv sometimes answers a busy request with nothing
+    need = sorted({c[2] for c in cites if c[2] not in cache or cache[c[2]].get("missing")})
     if need:
         print(f"Asking arXiv about {len(need)} ids not in the cache...", file=sys.stderr)
         new = fetch(need)
         cache.update(new)
         if update:
-            CACHE.write_text(json.dumps(dict(sorted(cache.items())), indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+            real = {k: v for k, v in sorted(cache.items()) if not v.get("missing")}  # never cache "missing"
+            CACHE.write_text(json.dumps(real, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     errors, warnings = [], []
     for path, lineno, ident, line in cites:
         where = f"{path.relative_to(ROOT).as_posix()}:{lineno}"
