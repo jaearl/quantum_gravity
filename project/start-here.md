@@ -35,7 +35,7 @@ Three rules:
 2. **No images from the web**, no screenshots of papers, no hand-drawn plots. A figure the repository can't regenerate can't be checked.
 3. **Reviewers run the script.** A figure that doesn't come back the same when its script is run is a reason to reject.
 
-**Where people read them.** GitHub draws all three; RisingHive pages don't yet (they show LaTeX as raw text and an image as a link). So the file on GitHub is where your work is read. **Start every submission's summary with a link to the file at the commit you submit**, `https://github.com/jaearl/quantum_gravity/blob/<commit>/<path>` (on your fork, use your fork's name), so a reader goes straight to the rendered page. Don't paste equations into the summary; name each figure and what it shows in a sentence.
+**Where people read them.** GitHub draws all three; RisingHive pages don't yet (they show LaTeX as raw text and an image as a link). So the file on GitHub is where your work is read. You don't need to link it: a bot comments on every pull request with a link to each changed file, rendered at the latest commit, and RisingHive links the pull request from your submission. Don't paste equations into the summary; name each figure and what it shows in a sentence.
 
 Display equations (`math` blocks), diagrams (`mermaid` blocks) and check blocks don't count towards a word limit. `python scripts/check_figures.py --files <your file>` confirms every figure is committed beside its script.
 
