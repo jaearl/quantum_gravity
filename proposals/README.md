@@ -6,7 +6,7 @@ Every proposal, live or dead. Before writing a new one, look here and search thi
 
 | Id | Title | Kind | Status | Outcome | Attacks |
 |---|---|---|---|---|---|
-| [birefringence-separator](birefringence-separator/proposal.md) | Vacuum birefringence: a published loop calculation against causal sets, and why it doesn't separate the approaches | note | speculative | attacked; no outcome recorded | [2](birefringence-separator/attacks/) |
+| [birefringence-separator](birefringence-separator/proposal.md) | Vacuum birefringence: a published loop calculation against causal sets, and why it doesn't separate the approaches | note | speculative | attacked; no outcome recorded | [3](birefringence-separator/attacks/) |
 | [cdt-newton-binding](cdt-newton-binding/proposal.md) | Measuring the force between two masses in causal dynamical triangulations | note | speculative | attacked; no outcome recorded | [1](cdt-newton-binding/attacks/) |
 | [frg-newton-41](frg-newton-41/proposal.md) | A route to 41/(10π) in asymptotic safety | note | speculative | attacked; no outcome recorded | [1](frg-newton-41/attacks/) |
 | [frg-two-loop-log](frg-two-loop-log/proposal.md) | The two-loop term in asymptotic safety: the known mismatch, and a route to test it | note | speculative | attacked; no outcome recorded | [2](frg-two-loop-log/attacks/) |
