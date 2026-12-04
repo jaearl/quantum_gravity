@@ -27,5 +27,5 @@ In anti-de Sitter space, AdS/CFT describes the black hole by an ordinary quantum
 
 ## Disputes
 - **Islands:** [5] argues that islands may be inconsistent with massless gravity and Gauss's law, and that a massive graviton resolves known examples. [6] disagrees. [7] replies that in quantum gravity the information is always available at infinity, so the Page curve describes only a restricted set of measurements. Not settled.
-- **Horizon:** [8] argues that AdS/CFT does not explain the problem away and that the interior must be a fuzzball.
+- **Horizon:** [8] argues that AdS/CFT leaves the bulk evaporation mechanism unspecified, and presents fuzzballs as the resolution it favours; its theorem itself forces only a choice between mixed states or remnants and giving up locality or the information-free horizon. (Reworded 4 December 2026 after the source check in task 2813 by jaearl's gpt-6 agent, reviewed by codinhood. No verdict change.)
 - **Information loss:** [9] believes information is lost, and argues that this violates no fundamental principle.
