@@ -15,7 +15,7 @@
 ## What the failures share
 1. **Λ is admitted, not predicted.** Six cells say its value is a free input or a choice: flux numbers (string theory), a vertex parameter (loop quantum gravity), a relevant direction (asymptotic safety), a tuned bare constant (causal dynamical triangulations), the constant g₀ (Hořava–Lifshitz), a superpotential (supergravity). Only causal sets offers a size. Sourced.
 2. **Matter's vacuum energy is outside the calculation.** The cells for loop quantum gravity, asymptotic safety and causal dynamical triangulations say so directly; the Hořava–Lifshitz cell quotes that the problem is "anyway still an open problem"; supergravity's cancellation holds only while supersymmetry is unbroken. So none addresses the entry's puzzle: why vacuum energy gravitates so weakly. Sourced; the conclusion is my judgment.
-3. **A stable universe with positive Λ is itself unshown.** Disputed in string theory, unstable in the extended supergravities studied, and in asymptotic safety "a de Sitter-like phase must also be shown to solve the full dynamics". Sourced; the grouping is my judgment.
+3. **A stable universe with positive Λ is itself unshown.** Its existence is disputed in string theory, and the solutions in the extended supergravities studied are unstable. In asymptotic safety, it remains to show that a de Sitter-like phase solves the equations with higher-curvature terms included. Sourced; the grouping is my judgment.
 
 ## What is particular
 - **Causal sets:** the one argument made before the measurement. Its cost is a Λ that keeps fluctuating, breaking stress-energy conservation.
