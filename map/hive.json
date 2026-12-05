@@ -1486,6 +1486,12 @@
    "kind": "file"
   },
   {
+   "id": "note:0904.0453",
+   "path": "sources/notes/0904.0453.md",
+   "label": "Constraints on emergent gravity",
+   "kind": "note"
+  },
+  {
    "id": "note:1205.0971",
    "path": "sources/notes/1205.0971.md",
    "label": "Logarithmic Corrections to Schwarzschild and Other Non-extremal Black Hole Entropy in Different Dimensions",
@@ -1895,7 +1901,8 @@
    "id": "paper:0904.0453",
    "label": "Jenkins 2009, \"Constraints on emergent gravity\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/0904.0453.md"
   },
   {
    "id": "paper:0904.0554",
@@ -1962,6 +1969,12 @@
    "label": "Blas, Pujolàs & Sibiryakov 2009",
    "kind": "paper",
    "opened": false
+  },
+  {
+   "id": "paper:0906.4529",
+   "label": "Agulló, Barbero, Borja, Díaz-Polo & Villaseñor 2009, \"The combinatorics of the SU(2) black hole entropy in loop quantum gravity\"",
+   "kind": "paper",
+   "opened": true
   },
   {
    "id": "paper:0907.1549",
@@ -9680,6 +9693,16 @@
   {
    "from": "cell:loop-quantum-gravity/bh-entropy",
    "rel": "cites",
+   "to": "paper:0906.4529"
+  },
+  {
+   "from": "cell:loop-quantum-gravity/bh-entropy",
+   "rel": "cites",
+   "to": "paper:1012.4707"
+  },
+  {
+   "from": "cell:loop-quantum-gravity/bh-entropy",
+   "rel": "cites",
    "to": "paper:1107.1320"
   },
   {
@@ -13571,6 +13594,21 @@
    "from": "file:proposals/zero-action-gravity/requirements.md",
    "rel": "uses",
    "to": "number:zag-metric-loop-g"
+  },
+  {
+   "from": "note:0904.0453",
+   "rel": "cites",
+   "to": "paper:0904.0453"
+  },
+  {
+   "from": "note:0904.0453",
+   "rel": "notes",
+   "to": "paper:0904.0453"
+  },
+  {
+   "from": "note:0904.0453",
+   "rel": "refers",
+   "to": "proposal:ww-asymptotic-safety"
   },
   {
    "from": "note:1205.0971",
