@@ -65,6 +65,11 @@ def open_questions(nid: str, edges: list, nodes: dict, limit: int = 12) -> list[
     nbrs = {e["to"] for e in edges if e["from"] == nid} | {e["from"] for e in edges if e["to"] == nid}
     nbrs = {n for n in nbrs if nodes[n].get("kind") != "question"}
     found: dict[str, str] = {}
+    via: dict[str, str] = {}
+    degree: dict[str, int] = defaultdict(int)
+    for e in edges:
+        degree[e["from"]] += 1
+        degree[e["to"]] += 1
     for e in edges:
         q, other = (e["to"], e["from"]) if e["rel"] == "raises" else (e["from"], e["to"])
         if nodes.get(q, {}).get("kind") != "question" or q in found:
@@ -75,8 +80,18 @@ def open_questions(nid: str, edges: list, nodes: dict, limit: int = 12) -> list[
         q, other = (e["to"], e["from"]) if e["rel"] == "raises" else (e["from"], e["to"])
         if nodes.get(q, {}).get("kind") == "question" and q not in found and other in nbrs:
             found[q] = f"{'raised by' if e['rel'] == 'raises' else 'names'} {other}"
+            via[q] = other
     order = {"raised here": 0, "names it": 1}
-    return sorted(((v, k) for k, v in found.items()), key=lambda x: (order.get(x[0], 2), x[1]))[:limit]
+    # nearest first; among neighbours, the most specific (fewest links) first, so a hub doesn't fill the view
+    ranked = sorted(((v, k) for k, v in found.items()),
+                    key=lambda x: (order.get(x[0], 2), degree[via.get(x[1], "")], x[1]))
+    per_file: dict[str, int] = defaultdict(int)
+    out = []
+    for how, q in ranked:  # at most two from any one file, so one long list doesn't fill the view
+        per_file[nodes[q].get("path", "")] += 1
+        if per_file[nodes[q].get("path", "")] <= 2 or how in order:
+            out.append((how, q))
+    return out[:limit]
 
 
 def main(argv: list[str]) -> int:
