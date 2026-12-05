@@ -4,6 +4,8 @@
 
 How the files, papers, tests, frameworks and numbers connect, built from what the files say. `graph.json` holds all of it; `python scripts/trace.py <thing>` answers "what is this, and what depends on it?" for a test id, a file path, an arXiv id, a qg module or a number in the register.
 
+`hive.json` is the same graph with its nodes as a list. It is drawn as the Knowledge graph view on the project's Hive page. A task appears on a node when it carries the label `node:<id>` (the first 35 characters of the id), for example `node:proposal:zero-action-gravity` or `node:test:gr-limit`.
+
 ```
 python scripts/trace.py newton-quantum-correction
 python scripts/trace.py 1311.2898
