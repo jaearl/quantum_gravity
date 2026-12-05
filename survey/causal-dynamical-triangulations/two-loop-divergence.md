@@ -15,7 +15,7 @@ The approach starts from the failure of perturbation theory: a 2026 review says 
 
 ## Special cases and limits
 - **Finite at finite spacing:** the lattice cuts off short distances, so no divergence appears at fixed spacing. The question is whether the spacing can be removed with physics held fixed (judgment).
-- **Infrared:** [1] identifies the infinite-volume limit inside the de Sitter phase with the Gaussian infrared fixed point of G. There, effective field theory, including the entry's ln μ² term, would be expected; I found no calculation of it.
+- **Infrared:** [1, Sec. 7] identifies the infinite-volume limit inside the de Sitter phase with the Gaussian infrared fixed point of the dimensionless coupling ΛG, "where Λ → 0 and G → ℓ_p², the squared Planck length". There, effective field theory, including the entry's ln μ² term, would be expected; I found no calculation of it.
 - **Ultraviolet:** [3] finds that the second-order line can be read as an ultraviolet line if space and time scale differently.
 - **Which quantities:** the flow uses the volume profile's effective action, with two or three couplings, not graviton scattering. So neither finite amplitudes nor the R³ coefficient is tested.
 - **Sister approach:** [6] argues that Euclidean triangulations have a continuum limit after a fine-tuning, with one relevant coupling.

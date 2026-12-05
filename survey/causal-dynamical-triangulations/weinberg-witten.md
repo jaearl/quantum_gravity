@@ -7,7 +7,7 @@ I found no published paper that applies the Weinberg–Witten theorem to causal 
 
 ## Sources
 1. Loll 2019, "Quantum Gravity from Causal Dynamical Triangulations: A Review", arXiv:1905.08669v1, Sec. 4, footnote 10, Sec. 9. Review. **Opened** in part; text searched.
-2. Ambjørn & Loll 2026, arXiv:2604.05641, Secs. 1–2. Review. **Opened** in part; text searched.
+2. Ambjørn & Loll 2026, arXiv:2604.05641, Secs. 1–2, 4, 8, 10. Review. **Opened** in part; text searched.
 3. Loll, Fabiano, Frattulillo & Wagner 2022, "Quantum Gravity in 30 Questions", arXiv:2206.06762v1. **Opened** in part; text searched.
 4. Jenkins 2009, "Constraints on emergent gravity", arXiv:0904.0453v2, Sec. III. Essay. **Opened.**
 5. Porrati 2008, arXiv:0804.4672v3, Secs. 1–2. **Opened.**
@@ -17,7 +17,7 @@ I found no published paper that applies the Weinberg–Witten theorem to causal 
 ## Special cases and limits
 Against the entry's list:
 - **(a) No stress tensor:** in pure gravity on the lattice there is no background metric and no separate stress tensor (my inference).
-- **(b) Gauge invariance:** the approach is called manifestly diffeomorphism-invariant: it has no coordinates, and relabelling is the remaining redundancy [1, 2]. If the continuum limit is a theory of a metric with diffeomorphism invariance, the graviton's stress tensor is not gauge invariant, as in general relativity [4, 5]. This is the natural escape, because the degrees of freedom are geometry from the start rather than ordinary fields forming a graviton.
+- **(b) Gauge invariance:** the approach is called manifestly diffeomorphism-invariant: it has no coordinates [1], and the relabelling redundancy is removed, not left over. The sum is over unlabelled triangulations, so the path integral "does not suffer from any coordinate (=relabelling) redundancies" [2, Sec. 4]; observables obey "invariance under any discrete relabelling" of the lattice's elements, the lattice analogue of diffeomorphism invariance [2, Sec. 8]. If the continuum limit is a theory of a metric with diffeomorphism invariance, the graviton's stress tensor is not gauge invariant, as in general relativity [4, 5]. This is the natural escape, because the degrees of freedom are geometry from the start rather than ordinary fields forming a graviton.
 - **(c) Emergent space-time:** smooth four-dimensional space-time emerges, but from geometry, not from a field theory in another space-time.
 - **(d) Lorentz violation:** [1] argues that the time layers are a lattice artefact and that no symmetry is broken by them. If a preferred time survived the continuum limit, (d) would apply, with its costs; see `lorentz-violation-photons`.
 
