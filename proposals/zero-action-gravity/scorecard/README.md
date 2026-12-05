@@ -11,7 +11,7 @@ The framework `proposals/zero-action-gravity/proposal.md` (revision 4) scored ag
 | `graviton-spin2` | partial | soft emission from gravitons; universal coupling derived, not assumed | |
 | `newton-quantum-correction` | partial | two-body scattering with the induced propagator (the metric's 41/(10π)); the spin-0 mode under the unimodular rule | |
 | `two-loop-divergence` | partial | rule 2 at the next order in 1/N; the order-one R³ term (a matter loop with one metric propagator) | |
-| `bh-entropy` | consistent | per-species budget: `proposals/sector-entropy-positivity` | 3122 (attack) |
+| `bh-entropy` | partial | the metric's share on the cone (unimodular determinants, −16 assumed); a state space that counts the contact terms | |
 | `equivalence-principle` | consistent | [equivalence-principle.md](equivalence-principle.md) | |
 | `gw-speed` | consistent | [gw-speed.md](gw-speed.md) | |
 | `lorentz-violation-photons` | consistent | photon self-energy, or a Lorentz-invariant cutoff | |
@@ -23,7 +23,7 @@ The framework `proposals/zero-action-gravity/proposal.md` (revision 4) scored ag
 | `hawking-temperature` | not-addressed | temperature and flux with the cutoff in place | 3129 |
 | `tensor-modes` | not-addressed | early universe; limits on the hidden scalars | 3135 |
 
-**Tally:** 7 partial, 8 consistent, 3 not-addressed; none reproduces, none in tension. For comparison, no published approach reproduces any test outright either (`synthesis/README.md`).
+**Tally:** 8 partial, 7 consistent, 3 not-addressed; none reproduces, none in tension. For comparison, no published approach reproduces any test outright either (`synthesis/README.md`).
 
 **What the scorecard says.** The framework gets past the published stopping point where its one definite rule bites: Newton's constant and the spin-2 propagator are fixed by the field content and one length. In exchange it requires 67 to 110 hidden light scalars, or a Higgs ξ below about −2.15, and these requirements are now its main exposure. The fixed volume element removes the 1/ℓ⁴ vacuum term but not changes of vacuum energy, so the integration constant still has to be set to 55 digits. It has no state space, so the black-hole information test cannot yet be run, and the entropy bound is checked only by a fluid count (naive excess 1.5 to 1.7 times A/4G on sheets too short for the count to apply).
 
