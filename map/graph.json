@@ -1210,9 +1210,24 @@
    "label": "Quantum Gravity from Causal Dynamical Triangulations: A Review",
    "kind": "note"
   },
+  "note:1911.02967": {
+   "path": "sources/notes/1911.02967.md",
+   "label": "A Critique of the Asymptotic Safety Program",
+   "kind": "note"
+  },
   "note:2004.06810": {
    "path": "sources/notes/2004.06810.md",
    "label": "Critical reflections on asymptotically safe gravity",
+   "kind": "note"
+  },
+  "note:2604.05641": {
+   "path": "sources/notes/2604.05641.md",
+   "label": "Causal Dynamical Triangulations: New Lattice Theory of Quantum Gravity",
+   "kind": "note"
+  },
+  "note:2606.21522": {
+   "path": "sources/notes/2606.21522.md",
+   "label": "Asymptotically safe quantum gravity and its phenomenology -- a review",
    "kind": "note"
   },
   "note:hep-th_0211072": {
@@ -2932,7 +2947,8 @@
   "paper:1911.02967": {
    "label": "Donoghue 2020, \"A Critique of the Asymptotic Safety Program\", Frontiers in Physics 8, 56",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1911.02967.md"
   },
   "paper:1911.10066": {
    "label": "Eichhorn, Platania & Schiffer 2019 (revised 2020)",
@@ -3663,7 +3679,8 @@
   "paper:2604.05641": {
    "label": "Ambjørn & Loll 2026, \"Causal Dynamical Triangulations: New Lattice Theory of Quantum Gravity\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/2604.05641.md"
   },
   "paper:2604.25918": {
    "label": "Zigdon 2026",
@@ -3691,9 +3708,10 @@
    "opened": true
   },
   "paper:2606.21522": {
-   "label": "Eichhorn 2026, \"Asymptotically safe quantum gravity and its phenomenology\"",
+   "label": "Eichhorn 2026, \"Asymptotically safe quantum gravity and its phenomenology -- a review\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/2606.21522.md"
   },
   "paper:2606.22408": {
    "label": "Koch, Laporte & Saueressig 2026",
@@ -12107,6 +12125,21 @@
    "to": "proposal:cdt-newton-binding"
   },
   {
+   "from": "note:1911.02967",
+   "rel": "cites",
+   "to": "paper:1911.02967"
+  },
+  {
+   "from": "note:1911.02967",
+   "rel": "notes",
+   "to": "paper:1911.02967"
+  },
+  {
+   "from": "note:1911.02967",
+   "rel": "refers",
+   "to": "note:2004.06810"
+  },
+  {
    "from": "note:2004.06810",
    "rel": "cites",
    "to": "paper:2004.06810"
@@ -12130,6 +12163,31 @@
    "from": "note:2004.06810",
    "rel": "refers",
    "to": "proposal:ww-asymptotic-safety"
+  },
+  {
+   "from": "note:2604.05641",
+   "rel": "cites",
+   "to": "paper:2604.05641"
+  },
+  {
+   "from": "note:2604.05641",
+   "rel": "notes",
+   "to": "paper:2604.05641"
+  },
+  {
+   "from": "note:2606.21522",
+   "rel": "cites",
+   "to": "paper:2606.21522"
+  },
+  {
+   "from": "note:2606.21522",
+   "rel": "notes",
+   "to": "paper:2606.21522"
+  },
+  {
+   "from": "note:2606.21522",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/gr-limit"
   },
   {
    "from": "note:hep-th_0211072",
