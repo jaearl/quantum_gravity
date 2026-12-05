@@ -1498,6 +1498,12 @@
    "kind": "note"
   },
   {
+   "id": "note:1403.1622",
+   "path": "sources/notes/1403.1622.md",
+   "label": "Generalized Causal Set d'Alembertians",
+   "kind": "note"
+  },
+  {
    "id": "note:1404.4537",
    "path": "sources/notes/1404.4537.md",
    "label": "En route to Background Independence: Broken split-symmetry, and how to restore it with bi-metric average actions",
@@ -2725,7 +2731,8 @@
    "id": "paper:1403.1622",
    "label": "Aslanbeigi, Saravani & Sorkin 2014, \"Generalized Causal Set d'Alembertians\"",
    "kind": "paper",
-   "opened": false
+   "opened": true,
+   "note": "sources/notes/1403.1622.md"
   },
   {
    "id": "paper:1403.7377",
@@ -13664,6 +13671,16 @@
    "from": "note:1205.0971",
    "rel": "refers",
    "to": "proposal:log-neutral-spectrum"
+  },
+  {
+   "from": "note:1403.1622",
+   "rel": "cites",
+   "to": "paper:1403.1622"
+  },
+  {
+   "from": "note:1403.1622",
+   "rel": "notes",
+   "to": "paper:1403.1622"
   },
   {
    "from": "note:1404.4537",

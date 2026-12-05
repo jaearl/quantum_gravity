@@ -13,7 +13,7 @@ python scripts/trace.py proposals/zero-action-gravity/proposal.md
 python scripts/trace.py number:zag-metric-loop-g
 ```
 
-Counts: 8 approach, 25 attack, 144 cell, 21 development, 17 file, 10 note, 12 number, 618 paper, 13 proposal, 7 qg, 18 scorecard, 19 synthesis, 18 test; 2147 links.
+Counts: 8 approach, 25 attack, 144 cell, 21 development, 17 file, 11 note, 12 number, 618 paper, 13 proposal, 7 qg, 18 scorecard, 19 synthesis, 18 test; 2149 links.
 
 ## Numbers
 
@@ -55,12 +55,12 @@ Papers by the number of files that cite them. A challenge to one of these reache
 | arXiv:1012.4707, Rovelli 2010, "Loop quantum gravity: the first twenty five years" | 8 | - |
 | arXiv:hep-th/0303185, Smolin 2003, "How far are we from the quantum theory of gravity?" | 8 | - |
 | arXiv:0908.0333, Tong 2009, "Lectures on String Theory" | 7 | - |
+| arXiv:1403.1622, Aslanbeigi, Saravani & Sorkin 2014, "Generalized Causal Set d'Alembertians" | 7 | `sources/notes/1403.1622.md` |
 | arXiv:1711.08845, Emir Gümrükçüoğlu, Saravani & Sotiriou 2018, "Hořava Gravity after GW170817", Phys. Rev. D 97, 024032 | 7 | - |
 | arXiv:hep-th/0501114, Nicolai, Peeters & Zamaklar 2005, "Loop quantum gravity: an outside view" | 7 | - |
 | arXiv:0804.4672, Porrati 2008, "Universal Limits on Massless High-Spin Particles" | 6 | - |
 | arXiv:0901.3775, Hořava 2009, "Quantum gravity at a Lifshitz point" | 6 | - |
 | arXiv:1002.4618, Khavkine, Loll & Reska 2010, "Coupling a Point-Like Mass to Quantum Gravity" | 6 | - |
-| arXiv:1403.1622, Aslanbeigi, Saravani & Sorkin 2014, "Generalized Causal Set d'Alembertians" | 6 | - |
 | arXiv:2206.06762, Loll, Fabiano, Frattulillo & Wagner 2022, "Quantum Gravity in 30 Questions" | 6 | - |
 
 ## Frameworks

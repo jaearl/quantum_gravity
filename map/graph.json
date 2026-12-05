@@ -1280,6 +1280,11 @@
    "label": "Logarithmic Corrections to Schwarzschild and Other Non-extremal Black Hole Entropy in Different Dimensions",
    "kind": "note"
   },
+  "note:1403.1622": {
+   "path": "sources/notes/1403.1622.md",
+   "label": "Generalized Causal Set d'Alembertians",
+   "kind": "note"
+  },
   "note:1404.4537": {
    "path": "sources/notes/1404.4537.md",
    "label": "En route to Background Independence: Broken split-symmetry, and how to restore it with bi-metric average actions",
@@ -2315,7 +2320,8 @@
   "paper:1403.1622": {
    "label": "Aslanbeigi, Saravani & Sorkin 2014, \"Generalized Causal Set d'Alembertians\"",
    "kind": "paper",
-   "opened": false
+   "opened": true,
+   "note": "sources/notes/1403.1622.md"
   },
   "paper:1403.7377": {
    "label": "Will 2014, Living Rev. Relativ",
@@ -12734,6 +12740,16 @@
    "from": "note:1205.0971",
    "rel": "refers",
    "to": "proposal:log-neutral-spectrum"
+  },
+  {
+   "from": "note:1403.1622",
+   "rel": "cites",
+   "to": "paper:1403.1622"
+  },
+  {
+   "from": "note:1403.1622",
+   "rel": "notes",
+   "to": "paper:1403.1622"
   },
   {
    "from": "note:1404.4537",
