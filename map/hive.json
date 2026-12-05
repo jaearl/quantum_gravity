@@ -14400,6 +14400,11 @@
   {
    "from": "proposal:zero-action-gravity",
    "rel": "cites",
+   "to": "paper:hep-ph/0404182"
+  },
+  {
+   "from": "proposal:zero-action-gravity",
+   "rel": "cites",
    "to": "paper:hep-th/9503016"
   },
   {
@@ -14501,11 +14506,6 @@
    "from": "proposal:zero-action-gravity",
    "rel": "refers",
    "to": "test:weinberg-witten"
-  },
-  {
-   "from": "proposal:zero-action-gravity",
-   "rel": "uses",
-   "to": "number:newton-quantum-coefficient"
   },
   {
    "from": "qg:anomaly",
