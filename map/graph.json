@@ -13987,11 +13987,6 @@
   {
    "from": "scorecard:zero-action-gravity/inverse-square-short-range",
    "rel": "refers",
-   "to": "test:equivalence-principle"
-  },
-  {
-   "from": "scorecard:zero-action-gravity/inverse-square-short-range",
-   "rel": "refers",
    "to": "test:gr-limit"
   },
   {
