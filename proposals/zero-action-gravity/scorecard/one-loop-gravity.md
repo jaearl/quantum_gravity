@@ -1,13 +1,13 @@
 # zero-action-gravity x one-loop-gravity
 
 - verdict: consistent
-- framework: zero-action-gravity, revision 3
+- framework: zero-action-gravity, revision 4
 
 ## Basis
-`proposals/zero-action-gravity/proposal.md`: "`newton-quantum-correction`, `one-loop-gravity`: not computed." No file contains a one-loop amplitude with external matter. What the files do contain:
+`proposals/zero-action-gravity/proposal.md`: "`one-loop-gravity`, `hawking-temperature`, `tensor-modes`, `bh-unitarity`: not checked; files under review are not relied on." No file contains a one-loop amplitude with external matter. What the files do contain:
 
-- **No claim of renormalisability.** The framework keeps a finite covariant cutoff ℓ and "claims nothing at momenta |Q| ≥ 1/ℓ" (assumption 2); its requirements line says "the cutoff is not a theory". So it does not make the claim the entry counts as a fail.
-- **Curvature-squared terms are outputs.** The induced action has ∫√−g C² and ∫√−g R² with coefficients set by the field content and ℓ (rule 3; "The Weyl term"); prediction 3: "No free curvature-squared parameter."
+- **No claim of renormalisability.** The framework keeps a finite covariant cutoff ℓ and "claims nothing at momenta |Q| ≥ 1/ℓ" (assumption 2); its requirements table marks row 11 "not met" ("one order only"). So it does not make the claim the entry counts as a fail.
+- **Curvature-squared terms are outputs.** The induced action has ∫√−g C² and ∫√−g R² with coefficients set by the field content and ℓ (rule 3; "The propagator"); prediction 5: "No free curvature-squared parameter."
 - **The metric's own loop.** `attacks/codinhood-6.md` (Sec. 1) takes the pure-gravity one-loop divergence, R²/120 + (7/20)R_μν R^μν, the same coefficients as the entry's Eq. 5.24, and converts it to the proposal's units: the metric counts as 42 scalars in N₂, a gauge-dependent number that vanishes on shell in pure gravity. That attack is not yet answered in a revision.
 
 So the framework has the ingredients for the low-energy criterion (logarithms with its own light content) and nothing in the repository conflicts with the entry: **consistent**.
@@ -44,7 +44,7 @@ On the entry's "completion" criterion the answer in the files is definite: count
 - **Down to in-tension:** a one-loop term generated outside the induced action's form (for instance from the fixed volume element) whose coefficient the content and ℓ do not fix.
 
 ## Sources
-- `proposals/zero-action-gravity/proposal.md` (revision 3)
+- `proposals/zero-action-gravity/proposal.md` (revision 4)
 - `proposals/zero-action-gravity/attacks/codinhood-1.md` to `codinhood-7.md` (1–4: headers only; 5–7 in full)
 - `constraints/one-loop-gravity.md` (Statement and test sections), `synthesis/one-loop-gravity.md` (shared failures and requirements), `project/framework-cell.md`
 - No paper opened. Disclosure: I wrote the seven attacks.

@@ -1,10 +1,10 @@
 # zero-action-gravity x lorentz-violation-photons
 
 - verdict: consistent
-- framework: zero-action-gravity, revision 3
+- framework: zero-action-gravity, revision 4
 
 ## Basis
-`proposals/zero-action-gravity/proposal.md` lists this test among those "argued; no new long-range field, and Lorentz invariance and universal coupling are **inputs**". The inputs, from the file:
+`proposals/zero-action-gravity/proposal.md` lists this test among those that follow from inputs: "`gw-speed`, `equivalence-principle`, `lorentz-violation-photons`: inputs (assumption 5)", with assumption 5: "All matter sits on one metric: Lorentz invariance and universal coupling are inputs". The inputs, from the file:
 
 - Rule 1 assumes "a covariant cutoff ℓ"; rule 2 cuts each loop off "in proper time at s ≥ ℓ²", which is a covariant prescription.
 - Assumption 2: "The cutoff stands for some Lorentz-invariant structure at ℓ, not given."
@@ -44,7 +44,7 @@ The synthesis also notes that Lorentz violation in gravity feeds into matter at 
 - **Down to in-tension:** a proof that any realisation of the proper-time cutoff as a physical structure selects a frame; the n = 1 limit would then exclude a term at 1/ℓ with order-one coefficient.
 
 ## Sources
-- `proposals/zero-action-gravity/proposal.md` (revision 3)
+- `proposals/zero-action-gravity/proposal.md` (revision 4)
 - `proposals/zero-action-gravity/attacks/codinhood-1.md` to `codinhood-7.md` (1–4: headers only; 5–7 in full)
 - `constraints/lorentz-violation-photons.md` (Statement and test sections), `synthesis/lorentz-violation-photons.md` (shared failures and requirements), `project/framework-cell.md`
 - No paper opened. Disclosure: I wrote the seven attacks.

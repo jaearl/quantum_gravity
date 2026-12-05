@@ -1,12 +1,12 @@
 # zero-action-gravity x gr-limit
 
 - verdict: partial
-- framework: zero-action-gravity, revision 3
+- framework: zero-action-gravity, revision 4
 
 ## Basis
-`proposals/zero-action-gravity/proposal.md` claims "`gr-limit`: partial; G derived at one loop, γ and β not computed". The claim holds under `project/framework-cell.md`, in a special case: the one-loop truncation of rule 2.
+`proposals/zero-action-gravity/proposal.md` says "`gr-limit`, `graviton-mass`, `inverse-square-short-range`: G and the spin-2 pole derived at one loop about flat space." γ and β are not computed. Partial holds under `project/framework-cell.md`, in a special case: the one-loop truncation of rule 2.
 
-- **Derived.** The induced action contains ∫√−g R with 1/G = (N₁ − g)/(12πℓ²) ("Newton's constant"): matter's part from the heat-kernel weights 1 : 1 : −4 of the proposal's [1, Table 1] and [2, Eq. 15], the metric's part g. Revision 3 calls g undetermined; `attacks/codinhood-5.md` (Sec. 1) computes g = 16 for the unimodular rule from two determinants, in a check block, and argues it holds in any gauge (Sec. 2). The field equations are the tracefree Einstein equations (attack 5, Sec. 2).
+- **Derived.** The induced action contains ∫√−g R with 1/G = (N₁ − g)/(12πℓ²) ("Newton's constant"): matter's part from the heat-kernel weights 1 : 1 : −4 of the proposal's [1, Table 1] and [2, Eq. 15], the metric's part g. Revision 4 takes g = 16 from `attacks/codinhood-5.md`, which (Sec. 1) computes g = 16 for the unimodular rule from two determinants, in a check block, and argues it holds in any gauge (Sec. 2). The field equations are the tracefree Einstein equations (attack 5, Sec. 2).
 - **Put in.** All matter couples to one metric by construction (rule 2). That a classical space-time dominates is "**assumed, not computed**" (rule 3).
 - **Not derived.** γ, β, the Newtonian potential as a calculation, orbital decay. The proposal says so.
 
@@ -48,7 +48,7 @@ G is positive only for content with N₁ > g. The minimal Standard Model fails t
 - **Down to in-tension:** an induced R² or C² term, at the coefficients the content fixes, giving a Yukawa correction or a value of γ outside the Cassini bound; or g, recomputed with the induced propagator (accepted result of task 2840: 20 to 30 near the boundary), exceeding N₁ for every content otherwise allowed.
 
 ## Sources
-- `proposals/zero-action-gravity/proposal.md` (revision 3)
+- `proposals/zero-action-gravity/proposal.md` (revision 4)
 - `proposals/zero-action-gravity/attacks/codinhood-1.md` to `codinhood-7.md` (1–4: headers only; 5–7 in full)
 - `constraints/gr-limit.md` (Statement and test sections), `synthesis/gr-limit.md` (shared failures and requirements), `project/framework-cell.md`
 - The summary of task 2840's accepted result, as shown on RisingHive (no file in the repository yet).

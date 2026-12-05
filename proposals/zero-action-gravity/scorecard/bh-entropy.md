@@ -1,10 +1,10 @@
 # zero-action-gravity x bh-entropy
 
 - verdict: consistent
-- framework: zero-action-gravity, revision 3
+- framework: zero-action-gravity, revision 4
 
 ## Basis
-`proposals/zero-action-gravity/proposal.md` ("What it has been checked against") claims "partial, from sources: induced A/4G is the fields' entanglement entropy [4, 5], up to contact terms [6, 8] read as edge modes [7]; the metric's −g is not covered". All five sources are marked "Abstract opened", and no file in the repository derives an entropy. Under `project/framework-cell.md` a partial needs a derivation in the repository, so the claim scores as **consistent**: the framework has the ingredients (one cutoff ℓ sets both 1/G and the fields' entropy across a horizon), and no attack (`attacks/codinhood-1.md` to `-7.md`) reports a conflict with A/4G. None of the seven attacks addresses entropy.
+`proposals/zero-action-gravity/proposal.md` ("What it has been checked against") says "from sources, induced A/4G is entanglement entropy [4, 5] up to contact terms [6–8]. Bulk entanglement alone gives 2.52 times A/4G; equality needs the contact terms and the metric's share with their signs". All five sources are marked "Abstract opened", and no file in the repository derives an entropy. Under `project/framework-cell.md` a partial needs a derivation in the repository, so this scores as **consistent**: the framework has the ingredients (one cutoff ℓ sets both 1/G and the fields' entropy across a horizon), and no attack (`attacks/codinhood-1.md` to `-7.md`) reports a conflict with A/4G. None of the seven attacks addresses entropy.
 
 ## What the test asks
 `constraints/bh-entropy.md`: ¼ derived, with no free parameter chosen to give it, for non-extremal four-dimensional black holes, by a count or a method that does not assume the first law. Proportional to area with the coefficient fixed by hand is only partial.
@@ -39,7 +39,7 @@ assert N1 == 74 and abs(N1 / (N1 - g) - 1.276) < 1e-3    # excess if the metric 
 - **Down to in-tension:** that calculation leaving the sum different from A/4G at order g/N₁ (a factor 1.28 for 70 hidden scalars).
 
 ## Sources
-- `proposals/zero-action-gravity/proposal.md` (revision 3)
+- `proposals/zero-action-gravity/proposal.md` (revision 4)
 - `proposals/zero-action-gravity/attacks/codinhood-1.md` to `codinhood-7.md` (1–4: headers only; 5–7 in full)
 - `constraints/bh-entropy.md`, `synthesis/bh-entropy.md`, `project/framework-cell.md`
 - No paper opened. Disclosure: I wrote the seven attacks.

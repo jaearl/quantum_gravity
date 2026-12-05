@@ -1,6 +1,6 @@
 # zero-action-gravity against the 11 requirements
 
-- proposal: zero-action-gravity, revision 3
+- proposal: zero-action-gravity, revision 4
 - task: 3082
 - requirements: `synthesis/requirements.md`, main, 5 December 2026
 
@@ -13,10 +13,10 @@
 | 3 | Compute the tested quantity for the tested object | **not met** | Proposal, "What it has been checked against": none of the seven quantities is computed. The matter-loop part of the 1/r³ correction to Newton's law is now computed (`development/kerr.md`, Result 1; spin-0 part conditional); the graviton part and the other six quantities are not. The 220 shift is estimated, not computed (same file, Result 4) | One of: the photon self-energy from metric loops; two-body scattering with the induced propagator; the 220 mode |
 | 4 | List every light mode besides the graviton, with mass, coupling and speed | **not met** | Computed: no extra spin-2 pole below 1/ℓ (proposal's table); no spin-0 pole with \|q\| < 9, D₀ = 1 + 36q𝓛_R(q)/N₁, for the contents of attack 4, Sec. 4, assuming the scalar propagates as in f(R) gravity. Not derived: any mass or coupling of the 67 to 110 hidden scalars prediction 1 requires (70 at g = 16, attack 5, Sec. 3; never thermalised or heavy, attack 7, Sec. 1) | The spin-0 check for content meeting the g = 16 condition; the scalar mode's coupling to matter under the unimodular rule; the hidden species' masses and induced couplings |
 | 5 | Results on an expanding 4D background with positive Λ | **not met** | Every calculation is about flat space, or on S⁴ for g (attack 5) | The tensor-mode dispersion relation and a lasting positive-Λ solution from the induced tracefree equations |
-| 6 | Lorentz and diffeomorphism invariance: exact, emergent or broken, shown | **not met** | Said: exact, "**inputs**" (assumption 2). Not shown: kill condition 4 | A Lorentz-invariant structure reproducing the cutoff; the Ward identity for volume-preserving diffeomorphisms at one loop. |
+| 6 | Lorentz and diffeomorphism invariance: exact, emergent or broken, shown | **not met** | Said: exact, "inputs" (assumption 5). Not shown: kill condition 4 | A Lorentz-invariant structure reproducing the cutoff; the Ward identity for volume-preserving diffeomorphisms at one loop. |
 | 7 | What a black hole and its states are in its own variables | **not met** | Rule 4: "State space: **not constructed**"; no solution derived | The state space; then the horizon entanglement entropy with the metric's −g share, against A/4G |
-| 8 | Derive black-hole thermodynamics without importing it | **not addressed** | `hawking-temperature`, `bh-unitarity`, `entropy-bounds`: "not yet checked" | Emission from a large hole with the cutoff in place |
-| 9 | Hold for the observed matter content | **not met** | Proposal's table: "Standard Model, g = 0 … tachyon"; "fails for the minimal Standard Model" | Observation: hidden light species, or a Higgs ξ below about −2 |
+| 8 | Derive black-hole thermodynamics without importing it | **not addressed** | `hawking-temperature`, `bh-unitarity`: "not checked"; `entropy-bounds`: "No bound derived (`light-sheet-entropy.md`)". `development/hawking-temperature.md` has since been accepted; its cell revision is pending | Emission from a large hole with the cutoff in place |
+| 9 | Hold for the observed matter content | **not met** | Proposal's table: row "none … G < 0" (Standard Model with three right-handed neutrinos, g = 16); its requirements table: "observed content fails" | Observation: hidden light species, or a Higgs ξ below about −2.15 |
 | 10 | Derive universal coupling of matter | **not met** | Rule 2: all matter on one metric; listed as an input | Soft-graviton factors for two kinds of matter with the induced propagator |
 | 11 | Finite or fixed by finitely many inputs at every order | **not met** | Rule 2: "defined to this order only"; the cutoff "not given" | The rule at the next order in 1/N; the structure at ℓ |
 
@@ -28,7 +28,7 @@
 
 ## Against the proposal's own line
 
-The proposal says "answers 1 and 4; partly 2 and 7; assumes 6; fails 3, 5, 8, 9 (observed content), 10, 11", against an earlier numbering. On main's file I agree on 2, 3, 5, 6, 9, 10 and 11, and score 1, 4 and 7 lower and 8 as not addressed.
+Revision 4 carries this table's statuses: partly 1 and 2; not met 3–7 and 9–11; 8 not addressed. (Revision 3 said "answers 1 and 4; partly 2 and 7; …", against an earlier numbering.)
 
 ```check
 a_s, a_w, a_v = 7.44, 4.19, -48.8                 # proposal's linear condition
@@ -41,4 +41,4 @@ assert len(status) == 11 and status.count("partly") == 2
 ```
 
 ## Sources
-`synthesis/requirements.md`; `proposals/zero-action-gravity/proposal.md` (revision 3); `attacks/codinhood-1.md` to `-3.md` (headers), `-4.md` (Sec. 4), `-5.md` to `-7.md` in full. The twelve files under `scorecard/` compute nothing that lifts a row. Disclosure: I wrote the seven attacks.
+`synthesis/requirements.md`; `proposals/zero-action-gravity/proposal.md` (revision 4); `attacks/codinhood-1.md` to `-3.md` (headers), `-4.md` (Sec. 4), `-5.md` to `-7.md` in full. The eighteen cells and the development files on main lift no row; row 3's text records `development/kerr.md`. Disclosure: I wrote the seven attacks.

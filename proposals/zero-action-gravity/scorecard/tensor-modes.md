@@ -1,12 +1,12 @@
 # zero-action-gravity x tensor-modes
 
 - verdict: not-addressed
-- framework: zero-action-gravity, revision 3
+- framework: zero-action-gravity, revision 4
 
 ## Basis
-`proposals/zero-action-gravity/proposal.md` does not name this test; it falls under "The rest: not yet checked". The proposal has no early-universe background, no initial state for perturbations and no spectrum. Nothing in it gives r.
+`proposals/zero-action-gravity/proposal.md` names this test only in "`one-loop-gravity`, `hawking-temperature`, `tensor-modes`, `bh-unitarity`: not checked; files under review are not relied on." The proposal has no early-universe background, no initial state for perturbations and no spectrum. Nothing in it gives r.
 
-One file bears on the test indirectly. `attacks/codinhood-7.md` (Sec. 2) examines the option of meeting the content condition with no new field, through a Higgs curvature coupling ξ < −2.06 to −3.4. Citing Herranen et al. for vacuum stability during inflation, it concludes that this option "requires H ≲ 10⁸ GeV, tensor-to-scalar ratio below about 10⁻¹³, or else new fields", and asks the proposal to state that "detected primordial tensor modes kill it, unless the potential is stabilised". That is a condition on one of the framework's two options under stated assumptions, not a computed spectrum; revision 3 predates it and has not answered it. For the other option (hidden scalars) attack 7 lists "isocurvature from light scalars" under "Not tried". So the repository does not say what the framework gives for r: **not-addressed**.
+One file bears on the test indirectly. `attacks/codinhood-7.md` (Sec. 2) examines the option of meeting the content condition with no new field, through a Higgs curvature coupling ξ < −2.06 to −3.4. Citing Herranen et al. for vacuum stability during inflation, it concludes that this option "requires H ≲ 10⁸ GeV, tensor-to-scalar ratio below about 10⁻¹³, or else new fields", and asks the proposal to state that "detected primordial tensor modes kill it, unless the potential is stabilised". That is a condition on one of the framework's two options under stated assumptions, not a computed spectrum; revision 4 answers it: prediction 3 ("detected primordial tensor modes kill it (attack 7)") and kill condition 7. For the other option (hidden scalars) attack 7 lists "isocurvature from light scalars" under "Not tried". So the repository does not say what the framework gives for r: **not-addressed**.
 
 ## What the test asks
 `constraints/tensor-modes.md`: compute the primordial scalar and tensor power spectra at 0.05 Mpc⁻¹ from the theory's own initial state. Pass: r < 0.036 with a scalar spectrum that fits. "Not applicable: a theory that makes no prediction for the early universe."
@@ -35,7 +35,7 @@ Two things in its files could become one (my judgment; no file works them out):
 - **To in-tension:** that calculation giving r above 0.036 or a scalar amplitude far from the measured one with no free parameter left to adjust; or, for the hidden-scalar option, isocurvature power from 70 light scalars above the microwave-background limits.
 
 ## Sources
-- `proposals/zero-action-gravity/proposal.md` (revision 3)
+- `proposals/zero-action-gravity/proposal.md` (revision 4)
 - `proposals/zero-action-gravity/attacks/codinhood-1.md` to `codinhood-7.md` (1–4: headers only; 5–7 in full)
 - `constraints/tensor-modes.md` (Statement and test sections), `synthesis/tensor-modes.md` (shared failures and requirements), `project/framework-cell.md`
 - No paper opened. Disclosure: I wrote the seven attacks.

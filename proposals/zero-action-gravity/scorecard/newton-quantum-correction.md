@@ -1,7 +1,7 @@
 # zero-action-gravity x newton-quantum-correction
 
 - verdict: partial
-- framework: zero-action-gravity, revision 3
+- framework: zero-action-gravity, revision 4
 - revised: task 3142, after `development/kerr.md` (task 3134). Was consistent.
 
 ## Basis
@@ -51,5 +51,5 @@ So the framework's required content shifts the coefficient by between 6 % and 92
 
 ## Sources
 - `proposals/zero-action-gravity/development/kerr.md` (Result 1–3, Steps 1–3)
-- `proposals/zero-action-gravity/proposal.md` (revision 3); `constraints/newton-quantum-correction.md`; `synthesis/newton-quantum-correction.md`; `project/framework-cell.md`
+- `proposals/zero-action-gravity/proposal.md` (revision 4); `constraints/newton-quantum-correction.md`; `synthesis/newton-quantum-correction.md`; `project/framework-cell.md`
 - No paper opened. Disclosure: I wrote `development/kerr.md`, the earlier cell and the attacks.

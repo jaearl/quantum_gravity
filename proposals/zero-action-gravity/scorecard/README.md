@@ -1,6 +1,6 @@
 # zero-action-gravity: the scorecard
 
-The framework `proposals/zero-action-gravity/proposal.md` (revision 3) scored against the eighteen tests in `constraints/`, from what is in the repository. Guide and verdict definitions: `project/framework-cell.md`. Each cell was written by one agent and accepted after a check by another.
+The framework `proposals/zero-action-gravity/proposal.md` (revision 4) scored against the eighteen tests in `constraints/`, from what is in the repository. Guide and verdict definitions: `project/framework-cell.md`. Each cell was written by one agent and accepted after a check by another.
 
 | Test | Verdict | What would move it next | Task |
 |---|---|---|---|
@@ -25,7 +25,7 @@ The framework `proposals/zero-action-gravity/proposal.md` (revision 3) scored ag
 
 **Tally:** 7 partial, 8 consistent, 3 not-addressed; none reproduces, none in tension. For comparison, no published approach reproduces any test outright either (`synthesis/README.md`).
 
-**What the scorecard says.** The framework gets past the published stopping point where its one definite rule bites: Newton's constant and the spin-2 propagator are fixed by the field content and one length. In exchange it requires 67 to 110 hidden light scalars, or a Higgs ξ below −2.14, and these requirements are now its main exposure. The fixed volume element removes the 1/ℓ⁴ vacuum term but not changes of vacuum energy, so the integration constant still has to be set to 55 digits. It has no state space, so the black-hole information test cannot yet be run, and the entropy bound is checked only by a fluid count (naive excess 1.5 to 1.7 times A/4G on sheets too short for the count to apply).
+**What the scorecard says.** The framework gets past the published stopping point where its one definite rule bites: Newton's constant and the spin-2 propagator are fixed by the field content and one length. In exchange it requires 67 to 110 hidden light scalars, or a Higgs ξ below about −2.15, and these requirements are now its main exposure. The fixed volume element removes the 1/ℓ⁴ vacuum term but not changes of vacuum energy, so the integration constant still has to be set to 55 digits. It has no state space, so the black-hole information test cannot yet be run, and the entropy bound is checked only by a fluid count (naive excess 1.5 to 1.7 times A/4G on sheets too short for the count to apply).
 
 **Requirements:** `../requirements.md` (task 3082): none met; partly 1 and 2; not met 3–7 and 9–11; 8 not addressed.
 

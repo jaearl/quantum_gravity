@@ -1,10 +1,10 @@
 # zero-action-gravity x graviton-mass
 
 - verdict: partial
-- framework: zero-action-gravity, revision 3
+- framework: zero-action-gravity, revision 4
 
 ## Basis
-`proposals/zero-action-gravity/proposal.md` lists this test as "argued; no new long-range field, and Lorentz invariance and universal coupling are **inputs**". Its section "The propagator" does more than argue, in one special case. About flat space, with matter at one loop, the spin-2 part of the induced propagator is 1/Q² times the inverse of
+`proposals/zero-action-gravity/proposal.md` says "`gr-limit`, `graviton-mass`, `inverse-square-short-range`: G and the spin-2 pole derived at one loop about flat space." "The propagator" gives the derivation, in one special case. About flat space, with matter at one loop, the spin-2 part of the induced propagator is 1/Q² times the inverse of
 
 $$D_2(Q) = 1 - \frac{N_2\, G\, Q^2}{120\pi}\, L(Q^2\ell^2),\qquad L(q) = \ln(1/q) + \bar\kappa + O(q).$$
 
@@ -45,7 +45,7 @@ The deviation is about 2 × 10⁻⁷⁹: proposal's prediction 3, "unmeasurably 
 - **Down to in-tension:** the unimodular constraint or the metric loop producing a mass term or an extra propagating mode at long wavelength; or a non-covariant cutoff being forced, which would allow a mass.
 
 ## Sources
-- `proposals/zero-action-gravity/proposal.md` (revision 3); `proposals/zero-action-gravity/kernel_poles.py` (not run; its outputs as quoted in the proposal)
+- `proposals/zero-action-gravity/proposal.md` (revision 4); `proposals/zero-action-gravity/kernel_poles.py` (not run; its outputs as quoted in the proposal)
 - `proposals/zero-action-gravity/attacks/codinhood-1.md` to `codinhood-7.md` (1–4: headers only; 5–7 in full)
 - `constraints/graviton-mass.md` (Statement and test sections), `synthesis/graviton-mass.md` (shared failures and requirements), `project/framework-cell.md`
 - No paper opened. Constants: CODATA ħ and Planck mass, from memory. Disclosure: I wrote the seven attacks and the result of task 2840.

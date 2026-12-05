@@ -1,7 +1,7 @@
 # zero-action-gravity x graviton-spin2
 
 - verdict: partial
-- framework: zero-action-gravity, revision 3
+- framework: zero-action-gravity, revision 4
 - revised: task 3147, after `development/soft-factor.md` (task 3131). Was consistent.
 
 ## Basis
@@ -43,5 +43,5 @@ Away from q = 0 the exchange strength changes by 9.5 × 10⁻⁶ at Q = 10⁻³/
 
 ## Sources
 - `proposals/zero-action-gravity/development/soft-factor.md` (Results 1–5, Steps 1–4)
-- `proposals/zero-action-gravity/proposal.md` (revision 3); `constraints/graviton-spin2.md`; `synthesis/graviton-spin2.md`; `project/framework-cell.md`
+- `proposals/zero-action-gravity/proposal.md` (revision 4); `constraints/graviton-spin2.md`; `synthesis/graviton-spin2.md`; `project/framework-cell.md`
 - No paper opened for this revision. Disclosure: I wrote the development file, the earlier cell and the attacks.

@@ -1,10 +1,10 @@
 # zero-action-gravity x gw-speed
 
 - verdict: consistent
-- framework: zero-action-gravity, revision 3
+- framework: zero-action-gravity, revision 4
 
 ## Basis
-`proposals/zero-action-gravity/proposal.md` lists `gw-speed` among five tests that are "argued; no new long-range field, and Lorentz invariance and universal coupling are **inputs**". The argument, from the files:
+`proposals/zero-action-gravity/proposal.md` lists `gw-speed` among three tests that follow from inputs: "`gw-speed`, `equivalence-principle`, `lorentz-violation-photons`: inputs (assumption 5)", with assumption 5: "All matter sits on one metric: Lorentz invariance and universal coupling are inputs". The argument, from the files:
 
 - Light is one of the N_v gauge vectors quantised on the metric g (rule 1); gravitational waves are perturbations of the same g. Both follow its null cone.
 - About flat space the induced spin-2 propagator depends on Q² only and keeps a massless pole ("The propagator"; see the `graviton-mass` cell, where the deviation at 100 Hz is about 2 × 10⁻⁷⁹). A massless mode of a Lorentz-invariant propagator moves at the invariant speed.
@@ -30,7 +30,7 @@ Two framework-specific points (my judgment, no file supports them): the induced 
 - **Down to in-tension:** a demonstration that any structure reproducing the proper-time cutoff picks a frame; a Lorentz-violating correction at relative order (E ℓ)ⁿ would then have to be compared with the window.
 
 ## Sources
-- `proposals/zero-action-gravity/proposal.md` (revision 3)
+- `proposals/zero-action-gravity/proposal.md` (revision 4)
 - `proposals/zero-action-gravity/attacks/codinhood-1.md` to `codinhood-7.md` (1–4: headers only; 5–7 in full)
 - `constraints/gw-speed.md` (Statement and test sections), `synthesis/gw-speed.md` (shared failures and requirements), `project/framework-cell.md`
 - No paper opened. Disclosure: I wrote the seven attacks.
