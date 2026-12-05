@@ -1780,6 +1780,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:1104.3712": {
+   "label": "Solodukhin 2011, \"Entanglement entropy of black holes\", Living Rev. Relativ. 14, 8",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1104.4438": {
    "label": "Shao & Ma 2011",
    "kind": "paper",
@@ -2253,9 +2258,9 @@
    "opened": true
   },
   "paper:1412.1895": {
-   "label": "Donnelly & Wall 2014",
+   "label": "Donnelly & Wall 2015, \"Entanglement entropy of electromagnetic edge modes\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:1412.7546": {
    "label": "Haggard, Han, Kamiński & Riello 2014",
@@ -4378,6 +4383,14 @@
   "proposal:rotating-ringdown-estimate": {
    "path": "proposals/rotating-ringdown-estimate/proposal.md",
    "label": "The ringdown of a rotating quantum-corrected black hole",
+   "kind": "proposal",
+   "type": "note",
+   "status": "speculative",
+   "outcome": ""
+  },
+  "proposal:sector-entropy-positivity": {
+   "path": "proposals/sector-entropy-positivity/proposal.md",
+   "label": "A positivity test for induced gravity: the horizon entropy of each free sector",
    "kind": "proposal",
    "type": "note",
    "status": "speculative",
@@ -12301,6 +12314,26 @@
    "from": "proposal:rotating-ringdown-estimate",
    "rel": "uses",
    "to": "number:newton-quantum-coefficient"
+  },
+  {
+   "from": "proposal:sector-entropy-positivity",
+   "rel": "cites",
+   "to": "paper:1104.3712"
+  },
+  {
+   "from": "proposal:sector-entropy-positivity",
+   "rel": "cites",
+   "to": "paper:1412.1895"
+  },
+  {
+   "from": "proposal:sector-entropy-positivity",
+   "rel": "refers",
+   "to": "test:bh-entropy"
+  },
+  {
+   "from": "proposal:sector-entropy-positivity",
+   "rel": "refers",
+   "to": "test:entropy-bounds"
   },
   {
    "from": "proposal:ww-asymptotic-safety",
