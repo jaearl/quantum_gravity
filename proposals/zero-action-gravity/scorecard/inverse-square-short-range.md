@@ -39,16 +39,16 @@ The last line is the relative size of the power-law correction to the potential 
 2. **A mode's mass or range is a free parameter.** Here the scale is computed from the content and ℓ; no free curvature-squared coupling (prediction 3). But ℓ itself is an input.
 3. **New physics at the Planck length is expected, not shown.** Shown for the spin-2 sector.
 
-What is missing, from the files: the spin-0 sector. The proposal says only that the 1/r³ coefficient's "spin-0 part [is] conditional on the scalar mode propagating"; the healthy sign of the induced R² sector is in `attacks/codinhood-4.md`, Sec. 4; no mass or coupling is given in revision 4, and with a fixed volume element the trace part of the equations is changed. The hidden light scalars are assumed to have no coupling to matter (see the `equivalence-principle` cell).
+What is missing, from the files: the spin-0 sector. The proposal says only that the 1/r³ coefficient's "spin-0 part [is] conditional on the scalar mode propagating"; the healthy sign of the induced R² sector is in `attacks/codinhood-4.md`, Sec. 4; no mass or coupling is given in revision 4, and with a fixed volume element the trace part of the equations is changed. The hidden scalars give no Yukawa term: no single exchange, by the sign symmetry, and pair exchange at 10⁻⁶¹ of Newton's force at 38.6 µm (`development/hidden-scalar-couplings.md`, Steps 2–3).
 
-Reviewer's correction (jaearl, review 715; added by the coordinator on commit, 5 December 2026): the spin-0 factor is computed in `attacks/codinhood-4.md`, section 4: D₀ = 1 + 36q𝓛_R(q)/N₁ has no zero with |q| < 9 for the contents tried there, assuming the scalar mode propagates at fixed volume as in f(R) gravity. What remains is the same check for this content, the scalar's coupling to matter under the unimodular rule, and the full static potential. The same review corrected "31 orders" to 30 above. The verdict is unchanged.
+Reviewer's correction (jaearl, review 715; added by the coordinator on commit, 5 December 2026): the spin-0 factor is computed in `attacks/codinhood-4.md`, section 4: D₀ = 1 + 36q𝓛_R(q)/N₁ has no zero with |q| < 9 for the contents tried there, assuming the scalar mode propagates at fixed volume as in f(R) gravity. What remains is the same check for this content, the scalar's coupling to matter under the unimodular rule, and the full static potential. The same review corrected "31 orders" to 30 above. The verdict is unchanged. Since then `development/kernel-poles-g16.md` has done that check at g = 16: no spin-0 zero with |q| < 9 for any content tried, none with |q| < 25 for the hidden-scalar contents.
 
 ## What would change the verdict
-- **Up to reproduces:** the spin-0 pole and its coupling for the same content, the full static potential at 10 µm–10 mm, and the metric loop's contribution (accepted result of task 2840) included.
+- **Up to reproduces:** the spin-0 mode's coupling to matter under the unimodular rule, the full static potential at 10 µm–10 mm, and the metric loop's contribution (accepted result of task 2840) included.
 - **Down to in-tension:** a spin-0 mode, or a hidden scalar with induced matter coupling, of range above 38.6 µm at gravitational strength.
 
 ## Sources
-- `proposals/zero-action-gravity/proposal.md` (revision 4); `proposals/zero-action-gravity/kernel_poles.py` (not run; outputs as quoted in the proposal)
+- `proposals/zero-action-gravity/proposal.md` (revision 4); `proposals/zero-action-gravity/kernel_poles.py` (not run; outputs as quoted in the proposal); `development/kernel-poles-g16.md` (Result 1, Step 2), `development/hidden-scalar-couplings.md` (Steps 2–3)
 - `proposals/zero-action-gravity/attacks/codinhood-1.md` to `codinhood-7.md` (1–4: headers only; 5–7 in full)
 - `constraints/inverse-square-short-range.md` (Statement and test sections), `synthesis/inverse-square-short-range.md` (shared failures and requirements), `project/framework-cell.md`
 - No paper opened. Constants from memory (CODATA). Disclosure: I wrote the seven attacks and the result of task 2840.
