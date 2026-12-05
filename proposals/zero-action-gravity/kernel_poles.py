@@ -20,74 +20,67 @@ The N2-weighted q L(q) rises on (0, 1] for the mixtures in the table (a numerica
 theorem; it fails for the vector alone near q = 1), so for those there is no real pole below the
 cutoff iff 10 (N1 - g)/N2 > L(1). Only real Euclidean poles are searched; complex poles are not.
 """
+import sys
+from pathlib import Path
+
 import mpmath as mp
+
+# Allow direct invocation by filename, including from outside the repository.
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from qg.fields import STANDARD_MODEL, STANDARD_MODEL_NU_R, n1, n2
+from qg.heat_kernel import KAPPA, SPECIES, form_factor, log_kernel
 
 mp.mp.dps = 15
 
 
-def f(x):
-    if abs(x) < 1e-8:
-        return 1 - x / 6
-    r = mp.sqrt(x)
-    return mp.e ** (-x / 4) * mp.sqrt(mp.pi) / r * mp.erfi(r / 2)
+def weighted_mean(content, scalar, dirac, vector):
+    return (content.scalars * scalar + 3 * content.weyl * dirac
+            + 12 * content.vectors * vector) / n2(content)
 
 
-def f_ric(x):
-    return mp.mpf(1) / 60 - x / 840 if abs(x) < 1e-3 else 1 / (6 * x) + (f(x) - 1) / x ** 2
-
-
-def f_om(x):
-    return mp.mpf(1) / 12 - x / 120 if abs(x) < 1e-3 else -(f(x) - 1) / (2 * x)
-
-
-F = {"s": lambda x: f_ric(x) / 2,
-     "w": lambda x: 2 * f_ric(x) - f_om(x),      # per Dirac; a Weyl fermion is half, same shape
-     "v": lambda x: f_ric(x) + f(x) / 4 - 2 * f_om(x)}
-F0 = {"s": mp.mpf(1) / 120, "w": -mp.mpf(1) / 20, "v": mp.mpf(1) / 10}
-
-
-def L1(k, q):
-    return mp.quad(lambda t: F[k](q + t) / (q + t), [0, 1, 10, 100, 1e3, 1e4, mp.inf]) / F0[k]
-
-
-def L(q, Ns, Nw, Nv):
-    return (Ns * L1("s", q) + 3 * Nw * L1("w", q) + 12 * Nv * L1("v", q)) / (Ns + 3 * Nw + 12 * Nv)
-
-
-def lowest_real_pole(Ns, Nw, Nv, g, xi=0):
-    N1, N2 = Ns * (1 - 6 * xi) + Nw - 4 * Nv - g, Ns + 3 * Nw + 12 * Nv
-    if N1 <= 0:
+def lowest_real_pole(content, g):
+    weight = n1(content) - g
+    if weight <= 0:
         return None
-    h = lambda q: q * L(q, Ns, Nw, Nv) - mp.mpf(10 * N1) / N2
-    grid = [mp.mpf(10) ** (-3 + 0.1 * i) for i in range(36)]      # q from 1e-3 to 3.2
+
+    def residual(q):
+        kernel = weighted_mean(content, *(log_kernel(k, q) for k in SPECIES))
+        return q * kernel - mp.mpf(10 * weight) / n2(content)
+
+    grid = [mp.mpf(10) ** (-3 + 0.1 * i) for i in range(36)]
     for a, b in zip(grid, grid[1:]):
-        if h(a) * h(b) < 0:
-            return mp.sqrt(mp.findroot(h, (a, b), solver="anderson"))  # Q l
+        if residual(a) * residual(b) < 0:
+            return mp.sqrt(mp.findroot(residual, (a, b), solver="anderson"))
     return mp.inf
 
 
-print("check F(0): ", [mp.nstr(F[k](mp.mpf("1e-7")), 6) for k in "swv"], "expect 1/120, -1/20, 1/10")
+print("check F(0): ", [mp.nstr(form_factor(k, mp.mpf("1e-7")), 6) for k in SPECIES],
+      "expect 1/120, -1/20, 1/10")
 q = mp.mpf("1e-6")
-for k, exact in (("s", mp.mpf(46) / 15), ("w", mp.mpf(12) / 5), ("v", mp.mpf(16) / 15)):
-    print(f"kappa_{k} = {mp.nstr(L1(k, q) - mp.log(1 / q), 7)}; {mp.nstr(exact - mp.euler, 7)} = closed form")
-Lone = {k: L1(k, mp.mpf(1)) for k in "swv"}
+labels = dict(zip(SPECIES, "swv"))
+for k in SPECIES:
+    print(f"kappa_{labels[k]} = {mp.nstr(log_kernel(k, q) - mp.log(1 / q), 7)}; "
+          f"{mp.nstr(KAPPA[k], 7)} = closed form")
+Lone = {labels[k]: log_kernel(k, mp.mpf(1)) for k in SPECIES}
 print("L_i(1):", {k: mp.nstr(v, 5) for k, v in Lone.items()})
 a_s, a_w, a_v = 10 - Lone["s"], 10 - 3 * Lone["w"], -40 - 12 * Lone["v"]
 print(f"no pole below 1/l iff Ns({mp.nstr(a_s, 4)} - 60 xi) + {mp.nstr(a_w, 4)} Nw + ({mp.nstr(a_v, 4)}) Nv > 10 g")
-base = a_s * 4 + a_w * 48 + a_v * 12                      # Standard Model + 3 right-handed neutrinos
+sm = STANDARD_MODEL_NU_R
+base = a_s * sm.scalars + a_w * sm.weyl + a_v * sm.vectors
 for g in (0, 14, 20, 22, 46):
     print(f"g = {g}: fewest extra minimal scalars {int(mp.ceil((10 * g - base) / a_s))}, "
           f"or Weyl fermions {int(mp.ceil((10 * g - base) / a_w))}")
-rows = [("Standard Model", 4, 45, 12, 0), ("SM + 3 nu_R", 4, 48, 12, 20),
-        ("SM + 3 nu_R + 50 scalars", 54, 48, 12, 20), ("SM + 3 nu_R + 100 scalars", 104, 48, 12, 20),
-        ("SM + 3 nu_R + 150 scalars", 154, 48, 12, 46)]
-for name, Ns, Nw, Nv, g in rows:
-    N1, N2 = Ns + Nw - 4 * Nv, Ns + 3 * Nw + 12 * Nv
-    kbar = (Ns * mp.mpf(46) / 15 + 3 * Nw * mp.mpf(12) / 5 + 12 * Nv * mp.mpf(16) / 15) / N2 - mp.euler
-    p = lowest_real_pole(Ns, Nw, Nv, g)
-    lP = mp.sqrt((N1 - g) / (12 * mp.pi)) if N1 > g else None
-    print(f"{name}, g = {g}: N1 - g = {N1 - g}, N2 = {N2}, c = {mp.nstr(mp.e ** (kbar / 2), 3)}, "
+rows = [("Standard Model", STANDARD_MODEL, 0), ("SM + 3 nu_R", sm, 20),
+        ("SM + 3 nu_R + 50 scalars", sm.plus(scalars=50), 20),
+        ("SM + 3 nu_R + 100 scalars", sm.plus(scalars=100), 20),
+        ("SM + 3 nu_R + 150 scalars", sm.plus(scalars=150), 46)]
+for name, content, g in rows:
+    weight = n1(content) - g
+    kbar = weighted_mean(content, *(KAPPA[k] for k in SPECIES))
+    p = lowest_real_pole(content, g)
+    lP = mp.sqrt(weight / (12 * mp.pi)) if weight > 0 else None
+    print(f"{name}, g = {g}: N1 - g = {weight:g}, N2 = {n2(content)}, c = {mp.nstr(mp.e ** (kbar / 2), 3)}, "
           f"l = {mp.nstr(lP, 3) if lP else '-'} l_P, lowest real pole Q l = {mp.nstr(p, 3) if p is not None else 'G < 0'}")
 for g in (14, 20, 46):
-    print(f"g = {g}: Higgs xi with no new field below {mp.nstr((4 * a_s + 48 * a_w + 12 * a_v - 10 * g) / 240, 3)}")
-print("max A for minimal content (all scalars): 10/c_s^2 =", mp.nstr(10 / mp.e ** (mp.mpf(46) / 15 - mp.euler), 3))
+    print(f"g = {g}: Higgs xi with no new field below {mp.nstr((base - 10 * g) / (60 * sm.scalars), 3)}")
+print("max A for minimal content (all scalars): 10/c_s^2 =", mp.nstr(10 / mp.e ** KAPPA["scalar"], 3))
