@@ -113,14 +113,16 @@ assert abs(c2 / (16 * pi * 5) + 1 / 60) < 1e-12 and abs(-1 / 60 + 2 / 3 / 40) < 
 
 ## What was tried and not done
 
-- Not done: the items of Step 4; the later literature on restoring unitarity by resummation (Aydemir, Anber and Donoghue 2012, from memory; **not opened**).
+- Not done: the items of Step 4; the later literature on restoring unitarity by resummation (Aydemir, Anber and Donoghue 2012 [2]; not opened by the author, abstract since opened: review note 2).
 - The project checker was not run by the author; the block runs in their own script.
 
 ## Review notes
 
 1. (Coordinator, 5 December 2026.) Filed after opening [1] (ar5iv) independently: Eqs. 2, 4, 5, 6, 9 and 10, the Standard Model count (N_s = 2 complex, N_f = 45, N_V = 12) and the remark on acausal poles agree with the text above. Step 2's J = 0 eigenvalue is also in [1] in another form: its Eq. 7 gives the J = 0 scale for N_s complex scalars, E² = 6/(G N_s (1 + 12a)²), which is G E² S/24 = ½ with S counting real scalars. `static-potential.md` and `de-sitter-scalar.md` are accepted, not pending. The check block passes the project checker. The note for `proposal.md` goes to revision 5 (task 3193).
+2. (Coordinator, 5 December 2026.) [2] opened (abstract, arXiv). It finds that for general relativity coupled to many matter fields "iteration of the vacuum polarization diagram restores unitarity", Step 3's mechanism, and argues that the onset of new physics is tied to inelasticity, not to tree-level unitarity violation. That supports Result 3's reading: the 0.5/ℓ scale is not by itself a scale of new physics, provided the resummed kernel is used.
 
 ## Sources
 
 1. Han & Willenbrock 2005, "Scale of quantum gravity", arXiv:hep-ph/0404182. **Opened** (ar5iv): Eqs. 1–2 and the text on the J = 0 term, Table II and its caption, Eqs. 4–6, 8–10 and the text between them, the Standard Model count, the summary paragraph.
-2. `proposals/zero-action-gravity/proposal.md` (revision 4), `kernel_poles.py` (read; re-implemented as power series), `development/kernel-poles-g16.md`, `development/static-potential.md` and `development/de-sitter-scalar.md` (both accepted), `requirements.md`. Disclosure: the author wrote the proposal and the development files named.
+2. Aydemir, Anber & Donoghue 2012, "Self-healing of unitarity in effective field theories and the onset of new physics", arXiv:1203.5153. **Abstract opened** by the coordinator.
+3. `proposals/zero-action-gravity/proposal.md` (revision 4), `kernel_poles.py` (read; re-implemented as power series), `development/kernel-poles-g16.md`, `development/static-potential.md` and `development/de-sitter-scalar.md` (both accepted), `requirements.md`. Disclosure: the author wrote the proposal and the development files named.
