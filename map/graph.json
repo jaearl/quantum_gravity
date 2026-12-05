@@ -1095,6 +1095,11 @@
    "label": "Hawking flux and temperature with the proper-time cutoff in place, for zero-action-gravity",
    "kind": "development"
   },
+  "development:zero-action-gravity/hidden-scalar-couplings": {
+   "path": "proposals/zero-action-gravity/development/hidden-scalar-couplings.md",
+   "label": "zero-action-gravity: what the hidden scalars couple to, and whether their masses are protected",
+   "kind": "development"
+  },
   "development:zero-action-gravity/hidden-scalars": {
    "path": "proposals/zero-action-gravity/development/hidden-scalars.md",
    "label": "The hidden scalars of zero-action-gravity in the early universe",
@@ -11965,6 +11970,26 @@
    "to": "number:zag-metric-loop-g"
   },
   {
+   "from": "development:zero-action-gravity/hidden-scalar-couplings",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/hidden-scalar-couplings",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/hidden-scalar-couplings",
+   "rel": "refers",
+   "to": "test:equivalence-principle"
+  },
+  {
+   "from": "development:zero-action-gravity/hidden-scalar-couplings",
+   "rel": "refers",
+   "to": "test:inverse-square-short-range"
+  },
+  {
    "from": "development:zero-action-gravity/hidden-scalars",
    "rel": "cites",
    "to": "paper:1807.06209"
@@ -12403,11 +12428,6 @@
    "from": "file:proposals/zero-action-gravity/requirements.md",
    "rel": "refers",
    "to": "synthesis:requirements"
-  },
-  {
-   "from": "file:proposals/zero-action-gravity/requirements.md",
-   "rel": "uses",
-   "to": "number:zag-hidden-scalars"
   },
   {
    "from": "file:proposals/zero-action-gravity/requirements.md",
