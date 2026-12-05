@@ -4459,6 +4459,18 @@
    "kind": "scorecard",
    "verdict": "not-addressed"
   },
+  "scorecard:zero-action-gravity/cosmological-constant": {
+   "path": "proposals/zero-action-gravity/scorecard/cosmological-constant.md",
+   "label": "zero-action-gravity x cosmological-constant",
+   "kind": "scorecard",
+   "verdict": "consistent"
+  },
+  "scorecard:zero-action-gravity/entropy-bounds": {
+   "path": "proposals/zero-action-gravity/scorecard/entropy-bounds.md",
+   "label": "zero-action-gravity x entropy-bounds",
+   "kind": "scorecard",
+   "verdict": "not-addressed"
+  },
   "scorecard:zero-action-gravity/equivalence-principle": {
    "path": "proposals/zero-action-gravity/scorecard/equivalence-principle.md",
    "label": "zero-action-gravity x equivalence-principle",
@@ -4476,6 +4488,12 @@
    "label": "zero-action-gravity x graviton-mass",
    "kind": "scorecard",
    "verdict": "partial"
+  },
+  "scorecard:zero-action-gravity/graviton-spin2": {
+   "path": "proposals/zero-action-gravity/scorecard/graviton-spin2.md",
+   "label": "zero-action-gravity x graviton-spin2",
+   "kind": "scorecard",
+   "verdict": "consistent"
   },
   "scorecard:zero-action-gravity/gw-speed": {
    "path": "proposals/zero-action-gravity/scorecard/gw-speed.md",
@@ -4500,6 +4518,12 @@
    "label": "zero-action-gravity x kerr-ringdown",
    "kind": "scorecard",
    "verdict": "not-addressed"
+  },
+  "scorecard:zero-action-gravity/lorentz-violation-photons": {
+   "path": "proposals/zero-action-gravity/scorecard/lorentz-violation-photons.md",
+   "label": "zero-action-gravity x lorentz-violation-photons",
+   "kind": "scorecard",
+   "verdict": "consistent"
   },
   "scorecard:zero-action-gravity/newton-quantum-correction": {
    "path": "proposals/zero-action-gravity/scorecard/newton-quantum-correction.md",
@@ -12735,6 +12759,81 @@
    "to": "number:zag-hidden-scalars"
   },
   {
+   "from": "scorecard:zero-action-gravity/cosmological-constant",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/cosmological-constant",
+   "rel": "on",
+   "to": "test:cosmological-constant"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/cosmological-constant",
+   "rel": "refers",
+   "to": "attack:zero-action-gravity/codinhood-1"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/cosmological-constant",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/cosmological-constant",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/cosmological-constant",
+   "rel": "refers",
+   "to": "synthesis:cosmological-constant"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/cosmological-constant",
+   "rel": "refers",
+   "to": "test:cosmological-constant"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/entropy-bounds",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/entropy-bounds",
+   "rel": "on",
+   "to": "test:entropy-bounds"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/entropy-bounds",
+   "rel": "refers",
+   "to": "attack:zero-action-gravity/codinhood-1"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/entropy-bounds",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/entropy-bounds",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/entropy-bounds",
+   "rel": "refers",
+   "to": "synthesis:entropy-bounds"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/entropy-bounds",
+   "rel": "refers",
+   "to": "test:bh-entropy"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/entropy-bounds",
+   "rel": "refers",
+   "to": "test:entropy-bounds"
+  },
+  {
    "from": "scorecard:zero-action-gravity/equivalence-principle",
    "rel": "of",
    "to": "proposal:zero-action-gravity"
@@ -12866,6 +12965,51 @@
   },
   {
    "from": "scorecard:zero-action-gravity/graviton-mass",
+   "rel": "uses",
+   "to": "number:zag-metric-loop-g"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/graviton-spin2",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/graviton-spin2",
+   "rel": "on",
+   "to": "test:graviton-spin2"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/graviton-spin2",
+   "rel": "refers",
+   "to": "attack:zero-action-gravity/codinhood-1"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/graviton-spin2",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/graviton-spin2",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/graviton-spin2",
+   "rel": "refers",
+   "to": "synthesis:graviton-spin2"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/graviton-spin2",
+   "rel": "refers",
+   "to": "test:graviton-mass"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/graviton-spin2",
+   "rel": "refers",
+   "to": "test:graviton-spin2"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/graviton-spin2",
    "rel": "uses",
    "to": "number:zag-metric-loop-g"
   },
@@ -13038,6 +13182,41 @@
    "from": "scorecard:zero-action-gravity/kerr-ringdown",
    "rel": "refers",
    "to": "test:kerr-ringdown"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/lorentz-violation-photons",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/lorentz-violation-photons",
+   "rel": "on",
+   "to": "test:lorentz-violation-photons"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/lorentz-violation-photons",
+   "rel": "refers",
+   "to": "attack:zero-action-gravity/codinhood-1"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/lorentz-violation-photons",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/lorentz-violation-photons",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/lorentz-violation-photons",
+   "rel": "refers",
+   "to": "synthesis:lorentz-violation-photons"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/lorentz-violation-photons",
+   "rel": "refers",
+   "to": "test:lorentz-violation-photons"
   },
   {
    "from": "scorecard:zero-action-gravity/newton-quantum-correction",
