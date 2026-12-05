@@ -2075,6 +2075,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1203.5153": {
+   "label": "Aydemir, Anber & Donoghue 2012, \"Self-healing of unitarity in effective field theories and the onset of new physics\"",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:1204.5122": {
    "label": "Bianchi 2012, \"Entropy of Non-Extremal Black Holes from Loop Gravity\"",
    "kind": "paper",
@@ -12468,6 +12473,11 @@
    "from": "development:zero-action-gravity/superradiance",
    "rel": "refers",
    "to": "test:kerr-ringdown"
+  },
+  {
+   "from": "development:zero-action-gravity/unitarity",
+   "rel": "cites",
+   "to": "paper:1203.5153"
   },
   {
    "from": "development:zero-action-gravity/unitarity",
