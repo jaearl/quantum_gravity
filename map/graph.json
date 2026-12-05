@@ -1160,6 +1160,11 @@
    "label": "kernel_poles.py",
    "kind": "file"
   },
+  "file:proposals/zero-action-gravity/requirements.md": {
+   "path": "proposals/zero-action-gravity/requirements.md",
+   "label": "zero-action-gravity against the 11 requirements",
+   "kind": "file"
+  },
   "note:1205.0971": {
    "path": "sources/notes/1205.0971.md",
    "label": "Logarithmic Corrections to Schwarzschild and Other Non-extremal Black Hole Entropy in Different Dimensions",
@@ -11735,6 +11740,31 @@
    "from": "file:proposals/zero-action-gravity/kernel_poles.py",
    "rel": "refers",
    "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "file:proposals/zero-action-gravity/requirements.md",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "file:proposals/zero-action-gravity/requirements.md",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "file:proposals/zero-action-gravity/requirements.md",
+   "rel": "refers",
+   "to": "synthesis:requirements"
+  },
+  {
+   "from": "file:proposals/zero-action-gravity/requirements.md",
+   "rel": "uses",
+   "to": "number:zag-hidden-scalars"
+  },
+  {
+   "from": "file:proposals/zero-action-gravity/requirements.md",
+   "rel": "uses",
+   "to": "number:zag-metric-loop-g"
   },
   {
    "from": "note:1205.0971",
