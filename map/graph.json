@@ -1085,6 +1085,11 @@
    "label": "Hawking flux and temperature with the proper-time cutoff in place, for zero-action-gravity",
    "kind": "development"
   },
+  "development:zero-action-gravity/hidden-scalars": {
+   "path": "proposals/zero-action-gravity/development/hidden-scalars.md",
+   "label": "The hidden scalars of zero-action-gravity in the early universe",
+   "kind": "development"
+  },
   "development:zero-action-gravity/induced-r3": {
    "path": "proposals/zero-action-gravity/development/induced-r3.md",
    "label": "zero-action-gravity: the curvature-cubed term induced by matter loops",
@@ -2818,7 +2823,12 @@
    "opened": false
   },
   "paper:1807.06209": {
-   "label": "Planck Collaboration 2020 (2018 results VI), A&A 641, A6",
+   "label": "[C] Planck Collaboration 2018 VI, \"Cosmological parameters\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1807.06211": {
+   "label": "[A] Planck Collaboration 2018 X, \"Constraints on inflation\"",
    "kind": "paper",
    "opened": true
   },
@@ -3828,6 +3838,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:astro-ph/9407016": {
+   "label": "Starobinsky & Yokoyama 1994",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:gr-qc/0002040": {
    "label": "Kaul & Majumdar 2000, \"Logarithmic correction to the Bekenstein-Hawking entropy\"",
    "kind": "paper",
@@ -4105,6 +4120,11 @@
   },
   "paper:hep-ph/9710562": {
    "label": "Bellucci 1997, \"Phenomenology of Antigravity in N = 2, 8 Supergravity\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:hep-ph/9802238": {
+   "label": "[B] Chung, Kolb & Riotto 1998, \"Superheavy dark matter\"",
    "kind": "paper",
    "opened": true
   },
@@ -11826,6 +11846,56 @@
   },
   {
    "from": "development:zero-action-gravity/hawking-temperature",
+   "rel": "uses",
+   "to": "number:zag-metric-loop-g"
+  },
+  {
+   "from": "development:zero-action-gravity/hidden-scalars",
+   "rel": "cites",
+   "to": "paper:1807.06209"
+  },
+  {
+   "from": "development:zero-action-gravity/hidden-scalars",
+   "rel": "cites",
+   "to": "paper:1807.06211"
+  },
+  {
+   "from": "development:zero-action-gravity/hidden-scalars",
+   "rel": "cites",
+   "to": "paper:astro-ph/9407016"
+  },
+  {
+   "from": "development:zero-action-gravity/hidden-scalars",
+   "rel": "cites",
+   "to": "paper:hep-ph/9802238"
+  },
+  {
+   "from": "development:zero-action-gravity/hidden-scalars",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/hidden-scalars",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/hidden-scalars",
+   "rel": "refers",
+   "to": "test:tensor-modes"
+  },
+  {
+   "from": "development:zero-action-gravity/hidden-scalars",
+   "rel": "uses",
+   "to": "number:tensor-to-scalar-bound"
+  },
+  {
+   "from": "development:zero-action-gravity/hidden-scalars",
+   "rel": "uses",
+   "to": "number:zag-hidden-scalars"
+  },
+  {
+   "from": "development:zero-action-gravity/hidden-scalars",
    "rel": "uses",
    "to": "number:zag-metric-loop-g"
   },
