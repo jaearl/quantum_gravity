@@ -4618,7 +4618,7 @@
    "path": "proposals/zero-action-gravity/scorecard/two-loop-divergence.md",
    "label": "zero-action-gravity x two-loop-divergence",
    "kind": "scorecard",
-   "verdict": "not-addressed"
+   "verdict": "partial"
   },
   "scorecard:zero-action-gravity/weinberg-witten": {
    "path": "proposals/zero-action-gravity/scorecard/weinberg-witten.md",
@@ -13657,7 +13657,7 @@
   {
    "from": "scorecard:zero-action-gravity/two-loop-divergence",
    "rel": "refers",
-   "to": "attack:zero-action-gravity/codinhood-1"
+   "to": "development:zero-action-gravity/induced-r3"
   },
   {
    "from": "scorecard:zero-action-gravity/two-loop-divergence",
@@ -13682,7 +13682,7 @@
   {
    "from": "scorecard:zero-action-gravity/two-loop-divergence",
    "rel": "uses",
-   "to": "number:two-loop-coefficient"
+   "to": "qg:seeley_dewitt"
   },
   {
    "from": "scorecard:zero-action-gravity/weinberg-witten",
