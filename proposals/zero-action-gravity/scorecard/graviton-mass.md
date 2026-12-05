@@ -36,7 +36,7 @@ The deviation is about 2 × 10⁻⁷⁹: proposal's prediction 3, "unmeasurably 
 `synthesis/graviton-mass.md`: masslessness is derived only about flat space or in truncations; it rests on a symmetry assumed to survive quantisation; generation is not shown. This framework stops at all three.
 
 - Flat space, one loop in matter, and only real Euclidean poles: the fourth attack finds complex poles above the cutoff, which assumption 2 leaves unclaimed.
-- The massless pole relies on the cutoff being covariant, which is an assumption ("one covariant short-distance cutoff"; kill condition 4: "No Lorentz-invariant structure reproducing the cutoff").
+- The massless pole relies on a covariant cutoff. For matter loops the proper-time cut is one, and the self-energy is exactly transverse (`development/ward-identity.md`, Steps 2–3); its physical origin is assumed (kill condition 4).
 - The metric's own loop is in G only; its effect on D₂ is in the accepted result of task 2840 (not yet a file in the repository) and does not change the Q → 0 limit (my reading).
 - On de Sitter with H ≪ 1/ℓ the helicity-2 modes obey general relativity's equation: no mass, no dispersion (`development/de-sitter-tensors.md`, Step 2). The quadrupole formula holds at leading order, with corrections below 10⁻⁸⁶ (`development/weak-field-classical.md`, Step 6). Not done: FLRW, that de Sitter lasts.
 
@@ -45,7 +45,7 @@ The deviation is about 2 × 10⁻⁷⁹: proposal's prediction 3, "unmeasurably 
 - **Down to in-tension:** the unimodular constraint or the metric loop producing a mass term or an extra propagating mode at long wavelength; or a non-covariant cutoff being forced, which would allow a mass.
 
 ## Sources
-- `proposals/zero-action-gravity/proposal.md` (revision 4); `proposals/zero-action-gravity/kernel_poles.py` (not run; its outputs as quoted in the proposal); `development/de-sitter-tensors.md` (Steps 1–3), `development/kernel-poles-g16.md` (Result 2: thresholds at g = 16)
+- `proposals/zero-action-gravity/proposal.md` (revision 4); `proposals/zero-action-gravity/kernel_poles.py` (not run; its outputs as quoted in the proposal); `development/de-sitter-tensors.md` (Steps 1–3), `development/kernel-poles-g16.md` (Result 2: thresholds at g = 16); `development/ward-identity.md` (Steps 2–3)
 - `proposals/zero-action-gravity/attacks/codinhood-1.md` to `codinhood-7.md` (1–4: headers only; 5–7 in full)
 - `constraints/graviton-mass.md` (Statement and test sections), `synthesis/graviton-mass.md` (shared failures and requirements), `project/framework-cell.md`
 - No paper opened. Constants: CODATA ħ and Planck mass, from memory. Disclosure: I wrote the seven attacks and the result of task 2840.

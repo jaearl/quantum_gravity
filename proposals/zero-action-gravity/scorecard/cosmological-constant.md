@@ -31,7 +31,7 @@ assert abs(dV / 1.19e8 - 1) < 0.01 and 54 < log10(dV / rho) < 55     # 55 digits
 ```
 
 ## Does it get past the published stopping point
-`synthesis/cosmological-constant.md` asks to "name the mechanism that stops it gravitating". Named and now shown for the constant piece; shown not to work for transitions. No positive-Λ solution with matter is exhibited (rule 3: "**assumed, not computed**").
+`synthesis/cosmological-constant.md` asks to "name the mechanism that stops it gravitating". Named and now shown for the constant piece; shown not to work for transitions. De Sitter with H ≪ 1/ℓ solves the induced equations and is stable at linear order against helicity-2 and spin-0 perturbations below the cutoff (`development/de-sitter-tensors.md`; `development/de-sitter-scalar.md`, Results 1–2); the induced logarithm shifts H² by a relative (S/(N₁ − g))(Hℓ)², which the constant absorbs (Result 3). No solution with matter is exhibited, and that a classical space-time dominates is still assumed (rule 3).
 
 ## What would change the verdict
 - **Up to reproduces:** something in the framework that fixes the integration constant. None is in sight.
@@ -42,4 +42,5 @@ assert abs(dV / 1.19e8 - 1) < 0.01 and 54 < log10(dV / rho) < 55     # 55 digits
 - `proposals/zero-action-gravity/development/vacuum-term.md` (Results 1–4, Steps 1–5)
 - `proposals/zero-action-gravity/proposal.md` (revision 4); `constraints/cosmological-constant.md`; `synthesis/cosmological-constant.md`; `project/framework-cell.md`
 - `proposals/zero-action-gravity/development/kernel-poles-g16.md` (Result 2: the ξ content is ξ = −2.15, N₁ − g = 39.6)
+- `proposals/zero-action-gravity/development/de-sitter-scalar.md` (Results 1–3), `development/de-sitter-tensors.md` (Step 2)
 - No paper opened for this revision. Disclosure: I wrote the development file, the earlier cell and the attacks.

@@ -9,7 +9,7 @@ The earlier cell named its own route up: "the full matter contribution, spin-0 s
 
 $$V(r) = -\frac{Gm_1m_2}{r}\left[1 + c_{\rm matter}\frac{G\hbar}{c^3r^2}\right],\qquad c_{\rm matter} = \frac{1}{\pi}\left(\frac{N_2}{45} + \frac{N_s(1-6\xi)^2}{36}\right)$$
 
-- **Spin-2 part, N₂/(45π):** derived from the proposal's D₂. It is the number the earlier cell gave as a pointer.
+- **Spin-2 part, N₂/(45π):** derived from the proposal's D₂. It is the large-r limit of the full function in `development/static-potential.md` (Step 3), which the 1/r³ term matches within 5 per cent beyond 20ℓ and overstates by a factor 2 at 3ℓ.
 - **Spin-0 part:** holds only if the scalar mode propagates as in f(R) gravity (attack 4's assumption), which is not derived under the unimodular rule. `development/kerr.md` says so.
 - **Not computed:** the metric's own loop in the scattering of two masses, which the entry expects to give 41/(10π).
 
@@ -42,14 +42,14 @@ assert abs(c(362, 0, 0) - 2.56) < 0.01       # spin-2 part alone, 70-scalar cont
 So the framework's required content shifts the coefficient by between 6 % and 92 % of the graviton's value, depending on the hidden scalars' masses. Unobservable, but definite.
 
 ## Does it get past the published stopping point
-`synthesis/newton-quantum-correction.md`, item 2 ("extra light fields change the coefficient, and none is decoupled by a derivation"): past, for the matter part. Items 1 and 3: not past. The graviton part is not computed and there is no scattering calculation.
+`synthesis/newton-quantum-correction.md`, item 2 ("extra light fields change the coefficient, and none is decoupled by a derivation"): past, for the matter part. Items 1 and 3: not past. The graviton part is not computed, and the scattering calculation exists only as one static exchange of the induced propagator (`static-potential.md`).
 
 ## What would change the verdict
-- **Up to reproduces:** the two-body scattering calculation with the induced propagator, giving 41/(10π) for the metric's loop and the classical 3G(m₁ + m₂)/(c²r) term; and the spin-0 mode's propagation settled under the unimodular rule.
+- **Up to reproduces:** the two-body scattering calculation with the metric's loop included, giving 41/(10π) and the classical 3G(m₁ + m₂)/(c²r) term (the matter part at one exchange is done); and the spin-0 mode's propagation settled under the unimodular rule.
 - **Back to consistent:** the scalar mode shown not to propagate, with the spin-2 part then judged too narrow a special case.
 - **Down to in-tension:** a graviton-loop coefficient other than 41/(10π) with only a massless graviton at low energy.
 
 ## Sources
-- `proposals/zero-action-gravity/development/kerr.md` (Result 1–3, Steps 1–3)
+- `proposals/zero-action-gravity/development/kerr.md` (Result 1–3, Steps 1–3); `development/static-potential.md` (Result 1, Step 3)
 - `proposals/zero-action-gravity/proposal.md` (revision 4); `constraints/newton-quantum-correction.md`; `synthesis/newton-quantum-correction.md`; `project/framework-cell.md`
 - No paper opened. Disclosure: I wrote `development/kerr.md`, the earlier cell and the attacks.
