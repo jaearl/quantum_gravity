@@ -31,7 +31,7 @@ sm = 4 + 2 * 48 + 2 * 12                       # helicity states, Standard Model
 assert sm == 124 and sm + 70 == 194 and 70 > 2 # hidden scalars against the photon's two states
 ```
 
-For a hole too cold to emit massive particles, 70 massless hidden scalars would dominate the flux over the photon and graviton: a factor 140 for cold holes and about 11 for holes finishing today, in the light mass range only (`development/evaporation-rate.md`).
+70 massless hidden scalars would dominate the flux and shorten lifetimes: by a factor 140 for holes too cold to emit massive particles, and about 11 for holes finishing today, in the light mass range only (`development/evaporation-rate.md`).
 
 ## Does it get past the published stopping point
 No. `synthesis/hawking-temperature.md` finds the published calculations are of radiation on a prescribed background, with the dynamics that selects the background left outside. This is the same, with one addition: the cutoff is in place and shown harmless under the Euclidean reading. The entry's trans-Planckian question is answered only under that reading.

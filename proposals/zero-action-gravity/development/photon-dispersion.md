@@ -13,7 +13,7 @@ In flat space, at the order at which the framework is defined:
 $$\Pi(Q^2)=\frac{e^2}{2\pi^2}\sum_{\rm Dirac}q_f^2\!\int_0^1\!dt\,t(1-t)\,E_1\!\big(\ell^2[m_f^2+t(1-t)Q^2]\big)+\frac{e^2}{16\pi^2}\sum_{\rm scalars}q_s^2\!\int_0^1\!dt\,(1-2t)^2E_1\!\big(\ell^2[m_s^2+t(1-t)Q^2]\big).$$
 
 It is transverse and depends on Q² alone. ℓ enters only inside a function of Q².
-2. **One induced-graviton loop (argued).** Every vertex contains the photon only through F_μν, so this self-energy is transverse for any regulator. It is a function of Q² alone **if** the metric loop is cut off in an O(4)-invariant way, which rule 2 does not define and assumption 2 assumes. The integral does not converge without such a cut. Its size is 12/(π(N₁ − g)) = 0.07 times an uncomputed number: a constant rescaling of the charge.
+2. **One induced-graviton loop (argued).** Every vertex contains the photon only through F_μν, so this self-energy is transverse for any regulator. It is a function of Q² alone **if** the metric loop is cut off in an O(4)-invariant way, which rule 2 does not define and assumption 2 assumes. The integral does not converge without such a cut. Its size is 12/(N₁ − g) = 0.2 times an uncomputed number: a constant rescaling of the charge.
 3. **Dispersion relation.** Q²[1 + Π(Q²)] = 0 has the root Q² = 0 at every energy, and 1 + Π > 0 for Q² ≥ 0. A real photon travels at c whatever its energy: no delay at any order in E/E_QG, so the limits of `constraints/lorentz-violation-photons.md` (E_QG,1 > 8.2 and 9.0 Planck energies; E_QG,2 > 5.7 × 10⁻⁸) are met with nothing to compare.
 
 **I recommend `lorentz-violation-photons` moves from consistent to partial, and requirement 6 from "not met" to "partly"**: the dispersion relation is derived for matter loops with the framework's own cutoff; for the metric loop the invariance is still an assumption, and no structure realising the cutoff is given. The coordinator decides.
@@ -43,7 +43,7 @@ Integrating by parts in t, f_Ω(x) = ¼∫₀¹ dt (1 − 2t)² e^{−xt(1−t)}
 
 **Step 6: one induced-graviton loop.** The action is −¼∫√g g^μα g^νβ F_μν F_αβ, and F = dA does not involve the metric. Every vertex with photons and metric fluctuations therefore contains A only through F. After the metric fluctuation and the internal photon are integrated, the external photon's two-point function is F_μν(Q) K^μν,ρσ(Q) F_ρσ(−Q): transverse for any integrand (**derived**). If the propagators and the region of loop momenta are O(4)-covariant, K is built from δ_μν and Q_μ, and both structures it allows reduce to F² times a function of Q², because (Q^μF_μν)² = ½Q²F² (check block). The induced propagator is covariant: D₂ and D₀ depend on Q² only (`kernel_poles.py`). The region of integration is **assumed** covariant: rule 2 says nothing about the metric loop's cutoff, and the framework "claims nothing at |Q| ≥ 1/ℓ".
 
-That cut is needed. Both vertices carry one power of external and one of internal photon momentum, and D₂ tends to a constant at large Q (q𝓛_C(q) tends to a constant), so the loop behaves as GQ²∫d⁴k/k²: quadratically divergent. Cut at |k| = 1/ℓ it is of order (16πG/16π²)(1/ℓ²) = 12/(π(N₁ − g)) times a number: 0.07 times a number for the hidden-scalar content, a 1/N correction to the charge. Its Q dependence is of relative order GQ², which is 10⁻³¹ at 7 TeV, and is irrelevant at Q² = 0. The number is not computed: in Einstein gravity it depends on the gauge, as the literature on gravitational corrections to gauge couplings found (from memory, not opened).
+That cut is needed. Both vertices carry one power of external and one of internal photon momentum, and D₂ tends to a constant at large Q (q𝓛_C(q) tends to a constant), so the loop behaves as GQ²∫d⁴k/k²: quadratically divergent. Cut at |k| = 1/ℓ it is of order (16πG/16π²)(1/ℓ²) = G/(πℓ²) = 12/(N₁ − g) times a number: 0.2 times a number for the hidden-scalar content, a 1/N correction to the charge. Its Q dependence is of relative order GQ², which is 10⁻³¹ at 7 TeV, and is irrelevant at Q² = 0. The number is not computed: in Einstein gravity it depends on the gauge, as the literature on gravitational corrections to gauge couplings found (from memory, not opened).
 
 ```check
 from math import pi, log, exp, sqrt
@@ -85,7 +85,7 @@ F = [[q[i] * ep[j] - q[j] * ep[i] for j in range(4)] for i in range(4)]
 F2 = sum(F[i][j] ** 2 for i in range(4) for j in range(4))
 qF = [sum(q[i] * F[i][j] for i in range(4)) for j in range(4)]
 assert abs(sum(v * v for v in qF) - 0.5 * sum(v * v for v in q) * F2) < 1e-9
-assert abs(12 / (pi * 58) - 0.066) < 0.001 and 6.70883e-39 * 7e3 ** 2 < 1e-30
+assert abs(16 * pi * (12 * pi / 58) / (16 * pi ** 2) / pi - 12 / 58) < 1e-12 and abs(12 / 58 - 0.207) < 0.001 and 6.70883e-39 * 7e3 ** 2 < 1e-30
 ```
 
 ## What it changes
@@ -104,6 +104,8 @@ assert abs(12 / (pi * 58) - 0.066) < 0.001 and 6.70883e-39 * 7e3 ** 2 < 1e-30
 ## Review notes
 
 1. (Coordinator, 5 December 2026.) Ruling on the held question: partial, and requirement 6 partly. The cell's written route asked for the metric-loop self-energy shown to depend on Q² only; that part rests on assumption 2 (a covariant cut for the metric loop), named in the cell's basis. The same pattern, a matter part derived with the framework's own cutoff and a metric part assumed, scored partial for `bh-entropy` and `hawking-temperature`, and is applied the same way here. Checked: the Q = 0 limits are the standard (α/12π) and (α/3π) logarithms for a complex scalar and a Dirac fermion; the check block passes the project checker.
+
+2. (Coordinator, 5 December 2026; independent audit.) Corrected a factor π: (16πG/16π²)(1/ℓ²) = G/(πℓ²) = 12/(N₁ − g), which is 0.21 for the hidden-scalar content, not 0.07 (Result 2 and Step 6; check block updated). Nothing depended on it: it multiplies an uncomputed number. A qualification on Step 4's "no Landau pole on the Euclidean axis": it is true of the regulated expression, but the region it concerns, Qℓ ≳ 1, is where assumption 2 says the framework claims nothing, and below 1/ℓ the hypercharge Landau pole was never reached; the W loop, which enters with the opposite sign, was not computed. The proposal should state it as a property of the regulator, not as a physical prediction.
 
 ## Sources
 

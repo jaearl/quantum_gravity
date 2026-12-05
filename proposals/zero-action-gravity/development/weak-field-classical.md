@@ -37,7 +37,7 @@ No expansion in the field was made. Any metric can be brought to √−g = ω by
 
 **Step 3: β and γ.** Schwarzschild in isotropic coordinates has g₀₀ = −((1 − U/2)/(1 + U/2))² = −1 + 2U − 2U² + …, and g_ij = (1 + U/2)⁴δ_ij = (1 + 2U + …)δ_ij. So β = γ = 1 (check block). The remaining parameters (preferred-location ξ; preferred-frame α₁, α₂, α₃; conservation ζ₁ … ζ₄) vanish because the equations are Einstein's: the fixed ω is a density, not a vector or a frame, and it drops out of Step 1's result.
 
-**Step 4: the Λ term.** Per orbit the advance from Λ is πΛa³√(1 − e²)/(GM) (from memory of the standard result, not opened), against 6πGM/(a(1 − e²)). Their ratio is Λa⁴(1 − e²)^{3/2}/(6(GM)²) = 8.6 × 10⁻¹⁷ for Mercury. In the potential, Λr²/6 against GM/r at 1 AU is 4 × 10⁻²³.
+**Step 4: the Λ term.** Per orbit the advance from Λ is πΛa³√(1 − e²)/(GM) (from memory of the standard result, not opened), against 6πGM/(a(1 − e²)). Their ratio is Λa⁴(1 − e²)^{3/2}/(6(GM)²) = 8.9 × 10⁻¹⁷ for Mercury. In the potential, Λr²/6 against GM/r at 1 AU is 4 × 10⁻²³.
 
 **Step 5: the kernels.** `ppn-gamma.md` gives γ − 1 = −(N₂/90 + S/18)(l_P/r)²/π = −2.59 (l_P/r)², which is −3.0 × 10⁻⁹² at 1 AU and −2.0 × 10⁻⁹¹ at Mercury's mean distance. β at that order needs the O(h³) term of the induced action; not done. By dimensions it is a term U²(l_P/r)² in g₀₀, so β − 1 = c_β (l_P/r)² with c_β a number fixed by the content, of order N₂/90 like γ's.
 
@@ -72,7 +72,7 @@ for U in (1e-2, 1e-3):
 Lam, GMs, AU = 1.1e-52, 1476.6, 1.496e11                         # m^-2, m, m
 a_m, e_m = 5.791e10, 0.2056
 ratio = Lam * a_m ** 4 * (1 - e_m ** 2) ** 1.5 / (6 * GMs ** 2)
-assert abs(ratio / 8.6e-17 - 1) < 0.05
+assert abs(ratio / 8.9e-17 - 1) < 0.01
 assert abs((Lam * AU ** 2 / 6) / (GMs / AU) / 4.2e-23 - 1) < 0.05
 # Step 5
 lP = 1.616255e-35
@@ -100,7 +100,7 @@ assert abs(70 * (lP * w / 2.998e8) ** 2 / 4.1e-91 - 1) < 0.03
 - **`scorecard/gr-limit.md`: partial, unchanged.** "Not derived. β, orbital decay." can read: "β = 1 and the quadrupole formula hold at leading order (`development/weak-field-classical.md`); the kernels' and the metric loop's corrections to β are not computed." Its route to reproduces keeps: the metric loop's part of γ and β, and the classical-space-time demonstration.
 - **`scorecard/graviton-mass.md`**: its "no quadrupole formula" item is met at leading order.
 - **`requirements.md`**: no row moves. Row 2 (the low-energy limit) already reads partly; this fills its weak-field half at the classical level.
-- No kill condition fires. Nothing here distinguishes the framework from general relativity at any accessible accuracy; the first differences are at 10⁻⁸⁷.
+- No kill condition fires. Nothing here distinguishes the framework from general relativity at any accessible accuracy; the first differences are at 10⁻⁸⁶.
 
 ## What was tried and not done
 
@@ -112,6 +112,8 @@ assert abs(70 * (lP * w / 2.998e8) ** 2 / 4.1e-91 - 1) < 0.03
 ## Review notes
 
 1. (Coordinator, 5 December 2026.) Filed with one correction: "What it changes" named requirement row 5 as recovering general relativity; the weak-field row is row 2, and the text now says so. The from-memory numbers were checked against standard values (Λ perihelion term πΛa³√(1 − e²)/(GM) per orbit; PSR B1913+16 P_b = 27,907 s, M = 2.83 M_⊙; double pulsar P_b = 8,834.5 s, M = 2.587 M_⊙) and agree. Check block passes the project checker.
+
+2. (Coordinator, 5 December 2026; independent audit.) Mercury's Λ ratio recomputes to 8.9 × 10⁻¹⁷, not 8.6 × 10⁻¹⁷ (Result 2's "9 × 10⁻¹⁷" was right); "What it changes" now says 10⁻⁸⁶, the file's own largest correction. The coefficients 2.59, 3.21 and 0.624 count all content as massless; at 1 AU or at a pulsar's separation only the photon and any light hidden scalars count (`ppn-gamma.md`), so the corrections of Steps 5 and 6 are upper sizes, not values: at 1 AU, γ − 1 lies between −4.9 × 10⁻⁹⁴ (photon only) and −1.8 × 10⁻⁹² (photon and 70 light scalars). No conclusion changes.
 
 ## Sources
 
