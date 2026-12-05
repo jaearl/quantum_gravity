@@ -27,6 +27,6 @@ The framework `proposals/zero-action-gravity/proposal.md` (revision 4) scored ag
 
 **What the scorecard says.** The framework gets past the published stopping point where its one definite rule bites: Newton's constant and the spin-2 propagator are fixed by the field content and one length. In exchange it requires 67 to 110 hidden light scalars, or a Higgs ξ below about −2.15, and these requirements are now its main exposure. The fixed volume element removes the 1/ℓ⁴ vacuum term but not changes of vacuum energy, so the integration constant still has to be set to 55 digits. It has no state space, so the black-hole information test cannot yet be run, and the entropy bound is checked only by a fluid count (naive excess 1.5 to 1.7 times A/4G on sheets too short for the count to apply).
 
-**Requirements:** `../requirements.md` (task 3082): none met; partly 1, 2, 4, 5, 6 and 8; not met 3, 7 and 9–11.
+**Requirements:** `../requirements.md` (task 3082): none met; partly 1–6 and 8; not met 7 and 9–11.
 
 This file is kept by the coordinators; update the table when a cell is revised.
