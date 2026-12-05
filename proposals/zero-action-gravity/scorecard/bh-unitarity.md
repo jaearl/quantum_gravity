@@ -1,10 +1,10 @@
 # zero-action-gravity x bh-unitarity
 
 - verdict: not-addressed
-- framework: zero-action-gravity, revision 4
+- framework: zero-action-gravity, revision 5
 
 ## Basis
-`proposals/zero-action-gravity/proposal.md` names this test only in "`one-loop-gravity`, `hawking-temperature`, `tensor-modes`, `bh-unitarity`: not checked; files under review are not relied on." Rule 4 says "State space: **not constructed**. Time: **not done**", so the framework has no Hilbert space in which a pure or mixed final state could be stated. None of the attacks (`attacks/codinhood-1.md` to `-7.md`) treats evaporation; attack 7 uses a black-hole bound on the number of species, which is a different question. Nothing in the repository says what the framework gives.
+`proposals/zero-action-gravity/proposal.md` names this test only in "`one-loop-gravity`, `tensor-modes`, `bh-unitarity`: not checked." Rule 4 says "State space: **not constructed**. Time: **not done**", so the framework has no Hilbert space in which a pure or mixed final state could be stated. None of the attacks (`attacks/codinhood-1.md` to `-7.md`) treats evaporation; attack 7 uses a black-hole bound on the number of species, which is a different question. Nothing in the repository says what the framework gives.
 
 ## What the test asks
 `constraints/bh-unitarity.md`: derive a radiation entropy S_R(t) that returns to zero, with a mechanism, for a hole that evaporates fully; or derive a definite mixed final state and show its low-energy physics consistent. Assuming either outcome is a fail. The cell must say which assumption of the firewall argument is given up.
@@ -24,7 +24,7 @@ No. `synthesis/bh-unitarity.md` finds that no approach derives S_R(t) or a final
 The first task is the state space; without it no version of this test can be run.
 
 ## Sources
-- `proposals/zero-action-gravity/proposal.md` (revision 4)
+- `proposals/zero-action-gravity/proposal.md` (revision 5)
 - `proposals/zero-action-gravity/attacks/codinhood-1.md` to `codinhood-7.md` (1–4: headers only; 5–7 in full)
 - `constraints/bh-unitarity.md` (Statement and test sections), `synthesis/bh-unitarity.md` (shared failures and requirements), `project/framework-cell.md`
 - No paper opened. Disclosure: I wrote the seven attacks.

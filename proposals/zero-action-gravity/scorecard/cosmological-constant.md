@@ -1,7 +1,7 @@
 # zero-action-gravity x cosmological-constant
 
 - verdict: partial
-- framework: zero-action-gravity, revision 4
+- framework: zero-action-gravity, revision 5
 - revised: task 3147, after `development/vacuum-term.md` (task 3132). Was consistent.
 
 ## Basis
@@ -40,7 +40,7 @@ assert abs(dV / 1.19e8 - 1) < 0.01 and 54 < log10(dV / rho) < 55     # 55 digits
 
 ## Sources
 - `proposals/zero-action-gravity/development/vacuum-term.md` (Results 1–4, Steps 1–5)
-- `proposals/zero-action-gravity/proposal.md` (revision 4); `constraints/cosmological-constant.md`; `synthesis/cosmological-constant.md`; `project/framework-cell.md`
+- `proposals/zero-action-gravity/proposal.md` (revision 5); `constraints/cosmological-constant.md`; `synthesis/cosmological-constant.md`; `project/framework-cell.md`
 - `proposals/zero-action-gravity/development/kernel-poles-g16.md` (Result 2: the ξ content is ξ = −2.15, N₁ − g = 39.6)
 - `proposals/zero-action-gravity/development/de-sitter-scalar.md` (Results 1–3), `development/de-sitter-tensors.md` (Step 2)
 - No paper opened for this revision. Disclosure: I wrote the development file, the earlier cell and the attacks.

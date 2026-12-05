@@ -1,7 +1,7 @@
 # zero-action-gravity x entropy-bounds
 
 - verdict: consistent
-- framework: zero-action-gravity, revision 4
+- framework: zero-action-gravity, revision 5
 - revised: task 3141, after `development/light-sheet-entropy.md` (task 3133). Was not-addressed.
 
 ## Basis
@@ -41,5 +41,5 @@ The ratios 1.66, 1.51, 2.52 and 1.92 are quoted from the development file, not r
 
 ## Sources
 - `proposals/zero-action-gravity/development/light-sheet-entropy.md` (Result, Steps 1–6, review notes)
-- `proposals/zero-action-gravity/proposal.md` (revision 4); `constraints/entropy-bounds.md`; `synthesis/entropy-bounds.md`; `project/framework-cell.md`
+- `proposals/zero-action-gravity/proposal.md` (revision 5); `constraints/entropy-bounds.md`; `synthesis/entropy-bounds.md`; `project/framework-cell.md`
 - No paper opened for this revision. Disclosure: I wrote the development file and the earlier cell.

@@ -1,7 +1,7 @@
 # zero-action-gravity x weinberg-witten
 
 - verdict: consistent
-- framework: zero-action-gravity, revision 4
+- framework: zero-action-gravity, revision 5
 
 ## Basis
 `proposals/zero-action-gravity/proposal.md`: "`weinberg-witten`: argued, escape (b); attack 3 found it holds." The attack, `attacks/codinhood-3.md` (Sec. 4, accepted): "`weinberg-witten` (\"escape (b)\"): holds. The metric is a fundamental variable with diffeomorphism invariance, the total stress tensor vanishes as a constraint, and Marolf's no-go for emergent gravity (arXiv:1409.2509) assumes local kinematics, which a diffeomorphism-invariant rule does not have."
@@ -31,7 +31,7 @@ Two points particular to this framework (my judgment; no file works them out):
 - **Down to in-tension:** the cutoff, or the fixed volume element, leaving a conserved, Lorentz-covariant, gauge-invariant stress tensor under which the massless spin-2 state carries energy-momentum.
 
 ## Sources
-- `proposals/zero-action-gravity/proposal.md` (revision 4)
+- `proposals/zero-action-gravity/proposal.md` (revision 5)
 - `proposals/zero-action-gravity/attacks/codinhood-3.md` (Sec. 4 and the sections after it; the rest by its header), `codinhood-1.md`, `-2.md`, `-4.md` (headers only), `codinhood-5.md` to `-7.md` (in full)
 - `constraints/weinberg-witten.md` (Statement and test sections), `synthesis/weinberg-witten.md` (shared failures and requirements), `project/framework-cell.md`
 - No paper opened. Disclosure: I wrote the seven attacks.

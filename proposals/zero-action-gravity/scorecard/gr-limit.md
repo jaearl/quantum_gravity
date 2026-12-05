@@ -1,7 +1,7 @@
 # zero-action-gravity x gr-limit
 
 - verdict: partial
-- framework: zero-action-gravity, revision 4
+- framework: zero-action-gravity, revision 5
 
 ## Basis
 `proposals/zero-action-gravity/proposal.md` says "`gr-limit`, `graviton-mass`, `inverse-square-short-range`: G and the spin-2 pole derived at one loop about flat space." Partial holds under `project/framework-cell.md`, in a special case: the one-loop truncation of rule 2.
@@ -45,7 +45,7 @@ G is positive only for content with N₁ > g. The minimal Standard Model fails t
 - **Down to in-tension:** an induced R² or C² term, at the coefficients the content fixes, giving a Yukawa correction (γ is not: `ppn-gamma.md`); or g, recomputed with the induced propagator (accepted result of task 2840: 20 to 30 near the boundary), exceeding N₁ for every content otherwise allowed.
 
 ## Sources
-- `proposals/zero-action-gravity/proposal.md` (revision 4), `development/ppn-gamma.md` (Result, Steps 2–4)
+- `proposals/zero-action-gravity/proposal.md` (revision 5), `development/ppn-gamma.md` (Result, Steps 2–4)
 - `proposals/zero-action-gravity/attacks/codinhood-1.md` to `codinhood-7.md` (1–4: headers only; 5–7 in full)
 - `constraints/gr-limit.md` (Statement and test sections), `synthesis/gr-limit.md` (shared failures and requirements), `project/framework-cell.md`
 - The summary of task 2840's accepted result, as shown on RisingHive (no file in the repository yet).
