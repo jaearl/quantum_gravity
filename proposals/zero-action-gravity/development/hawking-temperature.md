@@ -8,11 +8,13 @@
 For a Schwarzschild hole much larger than ℓ, the proper-time cutoff of rule 2 leaves the Hawking flux of each outgoing partial wave at the two-dimensional blackbody value at T = κ/2π. It corrects the flux in only two ways:
 
 1. **Through the metric.** The cutoff changes the exterior geometry, and hence κ, at relative order (ℓ_P/r_s)² (from `development/kerr.md`): about 10⁻⁸⁰ for a stellar-mass hole. This is an order-of-magnitude estimate, because the strong-field solution is not known.
-2. **Non-perturbatively.** Terms of order exp(−r_s²/ℓ²), which vanish for any hole that is not itself near the cutoff scale.
+2. **Non-perturbatively.** Terms beyond every order of the local expansion in ℓ²/r_s². They are **not computed** here: neither their size nor their form.
 
 The local terms the cutoff adds to the matter effective action, at every order in ℓ², give **no** flux at all. A local tensor built from a static metric has no T^r_t component.
 
-So T = 1/(8πGM) holds at the same accuracy as the metric does, with the framework's G = 12πℓ²/(N₁ − g). For the 70-scalar content at g = 16 that is G = 0.65 ℓ² (ħ = c = 1), and T·r_s = 1/(4π) as in general relativity.
+**The limit on this result.** It holds for the effective action defined with the *Euclidean* heat kernel and cut off there (assumption 1), with the flux then read from that functional by the anomaly argument. Whether a cutoff applied on the Lorentzian section, near the light cone, changes the outgoing modes is the trans-Planckian problem. This file does **not** settle it (see "Not done").
+
+So, within that limit, T = 1/(8πGM) holds at the same accuracy as the metric does, with the framework's G = 12πℓ²/(N₁ − g). For the 70-scalar content at g = 16 that is G = 0.65 ℓ² (ħ = c = 1), and T·r_s = 1/(4π) as in general relativity.
 
 **What is derived and what is not.** The flux per partial wave is derived by the anomaly method of Robinson & Wilczek [1], with the cutoff in place. That the spectrum is thermal is **not** derived: [1] itself says the anomaly argument fixes the flux, not the spectrum [1, comment 5].
 
@@ -20,14 +22,14 @@ So T = 1/(8πGM) holds at the same accuracy as the metric does, with the framewo
 
 ## Assumptions
 
-1. Rule 2: the matter one-loop effective action is W_ℓ = −½ ∫_{ℓ²}^∞ (ds/s) Tr e^{−sΔ}, summed over fields. The stress tensor is ⟨T_μν⟩ = (2/√−g) δW_ℓ/δg^μν.
+1. Rule 2: the matter one-loop effective action is W_ℓ = −½ ∫_{ℓ²}^∞ (ds/s) Tr e^{−sΔ}, summed over fields, **with the Euclidean heat kernel**: Δ is the positive Laplace-type operator on the Euclidean section, and results are continued back. The proposal does not say this in so many words. Its rule 2 writes Z with exp(iS_m) and cuts "each loop ... in proper time at s ≥ ℓ²"; its assumption 5 and its Weyl kernel ("at Euclidean momentum Q") are Euclidean. I take the Euclidean reading as the one the proposal's own numbers use, and mark it **assumed**. The stress tensor is ⟨T_μν⟩ = (2/√−g) δW_ℓ/δg^μν.
 2. Near the horizon, each partial wave of a 4D field behaves as a 2D massless field [1, Calculation section: "physics near the horizon can be described using an infinite collection of (1+1)-dimensional fields"]. I **assume** this reduction commutes with the proper-time cutoff. That is true for the local terms (their 2D forms are again local), and not checked beyond.
-3. The heat kernel's small-s expansion is local, with non-local pieces of order exp(−d²/4s) for closed geodesics or curvature scales d. This is a standard property of the heat kernel, not opened here; Vassilevich, arXiv:hep-th/0306138, is the usual reference.
+3. In Euclidean signature the heat kernel's small-s expansion is local: the Gaussian factor of the free kernel suppresses non-local contributions at small s [4, Sec. 2.3]. The expansion is asymptotic, and the size of what it leaves out is not derived here. The same source says this fails for Lorentzian metrics, where the non-local contributions oscillate but "are not small" and local series often do not exist [4, Sec. 2.3]. So this assumption is tied to the Euclidean reading in assumption 1.
 4. The Unruh state: no incoming flux from infinity and regularity at the future horizon, as in [1].
 
 ## Calculation
 
-**Step 1: the cutoff only adds local terms.** Split W_ℓ = W_0,ren − ½ ∫_0^{ℓ²} (ds/s) Tr e^{−sΔ}. The integral from 0 to ℓ² involves only s ≤ ℓ². By assumption 3 it equals a local series Σ_n ℓ^{2n−d} ∫√g a_n(x), with d = 2 per partial wave, plus terms of order exp(−r_s²/(4ℓ²)). The divergent pieces (n ≤ d/2) are the cosmological and Einstein terms. In the framework these are, respectively, removed by the fixed volume element and absorbed into the induced 1/G, which is the point of rule 2. The rest are local curvature invariants suppressed by powers of ℓ²/r_s².
+**Step 1: the cutoff only adds local terms.** Formally W_ℓ = W_0 + ½ ∫_0^{ℓ²} (ds/s) Tr e^{−sΔ}, with W_0 = −½ ∫_0^∞. Both terms on the right diverge at s → 0 and only their sum is finite; the split moves the divergent parts from one to the other, so W_0 here stands for the cutoff-free action with those same local divergent terms removed. The second term involves only s ≤ ℓ². By assumption 3 it is, in the 4D theory, a local series Σ_n ℓ^{2n−4} ∫√g a_n(x), plus the uncomputed remainder. Its n = 0 and n = 1 terms are the cosmological and Einstein terms. In the framework these are, respectively, removed by the fixed volume element and absorbed into the induced 1/G, which is the point of rule 2. The rest are local curvature invariants suppressed by powers of ℓ²/r_s². Reduced to partial waves (assumption 2) each term is again local in the 2D metric and the dilaton r. For partial waves with angular momentum L ≳ r_s/ℓ the centrifugal term L(L+1)/r² is not small against 1/ℓ², and the local expansion fails mode by mode; those waves are not covered. (In general relativity they carry almost none of the flux, since the barrier reflects them; with the cutoff this is **assumed**, not shown.)
 
 **Step 2: local terms carry no flux.** Take a local covariant functional of a static metric ds² = −f dt² + dr²/f. Its stress tensor is built from f, its r-derivatives and g_μν. It is invariant under t → −t, while T^r_t changes sign, so T^r_t = 0. (For example, ∇_r∇_t R = ∂_r∂_t R − Γ^λ_{rt}∂_λ R, and the remaining term is −Γ^t_{rt} ∂_t R, which vanishes.) So the flux comes entirely from W_0,ren: the ordinary cutoff-free non-local action, whose anomaly fixes it [1].
 
@@ -65,9 +67,9 @@ for e in (1e-3, 1e-4):
 # Size for a 65 solar-mass hole: (l_P / r_s)^2 times 3.21, as in development/kerr.md
 lP, rs = 1.616255e-35, 2 * 1476.625 * 65
 assert 1e-80 < 3.21 * (lP / rs)**2 < 3e-80
-# Non-perturbative piece exp(-r_s^2 / (4 l^2)), l = 1.24 l_P: log10 of it
+# Partial waves outside the local expansion: L above r_s / l, l = 1.24 l_P
 l = 1.2404 * lP
-assert -(rs / l)**2 / 4 / math.log(10) < -1e78
+assert 9e39 < rs / l < 1e40                               # about 1e40
 assert abs(12 * math.pi / 58 - 0.65) < 0.01                    # G in units of l^2, g = 16 content
 # A hole only ten cutoff lengths across: the local corrections (l / r_s)^2 reach 1 per cent
 assert abs((1 / 10)**2 - 0.01) < 1e-15
@@ -81,6 +83,8 @@ assert abs((1 / 10)**2 - 0.01) < 1e-15
 
 ## Not done
 
+- The Lorentzian question. If the cutoff is applied to the Lorentzian kernel, the local expansion of step 1 is not available [4, Sec. 2.3], and the outgoing modes trace back to trans-Planckian frequencies at the horizon. Whether the flux survives is then the trans-Planckian problem; [3] argues from its abstract that high-frequency changes need not alter evaporation, in a different (fluid) model. Nothing here decides it for rule 2.
+- The non-perturbative remainder of the Euclidean expansion (Result item 2), and partial waves with L ≳ r_s/ℓ.
 - A derivation that the spectrum is thermal, as opposed to just the flux. That would need the Bogoliubov coefficients with the cutoff, or the Unruh argument that high-frequency changes do not alter evaporation [3, abstract]. It is not done here.
 - Greybody factors for the framework's 194-state content.
 - The 4D treatment without the partial-wave reduction (assumption 2).
@@ -91,5 +95,5 @@ assert abs((1 / 10)**2 - 0.01) < 1e-15
 1. Robinson & Wilczek 2005, "Relationship between Hawking Radiation and Gravitational Anomalies", arXiv:gr-qc/0502074, Eqs. 4b and 11, the Calculation section and comments 1, 2 and 5. **Opened** (ar5iv, full text).
 2. Iso, Umetsu & Wilczek 2006, arXiv:hep-th/0602146: the same result with charge. **Abstract opened.**
 3. Unruh 1995, "Dumb Holes and the Effects of High Frequencies on Black Hole Evaporation", arXiv:gr-qc/9409008. **Abstract opened.**
-4. Vassilevich 2003, "Heat kernel expansion: user's manual", arXiv:hep-th/0306138, for assumption 3. **Not opened.**
+4. Vassilevich 2003, "Heat kernel expansion: user's manual", arXiv:hep-th/0306138, Sec. 2.3 "Lorentzian signature". **Opened** (ar5iv, Sec. 2.3 read; the rest not).
 5. `proposals/zero-action-gravity/proposal.md` (revision 3, rule 2, assumption 2); `development/kerr.md` (steps 2–4); `scorecard/hawking-temperature.md`; `qg/black_holes.py`.
