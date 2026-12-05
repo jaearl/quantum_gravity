@@ -1160,6 +1160,11 @@
    "label": "Does the induced 1/ℓ⁴ vacuum term gravitate? For zero-action-gravity",
    "kind": "development"
   },
+  "development:zero-action-gravity/ward-identity": {
+   "path": "proposals/zero-action-gravity/development/ward-identity.md",
+   "label": "zero-action-gravity: the Ward identity of the matter-induced graviton self-energy",
+   "kind": "development"
+  },
   "file:project/attack.md": {
    "path": "project/attack.md",
    "label": "Attacking a proposal",
@@ -12406,6 +12411,21 @@
   },
   {
    "from": "development:zero-action-gravity/vacuum-term",
+   "rel": "uses",
+   "to": "number:zag-metric-loop-g"
+  },
+  {
+   "from": "development:zero-action-gravity/ward-identity",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/ward-identity",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/ward-identity",
    "rel": "uses",
    "to": "number:zag-metric-loop-g"
   },
