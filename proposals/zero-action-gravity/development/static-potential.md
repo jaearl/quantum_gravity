@@ -19,7 +19,7 @@ One exchange of the induced propagator between static masses, V(r) = −(Gm₁m�
 1. **Gravity strengthens toward the cutoff, and less than the 1/r³ term says.** The correction reaches 1 per cent at r = 13.9ℓ (36ℓ for the ξ content) and 10 per cent at 3.4ℓ (10.4ℓ). At 3ℓ the leading term overstates it by a factor 2 to 3.
 2. **These numbers are the part that does not depend on the cutoff**: the contribution of pairs of matter particles of invariant mass below 1/ℓ. Heavier pairs add at most 0.003 at 5ℓ and 0.04 at 3ℓ, if their spectral weight does not exceed its low-mass value (Step 4); below 3ℓ the table would be a guess, and is not given. Whether the potential stays finite as r → 0 is set by those heavier pairs and cannot be said.
 3. **A sharp cut on the exchanged momentum does not give these numbers.** The spin-2 factor has its zero at q = 1.021 (1.004), just above the cutoff, so 1/D₂ is 100 or more at the edge. Cutting the momentum integral at 1/ℓ leaves oscillations in F of order one at r = 30ℓ and 100ℓ; cutting at 0.9/ℓ, of order 0.05 to 0.1 at 100ℓ. Kept whole, the zero is a pole giving a term −2.9 cos(1.01 r/ℓ) in F that does not decay. So "the framework claims nothing above the cutoff" is not enough: whatever stands at ℓ must remove that pole smoothly.
-4. **The ξ content has a broad spin-0 enhancement**: |D₀| falls to 0.49 at timelike q = 0.0125 (pair mass 0.11/ℓ), which is why its correction exceeds the leading term between 10ℓ and 100ℓ.
+4. **The ξ content has a broad spin-0 enhancement**: |D₀| falls to 0.48 at timelike q = 0.013 (pair mass 0.11/ℓ), which is why its correction exceeds the leading term between 10ℓ and 100ℓ.
 
 **No cell moves.** At the 38.6 µm of the library entry F − 1 is 5.6 × 10⁻⁶¹. Requirement 3 names "two-body scattering with the induced propagator" as one of three things that would decide it; this is its static, one-exchange part. I recommend row 3 "partly", for the coordinator to rule.
 
@@ -41,9 +41,9 @@ Each 1/(q + m) is a Yukawa potential of range ℓ/√m, so
 
 $$F(\rho)=1+\int_0^{1}dm\,\big[\tfrac43\sigma_2(m)-\tfrac13\sigma_0(m)\big]e^{-\sqrt m\,\rho}+\text{(}m>1\text{ and poles)}.$$
 
-Both terms are positive: the force grows. On 0 < m < 1, |D₂| ≥ 1.02 for both contents; |D₀| ≥ 0.81 (70 scalars) and ≥ 0.49 (ξ).
+Both terms are positive: the force grows. On 0 < m < 1, |D₂| > 1 for both contents (≥ 1.02 for m ≥ 0.05); |D₀| ≥ 0.81 (70 scalars) and ≥ 0.48 (ξ).
 
-**Step 3: large r.** With |D| → 1 the integral is 2/ρ² times the coefficients: F − 1 → [(8/3)N₂/10 + (2/3)S/2]/(N₁ − g) × (ℓ/r)² = 2.09 (ℓ/r)², which is (N₂/45 + S/36)/π = 3.21 in units of (l_P/r)²: the coefficient of `kerr.md`. Numerically F − 1 at 300ℓ is within 0.1 per cent of it for 70 scalars and 1.3 per cent above it for ξ.
+**Step 3: large r.** With |D| → 1 the integral is 2/ρ² times the coefficients: F − 1 → [(8/3)N₂/10 + (2/3)S/2]/(N₁ − g) × (ℓ/r)² = 2.09 (ℓ/r)², which is (N₂/45 + S/36)/π = 3.21 in units of (l_P/r)²: the coefficient of `kerr.md`. Numerically F − 1 at 300ℓ is within 0.1 per cent of it for 70 scalars and 1.0 per cent above it for ξ.
 
 **Step 4: what m > 1 could add.** If σ₂ stays below its m → 0 value there, the missing piece is below (4/3)(N₂/(10(N₁ − g))) 2(1 + ρ)e^{−ρ}/ρ²: 0.037 at ρ = 3, 0.0027 at 5, 8 × 10⁻⁶ at 10. Halving the range to m < 0.5 changes F − 1 by 3 per cent at ρ = 5 and 0.2 per cent at 10.
 
@@ -133,6 +133,8 @@ assert abs(2.0897 * (1.24 * 1.616255e-35 / 38.6e-6) ** 2 / 5.6e-61 - 1) < 0.02
 ## Review notes
 
 1. (Coordinator, 5 December 2026.) Row 3 already reads "partly" (moved for `ppn-gamma.md` and `photon-dispersion.md`); this file is added to its evidence. The check block passes the project checker and reproduces the twelve D₂, D₀ values of `kernel-poles-g16.md`, which were themselves cross-checked against `qg.heat_kernel`. Result 3 is the file's main finding: the structure kill condition 4 asks for must also remove the spin-2 zero at q ≈ 1.02 smoothly. Revision 5 of the proposal (task 3193) should state this.
+
+2. (Coordinator, 5 December 2026; independent audit.) Every headline number recomputed, including the zero at q₀ = 1.02097, residue −2.171 and pole term −2.895 cos(1.0104 r/ℓ); for the ξ content the matching term is −3.45 cos(1.002 r/ℓ). Corrected: F − 1 at 300ℓ for ξ is 1.0 per cent above the leading term, not 1.3; min |D₀| for ξ is 0.484 (at m = 0.0131); |D₂| tends to 1 as m → 0, so "≥ 1.02" holds only from m ≈ 0.05. Step 4's bound on the m > 1 part covers spin 2 only: under the same assumption spin 0 could add 0.009 (70 scalars) and 0.14 (ξ) at 3ℓ, though σ₀ is strongly suppressed above m = 1 (σ₀/a₀ = 0.22 and 10⁻³ at m = 1). The 10 per cent distance 3.4ℓ could move out to about 3.8ℓ under that bound.
 
 ## Sources
 
