@@ -4696,7 +4696,7 @@
    "path": "proposals/zero-action-gravity/scorecard/hawking-temperature.md",
    "label": "zero-action-gravity x hawking-temperature",
    "kind": "scorecard",
-   "verdict": "not-addressed"
+   "verdict": "partial"
   },
   "scorecard:zero-action-gravity/inverse-square-short-range": {
    "path": "proposals/zero-action-gravity/scorecard/inverse-square-short-range.md",
@@ -11955,11 +11955,6 @@
    "to": "test:hawking-temperature"
   },
   {
-   "from": "development:zero-action-gravity/evaporation-rate",
-   "rel": "uses",
-   "to": "number:zag-metric-loop-g"
-  },
-  {
    "from": "development:zero-action-gravity/hawking-temperature",
    "rel": "cites",
    "to": "paper:gr-qc/0502074"
@@ -13942,17 +13937,12 @@
   {
    "from": "scorecard:zero-action-gravity/hawking-temperature",
    "rel": "refers",
-   "to": "attack:zero-action-gravity/codinhood-1"
+   "to": "development:zero-action-gravity/hawking-temperature"
   },
   {
    "from": "scorecard:zero-action-gravity/hawking-temperature",
    "rel": "refers",
    "to": "file:project/framework-cell.md"
-  },
-  {
-   "from": "scorecard:zero-action-gravity/hawking-temperature",
-   "rel": "refers",
-   "to": "proposal:zero-action-gravity"
   },
   {
    "from": "scorecard:zero-action-gravity/hawking-temperature",
@@ -13967,22 +13957,7 @@
   {
    "from": "scorecard:zero-action-gravity/hawking-temperature",
    "rel": "refers",
-   "to": "test:bh-unitarity"
-  },
-  {
-   "from": "scorecard:zero-action-gravity/hawking-temperature",
-   "rel": "refers",
    "to": "test:hawking-temperature"
-  },
-  {
-   "from": "scorecard:zero-action-gravity/hawking-temperature",
-   "rel": "refers",
-   "to": "test:one-loop-gravity"
-  },
-  {
-   "from": "scorecard:zero-action-gravity/hawking-temperature",
-   "rel": "refers",
-   "to": "test:tensor-modes"
   },
   {
    "from": "scorecard:zero-action-gravity/inverse-square-short-range",
