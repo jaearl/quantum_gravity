@@ -1165,6 +1165,11 @@
    "label": "zero-action-gravity: the Ward identity of the matter-induced graviton self-energy",
    "kind": "development"
   },
+  "development:zero-action-gravity/weak-field-classical": {
+   "path": "proposals/zero-action-gravity/development/weak-field-classical.md",
+   "label": "zero-action-gravity: β, the other post-Newtonian parameters and orbital decay at leading order",
+   "kind": "development"
+  },
   "file:project/attack.md": {
    "path": "project/attack.md",
    "label": "Attacking a proposal",
@@ -12425,9 +12430,24 @@
    "to": "proposal:zero-action-gravity"
   },
   {
-   "from": "development:zero-action-gravity/ward-identity",
+   "from": "development:zero-action-gravity/weak-field-classical",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/weak-field-classical",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/weak-field-classical",
+   "rel": "refers",
+   "to": "test:gr-limit"
+  },
+  {
+   "from": "development:zero-action-gravity/weak-field-classical",
    "rel": "uses",
-   "to": "number:zag-metric-loop-g"
+   "to": "number:double-pulsar-ratio"
   },
   {
    "from": "file:project/attack.md",
@@ -13813,11 +13833,6 @@
    "from": "scorecard:zero-action-gravity/gr-limit",
    "rel": "refers",
    "to": "synthesis:gr-limit"
-  },
-  {
-   "from": "scorecard:zero-action-gravity/gr-limit",
-   "rel": "refers",
-   "to": "test:equivalence-principle"
   },
   {
    "from": "scorecard:zero-action-gravity/gr-limit",
