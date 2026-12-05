@@ -13396,6 +13396,21 @@
   },
   {
    "from": "scorecard:zero-action-gravity/bh-unitarity",
+   "rel": "refers",
+   "to": "test:hawking-temperature"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/bh-unitarity",
+   "rel": "refers",
+   "to": "test:one-loop-gravity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/bh-unitarity",
+   "rel": "refers",
+   "to": "test:tensor-modes"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/bh-unitarity",
    "rel": "uses",
    "to": "number:zag-hidden-scalars"
   },
@@ -13511,6 +13526,16 @@
   },
   {
    "from": "scorecard:zero-action-gravity/equivalence-principle",
+   "rel": "refers",
+   "to": "test:gw-speed"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/equivalence-principle",
+   "rel": "refers",
+   "to": "test:lorentz-violation-photons"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/equivalence-principle",
    "rel": "uses",
    "to": "number:zag-hidden-scalars"
   },
@@ -13561,6 +13586,16 @@
   },
   {
    "from": "scorecard:zero-action-gravity/gr-limit",
+   "rel": "refers",
+   "to": "test:graviton-mass"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/gr-limit",
+   "rel": "refers",
+   "to": "test:inverse-square-short-range"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/gr-limit",
    "rel": "uses",
    "to": "number:zag-metric-loop-g"
   },
@@ -13602,7 +13637,17 @@
   {
    "from": "scorecard:zero-action-gravity/graviton-mass",
    "rel": "refers",
+   "to": "test:gr-limit"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/graviton-mass",
+   "rel": "refers",
    "to": "test:graviton-mass"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/graviton-mass",
+   "rel": "refers",
+   "to": "test:inverse-square-short-range"
   },
   {
    "from": "scorecard:zero-action-gravity/graviton-mass",
@@ -13677,12 +13722,22 @@
   {
    "from": "scorecard:zero-action-gravity/gw-speed",
    "rel": "refers",
+   "to": "test:equivalence-principle"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/gw-speed",
+   "rel": "refers",
    "to": "test:graviton-mass"
   },
   {
    "from": "scorecard:zero-action-gravity/gw-speed",
    "rel": "refers",
    "to": "test:gw-speed"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/gw-speed",
+   "rel": "refers",
+   "to": "test:lorentz-violation-photons"
   },
   {
    "from": "scorecard:zero-action-gravity/hawking-temperature",
@@ -13722,7 +13777,22 @@
   {
    "from": "scorecard:zero-action-gravity/hawking-temperature",
    "rel": "refers",
+   "to": "test:bh-unitarity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/hawking-temperature",
+   "rel": "refers",
    "to": "test:hawking-temperature"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/hawking-temperature",
+   "rel": "refers",
+   "to": "test:one-loop-gravity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/hawking-temperature",
+   "rel": "refers",
+   "to": "test:tensor-modes"
   },
   {
    "from": "scorecard:zero-action-gravity/inverse-square-short-range",
@@ -13763,6 +13833,16 @@
    "from": "scorecard:zero-action-gravity/inverse-square-short-range",
    "rel": "refers",
    "to": "test:equivalence-principle"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/inverse-square-short-range",
+   "rel": "refers",
+   "to": "test:gr-limit"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/inverse-square-short-range",
+   "rel": "refers",
+   "to": "test:graviton-mass"
   },
   {
    "from": "scorecard:zero-action-gravity/inverse-square-short-range",
@@ -13847,6 +13927,16 @@
   {
    "from": "scorecard:zero-action-gravity/lorentz-violation-photons",
    "rel": "refers",
+   "to": "test:equivalence-principle"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/lorentz-violation-photons",
+   "rel": "refers",
+   "to": "test:gw-speed"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/lorentz-violation-photons",
+   "rel": "refers",
    "to": "test:lorentz-violation-photons"
   },
   {
@@ -13922,17 +14012,27 @@
   {
    "from": "scorecard:zero-action-gravity/one-loop-gravity",
    "rel": "refers",
+   "to": "test:bh-unitarity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/one-loop-gravity",
+   "rel": "refers",
    "to": "test:graviton-spin2"
   },
   {
    "from": "scorecard:zero-action-gravity/one-loop-gravity",
    "rel": "refers",
-   "to": "test:newton-quantum-correction"
+   "to": "test:hawking-temperature"
   },
   {
    "from": "scorecard:zero-action-gravity/one-loop-gravity",
    "rel": "refers",
    "to": "test:one-loop-gravity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/one-loop-gravity",
+   "rel": "refers",
+   "to": "test:tensor-modes"
   },
   {
    "from": "scorecard:zero-action-gravity/one-loop-gravity",
@@ -13968,6 +14068,21 @@
    "from": "scorecard:zero-action-gravity/tensor-modes",
    "rel": "refers",
    "to": "synthesis:tensor-modes"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/tensor-modes",
+   "rel": "refers",
+   "to": "test:bh-unitarity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/tensor-modes",
+   "rel": "refers",
+   "to": "test:hawking-temperature"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/tensor-modes",
+   "rel": "refers",
+   "to": "test:one-loop-gravity"
   },
   {
    "from": "scorecard:zero-action-gravity/tensor-modes",
