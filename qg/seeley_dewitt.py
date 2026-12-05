@@ -104,3 +104,47 @@ def weyl_euler(field: str, xi=0) -> dict:
     qg.heat_kernel."""
     a, b, _, d = table_row(field, xi)
     return {"weyl2": (a + b / Fraction(2)) / Fraction(180), "euler": -b / Fraction(360), "r2": d / Fraction(180)}
+
+
+# Vassilevich Eq. 4.29, the terms that survive on a Ricci-flat background with E = 0 and no boundary, in his
+# sign of the Riemann tensor (R = 2 on the unit S^2 with R_mu nu = R^sigma_mu nu sigma, so R_ijij < 0 on a
+# sphere). Inside f/7!: 9 R_ijkl;n R_ijkl;n + 12 R_ijkl R_ijkl;nn - 44/9 R_ijkn R_ijlp R_knlp
+# - 80/9 R_ijkn R_ilkp R_jlnp. Inside f/360: 8 Omega_ij;k Omega_ij;k + 2 Omega_ij;j Omega_ik;k
+# + 12 Omega_ij;kk Omega_ij - 12 Omega_ij Omega_jk Omega_ki - 6 R_ijkn Omega_ij Omega_kn (the R_jk and R terms
+# vanish). Omega_ij;j = 0 when Ric = 0 (contracted Bianchi identity), for the vector and the spinor alike.
+EQ_4_29_GEOM = {"grad_riem2": Fraction(9), "riem_box_riem": Fraction(12), "I1": Fraction(-44, 9), "I2": Fraction(-80, 9)}
+EQ_4_29_OMEGA = {"grad_omega2": Fraction(8), "omega_box_omega": Fraction(12), "omega3": Fraction(-12), "riem_omega2": Fraction(-6)}
+
+# Four-dimensional Ricci-flat identities, in the sphere-positive sign (R_ijij > 0 on a sphere), integrated:
+# (grad Riem)^2 = -Riem box Riem up to a total derivative; Riem box Riem = -3 I1; I2 = I1/2. For the operator's
+# Omega, with T3 = R_abij R_bcjk R_caki: vector tr Omega box Omega = -Riem box Riem, tr Omega^3 = T3 = I1/2,
+# R_ijkn tr Omega_ij Omega_kn = -I1; Dirac half of each. qg/tests checks them on Schwarzschild.
+RICCI_FLAT = {"riem_box_riem": Fraction(-3), "I2": Fraction(1, 2), "T3": Fraction(1, 2)}
+_OMEGA_SCALE = {"scalar": Fraction(0), "dirac": Fraction(1, 2), "vector": Fraction(1)}
+_DIM = {"scalar": 1, "dirac": 4, "vector": 4}
+
+
+def a3_ricci_flat(field: str) -> Fraction:
+    """Coefficient beta of I1 = R_ab^cd R_cd^ef R_ef^ab in a_6 on a four-dimensional Ricci-flat background:
+    a_6(x) = beta I1 / (16 pi^2) up to total derivatives, from Vassilevich Eq. 4.29 (constants above).
+
+    The sign of the Riemann tensor flips every term cubic in it: Eq. 4.29's -44/9 and -80/9 become +44/9 and
+    +80/9 here, and its -6 R Omega Omega becomes +6; Omega = [nabla_i, nabla_j] and the terms quadratic in
+    Riemann do not depend on the convention. Result per operator, no statistics factor: scalar 1/15120 (any xi,
+    since E = -xi R = 0), dirac 4/15120 (its Omega terms cancel), vector with ghosts 2/15120 (Omega terms cancel,
+    4 components less 2 ghosts). Times STATISTICS, and with a Weyl fermion half a Dirac one, each field counts
+    its helicity states with a minus sign for fermions: (N_b - N_f) / 15120. Source of the derivation:
+    proposals/zero-action-gravity/development/induced-r3.md (task 3130)."""
+    if field not in FIELDS:
+        raise ValueError(f"field must be one of {FIELDS}")
+    g, w, r = EQ_4_29_GEOM, EQ_4_29_OMEGA, RICCI_FLAT
+    rbr = r["riem_box_riem"]
+    # geometric part, sphere-positive sign: (9 (grad Riem)^2 + 12 Riem box Riem) -> 3 Riem box Riem
+    geom = ((g["riem_box_riem"] - g["grad_riem2"]) * rbr - g["I1"] - g["I2"] * r["I2"]) / 5040
+    # Omega part for the vector bundle (Omega^3 needs no flip; R Omega Omega flips to +6 and equals -I1),
+    # then scaled: (8 (grad Om)^2 + 12 Om box Om) -> 4 tr Om box Om = -4 rbr
+    vec = ((w["omega_box_omega"] - w["grad_omega2"]) * (-rbr) + w["omega3"] * r["T3"] + (-w["riem_omega2"]) * (-1)) / 360
+    beta = _DIM[field] * geom + _OMEGA_SCALE[field] * vec
+    if field == "vector":
+        beta -= 2 * geom                                               # two minimal-scalar ghosts
+    return beta
