@@ -1085,6 +1085,11 @@
    "label": "The exterior field of a mass and the size of the ringdown shift, for zero-action-gravity",
    "kind": "development"
   },
+  "development:zero-action-gravity/light-sheet-entropy": {
+   "path": "proposals/zero-action-gravity/development/light-sheet-entropy.md",
+   "label": "The entropy a thermal gas of the framework's species puts on a light-sheet, for zero-action-gravity",
+   "kind": "development"
+  },
   "file:project/attack.md": {
    "path": "project/attack.md",
    "label": "Attacking a proposal",
@@ -4332,7 +4337,7 @@
    "opened": true
   },
   "paper:hep-th/9908070": {
-   "label": "Flanagan, Marolf & Wald 2000",
+   "label": "Flanagan, Marolf & Wald 2000, \"Proof of Classical Versions of the Bousso Entropy Bound and of the Generalized Second Law\"",
    "kind": "paper",
    "opened": true
   },
@@ -4545,7 +4550,7 @@
    "path": "proposals/zero-action-gravity/scorecard/kerr-ringdown.md",
    "label": "zero-action-gravity x kerr-ringdown",
    "kind": "scorecard",
-   "verdict": "not-addressed"
+   "verdict": "consistent"
   },
   "scorecard:zero-action-gravity/lorentz-violation-photons": {
    "path": "proposals/zero-action-gravity/scorecard/lorentz-violation-photons.md",
@@ -11727,6 +11732,41 @@
    "to": "number:zag-metric-loop-g"
   },
   {
+   "from": "development:zero-action-gravity/light-sheet-entropy",
+   "rel": "cites",
+   "to": "paper:1404.5635"
+  },
+  {
+   "from": "development:zero-action-gravity/light-sheet-entropy",
+   "rel": "cites",
+   "to": "paper:hep-th/9908070"
+  },
+  {
+   "from": "development:zero-action-gravity/light-sheet-entropy",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/light-sheet-entropy",
+   "rel": "refers",
+   "to": "proposal:sector-entropy-positivity"
+  },
+  {
+   "from": "development:zero-action-gravity/light-sheet-entropy",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/light-sheet-entropy",
+   "rel": "refers",
+   "to": "test:entropy-bounds"
+  },
+  {
+   "from": "development:zero-action-gravity/light-sheet-entropy",
+   "rel": "uses",
+   "to": "number:zag-metric-loop-g"
+  },
+  {
    "from": "file:project/attack.md",
    "rel": "refers",
    "to": "file:project/development.md"
@@ -13259,7 +13299,7 @@
   {
    "from": "scorecard:zero-action-gravity/kerr-ringdown",
    "rel": "refers",
-   "to": "attack:zero-action-gravity/codinhood-1"
+   "to": "development:zero-action-gravity/kerr"
   },
   {
    "from": "scorecard:zero-action-gravity/kerr-ringdown",
