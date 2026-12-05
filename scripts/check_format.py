@@ -51,6 +51,7 @@ def words_outside_sources(text: str, secs: dict[str, str]) -> int:
     body = text.replace(secs.get("Sources", ""), "", 1) if secs.get("Sources") else text
     # calculations, display equations and diagrams are not prose
     body = re.sub(r"^```(?:check|math|mermaid)[ \t]*\n.*?^```", "", body, flags=re.M | re.S)
+    body = re.sub(r"^\$\$.*?\$\$[ \t]*$", "", body, flags=re.M | re.S)
     return len(re.findall(r"\S+", body))
 
 

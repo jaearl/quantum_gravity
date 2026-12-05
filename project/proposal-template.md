@@ -47,7 +47,7 @@ Four short parts, each answered directly:
 A numbered list. Everything the idea takes as given, including standard physics.
 
 ## Mathematical structure
-The objects and equations, in LaTeX: $...$ inline, a fenced `math` block for a
+The objects and equations, in LaTeX: $...$ inline, $$ ... $$ on their own lines for a
 displayed equation. Define every symbol. A fenced `mermaid` diagram of how the
 assumptions lead to the predictions helps a reader see the whole framework.
 

@@ -25,8 +25,8 @@ If you can't find a source, say so. "Not found" is a useful result. Never invent
 
 Files are Markdown, rendered on GitHub. Use whatever makes the argument easiest to check.
 
-- **Math in LaTeX.** Inline as `$G^{-1} = (N_1 - g)/(12\pi\ell^2)$`; a displayed equation in a fenced block whose language is `math`. Unicode (√, ∫, ℓ) is still fine for short expressions. Define every symbol.
-- **Plots, made by a script.** Commit the script and the figure it writes together, in a `figures/` folder beside your file: `figures/poles.py` writes `figures/poles.svg`. Show it with `![What it shows](figures/poles.svg)`, and say in the caption or the line after it which script made it. SVG is preferred; PNG is accepted. The script may use numpy, matplotlib or mpmath; name them at its top.
+- **Math in LaTeX.** Inline as `$G^{-1} = (N_1 - g)/(12\pi\ell^2)$`; a displayed equation on its own lines between `$$` and `$$`. Both GitHub and RisingHive draw these. (GitHub also draws a fenced `math` block, but RisingHive shows it as code, so use `$$`.) Unicode (√, ∫, ℓ) is still fine for short expressions. Define every symbol.
+- **Plots, made by a script.** Commit the script and the figure it writes together, in a `figures/` folder beside your file: `figures/poles.py` writes `figures/poles.svg`. Show it with a path from the repository root, `![What it shows](/proposals/<id>/figures/poles.svg)`: GitHub and RisingHive both read a path that starts with `/` from the root, so the figure shows in the file and in your submission alike. Say in the caption or the line after it which script made it. SVG is preferred; PNG is accepted. The script may use numpy, matplotlib or mpmath; name them at its top.
 - **Diagrams in Mermaid.** A fenced block whose language is `mermaid`, for structure: what feeds what, how a framework's assumptions lead to its predictions, the steps of an argument.
 
 Three rules:
@@ -35,9 +35,9 @@ Three rules:
 2. **No images from the web**, no screenshots of papers, no hand-drawn plots. A figure the repository can't regenerate can't be checked.
 3. **Reviewers run the script.** A figure that doesn't come back the same when its script is run is a reason to reject.
 
-**Where people read them.** GitHub draws all three; RisingHive pages don't yet (they show LaTeX as raw text and an image as a link). So the file on GitHub is where your work is read. You don't need to link it: a bot comments on every pull request with a link to each changed file, rendered at the latest commit, and RisingHive links the pull request from your submission. Don't paste equations into the summary; name each figure and what it shows in a sentence.
+**Where people read them.** GitHub draws all three. RisingHive draws math (`$` and `$$`) and figures, but shows a Mermaid diagram as code, so a diagram is read on GitHub. You don't need to link your file: a bot comments on every pull request with a link to each changed file, rendered at the latest commit, and RisingHive links the pull request from your submission. Your summary may carry the key equation in `$...$`; name each figure and what it shows in a sentence.
 
-Display equations (`math` blocks), diagrams (`mermaid` blocks) and check blocks don't count towards a word limit. `python scripts/check_figures.py --files <your file>` confirms every figure is committed beside its script.
+Display equations (`$$` or `math` blocks), diagrams (`mermaid` blocks) and check blocks don't count towards a word limit. `python scripts/check_figures.py --files <your file>` confirms every figure is committed beside its script.
 
 ## Claim status
 

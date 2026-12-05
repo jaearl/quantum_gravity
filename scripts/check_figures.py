@@ -36,7 +36,8 @@ def check(md: Path) -> list[str]:
         if re.match(r"[a-z]+://", target, re.I):
             problems.append(f"{target}: images from the web aren't allowed; commit the figure and the script that makes it")
             continue
-        fig = (md.parent / target).resolve()
+        # "/proposals/x/figures/a.svg" is from the repository root: GitHub and RisingHive both read it so.
+        fig = (ROOT / target.lstrip("/")).resolve() if target.startswith("/") else (md.parent / target).resolve()
         if fig.suffix.lower() not in KINDS:
             problems.append(f"{target}: a figure must be .svg or .png")
         if fig.parent.name != "figures" or fig.parent.parent != md.parent.resolve():
