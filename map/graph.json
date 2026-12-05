@@ -1951,7 +1951,7 @@
    "opened": true
   },
   "paper:1202.1859": {
-   "label": "Terazawa 2012, \"Environment-dependent fundamental physical constants in the theory of general inconstancy\"",
+   "label": "Terazawa 2012",
    "kind": "paper",
    "opened": true
   },
@@ -1971,7 +1971,7 @@
    "opened": false
   },
   "paper:1203.2034": {
-   "label": "Codello & Zanusso 2012, \"On the non-local heat kernel expansion\"",
+   "label": "From Codello-Zanusso, \"On the non-local heat kernel expansion\"",
    "kind": "paper",
    "opened": true
   },
@@ -2333,7 +2333,7 @@
    "opened": false
   },
   "paper:1501.05848": {
-   "label": "Eichhorn 2015, \"The Renormalization Group flow of unimodular f(R) gravity\"",
+   "label": "Eichhorn 2015",
    "kind": "paper",
    "opened": true
   },
@@ -2628,7 +2628,7 @@
    "opened": true
   },
   "paper:1708.01485": {
-   "label": "Calmet, Casadio, Kamenshchik & Teryaev 2017, \"Graviton propagator, renormalization scale and black-hole like states\"",
+   "label": "Calmet, Casadio, Kamenshchik & Teryaev 2017",
    "kind": "paper",
    "opened": true
   },
@@ -3257,7 +3257,7 @@
    "opened": true
   },
   "paper:2207.08499": {
-   "label": "Carballo-Rubio, Garay & García-Moreno 2022, \"Unimodular Gravity vs General Relativity: A status report\"",
+   "label": "Carballo-Rubio, Garay & García-Moreno 2022",
    "kind": "paper",
    "opened": true
   },
@@ -12832,7 +12832,17 @@
   {
    "from": "proposal:zero-action-gravity",
    "rel": "refers",
+   "to": "test:bh-unitarity"
+  },
+  {
+   "from": "proposal:zero-action-gravity",
+   "rel": "refers",
    "to": "test:cosmological-constant"
+  },
+  {
+   "from": "proposal:zero-action-gravity",
+   "rel": "refers",
+   "to": "test:entropy-bounds"
   },
   {
    "from": "proposal:zero-action-gravity",
@@ -12862,7 +12872,17 @@
   {
    "from": "proposal:zero-action-gravity",
    "rel": "refers",
+   "to": "test:hawking-temperature"
+  },
+  {
+   "from": "proposal:zero-action-gravity",
+   "rel": "refers",
    "to": "test:inverse-square-short-range"
+  },
+  {
+   "from": "proposal:zero-action-gravity",
+   "rel": "refers",
+   "to": "test:kerr-ringdown"
   },
   {
    "from": "proposal:zero-action-gravity",
@@ -12882,7 +12902,22 @@
   {
    "from": "proposal:zero-action-gravity",
    "rel": "refers",
+   "to": "test:tensor-modes"
+  },
+  {
+   "from": "proposal:zero-action-gravity",
+   "rel": "refers",
+   "to": "test:two-loop-divergence"
+  },
+  {
+   "from": "proposal:zero-action-gravity",
+   "rel": "refers",
    "to": "test:weinberg-witten"
+  },
+  {
+   "from": "proposal:zero-action-gravity",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
   },
   {
    "from": "qg:anomaly",
