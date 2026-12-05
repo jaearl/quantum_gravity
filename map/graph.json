@@ -1165,6 +1165,11 @@
    "label": "Black-hole superradiance and the hidden scalars of zero-action-gravity",
    "kind": "development"
   },
+  "development:zero-action-gravity/unitarity": {
+   "path": "proposals/zero-action-gravity/development/unitarity.md",
+   "label": "zero-action-gravity: partial-wave unitarity of matter scattering through the induced propagator",
+   "kind": "development"
+  },
   "development:zero-action-gravity/vacuum-term": {
    "path": "proposals/zero-action-gravity/development/vacuum-term.md",
    "label": "Does the induced 1/ℓ⁴ vacuum term gravitate? For zero-action-gravity",
@@ -4175,6 +4180,11 @@
   },
   "paper:hep-ph/0008116": {
    "label": "Kaplan & Wise 2000",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:hep-ph/0404182": {
+   "label": "Han & Willenbrock 2005, \"Scale of quantum gravity\"",
    "kind": "paper",
    "opened": true
   },
@@ -12458,6 +12468,21 @@
    "from": "development:zero-action-gravity/superradiance",
    "rel": "refers",
    "to": "test:kerr-ringdown"
+  },
+  {
+   "from": "development:zero-action-gravity/unitarity",
+   "rel": "cites",
+   "to": "paper:hep-ph/0404182"
+  },
+  {
+   "from": "development:zero-action-gravity/unitarity",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/unitarity",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
   },
   {
    "from": "development:zero-action-gravity/vacuum-term",
