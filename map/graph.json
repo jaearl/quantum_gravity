@@ -4430,6 +4430,18 @@
    "kind": "scorecard",
    "verdict": "not-addressed"
   },
+  "scorecard:zero-action-gravity/kerr-ringdown": {
+   "path": "proposals/zero-action-gravity/scorecard/kerr-ringdown.md",
+   "label": "zero-action-gravity x kerr-ringdown",
+   "kind": "scorecard",
+   "verdict": "not-addressed"
+  },
+  "scorecard:zero-action-gravity/newton-quantum-correction": {
+   "path": "proposals/zero-action-gravity/scorecard/newton-quantum-correction.md",
+   "label": "zero-action-gravity x newton-quantum-correction",
+   "kind": "scorecard",
+   "verdict": "consistent"
+  },
   "scorecard:zero-action-gravity/one-loop-gravity": {
    "path": "proposals/zero-action-gravity/scorecard/one-loop-gravity.md",
    "label": "zero-action-gravity x one-loop-gravity",
@@ -12641,6 +12653,86 @@
    "from": "scorecard:zero-action-gravity/hawking-temperature",
    "rel": "refers",
    "to": "test:hawking-temperature"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/kerr-ringdown",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/kerr-ringdown",
+   "rel": "on",
+   "to": "test:kerr-ringdown"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/kerr-ringdown",
+   "rel": "refers",
+   "to": "attack:zero-action-gravity/codinhood-1"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/kerr-ringdown",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/kerr-ringdown",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/kerr-ringdown",
+   "rel": "refers",
+   "to": "synthesis:kerr-ringdown"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/kerr-ringdown",
+   "rel": "refers",
+   "to": "test:kerr-ringdown"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/newton-quantum-correction",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/newton-quantum-correction",
+   "rel": "on",
+   "to": "test:newton-quantum-correction"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/newton-quantum-correction",
+   "rel": "refers",
+   "to": "attack:zero-action-gravity/codinhood-1"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/newton-quantum-correction",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/newton-quantum-correction",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/newton-quantum-correction",
+   "rel": "refers",
+   "to": "synthesis:newton-quantum-correction"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/newton-quantum-correction",
+   "rel": "refers",
+   "to": "test:newton-quantum-correction"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/newton-quantum-correction",
+   "rel": "refers",
+   "to": "test:one-loop-gravity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/newton-quantum-correction",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
   },
   {
    "from": "scorecard:zero-action-gravity/one-loop-gravity",
