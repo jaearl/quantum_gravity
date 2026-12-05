@@ -4086,6 +4086,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:hep-th/0306138": {
+   "label": "Source: Vassilevich, \"Heat kernel expansion: user's manual\"",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:hep-th/0308055": {
    "label": "Kachru et al. 2003",
    "kind": "paper",
@@ -4396,6 +4401,11 @@
    "label": "Long-distance quantum correction to Newton's potential, general relativity as an effective theory.",
    "kind": "qg"
   },
+  "qg:seeley_dewitt": {
+   "path": "qg/seeley_dewitt.py",
+   "label": "Local heat-kernel (Seeley-DeWitt) coefficients of free fields in four dimensions, without boundary.",
+   "kind": "qg"
+  },
   "scorecard:zero-action-gravity/bh-entropy": {
    "path": "proposals/zero-action-gravity/scorecard/bh-entropy.md",
    "label": "zero-action-gravity x bh-entropy",
@@ -4419,6 +4429,30 @@
    "label": "zero-action-gravity x hawking-temperature",
    "kind": "scorecard",
    "verdict": "not-addressed"
+  },
+  "scorecard:zero-action-gravity/one-loop-gravity": {
+   "path": "proposals/zero-action-gravity/scorecard/one-loop-gravity.md",
+   "label": "zero-action-gravity x one-loop-gravity",
+   "kind": "scorecard",
+   "verdict": "consistent"
+  },
+  "scorecard:zero-action-gravity/tensor-modes": {
+   "path": "proposals/zero-action-gravity/scorecard/tensor-modes.md",
+   "label": "zero-action-gravity x tensor-modes",
+   "kind": "scorecard",
+   "verdict": "not-addressed"
+  },
+  "scorecard:zero-action-gravity/two-loop-divergence": {
+   "path": "proposals/zero-action-gravity/scorecard/two-loop-divergence.md",
+   "label": "zero-action-gravity x two-loop-divergence",
+   "kind": "scorecard",
+   "verdict": "not-addressed"
+  },
+  "scorecard:zero-action-gravity/weinberg-witten": {
+   "path": "proposals/zero-action-gravity/scorecard/weinberg-witten.md",
+   "label": "zero-action-gravity x weinberg-witten",
+   "kind": "scorecard",
+   "verdict": "consistent"
   },
   "synthesis:bh-entropy": {
    "path": "synthesis/bh-entropy.md",
@@ -12434,6 +12468,26 @@
    "to": "test:newton-quantum-correction"
   },
   {
+   "from": "qg:seeley_dewitt",
+   "rel": "cites",
+   "to": "paper:hep-th/0306138"
+  },
+  {
+   "from": "qg:seeley_dewitt",
+   "rel": "uses",
+   "to": "qg:anomaly"
+  },
+  {
+   "from": "qg:seeley_dewitt",
+   "rel": "uses",
+   "to": "qg:fields"
+  },
+  {
+   "from": "qg:seeley_dewitt",
+   "rel": "uses",
+   "to": "qg:heat_kernel"
+  },
+  {
    "from": "scorecard:zero-action-gravity/bh-entropy",
    "rel": "of",
    "to": "proposal:zero-action-gravity"
@@ -12587,6 +12641,181 @@
    "from": "scorecard:zero-action-gravity/hawking-temperature",
    "rel": "refers",
    "to": "test:hawking-temperature"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/one-loop-gravity",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/one-loop-gravity",
+   "rel": "on",
+   "to": "test:one-loop-gravity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/one-loop-gravity",
+   "rel": "refers",
+   "to": "attack:zero-action-gravity/codinhood-1"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/one-loop-gravity",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/one-loop-gravity",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/one-loop-gravity",
+   "rel": "refers",
+   "to": "synthesis:one-loop-gravity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/one-loop-gravity",
+   "rel": "refers",
+   "to": "test:graviton-spin2"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/one-loop-gravity",
+   "rel": "refers",
+   "to": "test:newton-quantum-correction"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/one-loop-gravity",
+   "rel": "refers",
+   "to": "test:one-loop-gravity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/one-loop-gravity",
+   "rel": "uses",
+   "to": "number:one-loop-scalar-coefficient"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/tensor-modes",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/tensor-modes",
+   "rel": "on",
+   "to": "test:tensor-modes"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/tensor-modes",
+   "rel": "refers",
+   "to": "attack:zero-action-gravity/codinhood-1"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/tensor-modes",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/tensor-modes",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/tensor-modes",
+   "rel": "refers",
+   "to": "synthesis:tensor-modes"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/tensor-modes",
+   "rel": "refers",
+   "to": "test:tensor-modes"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/tensor-modes",
+   "rel": "uses",
+   "to": "number:tensor-to-scalar-bound"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/two-loop-divergence",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/two-loop-divergence",
+   "rel": "on",
+   "to": "test:two-loop-divergence"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/two-loop-divergence",
+   "rel": "refers",
+   "to": "attack:zero-action-gravity/codinhood-1"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/two-loop-divergence",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/two-loop-divergence",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/two-loop-divergence",
+   "rel": "refers",
+   "to": "synthesis:two-loop-divergence"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/two-loop-divergence",
+   "rel": "refers",
+   "to": "test:two-loop-divergence"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/two-loop-divergence",
+   "rel": "uses",
+   "to": "number:two-loop-coefficient"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/weinberg-witten",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/weinberg-witten",
+   "rel": "on",
+   "to": "test:weinberg-witten"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/weinberg-witten",
+   "rel": "refers",
+   "to": "attack:zero-action-gravity/codinhood-3"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/weinberg-witten",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/weinberg-witten",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/weinberg-witten",
+   "rel": "refers",
+   "to": "synthesis:weinberg-witten"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/weinberg-witten",
+   "rel": "refers",
+   "to": "test:graviton-mass"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/weinberg-witten",
+   "rel": "refers",
+   "to": "test:graviton-spin2"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/weinberg-witten",
+   "rel": "refers",
+   "to": "test:weinberg-witten"
   },
   {
    "from": "synthesis:bh-entropy",
