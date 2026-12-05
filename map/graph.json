@@ -1090,6 +1090,11 @@
    "label": "zero-action-gravity: tensor modes on de Sitter with the induced Weyl-squared term",
    "kind": "development"
   },
+  "development:zero-action-gravity/evaporation-rate": {
+   "path": "proposals/zero-action-gravity/development/evaporation-rate.md",
+   "label": "zero-action-gravity: how fast a black hole evaporates with the framework's light content",
+   "kind": "development"
+  },
   "development:zero-action-gravity/hawking-temperature": {
    "path": "proposals/zero-action-gravity/development/hawking-temperature.md",
    "label": "Hawking flux and temperature with the proper-time cutoff in place, for zero-action-gravity",
@@ -1737,6 +1742,11 @@
   },
   "paper:0912.3839": {
    "label": "Scargle & Simić 2009, \"Photon dispersion in causal sets\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:0912.5297": {
+   "label": "Carr, Kohri, Sendouda & Yokoyama 2010, \"New cosmological constraints on primordial black holes\"",
    "kind": "paper",
    "opened": true
   },
@@ -11923,6 +11933,31 @@
    "from": "development:zero-action-gravity/de-sitter-tensors",
    "rel": "uses",
    "to": "number:tensor-to-scalar-bound"
+  },
+  {
+   "from": "development:zero-action-gravity/evaporation-rate",
+   "rel": "cites",
+   "to": "paper:0912.5297"
+  },
+  {
+   "from": "development:zero-action-gravity/evaporation-rate",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/evaporation-rate",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/hawking-temperature"
+  },
+  {
+   "from": "development:zero-action-gravity/evaporation-rate",
+   "rel": "refers",
+   "to": "test:hawking-temperature"
+  },
+  {
+   "from": "development:zero-action-gravity/evaporation-rate",
+   "rel": "uses",
+   "to": "number:zag-metric-loop-g"
   },
   {
    "from": "development:zero-action-gravity/hawking-temperature",
