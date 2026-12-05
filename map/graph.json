@@ -4381,6 +4381,11 @@
    "label": "Trace-anomaly coefficients of free conformal fields.",
    "kind": "qg"
   },
+  "qg:black_holes": {
+   "path": "qg/black_holes.py",
+   "label": "Black-hole thermodynamics: Hawking temperature, Bekenstein-Hawking entropy, logarithmic corrections.",
+   "kind": "qg"
+  },
   "qg:constants": {
    "path": "qg/constants.py",
    "label": "Physical constants, SI units, CODATA 2018 (https://physics.nist.gov/cuu/Constants/).",
@@ -12443,6 +12448,31 @@
    "from": "qg:anomaly",
    "rel": "uses",
    "to": "qg:heat_kernel"
+  },
+  {
+   "from": "qg:black_holes",
+   "rel": "cites",
+   "to": "paper:1205.0971"
+  },
+  {
+   "from": "qg:black_holes",
+   "rel": "cites",
+   "to": "paper:gr-qc/9912119"
+  },
+  {
+   "from": "qg:black_holes",
+   "rel": "refers",
+   "to": "test:bh-entropy"
+  },
+  {
+   "from": "qg:black_holes",
+   "rel": "refers",
+   "to": "test:hawking-temperature"
+  },
+  {
+   "from": "qg:black_holes",
+   "rel": "uses",
+   "to": "qg:fields"
   },
   {
    "from": "qg:fields",
