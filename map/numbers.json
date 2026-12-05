@@ -106,7 +106,7 @@
    "status": "speculative: benchmarks from other theories (unimodular 14 or 20, ordinary gravity 22 or 46; 16 from attack 1050)",
    "source": "proposals/zero-action-gravity/proposal.md",
    "files": "proposals/zero-action-gravity/",
-   "patterns": ["\\bg\\s*=\\s*(?P<v>\\d+)\\b"]
+   "patterns": ["(?<![−+-] )(?<![−+-])\\bg\\s*=\\s*(?P<v>\\d+)\\b"]
   },
   {
    "id": "zag-hidden-scalars",
