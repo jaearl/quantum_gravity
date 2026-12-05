@@ -13772,6 +13772,11 @@
   {
    "from": "scorecard:zero-action-gravity/cosmological-constant",
    "rel": "refers",
+   "to": "development:zero-action-gravity/de-sitter-scalar"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/cosmological-constant",
+   "rel": "refers",
    "to": "development:zero-action-gravity/kernel-poles-g16"
   },
   {
