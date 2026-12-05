@@ -1115,6 +1115,11 @@
    "label": "zero-action-gravity: the logarithmic correction to black-hole entropy",
    "kind": "development"
   },
+  "development:zero-action-gravity/ppn-gamma": {
+   "path": "proposals/zero-action-gravity/development/ppn-gamma.md",
+   "label": "zero-action-gravity: the post-Newtonian parameter γ from the induced kernels",
+   "kind": "development"
+  },
   "development:zero-action-gravity/soft-factor": {
    "path": "proposals/zero-action-gravity/development/soft-factor.md",
    "label": "The soft-graviton factor with the induced propagator, for zero-action-gravity",
@@ -12103,6 +12108,31 @@
    "from": "development:zero-action-gravity/log-coefficient",
    "rel": "uses",
    "to": "qg:seeley_dewitt"
+  },
+  {
+   "from": "development:zero-action-gravity/ppn-gamma",
+   "rel": "cites",
+   "to": "paper:1007.2662"
+  },
+  {
+   "from": "development:zero-action-gravity/ppn-gamma",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/ppn-gamma",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/kerr"
+  },
+  {
+   "from": "development:zero-action-gravity/ppn-gamma",
+   "rel": "refers",
+   "to": "test:gr-limit"
+  },
+  {
+   "from": "development:zero-action-gravity/ppn-gamma",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
   },
   {
    "from": "development:zero-action-gravity/soft-factor",
