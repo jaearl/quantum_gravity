@@ -1080,6 +1080,11 @@
    "kind": "cell",
    "verdict": "partial"
   },
+  "development:zero-action-gravity/kerr": {
+   "path": "proposals/zero-action-gravity/development/kerr.md",
+   "label": "The exterior field of a mass and the size of the ringdown shift, for zero-action-gravity",
+   "kind": "development"
+  },
   "file:project/attack.md": {
    "path": "project/attack.md",
    "label": "Attacking a proposal",
@@ -1705,6 +1710,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1007.2662": {
+   "label": "Park & Woodard 2010, \"Solving the Effective Field Equations for the Newtonian Potential\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1007.2792": {
    "label": "Damour & Donoghue 2010",
    "kind": "paper",
@@ -2264,6 +2274,11 @@
   },
   "paper:1412.1895": {
    "label": "Donnelly & Wall 2015, \"Entanglement entropy of electromagnetic edge modes\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1412.6021": {
+   "label": "Burns & Pilaftsis 2015, \"Matter Quantum Corrections to the Graviton Self-Energy and the Newtonian Potential\"",
    "kind": "paper",
    "opened": true
   },
@@ -11675,6 +11690,41 @@
    "from": "cell:supergravity/weinberg-witten",
    "rel": "on",
    "to": "test:weinberg-witten"
+  },
+  {
+   "from": "development:zero-action-gravity/kerr",
+   "rel": "cites",
+   "to": "paper:1007.2662"
+  },
+  {
+   "from": "development:zero-action-gravity/kerr",
+   "rel": "cites",
+   "to": "paper:1412.6021"
+  },
+  {
+   "from": "development:zero-action-gravity/kerr",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/kerr",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/kerr",
+   "rel": "refers",
+   "to": "test:kerr-ringdown"
+  },
+  {
+   "from": "development:zero-action-gravity/kerr",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
+  },
+  {
+   "from": "development:zero-action-gravity/kerr",
+   "rel": "uses",
+   "to": "number:zag-metric-loop-g"
   },
   {
    "from": "file:project/attack.md",
