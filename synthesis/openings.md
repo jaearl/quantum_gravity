@@ -1,0 +1,70 @@
+# Openings: routes to a new theory that nobody has tried
+
+From `requirements.md` (R1 to R11), the 18 per-test files (cited by test id; "o2" is the second shared obstacle) and `proposals/`; nothing from outside the repository.
+
+## Links between requirements
+
+Would follow:
+- **R2 with R4 gives the low-energy logarithms** of R3 and R9: 41/(10π) follows by universality once the limit and its massless fields are known (`newton-quantum-correction` o1, o2; `one-loop-gravity` o3). Sourced.
+- **R6 gives part of R2.** Zero graviton mass and escape (b) rest on a symmetry assumed to survive (`graviton-mass` o2; `weinberg-witten`, "If (b)"). Sourced.
+- **R7 comes before R8** (`bh-unitarity`: "before computing its evaporation"). Sourced.
+- **R2 does not settle R10.** A light field coupling by composition breaks universality even with the graviton derived (`equivalence-principle` o3; `graviton-spin2` o3), so R10 also needs R4. Judgment.
+
+Pull against each other:
+- **R1 against R9, and R11 against R4.** Parameter-free and finite results need supersymmetric content (`one-loop-gravity` o2; `two-loop-divergence` o2; `cosmological-constant` o2), which brings "254 more massless helicity states" (`newton-quantum-correction` o2). Grouping is judgment.
+- **R6 against R11.** Breaking Lorentz invariance buys ultraviolet behaviour in projectable Hořava–Lifshitz gravity (`two-loop-divergence` o2) but costs an extra scalar (`gr-limit` o4), a free β (`gw-speed` o3) and violation fed into matter (`lorentz-violation-photons`). Judgment.
+- **R8 against R1.** ¼ is parameter-free only where nothing is counted, and counted only with a coefficient set by hand (`bh-entropy` o1, o2). Sourced.
+
+## Routes tried
+
+**R2, the low-energy limit**
+- String theory, supergravity: a graviton about flat space, perturbatively (`graviton-mass` o1; `graviton-spin2` o3).
+- Loop quantum gravity, causal sets, causal dynamical triangulations: a sum over geometries; classical dominance unshown (`gr-limit` o2).
+- Asymptotic safety: truncated flows, Ward identities unsolved (`graviton-mass` o1, o2).
+- Hořava–Lifshitz: γ = β = 1 by parameter choice (`gr-limit` o3).
+- `zero-action-gravity`: matter loops induce the action; classical dominance "assumed, not computed"; the Standard Model alone has a tachyon below the cutoff (attacks 2, 4).
+- `frg-newton-41`, `ww-asymptotic-safety`, `cdt-newton-binding`: each assumes the limit and tests a consequence. Attacks: method published, sum not done; test held by construction; measurement window not demonstrated.
+
+**R4, the extra modes**
+- String theory: dilaton and moduli, "no theory for that mass" (`equivalence-principle` o3).
+- Hořava–Lifshitz, supergravity, asymptotic safety: modes with free mass or range (`inverse-square-short-range` o2).
+- Loop quantum gravity, causal sets, causal dynamical triangulations: new physics at the Planck length, expected, not shown (`inverse-square-short-range` o3).
+- `zero-action-gravity`: needs 67 to 110 hidden light scalars or ξ < −2.06 (its prediction 1); masses neglected.
+- `log-neutral-spectrum`: a content rule from the entropy logarithm; broken (attack 1).
+
+**R7, the black hole in the theory's variables**
+- Loop quantum gravity, causal sets: states counted, coefficient by hand (`bh-entropy` o1).
+- Hořava–Lifshitz, supergravity: ¼ without a count (`bh-entropy` o2).
+- Asymptotic safety: improved metrics, scale identified by hand (`kerr-ringdown` o2).
+- Causal dynamical triangulations: no invariant definition (`bh-entropy` o3). String theory: Page curve by an imported rule (`bh-unitarity` o2).
+- `one-length`: one causal-set length for entropy and Λ; its factor 1/160 contradicts its own uncertainty relation (attack 3).
+- `rotating-ringdown-estimate`: a Newman–Janis metric, "Model, not derived"; no tensor equation (attacks 2, 3).
+
+## Openings
+
+All judgment. "Past": the stopping point it would get past. "First": a first calculation.
+
+1. **Can Lorentz invariance be an output?** Targets R6, hence R2. Past `lorentz-violation-photons` o2 and its third lead. Nobody derives it. First: the one-loop running of the speed difference between two species, and whether it flows to zero.
+2. **Can matter and the helicity-2 mode be excitations of one variable, with no coupling put in?** Targets R10, R3. Past `equivalence-principle` o2, `graviton-spin2` o2, `gw-speed` o2. String theory does this about flat space only; `zero-action-gravity` couples matter to one metric from the start. First: the soft factor for two different matter excitations.
+3. **Which one quantity decides whether a classical four-dimensional space-time dominates?** Targets R2. Past `gr-limit` o2 and its first lead. First: the relative fluctuation of spatial volume against size.
+4. **Can a black hole be defined by an observable computed in the sum, with no background?** Targets R7. Past `bh-entropy` o3 and its horizon-finder lead. First: log N(A) for a non-rotating hole, with G its own low-energy value.
+5. **Can one microscopic calculation give both the temperature and what a distant detector receives?** Targets R8. Past `hawking-temperature` o2 and its lead. First: dS/dM from the count, and the lowest scalar partial wave's transmission probability.
+6. **At fixed four-volume, what selects Λ's integration constant?** Targets R1, R9. Past `cosmological-constant` o1, o3 and its leads. `zero-action-gravity` already fixes √−g; the selection and a lasting positive-Λ solution are untried. First: the variance of Λ over a four-volume V.
+7. **Can the helicity-2 mode be derived on an expanding positive-Λ ground state?** Targets R5. Past `graviton-mass` o1, `cosmological-constant` o3. Causal dynamical triangulations have a de Sitter-like universe (`cdt-newton-binding`) but no graviton. First: the helicity-2 dispersion relation at 10–1000 Hz on that solution.
+8. **Can the rule fix the tensor modes' initial state with no inflaton potential?** Targets R1, R5. Past `tensor-modes` o1, o2 and its third lead. First: the tensor two-point function beyond the horizon.
+
+## Dead ends
+
+- **A particle-content rule from the entropy logarithm.** The constant is 0, 1 or 3 by ensemble (`log-neutral-spectrum`, attack 1).
+- **Induced gravity with the minimally coupled Standard Model alone.** Tachyon below the cutoff (`zero-action-gravity`, attacks 2, 4).
+- **Renormalisation-group improvement of the potential**: wrong sign; "not scattering of two masses" (`newton-quantum-correction` o3).
+- **Ringdown from a Newman–Janis or improved metric.** The background is put in (`kerr-ringdown` o2); one tone is degenerate with Kerr's mass and spin (`rotating-ringdown-estimate`, attacks 2, 3).
+- **The derivative expansion for the two-loop logarithm**: −43/42 of the required value (`frg-two-loop-log`, attack 1).
+- **Birefringence as a test between approaches.** Loop quantum gravity fixes no coefficient (`birefringence-separator`, attack 1).
+- **Discreteness alone as an ultraviolet cure**: "not synonymous with an ultraviolet cutoff" (`two-loop-divergence` o3).
+- **The regulator term as a test of split symmetry.** It vanishes by construction (`ww-asymptotic-safety`, attack jaearl-2).
+
+## Sources
+- `synthesis/requirements.md` as on branch `task/959`, commit fe3e3cd (not yet accepted).
+- The 18 files `synthesis/<test-id>.md` as on `main`, commit dc203dd: "What the failures share", "What a new theory would need" and "Leads".
+- `proposals/README.md` and, for each of the nine proposals, "The idea" in `proposal.md` and the opening and outcome of each file in `attacks/`, as on `main`, commit dc203dd. For `zero-action-gravity` also "The framework", "What it predicts" and "What would kill it".
