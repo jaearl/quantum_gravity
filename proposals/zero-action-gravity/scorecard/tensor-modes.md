@@ -29,7 +29,7 @@ One thing in its files could become a model (my judgment; no file works it out).
 ## What would change the verdict
 - **To consistent:** a development file stating the early-universe background the framework's equations admit and showing nothing conflicts with r < 0.036.
 - **To partial or reproduces:** the scalar amplitude, tilt and r from the induced R² term at its content-fixed coefficient, with the initial state derived.
-- **To in-tension:** that calculation giving r above 0.036 or a scalar amplitude far from the measured one with no free parameter left to adjust; or, for hidden scalars lighter than H_I only, isocurvature power above the microwave-background limits (`hidden-scalars.md`, Step 4, bound not yet opened).
+- **To in-tension:** that calculation giving r above 0.036 or a scalar amplitude far from the measured one with no free parameter left to adjust; or, for hidden scalars lighter than H_I only, isocurvature power above the microwave-background limits (`hidden-scalars.md`, Step 4: Planck β_iso < 0.038 gives f ≲ 3 × 10⁻⁴, illustrative).
 
 ## Sources
 - `proposals/zero-action-gravity/proposal.md` (revision 4), `development/hidden-scalars.md` (Result, Steps 2–4), `development/de-sitter-tensors.md` (Result)

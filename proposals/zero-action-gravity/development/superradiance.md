@@ -86,6 +86,10 @@ assert 0.03 < math.log(70) / 100 < 0.05
 - How [A]'s exclusion was derived (the spin data and ages used): its Sec. IV was read only in summary.
 - [E]'s Eq. 57 (the number of quanta to spin a hole down) was read only in a summary; the "of order 10² e-foldings" also follows the reviewer's reading.
 
+## Review notes
+
+1. (Coordinator, 5 December 2026.) `hidden-scalars.md` Step 4 is now evaluated (correction of submission 804): with Planck's β_iso < 0.038 and N_pre = 60, isocurvature closes the light range above about 3.5 × 10⁻¹⁹ eV at the highest H_I, illustratively. In the high-scale column, "allowed (isocurvature not settled)" for 1.3 × 10⁻¹⁶ to 3.8 × 10⁻¹⁴ eV then reads excluded (isocurvature, illustrative); 1.2 to 5.5 × 10⁻²⁰ eV and below 2.5 × 10⁻²¹ eV survive.
+
 ## Sources
 
 - [A] Arvanitaki, Baryakhtar & Huang 2015, "Discovering the QCD Axion with Black Holes and Gravitational Waves", arXiv:1411.2263: abstract, Sec. I, Sec. II.A (Eqs. 2, 6), Sec. II.B (Eqs. 9, 10). **Opened** in part; Sec. IV in summary only.

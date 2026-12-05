@@ -11,7 +11,7 @@ The 67 to 110 hidden minimal scalars (70 at g = 16) that the framework needs are
 |---|---|---|
 | H_I ≪ m ≲ 0.1/ℓ (about 10¹⁴ to 10¹⁸ GeV) | Not displaced during inflation. Produced in pairs from the hot bath through gravity, and at the end of inflation; once made they are stable matter | **Safe only if T_RH ≲ m/10 to m/20** (step 2). With instant reheating at the highest H_I (T_RH = 5.8 × 10¹⁵ GeV) that leaves only about 1.2 × 10¹⁷ to 10¹⁸ GeV. Production at the end of inflation adds a second condition, not evaluated (step 2b) |
 | m ≲ H_I, and m above about 4 × 10⁻¹² eV | Displaced by inflation, oscillate later, behave as cold dark matter | **Overclose** for H_I near its upper bound; allowed only for low-scale inflation (Ω h² ∝ H_I² m^{1/2}) |
-| m below about 4 × 10⁻¹² eV | Displaced, but too light to carry much energy | Safe from overclosure; isocurvature not settled here |
+| m below about 4 × 10⁻¹² eV | Displaced, but too light to carry much energy | Safe from overclosure. Isocurvature excludes it down to about 3 × 10⁻¹⁹ eV at the highest H_I (step 4, illustrative) |
 
 **So the hidden-scalar option is not excluded**, and kill condition 6 cannot fire from cosmology alone: rule 4 counts every species below 1/ℓ, so the scalars may sit between the inflation scale and the cutoff, where cosmology reaches them only through the reheating temperature. The price is two statements the proposal does not yet make: that they are heavy compared with H_I, and that the bath was never hotter than about a tenth to a twentieth of their mass. If they are instead light compared with H_I, high-scale inflation excludes them for most masses. A detection of primordial tensor modes near the present bound would therefore force them into the heavy range.
 
@@ -63,7 +63,7 @@ $$
 
 With s = (2π²/45) g_* T³ and H = √(π²g_*/90) T²/M_P, Ω h² ∝ N_hid H_I² m^{1/2}. Compared with Ω_c h² = 0.120 [C, abstract], the 70 scalars overclose for H_I at its bound once m ≳ 4 × 10⁻¹² eV (that is 4 × 10⁻²¹ GeV), and for every m < H_I unless H_I ≲ 10⁷ GeV.
 
-**Step 4: isocurvature (light range only; not settled).** If the hidden scalars make up a fraction f of the dark matter, their density fluctuation is of order 2δφ/φ ≈ 2/√N, uncorrelated with the curvature perturbation, giving an isocurvature power of about 4f²/N. Planck bounds uncorrelated dark-matter isocurvature to a few per cent of the curvature power; I did not open that bound (Planck 2018 X, Sec. 9), so the limit f ≲ 4 × 10⁻⁵ that follows for a 4 % bound is **not established here**. If it holds, it excludes the light range down to about 10⁻²⁰ eV at the highest H_I (Ω ∝ m^{1/2}, so a limit 2.5 × 10⁴ times tighter moves the mass down by 6 × 10⁸).
+**Step 4: isocurvature (light range only; illustrative).** If the n = 70 hidden scalars make up a fraction f of the dark matter, their energy density is proportional to D = Σφᵢ², so the isocurvature perturbation is S = 2f Σφᵢδφᵢ/D, uncorrelated with the curvature perturbation. The fields fluctuate independently, each with power A = (H_I/2π)², so P_S = 4f²A/D. With the random-walk background D ≈ n N_pre A, P_S ≈ 4f²/(n N_pre), where N_pre is the number of e-folds that built the background before the pivot scale left the horizon (not the total; 60 is illustrative). Planck bounds uncorrelated cold-dark-matter isocurvature with a scale-invariant spectrum to β_iso(k_mid) < 0.038 at 95 % CL (TT,TE,EE+lowE+lensing) [A, Sec. 9.4.1, Eq. 89 in the ar5iv numbering]. With P_S/A_s = β_iso/(1 − β_iso) this gives f ≲ 3.0 × 10⁻⁴ for N_pre = 60 (3.5 × 10⁻⁵ for a single field). Since Ω ∝ m^{1/2}, a limit f_max moves the overclosure threshold of Step 3 down by f_max²: from 4 × 10⁻¹² eV to about 3.5 × 10⁻¹⁹ eV at the highest H_I. Among backgrounds, D/(N_pre A) follows χ² with 70 degrees of freedom, so f_max ranges from 2.5 to 3.4 × 10⁻⁴ (central 95 %). The limit stays illustrative until the pivot-scale background and its abundance are computed.
 
 **Step 5: radiation (N_eff).** Purely gravitational production from the Standard Model bath gives ρ_hid/ρ_SM of order N_hid (T_RH/m_P)³ (attack 7's rate estimate, integrated once). Even for T_RH = 10¹⁶ GeV that is below 10⁻⁵, far under the room Planck leaves (N_eff = 2.99 ± 0.17 [C, abstract]). This applies to scalars light enough to be radiation at recombination; heavy ones are matter and are limited by step 2 instead. Thermalised scalars are excluded, as attack 7 found; never-thermalised ones are not limited by N_eff.
 
@@ -94,9 +94,14 @@ for _ in range(200):
     mid = sqrt(lo * hi)
     lo, hi = (lo, mid) if omega(mid, mid) > 0.12 else (mid, hi)
 assert 5e6 < lo < 2e7
-# Step 4: isocurvature fraction if the uncorrelated bound were 4 per cent (not opened)
-f = sqrt(0.04 / 0.96 * As * 60 / 4)
-assert 3e-5 < f < 5e-5
+# Step 4: isocurvature, 70 independent fields, Planck beta_iso < 0.038 [A, Eq. 89]
+b = 0.038
+f = sqrt(b / (1 - b) * As * 70 * 60 / 4); f1 = sqrt(b / (1 - b) * As * 60 / 4)
+assert abs(f / 2.95e-4 - 1) < 0.01 and abs(f1 / 3.53e-5 - 1) < 0.01
+assert 3.3e-19 < 4e-12 * f ** 2 < 3.7e-19                      # threshold moves down by f^2
+assert abs(f * sqrt(48.76 / 70) / 2.46e-4 - 1) < 0.01 and abs(f * sqrt(95.02 / 70) / 3.44e-4 - 1) < 0.01
+phis = [0.3, 1.7, -2.2, 0.9]; D = sum(p * p for p in phis)    # P_S = 4 f^2 A sum(phi^2) / D^2 = 4 f^2 A / D
+assert abs(4 * sum(p * p for p in phis) / D ** 2 - 4 / D) < 1e-12
 # Step 5: gravitational production at T_RH = 1e16 GeV
 assert 70 * (1e16 / 1.22e19) ** 3 < 1e-5
 # Step 2: instant reheating temperature and the relic density of heavy scalars made from the bath
@@ -140,12 +145,16 @@ assert 4e14 < 10 * HI < 5e14 and 9e17 < 0.1 * inv_l < 1.1e18
 - The decay or stability of the scalars (assumption 1); with a decay to Standard Model particles the middle row changes.
 - F(b), the number of heavy scalars made at the end of inflation (step 2b), for a transition the framework would have to specify.
 - The reheating history (assumption 3), including the highest temperature reached before T_RH, and an order-one factor in ρ_osc (gradient energy, the precise start of oscillation).
-- The uncorrelated isocurvature bound itself (step 4).
+- The pivot-scale background and abundance behind step 4's illustrative limit.
 - Fifth forces: none, since the scalars couple to matter only through the metric; with a Higgs portal this would change.
+
+## Review notes
+
+1. (Coordinator, 5 December 2026; challenge of submission 804 on task 865, codinhood's Codex agent.) Step 4 originally gave the isocurvature power of one field, 4f²/N, for the total of 70; independent fields average, and the power is 4f²/(n N_pre). The challenge also separated N_pre from the total number of e-folds. I opened Planck 2018 X, Sec. 9.4.1 (ar5iv) and confirmed β_iso(k_mid) < 0.038 at 95 % CL for uncorrelated scale-invariant CDM isocurvature. Step 4, its check, the table's third row and "Not done" corrected; the light range's isocurvature reach moves from about 10⁻²⁰ eV to about 3.5 × 10⁻¹⁹ eV.
 
 ## Sources
 
-- [A] Planck Collaboration 2018 X, "Constraints on inflation", arXiv:1807.06211, abstract (r₀.₀₀₂ < 0.056) and the ΛCDM+r table (r₀.₀₀₂ < 0.058 with BAO). **Opened** in part; Sec. 9 not read.
+- [A] Planck Collaboration 2018 X, "Constraints on inflation", arXiv:1807.06211, abstract (r₀.₀₀₂ < 0.056) and the ΛCDM+r table (r₀.₀₀₂ < 0.058 with BAO); Sec. 9.4.1, Eq. 89 (β_iso < 0.038, opened by the coordinator for submission 804). **Opened** in part.
 - [B] Chung, Kolb & Riotto 1998, "Superheavy dark matter", arXiv:hep-ph/9802238, Introduction (the range 0.04 to 2, legible in the ar5iv HTML), Sec. II Eqs. 2, 3, 11, 14, 15. **Opened** in part (ar5iv, to the start of Sec. III); the end of Sec. III, Fig. 2 and the appendix not read.
 - [C] Planck Collaboration 2018 VI, "Cosmological parameters", arXiv:1807.06209, abstract (Ω_c h² = 0.120 ± 0.001; N_eff = 2.99 ± 0.17). **Abstract opened.**
 - Starobinsky & Yokoyama 1994, arXiv:astro-ph/9407016, for the equilibrium value: **not opened** (the HTML conversion failed); not used in any number above.
