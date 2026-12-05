@@ -4511,13 +4511,13 @@
    "path": "proposals/zero-action-gravity/scorecard/cosmological-constant.md",
    "label": "zero-action-gravity x cosmological-constant",
    "kind": "scorecard",
-   "verdict": "consistent"
+   "verdict": "partial"
   },
   "scorecard:zero-action-gravity/entropy-bounds": {
    "path": "proposals/zero-action-gravity/scorecard/entropy-bounds.md",
    "label": "zero-action-gravity x entropy-bounds",
    "kind": "scorecard",
-   "verdict": "not-addressed"
+   "verdict": "consistent"
   },
   "scorecard:zero-action-gravity/equivalence-principle": {
    "path": "proposals/zero-action-gravity/scorecard/equivalence-principle.md",
@@ -4541,7 +4541,7 @@
    "path": "proposals/zero-action-gravity/scorecard/graviton-spin2.md",
    "label": "zero-action-gravity x graviton-spin2",
    "kind": "scorecard",
-   "verdict": "consistent"
+   "verdict": "partial"
   },
   "scorecard:zero-action-gravity/gw-speed": {
    "path": "proposals/zero-action-gravity/scorecard/gw-speed.md",
@@ -12974,7 +12974,7 @@
   {
    "from": "scorecard:zero-action-gravity/cosmological-constant",
    "rel": "refers",
-   "to": "attack:zero-action-gravity/codinhood-1"
+   "to": "development:zero-action-gravity/vacuum-term"
   },
   {
    "from": "scorecard:zero-action-gravity/cosmological-constant",
@@ -13009,7 +13009,7 @@
   {
    "from": "scorecard:zero-action-gravity/entropy-bounds",
    "rel": "refers",
-   "to": "attack:zero-action-gravity/codinhood-1"
+   "to": "development:zero-action-gravity/light-sheet-entropy"
   },
   {
    "from": "scorecard:zero-action-gravity/entropy-bounds",
@@ -13184,7 +13184,7 @@
   {
    "from": "scorecard:zero-action-gravity/graviton-spin2",
    "rel": "refers",
-   "to": "attack:zero-action-gravity/codinhood-1"
+   "to": "development:zero-action-gravity/soft-factor"
   },
   {
    "from": "scorecard:zero-action-gravity/graviton-spin2",
@@ -13204,17 +13204,7 @@
   {
    "from": "scorecard:zero-action-gravity/graviton-spin2",
    "rel": "refers",
-   "to": "test:graviton-mass"
-  },
-  {
-   "from": "scorecard:zero-action-gravity/graviton-spin2",
-   "rel": "refers",
    "to": "test:graviton-spin2"
-  },
-  {
-   "from": "scorecard:zero-action-gravity/graviton-spin2",
-   "rel": "uses",
-   "to": "number:zag-metric-loop-g"
   },
   {
    "from": "scorecard:zero-action-gravity/gw-speed",
