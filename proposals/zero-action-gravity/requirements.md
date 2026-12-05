@@ -1,0 +1,44 @@
+# zero-action-gravity against the 11 requirements
+
+- proposal: zero-action-gravity, revision 3
+- task: 3082
+- requirements: `synthesis/requirements.md`, main, 5 December 2026
+
+"Proposal" is `proposals/zero-action-gravity/proposal.md`; "attack n" is `attacks/codinhood-n.md`. Partly rests on a calculation there.
+
+| # | Requirement (short) | Status | Shown in | What would decide it |
+|---|---|---|---|---|
+| 1 | Fix each constant or declare it an input | **partly** | Proposal, "Newton's constant": 1/G = (N₁ − g)/(12πℓ²); attack 5, Sec. 1: g = 16 (a content-dependent correction is open, its item 3); Λ an integration constant (declared) | ℓ is an input (rule 1). Not fixed or declared: the masses and ξ of the hidden species, the entropy's ¼. Decided by declaring these, and by `bh-entropy` |
+| 2 | Low-energy limit: classical 4D space-time, massless helicity-2 graviton, no ghost | **partly** | Proposal, "The propagator" and table (`kernel_poles.py`): massless spin-2 pole, no real pole below 1/ℓ for content meeting the condition; attack 4 | "That a classical space-time dominates is **assumed, not computed**" (rule 3). Decided by showing the metric integral is dominated by a classical four-dimensional geometry (stopping point 2 for `gr-limit`) |
+| 3 | Compute the tested quantity for the tested object | **not met** | Proposal, "What it has been checked against": none of the seven quantities is computed | One of: the photon self-energy from metric loops; two-body scattering with the induced propagator; the 220 mode |
+| 4 | List every light mode besides the graviton, with mass, coupling and speed | **not met** | Computed: no extra spin-2 pole below 1/ℓ (proposal's table); no spin-0 pole with \|q\| < 9, D₀ = 1 + 36q𝓛_R(q)/N₁, for the contents of attack 4, Sec. 4, assuming the scalar propagates as in f(R) gravity. Not derived: any mass or coupling of the 67 to 110 hidden scalars prediction 1 requires (70 at g = 16, attack 5, Sec. 3; never thermalised or heavy, attack 7, Sec. 1) | The spin-0 check for content meeting the g = 16 condition; the scalar mode's coupling to matter under the unimodular rule; the hidden species' masses and induced couplings |
+| 5 | Results on an expanding 4D background with positive Λ | **not met** | Every calculation is about flat space, or on S⁴ for g (attack 5) | The tensor-mode dispersion relation and a lasting positive-Λ solution from the induced tracefree equations |
+| 6 | Lorentz and diffeomorphism invariance: exact, emergent or broken, shown | **not met** | Said: exact, "**inputs**" (assumption 2). Not shown: kill condition 4 | A Lorentz-invariant structure reproducing the cutoff; the Ward identity for volume-preserving diffeomorphisms at one loop. |
+| 7 | What a black hole and its states are in its own variables | **not met** | Rule 4: "State space: **not constructed**"; no solution derived | The state space; then the horizon entanglement entropy with the metric's −g share, against A/4G |
+| 8 | Derive black-hole thermodynamics without importing it | **not addressed** | `hawking-temperature`, `bh-unitarity`, `entropy-bounds`: "not yet checked" | Emission from a large hole with the cutoff in place |
+| 9 | Hold for the observed matter content | **not met** | Proposal's table: "Standard Model, g = 0 … tachyon"; "fails for the minimal Standard Model" | Observation: hidden light species, or a Higgs ξ below about −2 |
+| 10 | Derive universal coupling of matter | **not met** | Rule 2: all matter on one metric; listed as an input | Soft-graviton factors for two kinds of matter with the induced propagator |
+| 11 | Finite or fixed by finitely many inputs at every order | **not met** | Rule 2: "defined to this order only"; the cutoff "not given" | The rule at the next order in 1/N; the structure at ℓ |
+
+## The three ranked highest
+
+- **Requirement 2: partly.** The graviton half is calculated, the space-time half assumed.
+- **Requirement 4: not met.** The gravitational sector shows no extra light mode where it was computed, but the framework's own condition demands dozens of new light fields and derives nothing about them.
+- **Requirement 7: not met.** No state space.
+
+## Against the proposal's own line
+
+The proposal says "answers 1 and 4; partly 2 and 7; assumes 6; fails 3, 5, 8, 9 (observed content), 10, 11", against an earlier numbering. On main's file I agree on 2, 3, 5, 6, 9, 10 and 11, and score 1, 4 and 7 lower and 8 as not addressed.
+
+```check
+a_s, a_w, a_v = 7.44, 4.19, -48.8                 # proposal's linear condition
+sm = 4 * a_s + 48 * a_w + 12 * a_v                # Standard Model + 3 right-handed neutrinos
+assert sm < 0                                     # row 9: fails for every g >= 0
+from math import ceil
+assert ceil((160 - sm) / a_s) == 70               # row 4: hidden scalars needed at g = 16
+status = "partly partly no no no no no na no no no".split()
+assert len(status) == 11 and status.count("partly") == 2
+```
+
+## Sources
+`synthesis/requirements.md`; `proposals/zero-action-gravity/proposal.md` (revision 3); `attacks/codinhood-1.md` to `-3.md` (headers), `-4.md` (Sec. 4), `-5.md` to `-7.md` in full. The twelve files under `scorecard/` compute nothing that lifts a row. Disclosure: I wrote the seven attacks.

@@ -27,6 +27,6 @@ The framework `proposals/zero-action-gravity/proposal.md` (revision 3) scored ag
 
 **What the scorecard says.** The framework gets past the published stopping point where its one definite rule bites: Newton's constant and the spin-2 propagator are fixed by the field content and one length. In exchange it requires 67 to 110 hidden light scalars, or a Higgs ξ below −2.14, and these requirements are now its main exposure. It has no state space, so the black-hole information and entropy-bound tests cannot yet be run.
 
-**Requirements:** which of the eleven in `synthesis/requirements.md` it meets is task 3082.
+**Requirements:** `../requirements.md` (task 3082): none met; partly 1 and 2; not met 3–7 and 9–11; 8 not addressed.
 
 This file is kept by the coordinators; update the table when a cell is revised.
