@@ -2477,6 +2477,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:1612.00266": {
+   "label": "[A] Abedi, Dykaar & Afshordi 2016",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1612.08978": {
    "label": "Kallosh 2017, \"Cancellation of Conformal and Chiral Anomalies in N ≥ 5 supergravities\", Phys. Rev. D 95, 041701",
    "kind": "paper",
@@ -2796,7 +2801,7 @@
   "paper:1904.05363": {
    "label": "Cardoso & Pani 2019, \"Testing the nature of dark compact objects: a status report\", Living Rev. Relativ. 22, 4",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:1905.03413": {
    "label": "Wei 2019",
@@ -2836,6 +2841,11 @@
   },
   "paper:1906.09583": {
    "label": "Devastato, Kurkov & Lizzi 2019, \"Spectral Noncommutative Geometry, Standard Model and all that\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1907.03091": {
+   "label": "[M] Maggio, Testa, Bhagwat & Pani 2019",
    "kind": "paper",
    "opened": true
   },
@@ -3590,6 +3600,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:2603.19021": {
+   "label": "[G] LIGO–Virgo–KAGRA, GWTC-4.0 tests of general relativity",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:2603.22981": {
    "label": "Zhang et al. 2026",
    "kind": "paper",
@@ -4307,6 +4322,14 @@
   "proposal:cdt-newton-binding": {
    "path": "proposals/cdt-newton-binding/proposal.md",
    "label": "Measuring the force between two masses in causal dynamical triangulations",
+   "kind": "proposal",
+   "type": "note",
+   "status": "speculative",
+   "outcome": ""
+  },
+  "proposal:frg-crossed-cut-control": {
+   "path": "proposals/frg-crossed-cut-control/proposal.md",
+   "label": "A crossed-channel matching test for asymptotically safe gravity",
    "kind": "proposal",
    "type": "note",
    "status": "speculative",
@@ -12000,6 +12023,16 @@
    "to": "test:newton-quantum-correction"
   },
   {
+   "from": "proposal:frg-crossed-cut-control",
+   "rel": "cites",
+   "to": "paper:1601.01800"
+  },
+  {
+   "from": "proposal:frg-crossed-cut-control",
+   "rel": "cites",
+   "to": "paper:1701.02422"
+  },
+  {
    "from": "proposal:frg-newton-41",
    "rel": "cites",
    "to": "paper:1006.3808"
@@ -12073,6 +12106,26 @@
    "from": "proposal:frg-two-loop-log",
    "rel": "uses",
    "to": "number:two-loop-coefficient"
+  },
+  {
+   "from": "proposal:kerr-surface-return",
+   "rel": "cites",
+   "to": "paper:1612.00266"
+  },
+  {
+   "from": "proposal:kerr-surface-return",
+   "rel": "cites",
+   "to": "paper:1904.05363"
+  },
+  {
+   "from": "proposal:kerr-surface-return",
+   "rel": "cites",
+   "to": "paper:1907.03091"
+  },
+  {
+   "from": "proposal:kerr-surface-return",
+   "rel": "cites",
+   "to": "paper:2603.19021"
   },
   {
    "from": "proposal:log-neutral-spectrum",
