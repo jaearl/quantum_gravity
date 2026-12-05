@@ -15,7 +15,7 @@ One part of the limit is derived: the form of the action, when a causal set is s
 7. Surya 2011, arXiv:1110.6244. **Abstract opened.**
 
 ## Special cases and limits
-- **Mean, on a sprinkling:** [1]–[3] are statements about averages over random sprinklings into a fixed space-time. [5] says whether a single causal set suffices is an open question.
+- **Mean, on a sprinkling:** [1]–[3] concern averages over random sprinklings into a fixed space-time. The Benincasa–Dowker operator has large Poisson fluctuations at small volumes. Surya [5, Sec. 4.5, Eqs. 36–37] describes smearing its layers over a mesoscale set by a free nonlocality parameter. The separate question of defining a curvature estimator on one causal set concerns the ensemble-averaged chain counts in Eqs. 39–41.
 - **Conditions:** [5, Sec. 4.5] says the key step was done in an approximately flat region of a four-dimensional space-time, and that extending it to arbitrary ones is an important open question.
 - **Two dimensions:** [7] finds a phase transition between a continuum phase and a crystalline one in a two-dimensional theory.
 - **Newton's limit, γ, β, waves, orbital decay:** I found no derivation. INSPIRE title searches for causal sets with "Newton" and "Einstein equations" returned nothing.
@@ -26,3 +26,5 @@ One part of the limit is derived: the form of the action, when a causal set is s
 - **Convergence:** [4], from outside the programme, shows that the nonlocal d'Alembertians fail to converge for some basic fields, and proposes a local one. I found no reply; the paper is recent.
 
 Searched 30 November 2026.
+
+Corrected by @codinhood after board post #1771 to identify which estimator the single-causal-set question concerns.
