@@ -85,7 +85,7 @@ F = [[q[i] * ep[j] - q[j] * ep[i] for j in range(4)] for i in range(4)]
 F2 = sum(F[i][j] ** 2 for i in range(4) for j in range(4))
 qF = [sum(q[i] * F[i][j] for i in range(4)) for j in range(4)]
 assert abs(sum(v * v for v in qF) - 0.5 * sum(v * v for v in q) * F2) < 1e-9
-assert abs(16 * pi * (12 * pi / 58) / (16 * pi ** 2) / pi - 12 / 58) < 1e-12 and abs(12 / 58 - 0.207) < 0.001 and 6.70883e-39 * 7e3 ** 2 < 1e-30
+assert abs(16 * pi * (12 * pi / 58) / (16 * pi ** 2) - 12 / 58) < 1e-12 and abs(12 / 58 - 0.207) < 0.001 and 6.70883e-39 * 7e3 ** 2 < 1e-30
 ```
 
 ## What it changes
