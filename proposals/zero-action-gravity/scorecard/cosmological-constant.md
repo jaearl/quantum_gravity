@@ -23,7 +23,7 @@ The earlier cell listed "the integration constant needing retuning at each order
 from math import pi, sqrt, log10
 mP, rho = 1.220890e19, (2.24e-12) ** 4            # GeV; rho_Lambda in GeV^4
 term = lambda n1g, net: abs(net) * (mP / sqrt(n1g / (12 * pi))) ** 4 / (64 * pi ** 2)
-a, b = term(58, 2), term(39.36, -68)
+a, b = term(58, 2), term(39.6, -68)
 assert abs(a / 3.0e73 - 1) < 0.02 and abs(b / 2.2e75 - 1) < 0.02
 assert 120 < log10(a / rho) < 121 and 121 < log10(b / rho) < 122
 dV = 125.25 ** 2 * 246.22 ** 2 / 8
@@ -41,4 +41,5 @@ assert abs(dV / 1.19e8 - 1) < 0.01 and 54 < log10(dV / rho) < 55     # 55 digits
 ## Sources
 - `proposals/zero-action-gravity/development/vacuum-term.md` (Results 1–4, Steps 1–5)
 - `proposals/zero-action-gravity/proposal.md` (revision 4); `constraints/cosmological-constant.md`; `synthesis/cosmological-constant.md`; `project/framework-cell.md`
+- `proposals/zero-action-gravity/development/kernel-poles-g16.md` (Result 2: the ξ content is ξ = −2.15, N₁ − g = 39.6)
 - No paper opened for this revision. Disclosure: I wrote the development file, the earlier cell and the attacks.

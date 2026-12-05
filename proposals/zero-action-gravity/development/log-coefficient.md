@@ -20,7 +20,7 @@ where N_s, N_w, N_v count the real scalars, Weyl fermions and vectors lighter th
 | every field massless, Standard Model with 3 ν_R and 70 scalars | 428/90 = 4.76 | 1.76 |
 | every field massless, Standard Model with 3 ν_R only (the ξ option) | 288/90 = 3.20 | 0.20 |
 
-This is the first black-hole number on which the framework's two ways of meeting its own condition differ: 70 hidden scalars add 14/9 to the coefficient for holes larger than their Compton wavelength, a Higgs ξ ≈ −2.14 adds nothing. It is not a test of the framework against general relativity: any theory with the same light fields and Einstein's equations at low energy gives the same C [1, Sec. 1]. **No verdict moves.**
+This is the first black-hole number on which the framework's two ways of meeting its own condition differ: 70 hidden scalars add 14/9 to the coefficient for holes larger than their Compton wavelength, a Higgs ξ ≤ −2.15 (`development/kernel-poles-g16.md`, Result 2) adds nothing. It is not a test of the framework against general relativity: any theory with the same light fields and Einstein's equations at low energy gives the same C [1, Sec. 1]. **No verdict moves.**
 
 ## Conventions
 

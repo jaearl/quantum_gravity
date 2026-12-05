@@ -21,7 +21,9 @@ The matter rows are derived: each species' cone entropy equals its weight in N�
 | Content | bulk | scalar contact | vector contact | metric | total = N₁ − g |
 |---|---|---|---|---|---|
 | Standard Model, 3 ν_R, 70 minimal scalars | 146 | 0 | −72 | −16 | 58 |
-| Standard Model, 3 ν_R, Higgs ξ = −2.14 | 76 | +51.36 | −72 | −16 | 39.36 |
+| Standard Model, 3 ν_R, Higgs ξ = −2.15 | 76 | +51.6 | −72 | −16 | 39.6 |
+
+The ξ row uses ξ = −2.15, the nearest two-decimal value that passes the spin-2 test (`development/kernel-poles-g16.md`, Result 2); it was −2.14 before task 3176.
 
 **I recommend `bh-entropy` moves from consistent to partial**; the reasons and the limits are under "What it changes".
 
@@ -59,7 +61,7 @@ This is [1, Eqs. 143, 144]. The review states that it cannot be read as entangle
 
 **Step 5: a gauge vector.** The gauge-fixed operator acts on four components with E = −Ric, less two scalar ghosts. Four scalar-like components minus two ghosts leave the two polarisations, 2 units. The trace of Ric over the vector index is R, so Step 4 applies with ξ = 1: −6. Kabat's result is the same: βF_gauge = (d − 2) βF_scalar + A(2π − β) ∫ ds/(4πs)^{d/2} [2, Sec. 3], a contact term "which appears in the black hole entropy but not in the entropy of entanglement" [2, abstract]. Total −4.
 
-**Step 6: the matter sum.** Adding Steps 2 to 5, S_matter = N₁ A/(48πℓ²): 74 for the first content and 55.36 for the second. This had to happen: for small deficit only the term of Γ linear in curvature contributes [2, Sec. 1], and ∫√g R = 2A(2π − β) on the cone.
+**Step 6: the matter sum.** Adding Steps 2 to 5, S_matter = N₁ A/(48πℓ²): 74 for the first content and 55.6 for the second. This had to happen: for small deficit only the term of Γ linear in curvature contributes [2, Sec. 1], and ∫√g R = 2A(2π − β) on the cone.
 
 **Step 7: the metric's share.** Two facts and one assumption.
 
@@ -67,7 +69,7 @@ This is [1, Eqs. 143, 144]. The review states that it cannot be read as entangle
 - For the unimodular rule, attack 5 finds g = 16 on S⁴, where the background is on shell and the value is gauge-independent.
 - **Assumed:** that the same coefficient multiplies ∫R on the cone. The cone is not an Einstein space, the decomposition used in attack 5 does not exist on it, and the first-order deficit is an off-shell deformation; I did not compute the unimodular determinants on the cone. If the two gravitational polarisations carry bulk entropy 2 as the review's counting gives [1, Eq. 130], the metric's contact part is −18.
 
-**Step 8: Step 6 of `light-sheet-entropy.md`.** That file found the bulk entanglement alone to be 146 and 76 units, 2.52 and 1.93 times A/4G. The table above is the reconciliation: the cone entropy is smaller than the bulk entropy by the vector and metric contact terms, and for the ξ option it is the Higgs contact term, +51.36, that is the largest single entry, larger than the total.
+**Step 8: Step 6 of `light-sheet-entropy.md`.** That file found the bulk entanglement alone to be 146 and 76 units, 2.52 and 1.92 times A/4G. The table above is the reconciliation: the cone entropy is smaller than the bulk entropy by the vector and metric contact terms, and for the ξ option it is the Higgs contact term, +51.6, that is the largest single entry, larger than the total.
 
 ```check
 from fractions import Fraction as F
@@ -98,7 +100,7 @@ xi = F(-214, 100)
 totA = bulkA - 6 * 12 - g
 totB = bulkB + 4 * contact(xi) - 6 * 12 - g
 assert totA == 58 and 4 * contact(xi) == F(5136, 100) and totB == F(3936, 100)
-assert abs(bulkA / 58 - 2.52) < 0.01 and abs(bulkB / 39.36 - 1.93) < 0.01
+assert abs(bulkA / 58 - 2.52) < 0.01 and abs(bulkB / 39.6 - 1.92) < 0.01
 assert 4 * contact(xi) > totB                         # the Higgs contact term exceeds the total
 ```
 

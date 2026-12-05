@@ -53,7 +53,9 @@ For a vector, (Ω_{ij})_{ab} = R_{abij}: the three terms are 4·(3I₁), −12·
 
 **6. Against the metric's two-loop term.** The entry's pole is (209/1440)(κ/2)²(4π)⁻⁴ I₁/ε = 209G/(46080π³) per 1/ε. With the framework's G this is (209/3840) ℓ²/(π²(N₁ − g)). Divided by the matter term's ℓ²|N_b − N_f|/(483840π²):
 
-$$\frac{\text{metric, per unit logarithm}}{\text{matter}} = \frac{26334}{(N_1 - g)\,|N_b - N_f|} = 227\ \ (58,\ 2);\qquad 9.8\ \ (39.36,\ 68)$$
+$$\frac{\text{metric, per unit logarithm}}{\text{matter}} = \frac{26334}{(N_1 - g)\,|N_b - N_f|} = 227\ \ (58,\ 2);\qquad 9.8\ \ (39.6,\ 68)$$
+
+39.6 is N₁ − g at ξ = −2.15 (`development/kernel-poles-g16.md`, Result 2).
 
 **Assumption:** this takes 1/ε as one unit of logarithm and uses the pure-gravity coefficient, which is not the framework's metric loop (that has the induced propagator).
 
@@ -106,8 +108,8 @@ assert count(4 + 70, 48, 12) == 2 and count(4, 48, 12) == -68
 assert 32 * 15120 == 483840
 # step 6
 num = F(209, 3840) * 483840; assert num == 26334
-r1, r2 = num / (58 * 2), float(num) / (39.36 * 68)
-assert abs(float(r1) - 227.0) < 0.1 and abs(r2 - 9.84) < 0.01
+r1, r2 = num / (58 * 2), float(num) / (39.6 * 68)
+assert abs(float(r1) - 227.0) < 0.1 and abs(r2 - 9.78) < 0.01
 assert F(209, 1440) * 8 / 256 == F(209, 46080) and F(209 * 12, 46080) == F(209, 3840)
 ```
 

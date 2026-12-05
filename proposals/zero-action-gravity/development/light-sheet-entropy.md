@@ -10,7 +10,9 @@ Units ħ = c = k = 1. "Ratio" means S divided by A/4G.
 | Content | States | g_* | N₁ − g | T\* ℓ | T\*/8 · ℓ | Largest ratio, momenta below 1/ℓ | Horizon, bulk part only |
 |---|---|---|---|---|---|---|---|
 | Standard Model, 3 right-handed neutrinos, 70 scalars, g = 16 | 194 | 182 | 58 | 0.157 | 0.0196 | 1.66 (at T ≈ 0.8/ℓ) | 2.52 |
-| Same without the scalars, Higgs ξ = −2.14, g = 16 | 124 | 112 | 39.36 | 0.164 | 0.0206 | 1.51 (at T ≈ 0.7/ℓ) | 1.93 |
+| Same without the scalars, Higgs ξ = −2.15, g = 16 | 124 | 112 | 39.6 | 0.165 | 0.0206 | 1.51 (at T ≈ 0.7/ℓ) | 1.92 |
+
+ξ = −2.15 as in `development/kernel-poles-g16.md` (Result 2); −2.14 fails the spin-2 test.
 
 1. **Fluid count.** On a light-sheet that starts with zero expansion in a uniform thermal gas and runs to its caustic, the entropy counted with the fluid's entropy density is S = (T/T\*) A/4G, with
 
@@ -24,7 +26,7 @@ So the count reaches A/4G at T\* ≈ 0.16/ℓ, well below the cutoff, and exceed
 
 3. **None of this is a controlled violation.** Wherever the count is at or above the bound, the light-sheet is shorter than 2.7ℓ, under half the shortest wavelength allowed (2πℓ), and at the peak it is shorter than ℓ. Without the restriction it is shorter than 0.39/T, a sixth of a typical thermal wavelength. The fluid entropy density cannot be assigned to such a sheet. The Flanagan–Marolf–Wald condition that guarantees the bound holds only for T ≤ T\*/8 ≈ 0.02/ℓ.
 
-4. **Horizon.** If only the fields' bulk entanglement entropy counts as entropy, a horizon carries 2.52 (1.93) times A/4G; it carries exactly A/4G only if the vectors' contact term, the ξ term and the metric's share are counted with their signs (`proposals/sector-entropy-positivity`).
+4. **Horizon.** If only the fields' bulk entanglement entropy counts as entropy, a horizon carries 2.52 (1.92) times A/4G; it carries exactly A/4G only if the vectors' contact term, the ξ term and the metric's share are counted with their signs (`proposals/sector-entropy-positivity`).
 
 **What it changes:** the framework has no derived bound and no established violation. The margin is set by (N₁ − g)/g_*, which gauge vectors lower.
 
@@ -55,7 +57,7 @@ $$
 - They also argue that a description by an entropy current fails for modes not contained in the sheet [1, text after Eq. 1.11].
 - For free fields with small backreaction, the bound is proved for the vacuum-subtracted von Neumann entropy on the sheet [2, abstract]. That entropy is not the fluid count on a short sheet. Here the backreaction is not small (the sheet is closed by focusing), so the theorem does not apply directly.
 
-**Step 6: horizon.** In units of A/(48πℓ²), the bulk entanglement entropies are 1 per scalar, 1 per Weyl fermion, 2 per vector (`proposals/sector-entropy-positivity/proposal.md`): 146 and 76 for the two contents, against N₁ − g = 58 and 39.36.
+**Step 6: horizon.** In units of A/(48πℓ²), the bulk entanglement entropies are 1 per scalar, 1 per Weyl fermion, 2 per vector (`proposals/sector-entropy-positivity/proposal.md`): 146 and 76 for the two contents, against N₁ − g = 58 and 39.6.
 
 ```check
 import math
@@ -72,7 +74,7 @@ def gas(T, gb, gf, top):                                # entropy and energy den
 def run(T, gb, gf, N1g, top):                           # l = 1; returns ratio and T * sheet length
     s, rho = gas(T, gb, gf, top); G = 12 * math.pi / N1g
     return s * math.sqrt(3 * math.pi * G / (16 * rho)), T * math.pi / 2 / math.sqrt(16 * math.pi / 3 * G * rho)
-for gb, gf, N1g, Ts, peak, Tpk, hor in [(98, 96, 58, 0.1566, 1.660, 0.8, 2.517), (28, 96, 39.36, 0.1645, 1.511, 0.7, 1.931)]:
+for gb, gf, N1g, Ts, peak, Tpk, hor in [(98, 96, 58, 0.1566, 1.660, 0.8, 2.517), (28, 96, 39.6, 0.1650, 1.506, 0.7, 1.919)]:
     gs = gb + 7 / 8 * gf
     Tstar = math.sqrt(7.5 * N1g / (math.pi**4 * gs))
     assert abs(Tstar - Ts) < 1e-4 and abs(Tstar / 8 - Ts / 8) < 1e-4
@@ -90,11 +92,11 @@ for gb, gf, N1g, Ts, peak, Tpk, hor in [(98, 96, 58, 0.1566, 1.660, 0.8, 2.517),
     assert Rs[3.0][0] < Rs[1.5][0] < Rs[Tpk][0] and Rs[Tstar][0] < 1 < Rs[0.4][0]
     lens = [Rs[T][1] / T for T in sorted(Rs)]            # sheet length in units of l
     assert lens == sorted(lens, reverse=True) and 2.55 < lens[0] < 2.7 < 0.43 * 2 * math.pi
-    assert abs(Rs[Tpk][1] / Tpk - (0.447 if gb == 98 else 0.564)) < 2e-3   # at the peak, shorter than l
+    assert abs(Rs[Tpk][1] / Tpk - (0.447 if gb == 98 else 0.566)) < 2e-3   # at the peak, shorter than l
     # step 6
     Ns, Nw, Nv = (74, 48, 12) if gb == 98 else (4, 48, 12)
     assert gb == Ns + 2 * Nv and gf == 2 * Nw and abs((Ns + Nw + 2 * Nv) / N1g - hor) < 1e-3
-assert abs(4 * (1 + 6 * 2.14) + 48 - 48 - 16 - 39.36) < 1e-9 and 74 + 48 - 48 - 16 == 58
+assert abs(4 * (1 + 6 * 2.15) + 48 - 48 - 16 - 39.6) < 1e-9 and 74 + 48 - 48 - 16 == 58
 assert abs(2 * math.pi / 2.7 - 2.33) < 0.01 and (math.pi / 8) / 2.33 < 1 / 5.9
 ```
 

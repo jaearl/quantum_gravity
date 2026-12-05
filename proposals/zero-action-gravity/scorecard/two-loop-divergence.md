@@ -26,7 +26,7 @@ assert count(74, 48, 12) == 2 and count(4, 48, 12) == -68
 assert count(74, 48, 12) + 2 == 4 and count(4, 48, 12) + 2 == -66     # with the graviton
 assert 3 * 5040 == 15120 and 32 * 15120 == 483840
 ratio = lambda n1g, net: 209 / 3840 * 483840 / (n1g * abs(net))
-assert abs(ratio(58, 2) - 227) < 0.1 and abs(ratio(39.36, -68) - 9.84) < 0.01
+assert abs(ratio(58, 2) - 227) < 0.1 and abs(ratio(39.6, -68) - 9.78) < 0.01
 ```
 
 ## Does it get past the published stopping point
@@ -40,4 +40,5 @@ No. Of the three shared failures in `synthesis/two-loop-divergence.md`, all rema
 ## Sources
 - `proposals/zero-action-gravity/development/induced-r3.md` (Result, Steps 1–6, review notes)
 - `proposals/zero-action-gravity/proposal.md` (revision 4); `constraints/two-loop-divergence.md`; `synthesis/two-loop-divergence.md`; `project/framework-cell.md`
+- `proposals/zero-action-gravity/development/kernel-poles-g16.md` (Result 2: N₁ − g = 39.6 for the ξ content)
 - No paper opened for this revision. Disclosure: I wrote the development file, the earlier cell and the attacks.

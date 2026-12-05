@@ -65,7 +65,7 @@ F = [[1j * (p[m] * eps[a] - p[a] * eps[m]) for a in range(4)] for m in range(4)]
 T = [[-sum(g[a] * (F[m][a].conjugate() * F[v][a] + F[m][a] * F[v][a].conjugate()) for a in range(4)) for v in range(4)] for m in range(4)]
 assert all(abs(T[m][v] - 2 * p[m] * p[v]) < 1e-12 for m in range(4) for v in range(4))
 # Scalar: improvement term at momentum transfer k is 2 xi (k k - eta k^2): second order in k
-xi, k = -2.14, (1e-4, 3e-5, -2e-5, 5e-5)
+xi, k = -2.15, (1e-4, 3e-5, -2e-5, 5e-5)
 assert max(abs(2 * xi * (k[m] * k[v] - (g[m] if m == v else 0) * dot(k, k))) for m in range(4) for v in range(4)) < 1e-7
 # Step 3: 2 -> 2 massless kinematics, gauge variation sum eta_i kappa_i p_i . lam
 def null(Ev, t, f): return (Ev, Ev * math.sin(t) * math.cos(f), Ev * math.sin(t) * math.sin(f), Ev * math.cos(t))
@@ -103,5 +103,6 @@ assert abs(kbar - 1.429) < 1e-3 and abs(dev / 9.5e-6 - 1) < 0.01 and q * math.lo
 1. Bern, Davies & Nohle 2014, "On Loop Corrections to Subleading Soft Behavior of Gluons and Gravitons", arXiv:1405.1015. **Abstract opened.**
 2. Weinberg 1964, 1965 (photons and gravitons in S-matrix theory; infrared photons and gravitons), Physical Review. **Not opened**; the soft factor and the equal-coupling argument are from memory and re-derived in steps 2–3.
 3. `proposals/zero-action-gravity/proposal.md` (revision 3), rules 1–2, "The propagator", "Newton's constant"; `scorecard/graviton-spin2.md`; `attacks/codinhood-5.md`, Sec. 1.
+4. `proposals/zero-action-gravity/development/kernel-poles-g16.md`, Result 2: the ξ content uses ξ = −2.15.
 
 Disclosure: I wrote the seven attacks and the scorecard cell.

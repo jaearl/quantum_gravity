@@ -24,7 +24,7 @@ and when the vacuum energy drops by ΔV in a phase transition, Λ_eff drops by 8
 - Signature (−, +, +, +) in this file; ħ = c = 1. √−g = ω fixed; allowed variations are traceless, g^{μν}δg_μν = 0.
 - Proper-time cutoff s ≥ ℓ² (rule 2). ℓ = ℓ_P √((N₁ − g)/12π).
 - "Vacuum part" of T_μν: any piece −ρ_v g_μν. T^exc is the rest.
-- Contents: (a) Standard Model, three right-handed neutrinos, 70 minimal scalars, g = 16 (98 bosonic and 96 fermionic states, N₁ − g = 58); (b) no new field, Higgs ξ = −2.14 (28 and 96, N₁ − g = 39.36).
+- Contents: (a) Standard Model, three right-handed neutrinos, 70 minimal scalars, g = 16 (98 bosonic and 96 fermionic states, N₁ − g = 58); (b) no new field, Higgs ξ = −2.15 (28 and 96, N₁ − g = 39.6; `development/kernel-poles-g16.md`, Result 2).
 
 ## Calculation
 
@@ -67,7 +67,7 @@ assert abs(per_state - 1 / (64 * math.pi ** 2)) < 1e-12
 # sizes
 mP = 1.220890e19                                                       # GeV
 rhoL = (2.24e-12) ** 4                                                 # GeV^4, constraints/cosmological-constant.md
-for net, N1g, rho, ratio in [(98 - 96, 58, 2.97e73, 1.18e120), (28 - 96, 39.36, 2.19e75, 8.7e121)]:
+for net, N1g, rho, ratio in [(98 - 96, 58, 2.97e73, 1.18e120), (28 - 96, 39.6, 2.17e75, 8.6e121)]:
     inv_l4 = (mP * math.sqrt(12 * math.pi / N1g)) ** 4
     val = abs(net) * per_state * inv_l4
     assert abs(val / rho - 1) < 0.01 and abs(val / rhoL / ratio - 1) < 0.02

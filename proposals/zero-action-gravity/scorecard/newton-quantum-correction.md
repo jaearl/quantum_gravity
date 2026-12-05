@@ -30,14 +30,14 @@ assert N2(74, 48, 12) == 362 and abs(a - 3.21) < 0.01 and abs(a / grav - 2.46) <
 b = c(12, 0, 0)                              # photon only (real masses, at astrophysical r)
 d = c(12 + 70, 70, 0)                        # photon and 70 massless hidden scalars
 assert abs(b - 0.085) < 1e-3 and abs(d - 1.20) < 0.01 and abs(d / grav - 0.92) < 0.01
-h = (4 * (1 + 6 * 2.14) ** 2 / 36) / pi      # spin-0 part of the Higgs-xi option, if massless
-assert abs(h - 6.77) < 0.01
+h = (4 * (1 + 6 * 2.15) ** 2 / 36) / pi      # spin-0 part of the Higgs-xi option, if massless
+assert abs(h - 6.83) < 0.01
 assert abs(c(362, 0, 0) - 2.56) < 0.01       # spin-2 part alone, 70-scalar content
 ```
 
 - All massless: c_matter = 3.21, which is 2.46 times the graviton's 1.305. Of this 2.56 is the derived spin-2 part.
 - With real masses, at distances beyond the lightest massive species' Compton wavelength: 0.085 from the photon, or 1.20 if the 70 hidden scalars are massless (`development/kerr.md`, Result 3).
-- The Higgs-ξ option changes nothing at long range: the Higgs is massive. If it were massless its spin-0 part alone would be 6.77.
+- The Higgs-ξ option changes nothing at long range: the Higgs is massive. If it were massless its spin-0 part alone would be 6.83 (ξ = −2.15, `development/kernel-poles-g16.md`).
 
 So the framework's required content shifts the coefficient by between 6 % and 92 % of the graviton's value, depending on the hidden scalars' masses. Unobservable, but definite.
 
