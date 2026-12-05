@@ -14637,6 +14637,11 @@
   },
   {
    "from": "qg:seeley_dewitt",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/induced-r3"
+  },
+  {
+   "from": "qg:seeley_dewitt",
    "rel": "uses",
    "to": "qg:anomaly"
   },
