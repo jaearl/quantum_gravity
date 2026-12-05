@@ -4607,7 +4607,7 @@
    "path": "proposals/zero-action-gravity/scorecard/bh-entropy.md",
    "label": "zero-action-gravity x bh-entropy",
    "kind": "scorecard",
-   "verdict": "consistent"
+   "verdict": "partial"
   },
   "scorecard:zero-action-gravity/bh-unitarity": {
    "path": "proposals/zero-action-gravity/scorecard/bh-unitarity.md",
@@ -13367,17 +13367,12 @@
   {
    "from": "scorecard:zero-action-gravity/bh-entropy",
    "rel": "refers",
-   "to": "attack:zero-action-gravity/codinhood-1"
+   "to": "development:zero-action-gravity/cone-entropy"
   },
   {
    "from": "scorecard:zero-action-gravity/bh-entropy",
    "rel": "refers",
    "to": "file:project/framework-cell.md"
-  },
-  {
-   "from": "scorecard:zero-action-gravity/bh-entropy",
-   "rel": "refers",
-   "to": "proposal:zero-action-gravity"
   },
   {
    "from": "scorecard:zero-action-gravity/bh-entropy",
