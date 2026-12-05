@@ -1105,6 +1105,11 @@
    "label": "The entropy a thermal gas of the framework's species puts on a light-sheet, for zero-action-gravity",
    "kind": "development"
   },
+  "development:zero-action-gravity/log-coefficient": {
+   "path": "proposals/zero-action-gravity/development/log-coefficient.md",
+   "label": "zero-action-gravity: the logarithmic correction to black-hole entropy",
+   "kind": "development"
+  },
   "development:zero-action-gravity/soft-factor": {
    "path": "proposals/zero-action-gravity/development/soft-factor.md",
    "label": "The soft-graviton factor with the induced propagator, for zero-action-gravity",
@@ -12008,6 +12013,46 @@
    "from": "development:zero-action-gravity/light-sheet-entropy",
    "rel": "uses",
    "to": "number:zag-metric-loop-g"
+  },
+  {
+   "from": "development:zero-action-gravity/log-coefficient",
+   "rel": "cites",
+   "to": "paper:1205.0971"
+  },
+  {
+   "from": "development:zero-action-gravity/log-coefficient",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/log-coefficient",
+   "rel": "refers",
+   "to": "note:1205.0971"
+  },
+  {
+   "from": "development:zero-action-gravity/log-coefficient",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/log-coefficient",
+   "rel": "refers",
+   "to": "synthesis:bh-entropy"
+  },
+  {
+   "from": "development:zero-action-gravity/log-coefficient",
+   "rel": "refers",
+   "to": "test:bh-entropy"
+  },
+  {
+   "from": "development:zero-action-gravity/log-coefficient",
+   "rel": "uses",
+   "to": "number:zag-metric-loop-g"
+  },
+  {
+   "from": "development:zero-action-gravity/log-coefficient",
+   "rel": "uses",
+   "to": "qg:seeley_dewitt"
   },
   {
    "from": "development:zero-action-gravity/soft-factor",
