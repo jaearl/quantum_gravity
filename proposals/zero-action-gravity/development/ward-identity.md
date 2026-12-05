@@ -29,7 +29,7 @@ where Λ₀ is the 1/ℓ⁴ vacuum term, κ = N₁/(192π²ℓ²) the induced 1/
 ## Calculation
 
 **Step 1: the four pieces.**
-- √g = 1 + ½h + ⅛h² − ¼h_μν h_μν + …, so the Λ₀ term gives the tadpole ½Λ₀h and K_Λ = Λ₀(¼δδ − ½I).
+- The volume factor √g is 1 + ½h + ⅛h² − ¼h_μν h_μν + …, so the Λ₀ term gives the tadpole ½Λ₀h and K_Λ = Λ₀(¼δδ − ½I).
 - The second-order part of ∫√g R is −½ h_μν G_μν[h], and h_μν G_μν = ½Q² h(P⁽²⁾ − 2P⁽⁰⁾)h. So −κ∫√g R gives (κ/2)Q²(P⁽²⁾ − 2P⁽⁰⁾).
 - R² = Q⁴(θh)² = 3Q⁴ hP⁽⁰⁾h, so ∫R F_R R gives 6Q⁴F_R P⁽⁰⁾.
 - C_μνρσ C^μνρσ = ½Q⁴ hP⁽²⁾h in four dimensions, so ∫C F_C C gives Q⁴F_C P⁽²⁾.
@@ -42,7 +42,7 @@ $$Q_\mu (Kh)_{\mu\nu} = -\tfrac12\Lambda_0\big(Q_\mu h_{\mu\nu}-\tfrac12 Q_\nu h
 
 The projector terms are annihilated by Q_μ; K_Λ gives exactly the right-hand side. The identity holds for any F_C, F_R: it does not constrain the form factors, only the tensor structure, which is why a covariant cutoff is enough.
 
-**Step 3: fixed volume element.** The framework integrates over metrics with √g = ω. Writing g = exp(a) with a tracefree gives det g = 1 exactly, and h = a + ½a² + …, so h_μμ = ½ h_μν h_μν + O(h³) (checked numerically). Then the Λ₀ terms sum to
+**Step 3: fixed volume element.** The framework integrates over metrics with √g = ω. Writing g = exp(a) with a tracefree gives det g equal to 1 exactly, and h = a + ½a² + …, so h_μμ = ½ h_μν h_μν + O(h³) (checked numerically). Then the Λ₀ terms sum to
 
 $$\tfrac12\Lambda_0 h+\Lambda_0\big(\tfrac18h^2-\tfrac14h_{\mu\nu}h_{\mu\nu}\big)=\tfrac14\Lambda_0h_{\mu\nu}h_{\mu\nu}-\tfrac14\Lambda_0h_{\mu\nu}h_{\mu\nu}+O(h^3)=0,$$
 
@@ -110,7 +110,7 @@ def K(h, withL=True):
 lhs = div(K(h)); rhs = [-0.5 * L0 * (Qh[b] - 0.5 * Q[b] * tr(h)) for b in I4]
 assert all(abs(lhs[b] - rhs[b]) < 1e-12 for b in I4)
 assert all(abs(x) < 1e-12 for x in div(K(h, False)))                   # K_T is transverse
-# Step 3: det g = 1 means tr h = (1/2) h.h at second order; the Lambda0 terms then cancel
+# Step 3: det g equal to 1 means tr h = (1/2) h.h at second order; the Lambda0 terms then cancel
 a0 = sym(); t0 = tr(a0) / 4
 a0 = [[a0[i][j] - t0 * d(i, j) for j in I4] for i in I4]
 for eps in (1e-2, 1e-3):

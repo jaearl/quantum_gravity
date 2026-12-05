@@ -38,10 +38,10 @@ The deviation is about 2 × 10⁻⁷⁹: proposal's prediction 3, "unmeasurably 
 - Flat space, one loop in matter, and only real Euclidean poles: the fourth attack finds complex poles above the cutoff, which assumption 2 leaves unclaimed.
 - The massless pole relies on the cutoff being covariant, which is an assumption ("one covariant short-distance cutoff"; kill condition 4: "No Lorentz-invariant structure reproducing the cutoff").
 - The metric's own loop is in G only; its effect on D₂ is in the accepted result of task 2840 (not yet a file in the repository) and does not change the Q → 0 limit (my reading).
-- On de Sitter with H ≪ 1/ℓ the helicity-2 modes obey general relativity's equation: no mass, no dispersion (`development/de-sitter-tensors.md`, Step 2). Not done: FLRW, that de Sitter lasts, the quadrupole formula.
+- On de Sitter with H ≪ 1/ℓ the helicity-2 modes obey general relativity's equation: no mass, no dispersion (`development/de-sitter-tensors.md`, Step 2). The quadrupole formula holds at leading order, with corrections below 10⁻⁸⁶ (`development/weak-field-classical.md`, Step 6). Not done: FLRW, that de Sitter lasts.
 
 ## What would change the verdict
-- **Up to reproduces:** the helicity-2 dispersion relation on FLRW, a lasting de Sitter solution, and the quadrupole formula with its first correction, from the induced action.
+- **Up to reproduces:** the helicity-2 dispersion relation on FLRW, a lasting de Sitter solution, and the first correction to the quadrupole formula from the metric loop.
 - **Down to in-tension:** the unimodular constraint or the metric loop producing a mass term or an extra propagating mode at long wavelength; or a non-covariant cutoff being forced, which would allow a mass.
 
 ## Sources
