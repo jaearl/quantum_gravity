@@ -4332,6 +4332,14 @@
    "status": "speculative",
    "outcome": ""
   },
+  "proposal:cdt-spherical-force": {
+   "path": "proposals/cdt-spherical-force/proposal.md",
+   "label": "A compact-slice control for a two-mass force measurement",
+   "kind": "proposal",
+   "type": "note",
+   "status": "speculative",
+   "outcome": ""
+  },
   "proposal:frg-crossed-cut-control": {
    "path": "proposals/frg-crossed-cut-control/proposal.md",
    "label": "A crossed-channel matching test for asymptotically safe gravity",
@@ -12092,6 +12100,16 @@
    "from": "proposal:cdt-newton-binding",
    "rel": "refers",
    "to": "test:newton-quantum-correction"
+  },
+  {
+   "from": "proposal:cdt-spherical-force",
+   "rel": "cites",
+   "to": "paper:1905.08669"
+  },
+  {
+   "from": "proposal:cdt-spherical-force",
+   "rel": "cites",
+   "to": "paper:2102.04492"
   },
   {
    "from": "proposal:frg-crossed-cut-control",

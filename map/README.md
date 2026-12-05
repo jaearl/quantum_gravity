@@ -11,7 +11,7 @@ python scripts/trace.py proposals/zero-action-gravity/proposal.md
 python scripts/trace.py number:zag-metric-loop-g
 ```
 
-Counts: 8 approach, 25 attack, 144 cell, 16 file, 6 note, 12 number, 598 paper, 12 proposal, 7 qg, 18 scorecard, 19 synthesis, 18 test; 1969 links.
+Counts: 8 approach, 25 attack, 144 cell, 16 file, 6 note, 12 number, 598 paper, 13 proposal, 7 qg, 18 scorecard, 19 synthesis, 18 test; 1971 links.
 
 ## Numbers
 
@@ -40,8 +40,8 @@ Papers by the number of files that cite them. A challenge to one of these reache
 
 | Paper | Cited by | Reading note |
 |---|---|---|
+| arXiv:1905.08669, Loll 2019, "Quantum Gravity from Causal Dynamical Triangulations: A Review" | 19 | `sources/notes/1905.08669.md` |
 | arXiv:2004.06810, Bonanno, Eichhorn, Gies, Pawlowski, Percacci, Reuter, Saueressig & Vacca 2020, "Critical reflections on asymptotically safe gravity" | 19 | `sources/notes/2004.06810.md` |
-| arXiv:1905.08669, Loll 2019, "Quantum Gravity from Causal Dynamical Triangulations: A Review" | 18 | `sources/notes/1905.08669.md` |
 | arXiv:1903.11544, Surya 2019, "The causal set approach to quantum gravity", Living Rev. Relativ | 17 | `sources/notes/1903.11544.md` |
 | arXiv:0704.0777, Green, Ooguri & Schwarz 2007, "Decoupling Supergravity from the Superstring" | 12 | - |
 | arXiv:2604.05641, Ambjørn & Loll 2026, "Causal Dynamical Triangulations: New Lattice Theory of Quantum Gravity" | 12 | - |
