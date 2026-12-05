@@ -3,7 +3,7 @@
 - verdict: partial
 
 ## Basis
-Loop quantum gravity counts horizon states directly: the horizon degrees of freedom are a Chern–Simons theory, and the entropy of a large non-rotating black hole comes out proportional to its area [1]. The coefficient depends on the Barbero–Immirzi parameter γ, and ¼ is obtained by choosing γ [1]. With the corrected count, S = (γ_M/4γ) A/l_P² + O(ln A) with γ_M = 0.23753…, so matching requires γ = γ_M [3, Eqs. 8–11]. The entry calls area scaling with the coefficient fixed by hand partial. Later work argues that the fit is not needed [6, 7, 8], which is not settled.
+Loop quantum gravity counts horizon states directly: the horizon degrees of freedom are a Chern–Simons theory, and the entropy of a large non-rotating black hole comes out proportional to its area [1]. The coefficient depends on the Barbero–Immirzi parameter γ, and ¼ is obtained by choosing γ [1]. With the corrected count, S = (γ_M/4γ) A/l_P² + O(ln A) with γ_M = 0.23753…, so matching requires γ = γ_M [3, Eqs. 8–11]. A later count gives a different value, γ = 0.274067…, which Agullo et al. say "coincides with the one derived by Ghosh and Mitra" [10, Eq. 9], and which Rovelli's review calls the "most updated value" [11, Sec. V B]. I did not find which count is right; either way the coefficient is fixed by choosing γ. The entry calls area scaling with the coefficient fixed by hand partial. Later work argues that the fit is not needed [6, 7, 8], which is not settled.
 
 ## Sources
 1. Ashtekar, Baez, Corichi & Krasnov 1998, "Quantum Geometry and Black Hole Entropy", Phys. Rev. Lett. 80, 904, arXiv:gr-qc/9710007v1. **Abstract opened.**
@@ -15,6 +15,8 @@ Loop quantum gravity counts horizon states directly: the horizon degrees of free
 7. Frodden, Geiller, Noui & Perez 2014, "Black Hole Entropy from complex Ashtekar variables", arXiv:1212.4060v2. **Abstract opened.**
 8. Jacobson 2007, "Renormalization and black hole entropy in Loop Quantum Gravity", arXiv:0707.4026v2. **Abstract opened.**
 9. Sen 2012, "Logarithmic Corrections to Schwarzschild and Other Non-extremal Black Hole Entropy", arXiv:1205.0971, abstract and Sec. 1. **Opened** in part.
+10. Agulló, Barbero, Borja, Díaz-Polo & Villaseñor 2009, "The combinatorics of the SU(2) black hole entropy in loop quantum gravity", arXiv:0906.4529v3, Eq. 9 and the text after it. **Opened** in part.
+11. Rovelli 2010, "Loop quantum gravity: the first twenty five years", arXiv:1012.4707v5, Sec. V B. Review. **Opened** in part.
 
 ## Special cases and limits
 - **Which black holes:** [1] covers large non-rotating holes, and with the same γ those carrying electric or dilatonic charge, not necessarily near extremal. No derivation for Kerr was opened here.
