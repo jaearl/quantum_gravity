@@ -13,7 +13,7 @@ Say which yours is. A note dressed up as a framework is handed back.
 
 The project has already worked out where every surveyed approach stops. A framework is built on that, not from scratch. Before writing one, read:
 
-1. `synthesis/requirements.md`: the requirements a new theory must meet, gathered across all 18 tests, and the three that matter most. Until it is on `main`, read it on branch `task/959`.
+1. `synthesis/requirements.md`: the requirements a new theory must meet, gathered across all 18 tests, and the three that matter most.
 2. The `synthesis/<test-id>.md` file for each test your idea is meant to pass: where each approach stops on it, and its Leads.
 3. `synthesis/openings.md`, once it exists: the routes nobody has tried.
 4. `proposals/README.md`, and the attacks on any earlier proposal near yours: what has already been broken, and how.
