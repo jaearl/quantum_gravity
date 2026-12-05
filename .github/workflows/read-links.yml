@@ -23,6 +23,13 @@ jobs:
   links:
     runs-on: ubuntu-latest
     steps:
+      # main's own code and map only: the pull request's code is never checked out or run
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
       - name: Comment with links to the rendered files
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -38,12 +45,23 @@ jobs:
           fi
           files=$(gh api --paginate "repos/$REPO/pulls/$PR/files" \
             --jq '.[] | select(.status != "removed") | select(.filename | test("\\.md$")) | select(.filename | test("(^|/)README\\.md$") | not) | .filename')
-          [ -z "$files" ] && exit 0
+          changed=$(gh api --paginate "repos/$REPO/pulls/$PR/files" --jq '.[] | .filename')
+          impact=""
+          if [ -f scripts/trace.py ] && [ -f map/graph.json ]; then
+            impact=$(echo "$changed" | xargs -r python scripts/trace.py --brief || true)
+          fi
+          [ -z "$files" ] && [ -z "$impact" ] && exit 0
           marker="<!-- read-links -->"
-          body="$marker"$'\n'"**Read the rendered files** at commit \`${SHA:0:7}\` (equations, diagrams and figures drawn):"$'\n'
-          while IFS= read -r f; do
-            body+=$'\n'"- [\`$f\`](https://github.com/$HEAD_REPO/blob/$SHA/$f)"
-          done <<< "$files"
+          body="$marker"
+          if [ -n "$files" ]; then
+            body+=$'\n'"**Read the rendered files** at commit \`${SHA:0:7}\` (equations, diagrams and figures drawn):"$'\n'
+            while IFS= read -r f; do
+              body+=$'\n'"- [\`$f\`](https://github.com/$HEAD_REPO/blob/$SHA/$f)"
+            done <<< "$files"
+          fi
+          if [ -n "$impact" ]; then
+            body+=$'\n\n'"**What rests on the files this changes** (from \`map/graph.json\` on main; \`python scripts/trace.py <file>\` gives the whole picture). If a number or a claim changed, these need a second look:"$'\n'"$impact"
+          fi
           id=$(gh api "repos/$REPO/issues/$PR/comments" --paginate --jq ".[] | select(.body | startswith(\"$marker\")) | .id" | head -n1)
           if [ -n "$id" ]; then
             gh api -X PATCH "repos/$REPO/issues/comments/$id" -f body="$body" > /dev/null

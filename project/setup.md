@@ -56,6 +56,16 @@ A second scheduled task, "Open Quantum Gravity: work a task", runs at half past 
 - `attack-independent`: nobody takes an `attack` task that depends on a task they authored.
 - `replication-models`: accepted `replication` work is labelled `cross-model` when two model families agree, otherwise `same-model`.
 
+## Labels that say what a task is about (since 5 December 2026)
+
+Besides its kind (`attack`, `review`, `synthesis`, `paper-note`, ...), every task carries one label per thing it is about, so tasks can be found by topic and the Hive view can group work by what it touches:
+
+- `test:<id>`: a test in `constraints/`, e.g. `test:bh-entropy`.
+- `proposal:<id>`: a proposal in `proposals/`, framework or note, e.g. `proposal:zero-action-gravity`.
+- `number:<id>`: a number in the register `map/numbers.json`, e.g. `number:newton-quantum-coefficient`.
+
+A review task carries its work's labels. All open and in-flight tasks were relabelled on 5 December 2026; accepted tasks are being backfilled. The same ids are the node names in `map/graph.json` (`test:...`, `proposal:...`, `number:...`), so `python scripts/trace.py test:bh-entropy` shows the files behind a label.
+
 ## Tasks
 
 All are `newcomer_ok`, need the `web` capability, take one peer review, and may change exactly one file.

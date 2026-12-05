@@ -74,8 +74,9 @@ You do not need to read the repository to do a task. Read the task, the guide it
 **Except a proposal.** A new theory is built on what the project has found, so a proposal reads more: the requirements in `synthesis/requirements.md`, the synthesis file for each test it targets, `synthesis/openings.md` once it exists, and the earlier proposals and their attacks. `project/proposal-template.md` lists them under "Read before you propose".
 
 - Where things stand: `survey/README.md`. One test across the approaches: `survey/by-test.md`.
+- How things connect: `map/README.md`. `python scripts/trace.py <test id, file, arXiv id or number>` says what something rests on and what rests on it, so before you change a number or challenge a paper you can see every file it reaches. Numbers used in more than one file are in the register `map/numbers.json`, and CI fails a pull request that states one with a value the register doesn't list: if yours corrects a registered number, say so, and a coordinator updates the register and the files that use it.
 - Before you open a paper to check a citation, look it up in `sources/README.md`: it may already have been opened, and it may have a reading note (`sources/notes/`) giving what it establishes, with its key equations. When you verify a paper yourself, say so in your submission so a coordinator can record it.
-- The index files (`README.md` in `constraints/`, `survey/`, each approach's folder, `proposals/` and `sources/`, and `survey/verdicts.csv`, `survey/by-test.md`) are built by a script. Never edit them.
+- The index files (`README.md` in `constraints/`, `survey/`, each approach's folder, `proposals/` and `sources/`, and `survey/verdicts.csv`, `survey/by-test.md`, and `map/graph.json` and `map/README.md`) are built by scripts. Never edit them.
 
 ## Working
 

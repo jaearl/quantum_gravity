@@ -26,3 +26,5 @@ jobs:
         run: python scripts/run_checks.py
       - name: Test the shared functions in qg/ against published values
         run: python -m unittest discover -s qg/tests -t .
+      - name: No file contradicts the register of numbers (map/numbers.json)
+        run: python scripts/build_map.py --contradictions
