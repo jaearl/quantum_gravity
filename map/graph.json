@@ -1150,6 +1150,11 @@
    "label": "The soft-graviton factor with the induced propagator, for zero-action-gravity",
    "kind": "development"
   },
+  "development:zero-action-gravity/static-potential": {
+   "path": "proposals/zero-action-gravity/development/static-potential.md",
+   "label": "zero-action-gravity: the force between two static masses at every distance down to the cutoff",
+   "kind": "development"
+  },
   "development:zero-action-gravity/superradiance": {
    "path": "proposals/zero-action-gravity/development/superradiance.md",
    "label": "Black-hole superradiance and the hidden scalars of zero-action-gravity",
@@ -12353,6 +12358,41 @@
    "from": "development:zero-action-gravity/soft-factor",
    "rel": "uses",
    "to": "number:zag-metric-loop-g"
+  },
+  {
+   "from": "development:zero-action-gravity/static-potential",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/static-potential",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/static-potential",
+   "rel": "refers",
+   "to": "qg:heat_kernel"
+  },
+  {
+   "from": "development:zero-action-gravity/static-potential",
+   "rel": "refers",
+   "to": "test:inverse-square-short-range"
+  },
+  {
+   "from": "development:zero-action-gravity/static-potential",
+   "rel": "refers",
+   "to": "test:newton-quantum-correction"
+  },
+  {
+   "from": "development:zero-action-gravity/static-potential",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
+  },
+  {
+   "from": "development:zero-action-gravity/static-potential",
+   "rel": "uses",
+   "to": "qg:heat_kernel"
   },
   {
    "from": "development:zero-action-gravity/superradiance",
