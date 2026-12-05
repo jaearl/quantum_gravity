@@ -1085,6 +1085,11 @@
    "label": "zero-action-gravity: horizon entropy on the cone, species by species",
    "kind": "development"
   },
+  "development:zero-action-gravity/de-sitter-scalar": {
+   "path": "proposals/zero-action-gravity/development/de-sitter-scalar.md",
+   "label": "zero-action-gravity: de Sitter is stable against spin-0 perturbations below the cutoff",
+   "kind": "development"
+  },
   "development:zero-action-gravity/de-sitter-tensors": {
    "path": "proposals/zero-action-gravity/development/de-sitter-tensors.md",
    "label": "zero-action-gravity: tensor modes on de Sitter with the induced Weyl-squared term",
@@ -11918,6 +11923,26 @@
    "from": "development:zero-action-gravity/cone-entropy",
    "rel": "uses",
    "to": "number:zag-metric-loop-g"
+  },
+  {
+   "from": "development:zero-action-gravity/de-sitter-scalar",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/de-sitter-scalar",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/de-sitter-scalar",
+   "rel": "refers",
+   "to": "test:cosmological-constant"
+  },
+  {
+   "from": "development:zero-action-gravity/de-sitter-scalar",
+   "rel": "refers",
+   "to": "test:tensor-modes"
   },
   {
    "from": "development:zero-action-gravity/de-sitter-tensors",
