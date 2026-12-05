@@ -1100,6 +1100,11 @@
    "label": "zero-action-gravity: the curvature-cubed term induced by matter loops",
    "kind": "development"
   },
+  "development:zero-action-gravity/kernel-poles-g16": {
+   "path": "proposals/zero-action-gravity/development/kernel-poles-g16.md",
+   "label": "zero-action-gravity: poles of the induced kernels at g = 16",
+   "kind": "development"
+  },
   "development:zero-action-gravity/kerr": {
    "path": "proposals/zero-action-gravity/development/kerr.md",
    "label": "The exterior field of a mass and the size of the ringdown shift, for zero-action-gravity",
@@ -11996,6 +12001,41 @@
   },
   {
    "from": "development:zero-action-gravity/induced-r3",
+   "rel": "uses",
+   "to": "qg:seeley_dewitt"
+  },
+  {
+   "from": "development:zero-action-gravity/kernel-poles-g16",
+   "rel": "cites",
+   "to": "paper:1203.2034"
+  },
+  {
+   "from": "development:zero-action-gravity/kernel-poles-g16",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/kernel-poles-g16",
+   "rel": "refers",
+   "to": "attack:zero-action-gravity/codinhood-4"
+  },
+  {
+   "from": "development:zero-action-gravity/kernel-poles-g16",
+   "rel": "refers",
+   "to": "test:graviton-mass"
+  },
+  {
+   "from": "development:zero-action-gravity/kernel-poles-g16",
+   "rel": "refers",
+   "to": "test:inverse-square-short-range"
+  },
+  {
+   "from": "development:zero-action-gravity/kernel-poles-g16",
+   "rel": "uses",
+   "to": "number:zag-metric-loop-g"
+  },
+  {
+   "from": "development:zero-action-gravity/kernel-poles-g16",
    "rel": "uses",
    "to": "qg:seeley_dewitt"
   },
