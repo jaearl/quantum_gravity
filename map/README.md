@@ -11,7 +11,7 @@ python scripts/trace.py proposals/zero-action-gravity/proposal.md
 python scripts/trace.py number:zag-metric-loop-g
 ```
 
-Counts: 8 approach, 25 attack, 144 cell, 16 file, 6 note, 12 number, 598 paper, 12 proposal, 7 qg, 10 scorecard, 19 synthesis, 18 test; 1898 links.
+Counts: 8 approach, 25 attack, 144 cell, 16 file, 6 note, 12 number, 598 paper, 12 proposal, 7 qg, 12 scorecard, 19 synthesis, 18 test; 1920 links.
 
 ## Numbers
 
@@ -25,12 +25,12 @@ Each number the project relies on in more than one file, from the register `map/
 | `newton-quantum-coefficient`: Coefficient of the one-loop quantum correction to Newton's potential, in units of G hbar/(c^3 r^2) | 41 /(10π) | established calculation | `constraints/newton-quantum-correction.md` | 15 file(s) |
 | `one-loop-scalar-coefficient`: One-loop R^2 counterterm coefficient for gravity with a minimally coupled scalar ('t Hooft-Veltman) | 203 /80 | established calculation | `constraints/one-loop-gravity.md` | 4 file(s) |
 | `planck-length`: Planck length | 1.616255e-35 m | CODATA 2018 | `qg/constants.py` | 4 file(s) |
-| `short-range-lambda`: Largest range of a gravitational-strength Yukawa force allowed (|alpha| = 1) | 38.6 µm | measurement, 95% confidence | `constraints/inverse-square-short-range.md` | 0 file(s) |
+| `short-range-lambda`: Largest range of a gravitational-strength Yukawa force allowed (|alpha| = 1) | 38.6 µm | measurement, 95% confidence | `constraints/inverse-square-short-range.md` | 1 file(s) |
 | `sm-weyl-weight`: Weyl-squared weight N2 = Ns + 3 Nw + 12 Nv of the Standard Model (283) and with three right-handed neutrinos (292) | 283, 292 | computed (qg.fields.n2, tested) | `qg/fields.py` | 1 file(s) |
 | `tensor-to-scalar-bound`: Upper bound on the tensor-to-scalar ratio r at 0.05/Mpc | 0.036, 0.032, 0.034 | measurement, 95% confidence (BICEP/Keck 2021; with Planck PR4 and BAO 2022; with SPT and ACT 2025) | `constraints/tensor-modes.md` | 5 file(s) |
 | `two-loop-coefficient`: Two-loop counterterm coefficient of pure gravity (Goroff-Sagnotti, van de Ven) | 209 /1440 or /2880, by normalisation | established calculation | `constraints/two-loop-divergence.md` | 3 file(s) |
 | `zag-hidden-scalars`: Hidden minimal scalars zero-action-gravity needs beyond the Standard Model (range over g benchmarks) | 67, 110 scalars | speculative: computed in kernel_poles.py for revision 3 | `proposals/zero-action-gravity/proposal.md` | 2 file(s) |
-| `zag-metric-loop-g`: The metric's own loop g in zero-action-gravity's 1/G = (N1 - g)/(12 pi l^2): published benchmarks only, not computed for the proposal's rule | 0, 14, 16, 20, 22, 46 | speculative: benchmarks from other theories (unimodular 14 or 20, ordinary gravity 22 or 46; 16 from attack 1050) | `proposals/zero-action-gravity/proposal.md` | 3 file(s) |
+| `zag-metric-loop-g`: The metric's own loop g in zero-action-gravity's 1/G = (N1 - g)/(12 pi l^2): published benchmarks only, not computed for the proposal's rule | 0, 14, 16, 20, 22, 46 | speculative: benchmarks from other theories (unimodular 14 or 20, ordinary gravity 22 or 46; 16 from attack 1050) | `proposals/zero-action-gravity/proposal.md` | 5 file(s) |
 
 No file states a registered number with a value the register doesn't list.
 
@@ -63,5 +63,5 @@ Papers by the number of files that cite them. A challenge to one of these reache
 
 ## Frameworks
 
-- **zero-action-gravity** (speculative): 7 attacks (4 needs-change, 3 pending); 10 of 18 scorecard cells (5 consistent, 5 not-addressed); 0 development files.
+- **zero-action-gravity** (speculative): 7 attacks (4 needs-change, 3 pending); 12 of 18 scorecard cells (5 consistent, 5 not-addressed, 2 partial); 0 development files.
 

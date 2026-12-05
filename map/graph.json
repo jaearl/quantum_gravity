@@ -3113,7 +3113,7 @@
   "paper:2110.14688": {
    "label": "Barvinsky, Kurov & Sibiryakov 2021, \"Beta functions of (3+1)-dimensional projectable Hořava gravity\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:2111.04750": {
    "label": "Cano & Ruipérez 2021, \"String gravity in D = 4\"",
@@ -3348,7 +3348,7 @@
   "paper:2310.07841": {
    "label": "Barvinsky, Kurov & Sibiryakov 2023, \"Asymptotic freedom in (3+1)-dimensional projectable Horava gravity: connecting ultraviolet to infrared\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:2311.05380": {
    "label": "Zinhailo 2023 (revised 2024), \"Quasinormal spectrum in the asymptotically safe gravity\"",
@@ -3453,7 +3453,7 @@
   "paper:2411.13574": {
    "label": "Barvinsky, Kurov & Sibiryakov 2024, \"Renormalization group flow of projectable Hořava gravity in (3+1) dimensions\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:2412.00322": {
    "label": "Ong 2024, \"The Case For Black Hole Remnants: A Review\"",
@@ -4459,6 +4459,12 @@
    "kind": "scorecard",
    "verdict": "not-addressed"
   },
+  "scorecard:zero-action-gravity/graviton-mass": {
+   "path": "proposals/zero-action-gravity/scorecard/graviton-mass.md",
+   "label": "zero-action-gravity x graviton-mass",
+   "kind": "scorecard",
+   "verdict": "partial"
+  },
   "scorecard:zero-action-gravity/gw-speed": {
    "path": "proposals/zero-action-gravity/scorecard/gw-speed.md",
    "label": "zero-action-gravity x gw-speed",
@@ -4470,6 +4476,12 @@
    "label": "zero-action-gravity x hawking-temperature",
    "kind": "scorecard",
    "verdict": "not-addressed"
+  },
+  "scorecard:zero-action-gravity/inverse-square-short-range": {
+   "path": "proposals/zero-action-gravity/scorecard/inverse-square-short-range.md",
+   "label": "zero-action-gravity x inverse-square-short-range",
+   "kind": "scorecard",
+   "verdict": "partial"
   },
   "scorecard:zero-action-gravity/kerr-ringdown": {
    "path": "proposals/zero-action-gravity/scorecard/kerr-ringdown.md",
@@ -7778,12 +7790,22 @@
   {
    "from": "cell:horava-lifshitz/gr-limit",
    "rel": "cites",
+   "to": "paper:1512.02250"
+  },
+  {
+   "from": "cell:horava-lifshitz/gr-limit",
+   "rel": "cites",
    "to": "paper:1711.08845"
   },
   {
    "from": "cell:horava-lifshitz/gr-limit",
    "rel": "cites",
    "to": "paper:2103.00929"
+  },
+  {
+   "from": "cell:horava-lifshitz/gr-limit",
+   "rel": "cites",
+   "to": "paper:2110.14688"
   },
   {
    "from": "cell:horava-lifshitz/gr-limit",
@@ -12701,6 +12723,51 @@
    "to": "number:zag-hidden-scalars"
   },
   {
+   "from": "scorecard:zero-action-gravity/graviton-mass",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/graviton-mass",
+   "rel": "on",
+   "to": "test:graviton-mass"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/graviton-mass",
+   "rel": "refers",
+   "to": "attack:zero-action-gravity/codinhood-1"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/graviton-mass",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/graviton-mass",
+   "rel": "refers",
+   "to": "file:proposals/zero-action-gravity/kernel_poles.py"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/graviton-mass",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/graviton-mass",
+   "rel": "refers",
+   "to": "synthesis:graviton-mass"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/graviton-mass",
+   "rel": "refers",
+   "to": "test:graviton-mass"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/graviton-mass",
+   "rel": "uses",
+   "to": "number:zag-metric-loop-g"
+  },
+  {
    "from": "scorecard:zero-action-gravity/gw-speed",
    "rel": "of",
    "to": "proposal:zero-action-gravity"
@@ -12779,6 +12846,61 @@
    "from": "scorecard:zero-action-gravity/hawking-temperature",
    "rel": "refers",
    "to": "test:hawking-temperature"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/inverse-square-short-range",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/inverse-square-short-range",
+   "rel": "on",
+   "to": "test:inverse-square-short-range"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/inverse-square-short-range",
+   "rel": "refers",
+   "to": "attack:zero-action-gravity/codinhood-1"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/inverse-square-short-range",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/inverse-square-short-range",
+   "rel": "refers",
+   "to": "file:proposals/zero-action-gravity/kernel_poles.py"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/inverse-square-short-range",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/inverse-square-short-range",
+   "rel": "refers",
+   "to": "synthesis:inverse-square-short-range"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/inverse-square-short-range",
+   "rel": "refers",
+   "to": "test:equivalence-principle"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/inverse-square-short-range",
+   "rel": "refers",
+   "to": "test:inverse-square-short-range"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/inverse-square-short-range",
+   "rel": "uses",
+   "to": "number:short-range-lambda"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/inverse-square-short-range",
+   "rel": "uses",
+   "to": "number:zag-metric-loop-g"
   },
   {
    "from": "scorecard:zero-action-gravity/kerr-ringdown",
