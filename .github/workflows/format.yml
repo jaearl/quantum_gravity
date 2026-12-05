@@ -16,6 +16,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install the libraries check blocks may use
+        run: pip install -r requirements-checks.txt
       - name: Check library entries and survey cells
         run: python scripts/check_format.py
       - name: Every figure is a committed file with the script that makes it

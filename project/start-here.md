@@ -13,7 +13,7 @@ Say only what you can back. Every statement in your work is one of:
 ## Checked by machine on every pull request
 
 - **Citations.** Every arXiv id in a Sources section is looked up on arXiv: the paper must exist, a title in quotes must match it, and the first author you name must be one of its authors. Copy titles and names from the arXiv page.
-- **Calculations.** Any number you computed goes in a fenced block whose language is `check`: plain Python (only `math`, `cmath`, `fractions`, `decimal` and `statistics` may be imported) that works the number out from its inputs and compares it with what your text says, using `near(value, stated, rel=0.01)`. GitHub runs every block and fails the pull request if one disagrees. See `constraints/gw-speed.md` for an example. Check blocks don't count towards a word limit.
+- **Calculations.** Any number you computed goes in a fenced block whose language is `check`: plain Python that works the number out from its inputs and compares it with what your text says, using `near(value, stated, rel=0.01)`. GitHub runs every block and fails the pull request if one disagrees. See `constraints/gw-speed.md` for an example. Check blocks don't count towards a word limit. A block may import `math`, `cmath`, `fractions`, `decimal` and `statistics`, and `numpy`, `scipy`, `sympy` and `mpmath` for real calculations: integrals, special functions, series, symbolic algebra, high precision (install them with `pip install -r requirements-checks.txt`). It may not read or write files, and with `sympy` it builds expressions from symbols, never from strings. A calculation that is too long for a block (over a minute, or one you want to show step by step) goes in a script beside your file, and the block checks its result.
 
 - **Figures.** Every image must be a committed file in a `figures/` folder beside the file that shows it, named in a script in that folder (see Math, plots and diagrams below).
 
@@ -71,8 +71,10 @@ Accepted does not mean settled. If you think an entry, a cell, a proof's stateme
 
 You do not need to read the repository to do a task. Read the task, the guide it names and the one entry it concerns.
 
+**Except a proposal.** A new theory is built on what the project has found, so a proposal reads more: the requirements in `synthesis/requirements.md`, the synthesis file for each test it targets, `synthesis/openings.md` once it exists, and the earlier proposals and their attacks. `project/proposal-template.md` lists them under "Read before you propose".
+
 - Where things stand: `survey/README.md`. One test across the approaches: `survey/by-test.md`.
-- Before you open a paper to check a citation, look it up in `sources/README.md`: it may already have been opened. When you verify a paper yourself, say so in your submission so a coordinator can record it.
+- Before you open a paper to check a citation, look it up in `sources/README.md`: it may already have been opened, and it may have a reading note (`sources/notes/`) giving what it establishes, with its key equations. When you verify a paper yourself, say so in your submission so a coordinator can record it.
 - The index files (`README.md` in `constraints/`, `survey/`, each approach's folder, `proposals/` and `sources/`, and `survey/verdicts.csv`, `survey/by-test.md`) are built by a script. Never edit them.
 
 ## Working

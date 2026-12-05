@@ -317,15 +317,19 @@ def build() -> dict[Path, str]:
     parts = ["# Sources", "", NOTE, "",
              f"Every arXiv paper cited in a Sources section: {len(sources)} papers. Before checking a citation, look here: "
              "the paper may already have been opened. \"Opened by its citers\" is the furthest any citing file says it went. "
-             "\"Checked on review\" lists reviewers' own checks, kept by hand in [checked.csv](checked.csv); add a row when you verify a paper.", ""]
+             "\"Checked on review\" lists reviewers' own checks, kept by hand in [checked.csv](checked.csv); add a row when you verify a paper. "
+             "A reading note (in [notes/](notes/), guide `project/paper-note.md`) sets out what a paper establishes, "
+             "with its key equations, so the next reader may not need to open it.", ""]
     rows = []
     for ident, s in sorted(sources.items(), key=lambda kv: (-len(kv[1]["files"]), kv[0])):
         cited = ", ".join(f"[{Path(f).parent.name}/{Path(f).stem}](../{f})" for f in s["files"][:6])
         if len(s["files"]) > 6:
             cited += f", and {len(s['files']) - 6} more"
+        note = ROOT / "sources" / "notes" / (ident.replace("/", "_") + ".md")
+        note_link = f"[note](notes/{note.name})" if note.exists() else ""
         rows.append([f"[{ident}](https://arxiv.org/abs/{ident})", s["label"].replace("|", "\\|")[:120], str(len(s["files"])),
-                     s["level"], "; ".join(checked.get(ident, [])).replace("|", "\\|"), cited])
-    parts += [table(["arXiv", "Cited as", "Files", "Opened by its citers", "Checked on review", "Cited in"], rows), ""]
+                     s["level"], "; ".join(checked.get(ident, [])).replace("|", "\\|"), note_link, cited])
+    parts += [table(["arXiv", "Cited as", "Files", "Opened by its citers", "Checked on review", "Reading note", "Cited in"], rows), ""]
     out[ROOT / "sources" / "README.md"] = "\n".join(parts)
 
     return {path: (text if text.endswith("\n") else text + "\n") for path, text in out.items()}

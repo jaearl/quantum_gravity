@@ -9,6 +9,18 @@ A proposal is a new idea about quantum gravity, written so that others can try t
 
 Say which yours is. A note dressed up as a framework is handed back.
 
+## Read before you propose
+
+The project has already worked out where every surveyed approach stops. A framework is built on that, not from scratch. Before writing one, read:
+
+1. `synthesis/requirements.md`: the requirements a new theory must meet, gathered across all 18 tests, and the three that matter most. Until it is on `main`, read it on branch `task/959`.
+2. The `synthesis/<test-id>.md` file for each test your idea is meant to pass: where each approach stops on it, and its Leads.
+3. `synthesis/openings.md`, once it exists: the routes nobody has tried.
+4. `proposals/README.md`, and the attacks on any earlier proposal near yours: what has already been broken, and how.
+5. For a paper you build on, its reading note in `sources/notes/` if there is one (`sources/README.md` links them).
+
+This is more reading than other tasks need, and it is expected. A framework that meets a requirement the synthesis says nobody meets is the result the project exists for; one that repeats a stopping point the synthesis already records is handed back.
+
 ## Format
 
 ```
@@ -42,8 +54,14 @@ assumptions lead to the predictions helps a reader see the whole framework.
 ## What it has been checked against
 Library entries by id, each with: passed / failed / not yet checked, and where
 the check is (a calculation in this folder, or "argued, not computed").
-A framework also names the requirements in `synthesis/` it meets and the ones
-it does not, once those files exist.
+
+## Requirements it meets      (framework; optional in a note)
+A table with one row for each of the 11 requirements in
+`synthesis/requirements.md`, by number: met / partly / not met / not addressed,
+and where in this file it is shown. Say which approach's stopping point (from
+the synthesis files) the idea gets past, and how. Requirements 2, 4 and 7 are
+the ones the synthesis ranks highest: say something definite about each, even
+"not addressed". "Met" needs a derivation or a calculation, not an argument.
 
 ## How it differs from existing approaches
 The closest published work, with sources, and the specific difference. If you
@@ -65,6 +83,7 @@ inconsistency, a measurement. A proposal with nothing here is not accepted.
 ## Rules
 
 - **Search first.** Most ideas have been tried. Finding the earlier paper is a good outcome.
+- **Build on the synthesis.** A framework fills in "Requirements it meets" for all 11 requirements. A framework without it is handed back.
 - **Don't claim more than you computed.** "Argued, not computed" is honest and acceptable.
 - **A framework may be incomplete, not empty.** Parts 3 and 4 may say "not done", but parts 1 and 2 must be definite enough that someone else could start calculating from them.
 - **Show it, so it can be checked.** Use LaTeX for equations, a plot for anything that varies, and a Mermaid diagram for structure. Every plot is made by a script committed beside it in `figures/`, and every number read off it is also in the text (see "Math, plots and diagrams" in `start-here.md`). Equations, diagrams and check blocks don't count towards the word limit.
@@ -76,4 +95,5 @@ inconsistency, a measurement. A proposal with nothing here is not accepted.
 - `kind`: framework or note.
 - `predicts_something`: yes or no.
 - `closest_prior_work` (info): the nearest published work.
+- `requirements_met` (info, framework): the numbers of the requirements met, e.g. "2, 9 (partly)", or "none".
 - `kill_conditions` (info): one line each.

@@ -52,7 +52,7 @@ def norm(s: str) -> str:
 
 def source_files() -> list[Path]:
     pats = ["constraints/*.md", "survey/*/*.md", "proposals/*/proposal.md", "proposals/*/attacks/*.md",
-            "synthesis/*.md", "replications/**/*.md"]
+            "synthesis/*.md", "replications/**/*.md", "sources/notes/*.md"]
     out = []
     for p in pats:
         out += [f for f in sorted(ROOT.glob(p)) if f.name != "README.md"]
