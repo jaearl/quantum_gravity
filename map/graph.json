@@ -12330,6 +12330,16 @@
    "to": "proposal:zero-action-gravity"
   },
   {
+   "from": "file:proposals/zero-action-gravity/kernel_poles.py",
+   "rel": "uses",
+   "to": "qg:fields"
+  },
+  {
+   "from": "file:proposals/zero-action-gravity/kernel_poles.py",
+   "rel": "uses",
+   "to": "qg:heat_kernel"
+  },
+  {
    "from": "file:proposals/zero-action-gravity/requirements.md",
    "rel": "of",
    "to": "proposal:zero-action-gravity"
