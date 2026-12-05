@@ -1085,6 +1085,11 @@
    "label": "zero-action-gravity: horizon entropy on the cone, species by species",
    "kind": "development"
   },
+  "development:zero-action-gravity/de-sitter-tensors": {
+   "path": "proposals/zero-action-gravity/development/de-sitter-tensors.md",
+   "label": "zero-action-gravity: tensor modes on de Sitter with the induced Weyl-squared term",
+   "kind": "development"
+  },
   "development:zero-action-gravity/hawking-temperature": {
    "path": "proposals/zero-action-gravity/development/hawking-temperature.md",
    "label": "Hawking flux and temperature with the proper-time cutoff in place, for zero-action-gravity",
@@ -1650,6 +1655,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:0907.3868": {
+   "label": "Clunan & Sasaki 2009, \"Tensor ghosts in the inflationary cosmology\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:0908.0333": {
    "label": "Tong 2009, \"Lectures on String Theory\"",
    "kind": "paper",
@@ -1842,6 +1852,11 @@
   },
   "paper:1012.4707": {
    "label": "Rovelli 2010, \"Loop quantum gravity: the first twenty five years\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1012.5202": {
+   "label": "Deruelle, Sasaki, Sendouda & Youssef 2010, \"Inflation with a Weyl term, or ghosts at work\"",
    "kind": "paper",
    "opened": true
   },
@@ -11868,6 +11883,41 @@
    "from": "development:zero-action-gravity/cone-entropy",
    "rel": "uses",
    "to": "number:zag-metric-loop-g"
+  },
+  {
+   "from": "development:zero-action-gravity/de-sitter-tensors",
+   "rel": "cites",
+   "to": "paper:0907.3868"
+  },
+  {
+   "from": "development:zero-action-gravity/de-sitter-tensors",
+   "rel": "cites",
+   "to": "paper:1012.5202"
+  },
+  {
+   "from": "development:zero-action-gravity/de-sitter-tensors",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/de-sitter-tensors",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/de-sitter-tensors",
+   "rel": "refers",
+   "to": "test:gw-speed"
+  },
+  {
+   "from": "development:zero-action-gravity/de-sitter-tensors",
+   "rel": "refers",
+   "to": "test:tensor-modes"
+  },
+  {
+   "from": "development:zero-action-gravity/de-sitter-tensors",
+   "rel": "uses",
+   "to": "number:tensor-to-scalar-bound"
   },
   {
    "from": "development:zero-action-gravity/hawking-temperature",
