@@ -4,7 +4,7 @@
 
 How the files, papers, tests, frameworks and numbers connect, built from what the files say. `graph.json` holds all of it; `python scripts/trace.py <thing>` answers "what is this, and what depends on it?" for a test id, a file path, an arXiv id, a qg module or a number in the register.
 
-`hive.json` is the same graph with its nodes as a list. It is drawn as the Knowledge graph view on the project's Hive page. A task appears on a node when it carries the label `node:<id>` (the first 35 characters of the id), for example `node:proposal:zero-action-gravity` or `node:test:gr-limit`.
+`gaps.md` lists what the project has left open: every item under a "Not done", "What would change the verdict" or "What would kill it" heading is a node of kind `question`, ranked by how much rests on it, with the tests no approach reproduces and the requirements no framework meets. Start there when looking for work or for an idea. Items under "What it changes" become `bears-on` links. `hive.json` is the same graph with its nodes as a list. It is drawn as the Knowledge graph view on the project's Hive page. A task appears on a node when it carries the label `node:<id>` (the first 35 characters of the id), for example `node:proposal:zero-action-gravity` or `node:test:gr-limit`.
 
 ```
 python scripts/trace.py newton-quantum-correction
@@ -13,7 +13,7 @@ python scripts/trace.py proposals/zero-action-gravity/proposal.md
 python scripts/trace.py number:zag-metric-loop-g
 ```
 
-Counts: 8 approach, 25 attack, 144 cell, 21 development, 17 file, 11 note, 12 number, 618 paper, 13 proposal, 7 qg, 18 scorecard, 19 synthesis, 18 test; 2149 links.
+Counts: 8 approach, 25 attack, 144 cell, 21 development, 17 file, 11 note, 12 number, 618 paper, 13 proposal, 7 qg, 162 question, 11 requirement, 18 scorecard, 19 synthesis, 18 test; 2530 links.
 
 ## Numbers
 
