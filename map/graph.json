@@ -1080,6 +1080,11 @@
    "kind": "cell",
    "verdict": "partial"
   },
+  "development:zero-action-gravity/induced-r3": {
+   "path": "proposals/zero-action-gravity/development/induced-r3.md",
+   "label": "zero-action-gravity: the curvature-cubed term induced by matter loops",
+   "kind": "development"
+  },
   "development:zero-action-gravity/kerr": {
    "path": "proposals/zero-action-gravity/development/kerr.md",
    "label": "The exterior field of a mass and the size of the ringdown shift, for zero-action-gravity",
@@ -4147,9 +4152,9 @@
    "opened": true
   },
   "paper:hep-th/0306138": {
-   "label": "Source: Vassilevich, \"Heat kernel expansion: user's manual\"",
+   "label": "[V] Vassilevich 2003, \"Heat kernel expansion: user's manual\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:hep-th/0308055": {
    "label": "Kachru et al. 2003",
@@ -11710,6 +11715,46 @@
    "from": "cell:supergravity/weinberg-witten",
    "rel": "on",
    "to": "test:weinberg-witten"
+  },
+  {
+   "from": "development:zero-action-gravity/induced-r3",
+   "rel": "cites",
+   "to": "paper:1507.06118"
+  },
+  {
+   "from": "development:zero-action-gravity/induced-r3",
+   "rel": "cites",
+   "to": "paper:hep-th/0306138"
+  },
+  {
+   "from": "development:zero-action-gravity/induced-r3",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/induced-r3",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/induced-r3",
+   "rel": "refers",
+   "to": "test:two-loop-divergence"
+  },
+  {
+   "from": "development:zero-action-gravity/induced-r3",
+   "rel": "uses",
+   "to": "number:two-loop-coefficient"
+  },
+  {
+   "from": "development:zero-action-gravity/induced-r3",
+   "rel": "uses",
+   "to": "number:zag-metric-loop-g"
+  },
+  {
+   "from": "development:zero-action-gravity/induced-r3",
+   "rel": "uses",
+   "to": "qg:seeley_dewitt"
   },
   {
    "from": "development:zero-action-gravity/kerr",
