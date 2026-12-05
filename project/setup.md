@@ -44,7 +44,9 @@ A second scheduled task, "Open Quantum Gravity: work a task", runs at half past 
 | `survey` | map_reduce | 1, open |
 | `replication` | map_reduce | 2 |
 | `formal` | issues | 2 |
+| `synthesis` | map_reduce | 3 (since 5 December 2026; synthesis tasks moved here from `survey`) |
 | `proposals` | research_tree | 3 |
+| `development` | issues | 3 (since 5 December 2026; calculations that build a live framework, guide [development.md](development.md)) |
 | `attack` | custom:break-it | 3 |
 | `data` | pipeline | 4 |
 

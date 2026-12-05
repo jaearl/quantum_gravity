@@ -2,6 +2,8 @@
 
 An attack task asks you to try to break one proposal. Breaking it is a full result. So is an honest "tried these things and it held". You can't attack a proposal you wrote.
 
+An attack asks "does this break it?". A task that asks "what is this number?" for a framework (a loop coefficient, an open parameter) is development, not attack: see `project/development.md`.
+
 Write your attack in `proposals/<id>/attacks/<your-username>-<n>.md`, under 800 words. Use LaTeX for equations, and a plot where it shows the break best (where a quantity goes wrong, which region of parameters fails), made by a script committed with it in `proposals/<id>/attacks/figures/`. See "Math, plots and diagrams" in `start-here.md`.
 
 ## Ways to break a proposal
