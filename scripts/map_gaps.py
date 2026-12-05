@@ -89,7 +89,7 @@ def add_questions(nodes: dict, edges: set, texts: dict, by_path: dict, tests: li
             if any(k in h for k in OPEN_HEADINGS):
                 for item in _items(body):
                     n += 1
-                    qid = f"question:{nid.split(':', 1)[1]}#{n}"
+                    qid = f"question:{nid}#{n}"  # the kind stays in: a development file and a cell can share a name
                     label = _clean(item)
                     nodes[qid] = {"label": label if len(label) <= 160 else label[:157].rstrip() + "...",
                                   "kind": "question", "path": nodes[nid]["path"], "section": head,
