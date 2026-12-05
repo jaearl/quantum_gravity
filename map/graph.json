@@ -12262,6 +12262,11 @@
   {
    "from": "development:zero-action-gravity/soft-factor",
    "rel": "refers",
+   "to": "development:zero-action-gravity/kernel-poles-g16"
+  },
+  {
+   "from": "development:zero-action-gravity/soft-factor",
+   "rel": "refers",
    "to": "proposal:zero-action-gravity"
   },
   {
@@ -13572,6 +13577,11 @@
   {
    "from": "scorecard:zero-action-gravity/cosmological-constant",
    "rel": "refers",
+   "to": "development:zero-action-gravity/kernel-poles-g16"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/cosmological-constant",
+   "rel": "refers",
    "to": "development:zero-action-gravity/vacuum-term"
   },
   {
@@ -14253,6 +14263,11 @@
    "from": "scorecard:zero-action-gravity/two-loop-divergence",
    "rel": "refers",
    "to": "development:zero-action-gravity/induced-r3"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/two-loop-divergence",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/kernel-poles-g16"
   },
   {
    "from": "scorecard:zero-action-gravity/two-loop-divergence",
