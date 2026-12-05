@@ -9,8 +9,8 @@ A file shows a number it computed with a fenced block whose language is `check`:
     ```
 
 The block is plain Python. It may import the standard library's math, cmath, fractions, decimal and
-statistics, and numpy, scipy, sympy and mpmath at the versions in requirements-checks.txt
-(pip install -r requirements-checks.txt). It states each number the text gives with
+statistics, numpy, scipy, sympy and mpmath at the versions in requirements-checks.txt
+(pip install -r requirements-checks.txt), and the project's own package qg. It states each number the text gives with
 near(value, stated, rel=...) or assert. This script runs every block on its own, with a time limit,
 and fails if any assertion fails. Blocks may not read or write files or turn strings into code.
 
@@ -28,7 +28,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BLOCK = re.compile(r"^```check[ \t]*\n(.*?)^```", re.M | re.S)
-ALLOWED_IMPORTS = {"math", "cmath", "fractions", "decimal", "statistics", "numpy", "scipy", "sympy", "mpmath"}
+ALLOWED_IMPORTS = {"math", "cmath", "fractions", "decimal", "statistics", "numpy", "scipy", "sympy", "mpmath",
+                   "qg"}  # qg: the project's own tested functions (qg/README.md), changed only by coordinators
 FORBIDDEN_NAMES = {"open", "exec", "eval", "compile", "__import__", "input", "globals", "locals", "vars",
                    "getattr", "setattr", "delattr", "breakpoint", "help", "exit", "quit",
                    "sympify", "parse_expr", "lambdify"}
@@ -39,19 +40,22 @@ FORBIDDEN_ATTRS = {"load", "loads", "save", "savez", "savez_compressed", "savetx
 # Ignore PYTHON* variables and never import from the current folder, but keep user-installed packages.
 ISOLATE = ["-E", "-P"] if sys.version_info >= (3, 11) else ["-I"]
 NAMING_CALLS = {"Symbol", "symbols", "Dummy", "Function", "IndexedBase", "Idx", "MatrixSymbol", "Wild"}
-PRELUDE = '''
+PRELUDE = f'''
+import sys as _sys
+_sys.path.insert(0, {str(ROOT)!r})
+del _sys
 import math
 def near(value, stated, rel=0.01, abs=0.0):
     """True if value is within rel (fraction) or abs of the stated number; otherwise fail with both."""
     if not (math.isclose(value, stated, rel_tol=rel, abs_tol=abs)):
-        raise AssertionError(f"computed {value:.6g}, the text says {stated:.6g} (allowed: rel {rel}, abs {abs})")
+        raise AssertionError(f"computed {{value:.6g}}, the text says {{stated:.6g}} (allowed: rel {{rel}}, abs {{abs}})")
     return True
 '''
 
 
 def files_with_checks() -> list[Path]:
     out = []
-    for folder in ["constraints", "survey", "synthesis", "proposals", "replications", "sources/notes"]:
+    for folder in ["constraints", "survey", "synthesis", "proposals", "replications", "sources/notes", "qg"]:
         out += [p for p in sorted((ROOT / folder).rglob("*.md")) if p.name != "README.md"]
     return out
 

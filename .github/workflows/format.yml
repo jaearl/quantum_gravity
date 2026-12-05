@@ -24,3 +24,5 @@ jobs:
         run: python scripts/check_figures.py
       - name: Re-run every calculation shown in a check block
         run: python scripts/run_checks.py
+      - name: Test the shared functions in qg/ against published values
+        run: python -m unittest discover -s qg/tests -t .
