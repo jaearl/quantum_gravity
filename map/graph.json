@@ -1150,6 +1150,11 @@
    "label": "zero-action-gravity: the post-Newtonian parameter γ from the induced kernels",
    "kind": "development"
   },
+  "development:zero-action-gravity/ringdown-220": {
+   "path": "proposals/zero-action-gravity/development/ringdown-220.md",
+   "label": "zero-action-gravity: the 220 mode's shift, what is published and what it gives",
+   "kind": "development"
+  },
   "development:zero-action-gravity/soft-factor": {
    "path": "proposals/zero-action-gravity/development/soft-factor.md",
    "label": "The soft-graviton factor with the induced propagator, for zero-action-gravity",
@@ -2729,6 +2734,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1704.00261": {
+   "label": "Calmet & El-Menoufi 2017, \"Quantum corrections to Schwarzschild black hole\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1705.05928": {
    "label": "Konoplya & Stuchlík 2017",
    "kind": "paper",
@@ -2938,6 +2948,11 @@
    "label": "Pacilio & Brito 2018, \"Quasinormal modes of weakly charged Einstein-Maxwell-dilaton black holes\"",
    "kind": "paper",
    "opened": false
+  },
+  "paper:1808.08962": {
+   "label": "Cardoso, Kimura, Maselli & Senatore 2018, \"Black holes in an Effective Field Theory extension of GR\"",
+   "kind": "paper",
+   "opened": true
   },
   "paper:1808.08967": {
    "label": "Cicoli, de Alwis, Maharana, Muia & Quevedo 2018",
@@ -3772,6 +3787,11 @@
    "label": "Chamseddine (2025), *Hearing the Shape of the Universe: A Personal Journey in Noncommutative Geometry*",
    "kind": "paper",
    "opened": false
+  },
+  "paper:2511.11726": {
+   "label": "Rahaman 2025, \"Universality of Quasinormal-Mode Shifts from Small Nonlocal Effective Couplings\"",
+   "kind": "paper",
+   "opened": true
   },
   "paper:2512.10613": {
    "label": "Balkenhol et al. 2025, Open Journal of Astrophysics",
@@ -5629,6 +5649,41 @@
    "path": "proposals/zero-action-gravity/development/ppn-gamma.md",
    "section": "What was tried and not done",
    "text": "[1] is for the minimal scalar only; it says conformal scalars, fermions and vectors were done earlier in its refs. 5 and 6, which I did not open. The N₂ weights for those species rest on kerr.md and the projector argument."
+  },
+  "question:zero-action-gravity/ringdown-220#1": {
+   "label": "Not derived: κ. The task asked for δω/ω as numbers; they are given up to κ. I flag this as a departure from the task.",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/ringdown-220.md",
+   "section": "What was tried and not done",
+   "text": "Not derived: κ. The task asked for δω/ω as numbers; they are given up to κ. I flag this as a departure from the task."
+  },
+  "question:zero-action-gravity/ringdown-220#2": {
+   "label": "Assumed: the metric's own loop is excluded (it would add to N₂ᴸ, with a gauge-dependent weight); the hole is treated as eternal, though a real one formed fro...",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/ringdown-220.md",
+   "section": "What was tried and not done",
+   "text": "Assumed: the metric's own loop is excluded (it would add to N₂ᴸ, with a gauge-dependent weight); the hole is treated as eternal, though a real one formed from matter, a case [1] raises and leaves open; spin is ignored."
+  },
+  "question:zero-action-gravity/ringdown-220#3": {
+   "label": "Steps 1 (perturbations), 3 and the decoupling rule of Step 4 are my arguments, not checked against a paper. The Riemann⁴ coefficients for massive fields were...",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/ringdown-220.md",
+   "section": "What was tried and not done",
+   "text": "Steps 1 (perturbations), 3 and the decoupling rule of Step 4 are my arguments, not checked against a paper. The Riemann⁴ coefficients for massive fields were not looked up."
+  },
+  "question:zero-action-gravity/ringdown-220#4": {
+   "label": "One web search for a computation of quasinormal shifts from the ln □ action found none; there may be one.",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/ringdown-220.md",
+   "section": "What was tried and not done",
+   "text": "One web search for a computation of quasinormal shifts from the ln □ action found none; there may be one."
+  },
+  "question:zero-action-gravity/ringdown-220#5": {
+   "label": "The project checker was not run; the block runs in my own script.",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/ringdown-220.md",
+   "section": "What was tried and not done",
+   "text": "The project checker was not run; the block runs in my own script."
   },
   "question:zero-action-gravity/soft-factor#1": {
    "label": "Not done: the metric's own loop in the propagator and vertex; massive lines; the subleading soft terms, which loops do change [1]; an S-matrix definition in...",
@@ -14111,6 +14166,86 @@
    "to": "number:newton-quantum-coefficient"
   },
   {
+   "from": "development:zero-action-gravity/ringdown-220",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/kerr"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-220",
+   "rel": "bears-on",
+   "to": "file:proposals/zero-action-gravity/requirements.md"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-220",
+   "rel": "bears-on",
+   "to": "requirement:3"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-220",
+   "rel": "bears-on",
+   "to": "scorecard:zero-action-gravity/kerr-ringdown"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-220",
+   "rel": "bears-on",
+   "to": "test:kerr-ringdown"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-220",
+   "rel": "cites",
+   "to": "paper:1704.00261"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-220",
+   "rel": "cites",
+   "to": "paper:1808.08962"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-220",
+   "rel": "cites",
+   "to": "paper:2511.11726"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-220",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-220",
+   "rel": "raises",
+   "to": "question:zero-action-gravity/ringdown-220#1"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-220",
+   "rel": "raises",
+   "to": "question:zero-action-gravity/ringdown-220#2"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-220",
+   "rel": "raises",
+   "to": "question:zero-action-gravity/ringdown-220#3"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-220",
+   "rel": "raises",
+   "to": "question:zero-action-gravity/ringdown-220#4"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-220",
+   "rel": "raises",
+   "to": "question:zero-action-gravity/ringdown-220#5"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-220",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-220",
+   "rel": "refers",
+   "to": "test:kerr-ringdown"
+  },
+  {
    "from": "development:zero-action-gravity/soft-factor",
    "rel": "bears-on",
    "to": "requirement:10"
@@ -16434,6 +16569,31 @@
    "from": "question:zero-action-gravity/ppn-gamma#5",
    "rel": "refers",
    "to": "development:zero-action-gravity/kerr"
+  },
+  {
+   "from": "question:zero-action-gravity/ringdown-220#1",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:zero-action-gravity/ringdown-220#2",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:zero-action-gravity/ringdown-220#3",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:zero-action-gravity/ringdown-220#4",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:zero-action-gravity/ringdown-220#5",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
   },
   {
    "from": "question:zero-action-gravity/soft-factor#1",
