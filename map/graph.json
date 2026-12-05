@@ -1100,6 +1100,11 @@
    "label": "The soft-graviton factor with the induced propagator, for zero-action-gravity",
    "kind": "development"
   },
+  "development:zero-action-gravity/superradiance": {
+   "path": "proposals/zero-action-gravity/development/superradiance.md",
+   "label": "Black-hole superradiance and the hidden scalars of zero-action-gravity",
+   "kind": "development"
+  },
   "development:zero-action-gravity/vacuum-term": {
    "path": "proposals/zero-action-gravity/development/vacuum-term.md",
    "label": "Does the induced 1/ℓ⁴ vacuum term gravitate? For zero-action-gravity",
@@ -1720,6 +1725,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1004.3558": {
+   "label": "[E] Arvanitaki & Dubovsky 2011, \"Exploring the String Axiverse with Precision Black Hole Physics\"",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:1005.1188": {
    "label": "Buck, Fairbairn & Sakellariadou 2010, \"Inflation in models with Conformally Coupled Scalar fields: An application to the Noncommutative Spectral Action\"",
    "kind": "paper",
@@ -2302,6 +2312,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:1411.2263": {
+   "label": "[A] Arvanitaki, Baryakhtar & Huang 2015, \"Discovering the QCD Axion with Black Holes and Gravitational Waves\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1411.6513": {
    "label": "Belenchia, Benincasa & Liberati 2014, \"Nonlocal Scalar Quantum Field Theory from Causal Sets\"",
    "kind": "paper",
@@ -2334,6 +2349,11 @@
   },
   "paper:1501.05848": {
    "label": "Eichhorn 2015",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1501.06570": {
+   "label": "[D] Brito, Cardoso & Pani, \"Superradiance\"",
    "kind": "paper",
    "opened": true
   },
@@ -2737,6 +2757,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1805.02016": {
+   "label": "[B] Stott & Marsh 2018, \"Black Hole Spin Constraints on the Mass Spectrum and Number of Axion-like Fields\"",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:1805.09027": {
    "label": "Jurić, Poulain & Wallet (2019), *Vacuum energy and the cosmological constant problem in κ-Poincaré invariant field theories*",
    "kind": "paper",
@@ -3078,6 +3103,11 @@
   },
   "paper:2011.01953": {
    "label": "Heydeman, Iliesiu, Turiaci & Zhao 2020, \"The statistical mechanics of near-BPS black holes\"",
+   "kind": "paper",
+   "opened": false
+  },
+  "paper:2011.06010": {
+   "label": "[C] Ng, Vitale, Hannuksela & Li 2021, \"Constraints on ultralight scalar bosons within black hole spin measurements from LIGO-Virgo's GWTC-2\"",
    "kind": "paper",
    "opened": false
   },
@@ -11868,6 +11898,46 @@
    "from": "development:zero-action-gravity/soft-factor",
    "rel": "uses",
    "to": "number:zag-metric-loop-g"
+  },
+  {
+   "from": "development:zero-action-gravity/superradiance",
+   "rel": "cites",
+   "to": "paper:1004.3558"
+  },
+  {
+   "from": "development:zero-action-gravity/superradiance",
+   "rel": "cites",
+   "to": "paper:1411.2263"
+  },
+  {
+   "from": "development:zero-action-gravity/superradiance",
+   "rel": "cites",
+   "to": "paper:1501.06570"
+  },
+  {
+   "from": "development:zero-action-gravity/superradiance",
+   "rel": "cites",
+   "to": "paper:1805.02016"
+  },
+  {
+   "from": "development:zero-action-gravity/superradiance",
+   "rel": "cites",
+   "to": "paper:2011.06010"
+  },
+  {
+   "from": "development:zero-action-gravity/superradiance",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/superradiance",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/superradiance",
+   "rel": "refers",
+   "to": "test:kerr-ringdown"
   },
   {
    "from": "development:zero-action-gravity/vacuum-term",
