@@ -4,13 +4,12 @@
 - framework: zero-action-gravity, revision 4
 
 ## Basis
-`proposals/zero-action-gravity/proposal.md` says "`gr-limit`, `graviton-mass`, `inverse-square-short-range`: G and the spin-2 pole derived at one loop about flat space." γ and β are not computed. Partial holds under `project/framework-cell.md`, in a special case: the one-loop truncation of rule 2.
+`proposals/zero-action-gravity/proposal.md` says "`gr-limit`, `graviton-mass`, `inverse-square-short-range`: G and the spin-2 pole derived at one loop about flat space." γ is now derived at first order; β is not. Partial holds under `project/framework-cell.md`, in a special case: the one-loop truncation of rule 2.
 
-- **Derived.** The induced action contains ∫√−g R with 1/G = (N₁ − g)/(12πℓ²) ("Newton's constant"): matter's part from the heat-kernel weights 1 : 1 : −4 of the proposal's [1, Table 1] and [2, Eq. 15], the metric's part g. Revision 4 takes g = 16 from `attacks/codinhood-5.md`, which (Sec. 1) computes g = 16 for the unimodular rule from two determinants, in a check block, and argues it holds in any gauge (Sec. 2). The field equations are the tracefree Einstein equations (attack 5, Sec. 2).
+- **Derived.** The induced action contains ∫√−g R with 1/G = (N₁ − g)/(12πℓ²) ("Newton's constant"): matter's part from the heat-kernel weights 1 : 1 : −4 of the proposal's [1, Table 1] and [2, Eq. 15], the metric's part g. Revision 4 takes g = 16 from `attacks/codinhood-5.md`, (Sec. 1: two determinants; Sec. 2: any gauge). The field equations are the tracefree Einstein equations (attack 5, Sec. 2).
 - **Put in.** All matter couples to one metric by construction (rule 2). That a classical space-time dominates is "**assumed, not computed**" (rule 3).
-- **Not derived.** γ, β, the Newtonian potential as a calculation, orbital decay. The proposal says so.
-
-No attack reports a conflict with a weak-field bound.
+- **Derived since.** At first order in the mass, with matter loops: γ − 1 = −(N₂/90 + S/18)(l_P/r)²/π, S = Σ(1 − 6ξ)² (`development/ppn-gamma.md`, Steps 2–4; the S term conditional on the spin-0 mode; the metric's own loop not included), below 10⁻⁸⁷ at the Sun against Cassini's (2.1 ± 2.3) × 10⁻⁵.
+- **Not derived.** β, orbital decay.
 
 ## What the test asks
 `constraints/gr-limit.md`: take the low-energy limit and derive the Newtonian limit, γ − 1, β − 1, orbital decay, and the links to the wave, coupling and black-hole tests. "Partial: the equations' form is found but G, the matter coupling or the vacuum is put in by hand."
@@ -40,15 +39,15 @@ G is positive only for content with N₁ > g. The minimal Standard Model fails t
 
 1. **G, the vacuum or the matter coupling is put in.** Partly past: G is computed from ℓ and the field content. But ℓ is not given by anything (assumption 2), so one free scale is traded for another, and the matter coupling is still an input.
 2. **Nobody shows a classical space-time comes out of the sum.** Not past: assumed.
-3. **No weak-field number.** Not past.
+3. **No weak-field number.** Partly past: γ, at the order above.
 4. **Extra long-range fields removed by hand.** The metric sector has none below the cutoff for content meeting the condition; the hidden scalars are extra long-range fields whose decoupling from matter is assumed (see the `equivalence-principle` cell).
 
 ## What would change the verdict
-- **Up to reproduces:** γ and β derived from the induced action with its C² and R² terms at the computed coefficients, the Newtonian potential with its short-distance form, orbital decay, and a demonstration that the metric integral is dominated by a classical four-dimensional space-time.
-- **Down to in-tension:** an induced R² or C² term, at the coefficients the content fixes, giving a Yukawa correction or a value of γ outside the Cassini bound; or g, recomputed with the induced propagator (accepted result of task 2840: 20 to 30 near the boundary), exceeding N₁ for every content otherwise allowed.
+- **Up to reproduces:** β and the metric loop's part of γ, orbital decay, and a demonstration that the metric integral is dominated by a classical four-dimensional space-time.
+- **Down to in-tension:** an induced R² or C² term, at the coefficients the content fixes, giving a Yukawa correction (γ is not: `ppn-gamma.md`); or g, recomputed with the induced propagator (accepted result of task 2840: 20 to 30 near the boundary), exceeding N₁ for every content otherwise allowed.
 
 ## Sources
-- `proposals/zero-action-gravity/proposal.md` (revision 4)
+- `proposals/zero-action-gravity/proposal.md` (revision 4), `development/ppn-gamma.md` (Result, Steps 2–4)
 - `proposals/zero-action-gravity/attacks/codinhood-1.md` to `codinhood-7.md` (1–4: headers only; 5–7 in full)
 - `constraints/gr-limit.md` (Statement and test sections), `synthesis/gr-limit.md` (shared failures and requirements), `project/framework-cell.md`
 - The summary of task 2840's accepted result, as shown on RisingHive (no file in the repository yet).

@@ -21,7 +21,7 @@ The framework `proposals/zero-action-gravity/proposal.md` (revision 4) scored ag
 | `entropy-bounds` | consistent | a light-sheet entropy defined in the framework; or the horizon case with every share derived | |
 | `bh-unitarity` | not-addressed | a state space (none constructed) | |
 | `hawking-temperature` | not-addressed | temperature and flux with the cutoff in place | 3129 |
-| `tensor-modes` | not-addressed | early universe; limits on the hidden scalars | 3135 |
+| `tensor-modes` | not-addressed | a source of inflation and a spectrum; the hidden scalars' mass range fixed (`development/hidden-scalars.md`) | 3135 |
 
 **Tally:** 8 partial, 7 consistent, 3 not-addressed; none reproduces, none in tension. For comparison, no published approach reproduces any test outright either (`synthesis/README.md`).
 
