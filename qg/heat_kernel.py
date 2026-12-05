@@ -10,7 +10,9 @@ x = Q^2 s is the momentum in units of the proper-time cutoff. Needs mpmath.
     scalar F = f_Ric/2;  Dirac F = 2 f_Ric - f_Om;  vector (with ghosts) F = f_Ric + f/4 - 2 f_Om
 
 F(0) is 1/120, -1/20 and 1/10: the scalar and vector values are the trace-anomaly c of qg.anomaly;
-the Dirac value carries the fermion loop's sign (its magnitude 6/120 is the Dirac c).
+the Dirac value is that of the squared Dirac operator, and the fermion loop's sign turns it into
++6/120, the Dirac c (board post 1953; Sen arXiv:1205.0971 Eq. 2.27 shows the same in the Riem^2 weight).
+No number depends on the sign: L_i(q) divides by F_i(0).
 """
 import mpmath as mp
 

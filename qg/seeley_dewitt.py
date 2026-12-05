@@ -30,9 +30,11 @@ Vassilevich's Table 1 gives the same a_4 as (Eq. 4.35)
     a_4(x) = (1 / 2880 pi^2) [a C^2 + b (Ric^2 - R^2/3) + c box R + d R^2],
 with rows (a, b, c, d): spin 0 (1, 1, 30 xi - 6, 90 (xi - 1/6)^2), spin 1/2 (-7/2, -11, 6, 0),
 spin 1 (-13, 62, 18, 0). table_row reproduces a, b and d from Eq. 4.28. For the box R column Eq. 4.28 with
-the E above gives 6 - 30 xi, -6 and -18: Table 1 times minus one in all three rows. I have not resolved
-that sign (the table is taken from Christensen and Duff, whose curvature convention may differ); box R is
-a total derivative and nothing in the project uses it. table_row returns the Eq. 4.28 value.
+the E above gives 6 - 30 xi, -6 and -18: Table 1 times minus one in all three rows. Duff, arXiv:hep-th/9308075,
+Eq. 16, sides with Eq. 4.28: for the conformal Laplacian it gives +1/180 for box R, as Eq. 4.28 does at
+xi = 1/6 (board post 1953). So Table 1's c column has the opposite sign or a misprint (it is copied from
+Christensen and Duff, not opened). box R is a total derivative and nothing in the project uses it.
+table_row returns the Eq. 4.28 value.
 """
 from fractions import Fraction
 
