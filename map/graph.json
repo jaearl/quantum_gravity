@@ -1080,6 +1080,11 @@
    "kind": "cell",
    "verdict": "partial"
   },
+  "development:zero-action-gravity/cone-entropy": {
+   "path": "proposals/zero-action-gravity/development/cone-entropy.md",
+   "label": "zero-action-gravity: horizon entropy on the cone, species by species",
+   "kind": "development"
+  },
   "development:zero-action-gravity/hawking-temperature": {
    "path": "proposals/zero-action-gravity/development/hawking-temperature.md",
    "label": "Hawking flux and temperature with the proper-time cutoff in place, for zero-action-gravity",
@@ -4365,9 +4370,9 @@
    "opened": true
   },
   "paper:hep-th/9503016": {
-   "label": "Kabat 1995",
+   "label": "Kabat 1995, \"Black hole entropy and entropy of entanglement\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:hep-th/9506066": {
    "label": "Larsen & Wilczek 1995",
@@ -11808,6 +11813,51 @@
    "from": "cell:supergravity/weinberg-witten",
    "rel": "on",
    "to": "test:weinberg-witten"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-entropy",
+   "rel": "cites",
+   "to": "paper:1104.3712"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-entropy",
+   "rel": "cites",
+   "to": "paper:hep-th/9503016"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-entropy",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-entropy",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-entropy",
+   "rel": "refers",
+   "to": "proposal:sector-entropy-positivity"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-entropy",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-entropy",
+   "rel": "refers",
+   "to": "test:bh-entropy"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-entropy",
+   "rel": "refers",
+   "to": "test:newton-quantum-correction"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-entropy",
+   "rel": "uses",
+   "to": "number:zag-metric-loop-g"
   },
   {
    "from": "development:zero-action-gravity/hawking-temperature",
