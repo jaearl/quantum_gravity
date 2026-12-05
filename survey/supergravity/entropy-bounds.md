@@ -17,7 +17,7 @@
 3. Heydeman, Iliesiu, Turiaci & Zhao 2020, "The statistical mechanics of near-BPS black holes", arXiv:2011.01953. Abstract opened.
 4. Kallosh, Linde, Ortín, Peet & Van Proeyen 1992, "Supersymmetry as a Cosmic Censor", arXiv:hep-th/9205027. Abstract opened.
 5. Green, Ooguri & Schwarz 2007, "Decoupling Supergravity from the Superstring", arXiv:0704.0777. Abstract opened.
-6. Sen 2012, "Logarithmic Corrections to Schwarzschild and Other Non-extremal Black Hole Entropy in Different Dimensions", arXiv:1205.0971, footnote 6. Opened in part.
+6. Sen 2012, "Logarithmic Corrections to Schwarzschild and Other Non-extremal Black Hole Entropy in Different Dimensions", arXiv:1205.0971, footnote 6. **Opened** in part.
 
 Searched on 1 December 2026: INSPIRE titles with "supergravity" and "entropy bound": none. Not a full-text search.
 

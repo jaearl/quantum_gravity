@@ -24,7 +24,7 @@
 4. Tawfik, Diab & Abou El Dahab 2016, arXiv:1603.09667. Abstract opened.
 5. Arai, Sibiryakov & Urakawa 2018, arXiv:1803.01352. Abstract opened.
 6. Yamamoto, Kobayashi & Nakamura 2009, arXiv:0907.1549. Abstract opened.
-7. Takahashi & Soda 2009, arXiv:0904.0554v3, Sec. IV, conclusion. Opened in part.
+7. Takahashi & Soda 2009, arXiv:0904.0554v3, Sec. IV, conclusion. **Opened** in part.
 
 Searched on 1 December 2026: INSPIRE titles, plus the reviewer's searches, which found [4]–[6]. Not exhaustive.
 

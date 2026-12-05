@@ -14,8 +14,8 @@
 **The cost of (d).** The entry says this escape must pass `gw-speed`, `equivalence-principle` and Lorentz tests. The cells for those are separate. At low energy the theory is meant to be nearly Lorentz invariant, so how strongly the theorem bites there is a matter of degree. I found no one who has worked it out.
 
 ## Sources
-1. Hořava 2009, arXiv:0901.3775. Opened in part.
-2. Xu & Hořava 2010, arXiv:1003.0009v1, introduction. Opened in part.
+1. Hořava 2009, arXiv:0901.3775. **Opened** in part.
+2. Xu & Hořava 2010, arXiv:1003.0009v1, introduction. **Opened** in part.
 3. Sotiriou 2010, arXiv:1010.3218 (review). Searched.
 4. Mukohyama 2010, arXiv:1007.5199 (review). Searched.
 5. Wang 2017, arXiv:1701.06087 (review). Searched.

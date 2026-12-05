@@ -10,9 +10,9 @@
 **Against the entry.** Equal speeds pass automatically. Shown only for the spectral action's massless mode, flat space, linear order: partial.
 
 ## Sources
-1. Nelson, Ochoa & Sakellariadou 2010, "Gravitational Waves in the Spectral Action of Noncommutative Geometry", arXiv:1005.4276v1, abstract, Secs. III–V. Opened in part.
+1. Nelson, Ochoa & Sakellariadou 2010, "Gravitational Waves in the Spectral Action of Noncommutative Geometry", arXiv:1005.4276v1, abstract, Secs. III–V. **Opened** in part.
 2. Nelson, Ochoa & Sakellariadou 2010, "Constraining the Noncommutative Spectral Action via Astrophysical Observations", arXiv:1005.4279v2, Eqs. 2–4, 11, Table II, conclusions. Opened.
-3. Jenks, Yagi & Alexander 2020, "Probing Noncommutative Gravity with Gravitational Wave and Binary Pulsar Observations", arXiv:2007.09714v1, abstract, Secs. I–II. Opened in part.
+3. Jenks, Yagi & Alexander 2020, "Probing Noncommutative Gravity with Gravitational Wave and Binary Pulsar Observations", arXiv:2007.09714v1, abstract, Secs. I–II. **Opened** in part.
 4. Song, Li, Lyu, Zhu, Wang & Ji 2025, "Gravitational-wave constraints on noncommutative spacetime from GW190814", arXiv:2507.23442v3 (Phys. Rev. D 113, 064028). Abstract opened.
 5. Mercati & Sergola 2018, "Light Cone in a Quantum Spacetime", arXiv:1810.08134. Abstract opened.
 6. Aschieri, Borowiec & Pachoł 2020, "Dispersion Relations in κ-Noncommutative Cosmology", arXiv:2009.01051. Abstract opened.

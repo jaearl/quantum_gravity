@@ -18,12 +18,12 @@ These are order-of-magnitude statements. The entry's equivalent, an exchange mas
 **Against the entry.** Passing is possible by choosing M⋆ above a few meV; it isn't derived. Consistent.
 
 ## Sources
-1. Liberati, Maccione & Sotiriou 2012, arXiv:1207.0670v2, introduction. Opened in part.
-2. Gümrükçüoğlu, Saravani & Sotiriou 2017, arXiv:1711.08845v2, Sec. III. Opened in part.
-3. Vernieri & Sotiriou 2011, arXiv:1112.3385v2, Sec. II. Opened in part.
-4. Pospelov & Shang 2010, arXiv:1010.5249v3, closing comments. Opened in part.
-5. Blas, Pujolàs & Sibiryakov 2010, arXiv:1007.3503. Opened in part.
-6. Kimpton & Padilla 2010, arXiv:1003.5666. Opened in part.
+1. Liberati, Maccione & Sotiriou 2012, arXiv:1207.0670v2, introduction. **Opened** in part.
+2. Gümrükçüoğlu, Saravani & Sotiriou 2017, arXiv:1711.08845v2, Sec. III. **Opened** in part.
+3. Vernieri & Sotiriou 2011, arXiv:1112.3385v2, Sec. II. **Opened** in part.
+4. Pospelov & Shang 2010, arXiv:1010.5249v3, closing comments. **Opened** in part.
+5. Blas, Pujolàs & Sibiryakov 2010, arXiv:1007.3503. **Opened** in part.
+6. Kimpton & Padilla 2010, arXiv:1003.5666. **Opened** in part.
 
 Searched on 1 December 2026: INSPIRE titles for Hořava or Lifshitz gravity with "inverse square": none. Not exhaustive.
 

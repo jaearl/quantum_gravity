@@ -14,8 +14,8 @@
 ## Sources
 1. McGady & Rodina 2014, arXiv:1311.2938v2. Abstract opened.
 2. Green, Ooguri & Schwarz 2007, arXiv:0704.0777. Abstract opened.
-3. Farakos et al. 2012, "A New Class of Four-Dimensional N = 1 Supergravity with Non-minimal Derivative Couplings", arXiv:1202.3780v2, abstract, Sec. 4. Opened in part.
-4. Gong, Papantonopoulos & Yi 2018, "Constraints on scalar–tensor theory of gravity by the recent observational results on gravitational waves", Eur. Phys. J. C, arXiv:1711.04102, Eqs. 8–11. Opened in part.
+3. Farakos et al. 2012, "A New Class of Four-Dimensional N = 1 Supergravity with Non-minimal Derivative Couplings", arXiv:1202.3780v2, abstract, Sec. 4. **Opened** in part.
+4. Gong, Papantonopoulos & Yi 2018, "Constraints on scalar–tensor theory of gravity by the recent observational results on gravitational waves", Eur. Phys. J. C, arXiv:1711.04102, Eqs. 8–11. **Opened** in part.
 
 Searched on 1 December 2026: INSPIRE titles with "supergravity" and "gravitational waves" (ten; none on speed in the titles seen) or "Lorentz violation" (none). The reviewer found [3] and [4]. Not exhaustive.
 

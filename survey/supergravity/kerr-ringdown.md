@@ -15,7 +15,7 @@
 - [5]: mergers in the same class of theories are difficult to distinguish from general relativity for small charges.
 
 ## Sources
-1. Charles & Larsen 2015, "Universal Corrections to Non-Extremal Black Hole Entropy in N ≥ 2 Supergravity", arXiv:1505.01156, abstract, Sec. 2. Opened in part.
+1. Charles & Larsen 2015, "Universal Corrections to Non-Extremal Black Hole Entropy in N ≥ 2 Supergravity", arXiv:1505.01156, abstract, Sec. 2. **Opened** in part.
 2. Dias, Godazgar & Santos 2015, "Linear mode stability of Kerr-Newman and its quasinormal modes", arXiv:1501.04625. Abstract and introduction opened.
 3. Ferrari, Pauri & Piazza 2000, "Quasi-normal modes of charged, dilaton black holes", arXiv:gr-qc/0005125. Abstract opened.
 4. Pacilio & Brito 2018, "Quasinormal modes of weakly charged Einstein-Maxwell-dilaton black holes", arXiv:1807.09081. Abstract opened.

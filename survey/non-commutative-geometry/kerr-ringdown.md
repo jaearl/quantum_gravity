@@ -8,11 +8,11 @@
 **Spectral action (Connes' strand).** I found no ringdown calculation. [5], on the theory's linear stability, says its vacuum equations reduce to Einstein's; if so Kerr's modes are unchanged (inference).
 
 ## Sources
-1. Herceg, Jurić, Naveena Kumara, Samsarov, Smolić & Gupta 2026, "Imprints of quantum space in the ringdown phase of Kerr black holes", arXiv:2611.30391v1, Secs. II, VI.2–VII. Opened in part (Table 1 not read).
+1. Herceg, Jurić, Naveena Kumara, Samsarov, Smolić & Gupta 2026, "Imprints of quantum space in the ringdown phase of Kerr black holes", arXiv:2611.30391v1, Secs. II, VI.2–VII. **Opened** in part (Table 1 not read).
 2. Same first five authors 2025, "Noncommutative quasinormal modes of Schwarzschild black hole", arXiv:2409.01402v4, JHEP 05 (2025) 083. Abstract and Secs. I–II opened.
-3. Same authors 2025, "Noncommutative Quasinormal Modes and the Violation of Isospectrality", arXiv:2503.15181v1, Sec. 4, Tables 3–5. Opened in part.
-4. Batic & Dutykh 2024, "Quasinormal Modes in Noncommutative Schwarzschild Black Holes: A Spectral Analysis", arXiv:2406.03353v2, Eur. Phys. J. C 84, 622, abstract, Secs. I–II. Opened in part.
-5. Sakellariadou & Watcharangkool 2016, "Linear stability of noncommutative spectral geometry", arXiv:1601.06397v1, Phys. Rev. D 93, 064034, abstract. Opened in part.
+3. Same authors 2025, "Noncommutative Quasinormal Modes and the Violation of Isospectrality", arXiv:2503.15181v1, Sec. 4, Tables 3–5. **Opened** in part.
+4. Batic & Dutykh 2024, "Quasinormal Modes in Noncommutative Schwarzschild Black Holes: A Spectral Analysis", arXiv:2406.03353v2, Eur. Phys. J. C 84, 622, abstract, Secs. I–II. **Opened** in part.
+5. Sakellariadou & Watcharangkool 2016, "Linear stability of noncommutative spectral geometry", arXiv:1601.06397v1, Phys. Rev. D 93, 064034, abstract. **Opened** in part.
 6. Nicolini, Smailagic & Spallucci 2005, "Noncommutative geometry inspired Schwarzschild black hole", arXiv:gr-qc/0510112. Abstract opened.
 
 Searched 2 December 2026 by web search; coverage is partial. κ-Minkowski: only a BTZ scalar study seen (arXiv:1505.04068, not opened).

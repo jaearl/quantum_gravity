@@ -21,7 +21,7 @@
 1. Deser, Kay & Stelle 1977, arXiv:1506.03757. Abstract opened.
 2. Bern et al. 2007, arXiv:hep-th/0702112. Abstract opened.
 3. Bern et al. 2009, arXiv:0905.2326. Abstract opened.
-4. Bern et al. 2018, arXiv:1804.09311, abstract, introduction. Opened in part.
+4. Bern et al. 2018, arXiv:1804.09311, abstract, introduction. **Opened** in part.
 5. Bern et al. 2013, arXiv:1309.2498. Abstract opened.
 6. Bern, Davies & Dennen 2014, arXiv:1409.3089. Abstract opened.
 7. Kallosh 2011, arXiv:1104.5480. Abstract opened.

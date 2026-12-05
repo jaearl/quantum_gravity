@@ -6,9 +6,9 @@
 For α = β = 0 (couplings singled out by gravitational-wave, solar-system and moving-black-hole constraints), odd and even metric perturbations of the static black hole obey general relativity's equations, so their quasinormal frequencies coincide [1]. Exact Kerr-type rotating solutions exist for the low-energy action without the aᵢaⁱ term [2]; they differ from Kerr through η = √(κξ) − 1, and Kerr itself solves the equations at η = 0 for any λ. On that metric only test-scalar modes are computed [3]: at a/M = 0.9 the 220 frequency responds as d(Mω)/dη = 0.467, or δf/f ≈ 0.6η (computed). The results join at η = 0, gravity at light's speed, where [1]'s theory sits (inference): the rotating background can be Kerr, but tensor modes on it, with the khronon, I did not find computed. So the entry's tensor 220 mode is derived only for zero spin.
 
 ## Sources
-1. Franchini, Herrero-Valea & Barausse 2021, "The relation between general relativity and a class of Hořava gravity theories", arXiv:2103.00929v2, Secs. IV–V. Opened in part.
-2. Devecioğlu & Park 2024, "Rotating Black Holes in a Viable Lorentz-Violating Gravity", arXiv:2402.02253v3, Eqs. 1–12, 42. Opened in part.
-3. Guo, Liu & Liu 2026, "Quasinormal Modes of a Rotating Hořava Black Hole", arXiv:2610.38428v1, Secs. I–II, VI–VII. Opened in part.
+1. Franchini, Herrero-Valea & Barausse 2021, "The relation between general relativity and a class of Hořava gravity theories", arXiv:2103.00929v2, Secs. IV–V. **Opened** in part.
+2. Devecioğlu & Park 2024, "Rotating Black Holes in a Viable Lorentz-Violating Gravity", arXiv:2402.02253v3, Eqs. 1–12, 42. **Opened** in part.
+3. Guo, Liu & Liu 2026, "Quasinormal Modes of a Rotating Hořava Black Hole", arXiv:2610.38428v1, Secs. I–II, VI–VII. **Opened** in part.
 4. Devecioğlu & Park 2026, "Rotating Black Holes from Scaling Transformations in Horava Gravity", arXiv:2611.30337v2. Abstract opened.
 5. Lee & Myung 2011, arXiv:1110.0574. Abstract opened.
 6. Varghese & Kuriakose 2009, arXiv:0909.4944v3. Abstract opened.

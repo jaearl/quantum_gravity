@@ -12,7 +12,7 @@
 **Against the entry.** Horizon cases are "partial". The claimed evasion at high energy would be a "fail" only with a controlled entropy on a genuine light-sheet, and none is given. Partial.
 
 ## Sources
-1. Hořava 2009, arXiv:0901.3775, conclusions, Eq. 4.1. Opened in part.
+1. Hořava 2009, arXiv:0901.3775, conclusions, Eq. 4.1. **Opened** in part.
 2. Cai, Cao & Ohta 2009, arXiv:0905.0751v3. Abstract opened.
 3. Berglund, Bhattacharyya & Mattingly 2012, arXiv:1202.4497. Abstract opened.
 4. Pradhan 2016, arXiv:1605.01186. Abstract opened.

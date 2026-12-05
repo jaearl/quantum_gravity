@@ -14,11 +14,11 @@
 **Against the entry.** The spectrum half is found (two massless tensor modes, plus an extra mode). The coupling half isn't. The entry says a helicity-2 mode "with couplings not computed" is not enough, hence partial.
 
 ## Sources
-1. Hořava 2009, arXiv:0901.3775, linearised analysis. Opened in part.
+1. Hořava 2009, arXiv:0901.3775, linearised analysis. **Opened** in part.
 2. Blas, Pujolàs & Sibiryakov 2009, arXiv:0909.3525. Abstract opened.
-3. Blas, Pujolàs & Sibiryakov 2010, arXiv:1007.3503, Secs. 5.1, 5.4. Opened in part.
-4. Sotiriou 2010, arXiv:1010.3218, Secs. on linearisation and conclusions. Opened in part.
-5. Gümrükçüoğlu, Saravani & Sotiriou 2017, arXiv:1711.08845. Opened in part.
+3. Blas, Pujolàs & Sibiryakov 2010, arXiv:1007.3503, Secs. 5.1, 5.4. **Opened** in part.
+4. Sotiriou 2010, arXiv:1010.3218, Secs. on linearisation and conclusions. **Opened** in part.
+5. Gümrükçüoğlu, Saravani & Sotiriou 2017, arXiv:1711.08845. **Opened** in part.
 6. Bellorín, Bórquez & Droguett 2022, arXiv:2212.14079. Abstract opened.
 
 Searched on 1 December 2026: titles on INSPIRE for Hořava or Lifshitz gravity, 25 terms; none names a soft theorem. Not a full-text search.

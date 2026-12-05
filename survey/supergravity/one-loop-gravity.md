@@ -12,8 +12,8 @@
 **Against the entry.** No source fits realistic matter into N ≥ 5 multiplets; with separate matter multiplets, N = 1 and N = 4 fail at one loop. The passing cases aren't our universe: partial.
 
 ## Sources
-1. Deser, Kay & Stelle 1977, "Renormalizability Properties of Supergravity", Phys. Rev. Lett. 38, 527; reposted as arXiv:1506.03757, abstract and section "Extended supergravity". Opened in part.
-2. Bern, Davies & Dennen 2013, "The Ultraviolet Structure of Half-Maximal Supergravity with Matter Multiplets at Two and Three Loops", arXiv:1305.4876, abstract and introduction. Opened in part.
+1. Deser, Kay & Stelle 1977, "Renormalizability Properties of Supergravity", Phys. Rev. Lett. 38, 527; reposted as arXiv:1506.03757, abstract and section "Extended supergravity". **Opened** in part.
+2. Bern, Davies & Dennen 2013, "The Ultraviolet Structure of Half-Maximal Supergravity with Matter Multiplets at Two and Three Loops", arXiv:1305.4876, abstract and introduction. **Opened** in part.
 3. Bern, Davies, Dennen & Huang 2012, "Ultraviolet Cancellations in Half-Maximal Supergravity as a Consequence of the Double-Copy Structure", arXiv:1209.2472. Abstract opened.
 4. Bern, Edison, Kosower & Parra-Martinez 2017, "Curvature-Squared Multiplets, Evanescent Effects and the U(1) Anomaly in N = 4 Supergravity", arXiv:1706.01486. Abstract opened.
 5. Kallosh 2016, "Cancellation of Conformal and Chiral Anomalies in N ≥ 5 supergravities", arXiv:1612.08978. Abstract opened.

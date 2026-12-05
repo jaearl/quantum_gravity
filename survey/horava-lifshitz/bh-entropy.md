@@ -17,7 +17,7 @@
 1. Cai, Cao & Ohta 2009, arXiv:0905.0751v3. Abstract opened.
 2. Barausse, Jacobson & Sotiriou 2011, arXiv:1104.2889. Abstract opened.
 3. Berglund, Bhattacharyya & Mattingly 2012, "Mechanics of universal horizons", arXiv:1202.4497. Abstract opened.
-4. Berglund, Bhattacharyya & Mattingly 2012, arXiv:1210.4940, abstract and introduction. Opened in part.
+4. Berglund, Bhattacharyya & Mattingly 2012, arXiv:1210.4940, abstract and introduction. **Opened** in part.
 5. Michel & Parentani 2015, arXiv:1505.00332. Abstract opened.
 6. Blas & Sibiryakov 2011, arXiv:1110.2195v2. Abstract opened.
 7. Pradhan 2016, arXiv:1605.01186. Abstract opened.

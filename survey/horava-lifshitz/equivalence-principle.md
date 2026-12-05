@@ -16,13 +16,13 @@
 **Against the entry.** No source gives η(Ti, Pt) or the scalar's charge for a material. The entry's automatic pass (universal metric coupling) is an assumption that critics say loops spoil. Contested.
 
 ## Sources
-1. Sotiriou, Visser & Weinfurtner 2009, arXiv:0905.2798, closing discussion. Opened in part.
-2. Blas & Sanctuary 2011, arXiv:1105.5149, action section. Opened in part.
-3. Yagi, Blas, Barausse & Yunes 2013, arXiv:1311.7144, Secs. on the action and the strong principle. Opened in part.
-4. Kimpton & Padilla 2010, arXiv:1003.5666v2, abstract and conclusions. Opened in part.
-5. Sotiriou 2010, arXiv:1010.3218v2, conclusions. Opened in part.
-6. Pospelov & Shang 2010, arXiv:1010.5249v3, introduction and closing comments. Opened in part.
-7. Gümrükçüoğlu, Saravani & Sotiriou 2017, arXiv:1711.08845v2. Opened in part.
+1. Sotiriou, Visser & Weinfurtner 2009, arXiv:0905.2798, closing discussion. **Opened** in part.
+2. Blas & Sanctuary 2011, arXiv:1105.5149, action section. **Opened** in part.
+3. Yagi, Blas, Barausse & Yunes 2013, arXiv:1311.7144, Secs. on the action and the strong principle. **Opened** in part.
+4. Kimpton & Padilla 2010, arXiv:1003.5666v2, abstract and conclusions. **Opened** in part.
+5. Sotiriou 2010, arXiv:1010.3218v2, conclusions. **Opened** in part.
+6. Pospelov & Shang 2010, arXiv:1010.5249v3, introduction and closing comments. **Opened** in part.
+7. Gümrükçüoğlu, Saravani & Sotiriou 2017, arXiv:1711.08845v2. **Opened** in part.
 
 Searched on 1 December 2026: INSPIRE titles for Hořava or Lifshitz gravity with "equivalence principle": none; the text of 52 downloaded papers.
 

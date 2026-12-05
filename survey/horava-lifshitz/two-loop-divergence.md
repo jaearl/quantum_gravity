@@ -6,15 +6,15 @@
 Anisotropic scaling with z = 3 makes the theory power-counting renormalisable [1], with counterterms that include the kinetic terms (K²'s coefficient can run) as well as spatial-curvature terms. Projectable Hořava gravity is proved perturbatively renormalisable, with local, marginal or relevant counterterms [2], so divergences at two loops and beyond are absorbed by finitely many couplings, as the entry asks. For the non-projectable theory a proof is claimed [3], but whether the path-integral measure is preserved under renormalisation is an open question [8]. One-loop beta functions of the projectable theory [4] allow asymptotically free trajectories reaching a kinetic term of general-relativity form [5, 6]. The entry's low-energy criterion, the two-loop ln μ² coefficient of pure gravity, I did not find computed. Partial: completion holds by proof for the projectable theory only.
 
 ## Sources
-1. Hořava 2009, "Quantum gravity at a Lifshitz point", arXiv:0901.3775. Opened in part.
+1. Hořava 2009, "Quantum gravity at a Lifshitz point", arXiv:0901.3775. **Opened** in part.
 2. Barvinsky et al. 2015, "Renormalization of Hořava gravity", arXiv:1512.02250v2. Abstract opened.
 3. Bellorín, Bórquez & Droguett 2024, "Renormalization of the nonprojectable Hořava theory", arXiv:2405.04708v3. Abstract and introduction opened.
 4. Barvinsky, Kurov & Sibiryakov 2021, "Beta functions of (3+1)-dimensional projectable Hořava gravity", arXiv:2110.14688. Abstract and introduction opened.
 5. Barvinsky, Kurov & Sibiryakov 2023, "Asymptotic freedom in (3+1)-dimensional projectable Horava gravity: connecting ultraviolet to infrared", arXiv:2310.07841. Abstract opened.
 6. Barvinsky, Kurov & Sibiryakov 2024, "Renormalization group flow of projectable Hořava gravity in (3+1) dimensions", arXiv:2411.13574. Abstract opened.
 7. Benedetti & Guarnieri 2013, "One-loop renormalization in a toy model of Horava-Lifshitz gravity", arXiv:1311.6253v2. Abstract opened.
-8. Blas et al. 2025, "Quantizing non-projectable Hořava gravity with Lagrangian path integral", arXiv:2512.14864, introduction, Sec. 3.2. Opened in part.
-9. Barvinsky 2023, "Hořava models as palladium of unitarity and renormalizability in quantum gravity", arXiv:2301.13580. Opened in part.
+8. Blas et al. 2025, "Quantizing non-projectable Hořava gravity with Lagrangian path integral", arXiv:2512.14864, introduction, Sec. 3.2. **Opened** in part.
+9. Barvinsky 2023, "Hořava models as palladium of unitarity and renormalizability in quantum gravity", arXiv:2301.13580. **Opened** in part.
 
 Searched 1 December 2026: text of 52 papers for "Goroff" (one hit, a reference); INSPIRE titles with "renormal". A reviewer found [8], [9].
 

@@ -8,7 +8,7 @@
 **Non-commutative spacetimes.** No published graviton mass or graviton dispersion relation found for the Moyal plane or κ-Minkowski.
 
 ## Sources
-1. Nelson, Ochoa & Sakellariadou 2010, "Gravitational Waves in the Spectral Action of Noncommutative Geometry", arXiv:1005.4276, abstract, Secs. I–III.C, Eqs. 13, 15. Opened in part.
+1. Nelson, Ochoa & Sakellariadou 2010, "Gravitational Waves in the Spectral Action of Noncommutative Geometry", arXiv:1005.4276, abstract, Secs. I–III.C, Eqs. 13, 15. **Opened** in part.
 2. Nelson, Ochoa & Sakellariadou 2010, "Constraining the Noncommutative Spectral Action via Astrophysical Observations", arXiv:1005.4279, Eqs. 2–4, 11, Table II. Opened.
 3. Lambiase, Sakellariadou & Stabile 2013, "Constraints on NonCommutative Spectral Action from Gravity Probe B and Torsion Balance Experiments", arXiv:1302.2336. Not opened; abstract as quoted in a search result.
 4. Chamseddine 2004, "Consistent Massive Colored Gravitons", arXiv:hep-th/0409154. Not opened.

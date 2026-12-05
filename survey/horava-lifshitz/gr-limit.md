@@ -16,18 +16,18 @@
 **Against the entry.** Post-Newtonian agreement comes from choosing small parameters. It is not a derived limit, and proponents and critics dispute whether perturbation theory reaches it.
 
 ## Sources
-1. Hořava 2009, arXiv:0901.3775. Opened in part.
+1. Hořava 2009, arXiv:0901.3775. **Opened** in part.
 2. Charmousis, Niz, Padilla & Saffin 2009, arXiv:0905.2579. Abstract opened.
 3. Blas, Pujolàs & Sibiryakov 2009, arXiv:0906.3046. Abstract opened.
 4. Blas, Pujolàs & Sibiryakov 2009, arXiv:0909.3525. Abstract opened.
-5. Blas, Pujolàs & Sibiryakov 2010, arXiv:1007.3503, Sec. 5.4. Opened in part.
-6. Gümrükçüoğlu, Saravani & Sotiriou 2017, arXiv:1711.08845, Sec. II. Opened in part.
+5. Blas, Pujolàs & Sibiryakov 2010, arXiv:1007.3503, Sec. 5.4. **Opened** in part.
+6. Gümrükçüoğlu, Saravani & Sotiriou 2017, arXiv:1711.08845, Sec. II. **Opened** in part.
 7. Franchini, Herrero-Valea & Barausse 2021, arXiv:2103.00929. Abstract opened.
 8. Barvinsky, Kurov & Sibiryakov 2023, arXiv:2310.07841. Abstract opened.
 9. Barvinsky, Kurov & Sibiryakov 2024, arXiv:2411.13574. Abstract opened.
 10. Papazoglou & Sotiriou 2009, arXiv:0911.1299. Abstract opened.
 11. Blas, Pujolàs & Sibiryakov 2009, arXiv:0912.0550. Abstract opened.
-12. Kimpton & Padilla 2010, arXiv:1003.5666, conclusions. Opened in part.
+12. Kimpton & Padilla 2010, arXiv:1003.5666, conclusions. **Opened** in part.
 13. Contillo, Rechenberger & Saueressig 2013, arXiv:1309.7273. Abstract opened.
 
 ## Special cases and limits

@@ -14,7 +14,7 @@
 ## Sources
 1. Yale & Mann 2008, arXiv:0808.2820. Abstract opened.
 2. Kallosh, Linde, Ortín, Peet & Van Proeyen 1992, arXiv:hep-th/9205027. Abstract and introduction opened.
-3. Charles & Larsen 2015, arXiv:1505.01156, abstract, Sec. 2. Opened in part.
+3. Charles & Larsen 2015, arXiv:1505.01156, abstract, Sec. 2. **Opened** in part.
 4. Heydeman, Iliesiu, Turiaci & Zhao 2020, arXiv:2011.01953. Abstract opened.
 5. Green, Ooguri & Schwarz 2007, arXiv:0704.0777. Abstract opened.
 

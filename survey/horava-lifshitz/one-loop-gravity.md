@@ -17,15 +17,15 @@
 **Against the entry.** Pure gravity alone "does not count". Work with matter finds extra divergences and possible higher time derivatives, with proposed cures. Partial.
 
 ## Sources
-1. Barvinsky et al. 2015, "Renormalization of Hořava gravity", arXiv:1512.02250v2, abstract, introduction. Opened in part.
+1. Barvinsky et al. 2015, "Renormalization of Hořava gravity", arXiv:1512.02250v2, abstract, introduction. **Opened** in part.
 2. Barvinsky, Kurov & Sibiryakov 2021, arXiv:2110.14688. Abstract opened.
 3. Barvinsky, Herrero-Valea & Sibiryakov 2019, arXiv:1905.03798. Abstract opened.
-4. Kimpton & Padilla 2013, "Matter in Horava-Lifshitz gravity", arXiv:1301.6950v2, abstract, text on loop results. Opened in part.
-5. Pospelov & Shang 2010, arXiv:1010.5249v3, abstract, closing comments. Opened in part.
+4. Kimpton & Padilla 2013, "Matter in Horava-Lifshitz gravity", arXiv:1301.6950v2, abstract, text on loop results. **Opened** in part.
+5. Pospelov & Shang 2010, arXiv:1010.5249v3, abstract, closing comments. **Opened** in part.
 6. Colombo, Gümrükçüoğlu & Sotiriou 2014, arXiv:1410.6360. Abstract opened.
 7. Coates, Melby-Thompson & Mukohyama 2018, arXiv:1805.10299. Abstract opened.
 8. Benedetti & Guarnieri 2013, arXiv:1311.6253. Abstract opened.
-9. Blas et al. 2025, arXiv:2512.14864. Introduction opened in part.
+9. Blas et al. 2025, arXiv:2512.14864. Introduction **Opened** in part.
 
 Searched on 1 December 2026: INSPIRE titles; the text of 52 papers; the reviewer found [4] and [9]. Not exhaustive.
 

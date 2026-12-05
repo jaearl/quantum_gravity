@@ -16,7 +16,7 @@
 ## Sources
 1. Ferrara & Kallosh 1996, arXiv:hep-th/9602136. Abstract opened.
 2. Banerjee, Gupta, Mandal & Sen 2011, arXiv:1106.0080. Abstract opened.
-3. Sen 2012, arXiv:1205.0971, abstract, introduction. Opened in part.
+3. Sen 2012, arXiv:1205.0971, abstract, introduction. **Opened** in part.
 4. Charles & Larsen 2015, arXiv:1505.01156. Abstract opened.
 5. Castro, Godet, Larsen & Zeng 2018, arXiv:1801.01926. Abstract opened.
 6. Heydeman, Iliesiu, Turiaci & Zhao 2020, arXiv:2011.01953. Abstract opened.

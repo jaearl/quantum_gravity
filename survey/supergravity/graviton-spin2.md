@@ -14,8 +14,8 @@
 ## Sources
 1. Green, Ooguri & Schwarz 2007, "Decoupling Supergravity from the Superstring", arXiv:0704.0777. Abstract opened.
 2. Arkani-Hamed, Cachazo & Kaplan 2008, "What is the Simplest Quantum Field Theory?", arXiv:0808.1446v3. Abstract opened.
-3. McGady & Rodina 2014, "Higher-spin massless S-matrices in four-dimensions", arXiv:1311.2938v2, Secs. 5.2, 6. Opened in part.
-4. Bianchi, He, Huang & Wen 2014, "More on Soft Theorems: Trees, Loops and Strings", arXiv:1406.5155v2, abstract, introduction, conclusions. Opened in part.
+3. McGady & Rodina 2014, "Higher-spin massless S-matrices in four-dimensions", arXiv:1311.2938v2, Secs. 5.2, 6. **Opened** in part.
+4. Bianchi, He, Huang & Wen 2014, "More on Soft Theorems: Trees, Loops and Strings", arXiv:1406.5155v2, abstract, introduction, conclusions. **Opened** in part.
 5. Avery & Schwab 2015, "Residual Local Supersymmetry and the Soft Gravitino", arXiv:1512.02657v1. Abstract opened.
 
 Searched on 1 December 2026: INSPIRE titles with "supergravity" and "soft theorem": none. Not a full-text search.

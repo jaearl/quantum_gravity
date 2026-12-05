@@ -14,7 +14,7 @@ I found no calculation of the quantum term of the Newtonian potential, the q² l
 **Where I looked (1 December 2026):** INSPIRE titles for supergravity with "Newton", "potential", "graviton bending", "eikonal" and "quantum correction"; the text of [1]. Newton–Cartan papers, found under "Newton", concern another limit. Titles miss much, so this isn't exhaustive.
 
 ## Sources
-1. Caron-Huot & Zahraee 2018, arXiv:1810.04694, abstract, Sec. 3, Eqs. 3.37–3.39. Opened in part.
+1. Caron-Huot & Zahraee 2018, arXiv:1810.04694, abstract, Sec. 3, Eqs. 3.37–3.39. **Opened** in part.
 2. Di Vecchia, Luna, Naculich, Russo, Veneziano & White 2019, arXiv:1908.05603. Abstract opened.
 3. Koemans Collado, Di Vecchia, Russo & Thomas 2018, arXiv:1807.04588. Abstract opened.
 4. Green, Ooguri & Schwarz 2007, arXiv:0704.0777. Abstract opened.
