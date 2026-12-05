@@ -4582,7 +4582,7 @@
    "path": "proposals/zero-action-gravity/scorecard/newton-quantum-correction.md",
    "label": "zero-action-gravity x newton-quantum-correction",
    "kind": "scorecard",
-   "verdict": "consistent"
+   "verdict": "partial"
   },
   "scorecard:zero-action-gravity/one-loop-gravity": {
    "path": "proposals/zero-action-gravity/scorecard/one-loop-gravity.md",
@@ -13469,7 +13469,7 @@
   {
    "from": "scorecard:zero-action-gravity/newton-quantum-correction",
    "rel": "refers",
-   "to": "attack:zero-action-gravity/codinhood-1"
+   "to": "development:zero-action-gravity/kerr"
   },
   {
    "from": "scorecard:zero-action-gravity/newton-quantum-correction",
@@ -13490,11 +13490,6 @@
    "from": "scorecard:zero-action-gravity/newton-quantum-correction",
    "rel": "refers",
    "to": "test:newton-quantum-correction"
-  },
-  {
-   "from": "scorecard:zero-action-gravity/newton-quantum-correction",
-   "rel": "refers",
-   "to": "test:one-loop-gravity"
   },
   {
    "from": "scorecard:zero-action-gravity/newton-quantum-correction",
