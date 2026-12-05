@@ -1090,6 +1090,16 @@
    "label": "The entropy a thermal gas of the framework's species puts on a light-sheet, for zero-action-gravity",
    "kind": "development"
   },
+  "development:zero-action-gravity/soft-factor": {
+   "path": "proposals/zero-action-gravity/development/soft-factor.md",
+   "label": "The soft-graviton factor with the induced propagator, for zero-action-gravity",
+   "kind": "development"
+  },
+  "development:zero-action-gravity/vacuum-term": {
+   "path": "proposals/zero-action-gravity/development/vacuum-term.md",
+   "label": "Does the induced 1/ℓ⁴ vacuum term gravitate? For zero-action-gravity",
+   "kind": "development"
+  },
   "file:project/attack.md": {
    "path": "project/attack.md",
    "label": "Attacking a proposal",
@@ -2197,6 +2207,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1405.1015": {
+   "label": "Bern, Davies & Nohle 2014, \"On Loop Corrections to Subleading Soft Behavior of Gluons and Gravitons\"",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:1405.1353": {
    "label": "Gnatenko, 2014, Composite system in noncommutative space and the equivalence principle",
    "kind": "paper",
@@ -2238,9 +2253,9 @@
    "opened": true
   },
   "paper:1409.3573": {
-   "label": "Padilla & Saltas 2014",
+   "label": "Padilla & Saltas 2015, \"A note on classical and quantum unimodular gravity\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:1410.0632": {
    "label": "Cooperman 2014, \"Scale-dependent homogeneity measures for causal dynamical triangulations\"",
@@ -11763,6 +11778,56 @@
   },
   {
    "from": "development:zero-action-gravity/light-sheet-entropy",
+   "rel": "uses",
+   "to": "number:zag-metric-loop-g"
+  },
+  {
+   "from": "development:zero-action-gravity/soft-factor",
+   "rel": "cites",
+   "to": "paper:1405.1015"
+  },
+  {
+   "from": "development:zero-action-gravity/soft-factor",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/soft-factor",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/soft-factor",
+   "rel": "refers",
+   "to": "test:graviton-spin2"
+  },
+  {
+   "from": "development:zero-action-gravity/soft-factor",
+   "rel": "uses",
+   "to": "number:zag-metric-loop-g"
+  },
+  {
+   "from": "development:zero-action-gravity/vacuum-term",
+   "rel": "cites",
+   "to": "paper:1409.3573"
+  },
+  {
+   "from": "development:zero-action-gravity/vacuum-term",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/vacuum-term",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/vacuum-term",
+   "rel": "refers",
+   "to": "test:cosmological-constant"
+  },
+  {
+   "from": "development:zero-action-gravity/vacuum-term",
    "rel": "uses",
    "to": "number:zag-metric-loop-g"
   },
