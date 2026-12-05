@@ -1080,6 +1080,11 @@
    "kind": "cell",
    "verdict": "partial"
   },
+  "development:zero-action-gravity/hawking-temperature": {
+   "path": "proposals/zero-action-gravity/development/hawking-temperature.md",
+   "label": "Hawking flux and temperature with the proper-time cutoff in place, for zero-action-gravity",
+   "kind": "development"
+  },
   "development:zero-action-gravity/induced-r3": {
    "path": "proposals/zero-action-gravity/development/induced-r3.md",
    "label": "zero-action-gravity: the curvature-cubed term induced by matter loops",
@@ -3923,6 +3928,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:gr-qc/0502074": {
+   "label": "Robinson & Wilczek 2005, \"Relationship between Hawking Radiation and Gravitational Anomalies\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:gr-qc/0503057": {
    "label": "Sorkin 2005",
    "kind": "paper",
@@ -4030,6 +4040,11 @@
   },
   "paper:gr-qc/9404039": {
    "label": "Jacobson 1994",
+   "kind": "paper",
+   "opened": false
+  },
+  "paper:gr-qc/9409008": {
+   "label": "Unruh 1995, \"Dumb Holes and the Effects of High Frequencies on Black Hole Evaporation\"",
    "kind": "paper",
    "opened": false
   },
@@ -4253,6 +4268,11 @@
    "label": "Freidel, Minic & Takeuchi 2005, \"Quantum Gravity, Torsion, Parity Violation and all that\"",
    "kind": "paper",
    "opened": true
+  },
+  "paper:hep-th/0602146": {
+   "label": "Iso, Umetsu & Wilczek 2006",
+   "kind": "paper",
+   "opened": false
   },
   "paper:hep-th/0603001": {
    "label": "Ryu & Takayanagi 2006, \"Holographic Derivation of Entanglement Entropy from AdS/CFT\", Phys. Rev. Lett. 96, 181602",
@@ -11763,6 +11783,51 @@
    "from": "cell:supergravity/weinberg-witten",
    "rel": "on",
    "to": "test:weinberg-witten"
+  },
+  {
+   "from": "development:zero-action-gravity/hawking-temperature",
+   "rel": "cites",
+   "to": "paper:gr-qc/0502074"
+  },
+  {
+   "from": "development:zero-action-gravity/hawking-temperature",
+   "rel": "cites",
+   "to": "paper:gr-qc/9409008"
+  },
+  {
+   "from": "development:zero-action-gravity/hawking-temperature",
+   "rel": "cites",
+   "to": "paper:hep-th/0306138"
+  },
+  {
+   "from": "development:zero-action-gravity/hawking-temperature",
+   "rel": "cites",
+   "to": "paper:hep-th/0602146"
+  },
+  {
+   "from": "development:zero-action-gravity/hawking-temperature",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/hawking-temperature",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/hawking-temperature",
+   "rel": "refers",
+   "to": "qg:black_holes"
+  },
+  {
+   "from": "development:zero-action-gravity/hawking-temperature",
+   "rel": "refers",
+   "to": "test:hawking-temperature"
+  },
+  {
+   "from": "development:zero-action-gravity/hawking-temperature",
+   "rel": "uses",
+   "to": "number:zag-metric-loop-g"
   },
   {
    "from": "development:zero-action-gravity/induced-r3",
