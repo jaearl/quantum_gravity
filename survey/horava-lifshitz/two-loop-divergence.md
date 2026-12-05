@@ -10,8 +10,8 @@ Anisotropic scaling with z = 3 makes the theory power-counting renormalisable [1
 2. Barvinsky et al. 2015, "Renormalization of Hořava gravity", arXiv:1512.02250v2. Abstract opened.
 3. Bellorín, Bórquez & Droguett 2024, "Renormalization of the nonprojectable Hořava theory", arXiv:2405.04708v3. Abstract and introduction opened.
 4. Barvinsky, Kurov & Sibiryakov 2021, "Beta functions of (3+1)-dimensional projectable Hořava gravity", arXiv:2110.14688. Abstract and introduction opened.
-5. Barvinsky, Kurov & Sibiryakov 2023, "Asymptotic freedom in (3+1)-dimensional projectable Horava gravity: connecting ultraviolet to infrared", arXiv:2310.07841. Abstract opened.
-6. Barvinsky, Kurov & Sibiryakov 2024, "Renormalization group flow of projectable Hořava gravity in (3+1) dimensions", arXiv:2411.13574. Abstract opened.
+5. Barvinsky, Kurov & Sibiryakov 2023, "Asymptotic freedom in (3+1)-dimensional projectable Horava gravity: connecting ultraviolet to infrared", arXiv:2310.07841. **Opened.**
+6. Barvinsky, Kurov & Sibiryakov 2024, "Renormalization group flow of projectable Hořava gravity in (3+1) dimensions", arXiv:2411.13574, Secs. I, VI, VII. **Opened** in part.
 7. Benedetti & Guarnieri 2013, "One-loop renormalization in a toy model of Horava-Lifshitz gravity", arXiv:1311.6253v2. Abstract opened.
 8. Blas et al. 2025, "Quantizing non-projectable Hořava gravity with Lagrangian path integral", arXiv:2512.14864, introduction, Sec. 3.2. **Opened** in part.
 9. Barvinsky 2023, "Hořava models as palladium of unitarity and renormalizability in quantum gravity", arXiv:2301.13580. **Opened** in part.
@@ -19,7 +19,7 @@ Anisotropic scaling with z = 3 makes the theory power-counting renormalisable [1
 Searched 1 December 2026: text of 52 papers for "Goroff" (one hit, a reference); INSPIRE titles with "renormal". A reviewer found [8], [9].
 
 ## Special cases and limits
-- [2] and [4–6] concern the projectable theory, whose scalar mode has problems (`gr-limit`). G vanishes at both ends of the flow [5, 6].
+- [2] and [4–6] concern the projectable theory, whose scalar mode has problems (`gr-limit`). G vanishes at both ends of the flow [5, 6], but [5] calls a free infrared theory "unlikely", and [6] says the theory "gets strongly coupled if the RG reaches too close to λ = 1".
 - Matter is not included; see `one-loop-gravity`.
 
 ## Disputes

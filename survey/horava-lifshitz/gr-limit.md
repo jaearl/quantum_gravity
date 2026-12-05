@@ -11,7 +11,7 @@
 
 **After GW170817.** |β| ≲ 10⁻¹⁵ [6, Eq. 14]. Regular slowly moving black holes need α = β = 0 exactly; on that subset, solar-system, pulsar and wave results agree with GR, but the scalar stays strongly coupled at low energy [7, abstract].
 
-**Quantum flow (projectable only).** [8] finds asymptotically free trajectories reaching a GR-form kinetic term; G runs non-monotonically and vanishes in both limits. [9] obtains trajectories covering the range 0 < λ − 1 ≪ 1 used in phenomenology.
+**Quantum flow (projectable only).** [8] finds asymptotically free trajectories reaching λ → 1⁺, where the kinetic term takes the GR form, and calls this "far from being sufficient" for a GR limit: the scalar's "tachyonic instability at low energies" is left open. Its dimensionless G runs non-monotonically and falls towards zero at both ends; a free infrared theory it calls "unlikely". [9] finds that family the only one reaching 0 < λ − 1 ≪ 1, and that the theory "gets strongly coupled if the RG reaches too close to λ = 1". The projectable theory "does not reproduce GR at low energies (at least not within weak coupling)" [14, Sec. 1; also 15, Sec. 1].
 
 **Against the entry.** Post-Newtonian agreement comes from choosing small parameters. It is not a derived limit, and proponents and critics dispute whether perturbation theory reaches it.
 
@@ -23,12 +23,14 @@
 5. Blas, Pujolàs & Sibiryakov 2010, arXiv:1007.3503, Sec. 5.4. **Opened** in part.
 6. Gümrükçüoğlu, Saravani & Sotiriou 2017, arXiv:1711.08845, Sec. II. **Opened** in part.
 7. Franchini, Herrero-Valea & Barausse 2021, arXiv:2103.00929. Abstract opened.
-8. Barvinsky, Kurov & Sibiryakov 2023, arXiv:2310.07841. Abstract opened.
-9. Barvinsky, Kurov & Sibiryakov 2024, arXiv:2411.13574. Abstract opened.
+8. Barvinsky, Kurov & Sibiryakov 2023, arXiv:2310.07841. **Opened.**
+9. Barvinsky, Kurov & Sibiryakov 2024, arXiv:2411.13574, Secs. I, VI, VII. **Opened** in part.
 10. Papazoglou & Sotiriou 2009, arXiv:0911.1299. Abstract opened.
 11. Blas, Pujolàs & Sibiryakov 2009, arXiv:0912.0550. Abstract opened.
 12. Kimpton & Padilla 2010, arXiv:1003.5666, conclusions. **Opened** in part.
 13. Contillo, Rechenberger & Saueressig 2013, arXiv:1309.7273. Abstract opened.
+14. Barvinsky et al. 2015, arXiv:1512.02250, Secs. 1, 7. **Opened** in part.
+15. Barvinsky, Kurov & Sibiryakov 2021, arXiv:2110.14688, Secs. 1, 7. **Opened** in part.
 
 ## Special cases and limits
 - Quantum-flow results [8, 9, 13] concern the projectable version; the post-Newtonian results concern the non-projectable one.
