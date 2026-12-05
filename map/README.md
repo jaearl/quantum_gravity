@@ -11,7 +11,7 @@ python scripts/trace.py proposals/zero-action-gravity/proposal.md
 python scripts/trace.py number:zag-metric-loop-g
 ```
 
-Counts: 8 approach, 25 attack, 144 cell, 16 file, 6 note, 12 number, 597 paper, 11 proposal, 7 qg, 10 scorecard, 19 synthesis, 18 test; 1892 links.
+Counts: 8 approach, 25 attack, 144 cell, 16 file, 6 note, 12 number, 597 paper, 11 proposal, 7 qg, 10 scorecard, 19 synthesis, 18 test; 1894 links.
 
 ## Numbers
 
@@ -46,8 +46,8 @@ Papers by the number of files that cite them. A challenge to one of these reache
 | arXiv:0704.0777, Green, Ooguri & Schwarz 2007, "Decoupling Supergravity from the Superstring" | 12 | - |
 | arXiv:2604.05641, Ambjørn & Loll 2026, "Causal Dynamical Triangulations: New Lattice Theory of Quantum Gravity" | 12 | - |
 | arXiv:0904.0453, Jenkins 2009, "Constraints on emergent gravity" | 10 | - |
+| arXiv:1205.0971, Sen 2012, "Logarithmic Corrections to Schwarzschild and Other Non-extremal Black Hole Entropy in Different Dimensions", JHEP04(2013)156 | 10 | `sources/notes/1205.0971.md` |
 | arXiv:2606.21522, Eichhorn 2026, "Asymptotically safe quantum gravity and its phenomenology" | 10 | - |
-| arXiv:1205.0971, Sen 2012, "Logarithmic Corrections to Schwarzschild and Other Non-extremal Black Hole Entropy in Different Dimensions", JHEP04(2013)156 | 9 | `sources/notes/1205.0971.md` |
 | arXiv:1311.2938, McGady & Rodina 2014, "Higher-spin massless S-matrices in four-dimensions" | 9 | - |
 | arXiv:1911.02967, Donoghue 2020, "A Critique of the Asymptotic Safety Program", Frontiers in Physics 8, 56 | 9 | - |
 | arXiv:hep-th/0303185, Smolin 2003, "How far are we from the quantum theory of gravity?" | 8 | - |

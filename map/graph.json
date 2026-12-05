@@ -4212,7 +4212,7 @@
    "opened": true
   },
   "paper:hep-th/9308075": {
-   "label": "c = 12/120, a = 62/360. Source: Duff, \"Twenty years of the Weyl anomaly\"",
+   "label": "the E above gives 6 - 30 xi, -6 and -18: Table 1 times minus one in all three rows. Duff",
    "kind": "paper",
    "opened": false
   },
@@ -12539,6 +12539,11 @@
   },
   {
    "from": "qg:heat_kernel",
+   "rel": "cites",
+   "to": "paper:1205.0971"
+  },
+  {
+   "from": "qg:heat_kernel",
    "rel": "refers",
    "to": "attack:zero-action-gravity/codinhood-2"
   },
@@ -12566,6 +12571,11 @@
    "from": "qg:seeley_dewitt",
    "rel": "cites",
    "to": "paper:hep-th/0306138"
+  },
+  {
+   "from": "qg:seeley_dewitt",
+   "rel": "cites",
+   "to": "paper:hep-th/9308075"
   },
   {
    "from": "qg:seeley_dewitt",
