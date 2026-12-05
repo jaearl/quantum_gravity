@@ -124,6 +124,60 @@ class SeeleyDeWitt(unittest.TestCase):
             sd.a1("graviton")
 
 
+    def test_a3_ricci_flat_on_schwarzschild(self):
+        # Vassilevich hep-th/0306138, Eq. 4.29, evaluated on the Schwarzschild curvature in an orthonormal frame
+        # (units M/r^3, sphere-positive sign). The identities the module uses are checked here: I2 = I1/2,
+        # T3 = I1/2, and Riem box Riem = box(K)/2 - (grad Riem)^2 = -3 I1, with K = 48 M^2/r^6 and the Karlhede
+        # invariant (grad Riem)^2 = 720 M^2 (r - 2M)/r^9. Then the Omega traces for the vector and the Dirac spinor.
+        import numpy as np
+        sd = seeley_dewitt
+        C = np.zeros((4, 4, 4, 4))
+        for (a, b), lam in {(0, 1): 2, (2, 3): 2, (0, 2): -1, (0, 3): -1, (1, 2): -1, (1, 3): -1}.items():
+            C[a, b, a, b] = C[b, a, b, a] = lam
+            C[a, b, b, a] = C[b, a, a, b] = -lam
+        self.assertEqual(np.abs(np.einsum("abad->bd", C)).max(), 0)                   # Ricci-flat
+        K = np.einsum("abcd,abcd", C, C)
+        I1 = np.einsum("ijkn,ijlp,knlp", C, C, C)
+        I2 = np.einsum("ijkn,ilkp,jlnp", C, C, C)
+        T3 = np.einsum("abij,bcjk,caki", C, C, C)
+        self.assertEqual((K, I1), (48, 96))
+        self.assertEqual((Fraction(int(I2), int(I1)), Fraction(int(T3), int(I1))), (sd.RICCI_FLAT["I2"], sd.RICCI_FLAT["T3"]))
+        # box(48/r^6) = 288 (5/r^8 - 12 M/r^9); the M^3/r^9 part of Riem box Riem over I1:
+        rbr = Fraction(-288 * 12, 2) + 1440
+        self.assertEqual(rbr / 96, sd.RICCI_FLAT["riem_box_riem"])
+        self.assertEqual(Fraction(288 * 5, 2) - 720, 0)                                 # the M^2 terms cancel
+        # vector: (Omega_ij)_ab = R_abij; R_ijkn tr Omega_ij Omega_kn = -I1
+        self.assertEqual(np.einsum("ijkn,abij,bakn", C, C, C), -I1)
+        # Dirac: Omega_ij = (1/4) R_ijab gamma^a gamma^b, Euclidean gammas; every trace is half the vector's
+        s1, s2, s3, s0 = (np.array(m, dtype=complex) for m in ([[0, 1], [1, 0]], [[0, -1j], [1j, 0]], [[1, 0], [0, -1]], [[1, 0], [0, 1]]))
+        g = [np.kron(s1, s1), np.kron(s1, s2), np.kron(s1, s3), np.kron(s2, s0)]
+        for a in range(4):
+            for b in range(4):
+                self.assertTrue(np.allclose(g[a] @ g[b] + g[b] @ g[a], 2 * (a == b) * np.eye(4)))
+        Om = np.einsum("ijab,axy,byz->ijxz", C, np.array(g), np.array(g)) / 4
+        self.assertAlmostEqual(np.einsum("ijxy,ijyx", Om, Om).real, -K / 2)
+        self.assertAlmostEqual(np.einsum("ijxy,jkyz,kizx", Om, Om, Om).real, T3 / 2)
+        self.assertAlmostEqual(np.einsum("ijkn,ijxy,knyx", C, Om, Om).real, -I1 / 2)
+        # the values of development/induced-r3.md
+        self.assertEqual([15120 * sd.a3_ricci_flat(f) for f in sd.FIELDS], [1, 4, 2])
+        with self.assertRaises(ValueError):
+            sd.a3_ricci_flat("graviton")
+
+    def test_a3_counts_bosons_minus_fermions(self):
+        # Bern et al. arXiv:1507.06118, Eq. 10: the ln mu^2 coefficient of the two-loop identical-helicity
+        # amplitude is proportional to N_b - N_f. With statistics, and a Weyl fermion half a Dirac one, the Ricci-flat
+        # a3 is (N_b - N_f)/15120, so it cancels in the chiral multiplet (2 real scalars, 1 Weyl) and the vector
+        # multiplet (1 vector, 1 Weyl), where the supersymmetric theories have no Riemann-cubed term at one loop.
+        sd = seeley_dewitt
+        w = {f: sd.STATISTICS[f] * sd.a3_ricci_flat(f) * 15120 for f in sd.FIELDS}
+        weyl = w["dirac"] / 2
+        self.assertEqual((w["scalar"], w["vector"], weyl), (1, 2, -2))
+        self.assertEqual(2 * w["scalar"] + weyl, 0)
+        self.assertEqual(w["vector"] + weyl, 0)
+        # the contents of the zero-action-gravity proposal: N_b - N_f = +2 and -68
+        self.assertEqual((4 + 70) * w["scalar"] + 48 * weyl + 12 * w["vector"], 2)
+        self.assertEqual(4 * w["scalar"] + 48 * weyl + 12 * w["vector"], -68)
+
 class BlackHoles(unittest.TestCase):
     def test_hawking_temperature_matches_library_entry(self):
         # constraints/hawking-temperature.md: 6.2e-8 K for one solar mass; 2.7255 K at about 4.5e22 kg; 1/kappa ~ 1e-5 s
