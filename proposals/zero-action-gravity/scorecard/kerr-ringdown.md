@@ -1,7 +1,7 @@
 # zero-action-gravity x kerr-ringdown
 
 - verdict: consistent
-- framework: zero-action-gravity, revision 4
+- framework: zero-action-gravity, revision 5
 - revised: task 3137, after `development/kerr.md` (was not-addressed)
 
 ## Basis
@@ -31,6 +31,6 @@ assert full < 0.02 * 1e-77                         # 78 orders below the error o
 
 ## Sources
 - `proposals/zero-action-gravity/development/kerr.md` (in full)
-- `proposals/zero-action-gravity/proposal.md` (revision 4); `attacks/codinhood-4.md`, Sec. 4
+- `proposals/zero-action-gravity/proposal.md` (revision 5); `attacks/codinhood-4.md`, Sec. 4
 - `constraints/kerr-ringdown.md`, `synthesis/kerr-ringdown.md`, `project/framework-cell.md`
 - No paper opened for this cell. Disclosure: I wrote the development file, the seven attacks and the earlier version of this cell.

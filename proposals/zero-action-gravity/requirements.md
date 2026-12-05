@@ -1,6 +1,6 @@
 # zero-action-gravity against the 11 requirements
 
-- proposal: zero-action-gravity, revision 4
+- proposal: zero-action-gravity, revision 5
 - task: 3082
 - requirements: `synthesis/requirements.md`, main, 5 December 2026
 
@@ -23,12 +23,12 @@
 ## The three ranked highest
 
 - **Requirement 2: partly.** The graviton half is calculated, the space-time half assumed.
-- **Requirement 4: not met.** The gravitational sector shows no extra light mode where it was computed, but the framework's own condition demands dozens of new light fields and derives nothing about them.
+- **Requirement 4: partly.** The gravitational sector shows no extra light mode where it was computed, and the hidden scalars' couplings are derived; the framework's own condition still demands dozens of new light fields whose masses are an input.
 - **Requirement 7: not met.** No state space.
 
 ## Against the proposal's own line
 
-Revision 4 carries this table's statuses: partly 1 and 2; not met 3–7 and 9–11; 8 not addressed. (Revision 3 said "answers 1 and 4; partly 2 and 7; …", against an earlier numbering.)
+Revision 5 carries this table's statuses: partly 1–6 and 8; not met 7 and 9–11. (Revision 4 had partly 1 and 2; not met 3–7 and 9–11; 8 not addressed. Revision 3 said "answers 1 and 4; partly 2 and 7; …", against an earlier numbering.)
 
 ```check
 a_s, a_w, a_v = 7.44, 4.19, -48.8                 # proposal's linear condition
@@ -36,9 +36,9 @@ sm = 4 * a_s + 48 * a_w + 12 * a_v                # Standard Model + 3 right-han
 assert sm < 0                                     # row 9: fails for every g >= 0
 from math import ceil
 assert ceil((160 - sm) / a_s) == 70               # row 4: hidden scalars needed at g = 16
-status = "partly partly no no no no no na no no no".split()
-assert len(status) == 11 and status.count("partly") == 2
+status = "partly partly partly partly partly partly no partly no no no".split()   # revision 5
+assert len(status) == 11 and status.count("partly") == 7 and status.count("no") == 4
 ```
 
 ## Sources
-`synthesis/requirements.md`; `proposals/zero-action-gravity/proposal.md` (revision 4); `attacks/codinhood-1.md` to `-3.md` (headers), `-4.md` (Sec. 4), `-5.md` to `-7.md` in full. The eighteen cells and the development files on main lift no row; row 3's text records `development/kerr.md`. Disclosure: I wrote the seven attacks.
+`synthesis/requirements.md`; `proposals/zero-action-gravity/proposal.md` (revision 5); `attacks/codinhood-1.md` to `-3.md` (headers), `-4.md` (Sec. 4), `-5.md` to `-7.md` in full. The eighteen cells and the development files on main lift no row; row 3's text records `development/kerr.md`. Disclosure: I wrote the seven attacks.

@@ -1,7 +1,7 @@
 # zero-action-gravity x graviton-spin2
 
 - verdict: partial
-- framework: zero-action-gravity, revision 4
+- framework: zero-action-gravity, revision 5
 - revised: task 3147, after `development/soft-factor.md` (task 3131). Was consistent.
 
 ## Basis
@@ -12,6 +12,7 @@ The test has three steps: a massless helicity-±2 state without ghosts; soft emi
 - **Couplings compared** (Result 2, Step 2): the same for a scalar line (any ξ), a Weyl fermion line and a vector line; each forward matrix element of T^{μν} is 2p^μp^ν.
 - **Derived and put in** (Result 3, Step 3): the residue of the induced pole is exactly 1, so the G in the soft factor is Newton's G with no species-dependent factor. That all matter sits on one metric is rule 2, an input; Weinberg's gauge argument then runs as a consistency check.
 - **Unimodular restriction** (Result 4): it does not enter. The earlier cell's route down through it is closed.
+- **Transversality** (cited in revision 5; `development/ward-identity.md`, Result 3): with √g fixed, the matter-induced self-energy is exactly transverse at every Q, the Ward identity for volume-preserving diffeomorphisms.
 
 All three steps are done in a special case (flat background, leading 1/N, matter lines only): **partial**.
 
@@ -42,6 +43,6 @@ Away from q = 0 the exchange strength changes by 9.5 × 10⁻⁶ at Q = 10⁻³/
 - **Down to in-tension:** the complex poles shown to lie below 1/ℓ for content meeting the condition (kill condition 3); or a species-dependent residue at the next order in 1/N.
 
 ## Sources
-- `proposals/zero-action-gravity/development/soft-factor.md` (Results 1–5, Steps 1–4)
-- `proposals/zero-action-gravity/proposal.md` (revision 4); `constraints/graviton-spin2.md`; `synthesis/graviton-spin2.md`; `project/framework-cell.md`
+- `proposals/zero-action-gravity/development/soft-factor.md` (Results 1–5, Steps 1–4), `development/ward-identity.md` (Result 3)
+- `proposals/zero-action-gravity/proposal.md` (revision 5); `constraints/graviton-spin2.md`; `synthesis/graviton-spin2.md`; `project/framework-cell.md`
 - No paper opened for this revision. Disclosure: I wrote the development file, the earlier cell and the attacks.

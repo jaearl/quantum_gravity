@@ -1,7 +1,7 @@
 # zero-action-gravity x bh-entropy
 
 - verdict: partial
-- framework: zero-action-gravity, revision 4
+- framework: zero-action-gravity, revision 5
 - revised: task 3174, after `development/cone-entropy.md` (task 3165) and `development/log-coefficient.md` (task 3164). Was consistent.
 
 ## Basis
@@ -48,6 +48,6 @@ assert (C(0, 0, 1), C(70, 0, 1)) == (F(398, 90), F(538, 90))
 - **Down to in-tension:** the metric's share on the cone differing from −16, so that the sum misses A/4G (by 74/58 = 1.28 if the metric contributed nothing, for the 70-scalar content).
 
 ## Sources
-- `proposals/zero-action-gravity/development/cone-entropy.md` (Steps 1–8, review notes), `development/log-coefficient.md` (Steps 1–5), `proposal.md` (revision 4), `attacks/codinhood-5.md`
+- `proposals/zero-action-gravity/development/cone-entropy.md` (Steps 1–8, review notes), `development/log-coefficient.md` (Steps 1–5), `proposal.md` (revision 5), `attacks/codinhood-5.md`
 - `constraints/bh-entropy.md`, `synthesis/bh-entropy.md` (as quoted in the previous version of this cell), `project/framework-cell.md`
 - No paper opened for this revision; the two development files cite Solodukhin 2011, Kabat 1995 and Sen 2012 as opened. Disclosure: I wrote both development files, the proposal and the attacks.

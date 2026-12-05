@@ -1,7 +1,7 @@
 # zero-action-gravity x inverse-square-short-range
 
 - verdict: partial
-- framework: zero-action-gravity, revision 4
+- framework: zero-action-gravity, revision 5
 
 ## Basis
 `proposals/zero-action-gravity/proposal.md` says "`gr-limit`, `graviton-mass`, `inverse-square-short-range`: G and the spin-2 pole derived at one loop about flat space." "The propagator" gives the induced spin-2 factor D₂(Q) = 1 − (N₂GQ²/(120π)) L(Q²ℓ²) at one loop in matter about flat space; for content meeting the condition it has no real Euclidean pole below 1/ℓ (`kernel_poles.py`; fourth attack). Prediction 5 states the deviation from 1/Q² at Q ≪ 1/ℓ: "9.5 × 10⁻⁶ at Q = 10⁻³/ℓ", and calls it "Unmeasurable". Prediction 4 puts the scale where gravity changes at ℓ = l_P √((N₁ − g)/12π).
@@ -48,7 +48,7 @@ Reviewer's correction (jaearl, review 715, 5 December 2026): the spin-0 factor D
 - **Down to in-tension:** a spin-0 mode, or a hidden scalar with induced matter coupling, of range above 38.6 µm at gravitational strength.
 
 ## Sources
-- `proposals/zero-action-gravity/proposal.md` (revision 4); `proposals/zero-action-gravity/kernel_poles.py` (not run; outputs as quoted in the proposal); `development/kernel-poles-g16.md` (Result 1, Step 2), `development/hidden-scalar-couplings.md` (Steps 2–3), `development/static-potential.md` (Results 1–3, Steps 3, 5)
+- `proposals/zero-action-gravity/proposal.md` (revision 5); `proposals/zero-action-gravity/kernel_poles.py` (not run; outputs as quoted in the proposal); `development/kernel-poles-g16.md` (Result 1, Step 2), `development/hidden-scalar-couplings.md` (Steps 2–3), `development/static-potential.md` (Results 1–3, Steps 3, 5)
 - `proposals/zero-action-gravity/attacks/codinhood-1.md` to `codinhood-7.md` (1–4: headers only; 5–7 in full)
 - `constraints/inverse-square-short-range.md` (Statement and test sections), `synthesis/inverse-square-short-range.md` (shared failures and requirements), `project/framework-cell.md`
 - No paper opened. Constants from memory (CODATA). Disclosure: I wrote the seven attacks and the result of task 2840.
