@@ -8,7 +8,7 @@ from fractions import Fraction
 
 import mpmath as mp
 
-from qg import anomaly, constants, fields, heat_kernel, newton
+from qg import anomaly, constants, fields, heat_kernel, newton, seeley_dewitt
 
 
 class Constants(unittest.TestCase):
@@ -70,6 +70,58 @@ class HeatKernel(unittest.TestCase):
         for s in heat_kernel.SPECIES:
             got = heat_kernel.log_kernel(s, q) - mp.log(1 / q)
             self.assertAlmostEqual(float(got), float(heat_kernel.KAPPA[s]), places=4)
+
+
+class SeeleyDeWitt(unittest.TestCase):
+    def test_table_1_of_vassilevich(self):
+        # hep-th/0306138, Table 1 (a, b, c, d): spin 0 (1, 1, 30 xi - 6, 90 (xi - 1/6)^2),
+        # spin 1/2 (-7/2, -11, 6, 0), spin 1 (-13, 62, 18, 0). The c column comes out with the opposite sign
+        # from Eq. 4.28 (module docstring); a, b and d are reproduced as printed.
+        sd = seeley_dewitt
+        for xi in (Fraction(0), Fraction(1, 6), Fraction(1, 4)):
+            a, b, c, d = sd.table_row("scalar", xi)
+            self.assertEqual((a, b, d), (1, 1, 90 * (xi - Fraction(1, 6)) ** 2))
+            self.assertEqual(c, -(30 * xi - 6))
+        self.assertEqual(sd.table_row("dirac"), (Fraction(-7, 2), -11, -6, 0))
+        self.assertEqual(sd.table_row("vector"), (-13, 62, -18, 0))
+
+    def test_riemann_and_ricci_weights_printed_by_sen(self):
+        # Sen arXiv:1205.0971, Eq. 2.27: K_0 = (1/(360 x 16 pi^2)) {(2 n_S - 26 n_V + 7 n_F) Riem^2
+        # + (-2 n_S + 176 n_V + 8 n_F) Ric^2} for scalars, vectors and Dirac fermions (R = 0 there),
+        # statistics included.
+        sd = seeley_dewitt
+        printed = {"scalar": (2, -2), "vector": (-26, 176), "dirac": (7, 8)}
+        for field, (riem2, ric2) in printed.items():
+            c = sd.a2(field)
+            self.assertEqual(360 * sd.STATISTICS[field] * c["riem2"], riem2)
+            self.assertEqual(360 * sd.STATISTICS[field] * c["ric2"], ric2)
+
+    def test_weyl_squared_is_the_anomaly_c_and_euler_the_anomaly_a(self):
+        sd = seeley_dewitt
+        w = {f: sd.STATISTICS[f] * sd.weyl_euler(f)["weyl2"] for f in sd.FIELDS}
+        e = {f: -sd.STATISTICS[f] * sd.weyl_euler(f)["euler"] for f in sd.FIELDS}
+        self.assertEqual((w["scalar"] / w["scalar"], w["dirac"] / w["scalar"], w["vector"] / w["scalar"]), (1, 6, 12))
+        for kind in ("scalar", "vector"):
+            self.assertEqual(w[kind], anomaly.C_PER[kind])
+            self.assertEqual(e[kind], anomaly.A_PER[kind])
+        self.assertEqual(w["dirac"], 2 * anomaly.C_PER["weyl"])
+        self.assertEqual(e["dirac"], 2 * anomaly.A_PER["weyl"])
+        # the unsigned values are F(0) of qg.heat_kernel: 1/120, -1/20, 1/10
+        self.assertEqual([sd.weyl_euler(f)["weyl2"] for f in sd.FIELDS], [Fraction(1, 120), Fraction(-1, 20), Fraction(1, 10)])
+        # the Weyl-squared weight does not depend on xi; only the R^2 term does, and it vanishes at xi = 1/6
+        self.assertEqual(sd.weyl_euler("scalar", Fraction(1, 3))["weyl2"], Fraction(1, 120))
+        self.assertEqual(sd.weyl_euler("scalar", Fraction(1, 6))["r2"], 0)
+
+    def test_a1_matches_n1(self):
+        sd = seeley_dewitt
+        self.assertEqual(sd.a1("scalar", Fraction(1, 6)), 0)
+        self.assertEqual((sd.a1("scalar"), sd.a1("dirac"), sd.a1("vector")), (Fraction(1, 6), Fraction(-1, 3), Fraction(-2, 3)))
+        for xi in (0.0, 1 / 6, 0.3):
+            self.assertAlmostEqual(6 * sd.a1("scalar", xi), fields.n1(fields.Content(1, 0, 0, xi=xi)))
+        self.assertEqual(6 * sd.STATISTICS["dirac"] * sd.a1("dirac"), fields.n1(fields.Content(0, 2, 0)))
+        self.assertEqual(6 * sd.STATISTICS["vector"] * sd.a1("vector"), fields.n1(fields.Content(0, 0, 1)))
+        with self.assertRaises(ValueError):
+            sd.a1("graviton")
 
 
 if __name__ == "__main__":

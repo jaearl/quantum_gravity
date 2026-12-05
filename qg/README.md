@@ -17,6 +17,7 @@ near(n2(STANDARD_MODEL_NU_R), 292, rel=0)
 | `qg.anomaly` | Trace-anomaly coefficients a and c of free scalars, Weyl fermions and vectors | Duff, arXiv:hep-th/9308075 (a reading note should confirm) |
 | `qg.newton` | The one-loop quantum correction to Newton's potential, 41/(10π) | `constraints/newton-quantum-correction.md` |
 | `qg.heat_kernel` | Non-local form factors of the Weyl-squared term per species; the log kernel L(q) | Codello–Zanusso arXiv:1203.2034 via attack codinhood-2; F(0) and the closed-form constants κ |
+| `qg.seeley_dewitt` | Local heat-kernel coefficients per field (scalar with ξ, Dirac, vector with ghosts): the R term and the curvature-squared terms, in three bases | Vassilevich, arXiv:hep-th/0306138, Eqs. 4.27, 4.28, Table 1; Sen, arXiv:1205.0971, Eq. 2.27; `qg.anomaly`, `qg.fields.n1` |
 
 ## Adding a function
 
