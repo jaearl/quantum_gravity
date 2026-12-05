@@ -16,14 +16,14 @@ The framework `proposals/zero-action-gravity/proposal.md` (revision 3) scored ag
 | `newton-quantum-correction` | consistent | full matter contribution, spin-0 included | |
 | `one-loop-gravity` | consistent | [one-loop-gravity.md](one-loop-gravity.md) | |
 | `weinberg-witten` | consistent | [weinberg-witten.md](weinberg-witten.md) | |
+| `kerr-ringdown` | consistent | the 220 shift for Schwarzschild from the induced kernels (order-one factor, strong field); then spin | |
 | `bh-unitarity` | not-addressed | a state space (none constructed) | |
-| `entropy-bounds` | not-addressed | light-sheet entropy of the light species | 3133 |
+| `entropy-bounds` | not-addressed | light-sheet count done (`../development/light-sheet-entropy.md`); cell revision | 3141 |
 | `hawking-temperature` | not-addressed | temperature and flux with the cutoff in place | 3129 |
-| `kerr-ringdown` | not-addressed | Kerr as a solution; the 220 shift | 3134 |
 | `tensor-modes` | not-addressed | early universe; limits on the hidden scalars | 3135 |
 | `two-loop-divergence` | not-addressed | the induced R³ coefficient | 3130 |
 
-**Tally:** 3 partial, 9 consistent, 6 not-addressed; none reproduces, none in tension. For comparison, no published approach reproduces any test outright either (`synthesis/README.md`).
+**Tally:** 3 partial, 10 consistent, 5 not-addressed; none reproduces, none in tension. For comparison, no published approach reproduces any test outright either (`synthesis/README.md`).
 
 **What the scorecard says.** The framework gets past the published stopping point where its one definite rule bites: Newton's constant and the spin-2 propagator are fixed by the field content and one length. In exchange it requires 67 to 110 hidden light scalars, or a Higgs ξ below −2.14, and these requirements are now its main exposure. It has no state space, so the black-hole information and entropy-bound tests cannot yet be run.
 
