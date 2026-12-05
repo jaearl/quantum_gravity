@@ -4459,6 +4459,18 @@
    "kind": "scorecard",
    "verdict": "not-addressed"
   },
+  "scorecard:zero-action-gravity/equivalence-principle": {
+   "path": "proposals/zero-action-gravity/scorecard/equivalence-principle.md",
+   "label": "zero-action-gravity x equivalence-principle",
+   "kind": "scorecard",
+   "verdict": "consistent"
+  },
+  "scorecard:zero-action-gravity/gr-limit": {
+   "path": "proposals/zero-action-gravity/scorecard/gr-limit.md",
+   "label": "zero-action-gravity x gr-limit",
+   "kind": "scorecard",
+   "verdict": "partial"
+  },
   "scorecard:zero-action-gravity/graviton-mass": {
    "path": "proposals/zero-action-gravity/scorecard/graviton-mass.md",
    "label": "zero-action-gravity x graviton-mass",
@@ -12721,6 +12733,96 @@
    "from": "scorecard:zero-action-gravity/bh-unitarity",
    "rel": "uses",
    "to": "number:zag-hidden-scalars"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/equivalence-principle",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/equivalence-principle",
+   "rel": "on",
+   "to": "test:equivalence-principle"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/equivalence-principle",
+   "rel": "refers",
+   "to": "attack:zero-action-gravity/codinhood-1"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/equivalence-principle",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/equivalence-principle",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/equivalence-principle",
+   "rel": "refers",
+   "to": "synthesis:equivalence-principle"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/equivalence-principle",
+   "rel": "refers",
+   "to": "test:equivalence-principle"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/equivalence-principle",
+   "rel": "uses",
+   "to": "number:zag-hidden-scalars"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/equivalence-principle",
+   "rel": "uses",
+   "to": "number:zag-metric-loop-g"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/gr-limit",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/gr-limit",
+   "rel": "on",
+   "to": "test:gr-limit"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/gr-limit",
+   "rel": "refers",
+   "to": "attack:zero-action-gravity/codinhood-1"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/gr-limit",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/gr-limit",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/gr-limit",
+   "rel": "refers",
+   "to": "synthesis:gr-limit"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/gr-limit",
+   "rel": "refers",
+   "to": "test:equivalence-principle"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/gr-limit",
+   "rel": "refers",
+   "to": "test:gr-limit"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/gr-limit",
+   "rel": "uses",
+   "to": "number:zag-metric-loop-g"
   },
   {
    "from": "scorecard:zero-action-gravity/graviton-mass",
