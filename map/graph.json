@@ -1135,6 +1135,11 @@
    "label": "zero-action-gravity: the logarithmic correction to black-hole entropy",
    "kind": "development"
   },
+  "development:zero-action-gravity/photon-dispersion": {
+   "path": "proposals/zero-action-gravity/development/photon-dispersion.md",
+   "label": "zero-action-gravity: the photon's dispersion relation with the proper-time cutoff",
+   "kind": "development"
+  },
   "development:zero-action-gravity/ppn-gamma": {
    "path": "proposals/zero-action-gravity/development/ppn-gamma.md",
    "label": "zero-action-gravity: the post-Newtonian parameter γ from the induced kernels",
@@ -4714,7 +4719,7 @@
    "path": "proposals/zero-action-gravity/scorecard/lorentz-violation-photons.md",
    "label": "zero-action-gravity x lorentz-violation-photons",
    "kind": "scorecard",
-   "verdict": "consistent"
+   "verdict": "partial"
   },
   "scorecard:zero-action-gravity/newton-quantum-correction": {
    "path": "proposals/zero-action-gravity/scorecard/newton-quantum-correction.md",
@@ -12255,6 +12260,36 @@
    "to": "qg:seeley_dewitt"
   },
   {
+   "from": "development:zero-action-gravity/photon-dispersion",
+   "rel": "cites",
+   "to": "paper:1203.2034"
+  },
+  {
+   "from": "development:zero-action-gravity/photon-dispersion",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/photon-dispersion",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/photon-dispersion",
+   "rel": "refers",
+   "to": "test:bh-entropy"
+  },
+  {
+   "from": "development:zero-action-gravity/photon-dispersion",
+   "rel": "refers",
+   "to": "test:hawking-temperature"
+  },
+  {
+   "from": "development:zero-action-gravity/photon-dispersion",
+   "rel": "refers",
+   "to": "test:lorentz-violation-photons"
+  },
+  {
    "from": "development:zero-action-gravity/ppn-gamma",
    "rel": "cites",
    "to": "paper:1007.2662"
@@ -14087,12 +14122,22 @@
   {
    "from": "scorecard:zero-action-gravity/lorentz-violation-photons",
    "rel": "refers",
+   "to": "test:bh-entropy"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/lorentz-violation-photons",
+   "rel": "refers",
    "to": "test:equivalence-principle"
   },
   {
    "from": "scorecard:zero-action-gravity/lorentz-violation-photons",
    "rel": "refers",
    "to": "test:gw-speed"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/lorentz-violation-photons",
+   "rel": "refers",
+   "to": "test:hawking-temperature"
   },
   {
    "from": "scorecard:zero-action-gravity/lorentz-violation-photons",
