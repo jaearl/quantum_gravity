@@ -25,7 +25,7 @@ Using the published emission coefficients per degree of freedom [1, Eq. 3.5], an
 
 - M₁₀ = M/10¹⁰ g. T = 1/(8πGM) = 1.06 M₁₀⁻¹ TeV [1, Eq. 3.1].
 - dM₁₀/dt = −5.34 × 10⁻⁵ f(M) M₁₀⁻² s⁻¹ [1, Eq. 3.4], with f the sum over emitted degrees of freedom of f_s: 0.267 for spin 0, 0.147 for neutral spin ½, 0.142 for spin ½ of charge ±e, 0.060 for spin 1, 0.007 for spin 2 [1, Eq. 3.5]. f is "normalized to unity" for photons, three flavours of neutrinos and antineutrinos, and gravitons [1].
-- Lifetime τ = 407 (f/15.35)⁻¹ M₁₀³ s [1, Eq. 3.6]; a hole finishing at 13.7 Gyr has M_* = 1.02 × 10¹⁵ (f_*/15.35)^{1/3} g = 5.1 × 10¹⁴ g, with f_* = 1.9 and T = 21 MeV [1, Eq. 3.8].
+- Lifetime τ = 407 (f/15.35)⁻¹ M₁₀³ s [1, Eq. 3.6]; a hole finishing at 13.7 Gyr has M_* = 1.02 × 10¹⁵ (f_*/15.35)^{1/3} g, that is 5.1 × 10¹⁴ g, with f_* = 1.9 and T = 21 MeV [1, Eq. 3.8].
 - [1] takes the coefficients from MacGibbon (its ref. 181), which rest on Page's greybody factors; neither was opened.
 
 ## Calculation
