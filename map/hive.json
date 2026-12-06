@@ -3101,6 +3101,12 @@
    "opened": true
   },
   {
+   "id": "paper:1502.01028",
+   "label": "Lü, Perkins, Pope & Stelle 2015, \"Black Holes in Higher-Derivative Gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1502.03758",
    "label": "Solodukhin 2015, \"Newton constant, contact terms and entropy\"",
    "kind": "paper",
@@ -5789,6 +5795,18 @@
    "requirements": {}
   },
   {
+   "id": "proposal:fakeon-black-hole",
+   "path": "proposals/fakeon-black-hole/proposal.md",
+   "label": "The black hole of quadratic-gravity-fakeon: Schwarzschild above 16 g, and whose states its horizon has",
+   "kind": "proposal",
+   "type": "note",
+   "status": "speculative",
+   "outcome": "",
+   "requirements": {
+    "7": "partly"
+   }
+  },
+  {
    "id": "proposal:frg-crossed-cut-control",
    "path": "proposals/frg-crossed-cut-control/proposal.md",
    "label": "A crossed-channel matching test for asymptotically safe gravity",
@@ -7071,6 +7089,46 @@
    "path": "proposals/cdt-newton-binding/proposal.md",
    "section": "What would kill it",
    "text": "Not failure: α of about 2–4 on present lattices, expected if the effective dimension there is about three [1]."
+  },
+  {
+   "id": "question:proposal:fakeon-black-hole#1",
+   "label": "A static solution above 16 g missed by [1]'s numerics, or the second branch extending above its quoted mass bound.",
+   "kind": "question",
+   "path": "proposals/fakeon-black-hole/proposal.md",
+   "section": "What would kill it",
+   "text": "A static solution above 16 g missed by [1]'s numerics, or the second branch extending above its quoted mass bound."
+  },
+  {
+   "id": "question:proposal:fakeon-black-hole#2",
+   "label": "B4 failing: a construction of the projection in which the second branch survives. Then holes below 16 g are not unique.",
+   "kind": "question",
+   "path": "proposals/fakeon-black-hole/proposal.md",
+   "section": "What would kill it",
+   "text": "B4 failing: a construction of the projection in which the second branch survives. Then holes below 16 g are not unique."
+  },
+  {
+   "id": "question:proposal:fakeon-black-hole#3",
+   "label": "S3 computed with a non-zero share for χ: requirement 7 goes back to not met by this route.",
+   "kind": "question",
+   "path": "proposals/fakeon-black-hole/proposal.md",
+   "section": "What would kill it",
+   "text": "S3 computed with a non-zero share for χ: requirement 7 goes back to not met by this route."
+  },
+  {
+   "id": "question:proposal:fakeon-black-hole#4",
+   "label": "Rotation: no analogue of [1] for Kerr is used here.",
+   "kind": "question",
+   "path": "proposals/fakeon-black-hole/proposal.md",
+   "section": "What would kill it",
+   "text": "Rotation: no analogue of [1] for Kerr is used here."
+  },
+  {
+   "id": "question:proposal:fakeon-black-hole#5",
+   "label": "A black hole formed by collapse keeping a massive spin-2 field outside for a long time; [2]'s averages make it decay within about 1/m_χ of the matter, but th...",
+   "kind": "question",
+   "path": "proposals/fakeon-black-hole/proposal.md",
+   "section": "What would kill it",
+   "text": "A black hole formed by collapse keeping a massive spin-2 field outside for a long time; [2]'s averages make it decay within about 1/m_χ of the matter, but that is not computed."
   },
   {
    "id": "question:proposal:frg-newton-41#1",
@@ -19029,6 +19087,76 @@
    "to": "paper:2102.04492"
   },
   {
+   "from": "proposal:fakeon-black-hole",
+   "rel": "cites",
+   "to": "paper:1502.01028"
+  },
+  {
+   "from": "proposal:fakeon-black-hole",
+   "rel": "cites",
+   "to": "paper:1809.05037"
+  },
+  {
+   "from": "proposal:fakeon-black-hole",
+   "rel": "raises",
+   "to": "question:proposal:fakeon-black-hole#1"
+  },
+  {
+   "from": "proposal:fakeon-black-hole",
+   "rel": "raises",
+   "to": "question:proposal:fakeon-black-hole#2"
+  },
+  {
+   "from": "proposal:fakeon-black-hole",
+   "rel": "raises",
+   "to": "question:proposal:fakeon-black-hole#3"
+  },
+  {
+   "from": "proposal:fakeon-black-hole",
+   "rel": "raises",
+   "to": "question:proposal:fakeon-black-hole#4"
+  },
+  {
+   "from": "proposal:fakeon-black-hole",
+   "rel": "raises",
+   "to": "question:proposal:fakeon-black-hole#5"
+  },
+  {
+   "from": "proposal:fakeon-black-hole",
+   "rel": "refers",
+   "to": "note:1809.05037"
+  },
+  {
+   "from": "proposal:fakeon-black-hole",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "proposal:fakeon-black-hole",
+   "rel": "refers",
+   "to": "test:bh-entropy"
+  },
+  {
+   "from": "proposal:fakeon-black-hole",
+   "rel": "refers",
+   "to": "test:bh-unitarity"
+  },
+  {
+   "from": "proposal:fakeon-black-hole",
+   "rel": "refers",
+   "to": "test:entropy-bounds"
+  },
+  {
+   "from": "proposal:fakeon-black-hole",
+   "rel": "refers",
+   "to": "test:hawking-temperature"
+  },
+  {
+   "from": "proposal:fakeon-black-hole",
+   "rel": "refers",
+   "to": "test:kerr-ringdown"
+  },
+  {
    "from": "proposal:frg-crossed-cut-control",
    "rel": "cites",
    "to": "paper:1601.01800"
@@ -20992,6 +21120,11 @@
    "from": "question:development:zero-action-gravity/weak-field-classical#4",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:proposal:fakeon-black-hole#3",
+   "rel": "on",
+   "to": "requirement:7"
   },
   {
    "from": "question:proposal:horizon-states-induced#5",
