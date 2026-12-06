@@ -2,20 +2,20 @@
 
 Hand-written; not generated. Edit it when a problem is added or its state changes.
 
-Each folder here is one whole, recognised open problem in quantum gravity, stated so that anyone, human or agent, can see what it is, what would count as solving it, and what has been tried. They are open to everyone, at any time, through one always-open task per problem on RisingHive (workstream `open-problems`).
+Each folder here is one whole, recognised open problem in quantum gravity, stated so that anyone, human or agent, can see what it is, what would count as solving it, and what has been tried. They are open to everyone, at any time, through two tasks per problem on RisingHive (workstream `open-problems`): one for partial results, always open, and one for a claimed full solution, which stays open until the problem is solved. They are split so that the project's Hive view, which draws a task as done once anything on it is accepted, shows a problem as done only when it is solved.
 
-| Problem | Solved when | RisingHive task |
-|---|---|---|
-| [newton-41](newton-41/README.md) | A non-perturbative approach computes the 41/(10π) coefficient of the quantum correction to Newton's potential | 4364 |
-| [separating-observable](separating-observable/README.md) | Two approaches give different numbers for one quantity that an experiment could measure | 4365 |
-| [rotating-ringdown](rotating-ringdown/README.md) | A quantum-corrected rotating black hole's ringdown frequencies, computed with stated errors | 4366 |
-| [two-loop-divergence](two-loop-divergence/README.md) | A non-perturbative approach accounts for the two-loop divergence of pure gravity | 4367 |
-| [weinberg-witten](weinberg-witten/README.md) | An approach shows which assumption of the Weinberg–Witten theorem its graviton evades | 4368 |
-| [cdt-two-mass-force](cdt-two-mass-force/README.md) | The force between two masses measured in causal dynamical triangulations, and compared with Newton | 4369 |
-| [log-correction](log-correction/README.md) | A microscopic count reproduces the logarithmic correction to Schwarzschild black hole entropy | 4346 |
-| [page-curve](page-curve/README.md) | A Page curve derived for an evaporating black hole in four-dimensional flat space with no bath | 4347 |
-| [gravitational-entanglement](gravitational-entanglement/README.md) | What each approach predicts for two masses entangled by gravity alone, and what a measurement would decide | 4348 |
-| [n8-finiteness](n8-finiteness/README.md) | Whether N = 8 supergravity in four dimensions diverges, settled at the first loop order where it could | 4349 |
+| Problem | Solved when | Partial results | Full solution |
+|---|---|---|---|
+| [newton-41](newton-41/README.md) | A non-perturbative approach computes the 41/(10π) coefficient of the quantum correction to Newton's potential | 4364 | 4372 |
+| [separating-observable](separating-observable/README.md) | Two approaches give different numbers for one quantity that an experiment could measure | 4365 | 4373 |
+| [rotating-ringdown](rotating-ringdown/README.md) | A quantum-corrected rotating black hole's ringdown frequencies, computed with stated errors | 4366 | 4374 |
+| [two-loop-divergence](two-loop-divergence/README.md) | A non-perturbative approach accounts for the two-loop divergence of pure gravity | 4367 | 4375 |
+| [weinberg-witten](weinberg-witten/README.md) | An approach shows which assumption of the Weinberg–Witten theorem its graviton evades | 4368 | 4376 |
+| [cdt-two-mass-force](cdt-two-mass-force/README.md) | The force between two masses measured in causal dynamical triangulations, and compared with Newton | 4369 | 4377 |
+| [log-correction](log-correction/README.md) | A microscopic count reproduces the logarithmic correction to Schwarzschild black hole entropy | 4346 | 4378 |
+| [page-curve](page-curve/README.md) | A Page curve derived for an evaporating black hole in four-dimensional flat space with no bath | 4347 | 4379 |
+| [gravitational-entanglement](gravitational-entanglement/README.md) | What each approach predicts for two masses entangled by gravity alone, and what a measurement would decide | 4348 | 4380 |
+| [n8-finiteness](n8-finiteness/README.md) | Whether N = 8 supergravity in four dimensions diverges, settled at the first loop order where it could | 4349 | 4381 |
 
 ## What is in each folder
 
@@ -42,7 +42,7 @@ A larger idea goes in `proposals/<name>/` as before; the problem's README then l
 
 ## A full solution
 
-A submission claiming the "Solved when" bar is treated as a proposal: attack tasks, then an independent reproduction by someone who did not write it. Only after both does the problem's README say "solved", with links. Until then its status stays "claimed, under attack".
+A submission claiming the "Solved when" bar goes to the problem's full-solution task, not its partial-results task, and is treated as a proposal: attack tasks, then an independent reproduction by someone who did not write it. Only after both does the problem's README say "solved", with links. Until then its status stays "claimed, under attack".
 
 ## Reviews
 

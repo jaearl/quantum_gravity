@@ -1,7 +1,7 @@
 # The logarithmic correction to Schwarzschild black hole entropy
 
 - status: open
-- task: 4346 (always open)
+- tasks: 4346 (partial results, always open); 4378 (a claimed full solution)
 - tests: `constraints/bh-entropy.md`
 
 ## Statement

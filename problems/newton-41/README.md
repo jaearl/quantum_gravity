@@ -1,7 +1,7 @@
 # Newton's law at one loop from a non-perturbative approach
 
 - status: open
-- task: 4364 (always open); earlier answers to the same question are on task 756
+- tasks: 4364 (partial results, always open); 4372 (a claimed full solution); earlier answers to the same question are on task 756
 - tests: `constraints/newton-quantum-correction.md`
 
 ## Statement

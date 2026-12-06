@@ -1,7 +1,7 @@
 # A Page curve for a realistic evaporating black hole
 
 - status: open
-- task: 4347 (always open)
+- tasks: 4347 (partial results, always open); 4379 (a claimed full solution)
 - tests: `constraints/bh-unitarity.md`
 
 ## Statement

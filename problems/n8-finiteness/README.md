@@ -1,7 +1,7 @@
 # Is N = 8 supergravity finite in four dimensions?
 
 - status: open
-- task: 4349 (always open)
+- tasks: 4349 (partial results, always open); 4381 (a claimed full solution)
 - tests: `constraints/two-loop-divergence.md`, `constraints/one-loop-gravity.md`
 
 ## Statement

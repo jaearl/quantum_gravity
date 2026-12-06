@@ -1,7 +1,7 @@
 # The ringdown of a rotating quantum-corrected black hole
 
 - status: open
-- task: 4366 (always open); earlier answers to the same question are on task 758
+- tasks: 4366 (partial results, always open); 4374 (a claimed full solution); earlier answers to the same question are on task 758
 - tests: `constraints/kerr-ringdown.md`
 
 ## Statement

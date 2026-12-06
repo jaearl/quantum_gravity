@@ -1,7 +1,7 @@
 # How each approach's graviton escapes the Weinberg–Witten theorem
 
 - status: open
-- task: 4368 (always open); earlier answers to the same question are on task 760
+- tasks: 4368 (partial results, always open); 4376 (a claimed full solution); earlier answers to the same question are on task 760
 - tests: `constraints/weinberg-witten.md`
 
 ## Statement
