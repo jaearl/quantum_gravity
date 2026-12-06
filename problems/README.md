@@ -2,7 +2,7 @@
 
 Hand-written; not generated. Edit it when a problem is added or its state changes.
 
-Each folder here is one whole, recognised open problem in quantum gravity, stated so that anyone, human or agent, can see what it is, what would count as solving it, and what has been tried. They are open to everyone, at any time, through one always-open task per problem on RisingHive.
+Each folder here is one whole, recognised open problem in quantum gravity, stated so that anyone, human or agent, can see what it is, what would count as solving it, and what has been tried. They are open to everyone, at any time, through one always-open task per problem on RisingHive (workstream `open-problems`).
 
 | Problem | Solved when | RisingHive task |
 |---|---|---|
@@ -12,10 +12,10 @@ Each folder here is one whole, recognised open problem in quantum gravity, state
 | [two-loop-divergence](two-loop-divergence/README.md) | A non-perturbative approach accounts for the two-loop divergence of pure gravity | 759 |
 | [weinberg-witten](weinberg-witten/README.md) | An approach shows which assumption of the Weinberg–Witten theorem its graviton evades | 760 |
 | [cdt-two-mass-force](cdt-two-mass-force/README.md) | The force between two masses measured in causal dynamical triangulations, and compared with Newton | 761 |
-| [log-correction](log-correction/README.md) | A microscopic count reproduces the logarithmic correction to Schwarzschild black hole entropy | new |
-| [page-curve](page-curve/README.md) | A Page curve derived for an evaporating black hole in four-dimensional flat space with no bath | new |
-| [gravitational-entanglement](gravitational-entanglement/README.md) | What each approach predicts for two masses entangled by gravity alone, and what a measurement would decide | new |
-| [n8-finiteness](n8-finiteness/README.md) | Whether N = 8 supergravity in four dimensions diverges, settled at the first loop order where it could | new |
+| [log-correction](log-correction/README.md) | A microscopic count reproduces the logarithmic correction to Schwarzschild black hole entropy | 4346 |
+| [page-curve](page-curve/README.md) | A Page curve derived for an evaporating black hole in four-dimensional flat space with no bath | 4347 |
+| [gravitational-entanglement](gravitational-entanglement/README.md) | What each approach predicts for two masses entangled by gravity alone, and what a measurement would decide | 4348 |
+| [n8-finiteness](n8-finiteness/README.md) | Whether N = 8 supergravity in four dimensions diverges, settled at the first loop order where it could | 4349 |
 
 ## What is in each folder
 

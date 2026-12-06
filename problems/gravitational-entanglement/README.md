@@ -1,7 +1,7 @@
 # Entanglement of two masses through gravity alone
 
 - status: open
-- task: new (always open)
+- task: 4348 (always open)
 - tests: none yet in `constraints/` (a library entry is the first need)
 
 ## Statement
