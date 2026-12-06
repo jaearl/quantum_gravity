@@ -50,7 +50,7 @@ Compute the 220 mode's frequency and damping time for a 60–70 solar-mass, spin
 - **Vacuous:** predictions without a computed spectrum.
 
 ## Caveats
-- **Mild tension:** in [3], general relativity lies slightly outside the 90% region for δτ; its joint quantile is 98.1% (+1.9, −6.9), and the hierarchical ones are 98.7% (δτ mean) and 92.5% (4D). [3] lists noise, waveform systematics, parameter correlations and catalogue variance as possible causes, and the abstract finds no evidence for physics beyond general relativity.
+- **Mild tension:** in [3], general relativity lies slightly outside the 90% region for δτ; its joint quantile is 98.1% (+1.9, −6.9); hierarchical, 98.7% (δτ mean) and 92.5% (4D). [3] lists noise, waveform systematics, parameter correlations and catalogue variance as possible causes, and the abstract finds no evidence for physics beyond general relativity.
 - **Noise:** [3]'s pSEOBNR analysis dropped Livingston data for GW241127_061008 after its result shifted with the low-frequency cutoff and the noise model; its FTI test kept the detector with a 50 Hz cutoff [3, Sec. 7.2].
 - **Overtone:** [1] finds the 221 amplitude inconsistent between early and later start times.
 - **No-hair:** two modes agreeing with one Kerr remnant is a consistency test, not a proof.
