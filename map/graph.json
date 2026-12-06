@@ -1377,6 +1377,11 @@
    "label": "Quantum Gravitational Corrections to the Nonrelativistic Scattering Potential of Two Masses",
    "kind": "note"
   },
+  "note:hep-th_0303185": {
+   "path": "sources/notes/hep-th_0303185.md",
+   "label": "How far are we from the quantum theory of gravity?",
+   "kind": "note"
+  },
   "note:hep-th_0501114": {
    "path": "sources/notes/hep-th_0501114.md",
    "label": "Loop quantum gravity: an outside view",
@@ -4497,7 +4502,8 @@
   "paper:hep-th/0303185": {
    "label": "Smolin 2003, \"How far are we from the quantum theory of gravity?\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/hep-th_0303185.md"
   },
   "paper:hep-th/0306138": {
    "label": "[V] Vassilevich 2003, \"Heat kernel expansion: user's manual\"",
@@ -16226,6 +16232,16 @@
    "from": "note:hep-th_0211072",
    "rel": "uses",
    "to": "number:newton-quantum-coefficient"
+  },
+  {
+   "from": "note:hep-th_0303185",
+   "rel": "cites",
+   "to": "paper:hep-th/0303185"
+  },
+  {
+   "from": "note:hep-th_0303185",
+   "rel": "notes",
+   "to": "paper:hep-th/0303185"
   },
   {
    "from": "note:hep-th_0501114",
