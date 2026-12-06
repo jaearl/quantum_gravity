@@ -51,14 +51,14 @@ Weight: files that rest on the raising file, plus three for each test, file, req
 
 | # | Weight | Type | Gap | Raised in | Names |
 |---|---|---|---|---|---|
-| 1 | 236 | kill | The metric's Weyl kernel at q = 1, once computed, requiring more hidden species than condition 6 allows. | `proposals/zero-action-gravity/proposal.md` (What would kill it) | - |
-| 2 | 236 | kill | The content-dependent correction to g (attack 5, item 3) being of the order of g itself, so that the condition predicts nothing. | `proposals/zero-action-gravity/proposal.md` (What would kill it) | - |
-| 3 | 236 | kill | A pole with \|Q\| < 1/ℓ for content meeting the condition, from any effect at this order. | `proposals/zero-action-gravity/proposal.md` (What would kill it) | - |
-| 4 | 236 | kill | No Lorentz-invariant structure reproducing the cutoff, or none that meets obligation (a). | `proposals/zero-action-gravity/proposal.md` (What would kill it) | - |
-| 5 | 236 | kill | A regulator-independent definition of rule 2 in which the fixed volume element cannot be maintained, so that the 1/ℓ⁴ term gravitates. | `proposals/zero-action-gravity/proposal.md` (What would kill it) | - |
-| 6 | 236 | kill | A bound, below what prediction 1 needs, on the number of species that are lighter than the inflationary Hubble rate or were ever thermalised. | `proposals/zero-action-gravity/proposal.md` (What would kill it) | - |
-| 7 | 236 | kill | Primordial tensor modes at r > 0.005 with a hidden scalar found above 1.3 × 10⁻¹⁶ eV (isocurvature.md). | `proposals/zero-action-gravity/proposal.md` (What would kill it) | - |
-| 8 | 236 | kill | Gravity shown unable to entangle two masses. | `proposals/zero-action-gravity/proposal.md` (What would kill it) | - |
+| 1 | 237 | kill | The metric's Weyl kernel at q = 1, once computed, requiring more hidden species than condition 6 allows. | `proposals/zero-action-gravity/proposal.md` (What would kill it) | - |
+| 2 | 237 | kill | The content-dependent correction to g (attack 5, item 3) being of the order of g itself, so that the condition predicts nothing. | `proposals/zero-action-gravity/proposal.md` (What would kill it) | - |
+| 3 | 237 | kill | A pole with \|Q\| < 1/ℓ for content meeting the condition, from any effect at this order. | `proposals/zero-action-gravity/proposal.md` (What would kill it) | - |
+| 4 | 237 | kill | No Lorentz-invariant structure reproducing the cutoff, or none that meets obligation (a). | `proposals/zero-action-gravity/proposal.md` (What would kill it) | - |
+| 5 | 237 | kill | A regulator-independent definition of rule 2 in which the fixed volume element cannot be maintained, so that the 1/ℓ⁴ term gravitates. | `proposals/zero-action-gravity/proposal.md` (What would kill it) | - |
+| 6 | 237 | kill | A bound, below what prediction 1 needs, on the number of species that are lighter than the inflationary Hubble rate or were ever thermalised. | `proposals/zero-action-gravity/proposal.md` (What would kill it) | - |
+| 7 | 237 | kill | Primordial tensor modes at r > 0.005 with a hidden scalar found above 1.3 × 10⁻¹⁶ eV (isocurvature.md). | `proposals/zero-action-gravity/proposal.md` (What would kill it) | - |
+| 8 | 237 | kill | Gravity shown unable to entangle two masses. | `proposals/zero-action-gravity/proposal.md` (What would kill it) | - |
 | 9 | 146 | kill | Primordial tensor modes with r above 12/N² (0.005 for N ≥ 50). | `proposals/quadratic-gravity-fakeon/proposal.md` (What would kill it) | - |
 | 10 | 146 | kill | A measured n_T that is not −r/8. | `proposals/quadratic-gravity-fakeon/proposal.md` (What would kill it) | - |
 | 11 | 146 | kill | A proof that the purely-virtual rule fails at some loop order, or breaks diffeomorphism Ward identities. | `proposals/quadratic-gravity-fakeon/proposal.md` (What would kill it) | - |

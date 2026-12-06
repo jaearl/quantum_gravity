@@ -1243,6 +1243,11 @@
    "label": "zero-action-gravity: what the Higgs curvature coupling ξ = −2.15 does to free fall",
    "kind": "development"
   },
+  "development:zero-action-gravity/horizon-lattice-matched": {
+   "path": "proposals/zero-action-gravity/development/horizon-lattice-matched.md",
+   "label": "zero-action-gravity: equal entropy per component on the horizon lattice needs a fermion spacing 2.5 to 3.9 times the scalar's; the widths barely move",
+   "kind": "development"
+  },
   "development:zero-action-gravity/induced-r3": {
    "path": "proposals/zero-action-gravity/development/induced-r3.md",
    "label": "zero-action-gravity: the curvature-cubed term induced by matter loops",
@@ -19857,6 +19862,16 @@
    "from": "development:zero-action-gravity/higgs-xi-free-fall",
    "rel": "refers",
    "to": "test:equivalence-principle"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-lattice-matched",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-lattice-matched",
+   "rel": "refers",
+   "to": "test:bh-entropy"
   },
   {
    "from": "development:zero-action-gravity/induced-r3",
