@@ -2869,6 +2869,12 @@
    "note": "sources/notes/1403.1622.md"
   },
   {
+   "id": "paper:1403.4226",
+   "label": "Salvio & Strumia 2014, \"Agravity\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1403.7377",
    "label": "Will 2014, Living Rev. Relativ",
    "kind": "paper",
@@ -3376,6 +3382,12 @@
   {
    "id": "paper:1704.00261",
    "label": "Calmet & El-Menoufi 2017, \"Quantum corrections to Schwarzschild black hole\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:1704.07728",
+   "label": "Anselmi 2017, \"On the quantum field theory of the gravitational interactions\"",
    "kind": "paper",
    "opened": true
   },
@@ -3890,6 +3902,12 @@
   {
    "id": "paper:2005.03121",
    "label": "Liu et al. 2020",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:2005.10293",
+   "label": "Anselmi, Bianchi & Piva 2020, \"Predictions of quantum gravity in inflationary cosmology: effects of the Weyl-squared term\"",
    "kind": "paper",
    "opened": true
   },
@@ -5786,6 +5804,28 @@
    "requirements": {}
   },
   {
+   "id": "proposal:quadratic-gravity-fakeon",
+   "path": "proposals/quadratic-gravity-fakeon/proposal.md",
+   "label": "Quadratic gravity with a purely virtual spin-2 pole: a metric action with no cutoff",
+   "kind": "proposal",
+   "type": "framework",
+   "status": "speculative",
+   "outcome": "",
+   "requirements": {
+    "1": "partly",
+    "2": "partly",
+    "3": "partly",
+    "4": "partly",
+    "5": "partly",
+    "6": "partly",
+    "7": "not met",
+    "8": "not met",
+    "9": "partly",
+    "10": "not met",
+    "11": "met"
+   }
+  },
+  {
    "id": "proposal:ringdown-one-loop-constant",
    "path": "proposals/ringdown-one-loop-constant/proposal.md",
    "label": "The ringdown constant: a parameter-free quantum correction to a black hole's tone",
@@ -7072,6 +7112,54 @@
    "path": "proposals/proper-time-all-orders/proposal.md",
    "section": "What would kill it",
    "text": "An expansion parameter of 0.65 that does not converge for the hidden-scalar content."
+  },
+  {
+   "id": "question:proposal:quadratic-gravity-fakeon#1",
+   "label": "Primordial tensor modes with r above 12/N² (0.005 for N ≥ 50).",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/proposal.md",
+   "section": "What would kill it",
+   "text": "Primordial tensor modes with r above 12/N² (0.005 for N ≥ 50)."
+  },
+  {
+   "id": "question:proposal:quadratic-gravity-fakeon#2",
+   "label": "A measured n_T that is not −r/8.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/proposal.md",
+   "section": "What would kill it",
+   "text": "A measured n_T that is not −r/8."
+  },
+  {
+   "id": "question:proposal:quadratic-gravity-fakeon#3",
+   "label": "A proof that the purely-virtual rule fails at some loop order, or breaks diffeomorphism Ward identities.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/proposal.md",
+   "section": "What would kill it",
+   "text": "A proof that the purely-virtual rule fails at some loop order, or breaks diffeomorphism Ward identities."
+  },
+  {
+   "id": "question:proposal:quadratic-gravity-fakeon#4",
+   "label": "A non-perturbative effect (for instance in black-hole formation) in which χ appears as a state.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/proposal.md",
+   "section": "What would kill it",
+   "text": "A non-perturbative effect (for instance in black-hole formation) in which χ appears as a state."
+  },
+  {
+   "id": "question:proposal:quadratic-gravity-fakeon#5",
+   "label": "Evidence that inflation was not driven by φ: prediction 1 then becomes a bound on nothing, and the framework has no number that differs from general relativi...",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/proposal.md",
+   "section": "What would kill it",
+   "text": "Evidence that inflation was not driven by φ: prediction 1 then becomes a bound on nothing, and the framework has no number that differs from general relativity at reachable scales."
+  },
+  {
+   "id": "question:proposal:quadratic-gravity-fakeon#6",
+   "label": "Unitarity failing for Λ > 0 in a way the size of Λ does not suppress.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/proposal.md",
+   "section": "What would kill it",
+   "text": "Unitarity failing for Λ > 0 in a way the size of Λ does not suppress."
   },
   {
    "id": "question:proposal:ringdown-one-loop-constant#1",
@@ -18335,6 +18423,111 @@
    "from": "proposal:proper-time-all-orders",
    "rel": "refers",
    "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "proposal:quadratic-gravity-fakeon",
+   "rel": "cites",
+   "to": "paper:1403.4226"
+  },
+  {
+   "from": "proposal:quadratic-gravity-fakeon",
+   "rel": "cites",
+   "to": "paper:1704.07728"
+  },
+  {
+   "from": "proposal:quadratic-gravity-fakeon",
+   "rel": "cites",
+   "to": "paper:2005.10293"
+  },
+  {
+   "from": "proposal:quadratic-gravity-fakeon",
+   "rel": "raises",
+   "to": "question:proposal:quadratic-gravity-fakeon#1"
+  },
+  {
+   "from": "proposal:quadratic-gravity-fakeon",
+   "rel": "raises",
+   "to": "question:proposal:quadratic-gravity-fakeon#2"
+  },
+  {
+   "from": "proposal:quadratic-gravity-fakeon",
+   "rel": "raises",
+   "to": "question:proposal:quadratic-gravity-fakeon#3"
+  },
+  {
+   "from": "proposal:quadratic-gravity-fakeon",
+   "rel": "raises",
+   "to": "question:proposal:quadratic-gravity-fakeon#4"
+  },
+  {
+   "from": "proposal:quadratic-gravity-fakeon",
+   "rel": "raises",
+   "to": "question:proposal:quadratic-gravity-fakeon#5"
+  },
+  {
+   "from": "proposal:quadratic-gravity-fakeon",
+   "rel": "raises",
+   "to": "question:proposal:quadratic-gravity-fakeon#6"
+  },
+  {
+   "from": "proposal:quadratic-gravity-fakeon",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "proposal:quadratic-gravity-fakeon",
+   "rel": "refers",
+   "to": "synthesis:requirements"
+  },
+  {
+   "from": "proposal:quadratic-gravity-fakeon",
+   "rel": "refers",
+   "to": "test:cosmological-constant"
+  },
+  {
+   "from": "proposal:quadratic-gravity-fakeon",
+   "rel": "refers",
+   "to": "test:equivalence-principle"
+  },
+  {
+   "from": "proposal:quadratic-gravity-fakeon",
+   "rel": "refers",
+   "to": "test:gr-limit"
+  },
+  {
+   "from": "proposal:quadratic-gravity-fakeon",
+   "rel": "refers",
+   "to": "test:graviton-mass"
+  },
+  {
+   "from": "proposal:quadratic-gravity-fakeon",
+   "rel": "refers",
+   "to": "test:gw-speed"
+  },
+  {
+   "from": "proposal:quadratic-gravity-fakeon",
+   "rel": "refers",
+   "to": "test:inverse-square-short-range"
+  },
+  {
+   "from": "proposal:quadratic-gravity-fakeon",
+   "rel": "refers",
+   "to": "test:one-loop-gravity"
+  },
+  {
+   "from": "proposal:quadratic-gravity-fakeon",
+   "rel": "refers",
+   "to": "test:tensor-modes"
+  },
+  {
+   "from": "proposal:quadratic-gravity-fakeon",
+   "rel": "refers",
+   "to": "test:two-loop-divergence"
+  },
+  {
+   "from": "proposal:quadratic-gravity-fakeon",
+   "rel": "uses",
+   "to": "number:tensor-to-scalar-bound"
   },
   {
    "from": "proposal:ringdown-one-loop-constant",

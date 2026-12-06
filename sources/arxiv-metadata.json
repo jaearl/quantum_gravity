@@ -1428,6 +1428,14 @@
   ],
   "published": "2014-03-06"
  },
+ "1403.4226": {
+  "title": "Agravity",
+  "authors": [
+   "Alberto Salvio",
+   "Alessandro Strumia"
+  ],
+  "published": "2014-03-17"
+ },
  "1403.7377": {
   "title": "The Confrontation between General Relativity and Experiment",
   "authors": [
@@ -2107,6 +2115,13 @@
    "Basem Kamal El-Menoufi"
   ],
   "published": "2017-04-02"
+ },
+ "1704.07728": {
+  "title": "On the quantum field theory of the gravitational interactions",
+  "authors": [
+   "Damiano Anselmi"
+  ],
+  "published": "2017-04-25"
  },
  "1705.05928": {
   "title": "Are eikonal quasinormal modes linked to the unstable circular null geodesics?",
@@ -3039,6 +3054,15 @@
    "Jay D. Tasson"
   ],
   "published": "2020-05-06"
+ },
+ "2005.10293": {
+  "title": "Predictions of quantum gravity in inflationary cosmology: effects of the Weyl-squared term",
+  "authors": [
+   "Damiano Anselmi",
+   "Eugenio Bianchi",
+   "Marco Piva"
+  ],
+  "published": "2020-05-20"
  },
  "2005.14705": {
   "title": "Cosmological constraints on Hořava gravity revised in light of GW170817 and GRB170817A and the degeneracy with massive neutrinos",
