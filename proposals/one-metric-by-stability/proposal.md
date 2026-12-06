@@ -6,7 +6,7 @@
 - task: 3341 (opening, requirement 10)
 
 ## The idea
-`zero-action-gravity` puts all matter on one metric by assumption. Drop the assumption: let every species have its own metric, each with no action and the same fixed volume element. `development/two-metrics.md` showed that species sharing no field then live in separate worlds, and argued that a shared field would give the difference of the metrics a mass, "locking" them. This note takes the simplest shared term, one Yukawa or gauge vertex, and follows it through. The vertex does give the difference a potential, at two loops. But a fixed-volume metric cannot take a mass: whatever the sign of the potential, the difference field has a ghost or a tachyon, far below the cutoff. So locking fails, and the rule that survives is stronger: species joined by a vertex must be built on the same metric from the start. Universal coupling within interacting matter is then forced by stability, not chosen.
+`zero-action-gravity` puts all matter on one metric by assumption. Drop the assumption: let every species have its own metric, each with no action and the same fixed volume element. `development/two-metrics.md` showed that species sharing no field then live in separate worlds, and argued that a shared field would give the difference of the metrics a mass, "locking" them. This note follows the simplest shared term, one Yukawa or gauge vertex. It does give the difference a potential, at two loops. But a fixed-volume metric cannot take a mass: whatever the sign of the potential, the difference field has a ghost or a tachyon, far below the cutoff. So locking fails, and the rule that survives is stronger: species joined by a vertex must be built on the same metric from the start. Universal coupling within interacting matter is then forced by stability, not chosen.
 
 ## Assumptions
 1. Rules 1 to 3 of `proposals/zero-action-gravity/proposal.md` (revision 5), with rule 2 widened: each species may have its own metric g_a, all with √−g_a = ω, each integrated over. **Assumed.**
@@ -28,7 +28,7 @@ The x integral is Gaussian with matrix M = αg₁ + βg₂, and det M = (α + β
 
 $$\frac{\Gamma_E^{(2)}}{V} = \text{const} + c\,\tau,\qquad c_{\rm Yukawa} = +5.47\times10^{-7}\,\frac{y^2}{\ell^4},\qquad c_{\rm gauge} = -3.10\times10^{-6}\,\frac{e^2}{\ell^4}.$$
 
-Both expansions were checked against the unexpanded Gaussian at Δ = diag(0.2, −0.1, 0.05, −0.15). The signs differ, and both come from the region s ~ ℓ², so another cutoff rule could change them.
+Both expansions agree with the unexpanded Gaussian at Δ = diag(0.2, −0.1, 0.05, −0.15). The signs differ, and both come from the region s ~ ℓ², so another cutoff rule could change them.
 
 **Step 3: the difference field (derived at quadratic order).** The two induced Einstein terms give Δ the kinetic coefficient 1/(64π(G₁ + G₂)), so Δ's transverse traceless part has
 
@@ -106,13 +106,13 @@ Requirement 10 only, and partly. Derived: within any set of species connected by
 - `two-metrics.md` (Step 4) and submission 851 on this task ("metric-locking") propose that a field feeling both metrics locks them with a healthy mass, 851 for net-bosonic connectors. Step 4 here says no sign is healthy when both volume elements are fixed; 851 lists a ghost below 1/ℓ as its second kill condition.
 - [1] is the published result on massive deformations of the fixed-volume theory. What is added: that the framework's own vertices generate such a deformation, its size, and the use of the instability as the reason for one metric.
 - [2] forbids interacting massless gravitons; here the second graviton would not be massless.
-- Searched: the repository for "WTDiff" and "transverse" (no use of [1] found). No web search for induced bimetric potentials in unimodular gravity was made.
+- Searched: the repository for "WTDiff" (no use of [1]). No web search for induced bimetric potentials in unimodular gravity.
 
 ## What it predicts
-Nothing distinguishable from `zero-action-gravity`: it removes an alternative. Any sector that gravitates with us and has a cubic vertex with us is on our metric exactly, so there is no composition-dependent force from a relative metric at any range.
+Nothing distinguishable from `zero-action-gravity`. Any sector that gravitates with us and has a cubic vertex with us is on our metric exactly, so there is no composition-dependent force from a relative metric at any range.
 
 ## What would kill it
-1. A healthy massive completion of a fixed-volume spin-2 field, against [1, Sec. 3.2] (for example one using non-linear terms or the four-derivative induced terms, which matter only near 1/ℓ).
+1. A healthy massive completion of a fixed-volume spin-2 field, against [1, Sec. 3.2] (for example through non-linear terms).
 2. A cutoff rule under which the two-loop potential vanishes to all orders in Δ and at higher loops; then step 4's third case applies and rests on [2], which does not cover the framework's four-derivative terms.
 3. A stable vacuum at Δ ≠ 0 for c < 0: the potential beyond τ was not computed. It would have two light cones and face the Lorentz-violation tests.
 4. Any kill condition of `zero-action-gravity`.
