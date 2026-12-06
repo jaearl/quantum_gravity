@@ -19,7 +19,7 @@
 
 ## Special cases and limits
 - [1] is classical, linear, about flat space, and neglects the Higgs–curvature coupling. It requires α₀ < 0 so that β is real; for α₀ > 0 the extra mode is tachyonic and Minkowski space unstable [1].
-- **The massive mode has the opposite sign** (computed from [1, Eq. 13]): β²/[□(□ − β²)] = 1/(□ − β²) − 1/□. [1] does not discuss this. For another Einstein-plus-Weyl-squared theory, [3, Eq. 13] finds the same structure and calls the massive pole a ghost "with negative residue". Applying that to the spectral action is my inference.
+- **The massive mode has the opposite sign** (computed from [1, Eq. 13], in [1]'s sign conventions, Sec. III.A): β²/[□(□ − β²)] = 1/(□ − β²) − 1/□. [1] does not discuss this. For another Einstein-plus-Weyl-squared theory, [3, Eq. 13] finds the same structure and calls the massive pole a ghost "with negative residue". Applying that to the spectral action is my inference.
 - [4] finds that, in the full spectral action, the quadratic action at high momentum has no positive powers of derivatives; [5] supports this for spin 2: for transverse-traceless gravitons on flat Euclidean space the kinetic term cancels (a "miraculous cancellation"), so G(x − y) ∝ δ(x − y) and gravitons do not propagate [5, Eqs. 15, 21]. [5] computes this with a heat-kernel cutoff and says it holds "qualitatively" for other cutoffs.
 
 ## Disputes

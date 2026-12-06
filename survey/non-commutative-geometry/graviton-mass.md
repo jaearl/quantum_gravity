@@ -18,7 +18,7 @@ Searched 2 December 2026 by web search for a graviton mass in the spectral actio
 ## Special cases and limits
 - **Mass of the second mode.** With m = ħβ/c and ħc = 1.973 × 10⁻⁷ eV m, the binary-pulsar bound β > 7.55 × 10⁻¹³ m⁻¹ [2] gives m > 1.5 × 10⁻¹⁹ eV/c², and the torsion-balance bound β ≳ 10⁴ m⁻¹ [3] gives m ≳ 2 × 10⁻³ eV/c² (computed). These are lower limits on a second mode, not the entry's upper limit on a single graviton mass; the two are not comparable.
 - **Detector band.** [2] finds a critical orbital frequency, 2ω_c = βc [2, Eq. 11]; a mode of mass ħβ/c propagates only at wave frequencies above βc (standard for a massive field; not stated in [2]). For β ≳ 10⁴ m⁻¹, βc ≳ 3 × 10¹² s⁻¹ (computed), far above 10–1000 Hz, so in that band only the massless mode propagates (inference). No published fit of this two-mode waveform to detector data was found.
-- **Sign.** β must be real, so α₀ < 0; for α₀ > 0 the mode is tachyonic and Minkowski space unstable [1, Sec. III].
+- **Sign.** β must be real, so α₀ < 0; for α₀ > 0 the mode is tachyonic and Minkowski space unstable [1, Secs. II–III].
 - **Background.** Flat space, linear order. The dispersion relation on a cosmological background is not derived in [1, 2].
 - **Discrete extra dimensions.** A search result reports [4] as saying massive gravitons arise for products of a manifold with a space of two or more points; not checked.
 
