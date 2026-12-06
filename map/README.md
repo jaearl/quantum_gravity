@@ -13,7 +13,7 @@ python scripts/trace.py proposals/zero-action-gravity/proposal.md
 python scripts/trace.py number:zag-metric-loop-g
 ```
 
-Counts: 8 approach, 29 attack, 144 cell, 48 development, 29 file, 23 note, 12 number, 719 paper, 31 proposal, 7 qg, 503 question, 11 requirement, 64 scorecard, 19 synthesis, 18 test; 4153 links.
+Counts: 8 approach, 29 attack, 144 cell, 48 development, 31 file, 23 note, 12 number, 721 paper, 31 proposal, 7 qg, 503 question, 11 requirement, 64 scorecard, 19 synthesis, 18 test; 4162 links.
 
 ## Numbers
 
@@ -45,7 +45,7 @@ Papers by the number of files that cite them. A challenge to one of these reache
 | arXiv:1905.08669, [L] Loll 2019, "Quantum Gravity from Causal Dynamical Triangulations: A Review" | 20 | `sources/notes/1905.08669.md` |
 | arXiv:2004.06810, Bonanno, Eichhorn, Gies, Pawlowski, Percacci, Reuter, Saueressig & Vacca 2020, "Critical reflections on asymptotically safe gravity" | 20 | `sources/notes/2004.06810.md` |
 | arXiv:1903.11544, Surya 2019, "The causal set approach to quantum gravity", Living Rev. Relativ | 17 | `sources/notes/1903.11544.md` |
-| arXiv:1205.0971, Sen 2012, "Logarithmic Corrections to Schwarzschild and Other Non-extremal Black Hole Entropy in Different Dimensions", JHEP04(2013)156 | 14 | `sources/notes/1205.0971.md` |
+| arXiv:1205.0971, Sen 2012, "Logarithmic Corrections to Schwarzschild and Other Non-extremal Black Hole Entropy in Different Dimensions", JHEP04(2013)156 | 15 | `sources/notes/1205.0971.md` |
 | arXiv:1704.07728, Anselmi 2017, "On the quantum field theory of the gravitational interactions" | 13 | - |
 | arXiv:2604.05641, Ambjørn & Loll 2026, "Causal Dynamical Triangulations: New Lattice Theory of Quantum Gravity" | 13 | `sources/notes/2604.05641.md` |
 | arXiv:0704.0777, Green, Ooguri & Schwarz 2007, "Decoupling Supergravity from the Superstring" | 12 | - |
@@ -60,8 +60,8 @@ Papers by the number of files that cite them. A challenge to one of these reache
 | arXiv:1002.4618, Khavkine, Loll & Reska 2010, "Coupling a Point-Like Mass to Quantum Gravity with Causal Dynamical Triangulations" | 8 | `sources/notes/1002.4618.md` |
 | arXiv:1203.2034, `proposals/zero-action-gravity/proposal.md` (revision 4; its source [14], Codello & Zanusso 2012 | 8 | - |
 | arXiv:1403.1622, Aslanbeigi, Saravani & Sorkin 2014, "Generalized Causal Set d'Alembertians" | 8 | `sources/notes/1403.1622.md` |
+| arXiv:1711.08845, Emir Gümrükçüoğlu, Saravani & Sotiriou 2018, "Hořava Gravity after GW170817", Phys. Rev. D 97, 024032 | 8 | - |
 | arXiv:1806.03605, Anselmi & Piva 2018, "Quantum Gravity, Fakeons And Microcausality" | 8 | - |
-| arXiv:2404.11670, Homsak & Veroni 2024, "Boltzmannian state counting for black hole entropy in Causal Set Theory" | 8 | - |
 
 ## Frameworks
 

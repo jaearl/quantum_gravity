@@ -1620,6 +1620,18 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/separating-observable/partial/horava-against-gr-limit.md",
+   "path": "problems/separating-observable/partial/horava-against-gr-limit.md",
+   "label": "Hořava gravity against approaches with the general-relativity limit: every low-energy difference has an allowed range that reaches zero",
+   "kind": "file"
+  },
+  {
+   "id": "file:problems/separating-observable/partial/log-coefficient-no-experiment.md",
+   "path": "problems/separating-observable/partial/log-coefficient-no-experiment.md",
+   "label": "The entropy logarithm of a Schwarzschild black hole: two computed numbers that differ, one of them disputed inside its own approach, and no experiment",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/two-loop-divergence/partial/string-tree-level-r3.md",
    "path": "problems/two-loop-divergence/partial/string-tree-level-r3.md",
    "label": "In string theory the R³ coefficient is fixed at tree level: zero with supersymmetry, α′²/48 in the bosonic string",
@@ -3101,6 +3113,12 @@
    "opened": false
   },
   {
+   "id": "paper:1309.4563",
+   "label": "Ghosh, Noui & Perez 2013, \"Statistics, holography, and black hole entropy in loop quantum gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1309.5343",
    "label": "Krauss & Wilczek 2014, Phys. Rev. D 89, 047501",
    "kind": "paper",
@@ -3803,6 +3821,12 @@
   {
    "id": "paper:1703.08160",
    "label": "Glaser & Loll 2017, \"CDT and Cosmology\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:1703.09149",
+   "label": "Perez 2017, \"Black Holes in Loop Quantum Gravity\"",
    "kind": "paper",
    "opened": true
   },
@@ -23127,6 +23151,51 @@
    "from": "file:problems/rotating-ringdown/partial/eft-rotating-modes-published.md",
    "rel": "refers",
    "to": "test:kerr-ringdown"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/horava-against-gr-limit.md",
+   "rel": "cites",
+   "to": "paper:1711.08845"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/horava-against-gr-limit.md",
+   "rel": "mentions",
+   "to": "paper:1811.07786"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/horava-against-gr-limit.md",
+   "rel": "mentions",
+   "to": "paper:2005.14705"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/horava-against-gr-limit.md",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/gr-limit"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/log-coefficient-no-experiment.md",
+   "rel": "cites",
+   "to": "paper:1205.0971"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/log-coefficient-no-experiment.md",
+   "rel": "cites",
+   "to": "paper:1309.4563"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/log-coefficient-no-experiment.md",
+   "rel": "cites",
+   "to": "paper:1703.09149"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/log-coefficient-no-experiment.md",
+   "rel": "cites",
+   "to": "paper:1907.07916"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/log-coefficient-no-experiment.md",
+   "rel": "refers",
+   "to": "cell:loop-quantum-gravity/bh-entropy"
   },
   {
    "from": "file:problems/two-loop-divergence/partial/string-tree-level-r3.md",
