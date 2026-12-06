@@ -3,7 +3,7 @@
 - verdict: consistent
 
 ## Basis
-**Scalar perturbations without inflation.** [1] finds that z = 3 scaling makes a scalar field's fluctuations scale-invariant whatever the expansion rate, for a ∝ t^p with p > 1/3, later converted to curvature perturbations by a curvaton or modulated decay. I read no value of r there.
+**Scalar perturbations without inflation.** [1] finds that z = 3 scaling makes a scalar field's fluctuations scale-invariant whatever the expansion rate, for a ∝ t^p with p > 1/3, later converted to curvature perturbations by a curvaton or modulated decay. I read no value of r there. [1, Sec. 4] adds that tensor perturbations generated in the same epoch are "also insensitive to the Hubble expansion rate and, thus, scale-invariant"; it gives no amplitude for either spectrum.
 
 **Tensors with inflation.**
 - [2], projectable without detailed balance: the tensor spectrum is scale-invariant in the ultraviolet regime and reduces to general relativity's in the infrared. Spectra and index are given for de Sitter and power-law backgrounds.
@@ -18,7 +18,7 @@
 **Against the entry.** Agreement needs a choice of model and parameters, and no conflict was found. Consistent.
 
 ## Sources
-1. Mukohyama 2009, arXiv:0904.2190v4. Abstract and introduction opened.
+1. Mukohyama 2009, arXiv:0904.2190v4. Whole text opened (task 4088).
 2. Wang 2010, arXiv:1008.3637. Abstract opened.
 3. Chen, Pi & Tang 2009, arXiv:0910.0338. Abstract opened.
 4. Tawfik, Diab & Abou El Dahab 2016, arXiv:1603.09667. Abstract opened.
