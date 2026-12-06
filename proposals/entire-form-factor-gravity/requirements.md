@@ -1,6 +1,6 @@
 # entire-form-factor-gravity against the 11 requirements
 
-- proposal: entire-form-factor-gravity, revision 1
+- proposal: entire-form-factor-gravity, revision 1 (revision 2 on main agrees with every row)
 - task: 3467
 - requirements: `synthesis/requirements.md`, main, 6 December 2026
 

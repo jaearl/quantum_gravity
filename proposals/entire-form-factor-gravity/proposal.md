@@ -3,54 +3,59 @@
 - id: entire-form-factor-gravity
 - kind: framework
 - status: speculative
-- task: 3343 (a further framework)
+- task: 3343 (a further framework); revision 2 under task 3476
+- revision 2, 6 December 2026. Changed: the form factor is now of the power-law class only (the exponential is dropped, for two reasons from accepted notes); the inputs gain F₃ and the couplings of C² and R²; the short-distance prediction is recomputed for the chosen class (bound 0.047 eV, an oscillating departure); rows 8 and 9 of the table follow `requirements.md`; kill conditions restated.
 
 ## The idea
-**Step 1: the weakest assumption.** For `zero-action-gravity` it is still rule 2, the proper-time cutoff standing for a structure "not given" (argued in `proposals/quadratic-gravity-fakeon/proposal.md`, Step 1, with files). `quadratic-gravity-fakeon` removed the cutoff by giving the metric a local action with four derivatives; its own weakest assumption is then the purely-virtual rule for the second spin-2 pole: unitarity is shown for Λ = 0 only, the Ward identities under the rule are claimed with an argument (`development/ward-identities.md`), and microcausality is given up.
+**Step 1: the weakest assumption.** For `zero-action-gravity` it is rule 2, the proper-time cutoff standing for a structure "not given". `quadratic-gravity-fakeon` removed the cutoff with a local four-derivative action; its weakest assumption is the purely-virtual rule for the second spin-2 pole.
 
-**Step 2: do without both.** Keep a metric action, and soften the graviton's propagator by a function with no zeros, so that no pole is added and nothing needs a prescription. This is the non-local, "infinite-derivative" gravity of Tomboulis, Modesto and Biswas, Gerwick, Koivisto and Mazumdar [1, 2]; the repository does not use it. The proposal adds the framework entry: the rule, three numbers computed here, the requirement table and what would kill it. Its price is stated at once: a function in place of a number, and a tree-level argument for unitarity.
+**Step 2: do without both.** Keep a metric action and soften the graviton's propagator by a function with no zeros, so that no pole is added and nothing needs a prescription: the non-local gravity of Tomboulis, Modesto and Biswas, Gerwick, Koivisto and Mazumdar [1, 2]. The price: a function in place of a number, and a tree-level argument for unitarity.
+
+**Step 3 (new): which function.** Revision 1 allowed two classes. Three notes decide between them.
+- Exponential H with local matter fails twice. Matter loops make the C² coupling run [6, Eq. 22], and the dressed propagator then has a negative-residue pole at 4 to 12 M (`proposals/form-factor-matter-loops`). Without any loop, annihilation through a graviton grows as e^{s/M²} and tree unitarity fails at 8 to 12 M (`proposals/form-factor-observable-content`, T4).
+- Exponential H with matter sharing the form factor [6, Sec. 3] changes the matter sector, is bounded by colliders at 2.5 to 3 TeV in a toy model [7, abstract], and is not examined in any file here.
+- Power-law H has neither failure on the real axis (same notes, Step 5 and T5) and keeps matter as observed.
+
+**Choice: the power-law class, local matter.** What it costs is listed under Inputs.
 
 ## The framework
-1. **What is fundamental.** A four-dimensional manifold with a Lorentzian metric and the Standard Model fields. Assumed: the manifold, diffeomorphism invariance, minimal coupling. Not assumed: a cutoff, new particles, a rule for extra poles. Given up: locality of the action below the length 1/M.
-2. **The rule.** The action is Einstein's plus terms quadratic in curvature with functions of □ between the curvatures [1, Eq. 27], chosen so that the quadratic action for the fluctuation is Einstein's with □ replaced by a(□)□, the same a in the spin-2 and spin-0 parts [1, Eqs. 11, 13]:
+1. **What is fundamental.** A four-dimensional manifold with a Lorentzian metric and the Standard Model fields, minimally coupled and local. Not assumed: a cutoff, new particles, a rule for extra poles. Given up: locality of the gravitational action below 1/M.
+2. **The rule.** Einstein's action plus terms quadratic in curvature with functions of □ between the curvatures [1, Eq. 27], chosen so that the quadratic action of the fluctuation is Einstein's with □ → a(□)□, the same a in the spin-2 and spin-0 parts [1, Eqs. 11, 13]:
 
-$$ \Pi(k)=\frac{1}{a(-k^2)}\,\Pi_{\rm GR}(k),\qquad a(\Box)=e^{H(-\Box/M^2)},\quad H \text{ entire},\ H(0)=0 . $$
+$$ \Pi(k)=\frac{1}{a(-k^2)}\,\Pi_{\rm GR}(k),\qquad a=e^{H},\quad H(z)=\tfrac12\big[\Gamma(0,p^2)+\gamma_E+\ln p^2\big],\quad p=z^{\gamma+1},\ \gamma\ge 3 $$
 
-"As long as a(□) has no zeroes, these theories contain no new states as compared to GR, and only modify the graviton propagator" [1, after Eq. 13]. Two choices are used below: the exponential, H(z) = z [1, Eq. 19], and Modesto's H with e^{H(z)} growing as z^{γ+1} on the real axis [2, Eq. 41], γ ≥ 3. Amplitudes are defined in Euclidean momenta and continued.
-3. **How general relativity comes out.** For k² ≪ M², a → 1: every tree-level result of Einstein's theory, exactly, with corrections of order k²/M². **Derived** from the rule. That a classical space-time dominates is **assumed**.
-4. **Where quantum theory enters.** Perturbation theory about a background; states: gravitons and matter only. Time is the background's. Non-perturbative definition: **not done**.
+[2, Eq. 41]. H is entire, H(0) = 0, H ≥ 0 on the real axis, and e^H grows as 1.33|z|^{γ+1} in both real directions. "As long as a(□) has no zeroes, these theories contain no new states as compared to GR" [1, after Eq. 13]. No Riemann-squared term: F₃ = 0 (see Inputs).
+3. **How general relativity comes out.** For k² ≪ M², a → 1 with corrections of order (k²/M²)^{2γ+2}. **Derived.** That a classical space-time dominates is **assumed**.
+4. **Where quantum theory enters.** Perturbation theory about a background; states: gravitons and matter. Non-perturbative definition: **not done**.
+
+## Inputs
+- M_Pl, Λ, M.
+- The function H: here fixed to [2, Eq. 41] with p = z^{γ+1}, γ = 3. Other polynomials p and other γ are allowed by the rule; nothing selects one. Graviton tree amplitudes do not depend on the choice ("regardless of the explicit form of the form factors" [8, abstract]); matter exchange does.
+- F₃, the function multiplying the Riemann-squared term. The propagator does not fix it; it changes graviton amplitudes [8] and the entropy of a horizon (`proposals/form-factor-horizon-entropy`, S1). Set to zero here: **a choice**.
+- The couplings of C² and R². With local matter they run at every loop order [6, Sec. 3]; 1/f₂² runs with b = 0.0299 for the Standard Model (`form-factor-matter-loops`, Step 2). Two numbers.
 
 ## Assumptions
-1. The continuation from Euclidean momenta defines unitary amplitudes at every loop order. **From [4], abstract only**: proved for a scalar theory and "exported to nonlocal gauge and gravity theories".
-2. The form factor is not changed by loops in a way that adds poles. **Disputed**: [5] (kill condition 1).
-3. Matter: the Standard Model, minimally coupled. **Assumed.**
-4. ħ = c = 1; G = 1/M_Pl².
+1. The continuation from Euclidean momenta defines unitary amplitudes at every loop order. **From [4], abstract only.**
+2. Loops do not add poles that are states. On the real axis this now holds for the chosen class with local matter (`form-factor-matter-loops`, Step 5); complex zeros are **not examined**, and [5] and [6, end of Sec. 2.5] say there are infinitely many in the dressed propagator.
+3. ħ = c = 1; G = 1/M_Pl².
 
 ## Mathematical structure
-**The static potential (from [1, Eq. 21]; recomputed).** For a point mass m and H(z) = z,
+**The static potential (computed).** For a point mass, Φ(r) = −(Gm/r) f(Mr) with f(x) = (2/π)∫₀^∞ dk sin(kx) e^{−H(k²)}/k, and Φ = Ψ. For γ = 3:
 
-$$ \Phi(r)=-\frac{Gm}{r}\,\mathrm{erf}\!\Big(\frac{Mr}{2}\Big),\qquad \Phi(0)=-\frac{GmM}{\sqrt\pi}, $$
+| Mr | 0.5 | 1 | 2 | 2.95 | 4 | 6 | 10 | 20 |
+|---|---|---|---|---|---|---|---|---|
+| f | 0.338 | 0.642 | 1.049 | 1.159 | 1.079 | 0.933 | 1.021 | 0.999 |
 
-with Φ = Ψ: no Yukawa term and γ_PPN = 1 at every distance. For Modesto's form factor with γ = 3 the potential is again finite at the origin, Φ(0) = −0.689 GmM (my quadrature); [3] shows finiteness for the class.
+Φ(0) = −0.689 GmM, finite. Unlike the exponential's erf, f overshoots: the potential is 16% deeper than Newton's at r = 2.95/M and 7% shallower at 6/M. The departure exceeds 1% out to Mr = 13.2.
 
-**The laboratory bound.** [3] quotes M > 0.004 eV from the inverse-square test at 5.6 × 10⁻⁵ m. With the erf form the departure there is erfc(Mr/2): 42 per cent at M = 0.004 eV, and below one per cent only for M > 0.013 eV (my arithmetic). So the published figure is an order of magnitude, and the range of M allowed is 0.013 eV to M_Pl: 30 orders.
+**The laboratory bound.** One per cent at 5.6 × 10⁻⁵ m needs M > 0.047 eV (revision 1 had 0.013 eV, for the erf). [3] quotes 0.004 eV as an order of magnitude. Allowed range: 0.047 eV to M_Pl.
 
-**A mass below which the linear solution has no horizon (derived).** The linear potential stays below ½ in magnitude everywhere if m < (√π/2) M_Pl²/M = 0.89 M_Pl²/M. For M = M_Pl that is 19 micrograms; for M = 10¹³ GeV, 23 g. (The same scale as the 16 g of `proposals/fakeon-black-hole`, from a different mechanism.) Above it the non-linear equations are needed: **not done**.
+**Horizons (from `form-factor-horizon-entropy`, redone for this class).** The linear potential reaches ½ only if m > M_Pl²/(2 × 0.689 M) = 0.73 M_Pl²/M, that is 2Gm > 1.45/M: 4.1 × 10²¹ kg for M at its floor. With F₃ = 0 the Wald entropy is A/4G up to the Einstein tensor at the horizon, which is small when GmM ≫ 1; the size of that term was computed for the erf solution only.
 
-**Power counting (from [2, Eq. 32]).** With e^{H} ~ z^{γ+1}, D = 4 − 2γ(L − 1): "if γ ≥ 3, only 1-loop divergences exist and the theory is super-renormalizable". The one-loop counterterms are R, R², R_μν² and Λ [2, after Eq. 32]. For the pure exponential the propagator falls as e^{−k²/M²} and the vertices grow as fast: that case is the one `proposals/proper-time-all-orders` reaches from the other side (its lines are e^{−ℓ²k²}/k², the same as here with M = 1/ℓ), with the vertices now fixed by a covariant action.
+**Power counting (from [2, Eq. 32] and [6]).** Pure gravity: D = 4 − 2γ(L − 1), divergences at one loop only. With local matter: "The full theory is still renormalizable", no longer super-renormalisable [6, Sec. 3].
 
 ```check
-from math import erf, erfc, exp, log, pi, sin, sqrt
-def simpson(f, a, b, n):
-    h = (b - a) / n; s = f(a) + f(b)
-    for i in range(1, n): s += (4 if i % 2 else 2) * f(a + i * h)
-    return s * h / 3
-# [1, Eq. 21]: (2/pi) int dp/p exp(-p^2) sin(p r) = erf(r/2), M = 1
-for r in (1.0, 3.0):
-    v = (2 / pi) * simpson(lambda p: exp(-p * p) * (sin(p * r) / p if p else r), 0, 8, 4000)
-    assert abs(v - erf(r / 2)) < 1e-9
-assert abs((2 / pi) * simpson(lambda p: exp(-p * p), 0, 8, 4000) - 1 / sqrt(pi)) < 1e-9
-# Modesto's form factor [2, Eq. 41]: H = [gamma_E + E1(w) + ln w]/2, w = z^(2 gamma + 2), z = k^2
+from math import exp, log, pi, sin, sqrt
 gE = 0.5772156649015329
 def E1(w):
     if w < 1.0:
@@ -64,76 +69,86 @@ def E1(w):
         d = 1.0 / (an * d + b); c = b + an / c; dl = c * d; h *= dl
         if abs(dl - 1.0) < 1e-15: break
     return h * exp(-w)
-def V(k, g=3):
+def V(k, g=3):                                   # e^{-H(k^2)}, H of [2, Eq. 41] with p = z^(g+1)
     w = k ** (4 * g + 4)
-    return exp(-0.5 * (gE + log(w) + E1(w))) if w > 0 else 1.0
-assert abs(V(0.5) - 1) < 1e-5 and abs(V(2) * 2 ** 8 - exp(-gE / 2)) < 1e-9     # 1 at small k, k^-8 at large k
-c3 = (2 / pi) * (simpson(V, 0, 3, 6000) + exp(-gE / 2) * 3 ** -7 / 7)
-assert abs(c3 - 0.689) < 0.001
-# laboratory figures
-hc = 1.9733e-7                                           # eV m
-assert abs(erfc(0.004 * 5.6e-5 / hc / 2) - 0.42) < 0.005
-x = 1.8214; assert abs(erfc(x) - 0.01) < 1e-4 and abs(2 * x * hc / 5.6e-5 - 0.0128) < 1e-4
-assert 29 < log(1.22e28 / 0.013) / log(10) < 31          # decades between 0.013 eV and M_Pl
-# no-horizon mass: G m M / sqrt(pi) < 1/2
-MPl_g = 2.1764e-5
-assert abs(sqrt(pi) / 2 - 0.886) < 1e-3 and abs(0.886 * MPl_g / 1.93e-5 - 1) < 0.01
-assert abs(0.886 * MPl_g * 1.2209e19 / 1e13 / 23.5 - 1) < 0.01
-# power counting [2, Eq. 32]
+    if w == 0: return 1.0
+    if w > 600: return exp(-0.5 * (gE + log(w)))
+    return exp(-0.5 * (gE + log(w) + E1(w)))
+assert abs(V(0.5) - 1) < 1e-5 and abs(V(2) * 2 ** 8 - exp(-gE / 2)) < 1e-9 and abs(exp(gE / 2) - 1.33) < 0.005
+assert all(V(k) <= 1 + 1e-12 for k in (0.3, 0.9, 1.0, 1.3, 4.0))     # H >= 0 on the real axis
+K, n = 6.0, 12000; h = K / n
+ks = [(i + 0.5) * h for i in range(n)]; Vs = [V(k) for k in ks]
+f = lambda x: (2 / pi) * sum(v * sin(k * x) / k for k, v in zip(ks, Vs)) * h
+for x, val in ((0.5, 0.338), (1, 0.642), (2, 1.049), (2.95, 1.159), (4, 1.079), (6, 0.933), (10, 1.021), (20, 0.999)):
+    assert abs(f(x) - val) < 1e-3
+assert abs(f(0.05) / 0.05 - 0.689) < 1e-3                             # Phi(0) = -0.689 G m M
+assert abs(f(13.2) - 1) > 0.0095 and all(abs(f(x) - 1) < 0.01 for x in (13.6, 14.5, 16, 18, 22, 26, 30))
+hc = 1.9733e-7                                                        # eV m
+Mmin = 13.2 * hc / 5.6e-5
+assert abs(Mmin - 0.0465) < 5e-4
+# horizon threshold: G m M * 0.689 = 1/2
+MPl, kg = 1.2209e28, 1.7827e-36
+assert abs(1 / (2 * 0.689) - 0.726) < 1e-3 and abs(1 / 0.689 - 1.45) < 0.005
+assert abs(0.726 * MPl ** 2 / Mmin * kg / 4.1e21 - 1) < 0.03
+# power counting and the matter running
 D = lambda L, g: 4 - 2 * g * (L - 1)
-assert D(1, 3) == 4 and D(2, 3) == -2 and all(D(L, 3) < 0 for L in range(2, 9))
+assert D(1, 3) == 4 and all(D(L, 3) < 0 for L in range(2, 9))
+assert abs((12 / 5 + 45 / 20 + 4 / 60) / (16 * pi ** 2) - 0.0299) < 1e-4
+assert 2 * 3 + 2 == 8                                                 # gamma = 3: corrections start at (k^2/M^2)^8
 ```
 
 ## What it has been checked against
-From the rule and the sources; no scorecard cell exists.
-- `inverse-square-short-range`: computed; M > 0.013 eV. `ppn-gamma` and the light-bending tests: Φ = Ψ.
-- `graviton-spin2`, `graviton-mass`, `gw-speed`: one massless pole with Einstein's residue; a(−k²) = 1 on the light cone, so free gravitational waves are unchanged. **Derived** from the rule.
-- `one-loop-gravity`, `two-loop-divergence`: [2, Eq. 32]; not recomputed.
-- `tensor-modes`, `cosmological-constant`, black-hole cells: not addressed.
+- `inverse-square-short-range`: computed; M > 0.047 eV. `ppn-gamma`, light bending: Φ = Ψ.
+- `graviton-spin2`, `graviton-mass`, `gw-speed`: one massless pole with Einstein's residue; a = 1 on the light cone. **Derived** from the rule.
+- `one-loop-gravity`, `two-loop-divergence`: [2, Eq. 32], [6, Eq. 22]; not recomputed.
+- `bh-entropy`: A/4G with the stated condition. `tensor-modes`, `cosmological-constant`: not addressed.
 
 ## Requirements it meets
+As in `requirements.md` on main.
 
 | # | Status | Where |
 |---|---|---|
-| 1 | not met | inputs: M_Pl, Λ, M and a function H; nothing fixes H |
-| 2 | partly | one massless helicity-2 pole and no other, at tree level [1]; loops disputed [5] |
-| 3 | partly | the static potential, here; nothing else |
-| 4 | partly | no light mode besides the graviton, by construction, at tree level |
-| 5 | not met | Minkowski only here; linearisation about maximally symmetric backgrounds exists in the literature ([3], its ref. 17, not opened) |
-| 6 | partly | the action is invariant; BRST symmetry set up in [2]; given up: locality below 1/M |
-| 7 | not met | no account of a hole's states |
-| 8 | not met | not derived |
-| 9 | partly | no content condition; matter loops not examined |
+| 1 | not met | inputs above: a function H, F₃ by choice, two running couplings |
+| 2 | partly | one massless helicity-2 pole at tree level [1]; no real-axis pole from matter loops for this class; complex zeros open |
+| 3 | partly | the static potential; nothing else |
+| 4 | partly | no light mode besides the graviton at tree level |
+| 5 | not met | Minkowski only |
+| 6 | partly | the action is invariant; BRST set up in [2]; locality below 1/M given up |
+| 7 | not met | a horizon threshold, no states |
+| 8 | partly | Wald entropy from the action (`form-factor-horizon-entropy`); no temperature or first law |
+| 9 | not met | local matter adds two inputs and removes super-renormalisability (`form-factor-matter-loops`) |
 | 10 | not met | minimal coupling put in |
-| 11 | partly | divergences at one loop only [2]; but H is a function, not finitely many inputs |
-
-Against the two frameworks: unlike `zero-action-gravity`, no cutoff, no content condition, and G is an input; unlike `quadratic-gravity-fakeon`, no second pole, so no prescription, no m_χ and no microcausality rule, and also no φ, so no inflation prediction. It is weaker than both on requirement 1.
+| 11 | partly | renormalisable with local matter; H is a function |
 
 ## How it differs from existing approaches
-It is the published theory of [1, 2]; not in `survey/` (no survey of it; the causal-set files that mention non-local operators use a different construction, the retarded d'Alembertian). From asymptotic safety: perturbative, no fixed point. From string theory, which also has exponential form factors [1, after Eq. 19]: no extra states. New here: the entry, the one-per-cent bound, Φ(0) for Modesto's form factor, the no-horizon mass, the link to `proper-time-all-orders`.
+It is the published theory of [1, 2, 6]. Unlike `zero-action-gravity`: no cutoff and G an input. Unlike `quadratic-gravity-fakeon`: no second pole or prescription, and no inflation prediction. New here: the entry; the choice of class and its reasons; the oscillating potential's numbers and bound; the thresholds.
 
 ## What it predicts
-1. The force between two masses falls below Newton's at separations under 2/M, by erfc(Mr/2), with no Yukawa stage and no sign change; a hint of a Yukawa-type departure would favour the other frameworks.
-2. No new particle from gravity at any energy.
-3. No mass below 0.89 M_Pl²/M has a horizon (linear theory).
-With M free over 30 orders, 1 is a bound, not a number: the framework has no prediction at a fixed scale. That is its main weakness.
+1. **The 56 μm prediction survives, in a changed form.** Below about 13/M the potential departs from Newton's by an oscillating factor: +16% at 2.95/M, −7% at 6/M. A departure that changes sign, with no Yukawa stage, is the signature; revision 1's "no sign change" held for the dropped exponential only. If M is at its floor the first overshoot is at 12.5 μm.
+2. No new particle from gravity on the real axis at any energy.
+3. No mass below 0.73 M_Pl²/M has a horizon (linear theory).
+4. Tree-level graviton scattering is Einstein's at all energies [8].
+With M free over 29 orders, 1 is a bound, not a number.
 
 ## What would kill it
-1. Loops adding poles: [5] finds "at the quantum level this theory has an infinite amount of massive unphysical states, mostly corresponding to complex poles". If those are states, the framework's reason to exist is gone.
-2. The continuation from Euclidean momenta failing to give unitary amplitudes in gravity ([4] is opened at its abstract only).
-3. A measured Yukawa-type departure from the inverse-square law.
-4. A demonstration that H cannot be fixed by any principle: requirement 1 stays not met.
-5. Acausal effects at 1/M in conflict with a measurement, for M near its lower bound.
-6. Non-linear solutions with singular horizons below the no-horizon mass.
+1. A complex zero of the dressed propagator that is a state (the open half of [5]; attack tasks on the notes).
+2. The continuation from Euclidean momenta failing to give unitary amplitudes in gravity.
+3. A measured monotonic or Yukawa-type departure from the inverse-square law.
+4. A demonstration that nothing can fix H, or a consistency condition forcing F₃ ≠ 0 or the exponential class.
+5. Acausal effects at 1/M in conflict with a measurement.
+6. The C² counterterm of matter loops entering otherwise than assumed in `form-factor-matter-loops`, in a way that gives this class a real pole.
+7. Non-linear solutions with horizons below the threshold.
 
 ## Derived, argued, assumed
-Derived here: the check block (the erf identity, 0.689, the one-per-cent bound, the no-horizon mass). From sources: the rule, the propagator, power counting. Assumed: 1 to 3 above.
+Derived here: the potential table, 0.689, the bound, the threshold. From the notes: the two failures of the exponential, the entropy formula, the count of inputs. From sources: the rule, power counting, [6]'s statements. A choice: F₃ = 0, γ = 3, p = z^{γ+1}. Assumed: 1 and 2 above.
 
 ## Sources
-1. Biswas, Gerwick, Koivisto & Mazumdar 2012, "Towards singularity and ghost free theories of gravity", arXiv:1110.5249. **Opened** (ar5iv): Eqs. 10, 11, 13, 19 to 21, 27 to 33.
+1. Biswas, Gerwick, Koivisto & Mazumdar 2012, arXiv:1110.5249. **Opened** (ar5iv): Eqs. 10, 11, 13, 19 to 21, 27 to 33.
 2. Modesto 2012, "Super-renormalizable quantum gravity", arXiv:1107.2403. **Opened** in part: abstract, Eqs. 21, 31, 32, 41, 42.
-3. Edholm, Koshelev & Mazumdar 2016, "Behavior of the Newtonian potential for ghost-free gravity and singularity free gravity", arXiv:1604.01989. **Opened** in part: abstract, Eqs. 7 to 10.
+3. Edholm, Koshelev & Mazumdar 2016, arXiv:1604.01989. **Opened** in part: abstract, Eqs. 7 to 10.
 4. Briscese & Modesto 2018, arXiv:1803.08827. **Opened**: abstract only.
-5. Shapiro 2015, "Counting ghosts in the 'ghost-free' non-local gravity", arXiv:1502.00106. **Opened**: abstract only.
-6. In this repository: `proposals/zero-action-gravity/proposal.md`, `proposals/quadratic-gravity-fakeon/proposal.md`, `development/ward-identities.md`, `proposals/proper-time-all-orders/proposal.md`, `proposals/fakeon-black-hole/proposal.md`. Disclosure: I wrote all of them. The project checker and `scripts/trace.py` were not run.
-7. Modesto & Rachwał 2014, arXiv:1407.8036. **Opened**: abstract only. Claims a finite extension; not used.
+5. Shapiro 2015, arXiv:1502.00106. **Opened**: abstract only.
+6. Modesto & Rachwał 2015, arXiv:1503.00261. **Opened** in part: abstract, end of Sec. 2.5, Sec. 3, Eq. 22.
+7. Biswas & Okada 2015, arXiv:1407.3331. **Opened**: abstract only.
+8. Donà, Giaccari, Modesto, Rachwał & Zhu 2015, arXiv:1506.04589. **Opened**: abstract only.
+9. In this repository: `proposals/form-factor-matter-loops`, `form-factor-observable-content`, `form-factor-horizon-entropy`; `proposals/entire-form-factor-gravity/requirements.md`. Disclosure: I wrote all of them and revision 1. The project checker was not run.

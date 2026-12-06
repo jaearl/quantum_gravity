@@ -2610,7 +2610,7 @@
   },
   {
    "id": "paper:1110.5249",
-   "label": "Biswas, Gerwick, Koivisto & Mazumdar 2012, \"Towards singularity and ghost free theories of gravity\"",
+   "label": "Biswas, Gerwick, Koivisto & Mazumdar 2012",
    "kind": "paper",
    "opened": true
   },
@@ -3040,12 +3040,6 @@
    "opened": true
   },
   {
-   "id": "paper:1407.8036",
-   "label": "Modesto & Rachwał 2014",
-   "kind": "paper",
-   "opened": true
-  },
-  {
    "id": "paper:1409.2509",
    "label": "Marolf 2014, \"Emergent Gravity requires (kinematic) non-locality\"",
    "kind": "paper",
@@ -3156,7 +3150,7 @@
   },
   {
    "id": "paper:1502.00106",
-   "label": "Shapiro 2015, \"Counting ghosts in the 'ghost-free' non-local gravity\"",
+   "label": "Shapiro 2015",
    "kind": "paper",
    "opened": true
   },
@@ -3402,7 +3396,7 @@
   },
   {
    "id": "paper:1604.01989",
-   "label": "Edholm, Koshelev & Mazumdar 2016, \"Behavior of the Newtonian potential for ghost-free gravity and singularity free gravity\"",
+   "label": "Edholm, Koshelev & Mazumdar 2016",
    "kind": "paper",
    "opened": true
   },
@@ -5948,8 +5942,8 @@
     "5": "not met",
     "6": "partly",
     "7": "not met",
-    "8": "not met",
-    "9": "partly",
+    "8": "partly",
+    "9": "not met",
     "10": "not met",
     "11": "partly"
    }
@@ -7450,51 +7444,59 @@
   },
   {
    "id": "question:proposal:entire-form-factor-gravity#1",
-   "label": "Loops adding poles: [5] finds \"at the quantum level this theory has an infinite amount of massive unphysical states, mostly corresponding to complex poles\"....",
+   "label": "A complex zero of the dressed propagator that is a state (the open half of [5]; attack tasks on the notes).",
    "kind": "question",
    "path": "proposals/entire-form-factor-gravity/proposal.md",
    "section": "What would kill it",
-   "text": "Loops adding poles: [5] finds \"at the quantum level this theory has an infinite amount of massive unphysical states, mostly corresponding to complex poles\". If those are states, the framework's reason to exist is gone."
+   "text": "A complex zero of the dressed propagator that is a state (the open half of [5]; attack tasks on the notes)."
   },
   {
    "id": "question:proposal:entire-form-factor-gravity#2",
-   "label": "The continuation from Euclidean momenta failing to give unitary amplitudes in gravity ([4] is opened at its abstract only).",
+   "label": "The continuation from Euclidean momenta failing to give unitary amplitudes in gravity.",
    "kind": "question",
    "path": "proposals/entire-form-factor-gravity/proposal.md",
    "section": "What would kill it",
-   "text": "The continuation from Euclidean momenta failing to give unitary amplitudes in gravity ([4] is opened at its abstract only)."
+   "text": "The continuation from Euclidean momenta failing to give unitary amplitudes in gravity."
   },
   {
    "id": "question:proposal:entire-form-factor-gravity#3",
-   "label": "A measured Yukawa-type departure from the inverse-square law.",
+   "label": "A measured monotonic or Yukawa-type departure from the inverse-square law.",
    "kind": "question",
    "path": "proposals/entire-form-factor-gravity/proposal.md",
    "section": "What would kill it",
-   "text": "A measured Yukawa-type departure from the inverse-square law."
+   "text": "A measured monotonic or Yukawa-type departure from the inverse-square law."
   },
   {
    "id": "question:proposal:entire-form-factor-gravity#4",
-   "label": "A demonstration that H cannot be fixed by any principle: requirement 1 stays not met.",
+   "label": "A demonstration that nothing can fix H, or a consistency condition forcing F₃ ≠ 0 or the exponential class.",
    "kind": "question",
    "path": "proposals/entire-form-factor-gravity/proposal.md",
    "section": "What would kill it",
-   "text": "A demonstration that H cannot be fixed by any principle: requirement 1 stays not met."
+   "text": "A demonstration that nothing can fix H, or a consistency condition forcing F₃ ≠ 0 or the exponential class."
   },
   {
    "id": "question:proposal:entire-form-factor-gravity#5",
-   "label": "Acausal effects at 1/M in conflict with a measurement, for M near its lower bound.",
+   "label": "Acausal effects at 1/M in conflict with a measurement.",
    "kind": "question",
    "path": "proposals/entire-form-factor-gravity/proposal.md",
    "section": "What would kill it",
-   "text": "Acausal effects at 1/M in conflict with a measurement, for M near its lower bound."
+   "text": "Acausal effects at 1/M in conflict with a measurement."
   },
   {
    "id": "question:proposal:entire-form-factor-gravity#6",
-   "label": "Non-linear solutions with singular horizons below the no-horizon mass.",
+   "label": "The C² counterterm of matter loops entering otherwise than assumed in form-factor-matter-loops, in a way that gives this class a real pole.",
    "kind": "question",
    "path": "proposals/entire-form-factor-gravity/proposal.md",
    "section": "What would kill it",
-   "text": "Non-linear solutions with singular horizons below the no-horizon mass."
+   "text": "The C² counterterm of matter loops entering otherwise than assumed in form-factor-matter-loops, in a way that gives this class a real pole."
+  },
+  {
+   "id": "question:proposal:entire-form-factor-gravity#7",
+   "label": "Non-linear solutions with horizons below the threshold.",
+   "kind": "question",
+   "path": "proposals/entire-form-factor-gravity/proposal.md",
+   "section": "What would kill it",
+   "text": "Non-linear solutions with horizons below the threshold."
   },
   {
    "id": "question:proposal:fakeon-black-hole#1",
@@ -20045,12 +20047,22 @@
   {
    "from": "proposal:entire-form-factor-gravity",
    "rel": "cites",
-   "to": "paper:1407.8036"
+   "to": "paper:1407.3331"
   },
   {
    "from": "proposal:entire-form-factor-gravity",
    "rel": "cites",
    "to": "paper:1502.00106"
+  },
+  {
+   "from": "proposal:entire-form-factor-gravity",
+   "rel": "cites",
+   "to": "paper:1503.00261"
+  },
+  {
+   "from": "proposal:entire-form-factor-gravity",
+   "rel": "cites",
+   "to": "paper:1506.04589"
   },
   {
    "from": "proposal:entire-form-factor-gravity",
@@ -20094,23 +20106,18 @@
   },
   {
    "from": "proposal:entire-form-factor-gravity",
-   "rel": "refers",
-   "to": "proposal:fakeon-black-hole"
+   "rel": "raises",
+   "to": "question:proposal:entire-form-factor-gravity#7"
   },
   {
    "from": "proposal:entire-form-factor-gravity",
    "rel": "refers",
-   "to": "proposal:proper-time-all-orders"
+   "to": "file:proposals/entire-form-factor-gravity/requirements.md"
   },
   {
    "from": "proposal:entire-form-factor-gravity",
    "rel": "refers",
-   "to": "proposal:quadratic-gravity-fakeon"
-  },
-  {
-   "from": "proposal:entire-form-factor-gravity",
-   "rel": "refers",
-   "to": "proposal:zero-action-gravity"
+   "to": "test:bh-entropy"
   },
   {
    "from": "proposal:entire-form-factor-gravity",
@@ -22511,11 +22518,6 @@
    "from": "question:development:zero-action-gravity/weak-field-classical#4",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
-  },
-  {
-   "from": "question:proposal:entire-form-factor-gravity#4",
-   "rel": "on",
-   "to": "requirement:1"
   },
   {
    "from": "question:proposal:fakeon-black-hole#3",
