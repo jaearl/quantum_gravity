@@ -15,7 +15,7 @@ Special cases are worked out. Ashtekar and Wilson-Ewing test the covariant bound
 7. Perez 2015, "No firewalls in quantum gravity", arXiv:1410.7062v2, later sections. **Opened** in part.
 
 ## Special cases and limits
-- **[1]'s limits:** matter is a radiation fluid in instantaneous equilibrium, an approximation it calls "suspect" in the Planck regime. The bound needs a smooth geometry, available here because the state is sharply peaked. The ratio depends on the Immirzi parameter and on a second constant, Δ₀ = 5.166, whose basis [1] calls tentative. That the ratio stays bounded does not depend on their values.
+- **[1]'s limits:** matter is a radiation fluid in instantaneous equilibrium, an approximation it calls "suspect" in the Planck regime. The bound needs a smooth geometry, available here because the state is sharply peaked. The ratio depends on the Immirzi parameter and on a second constant, α_o ≈ 5.166 (the area gap in Planck units), whose basis [1] calls "more tentative". That the ratio stays bounded does not depend on their values; that it stays below ¼ does, and [1] reads the near-saturation as "circumstantial evidence" for those values. (Corrected 6 December 2026 after codinhood's source check, task 4039.)
 - **[2]** concerns the simple spatial form for spherical symmetry. The entry says that form is false in general.
 - **[3]** argues from a theorem on embedding networks in three dimensions that a region's states grow with area.
 - **[4]** finds, with assumed puncture statistics on a horizon, that the bound holds in the large-area limit.
