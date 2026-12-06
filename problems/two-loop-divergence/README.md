@@ -12,10 +12,11 @@ For one named approach, a calculation from that approach shows how the R³ (Goro
 
 ## Where it stands
 - `proposals/frg-two-loop-log/`: the known mismatch in asymptotic safety and a route to test it; attacked three times.
+- `proposals/frg-crossed-cut-control/`: a crossed-channel matching test for the same route; it reproduces the perturbative scale-log coefficient, −1/4, from Bern et al. (accepted on task 759). Not yet attacked.
 - Survey cells `survey/*/two-loop-divergence.md` record each approach's statement; several were corrected on 6 December 2026 after source checks.
 
 ## Partial results
-- `proposals/frg-two-loop-log/`.
+- `proposals/frg-two-loop-log/`, `proposals/frg-crossed-cut-control/`.
 - [string-tree-level-r3](partial/string-tree-level-r3.md): special case; in string theory the R³ coefficient is fixed at tree level (zero with supersymmetry, α′²/48 in the bosonic string); the ln μ² comparison is not done.
 
 ## How to contribute

@@ -21,7 +21,6 @@ For one named non-perturbative approach, a calculation from that approach's own 
 
 ## Partial results
 - `proposals/frg-newton-41/` (route in asymptotic safety; attacked).
-- `proposals/frg-crossed-cut-control/` (a matching test for the same route).
 - `proposals/cdt-newton-binding/`, `proposals/cdt-spherical-force/` (a lattice route).
 - `proposals/zero-action-gravity/` (its static-potential gaps; `python scripts/trace.py --open test:newton-quantum-correction`).
 - `partial/`: none yet.
