@@ -3,7 +3,7 @@
 - verdict: consistent
 
 ## Basis
-Two calculations in the full theory, on semiclassical states built on cubic lattices, find that gravitational waves travel at the speed of light when their wavelength is long compared with the lattice spacing, and slightly slower otherwise [1, 2]. The correction is of order (kμ)², with μ the spacing. Computed: at 100 Hz, k = 2.1 × 10⁻⁶ m⁻¹; if μ is the Planck length, (kμ)² ≈ 10⁻⁸¹, far inside the entry's window. But μ is an assumption, and these papers do not compute light's speed on the same state. I chose `consistent`.
+Two calculations in the full theory, on semiclassical states built on cubic lattices, find that gravitational waves travel at the speed of light when their wavelength is long compared with the lattice spacing, and slightly slower otherwise [1, 2]. The correction is of order (kμ)², with μ the spacing. Computed: at 100 Hz, k = 2.1 × 10⁻⁶ m⁻¹; if μ were the Planck length, (kμ)² ≈ 10⁻⁸¹, but [2]'s expansion assumes ℓ_P ≪ μ and kμ ≪ 1 [2, Sec. 6]; any μ below about 1 cm keeps (kμ)² under 10⁻¹⁵. [2] also finds tensor–vector mixing at finite μ [2, Eqs. 6.8–6.9]. μ is an assumption, and these papers do not compute light's speed on the same state. I chose `consistent`.
 
 ## Sources
 1. Dapor & Liegener 2020, "Modifications to Gravitational Wave Equation from Canonical Quantum Gravity", arXiv:2002.00834, Eq. 29, Sec. VII. **Opened** in part.
