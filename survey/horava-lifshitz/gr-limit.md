@@ -19,7 +19,7 @@
 1. Hořava 2009, arXiv:0901.3775. **Opened** in part.
 2. Charmousis, Niz, Padilla & Saffin 2009, arXiv:0905.2579. Abstract opened.
 3. Blas, Pujolàs & Sibiryakov 2009, arXiv:0906.3046. Abstract opened.
-4. Blas, Pujolàs & Sibiryakov 2009, arXiv:0909.3525. Abstract opened.
+4. Blas, Pujolàs & Sibiryakov 2009, arXiv:0909.3525. **Opened** in full (task 3552).
 5. Blas, Pujolàs & Sibiryakov 2010, arXiv:1007.3503, Sec. 5.4. **Opened** in part.
 6. Gümrükçüoğlu, Saravani & Sotiriou 2017, arXiv:1711.08845, Sec. II. **Opened** in part.
 7. Franchini, Herrero-Valea & Barausse 2021, "The relation between general relativity and a class of Hořava gravity theories", Phys. Rev. D 103, 084012, arXiv:2103.00929v2, Secs. I, IV–V. **Opened** in part.
