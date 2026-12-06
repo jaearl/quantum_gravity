@@ -9,11 +9,11 @@ In the spectral standard model, the leading term in the spectral action scales a
 1. Chamseddine & Connes (2008), *The Uncanny Precision of the Spectral Action*, arXiv:0812.0165, §1, fixed-volume discussion. Opened.
 2. Chamseddine (2025), *Hearing the Shape of the Universe: A Personal Journey in Noncommutative Geometry*, arXiv:2511.05909, vacuum-structure and volume-quantization discussions. Opened.
 3. Marcolli & Pierpaoli (2009), *Early Universe models from Noncommutative Geometry*, arXiv:0908.3683, Prop. 4.1, Eq. (4.6), tuning discussion. Opened.
-4. Yang (2007), *Emergent Gravity And The Cosmological Constant Problem*, arXiv:0711.2797. Abstract opened.
+4. Yang (2007), *Emergent Gravity And The Cosmological Constant Problem*, arXiv:0711.2797. Abstract opened; closing discussion (fluctuation estimate) read in the TeX for task 4031.
 5. Jurić, Poulain & Wallet (2019), *Vacuum energy and the cosmological constant problem in κ-Poincaré invariant field theories*, arXiv:1805.09027, abstract and conclusions. Opened.
 
 ## Special cases and limits
-For a constant action density C, varying C∫√g gives CδV=0 under the fixed-volume constraint. This explains the disappearance of that term from the constrained variation. It leaves the integration constant undetermined. The running calculation [3] spans early-universe energy scales. The Moyal flat condensate alone does not give today's positive curvature.
+For a constant action density C, varying C∫√g gives CδV=0 under the fixed-volume constraint. This explains the disappearance of that term from the constrained variation. It leaves the integration constant undetermined. The running calculation [3] spans early-universe energy scales. The Moyal flat condensate alone does not give today's positive curvature; [4] estimates the observed size from fluctuations about it, ρ ~ 1/(L_P² L_H²) ~ (10⁻¹² GeV)⁴, by dimensional analysis after pairing the Planck scale with the horizon scale through UV/IR mixing (closing section). (Added 6 December 2026 after codinhood's source check, task 4031.)
 
 ## Disputes
 The proponents identify limitations of their proposals. The distribution over volumes remains unknown in [1]. Chamseddine [2] also discusses imposing renormalization conditions to cancel radiative contributions; either route needs input beyond the classical action. Adjusting spectral moments transfers the fine-tuning to those parameters [3]. In κ-Minkowski space even the improved kinetic operator leaves a discrepancy of roughly 10–120 orders of magnitude across the deformation scales considered. Operator choice and renormalization remain open [5]; this is a regulated field-energy estimate, not a calculation of late-time curvature.
