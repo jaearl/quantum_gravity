@@ -112,7 +112,7 @@ for zz in (0.3, -0.3):
 ## What it changes
 
 - **`development/newton-correction.md`**: Result 5's "corrections of order 10/(mr)²" is sharpened: the factor 1 + 12/(mr)² multiplies the massless-matter loops only; the graviton-loop coefficient has no correction at one loop. Step 2's "argued" becomes Steps 3 to 5 here.
-- **`scorecard/newton-quantum-correction.md`**: the route "To partial" asked for the logarithm's coefficient "up to terms of order q²/m_χ²". Recommended: partial. What it rests on: the vertex list of [1, Eqs. 1.2, 1.3], the propagator decomposition (standard, not opened), and general relativity's own amplitude (the constraint file's sources).
+- **`scorecard/newton-quantum-correction.md`**: the route "To partial" asked for the logarithm's coefficient "up to terms of order q²/m_χ²" (as the cell read before this file). Recommended: partial. What it rests on: the vertex list of [1, Eqs. 1.2, 1.3], the propagator decomposition (standard, not opened), and general relativity's own amplitude (the constraint file's sources).
 - **`scorecard/one-loop-gravity.md`**: stays partial.
 - No kill condition fires.
 

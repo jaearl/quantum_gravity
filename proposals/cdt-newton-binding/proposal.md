@@ -9,7 +9,7 @@ If causal dynamical triangulations contain gravity as we know it, two light part
 ## Assumptions
 1. Quenched scalars: the geometries are generated without matter. [1] argues this does not affect tree-level attraction.
 2. Non-relativistic masses, m well below the Planck mass m_P. Units ħ = c = G = 1.
-3. The background is de Sitter with radius R (= 1/H). I take "17 to 28 Planck lengths in size" [2] as a diameter, so R about 10–14.
+3. The background is de Sitter with radius R (= 1/H). I take the "linear size", "in between 17 and 28 Planck lengths" [2, abstract], as a diameter, so R about 10–14.
 4. Physics after Wick rotation. [3] says relating Euclidean and Lorentzian results for a massive particle is subtle.
 
 ## Mathematical structure
