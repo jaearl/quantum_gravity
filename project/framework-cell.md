@@ -48,6 +48,7 @@ The repository files read, by path, and any paper opened, marked "opened".
 - **Read the library entry first.** It says what passing means; the framework is held to that, not to a weaker version.
 - **Stay with the repository.** A claim about the framework that no file supports is your judgment and is marked so; it can't support `reproduces` or `partial`.
 - **Not-addressed is not a failure,** but say what the framework would have to compute.
+- **A framework taken from a surveyed approach.** Do not score above the survey's cell on the ladder reproduces, partial, consistent without a derivation in the repository. A survey cell that is `contested` does not make the framework's cell contested by itself: that needs accepted files on both sides for this framework. Quote the survey's dispute in the Basis and say whether it is over a step the framework uses (ruling of 6 December 2026, tasks 3679 and 3681).
 - **Cite the revision.** Verdicts can change with each revision; the cell names the one it scores.
 
 ## Results to submit
