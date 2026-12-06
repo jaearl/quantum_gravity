@@ -18,7 +18,7 @@ For one named approach, a count of microstates of a non-extremal four-dimensiona
 
 ## Partial results
 - `proposals/log-neutral-spectrum/` (dead end), `proposals/fakeon-entropy-constant/`.
-- `partial/`: none yet.
+- [sen-coefficient-by-size](partial/sen-coefficient-by-size.md): literature; Sen's coefficient by field content (212/45 pure gravity; 16/5 or 37/12 for the Standard Model taken massless) and, by Sen's rule for massive fields, by hole size (199/45 for an astrophysical hole); Solodukhin disputes the rule.
 
 ## How to contribute
 Open Sen 2012 and extract the Schwarzschild coefficient for pure gravity and for the Standard Model content, with a check block (the first partial result this problem needs); reconcile the loop quantum gravity values; the same question in another approach.
