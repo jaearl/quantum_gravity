@@ -1169,6 +1169,11 @@
    "label": "The hidden scalars of zero-action-gravity in the early universe",
    "kind": "development"
   },
+  "development:zero-action-gravity/higgs-xi-free-fall": {
+   "path": "proposals/zero-action-gravity/development/higgs-xi-free-fall.md",
+   "label": "zero-action-gravity: what the Higgs curvature coupling ξ = −2.15 does to free fall",
+   "kind": "development"
+  },
   "development:zero-action-gravity/induced-r3": {
    "path": "proposals/zero-action-gravity/development/induced-r3.md",
    "label": "zero-action-gravity: the curvature-cubed term induced by matter loops",
@@ -2023,9 +2028,9 @@
    "opened": true
   },
   "paper:1007.2792": {
-   "label": "Damour & Donoghue 2010",
+   "label": "Damour & Donoghue 2010, \"Equivalence principle violations and couplings of a light dilaton\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:1007.3503": {
    "label": "Blas, Pujolàs & Sibiryakov 2010",
@@ -5694,6 +5699,41 @@
    "section": "Not done",
    "text": "Fifth forces: none, since the scalars couple to matter only through the metric; with a Higgs portal this would change."
   },
+  "question:development:zero-action-gravity/higgs-xi-free-fall#1": {
+   "label": "Loops: a ξ-dependent, composition-dependent coupling of the graviton to matter at one loop is not computed; it is suppressed by the same m_h.",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/higgs-xi-free-fall.md",
+   "section": "What was tried and not done",
+   "text": "Loops: a ξ-dependent, composition-dependent coupling of the graviton to matter at one loop is not computed; it is suppressed by the same m_h."
+  },
+  "question:development:zero-action-gravity/higgs-xi-free-fall#2": {
+   "label": "The sensitivities: Q ≈ 0.3 is from memory; the mapping of [1, Eq. 58] onto the Higgs value is mine and ignores the strange quark's separate role.",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/higgs-xi-free-fall.md",
+   "section": "What was tried and not done",
+   "text": "The sensitivities: Q ≈ 0.3 is from memory; the mapping of [1, Eq. 58] onto the Higgs value is mine and ignores the strange quark's separate role."
+  },
+  "question:development:zero-action-gravity/higgs-xi-free-fall#3": {
+   "label": "Time-dependent curvature (cosmology) and the Higgs value in the early universe: not treated.",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/higgs-xi-free-fall.md",
+   "section": "What was tried and not done",
+   "text": "Time-dependent curvature (cosmology) and the Higgs value in the early universe: not treated."
+  },
+  "question:development:zero-action-gravity/higgs-xi-free-fall#4": {
+   "label": "Rows 2b and 2c take the test body to sit in the gradient; no experiment does this.",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/higgs-xi-free-fall.md",
+   "section": "What was tried and not done",
+   "text": "Rows 2b and 2c take the test body to sit in the gradient; no experiment does this."
+  },
+  "question:development:zero-action-gravity/higgs-xi-free-fall#5": {
+   "label": "The project checker was not run; the block runs in my own script.",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/higgs-xi-free-fall.md",
+   "section": "What was tried and not done",
+   "text": "The project checker was not run; the block runs in my own script."
+  },
   "question:development:zero-action-gravity/induced-r3#1": {
    "label": "Not done: the parity-odd part of the Weyl-fermion trace (it cancels for Dirac pairs; the Standard Model is chiral); the non-local term for massless fields; a...",
    "kind": "question",
@@ -7158,11 +7198,11 @@
    "text": "To in-tension: a state with all momenta below 1/ℓ, on a sheet longer than 2πℓ, whose entropy exceeds A/4G. Gauge vectors are where to look: each adds 2 to g_* and takes 4 from N₁."
   },
   "question:scorecard:zero-action-gravity/equivalence-principle#1": {
-   "label": "Up to partial or reproduces: the size of any effect on η from the Higgs ξ, and universal coupling of ordinary matter derived, not assumed (assumption 5). The...",
+   "label": "Up to partial or reproduces: universal coupling of ordinary matter derived, not assumed (assumption 5). The hidden scalars' share and the Higgs ξ's effect ar...",
    "kind": "question",
    "path": "proposals/zero-action-gravity/scorecard/equivalence-principle.md",
    "section": "What would change the verdict",
-   "text": "Up to partial or reproduces: the size of any effect on η from the Higgs ξ, and universal coupling of ordinary matter derived, not assumed (assumption 5). The hidden scalars' share is done."
+   "text": "Up to partial or reproduces: universal coupling of ordinary matter derived, not assumed (assumption 5). The hidden scalars' share and the Higgs ξ's effect are done."
   },
   "question:scorecard:zero-action-gravity/equivalence-principle#2": {
    "label": "Down to in-tension: a calculation showing that a hidden massless scalar acquires a coupling to nucleons or electrons that gives η(Ti, Pt) above 3 × 10⁻¹⁵.",
@@ -16178,6 +16218,76 @@
    "to": "number:zag-metric-loop-g"
   },
   {
+   "from": "development:zero-action-gravity/higgs-xi-free-fall",
+   "rel": "bears-on",
+   "to": "requirement:10"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-free-fall",
+   "rel": "bears-on",
+   "to": "scorecard:zero-action-gravity/equivalence-principle"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-free-fall",
+   "rel": "bears-on",
+   "to": "test:equivalence-principle"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-free-fall",
+   "rel": "cites",
+   "to": "paper:1007.2792"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-free-fall",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-free-fall",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/higgs-xi-free-fall#1"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-free-fall",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/higgs-xi-free-fall#2"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-free-fall",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/higgs-xi-free-fall#3"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-free-fall",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/higgs-xi-free-fall#4"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-free-fall",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/higgs-xi-free-fall#5"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-free-fall",
+   "rel": "refers",
+   "to": "proposal:higgs-coupling-content"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-free-fall",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-free-fall",
+   "rel": "refers",
+   "to": "scorecard:zero-action-gravity/equivalence-principle"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-free-fall",
+   "rel": "refers",
+   "to": "test:equivalence-principle"
+  },
+  {
    "from": "development:zero-action-gravity/induced-r3",
    "rel": "bears-on",
    "to": "scorecard:zero-action-gravity/two-loop-divergence"
@@ -20194,6 +20304,36 @@
   },
   {
    "from": "question:development:zero-action-gravity/hidden-scalars#5",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/higgs-xi-free-fall#1",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/higgs-xi-free-fall#2",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/higgs-xi-free-fall#3",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/higgs-xi-free-fall#4",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/higgs-xi-free-fall#4",
+   "rel": "on",
+   "to": "requirement:2"
+  },
+  {
+   "from": "question:development:zero-action-gravity/higgs-xi-free-fall#5",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
   },
