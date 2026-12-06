@@ -5487,7 +5487,7 @@
   "question:development:quadratic-gravity-fakeon/mixed-diagrams#7": {
    "label": "sympy is not installed here; the check block is plain Python and numerical. The project checker was not run.",
    "kind": "question",
-   "type": "not-done",
+   "type": "caveat",
    "path": "proposals/quadratic-gravity-fakeon/development/mixed-diagrams.md",
    "section": "What was tried and not done",
    "text": "sympy is not installed here; the check block is plain Python and numerical. The project checker was not run."
@@ -6079,7 +6079,7 @@
   "question:development:zero-action-gravity/kernel-poles-g16#3": {
    "label": "The project checker, qg.seeley_dewitt and kernel_poles.py were not run; the block runs in my own script (about one second).",
    "kind": "question",
-   "type": "not-done",
+   "type": "caveat",
    "path": "proposals/zero-action-gravity/development/kernel-poles-g16.md",
    "section": "What was tried and not done",
    "text": "The project checker, qg.seeley_dewitt and kernel_poles.py were not run; the block runs in my own script (about one second)."
@@ -6303,7 +6303,7 @@
   "question:development:zero-action-gravity/smooth-cutoff#5": {
    "label": "kernel_poles.py and qg were read, not run; the numbers and the block run in my own scripts (block: about 3 s). The project checker was not run.",
    "kind": "question",
-   "type": "not-done",
+   "type": "caveat",
    "path": "proposals/zero-action-gravity/development/smooth-cutoff.md",
    "section": "What was tried and not done",
    "text": "kernel_poles.py and qg were read, not run; the numbers and the block run in my own scripts (block: about 3 s). The project checker was not run."
@@ -6343,7 +6343,7 @@
   "question:development:zero-action-gravity/static-potential#4": {
    "label": "qg.heat_kernel was read, not run. The block re-implements its three form factors (and the R² ones of kernel_poles.py) as power series, checks their values at...",
    "kind": "question",
-   "type": "not-done",
+   "type": "caveat",
    "path": "proposals/zero-action-gravity/development/static-potential.md",
    "section": "What was tried and not done",
    "text": "qg.heat_kernel was read, not run. The block re-implements its three form factors (and the R² ones of kernel_poles.py) as power series, checks their values at x = 0, and reproduces the twelve values of D₂ and D₀ tabulated in kernel-poles-g16.md."

@@ -30,7 +30,7 @@ ITEM = re.compile(r"^(?:[-*]|\d+\.)\s+(.*)$")
 PATH = re.compile(r"`([A-Za-z0-9_./-]+\.(?:md|py))`")
 REQ = re.compile(r"\b(?:requirements?|rows?)\s+(\d{1,2})(?:\s*(?:,|and|to|–|-)\s*(\d{1,2}))*", re.IGNORECASE)
 PARKED = "below observable reach"  # project/development.md, When development stops
-CAVEAT = re.compile(r"(checker (was )?not run|not opened|not reopened|not reread|from memory|abstract only|"
+CAVEAT = re.compile(r"(checker (was )?not run|read, not run|were not run|sympy is not installed|not opened|not reopened|not reread|from memory|abstract only|"
                     r"abstracts? opened|runs? in my own|my own (script|runner)|by my counter|^disclosure|"
                     r"^not checked by me|^sources? (not|only))", re.IGNORECASE)
 NOISE = re.compile(r"^(none fires|nothing\b|no kill condition fires|done\b)",re.IGNORECASE)
