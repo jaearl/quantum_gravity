@@ -12,6 +12,7 @@ Every proposal, live or dead. Before writing a new one, look here and search thi
 | [entire-form-factor-gravity](entire-form-factor-gravity/proposal.md) | Gravity with an entire form factor: a metric action with no cutoff, no new pole and no prescription | framework | speculative | not yet attacked | 0 |
 | [fakeon-black-hole](fakeon-black-hole/proposal.md) | The black hole of quadratic-gravity-fakeon: Schwarzschild above 16 g, and whose states its horizon has | note | speculative | not yet attacked | 0 |
 | [fakeon-content-cost](fakeon-content-cost/proposal.md) | quadratic-gravity-fakeon needs no extra matter, and what the observed Higgs mass then costs | note | speculative | not yet attacked | 0 |
+| [fakeon-entropy-constant](fakeon-entropy-constant/proposal.md) | The fifth coupling of quadratic-gravity-fakeon: the Gauss-Bonnet term runs and sets the constant in a hole's entropy | note | speculative | not yet attacked | 0 |
 | [fakeon-finite-inputs](fakeon-finite-inputs/proposal.md) | Finitely many inputs at every order: the published proof for quadratic-gravity-fakeon, opened, and what it leaves | note | speculative | not yet attacked | 0 |
 | [form-factor-horizon-entropy](form-factor-horizon-entropy/proposal.md) | A horizon in entire-form-factor-gravity: when there is one, and what its Wald entropy is | note | speculative | not yet attacked | 0 |
 | [form-factor-matter-loops](form-factor-matter-loops/proposal.md) | Local matter gives the exponential form factor a ghost near ten times its scale | note | speculative | not yet attacked | 0 |
