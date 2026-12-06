@@ -16168,6 +16168,16 @@
    "to": "test:inverse-square-short-range"
   },
   {
+   "from": "cell:string-theory/equivalence-principle",
+   "rel": "refers",
+   "to": "test:tensor-modes"
+  },
+  {
+   "from": "cell:string-theory/equivalence-principle",
+   "rel": "uses",
+   "to": "number:tensor-to-scalar-bound"
+  },
+  {
    "from": "cell:string-theory/gr-limit",
    "rel": "cites",
    "to": "paper:0908.0333"
