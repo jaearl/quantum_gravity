@@ -3,7 +3,7 @@
 - verdict: contested
 
 ## Basis
-**What is claimed.** Hořava's z = 3 theory is said to flow to z = 1 with emergent light speed, Newton constant and Λ [1]. [1] derives only the classical flow (Sec. 2.5, Eq. 2.54), not a quantum flow of λ to 1.
+**What is claimed.** Hořava's z = 3 theory is said to flow to z = 1 with emergent light speed, Newton constant and Λ [1]. [1] obtains the infrared z = 1 theory classically from relevant deformations (Sec. 2.5; Eq. 2.55 for the emergent c) and says the RG flow patterns are not analysed.
 
 **The obstacle.** Reduced symmetry leaves an extra scalar. [2] argues that it is strongly coupled as parameters approach the GR values, so the original model and extensions "do not have a perturbative General Relativity limit at any scale". [3] finds instabilities and strong coupling in the original versions.
 
