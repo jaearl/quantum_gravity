@@ -3,7 +3,7 @@
 - verdict: partial
 
 ## Basis
-For causal sets sprinkled at random into Minkowski space, no energy-dependent photon speed is expected. A theorem says that a discrete structure associated intrinsically with a sprinkling picks out no preferred frame, so it will not cause "Lorentz breaking" effects such as modified dispersion relations [1]. A model of light, as a classical scalar field sent from a source to a detector, finds that the usual dispersion relation holds and that the speed of photons from distant sources is not affected [2]. This is a derivation for a fixed sprinkling and a scalar model, not for Maxwell's field or from the full dynamics, hence `partial`.
+For causal sets sprinkled at random into Minkowski space, no energy-dependent photon speed is expected. A theorem says that a discrete structure associated intrinsically with a sprinkling picks out no preferred frame, so it will not cause "Lorentz breaking" effects such as modified dispersion relations [1]. A model of light, as a classical scalar field sent from a source to a detector, finds that the usual dispersion relation holds and that the speed of photons from distant sources is not affected [2]. This is a derivation for a typical fixed sprinkling (one arising "with relatively high probability") and a scalar model, not for Maxwell's field or from the full dynamics, hence `partial`.
 
 ## Sources
 1. Bombelli, Henson & Sorkin 2006, "Discreteness without symmetry breaking: a theorem", arXiv:gr-qc/0605006v1. **Abstract opened.**

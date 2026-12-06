@@ -24,6 +24,6 @@ Special cases are worked out. Ashtekar and Wilson-Ewing test the covariant bound
 ## Disputes
 - **Is the bound fundamental?** [1] says no: it should emerge, and is not an essential ingredient. [5] concludes that strong forms have counter-examples already semiclassically, that the null (Bousso-type) form meets serious difficulties once gravitational degrees of freedom are included, and that only weak forms, about information available to observers on boundaries, seem able to hold.
 - **Interior states:** [6] argues that local observers inside can distinguish more than e^{A/4} states. [7] says smooth space-time has a capacity for infinite bulk entropy, yet that predictions stay consistent with holographic phenomenology, since such entropy enters as an irrelevant constant. These oppose the reading in [2, 3].
-- **Against the covariant form itself:** [6] and [7] count interior states, not entropy on a light-sheet, so they do not show a violation of the entry's bound (my reading).
+- **Against the covariant form itself:** [6] argues about interior states and [7] that microscopic bulk degeneracy can be arbitrarily large while cancelling in the semiclassical comparison; neither computes entropy on a light-sheet, so they do not show a violation of the entry's bound (my reading).
 
 Searched 30 November 2026.

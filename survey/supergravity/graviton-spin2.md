@@ -7,7 +7,7 @@
 
 **Couplings.** [3] builds massless amplitudes from Poincaré-fixed three-point amplitudes with locality and unitarity. Its Sec. 5.2 re-derives that a unique graviton couples to all massless states with identical strength κ = 1/M_Pl, "the perturbative version of the equivalence principle"; Sec. 6 finds that in any theory with spin-3/2 states each three-point coupling equals κ, and that supersymmetry emerges. So the gravitino and the rest of the multiplet couple equally, at tree level.
 
-**The pole.** [4] (introduction) says it is "well known that the leading soft graviton theorem is protected from loop corrections", citing earlier work, while sub-leading ones are corrected. [5] finds the soft-gravitino Ward identities of pure N = 1 supergravity on asymptotically flat space, with charges that close into the BMS group.
+**The pole.** [4] (introduction) says it is "well known that the leading soft graviton theorem is protected from loop corrections", citing earlier work, while sub-leading ones can require loop corrections (an integrand-level prescription leaves them uncorrected in one example). [5] finds the soft-gravitino Ward identities of pure N = 1 supergravity on asymptotically flat space, with charges that close into the BMS group.
 
 **Against the entry.** One helicity-2 state with equal couplings and the leading pole holds, but shown in perturbation theory about flat space, at tree level for the couplings, and with the four-dimensional infrared divergences of loop amplitudes treated separately (as in the string theory cell). No non-perturbative statement found. Partial.
 

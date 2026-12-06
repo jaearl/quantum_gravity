@@ -16,7 +16,7 @@ I found no calculation of a black hole's entropy in this approach, by counting o
 
 ## Special cases and limits
 - **Not a count:** "counting" in [1]'s title means counting building blocks to detect a horizon. Its set-up assumes approximate spherical symmetry.
-- **Scaling argument:** the area law, as a density of states, conflicts with the scaling of an ordinary conformal field theory (see `asymptotic-safety`'s cell). [3] finds that the two scalings agree only if the dimension is 3/2, and measures a short-distance spectral dimension of about 3/2. This uses the area law as input; it does not derive it.
+- **Scaling argument:** the area law, as a density of states, conflicts with the scaling of an ordinary conformal field theory (see `asymptotic-safety`'s cell). [3] finds that the two scalings agree only if the dimension is 3/2, and extrapolates the short-distance spectral dimension to a value consistent with 3/2 (for example 1.534 ± 0.058 at one coupling). This uses the area law as input; it does not derive it.
 - **Analogy only:** [5] compares the spectral dimension 2 to A/4 as a benchmark number for theories.
 
 ## Disputes
