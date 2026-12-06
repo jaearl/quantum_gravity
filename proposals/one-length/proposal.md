@@ -50,7 +50,7 @@ If Λ also varies in space, the microwave background limits α further: below 10
 - All others: not yet checked.
 
 ## How it differs from existing approaches
-- [11], Sorkin 2005, uses one fundamental length for horizon entropy and the Λ fluctuation, and requires two horizon counts to agree. It is order-of-magnitude, with no σ, α or 1/8 and no fit. So assumption 2 and the idea of fixing Λ's size by horizon counting are **his**.
+- [11], Sorkin 2005, uses one fundamental length for horizon entropy and the Λ fluctuation, and shows that the four- and higher-dimensional horizon counts agree under Kaluza–Klein reduction, a check his Eq. 5 passes (codinhood's source check, task 3899). It is order-of-magnitude, with no σ, α or 1/8 and no fit. So assumption 2 and the idea of fixing Λ's size by horizon counting are **his**.
 - [1] reads α as a ratio of scales "with a grain of salt". [3] and [4] each fix ℓ and don't compare with Λ.
 - What I claim as new is the exact relation and the number 160. My searches and the attacks' found no earlier statement; weak evidence.
 
