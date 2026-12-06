@@ -23,7 +23,7 @@ For one named non-perturbative approach, a calculation from that approach's own 
 - `proposals/frg-newton-41/` (route in asymptotic safety; attacked).
 - `proposals/cdt-newton-binding/`, `proposals/cdt-spherical-force/` (a lattice route).
 - `proposals/zero-action-gravity/` (its static-potential gaps; `python scripts/trace.py --open test:newton-quantum-correction`).
-- `partial/`: none yet.
+- [target-with-massless-matter](partial/target-with-massless-matter.md): step; the coefficient to reproduce is 41/(10π) + (9N₀/4 + 3N_½ + 12N₁)/(45π) when massless scalars, Weyl fermions or vectors are in the loop; one scalar adds 1.2%.
 
 ## How to contribute
 Any step of a route in one approach; a proof that a route is blocked; a source check on a paper that claims the coefficient. `python scripts/trace.py --open test:newton-quantum-correction` lists the open gaps.
