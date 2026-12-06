@@ -10,10 +10,10 @@
 `constraints/one-loop-gravity.md`: general relativity's logarithmic terms at low energy with the theory's own light matter, and, "with matter included, external-matter amplitudes are finite, or their counterterms follow from finitely many inputs". Finiteness for pure gravity only does not count.
 
 ## Calculation
-- **Counterterms with matter (from sources, counted here).** Operators of dimension up to four: Λ, R, C², R² (the Gauss–Bonnet term is topological). Four couplings, of which Λ and G are already inputs and the two others are new (the proposal's Inputs lists them). For the Standard Model β_C² = 2.36 (check block), and the note finds that the coupling of C² then runs with b = 0.0299.
+- **Counterterms with matter (from sources, counted here).** Operators of dimension up to four: Λ, R, C², R². Λ and G are already inputs; the two others are new (the proposal's Inputs lists them). For the Standard Model β_C² = 2.36, and the note finds the C² coupling runs with b = 0.0299.
 - **Pure gravity.** D = 4 at L = 1 for any γ: the same four operators. Not counted, by the test's rule.
-- **Low-energy logarithms (argued).** A non-analytic term in q² comes from a loop with two massless lines. At loop momenta far below M every propagator and vertex of the framework is Einstein's up to (k²/M²)⁸, so the coefficient of q⁴ ln(−q²) in a graviton or matter amplitude is general relativity's with the same light fields. No file computes it with the framework's vertices.
-- **What the form factor does not settle.** The dressed propagator: the pending attacks on `entire-form-factor-gravity` and on the note (tasks 3466 and 3473, not accepted) find that the one-loop term gives it complex poles for every form factor of the class. If accepted, "no new pole" fails at exactly this order and the cell should be re-scored.
+- **Low-energy logarithms (argued).** At loop momenta far below M every propagator and vertex is Einstein's up to (k²/M²)⁸, so the coefficient of q⁴ ln(−q²) should be general relativity's with the same light fields. No file computes it.
+- **Not settled.** The pending attacks on the framework and on the note (tasks 3466 and 3473, not accepted) find that the one-loop term gives the dressed propagator complex poles for every form factor of the class. If accepted, "no new pole" fails at this order and the cell should be re-scored.
 
 ```check
 betaC2 = 4 / 120 + 22.5 / 20 + 12 / 10        # 4 real scalars, 22.5 Dirac fermions, 12 vectors
