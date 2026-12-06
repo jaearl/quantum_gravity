@@ -3,7 +3,7 @@
 - verdict: not-addressed
 
 ## Basis
-I found no work in this approach on black hole evaporation, the entropy of radiation or a final state. A black hole has not been found in the simulations, and how to define one nonperturbatively is called not at all straightforward [1]. There is general evidence for unitarity of the theory: at finite lattice volume the transfer matrix is self-adjoint and bounded, and reflection positivity gives a well-defined Hamiltonian [2]. That is a property of the model, not a derivation of the entry's S_R(t).
+I found no work in this approach on black hole evaporation, the entropy of radiation or a final state. How to define a black hole nonperturbatively is called not at all straightforward, and little is known about whether one arises dynamically [1]. There is general evidence for unitarity of the theory: at finite lattice volume the transfer matrix is self-adjoint and bounded, and reflection positivity gives a well-defined Hamiltonian [2]. That is a property of the model, not a derivation of the entry's S_R(t).
 
 ## Sources
 1. Loll, Fabiano, Frattulillo & Wagner 2022, "Quantum Gravity in 30 Questions", arXiv:2206.06762v1, observables discussion. **Opened** in part; text searched.
