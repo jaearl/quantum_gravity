@@ -7,7 +7,7 @@
 
 **Horizon cases only.** For extremal black holes of N = 2 supergravity the horizon's area is given by extremising the central charge [1], and [2] calculates logarithmic corrections to the entropies of N = 4 and 8 extremal holes, which match microscopic results from string theory. [3] gets a large extremal degeneracy for near-BPS black holes, consistent with the Bekenstein–Hawking area, from the gravitational path integral. The entry treats horizon-only results as partial.
 
-**Bounds on charges.** Supersymmetry gives lower bounds on mass from charges, whose saturation marks extremal holes; [4] shows that this bound coincides with the absence of naked singularities for charged dilaton black holes in N = 4. That is a bound on mass, not on entropy.
+**Bounds on charges.** Supersymmetry gives lower bounds on mass from charges, whose saturation marks extremal holes; [4] shows that this bound coincides with the absence of naked singularities for charged dilaton black holes in N = 4. That is a bound on mass, not on entropy, though [4] also gives the extreme entropy, 2π|PQ| = A/4, zero when either charge vanishes.
 
 **Against the entry.** Area scaling for special horizons: partial.
 
@@ -15,7 +15,7 @@
 1. Ferrara & Kallosh 1996, "Supersymmetry and Attractors", arXiv:hep-th/9602136. Abstract opened.
 2. Banerjee, Gupta, Mandal & Sen 2011, "Logarithmic Corrections to N = 4 and N = 8 Black Hole Entropy: A One Loop Test of Quantum Gravity", arXiv:1106.0080. Abstract opened.
 3. Heydeman, Iliesiu, Turiaci & Zhao 2020, "The statistical mechanics of near-BPS black holes", arXiv:2011.01953. Abstract opened.
-4. Kallosh, Linde, Ortín, Peet & Van Proeyen 1992, "Supersymmetry as a Cosmic Censor", arXiv:hep-th/9205027. Abstract opened.
+4. Kallosh, Linde, Ortín, Peet & Van Proeyen 1992, "Supersymmetry as a Cosmic Censor", arXiv:hep-th/9205027. Abstract opened; extreme entropy from the abstract and Eq. 74 (source check, task 3948).
 5. Green, Ooguri & Schwarz 2007, "Decoupling Supergravity from the Superstring", arXiv:0704.0777. Abstract opened.
 6. Sen 2012, "Logarithmic Corrections to Schwarzschild and Other Non-extremal Black Hole Entropy in Different Dimensions", arXiv:1205.0971, footnote 6. **Opened** in part.
 

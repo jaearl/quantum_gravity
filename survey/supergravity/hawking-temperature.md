@@ -13,7 +13,7 @@
 
 ## Sources
 1. Yale & Mann 2008, arXiv:0808.2820. Abstract opened.
-2. Kallosh, Linde, Ortín, Peet & Van Proeyen 1992, arXiv:hep-th/9205027. Abstract and introduction opened.
+2. Kallosh, Linde, Ortín, Peet & Van Proeyen 1992, arXiv:hep-th/9205027. Abstract, Secs. 1 and 5 opened (Sec. 5 by the source check of task 3948).
 3. Charles & Larsen 2015, arXiv:1505.01156, abstract, Sec. 2. **Opened** in part.
 4. Heydeman, Iliesiu, Turiaci & Zhao 2020, arXiv:2011.01953. Abstract opened.
 5. Green, Ooguri & Schwarz 2007, arXiv:0704.0777. Abstract opened.
@@ -26,5 +26,5 @@ Searched on 1 December 2026: INSPIRE titles with "supergravity" and "Hawking rad
 - If supersymmetry is broken, massive gravitinos are emitted only once the temperature reaches their mass (judgment).
 
 ## Disputes
-- Temperature of extreme dilaton black holes, as reported in [2].
+- Temperature of extreme dilaton black holes: [2, Sec. 5] finds T = 0 for dyonic extremes. For purely electric or magnetic ones the limit lies anywhere between 0 and 1/(8πM), depending on the order of limits (Eqs. 64, 65). [2] reads this as a breakdown of the thermal description near extremality, not a physical ambiguity.
 - [5] doubts that N = 8 is complete by itself; the semiclassical argument doesn't use that.
