@@ -3998,6 +3998,12 @@
    "opened": false
   },
   {
+   "id": "paper:2008.12619",
+   "label": "CMB-S4 Collaboration 2020, \"CMB-S4: Forecasting Constraints on Primordial Gravitational Waves\"",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:2009.01051",
    "label": "Aschieri, Borowiec & Pachoł 2020, \"Dispersion Relations in κ-Noncommutative Cosmology\"",
    "kind": "paper",
@@ -4188,6 +4194,12 @@
    "label": "Taylor, Breen & Ottewill 2022, \"A mode-sum prescription for the renormalized stress energy tensor on black hole spacetimes\"",
    "kind": "paper",
    "opened": true
+  },
+  {
+   "id": "paper:2202.02773",
+   "label": "LiteBIRD Collaboration 2022, \"Probing Cosmic Inflation with the LiteBIRD Cosmic Microwave Background Polarization Survey\"",
+   "kind": "paper",
+   "opened": false
   },
   {
    "id": "paper:2203.00424",
@@ -5870,6 +5882,16 @@
    "requirements": {}
   },
   {
+   "id": "proposal:tensor-ratio-separator",
+   "path": "proposals/tensor-ratio-separator/proposal.md",
+   "label": "The tensor ratio against the scalar tilt: an observable that separates a light purely-virtual spin-2 particle from R² inflation without one",
+   "kind": "proposal",
+   "type": "note",
+   "status": "speculative",
+   "outcome": "",
+   "requirements": {}
+  },
+  {
    "id": "proposal:ww-asymptotic-safety",
    "path": "proposals/ww-asymptotic-safety/proposal.md",
    "label": "How asymptotic safety escapes the Weinberg–Witten theorem",
@@ -7270,6 +7292,46 @@
    "path": "proposals/sector-entropy-positivity/proposal.md",
    "section": "What would kill it",
    "text": "A regulated Hilbert space for the Maxwell field in which the horizon entropy is non-negative and the field's share of the induced 1/G is still −4 times a scalar's: horn (ii) is then false and horn (i) is forced."
+  },
+  {
+   "id": "question:proposal:tensor-ratio-separator#1",
+   "label": "The other rows are models, not approaches. Asymptotic safety and loop quantum cosmology do not derive the R² inflaton; a different potential gives them any r...",
+   "kind": "question",
+   "path": "proposals/tensor-ratio-separator/proposal.md",
+   "section": "What would kill it as a test",
+   "text": "The other rows are models, not approaches. Asymptotic safety and loop quantum cosmology do not derive the R² inflaton; a different potential gives them any r (the supergravity cell: attractors reach r → 0 as 12α/N²). The test separates the fakeon framework from R² inflation without a light spin-2 fakeon, in whatever approach."
+  },
+  {
+   "id": "question:proposal:tensor-ratio-separator#2",
+   "label": "Corrections of order 1/N to n_s − 1 = −2/N, and the dependence of N on reheating: ρ = 1 becomes a band about 2/N ≈ 4 per cent wide (estimate, not computed).",
+   "kind": "question",
+   "path": "proposals/tensor-ratio-separator/proposal.md",
+   "section": "What would kill it as a test",
+   "text": "Corrections of order 1/N to n_s − 1 = −2/N, and the dependence of N on reheating: ρ = 1 becomes a band about 2/N ≈ 4 per cent wide (estimate, not computed)."
+  },
+  {
+   "id": "question:proposal:tensor-ratio-separator#3",
+   "label": "The bound x > 1/16 failing (task 3411): the lower edge would move and prediction 2's mass range with it.",
+   "kind": "question",
+   "path": "proposals/tensor-ratio-separator/proposal.md",
+   "section": "What would kill it as a test",
+   "text": "The bound x > 1/16 failing (task 3411): the lower edge would move and prediction 2's mass range with it."
+  },
+  {
+   "id": "question:proposal:tensor-ratio-separator#4",
+   "label": "CMB-S4 not reaching its goal. LiteBIRD's target for r is of the same order (from memory; only its abstract was opened [3], and it gives no number).",
+   "kind": "question",
+   "path": "proposals/tensor-ratio-separator/proposal.md",
+   "section": "What would kill it as a test",
+   "text": "CMB-S4 not reaching its goal. LiteBIRD's target for r is of the same order (from memory; only its abstract was opened [3], and it gives no number)."
+  },
+  {
+   "id": "question:proposal:tensor-ratio-separator#5",
+   "label": "A tilt measured to ± 0.002 would halve the error on ρ; without it the upper end of the window is not separable.",
+   "kind": "question",
+   "path": "proposals/tensor-ratio-separator/proposal.md",
+   "section": "What would kill it as a test",
+   "text": "A tilt measured to ± 0.002 would halve the error on ρ; without it the upper end of the window is not separable."
   },
   {
    "id": "question:proposal:ww-asymptotic-safety#1",
@@ -19220,6 +19282,91 @@
    "from": "proposal:sector-entropy-positivity",
    "rel": "refers",
    "to": "test:entropy-bounds"
+  },
+  {
+   "from": "proposal:tensor-ratio-separator",
+   "rel": "cites",
+   "to": "paper:2005.10293"
+  },
+  {
+   "from": "proposal:tensor-ratio-separator",
+   "rel": "cites",
+   "to": "paper:2008.12619"
+  },
+  {
+   "from": "proposal:tensor-ratio-separator",
+   "rel": "cites",
+   "to": "paper:2202.02773"
+  },
+  {
+   "from": "proposal:tensor-ratio-separator",
+   "rel": "raises",
+   "to": "question:proposal:tensor-ratio-separator#1"
+  },
+  {
+   "from": "proposal:tensor-ratio-separator",
+   "rel": "raises",
+   "to": "question:proposal:tensor-ratio-separator#2"
+  },
+  {
+   "from": "proposal:tensor-ratio-separator",
+   "rel": "raises",
+   "to": "question:proposal:tensor-ratio-separator#3"
+  },
+  {
+   "from": "proposal:tensor-ratio-separator",
+   "rel": "raises",
+   "to": "question:proposal:tensor-ratio-separator#4"
+  },
+  {
+   "from": "proposal:tensor-ratio-separator",
+   "rel": "raises",
+   "to": "question:proposal:tensor-ratio-separator#5"
+  },
+  {
+   "from": "proposal:tensor-ratio-separator",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/tensor-modes"
+  },
+  {
+   "from": "proposal:tensor-ratio-separator",
+   "rel": "refers",
+   "to": "cell:loop-quantum-gravity/tensor-modes"
+  },
+  {
+   "from": "proposal:tensor-ratio-separator",
+   "rel": "refers",
+   "to": "cell:string-theory/tensor-modes"
+  },
+  {
+   "from": "proposal:tensor-ratio-separator",
+   "rel": "refers",
+   "to": "cell:supergravity/tensor-modes"
+  },
+  {
+   "from": "proposal:tensor-ratio-separator",
+   "rel": "refers",
+   "to": "proposal:birefringence-separator"
+  },
+  {
+   "from": "proposal:tensor-ratio-separator",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "proposal:tensor-ratio-separator",
+   "rel": "refers",
+   "to": "scorecard:quadratic-gravity-fakeon/tensor-modes"
+  },
+  {
+   "from": "proposal:tensor-ratio-separator",
+   "rel": "refers",
+   "to": "test:tensor-modes"
+  },
+  {
+   "from": "proposal:tensor-ratio-separator",
+   "rel": "uses",
+   "to": "number:tensor-to-scalar-bound"
   },
   {
    "from": "proposal:ww-asymptotic-safety",
