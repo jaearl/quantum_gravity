@@ -23414,11 +23414,6 @@
    "to": "paper:2606.21522"
   },
   {
-   "from": "note:2606.21522",
-   "rel": "refers",
-   "to": "cell:asymptotic-safety/gr-limit"
-  },
-  {
    "from": "note:gr-qc_0605006",
    "rel": "cites",
    "to": "paper:gr-qc/0605006"
