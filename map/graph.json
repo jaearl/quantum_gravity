@@ -8034,6 +8034,38 @@
    "section": "What would change the verdict",
    "text": "Pending attacks (tasks 3696, 3697): 3697 bears on every cell; 3696 does not bear on this one."
   },
+  "question:scorecard:fixed-point-standard-model/bh-unitarity#1": {
+   "label": "To consistent: a development file stating the framework's evaporation down to the transition mass and what its rules allow below it, with no conflict.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/bh-unitarity.md",
+   "section": "What would change the verdict",
+   "text": "To consistent: a development file stating the framework's evaporation down to the transition mass and what its rules allow below it, with no conflict."
+  },
+  "question:scorecard:fixed-point-standard-model/bh-unitarity#2": {
+   "label": "To partial: S_R(t) derived in a model that follows from the flow's effective action.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/bh-unitarity.md",
+   "section": "What would change the verdict",
+   "text": "To partial: S_R(t) derived in a model that follows from the flow's effective action."
+  },
+  "question:scorecard:fixed-point-standard-model/bh-unitarity#3": {
+   "label": "To in-tension: kill condition 5 firing.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/bh-unitarity.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: kill condition 5 firing."
+  },
+  "question:scorecard:fixed-point-standard-model/bh-unitarity#4": {
+   "label": "Pending attacks (tasks 3696, 3697): 3697 bears on every cell; 3696 does not bear on this one.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/bh-unitarity.md",
+   "section": "What would change the verdict",
+   "text": "Pending attacks (tasks 3696, 3697): 3697 bears on every cell; 3696 does not bear on this one."
+  },
   "question:scorecard:fixed-point-standard-model/cosmological-constant#1": {
    "label": "To partial: a trajectory from the fixed point with Standard Model matter reaching the observed G and Λ, with a de Sitter-like late phase shown to solve the f...",
    "kind": "question",
@@ -8298,6 +8330,38 @@
    "section": "What would change the verdict",
    "text": "Pending attacks (tasks 3696, 3697): 3697 bears on every cell; 3696 does not bear on this one."
   },
+  "question:scorecard:fixed-point-standard-model/tensor-modes#1": {
+   "label": "To consistent: a development file that identifies the third relevant direction with R² for the Standard Model's content and fits it to the scalar amplitude.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/tensor-modes.md",
+   "section": "What would change the verdict",
+   "text": "To consistent: a development file that identifies the third relevant direction with R² for the Standard Model's content and fits it to the scalar amplitude."
+  },
+  "question:scorecard:fixed-point-standard-model/tensor-modes#2": {
+   "label": "To partial: a trajectory from the fixed point with Standard Model matter that reaches that value, with the spectra computed.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/tensor-modes.md",
+   "section": "What would change the verdict",
+   "text": "To partial: a trajectory from the fixed point with Standard Model matter that reaches that value, with the spectra computed."
+  },
+  "question:scorecard:fixed-point-standard-model/tensor-modes#3": {
+   "label": "To in-tension: the fixed point fixing the R² coupling at a value that gives the wrong scalar amplitude.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/tensor-modes.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: the fixed point fixing the R² coupling at a value that gives the wrong scalar amplitude."
+  },
+  "question:scorecard:fixed-point-standard-model/tensor-modes#4": {
+   "label": "Pending attacks (tasks 3696, 3697): 3697 bears on every cell; 3696 bears on item 2.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/tensor-modes.md",
+   "section": "What would change the verdict",
+   "text": "Pending attacks (tasks 3696, 3697): 3697 bears on every cell; 3696 bears on item 2."
+  },
   "question:scorecard:fixed-point-standard-model/two-loop-divergence#1": {
    "label": "To partial: the Riemann-cubed coupling's fixed-point value and exponent computed with Standard Model matter in a stated truncation, shown irrelevant.",
    "kind": "question",
@@ -8329,6 +8393,38 @@
    "path": "proposals/fixed-point-standard-model/scorecard/two-loop-divergence.md",
    "section": "What would change the verdict",
    "text": "Pending attacks (tasks 3696, 3697): 3697 bears directly on item 1; 3696 does not bear on this cell."
+  },
+  "question:scorecard:fixed-point-standard-model/weinberg-witten#1": {
+   "label": "To consistent: a development file that states escape (b) for the framework and ties it to a Ward identity of the flow with Standard Model matter.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/weinberg-witten.md",
+   "section": "What would change the verdict",
+   "text": "To consistent: a development file that states escape (b) for the framework and ties it to a Ward identity of the flow with Standard Model matter."
+  },
+  "question:scorecard:fixed-point-standard-model/weinberg-witten#2": {
+   "label": "To partial: that identity checked in a stated truncation.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/weinberg-witten.md",
+   "section": "What would change the verdict",
+   "text": "To partial: that identity checked in a stated truncation."
+  },
+  "question:scorecard:fixed-point-standard-model/weinberg-witten#3": {
+   "label": "To in-tension: the regulated flow shown to break the symmetry in a way that leaves a gauge-invariant stress tensor for the graviton.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/weinberg-witten.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: the regulated flow shown to break the symmetry in a way that leaves a gauge-invariant stress tensor for the graviton."
+  },
+  "question:scorecard:fixed-point-standard-model/weinberg-witten#4": {
+   "label": "Pending attacks (tasks 3696, 3697): 3697 bears on every cell of this framework; 3696 does not bear on this one.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/weinberg-witten.md",
+   "section": "What would change the verdict",
+   "text": "Pending attacks (tasks 3696, 3697): 3697 bears on every cell of this framework; 3696 does not bear on this one."
   },
   "question:scorecard:quadratic-gravity-fakeon/bh-entropy#1": {
    "label": "To partial: a state count giving a term proportional to area with a derived coefficient; or the entanglement entropy across the horizon computed with the gra...",
@@ -9167,6 +9263,12 @@
    "kind": "scorecard",
    "verdict": "not-addressed"
   },
+  "scorecard:fixed-point-standard-model/bh-unitarity": {
+   "path": "proposals/fixed-point-standard-model/scorecard/bh-unitarity.md",
+   "label": "fixed-point-standard-model x bh-unitarity",
+   "kind": "scorecard",
+   "verdict": "not-addressed"
+  },
   "scorecard:fixed-point-standard-model/cosmological-constant": {
    "path": "proposals/fixed-point-standard-model/scorecard/cosmological-constant.md",
    "label": "fixed-point-standard-model x cosmological-constant",
@@ -9233,11 +9335,23 @@
    "kind": "scorecard",
    "verdict": "consistent"
   },
+  "scorecard:fixed-point-standard-model/tensor-modes": {
+   "path": "proposals/fixed-point-standard-model/scorecard/tensor-modes.md",
+   "label": "fixed-point-standard-model x tensor-modes",
+   "kind": "scorecard",
+   "verdict": "not-addressed"
+  },
   "scorecard:fixed-point-standard-model/two-loop-divergence": {
    "path": "proposals/fixed-point-standard-model/scorecard/two-loop-divergence.md",
    "label": "fixed-point-standard-model x two-loop-divergence",
    "kind": "scorecard",
    "verdict": "consistent"
+  },
+  "scorecard:fixed-point-standard-model/weinberg-witten": {
+   "path": "proposals/fixed-point-standard-model/scorecard/weinberg-witten.md",
+   "label": "fixed-point-standard-model x weinberg-witten",
+   "kind": "scorecard",
+   "verdict": "not-addressed"
   },
   "scorecard:quadratic-gravity-fakeon/bh-entropy": {
    "path": "proposals/quadratic-gravity-fakeon/scorecard/bh-entropy.md",
@@ -23489,6 +23603,26 @@
    "to": "proposal:fixed-point-standard-model"
   },
   {
+   "from": "question:scorecard:fixed-point-standard-model/bh-unitarity#1",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/bh-unitarity#2",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/bh-unitarity#3",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/bh-unitarity#4",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
    "from": "question:scorecard:fixed-point-standard-model/cosmological-constant#1",
    "rel": "on",
    "to": "proposal:fixed-point-standard-model"
@@ -23654,6 +23788,26 @@
    "to": "proposal:fixed-point-standard-model"
   },
   {
+   "from": "question:scorecard:fixed-point-standard-model/tensor-modes#1",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/tensor-modes#2",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/tensor-modes#3",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/tensor-modes#4",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
    "from": "question:scorecard:fixed-point-standard-model/two-loop-divergence#1",
    "rel": "on",
    "to": "proposal:fixed-point-standard-model"
@@ -23670,6 +23824,26 @@
   },
   {
    "from": "question:scorecard:fixed-point-standard-model/two-loop-divergence#4",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/weinberg-witten#1",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/weinberg-witten#2",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/weinberg-witten#3",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/weinberg-witten#4",
    "rel": "on",
    "to": "proposal:fixed-point-standard-model"
   },
@@ -24844,6 +25018,61 @@
    "to": "test:bh-entropy"
   },
   {
+   "from": "scorecard:fixed-point-standard-model/bh-unitarity",
+   "rel": "of",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/bh-unitarity",
+   "rel": "on",
+   "to": "test:bh-unitarity"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/bh-unitarity",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/bh-unitarity#1"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/bh-unitarity",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/bh-unitarity#2"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/bh-unitarity",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/bh-unitarity#3"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/bh-unitarity",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/bh-unitarity#4"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/bh-unitarity",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/bh-unitarity"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/bh-unitarity",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/bh-unitarity",
+   "rel": "refers",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/bh-unitarity",
+   "rel": "refers",
+   "to": "synthesis:bh-unitarity"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/bh-unitarity",
+   "rel": "refers",
+   "to": "test:bh-unitarity"
+  },
+  {
    "from": "scorecard:fixed-point-standard-model/cosmological-constant",
    "rel": "of",
    "to": "proposal:fixed-point-standard-model"
@@ -25434,6 +25663,76 @@
    "to": "number:newton-quantum-coefficient"
   },
   {
+   "from": "scorecard:fixed-point-standard-model/tensor-modes",
+   "rel": "of",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/tensor-modes",
+   "rel": "on",
+   "to": "test:tensor-modes"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/tensor-modes",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/tensor-modes#1"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/tensor-modes",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/tensor-modes#2"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/tensor-modes",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/tensor-modes#3"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/tensor-modes",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/tensor-modes#4"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/tensor-modes",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/tensor-modes"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/tensor-modes",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/tensor-modes",
+   "rel": "refers",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/tensor-modes",
+   "rel": "refers",
+   "to": "proposal:tensor-ratio-separator"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/tensor-modes",
+   "rel": "refers",
+   "to": "scorecard:entire-form-factor-gravity/tensor-modes"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/tensor-modes",
+   "rel": "refers",
+   "to": "synthesis:tensor-modes"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/tensor-modes",
+   "rel": "refers",
+   "to": "test:tensor-modes"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/tensor-modes",
+   "rel": "uses",
+   "to": "number:tensor-to-scalar-bound"
+  },
+  {
    "from": "scorecard:fixed-point-standard-model/two-loop-divergence",
    "rel": "of",
    "to": "proposal:fixed-point-standard-model"
@@ -25492,6 +25791,71 @@
    "from": "scorecard:fixed-point-standard-model/two-loop-divergence",
    "rel": "refers",
    "to": "test:two-loop-divergence"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/weinberg-witten",
+   "rel": "of",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/weinberg-witten",
+   "rel": "on",
+   "to": "test:weinberg-witten"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/weinberg-witten",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/weinberg-witten#1"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/weinberg-witten",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/weinberg-witten#2"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/weinberg-witten",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/weinberg-witten#3"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/weinberg-witten",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/weinberg-witten#4"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/weinberg-witten",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/weinberg-witten"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/weinberg-witten",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/weinberg-witten",
+   "rel": "refers",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/weinberg-witten",
+   "rel": "refers",
+   "to": "synthesis:weinberg-witten"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/weinberg-witten",
+   "rel": "refers",
+   "to": "test:gr-limit"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/weinberg-witten",
+   "rel": "refers",
+   "to": "test:graviton-spin2"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/weinberg-witten",
+   "rel": "refers",
+   "to": "test:weinberg-witten"
   },
   {
    "from": "scorecard:quadratic-gravity-fakeon/bh-entropy",
