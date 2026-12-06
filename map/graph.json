@@ -7942,6 +7942,30 @@
    "section": "What would change the verdict",
    "text": "Pending attacks (tasks 3696, 3697): 3697 bears on every cell of this framework; 3696 does not bear on this one."
   },
+  "question:scorecard:fixed-point-standard-model/hawking-temperature#1": {
+   "label": "To partial: the temperature and its leading correction derived from the framework's effective action for one hole, with the third input's term.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/hawking-temperature.md",
+   "section": "What would change the verdict",
+   "text": "To partial: the temperature and its leading correction derived from the framework's effective action for one hole, with the third input's term."
+  },
+  "question:scorecard:fixed-point-standard-model/hawking-temperature#2": {
+   "label": "To in-tension: a trajectory whose low-energy metric has no horizon, or a different surface gravity, for astrophysical masses.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/hawking-temperature.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: a trajectory whose low-energy metric has no horizon, or a different surface gravity, for astrophysical masses."
+  },
+  "question:scorecard:fixed-point-standard-model/hawking-temperature#3": {
+   "label": "Pending attacks (tasks 3696, 3697): 3697 bears on every cell; 3696 does not bear on this one.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/hawking-temperature.md",
+   "section": "What would change the verdict",
+   "text": "Pending attacks (tasks 3696, 3697): 3697 bears on every cell; 3696 does not bear on this one."
+  },
   "question:scorecard:fixed-point-standard-model/inverse-square-short-range#1": {
    "label": "To partial: the static potential derived from the flow with Standard Model matter, including the mode of the third relevant direction, in a stated truncation.",
    "kind": "question",
@@ -7965,6 +7989,30 @@
    "path": "proposals/fixed-point-standard-model/scorecard/inverse-square-short-range.md",
    "section": "What would change the verdict",
    "text": "Pending attacks (tasks 3696, 3697): 3697 (does the fixed point exist beyond the truncation) bears on every cell of this framework; 3696 (the Higgs mass) does not bear on this one."
+  },
+  "question:scorecard:fixed-point-standard-model/kerr-ringdown#1": {
+   "label": "To partial: the 220 mode's shift derived from the framework's effective action below k_tr, with the third input's term, for one spin.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/kerr-ringdown.md",
+   "section": "What would change the verdict",
+   "text": "To partial: the 220 mode's shift derived from the framework's effective action below k_tr, with the third input's term, for one spin."
+  },
+  "question:scorecard:fixed-point-standard-model/kerr-ringdown#2": {
+   "label": "To in-tension: the third direction's scalar forced light, or a trajectory whose low-energy solution is not Kerr.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/kerr-ringdown.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: the third direction's scalar forced light, or a trajectory whose low-energy solution is not Kerr."
+  },
+  "question:scorecard:fixed-point-standard-model/kerr-ringdown#3": {
+   "label": "Pending attacks (tasks 3696, 3697): 3697 bears on every cell; 3696 does not bear on this one.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/kerr-ringdown.md",
+   "section": "What would change the verdict",
+   "text": "Pending attacks (tasks 3696, 3697): 3697 bears on every cell; 3696 does not bear on this one."
   },
   "question:scorecard:fixed-point-standard-model/lorentz-violation-photons#1": {
    "label": "To partial: the photon's self-energy on a trajectory from the fixed point with Standard Model matter, shown to depend on p² alone, in a stated truncation; or...",
@@ -8845,9 +8893,21 @@
    "kind": "scorecard",
    "verdict": "consistent"
   },
+  "scorecard:fixed-point-standard-model/hawking-temperature": {
+   "path": "proposals/fixed-point-standard-model/scorecard/hawking-temperature.md",
+   "label": "fixed-point-standard-model x hawking-temperature",
+   "kind": "scorecard",
+   "verdict": "consistent"
+  },
   "scorecard:fixed-point-standard-model/inverse-square-short-range": {
    "path": "proposals/fixed-point-standard-model/scorecard/inverse-square-short-range.md",
    "label": "fixed-point-standard-model x inverse-square-short-range",
+   "kind": "scorecard",
+   "verdict": "consistent"
+  },
+  "scorecard:fixed-point-standard-model/kerr-ringdown": {
+   "path": "proposals/fixed-point-standard-model/scorecard/kerr-ringdown.md",
+   "label": "fixed-point-standard-model x kerr-ringdown",
    "kind": "scorecard",
    "verdict": "consistent"
   },
@@ -22782,6 +22842,21 @@
    "to": "proposal:fixed-point-standard-model"
   },
   {
+   "from": "question:scorecard:fixed-point-standard-model/hawking-temperature#1",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/hawking-temperature#2",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/hawking-temperature#3",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
    "from": "question:scorecard:fixed-point-standard-model/inverse-square-short-range#1",
    "rel": "on",
    "to": "proposal:fixed-point-standard-model"
@@ -22793,6 +22868,21 @@
   },
   {
    "from": "question:scorecard:fixed-point-standard-model/inverse-square-short-range#3",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/kerr-ringdown#1",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/kerr-ringdown#2",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/kerr-ringdown#3",
    "rel": "on",
    "to": "proposal:fixed-point-standard-model"
   },
@@ -24142,6 +24232,56 @@
    "to": "test:lorentz-violation-photons"
   },
   {
+   "from": "scorecard:fixed-point-standard-model/hawking-temperature",
+   "rel": "of",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/hawking-temperature",
+   "rel": "on",
+   "to": "test:hawking-temperature"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/hawking-temperature",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/hawking-temperature#1"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/hawking-temperature",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/hawking-temperature#2"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/hawking-temperature",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/hawking-temperature#3"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/hawking-temperature",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/hawking-temperature"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/hawking-temperature",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/hawking-temperature",
+   "rel": "refers",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/hawking-temperature",
+   "rel": "refers",
+   "to": "synthesis:hawking-temperature"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/hawking-temperature",
+   "rel": "refers",
+   "to": "test:hawking-temperature"
+  },
+  {
    "from": "scorecard:fixed-point-standard-model/inverse-square-short-range",
    "rel": "of",
    "to": "proposal:fixed-point-standard-model"
@@ -24195,6 +24335,66 @@
    "from": "scorecard:fixed-point-standard-model/inverse-square-short-range",
    "rel": "uses",
    "to": "number:short-range-lambda"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/kerr-ringdown",
+   "rel": "of",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/kerr-ringdown",
+   "rel": "on",
+   "to": "test:kerr-ringdown"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/kerr-ringdown",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/kerr-ringdown#1"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/kerr-ringdown",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/kerr-ringdown#2"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/kerr-ringdown",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/kerr-ringdown#3"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/kerr-ringdown",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/kerr-ringdown"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/kerr-ringdown",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/kerr-ringdown",
+   "rel": "refers",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/kerr-ringdown",
+   "rel": "refers",
+   "to": "scorecard:fixed-point-standard-model/inverse-square-short-range"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/kerr-ringdown",
+   "rel": "refers",
+   "to": "synthesis:kerr-ringdown"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/kerr-ringdown",
+   "rel": "refers",
+   "to": "test:inverse-square-short-range"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/kerr-ringdown",
+   "rel": "refers",
+   "to": "test:kerr-ringdown"
   },
   {
    "from": "scorecard:fixed-point-standard-model/lorentz-violation-photons",
