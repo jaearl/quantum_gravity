@@ -8,7 +8,7 @@
 
 `development/kerr.md` (Step 5) and `development/ppn-gamma.md` (Step 5) drop a field of mass m from the 1/r³ tail beyond r = 1/(2m), a rule stated without a source. With the published massive form factors [1, 2]:
 
-1. **The tail of a massive field is the massless one times F(mr)**, given below in closed form. F = ½ at mr = 0.37 (scalar), 0.51 (fermion), 0.87 (massive vector) and 0.85 (the minimal scalar's spin-0 part). The 1/(2m) rule is exact for fermions and within a factor 1.7 for the rest. Beyond mr ≈ 3 a field contributes under 2 per cent.
+1. **The tail of a massive field is the massless one times F(mr)**, given below in closed form. F = ½ at mr = 0.37 (scalar), 0.51 (fermion), 0.87 (massive vector) and 0.85 (the minimal scalar's spin-0 part). The 1/(2m) rule is exact for fermions; for the rest the distance of half-decoupling differs from 1/(2m) by a factor 0.74 (scalar) to 1.74 (massive vector). The factor is one of distance, not of F: at r = 1/(2m) itself F is 0.37 for a scalar and 0.77 for a vector. Beyond mr ≈ 3 a field contributes under 2 per cent.
 2. **The coefficient 3.21 (l_P/r)² is never the value at a distance where gravity is measured.** It counts all 362 units of N₂ as massless. Beyond 10⁻¹⁵ m quarks and gluons are confined; beyond 4 × 10⁻¹³ m the electron is gone.
 
 | Distance | 1/r | fields that count | N₂ᴸ | S | coefficient of (l_P/r)² in δΦ/Φ |
@@ -19,7 +19,7 @@
 | Sun's limb | 2.8 × 10⁻¹⁶ eV | photon; scalars if lighter | 12 or 82 | 0 or 70 | 0.085 or 1.20 |
 | 65 solar-mass horizon | 2.1 × 10⁻¹² eV (1/GM) | photon; scalars if lighter | 12 or 82 | 0 or 70 | 0.085 or 1.20 |
 
-3. **What changes by more than a factor of two:** only the laboratory-distance number. `static-potential.md`'s large-r limit and the matter coefficient 3.21 quoted in `scorecard/newton-quantum-correction.md` overstate the tail at 38.6 µm by 2.6 (hidden scalars) or 25 to 38 (Higgs ξ). `kerr.md` Result 3 and `ppn-gamma.md` Step 5 already use the last two rows and stand.
+3. **What changes by more than a factor of two:** only the laboratory-distance number. `static-potential.md`'s large-r limit and the matter coefficient 3.21 quoted in `scorecard/newton-quantum-correction.md` overstate the tail at 38.6 µm by 2.6 (hidden scalars) or 24.8 to 37.9 (Higgs ξ). `kerr.md` Result 3 and `ppn-gamma.md` Step 5 already use the last two rows and stand.
 
 **No verdict and no requirement row moves**: every number is 60 or more orders below its bound.
 
@@ -48,7 +48,7 @@ falling as e^{−2mr} at large r, as `kerr.md` Step 5 says. Values: F_s = 0.88, 
 **Step 4: which fields, where.**
 - Photon: massless, 12.
 - Neutrinos: with three right-handed partners they are Dirac, 6 each. Taking the lightest massless and m₂ = 0.0087 eV, m₃ = 0.050 eV (from the oscillation mass splittings, from memory, not opened): at 38.6 µm y = 1.69 and 9.8, F_f = 0.051 and 3 × 10⁻⁹, so the three give 6.3. If all three are heavier than 0.03 eV they give nothing. At the Sun's limb and beyond only a neutrino lighter than 10⁻¹⁶ eV would count.
-- Electron: y = 10⁸ at 38.6 µm. Quarks, gluons, W, Z, Higgs: confined or heavier.
+- Electron: y = 10⁸ at 38.6 µm. Quarks, gluons, W, Z, Higgs: confined or heavier. W and Z (y above 10¹³ at 38.6 µm) never enter the tabulated distances; the massive-vector F is given for completeness.
 - Hidden scalars: 70, with S = 70, wherever m ≪ 1/r; the light range of `development/hidden-scalars.md` (below 3.8 × 10⁻¹⁴ eV) counts at 38.6 µm and at the horizon, and at the Sun's limb only below 10⁻¹⁶ eV.
 
 **Step 5: the corrected numbers.** 38.6 µm: (88.3/45 + 70/36)/π = 1.24, or 1.20 without neutrinos; Higgs option 18.3/(45π) = 0.129, or 0.085. Times (l_P/r)² = 1.75 × 10⁻⁶¹: 2.2 × 10⁻⁶¹ at most. `development/hidden-scalar-couplings.md`'s statement that the scalars supply 1.11 of the total is unaffected; the total at that distance is 1.24, not 3.21.
@@ -108,6 +108,10 @@ assert abs(hi * x / 2.2e-61 - 1) < 0.03
 - Hadrons as composite fields (the pion at 135 MeV) were not counted; they matter only below 10⁻¹⁵ m.
 - Neutrino masses are from memory. The metric's own loop is excluded.
 - The project checker was not run; the block runs in my own script. The numerical comparison of Step 2 with the complex formulas is in my script, not in the block (it needs complex logarithms).
+
+## Review notes
+
+1. (Task 3374, 6 December 2026; wording only, after `development/decoupling.md` and `development/collapse-exterior.md`.) Three wording notes of review 866 applied: which reading "a factor 1.7" is; "25 to 38" given as 24.8 to 37.9; W and Z never enter the tabulated distances. The check block is unchanged.
 
 ## Sources
 

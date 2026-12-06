@@ -43,7 +43,7 @@ $$F(\rho)=1+\int_0^{1}dm\,\big[\tfrac43\sigma_2(m)-\tfrac13\sigma_0(m)\big]e^{-\
 
 Both terms are positive: the force grows. On 0 < m < 1, |D₂| > 1 for both contents (≥ 1.02 for m ≥ 0.05); |D₀| ≥ 0.81 (70 scalars) and ≥ 0.48 (ξ).
 
-**Step 3: large r.** With |D| → 1 the integral is 2/ρ² times the coefficients: F − 1 → [(8/3)N₂/10 + (2/3)S/2]/(N₁ − g) × (ℓ/r)² = 2.09 (ℓ/r)², which is (N₂/45 + S/36)/π = 3.21 in units of (l_P/r)²: the coefficient of `kerr.md`. Numerically F − 1 at 300ℓ is within 0.1 per cent of it for 70 scalars and 1.0 per cent above it for ξ.
+**Step 3: large r.** With |D| → 1 the integral is 2/ρ² times the coefficients: F − 1 → [(8/3)N₂/10 + (2/3)S/2]/(N₁ − g) × (ℓ/r)² = 2.09 (ℓ/r)², which is (N₂/45 + S/36)/π = 3.21 in units of (l_P/r)²: the coefficient of `kerr.md`. For massless content only; at 38.6 µm, 1.20 to 1.24 (hidden scalars) or 0.085 to 0.129 (Higgs ξ) (`development/decoupling.md`). Numerically F − 1 at 300ℓ is within 0.1 per cent of it for 70 scalars and 1.0 per cent above it for ξ.
 
 **Step 4: what m > 1 could add.** If σ₂ stays below its m → 0 value there, the missing piece is below (4/3)(N₂/(10(N₁ − g))) 2(1 + ρ)e^{−ρ}/ρ²: 0.037 at ρ = 3, 0.0027 at 5, 8 × 10⁻⁶ at 10. Halving the range to m < 0.5 changes F − 1 by 3 per cent at ρ = 5 and 0.2 per cent at 10.
 
@@ -135,6 +135,7 @@ assert abs(2.0897 * (1.24 * 1.616255e-35 / 38.6e-6) ** 2 / 5.6e-61 - 1) < 0.02
 1. (Coordinator, 5 December 2026.) Row 3 already reads "partly" (moved for `ppn-gamma.md` and `photon-dispersion.md`); this file is added to its evidence. The check block passes the project checker and reproduces the twelve D₂, D₀ values of `kernel-poles-g16.md`, which were themselves cross-checked against `qg.heat_kernel`. Result 3 is the file's main finding: the structure kill condition 4 asks for must also remove the spin-2 zero at q ≈ 1.02 smoothly. Revision 5 of the proposal (task 3193) should state this.
 
 2. (Coordinator, 5 December 2026; independent audit.) Every headline number recomputed, including the zero at q₀ = 1.02097, residue −2.171 and pole term −2.895 cos(1.0104 r/ℓ); for the ξ content the matching term is −3.45 cos(1.002 r/ℓ). Corrected: F − 1 at 300ℓ for ξ is 1.0 per cent above the leading term, not 1.3; min |D₀| for ξ is 0.484 (at m = 0.0131); |D₂| tends to 1 as m → 0, so "≥ 1.02" holds only from m ≈ 0.05. Step 4's bound on the m > 1 part covers spin 2 only: under the same assumption spin 0 could add 0.009 (70 scalars) and 0.14 (ξ) at 3ℓ, though σ₀ is strongly suppressed above m = 1 (σ₀/a₀ = 0.22 and 10⁻³ at m = 1). The 10 per cent distance 3.4ℓ could move out to about 3.8ℓ under that bound.
+3. (Task 3374, 6 December 2026; wording only, after `development/decoupling.md` and `development/collapse-exterior.md`.) Step 3 qualified.
 
 ## Sources
 

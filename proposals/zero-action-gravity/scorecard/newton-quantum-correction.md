@@ -2,7 +2,7 @@
 
 - verdict: partial
 - framework: zero-action-gravity, revision 4
-- revised: task 3142, after `development/kerr.md` (task 3134). Was consistent.
+- revised: task 3142, after `development/kerr.md` (task 3134). Was consistent. Wording: task 3374, 6 December 2026, after `development/decoupling.md` (`development/collapse-exterior.md` changes nothing here).
 
 ## Basis
 The earlier cell named its own route up: "the full matter contribution, spin-0 sector included, for the massless content". `development/kerr.md` supplies it (its Result 1, Steps 1–3). Outside a mass, for massless matter,
@@ -35,8 +35,8 @@ assert abs(h - 6.83) < 0.01
 assert abs(c(362, 0, 0) - 2.56) < 0.01       # spin-2 part alone, 70-scalar content
 ```
 
-- All massless: c_matter = 3.21, which is 2.46 times the graviton's 1.305. Of this 2.56 is the derived spin-2 part.
-- With real masses, at distances beyond the lightest massive species' Compton wavelength: 0.085 from the photon, or 1.20 if the 70 hidden scalars are massless (`development/kerr.md`, Result 3).
+- All massless (true only below about 10⁻¹⁸ m): c_matter = 3.21, which is 2.46 times the graviton's 1.305. Of this 2.56 is the derived spin-2 part.
+- With real masses, at distances beyond the lightest massive species' Compton wavelength: 0.085 from the photon, or 1.20 if the 70 hidden scalars are massless (`development/kerr.md`, Result 3). At 38.6 µm light neutrinos still count in part: 0.085 to 0.129, or 1.20 to 1.24 (`development/decoupling.md`, Result 2).
 - The Higgs-ξ option changes nothing at long range: the Higgs is massive. If it were massless its spin-0 part alone would be 6.83 (ξ = −2.15, `development/kernel-poles-g16.md`).
 
 So the framework's required content shifts the coefficient by between 6 % and 92 % of the graviton's value, depending on the hidden scalars' masses. Unobservable, but definite.

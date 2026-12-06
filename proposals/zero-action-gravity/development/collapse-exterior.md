@@ -10,7 +10,7 @@
 
 1. **The tail is sourced by matter, through a causal kernel.** Outside a star the correction is an integral of the kernel over the trace of the star's stress tensor [1, Eq. 29]. In the equations of motion the kernel is retarded, with a memory weight 1/(t − t′) [2, Eq. 38].
 2. **In flat space the tail leaves at the speed of light.** If the source vanishes at t = 0, the tail at radius r is gone by t = r + R. For r = 3GM, R = 2GM and 65 solar masses that is 1.6 ms. (A model: matter does not vanish.)
-3. **For a real collapse the expected decay is a power law, t⁻².** This is an argument by analogy with matter-sourced fields outside a collapsing star [3, Eq. 29], not a computation with the induced kernel. It gives a suppression of 10⁻³ at 10 ms and 10⁻⁷ at 1 s.
+3. **For a real collapse the expected decay is a power law, t⁻².** This is an argument by analogy with the late-time tail of a massless scalar on a fixed Schwarzschild background [3, Eq. 29], read here as a field the star's matter sourced, not a computation with the induced kernel. It gives a suppression of 10⁻³ at 10 ms and 10⁻⁷ at 1 s.
 4. **The holes whose ringdown is measured are remnants of holes that formed long before.** For components a million years old the matter-sourced tail is below 10⁻³³ of its static value. The eternal answer applies: **no 1/r³ tail at quadratic order**, and the leading correction is the one of `development/ringdown-220.md`, from the third order in curvature up, of the same nominal size (l_P/r)² with an underived coefficient.
 5. `kerr.md`'s Results 1 to 3 are right for stars, neutron stars and laboratory masses, and for the Sun (`ppn-gamma.md`). They are not the exterior of an old hole.
 
@@ -24,13 +24,13 @@
 
 ## Calculation
 
-**Step 1: the star's correction, as published.** Outside the star, G^L_μν = α(16πG)²(∇_μ∇_ν − g_μν□) ∫_S d⁴x′ √g L(x, x′; μ) T, "where the integral extends only over the source region", T = ρ₀ − 3P [1, Eq. 29]. For constant density and to lowest order in G the integral is 2πρ₀[R_S/r + ln((r + R_S)/(r − R_S))] [1, Eq. 31], and far away g^q_tt = (18α l_P²/R_S²)(2GM/r), g^q_rr = 12GMα l_P²/r³ [1, Eq. 33], with R_S the star's radius. The paper adds that the hole "by taking the limit R_S = 0" cannot be recovered, "as this limit is ill-defined", and asks how to treat a star that collapses [1, Sec. 1].
+**Step 1: the star's correction, as published.** Outside the star, G^L_μν = α(16πG)²(∇_μ∇_ν − g_μν□) ∫_S d⁴x′ √g L(x, x′; μ) T, "where the integral extends only over the source region", T = ρ₀ − 3P [1, Eq. 29]. For constant density and to lowest order in G the integral is 2πρ₀[R_S/r + ln((r + R_S)/(r − R_S))] [1, Eq. 31], and far away g^q_tt = (18α l_P²/R_S²)(2GM/r), g^q_rr = 12GMα l_P²/r³ [1, Eq. 33], with R_S the star's radius. The paper adds that the hole "by taking the limit R_S = 0" cannot be recovered, "as this limit is ill-defined" [1, Sec. 5], and asks in its conclusions how to treat a star that collapses [1, Sec. 6].
 
 **Step 2: the kernel in time.** The static kernel is L = −(1/2π) P(1/|x − x′|³) plus a local term [1, Eq. 21]. For a spatially uniform source the in-in calculation gives 𝔏(t − t′) = −2 P θ(t − t′)/(t − t′), "clearly causal and real" [2, Eq. 38]. My inference, not in either paper: both are projections of one kernel supported on the past light cone, −(1/2π) θ(t − t′) δ(t − t′ − |x − x′|)/|x − x′|³ suitably regularised. Integrated over time it gives the first; over space, −(1/2π) × 4π/(t − t′), the second. Support on the cone alone is what massless loops in flat four-dimensional space give.
 
 **Step 3: switching the source off.** With that kernel the field at (t, r) sees each source point at its retarded time. A source of radius R that is static until t = 0 and absent after contributes nothing once t > r + R. So in flat space the tail is not a permanent property of the mass: it is renewed, moment by moment, by the matter.
 
-**Step 4: a real collapse.** Matter does not vanish; seen from outside it freezes at the horizon and redshifts as e^{−t/4GM} (4 × 10⁻⁴ at 10 ms). In curved space the kernel also has support inside the cone, from backscatter. Neither effect is computed here. The analogy: a massless field sourced by the matter of a collapsing star, static beforehand, dies off outside as t^{−(2ℓ+P+1)} with P = 1 [3, Eq. 29]; for ℓ = 0 that is t⁻². The logarithm is a superposition of Yukawa fields of every mass, and those with mass near 1/r set the tail at r; massive fields decay more slowly than massless ones (from memory, not opened), so t⁻² may be too fast. The gap is named in "not done".
+**Step 4: a real collapse.** Matter does not vanish; seen from outside it freezes at the horizon and redshifts as e^{−t/4GM} (4 × 10⁻⁴ at 10 ms). In curved space the kernel also has support inside the cone, from backscatter. Neither effect is computed here. The analogy: a massless scalar on a fixed Schwarzschild background, static before the collapse, dies off outside as t^{−(2ℓ+P+1)} with P = 1 [3, Eq. 29]; for ℓ = 0 that is t⁻². Taking it to stand for a field the star's matter sourced is this file's reading, not the paper's. The logarithm is a superposition of Yukawa fields of every mass, and those with mass near 1/r set the tail at r; massive fields decay more slowly than massless ones (from memory, not opened), so t⁻² may be too fast. The gap is named in "not done".
 
 **Step 5: numbers.** t/GM = 31 at 10 ms and 3,100 at 1 s: suppression 1.0 × 10⁻³ and 1.0 × 10⁻⁷. During the measured ringdown, 10 to 30 GM after a collapse, 10⁻² to 10⁻³. For a hole a million years old, below 10⁻³³: the static 8.5 × 10⁻⁸¹ at the horizon (photon and 70 light scalars) becomes less than 10⁻¹¹³.
 
@@ -76,6 +76,10 @@ assert abs(1.20 * x / 8.5e-81 - 1) < 0.01 and 1.20 * x * (1e6 * yr / tM) ** -p <
 - The slower decay of massive-field tails is from memory. The ages of the merging holes are assumed (a million years is a floor for any plausible binary, not a sourced number).
 - The metric's own loop is excluded; fields counted as in `development/decoupling.md` (submission 852, pending).
 - The project checker was not run; the block runs in my own script.
+
+## Review notes
+
+1. (Task 3374, 6 December 2026; wording only, after `development/decoupling.md` and `development/collapse-exterior.md`.) Wording notes of review 867 applied: the "ill-defined" sentence is in Sec. 5 of [1] and the collapse remark in its conclusions; [3, Eq. 29] is a massless scalar on a fixed Schwarzschild background, and "sourced by matter" is this file's reading (Result 3, Step 4). No number changed.
 
 ## Sources
 

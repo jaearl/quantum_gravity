@@ -13,9 +13,9 @@ $$
 
 The first term is the spin-2 (Weyl) kernel, derived from the proposal's D₂. The second is the spin-0 (R²) kernel, and holds only **if** the scalar mode propagates as in f(R) gravity (attack 4's assumption; not derived under the unimodular rule).
 
-2. **Size, outside a star.** For the Standard Model with three right-handed neutrinos and 70 minimal scalars at g = 16, all taken massless: δΦ/Φ = 3.21 (ℓ_P/r)² = 2.09 (ℓ/r)². At the horizon of a 65 solar-mass hole (r_s = 191.96 km) that is 2.3 × 10⁻⁸⁰; at the light ring, 1.0 × 10⁻⁸⁰.
+2. **Size, outside a star.** For the Standard Model with three right-handed neutrinos and 70 minimal scalars at g = 16, all taken massless: δΦ/Φ = 3.21 (ℓ_P/r)² = 2.09 (ℓ/r)². At r = 191.96 km from a star of 65 solar masses (the horizon radius r_s of a hole of that mass) that is 2.3 × 10⁻⁸⁰; at 1.5 r_s, 1.0 × 10⁻⁸⁰. An old hole has no such tail (`development/collapse-exterior.md`, Result 4).
 
-3. **With real masses it is smaller (again outside a star).** A species of mass m stops contributing beyond r ≈ 1/(2m). At r_s that is m ≈ 5 × 10⁻¹³ eV, so of the known fields only the photon counts: coefficient 0.085 (ℓ_P/r)², or 1.20 with 70 massless hidden scalars. Range at the horizon: 6 × 10⁻⁸² to 2.3 × 10⁻⁸⁰.
+3. **With real masses it is smaller (again outside a star).** A species of mass m stops contributing beyond r ≈ 1/(2m) (half decoupled at mr = 0.37 to 0.87, by spin: `development/decoupling.md`, Result 1). At r_s that is m ≈ 5 × 10⁻¹³ eV, so of the known fields only the photon counts: coefficient 0.085 (ℓ_P/r)², or 1.20 with 70 massless hidden scalars. Range at that radius: 6 × 10⁻⁸² to 2.3 × 10⁻⁸⁰.
 
 4. **The 220 mode: estimated, not computed.** δω/ω = κ N₂ᴸ (ℓ_P/GM)²/(120π), that is 9 × 10⁻⁸² κ to 6 × 10⁻⁸¹ κ for a 65 solar-mass hole, with κ an order-one number not derived (`development/ringdown-220.md`, Result 4). The measured bound is 0.02 ± 0.02. An inner reflecting surface (`proposals/kerr-surface-return`) would instead change the late signal at order one after 0.28 s; the induced kernels do nothing of that kind.
 
@@ -62,7 +62,7 @@ The argument that fails is "∇^ρ C_{μρνσ} = 0 on a Ricci-flat metric, so t
 - One minimal scalar: 1/45 + 1/36 = 1/20, which is [1, Eq. 55], h₀₀ = (2GM/r)(1 + G/(20πr²)).
 - General minimal content: (9/4)N₀ + 3N_½ + 12N₁ over 45π, which is [2, Eq. I.1].
 
-**Step 5: massive species.** A field of mass m contributes a cut starting at Q² = −4m², so its tail carries e^{−qr} with q ≥ 2m [2, Eq. V.38, for the Higgs]. Beyond r ≈ 1/(2m) its logarithm is frozen at ln(1/(m²ℓ²)), a local term (step 2). The proposal's kernels are massless; this step is an addition.
+**Step 5: massive species.** A field of mass m contributes a cut starting at Q² = −4m², so its tail carries e^{−qr} with q ≥ 2m [2, Eq. V.38, for the Higgs]. Beyond r ≈ 1/(2m) its logarithm is frozen at ln(1/(m²ℓ²)), a local term (step 2); `development/decoupling.md` derives the factor F(mr) from the massive form factors. The proposal's kernels are massless; this step is an addition.
 
 **Step 6: the mode.** Assumed, not derived: the fractional shift of a quasinormal frequency is of the order of the fractional change of the exterior metric at the light ring, r = 1.5 r_s. A derivation needs the strong-field solution and the perturbation equation with the non-local kernel, including the terms cubic in curvature, which the proposal does not have.
 
@@ -116,6 +116,7 @@ assert abs(c_photon * x / 6.02e-82 - 1) < 1e-2
 ## Review notes
 
 1. (Task 3338, after `development/ringdown-220.md`.) Results 1 to 3 treat the source at first order in the mass, so they describe the field outside a star. They were read, in Result 4 and in the scorecard cell, as the correction to a black hole. Calmet & El-Menoufi 2017 (arXiv:1704.00261, Sec. 3; opened for `ringdown-220.md`) show an eternal Schwarzschild hole stays an exact solution through quadratic order in curvature, ln □ terms included, so the hole's modes first shift at cubic order. Result 4's range was δΦ/Φ at the light ring, 10⁻⁸² to 10⁻⁸⁰; it is now the scaling of `ringdown-220.md`, whose top value counts only the photon and light hidden scalars (N₂ᴸ = 82), not every field as massless. Steps 1 to 6 and both check blocks are unchanged; step 6's order-of-magnitude argument is superseded by that file.
+2. (Task 3374, 6 December 2026; wording only, after `development/decoupling.md` and `development/collapse-exterior.md`.) Result 2 named "the horizon of a 65 solar-mass hole"; it now names the same radius outside a star, since `collapse-exterior.md` (Result 4) finds that an old hole keeps no 1/r³ tail. Result 3 and Step 5 cite `decoupling.md` for the 1/(2m) rule, which that file confirms to a factor 1.7 in distance. Review note 1 (task 3338) had already labelled Results 2 and 3 "outside a star" and replaced Result 4; that is not repeated. No number changed.
 
 ## What was tried and not done
 

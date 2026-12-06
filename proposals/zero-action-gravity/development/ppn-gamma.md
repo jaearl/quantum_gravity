@@ -66,7 +66,7 @@ The first is `kerr.md`'s. Both brackets are 1 when D₂ = D₀ = 1, so γ = 1 in
 
 **Step 4: against the literature.** For one massless minimal scalar (N₂ = 1, S = 1): Φ gets +1/(20π) and Ψ gets −1/(60π). Park & Woodard solve the effective field equations for that case and find h₀₀ = (2GM/r)(1 + G/(20πr²)) and h_ij = (2GM/r)(1 − G/(20πr²)) r̂_i r̂_j [1, Eqs. 55, 56], "up to a linearized gauge transformation" [1, before Eq. 4]. Their gauge has h_ij ∝ r̂_i r̂_j. The shift x_i → x_i + r u(r) r̂_i removes that in favour of δ_ij when u′ = B/(2r), B the coefficient of r̂_i r̂_j, and leaves h_ij = −2u δ_ij. For B = 2GM/r this gives 2GM/r; for B = −2GMk/r³ it gives −(2GM/r) k/(3r²). With k = G/(20π) that is −G/(60πr²): the same Ψ. So the weights of step 2 are confirmed by an independent calculation, for the case with both kernels present.
 
-**Step 5: which fields count.** A species of mass m stops contributing beyond r ≈ 1/(2m) (`kerr.md`, step 5). At the Sun's radius that is m = 1.4 × 10⁻¹⁶ eV: the photon, and the hidden scalars if they are lighter, which the framework does not say.
+**Step 5: which fields count.** A species of mass m stops contributing beyond r ≈ 1/(2m) (`kerr.md`, step 5; half decoupled at mr = 0.37 to 0.87, by spin: `development/decoupling.md`, Result 1). At the Sun's radius that is m = 1.4 × 10⁻¹⁶ eV: the photon, and the hidden scalars if they are lighter, which the framework does not say.
 
 **Step 6: what is measured.** Light follows Φ + Ψ ∝ 2/D₂: the spin-0 part cancels, because light's stress tensor is traceless. A time-delay measurement compares that with the mass found from orbits, which follow Φ, so the conditional S term enters γ only through Φ. The Cassini signal integrates along a path with closest approach near 1.6 solar radii (from memory); the size is that of the limb value, with an order-one factor not computed.
 
@@ -121,6 +121,8 @@ assert 1.528 * x / 2.3e-5 < 1e-82                                 # against Cass
 ## Review notes (coordinator, on filing)
 
 The check block passes the project checker. A second route for the step-2 weights: Stelle's linearised potentials for quadratic gravity with massive spin-2 and spin-0 modes (from memory, not opened) are Φ ∝ 1 + ⅓e^{−m₀r} − ⁴⁄₃e^{−m₂r} and Ψ ∝ 1 − ⅓e^{−m₀r} − ⅔e^{−m₂r}: the same weights 4/3, −1/3 and 2/3, +1/3, now asserted in the block. With superradiance (`development/superradiance.md`) the hidden scalars cannot sit between 3.8 × 10⁻¹⁴ and 2 × 10⁻¹¹ eV, so at the Sun (cut at 1.4 × 10⁻¹⁶ eV) the last row needs them below that mass; either row gives γ − 1 far below Cassini.
+
+(Task 3374, 6 December 2026; wording only, after `development/decoupling.md` and `development/collapse-exterior.md`.) Step 5 now cites `decoupling.md` for the 1/(2m) rule. The Sun is a matter source, so `collapse-exterior.md` leaves this file as it is. No number changed.
 
 ## Sources
 
