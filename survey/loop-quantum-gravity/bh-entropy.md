@@ -25,6 +25,6 @@ Loop quantum gravity counts horizon states directly: the horizon degrees of free
 - **Without fixing γ:** [6] reports agreement with Hawking's semiclassical analysis for all values of γ, using an energy defined for local observers. [7] finds exp(A/4l_P²) states after continuing γ to ±i, in the large-spin limit.
 
 ## Disputes
-- **Meaning of the fit:** [8] argues that the count cannot be compared with the Bekenstein–Hawking entropy until the scale dependence of Newton's constant and of the area is accounted for. The two could then agree for any γ, if a certain renormalization property holds. That property is not shown.
+- **Meaning of the fit:** [8] argues that the count cannot be compared with the Bekenstein–Hawking entropy until the scale dependence of Newton's constant and of the area is accounted for. The two could then agree for any γ, if a certain renormalization property holds. That property (its Eq. 9, γ = 4b·g(γ)/h(γ)) requires the area to renormalise together with G. Without area renormalisation [8] finds agreement for all γ "untenable", and it calls the property an unproven hypothesis. That property is not shown.
 - **Logarithmic term:** [9] computes the logarithmic correction for Schwarzschild from Euclidean gravity and finds that it disagrees with the loop quantum gravity results. It says the massless graviton loop's contribution seems to be missing from them.
 - **Reply to [9]:** the reviewer's one web search found no direct reply; a wider search has not been made.
