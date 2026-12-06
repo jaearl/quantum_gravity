@@ -1,16 +1,18 @@
-# Attack on frg-crossed-cut-control: the equations are right, and the sewing cannot see the trajectory
+# Attack on frg-crossed-cut-control: the equations are right, and the note claims no more than they give
 
 - attacker: jaearl
-- outcome: needs-change
-- route: no-prediction
+- outcome: held
+- route: none
 
-Every equation the note takes from Bern, Chi, Dixon and Edison [1] is there and says what the note says. But sewing the crossed cuts is the same calculation for every trajectory once its two inputs are fixed, so it cannot tell an asymptotic-safety trajectory from general relativity.
+Every equation the note takes from Bern, Chi, Dixon and Edison [1] is there and says what the note says. I tried to show that the test predicts nothing. That fails: the note presents a conditional consistency test and states its limits itself. (Revision 2; the first version attacked a stronger claim than the note makes.)
 
 ## What the proposal says
 
 > "Combining the prefactor in Eq. (32), two cut placements and the channel sum gives 2×(−15)/240=−1/8 per net bosonic state, hence −1/4 for two graviton helicities."
 
 > "If the candidate amplitudes converge with changes of gauge, cutoff and truncation but the crossed cut still disagrees after identical IR subtractions, it fails this low-energy amplitude test."
+
+> "Conditional on matching the Einstein subamplitudes and the stated unitarity assumptions, the sewn infrared-subtracted logarithm has normalized coefficient −1/4. [...] No new UV fixed point or finiteness result follows from matching this one coefficient."
 
 ## 1. The source equations, by number
 
@@ -27,8 +29,6 @@ All in [1], Sec. III.
 | discontinuity to $\ln\mu^2$ | Eq. 34 | as stated |
 | channel weights and their sum | Eq. 35, $-15\,s_{12}s_{23}s_{13}$ | as stated |
 | $-1/8$ per state, $-1/4$ for pure gravity | Eq. 36, $-(N_b-N_f)/8$; Eq. 8 has $-\tfrac14\ln\mu^2$ | as stated |
-
-One wording point: Eq. 35 is built from the exchanges $k_1\leftrightarrow k_3$ and $k_1\leftrightarrow k_4$, not from cyclic permutations; the result is the same.
 
 ```check
 from fractions import Fraction as F
@@ -54,32 +54,32 @@ near(-(1/(4*pi)**2)*2/(16*pi), -2*pi/(4*pi)**4, rel=1e-12)
 # Eqs. 35, 36: s^3+t^3+u^3 = 3stu, so the sum is (3-18) stu; two placements over 240
 assert 3 - 18 == -15
 assert F(2*(-15), 240) == F(-1, 8) and 2*F(-1, 8) == F(-1, 4)
+# section 2: one-loop input scaled by lam, tree input by tau
+for lam, tau in [(1, 1), (2, 1), (1, 3)]:
+    assert 2*F(2*(-15), 240)*lam*tau == F(-lam*tau, 4)
 ```
 
-## 2. The sewing step is the same for every trajectory
+## 2. Can the test fail? Yes, through its inputs
 
-The note's procedure is: compute two amplitudes from the candidate, the tree $(--++)$ and the one-loop all-plus, then sew them. The sewing uses nothing else. In [1] the cut is "the relabeled product of Eqs. (16) and (17)" (before Eq. 18); the three-particle cuts vanish, and only gravitons cross the two-particle cut. So:
+The note's procedure is: compute two amplitudes from the candidate, the tree $(--++)$ and the one-loop all-plus, then sew them. In [1] the cut is "the relabeled product of Eqs. (16) and (17)" (before Eq. 18); the three-particle cuts vanish, and only gravitons cross the two-particle cut. The sewn coefficient is therefore bilinear in the inputs: a candidate whose one-loop amplitude is $\lambda$ times Eq. 16 and whose tree is $	au$ times Eq. 17 gives $-\lambda	au/4$ (block). Amplitudes that converge under changes of gauge, cutoff and truncation need not equal Einstein's, so the quoted kill condition can fire.
 
-- If the candidate's two amplitudes equal Eqs. 16 and 17 with $N_b-N_f=2$, the sewn coefficient is $-1/4$ by [1]'s algebra, whatever the trajectory does in the ultraviolet.
-- If they do not, that is known before any cut is sewn.
+What the sewing does not do is add information once both inputs are known over the cut's phase space. A mismatch in the sewn coefficient implies a mismatch in an input; the converse need not hold, since the cut integrates the product over angles. This is redundancy, not a defect, and the note concedes it: "This recovers the target using known subamplitudes; testing an asymptotic-safety trajectory requires replacing those inputs."
 
-The kill condition quoted above therefore cannot fire on its own: "the crossed cut still disagrees" happens only when an input already disagrees.
+## 3. Does agreement separate asymptotic safety from general relativity? No, and the note does not say so
 
-The target carries no information about the ultraviolet either. [1] shows the coefficient "holds for any massless theory with minimal couplings to gravity and renormalizable matter interactions" (Sec. III) and depends only on $N_b-N_f$ and $\kappa$ (Eq. 36). General relativity treated as an effective theory and any completion with the same massless states and the same $G$ share it.
+[1] shows the coefficient "holds for any massless theory with minimal couplings to gravity and renormalizable matter interactions" (Sec. III) and depends only on $N_b-N_f$ and $\kappa$ (Eq. 36). General relativity as an effective theory and any completion with the same massless states and $G$ share it. What stays free at this order is the finite coefficient $c_{R^3}(\mu)$ of [1, Eq. 5], not its slope [1, Eq. 14]; the cut is blind to it, as the note says ("a polynomial has no discontinuity"). The third quotation above claims only a necessary condition on a candidate. No prediction is claimed that this could remove.
 
-## 3. What would distinguish the trajectory
+## Suggestions (not required changes)
 
-What general relativity leaves free at this order is the finite coefficient $c_{R^3}(\mu)$ of [1, Eq. 5], not its slope [1, Eq. 14]. Gies et al. [2] find the fixed point with the Goroff–Sagnotti term has "two ultraviolet attractive and one repulsive direction" (abstract) which could fix that coefficient (not checked beyond the abstract). The note's cut is blind to it by construction: "a polynomial has no discontinuity".
-
-## Changes needed
-
-1. Say that the test consists of the two input amplitudes, and that the sewing is [1]'s calculation; drop or reword the kill condition that rests on the sewn cut alone.
-2. Say plainly that agreement cannot separate asymptotic safety from general relativity as an effective theory; it is a necessary condition.
-3. To test more than the inputs, compare the sewn $-1/4$ with the logarithm read directly from the candidate's own four-graviton function at order $\kappa^6 p^6$. That tests whether the truncation is unitary at this order. (My suggestion; I did not find it done.)
+1. Comparing the two inputs with Eqs. 16 and 17 point by point is stricter than the sewn coefficient, and comes first in the note's own procedure; the note could say so.
+2. A test independent of the inputs: compare the sewn coefficient with the logarithm read directly from the candidate's own four-graviton function at order $\kappa^6 p^6$. That would test whether the truncation is unitary at this order. (My suggestion; I did not find it done.)
+3. The note's "cyclic permutations" are of the invariants $(s,t,u)$; [1] reaches the same polynomials by the label exchanges $k_1\leftrightarrow k_3$ and $k_1\leftrightarrow k_4$. The two agree.
 
 ## What I tried that did not work
 
-- Did not check that the tree amplitude of Eq. 17 is forced by the massless spectrum and $G$ alone; no source opened for that, so section 2 is stated conditionally on the inputs.
+- No-prediction route: fails, because the note claims a conditional consistency test only (sections 2 and 3).
+- A wrong factor or sign in Eqs. 16 to 36 as the note uses them: none found (section 1).
+- Not checked: that the tree amplitude of Eq. 17 is forced by the massless spectrum and $G$ alone; no source opened for that.
 - [3] computes amplitudes from a Lorentzian effective action, for scalars exchanging gravitons (abstract only); no further search for a four-graviton all-plus amplitude in asymptotic safety.
 
 ## Sources
