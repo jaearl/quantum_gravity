@@ -22,7 +22,7 @@ The approach starts from the failure of perturbation theory: a 2026 review says 
 
 ## Disputes
 - **Does the fixed point exist?** [2] undecided; [3] conditional on anisotropic scaling; [5] lists the renormalisation-group analysis as a key open issue.
-- **Euclidean or causal:** [6] and the causal school differ on whether causal structure is essential. [5] says insisting on it appears to be essential.
+- **Euclidean or causal:** [5] says insisting on causal structure appears to be essential. [6] argues the other way: its short-distance spectral dimension, 3/2, matches a CDT calculation, which it takes as evidence that the two are in one universality class and that CDT's foliation "amounts to a gauge fixing" [6, Sec. VIII].
 - **Critics:** I found no published argument that the two-loop divergence rules the approach out. The general field-theory objection from black hole entropy applies to any fixed point; see `bh-entropy`.
 
 Searched 30 November 2026, local date.
