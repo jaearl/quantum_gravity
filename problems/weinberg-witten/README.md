@@ -17,6 +17,7 @@ For one named approach, a derivation identifies which hypothesis of the theorem 
 ## Partial results
 - `proposals/ww-asymptotic-safety/`.
 - `partial/xu-horava-lattice.md` (special case: the Xu–Hořava lattice graviton has z = 2, 3, so Poincaré invariance fails, and the lattice symmetries forbid the z = 1 term).
+- `partial/carlip-routes.md` (reduction, speculative): Carlip's 2012 review gives general relativity's own way around the theorem and four short-distance routes; each is matched to one hypothesis of the entry, and for the approaches marked not-addressed the question reduces to showing linearised diffeomorphism invariance where an effectively flat region with a helicity-two excitation exists. No route is shown for any approach.
 
 ## How to contribute
 The same question for any approach marked not-addressed; an attack on the asymptotic-safety answer.
