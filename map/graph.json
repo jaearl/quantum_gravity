@@ -6251,6 +6251,62 @@
    "section": "What would kill it",
    "text": "Gravity shown unable to entangle two masses."
   },
+  "question:scorecard:quadratic-gravity-fakeon/bh-entropy#1": {
+   "label": "To partial: a state count giving a term proportional to area with a derived coefficient; or the entanglement entropy across the horizon computed with the gra...",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/bh-entropy.md",
+   "section": "What would change the verdict",
+   "text": "To partial: a state count giving a term proportional to area with a derived coefficient; or the entanglement entropy across the horizon computed with the graviton, φ and the purely-virtual χ, showing how the divergence is absorbed in the four inputs."
+  },
+  "question:scorecard:quadratic-gravity-fakeon/bh-entropy#2": {
+   "label": "To in-tension: the high-energy density of states of this theory shown to exceed that of black holes with no mechanism to reconcile them.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/bh-entropy.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: the high-energy density of states of this theory shown to exceed that of black holes with no mechanism to reconcile them."
+  },
+  "question:scorecard:quadratic-gravity-fakeon/bh-unitarity#1": {
+   "label": "To partial: an entropy curve from a calculation in this theory, even in a toy setting; or a proof that the unitary S matrix extends to processes that form an...",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/bh-unitarity.md",
+   "section": "What would change the verdict",
+   "text": "To partial: an entropy curve from a calculation in this theory, even in a toy setting; or a proof that the unitary S matrix extends to processes that form and evaporate a hole."
+  },
+  "question:scorecard:quadratic-gravity-fakeon/bh-unitarity#2": {
+   "label": "To in-tension: χ appearing as a state in collapse (kill condition 4), or the endpoint below 1.5 grams being a remnant the theory cannot accommodate.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/bh-unitarity.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: χ appearing as a state in collapse (kill condition 4), or the endpoint below 1.5 grams being a remnant the theory cannot accommodate."
+  },
+  "question:scorecard:quadratic-gravity-fakeon/cosmological-constant#1": {
+   "label": "To in-tension: the unitarity anomaly for Λ > 0 computed and found not to be suppressed by Λ/m_χ² (kill condition 6).",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/cosmological-constant.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: the unitarity anomaly for Λ > 0 computed and found not to be suppressed by Λ/m_χ² (kill condition 6)."
+  },
+  "question:scorecard:quadratic-gravity-fakeon/cosmological-constant#2": {
+   "label": "Upward: none in sight; a strong pass needs a mechanism the framework does not have.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/cosmological-constant.md",
+   "section": "What would change the verdict",
+   "text": "Upward: none in sight; a strong pass needs a mechanism the framework does not have."
+  },
+  "question:scorecard:quadratic-gravity-fakeon/entropy-bounds#1": {
+   "label": "To consistent: a development file showing that in this theory a region's states above the collapse threshold are removed, with the running of f₂ and f₀ inclu...",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/entropy-bounds.md",
+   "section": "What would change the verdict",
+   "text": "To consistent: a development file showing that in this theory a region's states above the collapse threshold are removed, with the running of f₂ and f₀ included, so that the low-energy argument above extends to all energies."
+  },
+  "question:scorecard:quadratic-gravity-fakeon/entropy-bounds#2": {
+   "label": "To in-tension: the opposite: a controlled family of states, on a genuine light-sheet, whose entropy exceeds A/4 because the high-energy theory is a weakly co...",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/entropy-bounds.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: the opposite: a controlled family of states, on a genuine light-sheet, whose entropy exceeds A/4 because the high-energy theory is a weakly coupled field theory."
+  },
   "question:scorecard:quadratic-gravity-fakeon/equivalence-principle#1": {
    "label": "To partial: a development file showing that, with the purely-virtual rule, matter loops renormalise only the universal couplings (a Ward-identity argument wr...",
    "kind": "question",
@@ -6328,6 +6384,20 @@
    "section": "What would change the verdict",
    "text": "To in-tension: attack 3410 showing the prescription is not Lorentz invariant, or that its violation of microcausality (proposal, \"Numbers\": below 9 × 10⁻³⁸ s) accumulates over cosmological distances."
   },
+  "question:scorecard:quadratic-gravity-fakeon/hawking-temperature#1": {
+   "label": "To partial: the leading correction to the flux computed in this theory: the one-loop stress tensor near the horizon with the graviton's modified propagator,...",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/hawking-temperature.md",
+   "section": "What would change the verdict",
+   "text": "To partial: the leading correction to the flux computed in this theory: the one-loop stress tensor near the horizon with the graviton's modified propagator, or the greybody factor for gravitons with the Weyl term kept."
+  },
+  "question:scorecard:quadratic-gravity-fakeon/hawking-temperature#2": {
+   "label": "To in-tension: a result that the purely-virtual projection changes the vacuum state at the horizon at leading order, so that the flux is not thermal at κ/2π.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/hawking-temperature.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: a result that the purely-virtual projection changes the vacuum state at the horizon at leading order, so that the flux is not thermal at κ/2π."
+  },
   "question:scorecard:quadratic-gravity-fakeon/inverse-square-short-range#1": {
    "label": "To reproduces: the static limit derived with the purely-virtual rule itself, from [2] or a development file.",
    "kind": "question",
@@ -6341,6 +6411,34 @@
    "path": "proposals/quadratic-gravity-fakeon/scorecard/inverse-square-short-range.md",
    "section": "What would change the verdict",
    "text": "To in-tension: nothing at reachable distances; the ranges are 10⁻²⁹ m."
+  },
+  "question:scorecard:quadratic-gravity-fakeon/kerr-ringdown#1": {
+   "label": "To partial: the perturbation equations of this action on Schwarzschild with the purely-virtual projection, and the 220 shift to first order in 1/(m_χ GM)².",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/kerr-ringdown.md",
+   "section": "What would change the verdict",
+   "text": "To partial: the perturbation equations of this action on Schwarzschild with the purely-virtual projection, and the 220 shift to first order in 1/(m_χ GM)²."
+  },
+  "question:scorecard:quadratic-gravity-fakeon/kerr-ringdown#2": {
+   "label": "To in-tension: a proof that the endpoint of collapse in this theory is not Kerr for astrophysical masses, or a long-lived mode the projection does not remove.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/kerr-ringdown.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: a proof that the endpoint of collapse in this theory is not Kerr for astrophysical masses, or a long-lived mode the projection does not remove."
+  },
+  "question:scorecard:quadratic-gravity-fakeon/lorentz-violation-photons#1": {
+   "label": "To partial: the photon self-energy at one loop with graviton, φ and purely-virtual χ exchange, shown to be a function of p² only.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/lorentz-violation-photons.md",
+   "section": "What would change the verdict",
+   "text": "To partial: the photon self-energy at one loop with graviton, φ and purely-virtual χ exchange, shown to be a function of p² only."
+  },
+  "question:scorecard:quadratic-gravity-fakeon/lorentz-violation-photons#2": {
+   "label": "To in-tension: attack 3410 finding that the prescription selects a frame (older Lee–Wick prescriptions did; from memory, not opened), with a linear term in t...",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/lorentz-violation-photons.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: attack 3410 finding that the prescription selects a frame (older Lee–Wick prescriptions did; from memory, not opened), with a linear term in the photon dispersion."
   },
   "question:scorecard:quadratic-gravity-fakeon/newton-quantum-correction#1": {
    "label": "To partial: the one-loop scattering of two heavy scalars with the propagator of this action and the purely-virtual rule for χ, showing the logarithm's coeffi...",
@@ -6824,6 +6922,30 @@
    "kind": "requirement",
    "path": "synthesis/requirements.md"
   },
+  "scorecard:quadratic-gravity-fakeon/bh-entropy": {
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/bh-entropy.md",
+   "label": "quadratic-gravity-fakeon x bh-entropy",
+   "kind": "scorecard",
+   "verdict": "not-addressed"
+  },
+  "scorecard:quadratic-gravity-fakeon/bh-unitarity": {
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/bh-unitarity.md",
+   "label": "quadratic-gravity-fakeon x bh-unitarity",
+   "kind": "scorecard",
+   "verdict": "not-addressed"
+  },
+  "scorecard:quadratic-gravity-fakeon/cosmological-constant": {
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/cosmological-constant.md",
+   "label": "quadratic-gravity-fakeon x cosmological-constant",
+   "kind": "scorecard",
+   "verdict": "consistent"
+  },
+  "scorecard:quadratic-gravity-fakeon/entropy-bounds": {
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/entropy-bounds.md",
+   "label": "quadratic-gravity-fakeon x entropy-bounds",
+   "kind": "scorecard",
+   "verdict": "not-addressed"
+  },
   "scorecard:quadratic-gravity-fakeon/equivalence-principle": {
    "path": "proposals/quadratic-gravity-fakeon/scorecard/equivalence-principle.md",
    "label": "quadratic-gravity-fakeon x equivalence-principle",
@@ -6854,11 +6976,29 @@
    "kind": "scorecard",
    "verdict": "consistent"
   },
+  "scorecard:quadratic-gravity-fakeon/hawking-temperature": {
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/hawking-temperature.md",
+   "label": "quadratic-gravity-fakeon x hawking-temperature",
+   "kind": "scorecard",
+   "verdict": "consistent"
+  },
   "scorecard:quadratic-gravity-fakeon/inverse-square-short-range": {
    "path": "proposals/quadratic-gravity-fakeon/scorecard/inverse-square-short-range.md",
    "label": "quadratic-gravity-fakeon x inverse-square-short-range",
    "kind": "scorecard",
    "verdict": "partial"
+  },
+  "scorecard:quadratic-gravity-fakeon/kerr-ringdown": {
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/kerr-ringdown.md",
+   "label": "quadratic-gravity-fakeon x kerr-ringdown",
+   "kind": "scorecard",
+   "verdict": "consistent"
+  },
+  "scorecard:quadratic-gravity-fakeon/lorentz-violation-photons": {
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/lorentz-violation-photons.md",
+   "label": "quadratic-gravity-fakeon x lorentz-violation-photons",
+   "kind": "scorecard",
+   "verdict": "consistent"
   },
   "scorecard:quadratic-gravity-fakeon/newton-quantum-correction": {
    "path": "proposals/quadratic-gravity-fakeon/scorecard/newton-quantum-correction.md",
@@ -18782,6 +18922,46 @@
    "to": "requirement:7"
   },
   {
+   "from": "question:scorecard:quadratic-gravity-fakeon/bh-entropy#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:scorecard:quadratic-gravity-fakeon/bh-entropy#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:scorecard:quadratic-gravity-fakeon/bh-unitarity#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:scorecard:quadratic-gravity-fakeon/bh-unitarity#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:scorecard:quadratic-gravity-fakeon/cosmological-constant#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:scorecard:quadratic-gravity-fakeon/cosmological-constant#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:scorecard:quadratic-gravity-fakeon/entropy-bounds#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:scorecard:quadratic-gravity-fakeon/entropy-bounds#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
    "from": "question:scorecard:quadratic-gravity-fakeon/equivalence-principle#1",
    "rel": "on",
    "to": "proposal:quadratic-gravity-fakeon"
@@ -18837,12 +19017,42 @@
    "to": "proposal:quadratic-gravity-fakeon"
   },
   {
+   "from": "question:scorecard:quadratic-gravity-fakeon/hawking-temperature#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:scorecard:quadratic-gravity-fakeon/hawking-temperature#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
    "from": "question:scorecard:quadratic-gravity-fakeon/inverse-square-short-range#1",
    "rel": "on",
    "to": "proposal:quadratic-gravity-fakeon"
   },
   {
    "from": "question:scorecard:quadratic-gravity-fakeon/inverse-square-short-range#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:scorecard:quadratic-gravity-fakeon/kerr-ringdown#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:scorecard:quadratic-gravity-fakeon/kerr-ringdown#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:scorecard:quadratic-gravity-fakeon/lorentz-violation-photons#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:scorecard:quadratic-gravity-fakeon/lorentz-violation-photons#2",
    "rel": "on",
    "to": "proposal:quadratic-gravity-fakeon"
   },
@@ -19162,6 +19372,186 @@
    "to": "proposal:zero-action-gravity"
   },
   {
+   "from": "scorecard:quadratic-gravity-fakeon/bh-entropy",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/bh-entropy",
+   "rel": "on",
+   "to": "test:bh-entropy"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/bh-entropy",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/bh-entropy#1"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/bh-entropy",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/bh-entropy#2"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/bh-entropy",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/bh-entropy",
+   "rel": "refers",
+   "to": "proposal:horizon-states-induced"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/bh-entropy",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/bh-entropy",
+   "rel": "refers",
+   "to": "synthesis:bh-entropy"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/bh-entropy",
+   "rel": "refers",
+   "to": "test:bh-entropy"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/bh-unitarity",
+   "rel": "cites",
+   "to": "paper:1704.07728"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/bh-unitarity",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/bh-unitarity",
+   "rel": "on",
+   "to": "test:bh-unitarity"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/bh-unitarity",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/bh-unitarity#1"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/bh-unitarity",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/bh-unitarity#2"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/bh-unitarity",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/bh-unitarity",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/bh-unitarity",
+   "rel": "refers",
+   "to": "synthesis:bh-unitarity"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/bh-unitarity",
+   "rel": "refers",
+   "to": "test:bh-unitarity"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/cosmological-constant",
+   "rel": "cites",
+   "to": "paper:1704.07728"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/cosmological-constant",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/cosmological-constant",
+   "rel": "on",
+   "to": "test:cosmological-constant"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/cosmological-constant",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/cosmological-constant#1"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/cosmological-constant",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/cosmological-constant#2"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/cosmological-constant",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/cosmological-constant",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/cosmological-constant",
+   "rel": "refers",
+   "to": "synthesis:cosmological-constant"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/cosmological-constant",
+   "rel": "refers",
+   "to": "test:cosmological-constant"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/entropy-bounds",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/entropy-bounds",
+   "rel": "on",
+   "to": "test:entropy-bounds"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/entropy-bounds",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/entropy-bounds#1"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/entropy-bounds",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/entropy-bounds#2"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/entropy-bounds",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/light-sheet-entropy"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/entropy-bounds",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/entropy-bounds",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/entropy-bounds",
+   "rel": "refers",
+   "to": "synthesis:entropy-bounds"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/entropy-bounds",
+   "rel": "refers",
+   "to": "test:entropy-bounds"
+  },
+  {
    "from": "scorecard:quadratic-gravity-fakeon/equivalence-principle",
    "rel": "of",
    "to": "proposal:quadratic-gravity-fakeon"
@@ -19407,6 +19797,51 @@
    "to": "test:gw-speed"
   },
   {
+   "from": "scorecard:quadratic-gravity-fakeon/hawking-temperature",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/hawking-temperature",
+   "rel": "on",
+   "to": "test:hawking-temperature"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/hawking-temperature",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/hawking-temperature#1"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/hawking-temperature",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/hawking-temperature#2"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/hawking-temperature",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/hawking-temperature",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/hawking-temperature",
+   "rel": "refers",
+   "to": "scorecard:quadratic-gravity-fakeon/bh-entropy"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/hawking-temperature",
+   "rel": "refers",
+   "to": "synthesis:hawking-temperature"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/hawking-temperature",
+   "rel": "refers",
+   "to": "test:hawking-temperature"
+  },
+  {
    "from": "scorecard:quadratic-gravity-fakeon/inverse-square-short-range",
    "rel": "cites",
    "to": "paper:1403.4226"
@@ -19460,6 +19895,96 @@
    "from": "scorecard:quadratic-gravity-fakeon/inverse-square-short-range",
    "rel": "uses",
    "to": "number:short-range-lambda"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/kerr-ringdown",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/kerr-ringdown",
+   "rel": "on",
+   "to": "test:kerr-ringdown"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/kerr-ringdown",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/kerr-ringdown#1"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/kerr-ringdown",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/kerr-ringdown#2"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/kerr-ringdown",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/kerr-ringdown",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/kerr-ringdown",
+   "rel": "refers",
+   "to": "scorecard:quadratic-gravity-fakeon/bh-entropy"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/kerr-ringdown",
+   "rel": "refers",
+   "to": "synthesis:kerr-ringdown"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/kerr-ringdown",
+   "rel": "refers",
+   "to": "test:kerr-ringdown"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/lorentz-violation-photons",
+   "rel": "cites",
+   "to": "paper:1704.07728"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/lorentz-violation-photons",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/lorentz-violation-photons",
+   "rel": "on",
+   "to": "test:lorentz-violation-photons"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/lorentz-violation-photons",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/lorentz-violation-photons#1"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/lorentz-violation-photons",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/lorentz-violation-photons#2"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/lorentz-violation-photons",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/lorentz-violation-photons",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/lorentz-violation-photons",
+   "rel": "refers",
+   "to": "synthesis:lorentz-violation-photons"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/lorentz-violation-photons",
+   "rel": "refers",
+   "to": "test:lorentz-violation-photons"
   },
   {
    "from": "scorecard:quadratic-gravity-fakeon/newton-quantum-correction",

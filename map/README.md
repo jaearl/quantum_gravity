@@ -13,7 +13,7 @@ python scripts/trace.py proposals/zero-action-gravity/proposal.md
 python scripts/trace.py number:zag-metric-loop-g
 ```
 
-Counts: 8 approach, 27 attack, 144 cell, 29 development, 17 file, 20 note, 12 number, 643 paper, 18 proposal, 7 qg, 251 question, 11 requirement, 29 scorecard, 19 synthesis, 18 test; 2957 links.
+Counts: 8 approach, 27 attack, 144 cell, 29 development, 17 file, 20 note, 12 number, 643 paper, 18 proposal, 7 qg, 265 question, 11 requirement, 36 scorecard, 19 synthesis, 18 test; 3034 links.
 
 ## Numbers
 
@@ -49,12 +49,12 @@ Papers by the number of files that cite them. A challenge to one of these reache
 | arXiv:0704.0777, Green, Ooguri & Schwarz 2007, "Decoupling Supergravity from the Superstring" | 12 | - |
 | arXiv:0904.0453, Jenkins 2009, "Constraints on emergent gravity" | 11 | `sources/notes/0904.0453.md` |
 | arXiv:1205.0971, Sen 2012, "Logarithmic Corrections to Schwarzschild and Other Non-extremal Black Hole Entropy in Different Dimensions", JHEP04(2013)156 | 11 | `sources/notes/1205.0971.md` |
+| arXiv:1704.07728, Anselmi 2017, "On the quantum field theory of the gravitational interactions" | 11 | - |
 | arXiv:2606.21522, Eichhorn 2026, "Asymptotically safe quantum gravity and its phenomenology -- a review" | 11 | `sources/notes/2606.21522.md` |
 | arXiv:hep-th/0303185, Smolin 2003, "How far are we from the quantum theory of gravity?" | 11 | `sources/notes/hep-th_0303185.md` |
 | arXiv:1311.2938, McGady & Rodina 2014, "Higher-spin massless S-matrices in four-dimensions" | 10 | `sources/notes/1311.2938.md` |
 | arXiv:1911.02967, Donoghue 2020, "A Critique of the Asymptotic Safety Program", Frontiers in Physics 8, 56 | 10 | `sources/notes/1911.02967.md` |
 | arXiv:1012.4707, Rovelli 2010, "Loop quantum gravity: the first twenty five years" | 9 | `sources/notes/1012.4707.md` |
-| arXiv:1704.07728, Anselmi 2017, "On the quantum field theory of the gravitational interactions" | 8 | - |
 | arXiv:hep-th/0501114, Nicolai, Peeters & Zamaklar 2005, "Loop quantum gravity: an outside view" | 8 | `sources/notes/hep-th_0501114.md` |
 | arXiv:0908.0333, Tong 2009, "Lectures on String Theory" | 7 | - |
 | arXiv:1002.4618, Khavkine, Loll & Reska 2010, "Coupling a Point-Like Mass to Quantum Gravity with Causal Dynamical Triangulations" | 7 | `sources/notes/1002.4618.md` |
@@ -65,6 +65,6 @@ Papers by the number of files that cite them. A challenge to one of these reache
 
 ## Frameworks
 
-- **quadratic-gravity-fakeon** (speculative): 0 attacks (); 11 of 18 scorecard cells (6 consistent, 5 partial); 0 development files.
+- **quadratic-gravity-fakeon** (speculative): 0 attacks (); 18 of 18 scorecard cells (10 consistent, 3 not-addressed, 5 partial); 0 development files.
 - **zero-action-gravity** (speculative): 7 attacks (4 needs-change, 3 pending); 18 of 18 scorecard cells (6 consistent, 2 not-addressed, 10 partial); 29 development files.
 
