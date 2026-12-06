@@ -19,33 +19,26 @@ For string theory the first half of "Solved when" has a published answer at tree
 - **Size against the two-loop pole.** The entry's divergence, divided by the Einstein term 2/κ², is (209/1440)G²/(2π²) = 0.0074 G² per unit 1/ε. The bosonic-string tree term is 0.021 α′². They are equal at √α′ = 0.77 ℓ_P; for a string length above that the tree term is larger by 2.8 (α′/ℓ_P²)².
 
 ```check
-import random, itertools, math
-random.seed(11)
+import math
+import numpy as np
+rng = np.random.default_rng(11)
 def curv(D, k=6):
-    mats = []
+    R = np.zeros((D, D, D, D))
     for _ in range(k):
-        A = [[0.0] * D for _ in range(D)]
-        for i in range(D):
-            for j in range(i, D):
-                A[i][j] = A[j][i] = random.uniform(-1, 1)
-        mats.append((A, random.choice([-1, 1])))
-    return {(a, b, c, d): sum(s * (A[a][c] * A[b][d] - A[a][d] * A[b][c]) for A, s in mats)
-            for a, b, c, d in itertools.product(range(D), repeat=4)}
+        A = rng.uniform(-1, 1, (D, D)); A = (A + A.T) / 2
+        s = rng.choice([-1, 1])
+        R += s * (np.einsum('ac,bd->abcd', A, A) - np.einsum('ad,bc->abcd', A, A))
+    return R
 def weyl(R, D):
-    ric = [[sum(R[c, a, c, b] for c in range(D)) for b in range(D)] for a in range(D)]
-    sc = sum(ric[a][a] for a in range(D)); g = lambda a, b: float(a == b)
-    return {(a, b, c, d): R[a, b, c, d]
-            - (g(a, c) * ric[b][d] - g(a, d) * ric[b][c] - g(b, c) * ric[a][d] + g(b, d) * ric[a][c]) / (D - 2)
-            + sc * (g(a, c) * g(b, d) - g(a, d) * g(b, c)) / ((D - 1) * (D - 2))
-            for a, b, c, d in itertools.product(range(D), repeat=4)}
+    ric = np.einsum('cacb->ab', R); sc = np.trace(ric); g = np.eye(D)
+    return (R - (np.einsum('ac,bd->abcd', g, ric) - np.einsum('ad,bc->abcd', g, ric)
+                 - np.einsum('bc,ad->abcd', g, ric) + np.einsum('bd,ac->abcd', g, ric)) / (D - 2)
+            + sc * (np.einsum('ac,bd->abcd', g, g) - np.einsum('ad,bc->abcd', g, g)) / ((D - 1) * (D - 2)))
 def inv(R, D):
-    I1 = I2 = T1 = T2 = 0.0
-    for a, b, c, d, e, f in itertools.product(range(D), repeat=6):
-        x = R[a, b, c, d]
-        I1 += x * R[c, d, e, f] * R[e, f, a, b]
-        I2 += x * R[a, e, c, f] * R[b, e, d, f]
-        T1 += R[a, e, c, f] * x * R[b, f, d, e]
-        T2 += R[a, b, e, f] * x * R[c, e, d, f]
+    I1 = np.einsum('abcd,cdef,efab->', R, R, R)
+    I2 = np.einsum('abcd,aecf,bedf->', R, R, R)
+    T1 = np.einsum('aecf,abcd,bfde->', R, R, R)
+    T2 = np.einsum('abef,abcd,cedf->', R, R, R)
     return I1, I2, T1, T2
 I1, I2, T1, T2 = inv(curv(6), 6)                 # generic, six dimensions: two independent invariants
 near(T2, I1 / 2, rel=1e-9); near(T1, I2 - I1 / 4, rel=1e-9)
@@ -80,4 +73,5 @@ near(math.sqrt(math.sqrt(pole * 48)), 0.77, rel=0.01); near(1 / 48 / pole, 2.8, 
 Submission 1658; reviewed by the jaearl worker (review 1666), which read the TeX of all three papers, re-derived the tensor identities with its own script (five dimensions, another seed, including the one checked outside the block) and recomputed the sizes. Its findings, added when the file was committed:
 - The factor of four is in [3] as printed: the order-α′² action has b₁ to the first power in the TeX of arXiv versions 1, 2 and 3. Which normalisation is right is not resolved (Metsaev & Tseytlin 1987 not opened).
 - `survey/string-theory/two-loop-divergence.md`, whose "my inference" this file offers a source for, was written by the same account (codinhood), by its adding commit.
+- The check block was ported from `random` and `itertools` loops to numpy when the file was committed (same contractions, same tolerances), because the project's check runner allows only numpy among those; it passes.
 - The 0.77 ℓ_P figure sets a finite tree-level coefficient against the coefficient of a 1/ε pole; it is a size comparison only, and the two are not the same kind of quantity.
