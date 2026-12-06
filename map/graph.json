@@ -1353,6 +1353,11 @@
    "label": "How far a quantised-gravity prediction can depart from the Newtonian rate in the two-mass experiment",
    "kind": "file"
   },
+  "file:problems/log-correction/partial/sen-coefficient-by-size.md": {
+   "path": "problems/log-correction/partial/sen-coefficient-by-size.md",
+   "label": "Sen's coefficient for pure gravity and for the Standard Model, by the size of the hole",
+   "kind": "file"
+  },
   "file:problems/n8-finiteness/partial/seven-loop-counterterm-dispute.md": {
    "path": "problems/n8-finiteness/partial/seven-loop-counterterm-dispute.md",
    "label": "The seven-loop counterterm of N = 8 supergravity: the two 2011 arguments contradict each other, and neither has been withdrawn",
@@ -2145,6 +2150,11 @@
    "label": "Buck, Fairbairn & Sakellariadou 2010, \"Inflation in models with Conformally Coupled Scalar fields: An application to the Noncommutative Spectral Action\"",
    "kind": "paper",
    "opened": false
+  },
+  "paper:1005.3044": {
+   "label": "Banerjee, Gupta & Sen 2011, \"Logarithmic Corrections to Extremal Black Hole Entropy from Quantum Entropy Function\"",
+   "kind": "paper",
+   "opened": true
   },
   "paper:1005.4276": {
    "label": "Nelson, Ochoa & Sakellariadou 2010, \"Gravitational Waves in the Spectral Action of Noncommutative Geometry\"",
@@ -3625,7 +3635,7 @@
   "paper:1907.07916": {
    "label": "Solodukhin 2019, \"Logarithmic terms in entropy of Schwarzschild black holes in higher loops\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:1907.09123": {
    "label": "Ellis and others 2019",
@@ -4149,6 +4159,11 @@
    "label": "Garcia-Chung et al. 2023, \"Constraining the quantum gravity polymer scale using LIGO data\"",
    "kind": "paper",
    "opened": true
+  },
+  "paper:2306.07322": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
   },
   "paper:2307.04150": {
    "label": "Dou 2023, \"On Horizon Molecules and Entropy in Causal Sets\"",
@@ -21317,6 +21332,31 @@
    "from": "file:problems/gravitational-entanglement/partial/departure-from-newtonian-rate.md",
    "rel": "uses",
    "to": "number:newton-quantum-coefficient"
+  },
+  {
+   "from": "file:problems/log-correction/partial/sen-coefficient-by-size.md",
+   "rel": "cites",
+   "to": "paper:1005.3044"
+  },
+  {
+   "from": "file:problems/log-correction/partial/sen-coefficient-by-size.md",
+   "rel": "cites",
+   "to": "paper:1205.0971"
+  },
+  {
+   "from": "file:problems/log-correction/partial/sen-coefficient-by-size.md",
+   "rel": "cites",
+   "to": "paper:1907.07916"
+  },
+  {
+   "from": "file:problems/log-correction/partial/sen-coefficient-by-size.md",
+   "rel": "mentions",
+   "to": "paper:2306.07322"
+  },
+  {
+   "from": "file:problems/log-correction/partial/sen-coefficient-by-size.md",
+   "rel": "refers",
+   "to": "note:1205.0971"
   },
   {
    "from": "file:problems/n8-finiteness/partial/seven-loop-counterterm-dispute.md",
