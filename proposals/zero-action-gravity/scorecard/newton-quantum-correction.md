@@ -1,7 +1,7 @@
 # zero-action-gravity x newton-quantum-correction
 
 - verdict: partial
-- framework: zero-action-gravity, revision 4
+- framework: zero-action-gravity, revision 6
 - revised: task 3142, after `development/kerr.md` (task 3134). Was consistent. Wording: task 3374, 6 December 2026, after `development/decoupling.md` (`development/collapse-exterior.md` changes nothing here). Task 3382, 6 December 2026: range top 95 %.
 
 ## Basis
@@ -53,5 +53,5 @@ So the framework's required content shifts the coefficient by between 6 % and 95
 
 ## Sources
 - `proposals/zero-action-gravity/development/kerr.md` (Result 1–3, Steps 1–3); `development/static-potential.md` (Result 1, Step 3)
-- `proposals/zero-action-gravity/proposal.md` (revision 4); `constraints/newton-quantum-correction.md`; `synthesis/newton-quantum-correction.md`; `project/framework-cell.md`
+- `proposals/zero-action-gravity/proposal.md` (revision 6); `constraints/newton-quantum-correction.md`; `synthesis/newton-quantum-correction.md`; `project/framework-cell.md`
 - No paper opened. Disclosure: I wrote `development/kerr.md`, the earlier cell and the attacks.

@@ -1,7 +1,7 @@
 # zero-action-gravity x two-loop-divergence
 
 - verdict: partial
-- framework: zero-action-gravity, revision 4
+- framework: zero-action-gravity, revision 6
 - revised: task 3154, after `development/induced-r3.md` (task 3130). Was not-addressed.
 
 ## Basis
@@ -39,6 +39,6 @@ No. Of the three shared failures in `synthesis/two-loop-divergence.md`, all rema
 
 ## Sources
 - `proposals/zero-action-gravity/development/induced-r3.md` (Result, Steps 1–6, review notes)
-- `proposals/zero-action-gravity/proposal.md` (revision 4); `constraints/two-loop-divergence.md`; `synthesis/two-loop-divergence.md`; `project/framework-cell.md`
+- `proposals/zero-action-gravity/proposal.md` (revision 6); `constraints/two-loop-divergence.md`; `synthesis/two-loop-divergence.md`; `project/framework-cell.md`
 - `proposals/zero-action-gravity/development/kernel-poles-g16.md` (Result 2: N₁ − g = 39.6 for the ξ content)
 - No paper opened for this revision. Disclosure: I wrote the development file, the earlier cell and the attacks.

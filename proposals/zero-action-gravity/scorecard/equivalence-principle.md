@@ -1,10 +1,10 @@
 # zero-action-gravity x equivalence-principle
 
 - verdict: consistent
-- framework: zero-action-gravity, revision 4
+- framework: zero-action-gravity, revision 6
 
 ## Basis
-`proposals/zero-action-gravity/proposal.md`, "What it has been checked against", groups this test with two others: "`gw-speed`, `equivalence-principle`, `lorentz-violation-photons`: inputs (assumption 5)", with assumption 5: "All matter sits on one metric: Lorentz invariance and universal coupling are inputs"; assumption 6 adds "The hidden scalars are free, minimally coupled, and were never in the Standard Model's heat bath." Rule 2 integrates matter with "S_m the matter action only" on one metric g, so every species couples to the same metric by construction. No Eötvös parameter is computed anywhere in the repository. `attacks/codinhood-7.md` took up the hidden species' visibility: its Sec. 1 finds that the hidden species escape cosmological limits only if never thermalised ("as for purely gravitational coupling") or heavy, and lists "fifth-force limits" under "Not tried". No attack reports a conflict. Not derived, ingredients present, nothing conflicting: **consistent**.
+`proposals/zero-action-gravity/proposal.md`, "What it has been checked against", groups this test with two others: "`gw-speed`, `equivalence-principle`, `lorentz-violation-photons`: inputs (assumption 5)", with assumption 5: "Fields that share an action term sit on one metric"; assumption 6 adds "The hidden scalars are free, minimally coupled, and were never in the Standard Model's heat bath." Rule 2 integrates matter with "S_m the matter action only" on one metric g, so every species couples to the same metric by construction. No Eötvös parameter is computed anywhere in the repository. `attacks/codinhood-7.md` took up the hidden species' visibility: its Sec. 1 finds that the hidden species escape cosmological limits only if never thermalised ("as for purely gravitational coupling") or heavy, and lists "fifth-force limits" under "Not tried". No attack reports a conflict. Not derived, ingredients present, nothing conflicting: **consistent**.
 
 ## What the test asks
 `constraints/equivalence-principle.md`: find every light field coupled to ordinary matter, compute its charge per unit mass for Ti and Pt alloys, and the resulting η. Pass: η(Ti, Pt) within about ±3 × 10⁻¹⁵, and η(Be, Ti), η(Be, Al) within the torsion-balance errors. The entry adds, as judgment, that a theory with only universal metric coupling passes automatically.
@@ -20,7 +20,7 @@ No. `synthesis/equivalence-principle.md`, point 2: "Universal coupling to the me
 - **Down to in-tension:** a calculation showing that a hidden massless scalar acquires a coupling to nucleons or electrons that gives η(Ti, Pt) above 3 × 10⁻¹⁵.
 
 ## Sources
-- `proposals/zero-action-gravity/proposal.md` (revision 4), `development/hidden-scalar-couplings.md` (Result, Steps 1–4)
+- `proposals/zero-action-gravity/proposal.md` (revision 6), `development/hidden-scalar-couplings.md` (Result, Steps 1–4)
 - `proposals/zero-action-gravity/attacks/codinhood-1.md` to `codinhood-7.md` (1–4: headers only; 5–7 in full)
 - `constraints/equivalence-principle.md` (Statement and test sections), `synthesis/equivalence-principle.md` (shared failures and requirements), `project/framework-cell.md`
 - No paper opened. Disclosure: I wrote the seven attacks.

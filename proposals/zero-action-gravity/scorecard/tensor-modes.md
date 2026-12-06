@@ -1,7 +1,7 @@
 # zero-action-gravity x tensor-modes
 
 - verdict: not-addressed
-- framework: zero-action-gravity, revision 4
+- framework: zero-action-gravity, revision 6
 
 ## Basis
 `proposals/zero-action-gravity/proposal.md` names this test only in "`one-loop-gravity`, `hawking-temperature`, `tensor-modes`, `bh-unitarity`: not checked; files under review are not relied on." The proposal has no early-universe background, no initial state for perturbations and no spectrum. Nothing in it gives r.
@@ -29,10 +29,10 @@ One thing in its files could become a model (my judgment; no file works it out).
 ## What would change the verdict
 - **To consistent:** a development file stating the early-universe background the framework's equations admit and showing nothing conflicts with r < 0.036.
 - **To partial or reproduces:** the scalar amplitude, tilt and r from the induced R² term at its content-fixed coefficient, with the initial state derived.
-- **To in-tension:** that calculation giving r above 0.036 or a scalar amplitude far from the measured one with no free parameter left to adjust; or, for hidden scalars lighter than H_I only, isocurvature power above the microwave-background limits (`hidden-scalars.md`, Step 4: Planck β_iso < 0.038 gives f ≲ 3 × 10⁻⁴, illustrative).
+- **To in-tension:** that calculation giving r above 0.036 or a scalar amplitude far from the measured one with no free parameter left to adjust; or, for hidden scalars lighter than H_I only, isocurvature power above the microwave-background limits (`isocurvature.md`, Result 3: closed above 2.5 to 6.3 × 10⁻¹⁸ eV × (0.036/r)²).
 
 ## Sources
-- `proposals/zero-action-gravity/proposal.md` (revision 4), `development/hidden-scalars.md` (Result, Steps 2–4), `development/de-sitter-tensors.md` (Result)
+- `proposals/zero-action-gravity/proposal.md` (revision 6), `development/hidden-scalars.md` (Result, Steps 2–4), `development/de-sitter-tensors.md` (Result)
 - `proposals/zero-action-gravity/attacks/codinhood-1.md` to `codinhood-7.md` (1–4: headers only; 5–7 in full)
 - `constraints/tensor-modes.md` (Statement and test sections), `synthesis/tensor-modes.md` (shared failures and requirements), `project/framework-cell.md`
 - No paper opened. Disclosure: I wrote the seven attacks.

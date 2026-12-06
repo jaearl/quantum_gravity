@@ -1,7 +1,7 @@
 # zero-action-gravity x one-loop-gravity
 
 - verdict: consistent
-- framework: zero-action-gravity, revision 4
+- framework: zero-action-gravity, revision 6
 
 ## Basis
 `proposals/zero-action-gravity/proposal.md`: "`one-loop-gravity`, `hawking-temperature`, `tensor-modes`, `bh-unitarity`: not checked; files under review are not relied on." No file contains a one-loop amplitude with external matter. What the files do contain:
@@ -44,7 +44,7 @@ On the entry's "completion" criterion the answer in the files is definite: count
 - **Down to in-tension:** a one-loop term generated outside the induced action's form (for instance from the fixed volume element) whose coefficient the content and ℓ do not fix.
 
 ## Sources
-- `proposals/zero-action-gravity/proposal.md` (revision 4)
+- `proposals/zero-action-gravity/proposal.md` (revision 6)
 - `proposals/zero-action-gravity/attacks/codinhood-1.md` to `codinhood-7.md` (1–4: headers only; 5–7 in full)
 - `constraints/one-loop-gravity.md` (Statement and test sections), `synthesis/one-loop-gravity.md` (shared failures and requirements), `project/framework-cell.md`
 - No paper opened. Disclosure: I wrote the seven attacks.

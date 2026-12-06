@@ -1,6 +1,6 @@
 # zero-action-gravity against the 11 requirements
 
-- proposal: zero-action-gravity, revision 4
+- proposal: zero-action-gravity, revision 6
 - task: 3082
 - requirements: `synthesis/requirements.md`, main, 5 December 2026
 
@@ -15,9 +15,9 @@
 | 5 | Results on an expanding 4D background with positive Λ | **partly** | For H ≪ 1/ℓ: de Sitter of any H solves the induced tracefree equations; massless tensor modes obey general relativity's equation (speed c, no dispersion); tensor amplitude changed by 1 + (N₂/(5(N₁ − g)))H²ℓ²L, 1 per cent only at Hℓ ≈ 0.03; the second tensor mode is the D₂ zero at or above the cutoff (`development/de-sitter-tensors.md`); no spin-0 mode below the cutoff and the R² term of the Starobinsky sign, so de Sitter is linearly stable; its logarithm only relabels Λ (`development/de-sitter-scalar.md`) | Anything at Hℓ of order one; non-linear stability; the metric's own loop |
 | 6 | Lorentz and diffeomorphism invariance: exact, emergent or broken, shown | **partly** | Said: exact, "inputs" (assumption 5). Shown: the matter-induced photon action is gauge and Lorentz invariant with the proper-time cutoff, and a real photon moves at c at every energy (`development/photon-dispersion.md`, Steps 1–5). The Ward identity for volume-preserving diffeomorphisms holds for the matter-induced self-energy at every Q, and the tracefree equations imply the trace equation up to the integration constant (`development/ward-identity.md`, Steps 2–4). Assumed: a covariant cut for the metric loop (photon-dispersion Step 6; ward-identity Step 5). Not shown: kill condition 4 | A Lorentz-invariant structure reproducing the cutoff; the metric loop's regulator. |
 | 7 | What a black hole and its states are in its own variables | **not met** | Rule 4: "State space: **not constructed**"; no solution derived | The state space; then the horizon entanglement entropy with the metric's −g share, against A/4G |
-| 8 | Derive black-hole thermodynamics without importing it | **partly** | `development/hawking-temperature.md`: the flux per partial wave with the cutoff in place is κ²/48π, under the Euclidean reading of rule 2 (assumed); the spectrum is not derived. `development/cone-entropy.md`: the matter part of the horizon entropy is derived and sums to A/4G once the metric's −16 is assumed; not a state count. `bh-unitarity`: no state space. `entropy-bounds`: no bound derived (`light-sheet-entropy.md`) | The spectrum with the cutoff on the Lorentzian section; the metric's share of the entropy on the cone; a state space |
+| 8 | Derive black-hole thermodynamics without importing it | **partly** | `development/hawking-temperature.md`: the flux per partial wave with the cutoff in place is κ²/48π, under the Euclidean reading of rule 2 (assumed); the spectrum is not derived. `development/cone-entropy.md`: the matter part of the horizon entropy is derived and sums to A/4G with the metric's −16 argued (`development/cone-metric-share.md`); not a state count. `bh-unitarity`: no state space. `entropy-bounds`: no bound derived (`light-sheet-entropy.md`) | The spectrum with the cutoff on the Lorentzian section; the metric's share of the entropy on the cone; a state space |
 | 9 | Hold for the observed matter content | **not met** | Proposal's table: row "none … G < 0" (Standard Model with three right-handed neutrinos, g = 16); its requirements table: "observed content fails" | Observation: hidden light species, or a Higgs ξ below about −2.15 |
-| 10 | Derive universal coupling of matter | **not met** | Rule 2: all matter on one metric; listed as an input | Soft-graviton factors for two kinds of matter with the induced propagator |
+| 10 | Derive universal coupling of matter | **not met** | Assumption 5: fields that share an action term sit on one metric; an input, narrowed by `development/two-metrics.md` | Soft-graviton factors for two kinds of matter with the induced propagator |
 | 11 | Finite or fixed by finitely many inputs at every order | **not met** | Rule 2: "defined to this order only"; the cutoff "not given" | The rule at the next order in 1/N; the structure at ℓ |
 
 ## The three ranked highest
@@ -41,4 +41,4 @@ assert len(status) == 11 and status.count("partly") == 2
 ```
 
 ## Sources
-`synthesis/requirements.md`; `proposals/zero-action-gravity/proposal.md` (revision 4); `attacks/codinhood-1.md` to `-3.md` (headers), `-4.md` (Sec. 4), `-5.md` to `-7.md` in full. The eighteen cells and the development files on main lift no row; row 3's text records `development/kerr.md`. Disclosure: I wrote the seven attacks.
+`synthesis/requirements.md`; `proposals/zero-action-gravity/proposal.md` (revision 6); `attacks/codinhood-1.md` to `-3.md` (headers), `-4.md` (Sec. 4), `-5.md` to `-7.md` in full. The eighteen cells and the development files on main lift no row; row 3's text records `development/kerr.md`. Disclosure: I wrote the seven attacks.

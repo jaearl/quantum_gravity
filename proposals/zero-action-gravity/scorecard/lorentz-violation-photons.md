@@ -1,7 +1,7 @@
 # zero-action-gravity x lorentz-violation-photons
 
 - verdict: partial
-- framework: zero-action-gravity, revision 4
+- framework: zero-action-gravity, revision 6
 
 ## Basis
 `proposals/zero-action-gravity/proposal.md` lists this test among those that follow from inputs: "`gw-speed`, `equivalence-principle`, `lorentz-violation-photons`: inputs (assumption 5)", with assumption 5: "All matter sits on one metric: Lorentz invariance and universal coupling are inputs". The inputs, from the file:
@@ -44,7 +44,7 @@ A frame-dependent cutoff would appear directly in matter's own dimension-4 terms
 - **Down to in-tension:** a proof that any realisation of the proper-time cutoff as a physical structure selects a frame; the n = 1 limit would then exclude a term at 1/ℓ with order-one coefficient.
 
 ## Sources
-- `proposals/zero-action-gravity/proposal.md` (revision 4), `development/photon-dispersion.md` (Result, Steps 1–6, review note 1)
+- `proposals/zero-action-gravity/proposal.md` (revision 6), `development/photon-dispersion.md` (Result, Steps 1–6, review note 1)
 - `proposals/zero-action-gravity/attacks/codinhood-1.md` to `codinhood-7.md` (1–4: headers only; 5–7 in full)
 - `constraints/lorentz-violation-photons.md` (Statement and test sections), `synthesis/lorentz-violation-photons.md` (shared failures and requirements), `project/framework-cell.md`
 - No paper opened. Disclosure: I wrote the seven attacks.

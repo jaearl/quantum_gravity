@@ -1,7 +1,7 @@
 # zero-action-gravity x kerr-ringdown
 
 - verdict: consistent
-- framework: zero-action-gravity, revision 4
+- framework: zero-action-gravity, revision 6
 - revised: task 3367, after `development/ringdown-kappa.md` (task 3338 revised it after `development/ringdown-220.md`)
 
 ## Basis
@@ -33,6 +33,6 @@ assert abs(hbarc / GM / 2.06e-12 - 1) < 1e-2       # eV: fields lighter than 1/G
 
 ## Sources
 - `proposals/zero-action-gravity/development/ringdown-220.md` (Results 1 to 4); `development/ringdown-kappa.md` (Results 1 to 3); `development/kerr.md` (in full)
-- `proposals/zero-action-gravity/proposal.md` (revision 4); `attacks/codinhood-4.md`, Sec. 4
+- `proposals/zero-action-gravity/proposal.md` (revision 6); `attacks/codinhood-4.md`, Sec. 4
 - `constraints/kerr-ringdown.md`, `synthesis/kerr-ringdown.md`, `project/framework-cell.md`
 - No paper opened for this cell; arXiv:1704.00261 was opened for `ringdown-220.md`. Disclosure: I wrote the three development files, the seven attacks and the earlier versions of this cell.
