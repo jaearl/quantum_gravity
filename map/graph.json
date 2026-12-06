@@ -16876,6 +16876,11 @@
   {
    "from": "file:proposals/quadratic-gravity-fakeon/requirements.md",
    "rel": "refers",
+   "to": "note:1809.05037"
+  },
+  {
+   "from": "file:proposals/quadratic-gravity-fakeon/requirements.md",
+   "rel": "refers",
    "to": "proposal:quadratic-gravity-fakeon"
   },
   {
