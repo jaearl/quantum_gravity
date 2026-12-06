@@ -1348,6 +1348,21 @@
    "label": "zero-action-gravity: β, the other post-Newtonian parameters and orbital decay at leading order",
    "kind": "development"
   },
+  "file:problems/gravitational-entanglement/partial/departure-from-newtonian-rate.md": {
+   "path": "problems/gravitational-entanglement/partial/departure-from-newtonian-rate.md",
+   "label": "How far a quantised-gravity prediction can depart from the Newtonian rate in the two-mass experiment",
+   "kind": "file"
+  },
+  "file:problems/rotating-ringdown/partial/eft-rotating-modes-published.md": {
+   "path": "problems/rotating-ringdown/partial/eft-rotating-modes-published.md",
+   "label": "The rotating 220 mode is already computed for the general higher-derivative correction",
+   "kind": "file"
+  },
+  "file:problems/two-loop-divergence/partial/string-tree-level-r3.md": {
+   "path": "problems/two-loop-divergence/partial/string-tree-level-r3.md",
+   "label": "In string theory the R³ coefficient is fixed at tree level: zero with supersymmetry, α′²/48 in the bosonic string",
+   "kind": "file"
+  },
   "file:project/agent-performance.md": {
    "path": "project/agent-performance.md",
    "label": "What gets good work out of agents",
@@ -2424,6 +2439,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:1208.0876": {
+   "label": "Broedel & Dixon 2012, \"Color-kinematics duality and double-copy construction for amplitudes from higher-dimension operators\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1208.5288": {
    "label": "Toma et al. 2012",
    "kind": "paper",
@@ -2709,9 +2729,9 @@
    "opened": true
   },
   "paper:1407.5597": {
-   "label": "Camanho, Edelstein, Maldacena & Zhiboedov 2014",
+   "label": "Camanho, Edelstein, Maldacena & Zhiboedov 2014, \"Causality Constraints on Corrections to the Graviton Three-Point Coupling\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:1407.5848": {
    "label": "Becker & Reuter 2014, \"Propagating gravitons vs. 'dark matter'\"",
@@ -3194,6 +3214,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:1707.06050": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:1707.08851": {
    "label": "Faria 2018, \"Probing the unitarity of the renormalizable theory of massive conformal gravity\"",
    "kind": "paper",
@@ -3547,8 +3572,18 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:1907.01568": {
+   "label": "Marshman, Mazumdar & Bose 2020, \"Locality & Entanglement in Table-Top Testing of the Quantum Nature of Linearized Gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1907.03091": {
    "label": "[M] Maggio, Testa, Bhagwat & Pani 2019",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1907.06500": {
+   "label": "Garousi 2019, \"Effective action of bosonic string theory at order α′²\"",
    "kind": "paper",
    "opened": true
   },
@@ -3914,6 +3949,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:2205.01967": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:2205.07029": {
    "label": "Wetterich 2022, \"Scaling solution for field-dependent gauge couplings in quantum gravity\"",
    "kind": "paper",
@@ -4080,6 +4120,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:2307.07431": {
+   "label": "Cano, Fransen, Hertog & Maenaut 2023, \"Quasinormal modes of rotating black holes in higher-derivative gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:2307.13099": {
    "label": "Ray et al. 2024, Phys. Rev. D 110, 122001",
    "kind": "paper",
@@ -4155,10 +4200,20 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:2401.05524": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:2401.09399": {
    "label": "Ambjørn & Loll 2024, \"Causal Dynamical Triangulations: Gateway to Nonperturbative Quantum Gravity\"",
    "kind": "paper",
    "opened": true
+  },
+  "paper:2401.14342": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
   },
   "paper:2402.02253": {
    "label": "Devecioğlu & Park 2024, \"Rotating Black Holes in a Viable Lorentz-Violating Gravity\"",
@@ -4194,6 +4249,11 @@
    "label": "Homsak & Veroni 2024, \"Boltzmannian state counting for black hole entropy in Causal Set Theory\"",
    "kind": "paper",
    "opened": true
+  },
+  "paper:2405.04661": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
   },
   "paper:2405.04708": {
    "label": "Bellorín, Bórquez & Droguett 2024, \"Renormalization of the nonprojectable Hořava theory\"",
@@ -4235,13 +4295,28 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:2409.04517": {
+   "label": "Cano, Capuano, Franchini, Maenaut & Völkel 2024, \"Higher-derivative corrections to the Kerr quasinormal mode spectrum\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:2411.02330": {
    "label": "Ambjørn, Gizbert-Studnicki, Görlich & Németh 2024, \"IR and UV limits of CDT and their relations to FRG\"",
    "kind": "paper",
    "opened": true
   },
+  "paper:2411.12428": {
+   "label": "Kehagias & Riotto 2024, \"Can We Detect Deviations from Einstein's Gravity in Black Hole Ringdowns?\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:2411.13574": {
    "label": "Barvinsky, Kurov & Sibiryakov 2024, \"Renormalization group flow of projectable Hořava gravity in (3+1) dimensions\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:2411.17893": {
+   "label": "Maenaut, Carullo, Cano, Liu, Cardoso, Hertog & Li 2024, \"Ringdown Analysis of Rotating Black Holes in Effective Field Theory Extensions of General Relativity\"",
    "kind": "paper",
    "opened": true
   },
@@ -4959,7 +5034,7 @@
    "opened": false
   },
   "paper:hep-th/0211072": {
-   "label": "Bjerrum-Bohr et al. 2002, \"Quantum Gravitational Corrections to the Nonrelativistic Scattering Potential of Two Masses\"",
+   "label": "Bjerrum-Bohr, Donoghue & Holstein 2003, \"Quantum Gravitational Corrections to the Nonrelativistic Scattering Potential of Two Masses\"",
    "kind": "paper",
    "opened": true,
    "note": "sources/notes/hep-th_0211072.md"
@@ -21137,6 +21212,121 @@
    "from": "development:zero-action-gravity/weak-field-classical",
    "rel": "uses",
    "to": "number:double-pulsar-ratio"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/departure-from-newtonian-rate.md",
+   "rel": "cites",
+   "to": "paper:1907.01568"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/departure-from-newtonian-rate.md",
+   "rel": "cites",
+   "to": "paper:hep-th/0211072"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/departure-from-newtonian-rate.md",
+   "rel": "mentions",
+   "to": "paper:1707.06050"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/departure-from-newtonian-rate.md",
+   "rel": "mentions",
+   "to": "paper:2205.01967"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/departure-from-newtonian-rate.md",
+   "rel": "mentions",
+   "to": "paper:2401.14342"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/departure-from-newtonian-rate.md",
+   "rel": "mentions",
+   "to": "paper:2405.04661"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/departure-from-newtonian-rate.md",
+   "rel": "refers",
+   "to": "test:gr-limit"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/departure-from-newtonian-rate.md",
+   "rel": "refers",
+   "to": "test:inverse-square-short-range"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/departure-from-newtonian-rate.md",
+   "rel": "refers",
+   "to": "test:newton-quantum-correction"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/departure-from-newtonian-rate.md",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/eft-rotating-modes-published.md",
+   "rel": "cites",
+   "to": "paper:2307.07431"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/eft-rotating-modes-published.md",
+   "rel": "cites",
+   "to": "paper:2409.04517"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/eft-rotating-modes-published.md",
+   "rel": "cites",
+   "to": "paper:2411.12428"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/eft-rotating-modes-published.md",
+   "rel": "cites",
+   "to": "paper:2411.17893"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/eft-rotating-modes-published.md",
+   "rel": "mentions",
+   "to": "paper:2401.05524"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/eft-rotating-modes-published.md",
+   "rel": "refers",
+   "to": "cell:string-theory/kerr-ringdown"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/eft-rotating-modes-published.md",
+   "rel": "refers",
+   "to": "test:kerr-ringdown"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/string-tree-level-r3.md",
+   "rel": "cites",
+   "to": "paper:1208.0876"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/string-tree-level-r3.md",
+   "rel": "cites",
+   "to": "paper:1407.5597"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/string-tree-level-r3.md",
+   "rel": "cites",
+   "to": "paper:1907.06500"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/string-tree-level-r3.md",
+   "rel": "refers",
+   "to": "cell:string-theory/two-loop-divergence"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/string-tree-level-r3.md",
+   "rel": "refers",
+   "to": "test:two-loop-divergence"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/string-tree-level-r3.md",
+   "rel": "uses",
+   "to": "number:two-loop-coefficient"
   },
   {
    "from": "file:project/attack.md",
