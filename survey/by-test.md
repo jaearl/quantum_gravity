@@ -55,7 +55,7 @@ Library entry: [bh-entropy](../constraints/bh-entropy.md) (established-calculati
 
 | Approach | Verdict | In brief |
 |---|---|---|
-| [String theory](string-theory/bh-entropy.md) | partial | The area law with its coefficient ¼ is derived by counting states for special black holes: a class of extremal five-dimensional ones [1], and quarter-BPS four-dimensional dyons, where [2] also compares subleading terms. |
+| [String theory](string-theory/bh-entropy.md) | partial | The area law with its coefficient ¼ is derived by counting states for special black holes: a class of extremal five-dimensional ones [1], and quarter-BPS four-dimensional dyons, where [2] also compares the first subleading term. |
 | [Loop quantum gravity](loop-quantum-gravity/bh-entropy.md) | partial | Loop quantum gravity counts horizon states directly: the horizon degrees of freedom are a Chern–Simons theory, and the entropy of a large non-rotating black hole comes out proportional to its area [1]. |
 | [Asymptotic safety](asymptotic-safety/bh-entropy.md) | contested | Published work argues both that black hole entropy rules the approach out, and that it does not. |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/bh-entropy.md) | not-addressed | I found no calculation of a black hole's entropy in this approach, by counting or otherwise. |
