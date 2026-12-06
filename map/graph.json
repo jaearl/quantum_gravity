@@ -1671,7 +1671,7 @@
   "paper:0709.3555": {
    "label": "Shomer 2007, \"A pedagogical explanation for the non-renormalizability of gravity\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:0710.1675": {
    "label": "Sorkin 2007",
@@ -1960,6 +1960,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:0912.0208": {
+   "label": "Shaposhnikov & Wetterich 2010, \"Asymptotic safety of gravity and the Higgs boson mass\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:0912.0550": {
    "label": "Blas, Pujolàs & Sibiryakov 2009",
    "kind": "paper",
@@ -2071,6 +2076,11 @@
    "label": "Beisert et al. 2010",
    "kind": "paper",
    "opened": false
+  },
+  "paper:1009.2448": {
+   "label": "Gorbunov & Panin 2011, \"Scalaron the mighty: producing dark matter and baryon asymmetry at reheating\"",
+   "kind": "paper",
+   "opened": true
   },
   "paper:1009.2933": {
    "label": "Horvat & Trampetić 2010, \"Constraining noncommutative field theories with holography\"",
@@ -2369,6 +2379,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:1301.4191": {
+   "label": "Falls, Litim, Nikolakopoulos & Rahmede 2013, \"A bootstrap strategy for asymptotic safety\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1301.6950": {
    "label": "Kimpton & Padilla 2013, \"Matter in Horava-Lifshitz gravity\"",
    "kind": "paper",
@@ -2424,6 +2439,11 @@
    "label": "Hellmann & Kamiński 2013",
    "kind": "paper",
    "opened": false
+  },
+  "paper:1307.3536": {
+   "label": "Buttazzo et al. 2013",
+   "kind": "paper",
+   "opened": true
   },
   "paper:1307.5469": {
    "label": "Jordan & Loll 2013",
@@ -3026,6 +3046,11 @@
   },
   "paper:1706.09875": {
    "label": "Hirschmann, Lehner, Liebling & Palenzuela 2017, \"Black Hole Dynamics in Einstein-Maxwell-Dilaton Theory\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1707.01107": {
+   "label": "Eichhorn & Held 2018, \"Top mass from asymptotic safety\"",
    "kind": "paper",
    "opened": true
   },
@@ -4541,7 +4566,7 @@
   "paper:gr-qc/9310026": {
    "label": "'t Hooft 1993, \"Dimensional Reduction in Quantum Gravity\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:gr-qc/9404039": {
    "label": "Jacobson 1994",
@@ -4769,6 +4794,11 @@
    "label": "Chaichian, Kulish, Nishijima & Tureanu 2004, \"On a Lorentz-Invariant Interpretation of Noncommutative Space-Time and Its Implications on Noncommutative QFT\"",
    "kind": "paper",
    "opened": false
+  },
+  "paper:hep-th/0409024": {
+   "label": "Page 2005, \"Hawking radiation and black hole thermodynamics\"",
+   "kind": "paper",
+   "opened": true
   },
   "paper:hep-th/0409154": {
    "label": "Chamseddine 2004, \"Consistent Massive Colored Gravitons\"",
@@ -5071,6 +5101,50 @@
    "status": "speculative",
    "outcome": "",
    "requirements": {
+    "11": "partly"
+   }
+  },
+  "proposal:fakeon-reheating": {
+   "path": "proposals/fakeon-reheating/proposal.md",
+   "label": "Reheating in quadratic-gravity-fakeon: gravity alone heats the Standard Model, fixes the number of e-folds, and fixes the mass of a sterile dark-matter fermion",
+   "kind": "proposal",
+   "type": "note",
+   "status": "speculative",
+   "outcome": "",
+   "requirements": {
+    "9": "partly"
+   }
+  },
+  "proposal:fakeon-state-count": {
+   "path": "proposals/fakeon-state-count/proposal.md",
+   "label": "Counting states in quadratic-gravity-fakeon: its particles cannot hold a black hole's entropy inside the hole, and where they can",
+   "kind": "proposal",
+   "type": "note",
+   "status": "speculative",
+   "outcome": "",
+   "requirements": {
+    "7": "partly",
+    "8": "unchanged"
+   }
+  },
+  "proposal:fixed-point-standard-model": {
+   "path": "proposals/fixed-point-standard-model/proposal.md",
+   "label": "The Standard Model and the metric at an ultraviolet fixed point: no cutoff, no new pole, no free function, and a Higgs mass that is computed",
+   "kind": "proposal",
+   "type": "framework",
+   "status": "speculative",
+   "outcome": "",
+   "requirements": {
+    "1": "partly",
+    "2": "partly",
+    "3": "partly",
+    "4": "partly",
+    "5": "not met",
+    "6": "partly",
+    "7": "not met",
+    "8": "not met",
+    "9": "met",
+    "10": "not met",
     "11": "partly"
    }
   },
@@ -6524,6 +6598,97 @@
    "path": "proposals/fakeon-finite-inputs/proposal.md",
    "section": "What would kill it",
    "text": "The series not being asymptotic to anything: the requirement read non-perturbatively."
+  },
+  "question:proposal:fakeon-reheating#1": {
+   "label": "n_s measured above 0.970 or below 0.955 with errors of 0.002.",
+   "kind": "question",
+   "path": "proposals/fakeon-reheating/proposal.md",
+   "section": "What would kill it",
+   "text": "n_s measured above 0.970 or below 0.955 with errors of 0.002."
+  },
+  "question:proposal:fakeon-reheating#2": {
+   "label": "Dark matter detected non-gravitationally (kills prediction 2 only).",
+   "kind": "question",
+   "path": "proposals/fakeon-reheating/proposal.md",
+   "section": "What would kill it",
+   "text": "Dark matter detected non-gravitationally (kills prediction 2 only)."
+  },
+  "question:proposal:fakeon-reheating#3": {
+   "label": "χ shown to be producible, or to change φ's width by a factor of order one.",
+   "kind": "question",
+   "path": "proposals/fakeon-reheating/proposal.md",
+   "section": "What would kill it",
+   "text": "χ shown to be producible, or to change φ's width by a factor of order one."
+  },
+  "question:proposal:fakeon-reheating#4": {
+   "label": "Preheating of the Higgs through ξ ≫ 1 dominating over R1.",
+   "kind": "question",
+   "path": "proposals/fakeon-reheating/proposal.md",
+   "section": "What would kill it",
+   "text": "Preheating of the Higgs through ξ ≫ 1 dominating over R1."
+  },
+  "question:proposal:fakeon-state-count#1": {
+   "label": "A demonstration that black-hole states are localised, countable states (for instance a microstate count by horizon fields that the framework's variables cann...",
+   "kind": "question",
+   "path": "proposals/fakeon-state-count/proposal.md",
+   "section": "What would kill it",
+   "text": "A demonstration that black-hole states are localised, countable states (for instance a microstate count by horizon fields that the framework's variables cannot match): then [1] applies and the framework is not a quantum theory of black holes. Proposed as kill condition 7 of the framework."
+  },
+  "question:proposal:fakeon-state-count#2": {
+   "label": "Hawking radiation carrying less entropy than A/4G in this framework.",
+   "kind": "question",
+   "path": "proposals/fakeon-state-count/proposal.md",
+   "section": "What would kill it",
+   "text": "Hawking radiation carrying less entropy than A/4G in this framework."
+  },
+  "question:proposal:fakeon-state-count#3": {
+   "label": "The static potential under the purely-virtual rule differing from assumption 4.",
+   "kind": "question",
+   "path": "proposals/fakeon-state-count/proposal.md",
+   "section": "What would kill it",
+   "text": "The static potential under the purely-virtual rule differing from assumption 4."
+  },
+  "question:proposal:fakeon-state-count#4": {
+   "label": "A non-linear solution with a horizon well below N4's threshold.",
+   "kind": "question",
+   "path": "proposals/fakeon-state-count/proposal.md",
+   "section": "What would kill it",
+   "text": "A non-linear solution with a horizon well below N4's threshold."
+  },
+  "question:proposal:fixed-point-standard-model#1": {
+   "label": "The fixed point failing to exist with Standard Model matter in larger truncations.",
+   "kind": "question",
+   "path": "proposals/fixed-point-standard-model/proposal.md",
+   "section": "What would kill it",
+   "text": "The fixed point failing to exist with Standard Model matter in larger truncations."
+  },
+  "question:proposal:fixed-point-standard-model#2": {
+   "label": "A reliable computation giving a_λ < 0 or a_h > 0.",
+   "kind": "question",
+   "path": "proposals/fixed-point-standard-model/proposal.md",
+   "section": "What would kill it",
+   "text": "A reliable computation giving a_λ < 0 or a_h > 0."
+  },
+  "question:proposal:fixed-point-standard-model#3": {
+   "label": "m_t and m_H known well enough that λ(k_tr) ≈ 0 is excluded beyond the theory error: with F5, m_t above 173.1 GeV at a theory error of 1.1 GeV is 2σ.",
+   "kind": "question",
+   "path": "proposals/fixed-point-standard-model/proposal.md",
+   "section": "What would kill it",
+   "text": "m_t and m_H known well enough that λ(k_tr) ≈ 0 is excluded beyond the theory error: with F5, m_t above 173.1 GeV at a theory error of 1.1 GeV is 2σ."
+  },
+  "question:proposal:fixed-point-standard-model#4": {
+   "label": "Discovery of superpartners or of a large scalar sector.",
+   "kind": "question",
+   "path": "proposals/fixed-point-standard-model/proposal.md",
+   "section": "What would kill it",
+   "text": "Discovery of superpartners or of a large scalar sector."
+  },
+  "question:proposal:fixed-point-standard-model#5": {
+   "label": "Extra poles of negative residue on trajectories from the fixed point (assumption 3).",
+   "kind": "question",
+   "path": "proposals/fixed-point-standard-model/proposal.md",
+   "section": "What would kill it",
+   "text": "Extra poles of negative residue on trajectories from the fixed point (assumption 3)."
   },
   "question:proposal:form-factor-horizon-entropy#1": {
    "label": "The identities of [1] holding in a sense I have misread (the check is components of the metric of [1, Eq. 4]).",
@@ -19049,6 +19214,156 @@
    "from": "proposal:fakeon-finite-inputs",
    "rel": "refers",
    "to": "synthesis:two-loop-divergence"
+  },
+  {
+   "from": "proposal:fakeon-reheating",
+   "rel": "cites",
+   "to": "paper:1009.2448"
+  },
+  {
+   "from": "proposal:fakeon-reheating",
+   "rel": "cites",
+   "to": "paper:1807.06211"
+  },
+  {
+   "from": "proposal:fakeon-reheating",
+   "rel": "raises",
+   "to": "question:proposal:fakeon-reheating#1"
+  },
+  {
+   "from": "proposal:fakeon-reheating",
+   "rel": "raises",
+   "to": "question:proposal:fakeon-reheating#2"
+  },
+  {
+   "from": "proposal:fakeon-reheating",
+   "rel": "raises",
+   "to": "question:proposal:fakeon-reheating#3"
+  },
+  {
+   "from": "proposal:fakeon-reheating",
+   "rel": "raises",
+   "to": "question:proposal:fakeon-reheating#4"
+  },
+  {
+   "from": "proposal:fakeon-reheating",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "proposal:fakeon-state-count",
+   "rel": "cites",
+   "to": "paper:0709.3555"
+  },
+  {
+   "from": "proposal:fakeon-state-count",
+   "rel": "cites",
+   "to": "paper:gr-qc/9310026"
+  },
+  {
+   "from": "proposal:fakeon-state-count",
+   "rel": "cites",
+   "to": "paper:hep-th/0409024"
+  },
+  {
+   "from": "proposal:fakeon-state-count",
+   "rel": "raises",
+   "to": "question:proposal:fakeon-state-count#1"
+  },
+  {
+   "from": "proposal:fakeon-state-count",
+   "rel": "raises",
+   "to": "question:proposal:fakeon-state-count#2"
+  },
+  {
+   "from": "proposal:fakeon-state-count",
+   "rel": "raises",
+   "to": "question:proposal:fakeon-state-count#3"
+  },
+  {
+   "from": "proposal:fakeon-state-count",
+   "rel": "raises",
+   "to": "question:proposal:fakeon-state-count#4"
+  },
+  {
+   "from": "proposal:fakeon-state-count",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "proposal:fakeon-state-count",
+   "rel": "refers",
+   "to": "test:entropy-bounds"
+  },
+  {
+   "from": "proposal:fixed-point-standard-model",
+   "rel": "cites",
+   "to": "paper:0912.0208"
+  },
+  {
+   "from": "proposal:fixed-point-standard-model",
+   "rel": "cites",
+   "to": "paper:1301.4191"
+  },
+  {
+   "from": "proposal:fixed-point-standard-model",
+   "rel": "cites",
+   "to": "paper:1307.3536"
+  },
+  {
+   "from": "proposal:fixed-point-standard-model",
+   "rel": "cites",
+   "to": "paper:1311.2898"
+  },
+  {
+   "from": "proposal:fixed-point-standard-model",
+   "rel": "cites",
+   "to": "paper:1707.01107"
+  },
+  {
+   "from": "proposal:fixed-point-standard-model",
+   "rel": "raises",
+   "to": "question:proposal:fixed-point-standard-model#1"
+  },
+  {
+   "from": "proposal:fixed-point-standard-model",
+   "rel": "raises",
+   "to": "question:proposal:fixed-point-standard-model#2"
+  },
+  {
+   "from": "proposal:fixed-point-standard-model",
+   "rel": "raises",
+   "to": "question:proposal:fixed-point-standard-model#3"
+  },
+  {
+   "from": "proposal:fixed-point-standard-model",
+   "rel": "raises",
+   "to": "question:proposal:fixed-point-standard-model#4"
+  },
+  {
+   "from": "proposal:fixed-point-standard-model",
+   "rel": "raises",
+   "to": "question:proposal:fixed-point-standard-model#5"
+  },
+  {
+   "from": "proposal:fixed-point-standard-model",
+   "rel": "refers",
+   "to": "test:bh-entropy"
+  },
+  {
+   "from": "proposal:fixed-point-standard-model",
+   "rel": "refers",
+   "to": "test:gr-limit"
+  },
+  {
+   "from": "proposal:fixed-point-standard-model",
+   "rel": "refers",
+   "to": "test:graviton-spin2"
+  },
+  {
+   "from": "proposal:fixed-point-standard-model",
+   "rel": "refers",
+   "to": "test:newton-quantum-correction"
   },
   {
    "from": "proposal:form-factor-horizon-entropy",
