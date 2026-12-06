@@ -12,7 +12,7 @@ Anisotropic scaling with z = 3 makes the theory power-counting renormalisable [1
 4. Barvinsky, Kurov & Sibiryakov 2021, "Beta functions of (3+1)-dimensional projectable Hořava gravity", arXiv:2110.14688. Abstract and introduction opened.
 5. Barvinsky, Kurov & Sibiryakov 2023, "Asymptotic freedom in (3+1)-dimensional projectable Horava gravity: connecting ultraviolet to infrared", arXiv:2310.07841. **Opened.**
 6. Barvinsky, Kurov & Sibiryakov 2024, "Renormalization group flow of projectable Hořava gravity in (3+1) dimensions", arXiv:2411.13574, Secs. I, VI, VII. **Opened** in part.
-7. Benedetti & Guarnieri 2013, "One-loop renormalization in a toy model of Horava-Lifshitz gravity", arXiv:1311.6253v2. Abstract opened.
+7. Benedetti & Guarnieri 2013, "One-loop renormalization in a toy model of Horava-Lifshitz gravity", arXiv:1311.6253v2. **Opened**: abstract, Secs. 6.2 and 7 checked in the TeX (task 3492).
 8. Blas et al. 2025, "Quantizing non-projectable Hořava gravity with Lagrangian path integral", arXiv:2512.14864, introduction, Sec. 3.2. **Opened** in part.
 9. Barvinsky 2023, "Hořava models as palladium of unitarity and renormalizability in quantum gravity", arXiv:2301.13580. **Opened** in part.
 
@@ -25,4 +25,4 @@ Searched 1 December 2026: text of 52 papers for "Goroff" (one hit, a reference);
 ## Disputes
 - [8] says the earlier works "did not take into account the need for the regularization and renormalization, which very well might ruin the cancellation". It confirms cancellation at one loop in the shift sector in 2+1 dimensions.
 - [9], before [3], says non-local lapse correlators cast "serious doubt" on the non-projectable theory.
-- [7], a 2+1-dimensional toy model, finds asymptotic freedom of G balanced by strong coupling of the scalar and expects the same in the full theory; [5, 6] find asymptotically free trajectories in 3+1 dimensions.
+- [7], a 2+1-dimensional toy model, finds asymptotic freedom of G balanced by strong coupling of the scalar and expects the approach to λ = 1/2 in the full theory, even in higher dimensions, with "no argument" that the coupling stays finite there [7, Sec. 7]; [5, 6] find asymptotically free trajectories in 3+1 dimensions.
