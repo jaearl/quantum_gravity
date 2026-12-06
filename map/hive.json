@@ -3251,6 +3251,12 @@
    "opened": true
   },
   {
+   "id": "paper:1506.04589",
+   "label": "Donà, Giaccari, Modesto, Rachwał & Zhu 2015, \"Scattering amplitudes in super-renormalizable gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1506.08794",
    "label": "Gambini & Pullin 2015, \"No fermion doubling in quantum geometry\"",
    "kind": "paper",
@@ -3363,6 +3369,12 @@
    "label": "Passos et al. 2016",
    "kind": "paper",
    "opened": false
+  },
+  {
+   "id": "paper:1603.03440",
+   "label": "Talaganis & Mazumdar 2016, \"High-Energy Scatterings in Infinite-Derivative Field Theory and Ghost-Free Gravity\"",
+   "kind": "paper",
+   "opened": true
   },
   {
    "id": "paper:1603.08955",
@@ -5998,6 +6010,19 @@
    }
   },
   {
+   "id": "proposal:form-factor-observable-content",
+   "path": "proposals/form-factor-observable-content/proposal.md",
+   "label": "Where the form factor shows: nowhere in graviton trees, and as e^{s/M²} in matter annihilation",
+   "kind": "proposal",
+   "type": "note",
+   "status": "speculative",
+   "outcome": "",
+   "requirements": {
+    "11": "partly",
+    "1": "not met"
+   }
+  },
+  {
    "id": "proposal:frg-crossed-cut-control",
    "path": "proposals/frg-crossed-cut-control/proposal.md",
    "label": "A crossed-channel matching test for asymptotically safe gravity",
@@ -7600,6 +7625,38 @@
    "path": "proposals/form-factor-matter-loops/proposal.md",
    "section": "What would kill it",
    "text": "[1, Eq. 22] counting N_f differently from my reading: b changes by at most a factor of two and the table by under 1%."
+  },
+  {
+   "id": "question:proposal:form-factor-observable-content#1",
+   "label": "Local matter vertices carrying a compensating factor e^{−s/M²} by some consistency requirement.",
+   "kind": "question",
+   "path": "proposals/form-factor-observable-content/proposal.md",
+   "section": "What would kill it",
+   "text": "Local matter vertices carrying a compensating factor e^{−s/M²} by some consistency requirement."
+  },
+  {
+   "id": "question:proposal:form-factor-observable-content#2",
+   "label": "The exponential growth being removed by resummation without a pole or strong coupling near 11.6 M.",
+   "kind": "question",
+   "path": "proposals/form-factor-observable-content/proposal.md",
+   "section": "What would kill it",
+   "text": "The exponential growth being removed by resummation without a pole or strong coupling near 11.6 M."
+  },
+  {
+   "id": "question:proposal:form-factor-observable-content#3",
+   "label": "[1]'s result failing when sources are present in a way that changes T1.",
+   "kind": "question",
+   "path": "proposals/form-factor-observable-content/proposal.md",
+   "section": "What would kill it",
+   "text": "[1]'s result failing when sources are present in a way that changes T1."
+  },
+  {
+   "id": "question:proposal:form-factor-observable-content#4",
+   "label": "An error in T3's contraction (it is in the check block).",
+   "kind": "question",
+   "path": "proposals/form-factor-observable-content/proposal.md",
+   "section": "What would kill it",
+   "text": "An error in T3's contraction (it is in the check block)."
   },
   {
    "id": "question:proposal:frg-newton-41#1",
@@ -19165,6 +19222,11 @@
   {
    "from": "file:proposals/entire-form-factor-gravity/requirements.md",
    "rel": "refers",
+   "to": "proposal:form-factor-observable-content"
+  },
+  {
+   "from": "file:proposals/entire-form-factor-gravity/requirements.md",
+   "rel": "refers",
    "to": "synthesis:requirements"
   },
   {
@@ -20246,6 +20308,61 @@
    "from": "proposal:form-factor-matter-loops",
    "rel": "refers",
    "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "proposal:form-factor-observable-content",
+   "rel": "cites",
+   "to": "paper:1107.2403"
+  },
+  {
+   "from": "proposal:form-factor-observable-content",
+   "rel": "cites",
+   "to": "paper:1110.5249"
+  },
+  {
+   "from": "proposal:form-factor-observable-content",
+   "rel": "cites",
+   "to": "paper:1506.04589"
+  },
+  {
+   "from": "proposal:form-factor-observable-content",
+   "rel": "cites",
+   "to": "paper:1603.03440"
+  },
+  {
+   "from": "proposal:form-factor-observable-content",
+   "rel": "raises",
+   "to": "question:proposal:form-factor-observable-content#1"
+  },
+  {
+   "from": "proposal:form-factor-observable-content",
+   "rel": "raises",
+   "to": "question:proposal:form-factor-observable-content#2"
+  },
+  {
+   "from": "proposal:form-factor-observable-content",
+   "rel": "raises",
+   "to": "question:proposal:form-factor-observable-content#3"
+  },
+  {
+   "from": "proposal:form-factor-observable-content",
+   "rel": "raises",
+   "to": "question:proposal:form-factor-observable-content#4"
+  },
+  {
+   "from": "proposal:form-factor-observable-content",
+   "rel": "refers",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "proposal:form-factor-observable-content",
+   "rel": "refers",
+   "to": "proposal:form-factor-horizon-entropy"
+  },
+  {
+   "from": "proposal:form-factor-observable-content",
+   "rel": "refers",
+   "to": "proposal:form-factor-matter-loops"
   },
   {
    "from": "proposal:frg-crossed-cut-control",
