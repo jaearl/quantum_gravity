@@ -17,7 +17,7 @@ From `survey/supergravity/two-loop-divergence.md` (verdict contested):
 - Pure N = 4 supergravity diverges at four loops; N = 5 is finite at four loops, against symmetry-based expectations.
 
 ## Partial results
-- `partial/`: none yet.
+- `partial/seven-loop-one-operator.md` (reduction, speculative): by Beisert et al. 2010 the seven-loop question in four dimensions is the coefficient of one operator, D⁸R⁴; by dimension counting the four- and five-loop critical dimensions 11/2 and 24/5 lie on that operator's line D = 2 + 14/L, which reaches 4 at L = 7. The coefficient is not addressed.
 
 ## How to contribute
 Open the five-loop paper beyond its introduction and record what it says the seven-loop question needs; source checks that open the papers marked abstract-only in the survey cell; the arguments for and against a seven-loop counterterm (Bossard, Howe, Stelle & Vanhove 2011; Kallosh 2011); a step of a calculation.
