@@ -8,7 +8,7 @@ Sorkin argued before the 1998 measurements that Λ should fluctuate with size ab
 ## Sources
 1. Surya 2019, Living Rev. Relativ., arXiv:1903.11544, Sec. 7.1. Review by a proponent. **Opened** in part.
 2. Ahmed, Dodelson, Greene & Sorkin 2002, "Everpresent Λ", arXiv:astro-ph/0209274v1. **Abstract opened.**
-3. Sorkin 2007, arXiv:0710.1675v1. **Abstract opened.**
+3. Sorkin 2007, arXiv:0710.1675v1. **Opened**: abstract, introduction and the Ever-present Λ sections (task 3554).
 4. Barrow 2006 (v2 2007), "A Strong Constraint on Ever-Present Lambda", arXiv:gr-qc/0612128v2. **Abstract opened.**
 5. Zuntz 2007, "The CMB in a Causal Set Universe", arXiv:0711.2904v1. **Abstract opened.**
 6. Zwane, Afshordi & Sorkin 2017, "Cosmological Tests of Everpresent Λ", arXiv:1703.06265. **Abstract opened.**
