@@ -4,14 +4,14 @@
 - framework: entire-form-factor-gravity, revision 2
 
 ## Basis
-`proposals/entire-form-factor-gravity/proposal.md` (revision 2, "Power counting"): in pure gravity D = 4 − 2γ(L − 1), negative at two loops for γ ≥ 3, so "only 1-loop divergences exist" [its source 2, Eq. 32]. General relativity's two-loop R³ divergence (coefficient 209/1440) then has no counterpart, and the R³ coefficient is finite and fixed by the inputs: the test's completion condition. It is **consistent** and not partial: this is power counting quoted from a source, no two-loop amplitude is in the repository, the counting with local matter is taken from a source unchecked, and the low-energy logarithm is argued.
+`proposals/entire-form-factor-gravity/proposal.md` (revision 2, "Power counting"): in pure gravity D = 4 − 2γ(L − 1), negative at two loops for γ ≥ 3, so "divergences at one loop only" (the proposal's words, from its source 2, Eq. 32). General relativity's two-loop R³ divergence (coefficient 209/1440) then has no counterpart, and the R³ coefficient is finite and fixed by the inputs: the test's completion condition. It is **consistent** and not partial: this is power counting quoted from a source, no two-loop amplitude is in the repository, the counting with local matter is taken from a source unchecked, and the low-energy logarithm is argued.
 
 ## What the test asks
 `constraints/two-loop-divergence.md`: the two-loop four-graviton amplitude has general relativity's dependence on ln μ² "or its counterpart in the theory's own logarithms", and the theory "makes high-energy amplitudes finite, or fixes the R³ coefficient and all later ones from finitely many inputs."
 
 ## Calculation
 - **Pure gravity, γ = 3.** D = 4, −2, −8 at L = 1, 2, 3: every diagram beyond one loop converges by counting.
-- **With local matter (from the source, not checked).** Matter lines carry no form factor, so divergences persist "at any order in the loop expansion", with the theory "still renormalizable" (the proposal, from arXiv:1503.00261, Sec. 3): they stay in operators of dimension up to four. R³ has dimension six, so its coefficient is finite, but depends on the couplings of C² and R² as well as on H.
+- **With local matter (from the source, not checked).** Matter lines carry no form factor, so matter changes the beta functions "at any order in the loop expansion" [1, Sec. 3], and the proposal quotes from the same place that the full theory "is still renormalizable": they stay in operators of dimension up to four. R³ has dimension six, so its coefficient is finite, but depends on the couplings of C² and R² as well as on H.
 - **The low-energy logarithm (argued).** General relativity's coefficient of ln μ² is −K(N_b − N_f)/8. Here nothing diverges at that order, so the counterpart must be ln M² with the same coefficient, because below M the loops are Einstein's. Not computed.
 
 ```check
