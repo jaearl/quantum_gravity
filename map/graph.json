@@ -1243,6 +1243,11 @@
    "label": "zero-action-gravity: the post-Newtonian parameter γ from the induced kernels",
    "kind": "development"
   },
+  "development:zero-action-gravity/riem-box-riem": {
+   "path": "proposals/zero-action-gravity/development/riem-box-riem.md",
+   "label": "zero-action-gravity: Riem∇²Riem = −3I₁ on every four-dimensional Ricci-flat background",
+   "kind": "development"
+  },
   "development:zero-action-gravity/ringdown-220": {
    "path": "proposals/zero-action-gravity/development/ringdown-220.md",
    "label": "zero-action-gravity: the 220 mode's shift, what is published and what it gives",
@@ -6287,6 +6292,46 @@
    "path": "proposals/zero-action-gravity/development/ppn-gamma.md",
    "section": "What was tried and not done",
    "text": "[1] is for the minimal scalar only; it says conformal scalars, fermions and vectors were done earlier in its refs. 5 and 6, which I did not open. The N₂ weights for those species rest on kerr.md and the projector argument."
+  },
+  "question:development:zero-action-gravity/riem-box-riem#1": {
+   "label": "Recomputed by another route: the Schwarzschild row, the first Kerr row and a Kasner metric with exponents (−1/3, 2/3, 2/3) (−1/82944 against I₁ = 1/248832 at...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/riem-box-riem.md",
+   "section": "What was tried and not done",
+   "text": "Recomputed by another route: the Schwarzschild row, the first Kerr row and a Kasner metric with exponents (−1/3, 2/3, 2/3) (−1/82944 against I₁ = 1/248832 at s = 2) were also computed with sympy from the symbolic metric (my script, not in the block; 181 s for Kerr). The fractions agree exactly with the series method."
+  },
+  "question:development:zero-action-gravity/riem-box-riem#2": {
+   "label": "Known case reproduced first: Schwarzschild, against induced-r3.md.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/riem-box-riem.md",
+   "section": "What was tried and not done",
+   "text": "Known case reproduced first: Schwarzschild, against induced-r3.md."
+  },
+  "question:development:zero-action-gravity/riem-box-riem#3": {
+   "label": "Not computed: a pp-wave (every curvature invariant vanishes there, so both sides are zero and the check would be empty); Ricci-flat metrics that are not of P...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/riem-box-riem.md",
+   "section": "What was tried and not done",
+   "text": "Not computed: a pp-wave (every curvature invariant vanishes there, so both sides are zero and the check would be empty); Ricci-flat metrics that are not of Petrov type D or I beyond Kasner; backgrounds with R_{μν} ≠ 0, where the identity has extra terms; anything about the coefficient 1/15120 itself."
+  },
+  "question:development:zero-action-gravity/riem-box-riem#4": {
+   "label": "The five-dimensional statement rests on two points of one metric and on the remembered Euler-density argument.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/riem-box-riem.md",
+   "section": "What was tried and not done",
+   "text": "The five-dimensional statement rests on two points of one metric and on the remembered Euler-density argument."
+  },
+  "question:development:zero-action-gravity/riem-box-riem#5": {
+   "label": "The identity in Step 1 was derived by hand; the six-dimensional row is its independent check, since there −I₁ − 4I₂ and −3I₁ differ.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/riem-box-riem.md",
+   "section": "What was tried and not done",
+   "text": "The identity in Step 1 was derived by hand; the six-dimensional row is its independent check, since there −I₁ − 4I₂ and −3I₁ differ."
   },
   "question:development:zero-action-gravity/ringdown-220#1": {
    "label": "Not derived: κ. The task asked for δω/ω as numbers; they are given up to κ. I flag this as a departure from the task.",
@@ -18682,6 +18727,61 @@
    "to": "number:newton-quantum-coefficient"
   },
   {
+   "from": "development:zero-action-gravity/riem-box-riem",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/induced-r3"
+  },
+  {
+   "from": "development:zero-action-gravity/riem-box-riem",
+   "rel": "bears-on",
+   "to": "scorecard:zero-action-gravity/two-loop-divergence"
+  },
+  {
+   "from": "development:zero-action-gravity/riem-box-riem",
+   "rel": "bears-on",
+   "to": "test:two-loop-divergence"
+  },
+  {
+   "from": "development:zero-action-gravity/riem-box-riem",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/riem-box-riem",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/riem-box-riem#1"
+  },
+  {
+   "from": "development:zero-action-gravity/riem-box-riem",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/riem-box-riem#2"
+  },
+  {
+   "from": "development:zero-action-gravity/riem-box-riem",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/riem-box-riem#3"
+  },
+  {
+   "from": "development:zero-action-gravity/riem-box-riem",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/riem-box-riem#4"
+  },
+  {
+   "from": "development:zero-action-gravity/riem-box-riem",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/riem-box-riem#5"
+  },
+  {
+   "from": "development:zero-action-gravity/riem-box-riem",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/induced-r3"
+  },
+  {
+   "from": "development:zero-action-gravity/riem-box-riem",
+   "rel": "refers",
+   "to": "scorecard:zero-action-gravity/two-loop-divergence"
+  },
+  {
    "from": "development:zero-action-gravity/ringdown-220",
    "rel": "bears-on",
    "to": "development:zero-action-gravity/kerr"
@@ -22765,6 +22865,36 @@
    "from": "question:development:zero-action-gravity/ppn-gamma#5",
    "rel": "refers",
    "to": "development:zero-action-gravity/kerr"
+  },
+  {
+   "from": "question:development:zero-action-gravity/riem-box-riem#1",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/riem-box-riem#2",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/riem-box-riem#2",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/induced-r3"
+  },
+  {
+   "from": "question:development:zero-action-gravity/riem-box-riem#3",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/riem-box-riem#4",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/riem-box-riem#5",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
   },
   {
    "from": "question:development:zero-action-gravity/ringdown-220#1",
