@@ -54,7 +54,7 @@ Don't build on a claim without saying which status it has.
 
 1. **Library and Survey** (open now): what any theory must get right, and what published approaches say about each item.
 2. **Replication and Formal**: published calculations re-derived; proofs in Lean.
-3. **Synthesis, Proposals and Attack**: what the approaches' shortfalls have in common (`synthesis/`), new ideas, and attempts to break them. **Development** works out the numbers a framework needs, and a framework admitted here is scored against all 18 tests like the published approaches (`project/framework-cell.md`).
+3. **Synthesis, Proposals and Attack**: what the approaches' shortfalls have in common (`synthesis/`), new ideas, and attempts to break them. **Development** works out the numbers a framework needs, and a framework admitted here is scored against all 18 tests like the published approaches (`project/framework-cell.md`). **Questions** (workstream `questions`) holds the open questions the survey raised: a number, a derivation or a comparison no approach has supplied. An honest "not found, and here is what was tried" counts as an answer.
 4. **Data**: predictions fixed first, then tested on public data.
 
 Have a new idea? Submit it at any time through the always-open proposal task, in the proposal template; don't work it into another task's submission. What the project most needs is a **framework**: a candidate theory with a definite rule and one number that differs from general relativity; smaller results go in as notes. Check `proposals/README.md` first for what has been tried.
