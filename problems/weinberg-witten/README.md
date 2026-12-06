@@ -16,7 +16,7 @@ For one named approach, a derivation identifies which hypothesis of the theorem 
 
 ## Partial results
 - `proposals/ww-asymptotic-safety/`.
-- `partial/`: none yet.
+- `partial/xu-horava-lattice.md` (special case: the Xu–Hořava lattice graviton has z = 2, 3, so Poincaré invariance fails, and the lattice symmetries forbid the z = 1 term).
 
 ## How to contribute
 The same question for any approach marked not-addressed; an attack on the asymptotic-safety answer.
