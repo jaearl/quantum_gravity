@@ -16,7 +16,7 @@ Published work argues both that black hole entropy rules the approach out, and t
 8. Pagani & Reuter 2018, arXiv:1804.02162v1. **Abstract opened.**
 
 ## Special cases and limits
-- **What is derived:** for Euclidean Schwarzschild with the Einstein–Hilbert truncation and zero Λ, only boundary terms contribute, giving A/(4G) with the *boundary* Newton coupling [5, 6]. It becomes the Bekenstein–Hawking law when all modes are integrated out, provided a trajectory takes that coupling to the measured G. [6] says validity beyond the truncation is unexplored.
+- **What is derived:** for a Schwarzschild black hole in a bi-metric truncation with N scalars at large N, A/(4G) with the *boundary* Newton coupling [5, Eq. 4]; the Euclidean, zero-Λ, boundary-terms-only reading is not in [5] and is unchecked in [6]. It becomes the Bekenstein–Hawking law when all modes are integrated out, provided a trajectory takes that coupling to the measured G. [6] says validity beyond the truncation is unexplored.
 - **A count?** [6] calls it microstate counting. It evaluates a partition function from the classical Euclidean saddle, which the entry says gives little insight into the degrees of freedom (my reading).
 - **Corrections:** in [5] entropy falls to zero as k nears the Planck mass. In [2] it stays of order a few for the smallest black hole, and one definition gives an extra logarithm of the area. These rest on different identifications.
 - **Matter:** [8] finds entanglement entropies free of the usual quadratic divergence.
