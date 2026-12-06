@@ -9135,6 +9135,33 @@
    "text": "Pending attacks (tasks 3466, 3473, 3475): none bears on this cell; 3466 (loop-induced poles) could add tensor states."
   },
   {
+   "id": "question:scorecard:fixed-point-standard-model/bh-entropy#1",
+   "label": "To consistent: a development file giving the entropy from the framework's effective action below k_tr, with the third input's correction, and answering the s...",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/bh-entropy.md",
+   "section": "What would change the verdict",
+   "text": "To consistent: a development file giving the entropy from the framework's effective action below k_tr, with the third input's correction, and answering the scaling objection for the Standard Model's fixed point."
+  },
+  {
+   "id": "question:scorecard:fixed-point-standard-model/bh-entropy#2",
+   "label": "To in-tension or contested: an accepted attack applying the scaling objection to this framework.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/bh-entropy.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension or contested: an accepted attack applying the scaling objection to this framework."
+  },
+  {
+   "id": "question:scorecard:fixed-point-standard-model/bh-entropy#3",
+   "label": "Pending attacks (tasks 3696, 3697): 3697 bears on every cell; 3696 does not bear on this one.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/bh-entropy.md",
+   "section": "What would change the verdict",
+   "text": "Pending attacks (tasks 3696, 3697): 3697 bears on every cell; 3696 does not bear on this one."
+  },
+  {
    "id": "question:scorecard:fixed-point-standard-model/cosmological-constant#1",
    "label": "To partial: a trajectory from the fixed point with Standard Model matter reaching the observed G and Λ, with a de Sitter-like late phase shown to solve the f...",
    "kind": "question",
@@ -10289,6 +10316,13 @@
    "id": "scorecard:entire-form-factor-gravity/tensor-modes",
    "path": "proposals/entire-form-factor-gravity/scorecard/tensor-modes.md",
    "label": "entire-form-factor-gravity x tensor-modes",
+   "kind": "scorecard",
+   "verdict": "not-addressed"
+  },
+  {
+   "id": "scorecard:fixed-point-standard-model/bh-entropy",
+   "path": "proposals/fixed-point-standard-model/scorecard/bh-entropy.md",
+   "label": "fixed-point-standard-model x bh-entropy",
    "kind": "scorecard",
    "verdict": "not-addressed"
   },
@@ -24286,6 +24320,21 @@
    "to": "proposal:entire-form-factor-gravity"
   },
   {
+   "from": "question:scorecard:fixed-point-standard-model/bh-entropy#1",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/bh-entropy#2",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/bh-entropy#3",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
    "from": "question:scorecard:fixed-point-standard-model/cosmological-constant#1",
    "rel": "on",
    "to": "proposal:fixed-point-standard-model"
@@ -25524,6 +25573,56 @@
    "from": "scorecard:entire-form-factor-gravity/tensor-modes",
    "rel": "uses",
    "to": "number:tensor-to-scalar-bound"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/bh-entropy",
+   "rel": "of",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/bh-entropy",
+   "rel": "on",
+   "to": "test:bh-entropy"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/bh-entropy",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/bh-entropy#1"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/bh-entropy",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/bh-entropy#2"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/bh-entropy",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/bh-entropy#3"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/bh-entropy",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/bh-entropy"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/bh-entropy",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/bh-entropy",
+   "rel": "refers",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/bh-entropy",
+   "rel": "refers",
+   "to": "synthesis:bh-entropy"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/bh-entropy",
+   "rel": "refers",
+   "to": "test:bh-entropy"
   },
   {
    "from": "scorecard:fixed-point-standard-model/cosmological-constant",
