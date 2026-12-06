@@ -83,6 +83,13 @@
    "outcome": "needs-change",
    "route": "inconsistency"
   },
+  "attack:frg-newton-41/jaearl-1": {
+   "path": "proposals/frg-newton-41/attacks/jaearl-1.md",
+   "label": "Attack on frg-newton-41: the diagram table and the one-loop identity",
+   "kind": "attack",
+   "outcome": "needs-change",
+   "route": "inconsistency"
+  },
   "attack:frg-newton-41/jaearl-2": {
    "path": "proposals/frg-newton-41/attacks/jaearl-2.md",
    "label": "Attack on frg-newton-41: prior work, and the Ward identities",
@@ -8317,6 +8324,21 @@
    "from": "attack:cdt-spherical-force/jaearl-1",
    "rel": "cites",
    "to": "paper:hep-th/0505154"
+  },
+  {
+   "from": "attack:frg-newton-41/jaearl-1",
+   "rel": "attacks",
+   "to": "proposal:frg-newton-41"
+  },
+  {
+   "from": "attack:frg-newton-41/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1006.3808"
+  },
+  {
+   "from": "attack:frg-newton-41/jaearl-1",
+   "rel": "cites",
+   "to": "paper:hep-th/0211072"
   },
   {
    "from": "attack:frg-newton-41/jaearl-2",

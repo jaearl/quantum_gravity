@@ -18,7 +18,7 @@ Every proposal, live or dead. Before writing a new one, look here and search thi
 | [form-factor-matter-loops](form-factor-matter-loops/proposal.md) | Local matter gives the exponential form factor a ghost near ten times its scale | note | speculative | not yet attacked | 0 |
 | [form-factor-observable-content](form-factor-observable-content/proposal.md) | Where the form factor shows: nowhere in graviton trees, and as e^{s/M²} in matter annihilation | note | speculative | not yet attacked | 0 |
 | [frg-crossed-cut-control](frg-crossed-cut-control/proposal.md) | A crossed-channel matching test for asymptotically safe gravity | note | speculative | not yet attacked | 0 |
-| [frg-newton-41](frg-newton-41/proposal.md) | A route to 41/(10π) in asymptotic safety | note | speculative | attacked; no outcome recorded | [1](frg-newton-41/attacks/) |
+| [frg-newton-41](frg-newton-41/proposal.md) | A route to 41/(10π) in asymptotic safety | note | speculative | attacked; no outcome recorded | [2](frg-newton-41/attacks/) |
 | [frg-two-loop-log](frg-two-loop-log/proposal.md) | The two-loop term in asymptotic safety: the known mismatch, and a route to test it | note | speculative | attacked; no outcome recorded | [3](frg-two-loop-log/attacks/) |
 | [higgs-coupling-content](higgs-coupling-content/proposal.md) | The Higgs curvature coupling that inflation needs is enough matter content for zero-action-gravity | note | speculative | not yet attacked | 0 |
 | [horizon-states-induced](horizon-states-induced/proposal.md) | What a horizon's states are when gravity is induced: bulk modes, edge modes and a horizon charge | note | speculative | not yet attacked | 0 |
