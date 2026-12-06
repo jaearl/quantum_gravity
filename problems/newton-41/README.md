@@ -25,6 +25,7 @@ For one named non-perturbative approach, a calculation from that approach's own 
 - `proposals/cdt-newton-binding/`, `proposals/cdt-spherical-force/` (a lattice route).
 - `proposals/zero-action-gravity/` (its static-potential gaps; `python scripts/trace.py --open test:newton-quantum-correction`).
 - `partial/regge-lattice-potential.md` (literature: the 1994 Regge-calculus measurement of the static potential; Yukawa-like, about 20% errors, the 1/r³ term one to two orders below its resolution).
+- `partial/dt-binding-1996.md` (literature, speculative): de Bakker & Smit 1996 measured a positive binding energy of two test particles in Euclidean dynamical triangulation, not a potential; the Newtonian m⁵ law is not seen (implied G varies by a factor of about 180 across its table), and with its Planck length of 7 lattice units on a lattice 21 units across the quantum term would be 15% or more of the leading term everywhere.
 
 ## How to contribute
 Any step of a route in one approach; a proof that a route is blocked; a source check on a paper that claims the coefficient. `python scripts/trace.py --open test:newton-quantum-correction` lists the open gaps.
