@@ -2,7 +2,7 @@
 
 - framework: zero-action-gravity, revision 6
 - requirement: 7; constraint cell: `bh-entropy`; note: `horizon-states-induced`
-- author: jaearl, 6 December 2026
+- author: jaearl, 6 December 2026; revision 2 after review 1773 (codinhood): point 6 names the prescription compared
 - follows: `development/edge-sector-long-paper.md` (submission 927), point 7
 
 ## Result
@@ -33,7 +33,7 @@
 | sharp cone with the proper-time cut (point 4) | 2.52 | 333.0/39.6 = 8.41 |
 
 The hidden-scalar content has ξ = 0 and is untouched: **2.52 stands**. For the Higgs option the framework has no value until a rule fixes the second-order term; rules 1 to 3 of the framework fix the cutoff, not the treatment of the tip.
-6. **In Frolov and Fursaev's own model** (ξ > 0) the cone and the quotient agree on the count and differ on the width for every ξ ≠ 0, so their σ² = 1/(32πG) (or 1/(8πG), see 925) is a consequence of the assumption in point 3, not of induced gravity. The task asked whether the difference comes from E against H [3, Eq. 3.11]: it does not. Both constructions use E as the variable conjugate to β; the difference is the form assumed for Z_Q.
+6. **In Frolov and Fursaev's own model** (ξ > 0) the cone and the quotient agree on the count; whether they agree on the width depends on the prescription. The published expansion, linear in the deficit, cannot decide it: c₂ is not given. Dropping the term (c₂ = 0) differs from the quotient by 6ξ, at every ξ ≠ 0. The sharp cone of point 4 differs from it by 6ξ(2 ln 2 · ξ − 1), which vanishes at ξ = 0 and also at ξ = 1/(2 ln 2) = 0.721 (the reviewer's observation). There both give −3.33 per component: negative, so not a thermal variance, and the coincidence does not show that the two describe the same states. So their σ² = 1/(32πG) (or 1/(8πG), see 925) is a consequence of the assumption in point 3, not something the cone supplies. The task asked whether the difference comes from E against H [3, Eq. 3.11]: it does not. Both constructions use E as the variable conjugate to β; the difference is the form assumed for Z_Q.
 
 ## Calculation
 
@@ -76,6 +76,9 @@ assert abs(r1 - 0.089) < 0.001 and abs(r2 - 1.35) < 0.01 and abs(1 - 2 + k / 36 
 per = 1 + 12 * 2.15 + k * 2.15**2; assert abs(per - 65.25) < 0.01 and abs(4 * per - 261.0) < 0.05
 assert abs((72 + 4 * per) / 39.6 - 8.41) < 0.005 and abs(127.6 / 39.6 - 3.22) < 0.005 and abs(76 / 39.6 - 1.92) < 0.005
 assert abs(146 / 58 - 2.52) < 0.005 and 72 + 4 == 76 and abs(4 + 51.6 + 72 - 127.6) < 1e-9
+x0 = 1 / (2 * log(2)); sharp = lambda x: 1 - 12 * x + k * x**2          # review 1773: second zero of sharp cone minus quotient
+assert abs(x0 - 0.721) < 0.001 and abs(sharp(x0) - (1 - 6 * x0)) < 1e-12 and abs(sharp(x0) + 3.33) < 0.005
+for x in (0.1, 1 / 6, 1.0, -2.15): assert abs(sharp(x) - (1 - 6 * x) - 6 * x * (2 * log(2) * x - 1)) < 1e-9 and abs(sharp(x) - (1 - 6 * x)) > 0.1
 ```
 
 ## What was assumed, and not done
