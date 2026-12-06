@@ -1362,6 +1362,11 @@
    "label": "Critical reflections on asymptotically safe gravity",
    "kind": "note"
   },
+  "note:2206.06762": {
+   "path": "sources/notes/2206.06762.md",
+   "label": "Quantum Gravity in 30 Questions",
+   "kind": "note"
+  },
   "note:2604.05641": {
    "path": "sources/notes/2604.05641.md",
    "label": "Causal Dynamical Triangulations: New Lattice Theory of Quantum Gravity",
@@ -3494,7 +3499,8 @@
   "paper:2206.06762": {
    "label": "Loll, Fabiano, Frattulillo & Wagner 2022, \"Quantum Gravity in 30 Questions\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/2206.06762.md"
   },
   "paper:2206.14714": {
    "label": "Konoplya, Zinhailo, Kunz, Stuchlík & Zhidenko 2022",
@@ -16182,6 +16188,21 @@
    "from": "note:2004.06810",
    "rel": "refers",
    "to": "proposal:ww-asymptotic-safety"
+  },
+  {
+   "from": "note:2206.06762",
+   "rel": "cites",
+   "to": "paper:2206.06762"
+  },
+  {
+   "from": "note:2206.06762",
+   "rel": "notes",
+   "to": "paper:2206.06762"
+  },
+  {
+   "from": "note:2206.06762",
+   "rel": "refers",
+   "to": "cell:causal-dynamical-triangulations/bh-unitarity"
   },
   {
    "from": "note:2604.05641",
