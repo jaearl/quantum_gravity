@@ -1114,6 +1114,11 @@
    "label": "quadratic-gravity-fakeon: the tree-level soft factor for graviton emission",
    "kind": "development"
   },
+  "development:quadratic-gravity-fakeon/ward-identities": {
+   "path": "proposals/quadratic-gravity-fakeon/development/ward-identities.md",
+   "label": "quadratic-gravity-fakeon: does the purely-virtual prescription keep the diffeomorphism Ward identities?",
+   "kind": "development"
+  },
   "development:zero-action-gravity/collapse-exterior": {
    "path": "proposals/zero-action-gravity/development/collapse-exterior.md",
    "label": "zero-action-gravity: the exterior of a hole that formed from matter",
@@ -3056,7 +3061,7 @@
    "opened": false
   },
   "paper:1803.07777": {
-   "label": "Anselmi & Piva 2018",
+   "label": "`proposals/quadratic-gravity-fakeon/development/ward-identities.md` (task 3452), which opened",
    "kind": "paper",
    "opened": true
   },
@@ -3099,6 +3104,11 @@
    "label": "Ashtekar, Olmedo & Singh 2018",
    "kind": "paper",
    "opened": false
+  },
+  "paper:1806.03605": {
+   "label": "Anselmi & Piva 2018, \"Quantum gravity, fakeons and microcausality\"",
+   "kind": "paper",
+   "opened": true
   },
   "paper:1806.05407": {
    "label": "Liu, Prokopec & Starobinsky 2018",
@@ -3545,6 +3555,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:2109.06889": {
+   "label": "Anselmi 2021, \"Diagrammar of physical and fake particles and spectral optical theorem\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:2109.07096": {
    "label": "Li & Ma 2021",
    "kind": "paper",
@@ -3620,6 +3635,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:2203.02516": {
+   "label": "Anselmi 2022, \"Purely virtual particles in quantum gravity, inflationary cosmology and collider physics\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:2205.07029": {
    "label": "Wetterich 2022, \"Scaling solution for field-dependent gauge couplings in quantum gravity\"",
    "kind": "paper",
@@ -3668,6 +3688,11 @@
   },
   "paper:2207.08499": {
    "label": "Carballo-Rubio, Garay & García-Moreno 2022",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:2207.12401": {
+   "label": "Anselmi 2022, \"Purely virtual extension of quantum field theory for gauge invariant fields: quantum gravity\"",
    "kind": "paper",
    "opened": true
   },
@@ -5283,6 +5308,41 @@
    "path": "proposals/quadratic-gravity-fakeon/development/soft-factor.md",
    "section": "What was tried and not done",
    "text": "Loops: not treated. Vectors as external lines: not treated (the same minimal coupling applies)."
+  },
+  "question:development:quadratic-gravity-fakeon/ward-identities#1": {
+   "label": "No calculation of a loop diagram was done here; the check block covers only the line identity.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/development/ward-identities.md",
+   "section": "What was tried and not done",
+   "text": "No calculation of a loop diagram was done here; the check block covers only the line identity."
+  },
+  "question:development:quadratic-gravity-fakeon/ward-identities#2": {
+   "label": "Opened by text search (for \"Ward\", \"WTST\", \"gauge independen\", \"gauge invarian\", \"BRST\", \"Batalin\") and by reading the passages found, not cover to cover. A...",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/development/ward-identities.md",
+   "section": "What was tried and not done",
+   "text": "Opened by text search (for \"Ward\", \"WTST\", \"gauge independen\", \"gauge invarian\", \"BRST\", \"Batalin\") and by reading the passages found, not cover to cover. A proof in a part not matched by those words would have been missed."
+  },
+  "question:development:quadratic-gravity-fakeon/ward-identities#3": {
+   "label": "Not opened: arXiv:2001.01942, 1909.04955 (Λ ≠ 0), 2410.21599, and the reference [3] gives for the identities' general theory (arXiv:1501.06692).",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/development/ward-identities.md",
+   "section": "What was tried and not done",
+   "text": "Not opened: arXiv:2001.01942, 1909.04955 (Λ ≠ 0), 2410.21599, and the reference [3] gives for the identities' general theory (arXiv:1501.06692)."
+  },
+  "question:development:quadratic-gravity-fakeon/ward-identities#4": {
+   "label": "I searched only Anselmi's papers (arXiv listing by author); no independent group's check was looked for.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/development/ward-identities.md",
+   "section": "What was tried and not done",
+   "text": "I searched only Anselmi's papers (arXiv listing by author); no independent group's check was looked for."
+  },
+  "question:development:quadratic-gravity-fakeon/ward-identities#5": {
+   "label": "The project checker was not run; the block runs in my own script.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/development/ward-identities.md",
+   "section": "What was tried and not done",
+   "text": "The project checker was not run; the block runs in my own script."
   },
   "question:development:zero-action-gravity/collapse-exterior#1": {
    "label": "Not computed: the retarded kernel on a collapsing background; the decay law of Step 4, which rests on an analogy; the Weyl-term (spin-2) part of the star's c...",
@@ -6909,11 +6969,11 @@
    "text": "To in-tension: attack 3410 finding that the prescription spoils locality of counterterms at two loops."
   },
   "question:scorecard:quadratic-gravity-fakeon/weinberg-witten#1": {
-   "label": "To partial: the Ward identities of diffeomorphism invariance checked at one loop with the purely-virtual rule, from a source or a development file.",
+   "label": "To reproduces: the real part of a one-loop identity with a χ line (development/ward-identities.md, Step 3), or the three-graviton identity, under the rule.",
    "kind": "question",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/weinberg-witten.md",
    "section": "What would change the verdict",
-   "text": "To partial: the Ward identities of diffeomorphism invariance checked at one loop with the purely-virtual rule, from a source or a development file."
+   "text": "To reproduces: the real part of a one-loop identity with a χ line (development/ward-identities.md, Step 3), or the three-graviton identity, under the rule."
   },
   "question:scorecard:quadratic-gravity-fakeon/weinberg-witten#2": {
    "label": "To in-tension: attack 3410 finding that the prescription breaks them.",
@@ -7426,7 +7486,7 @@
    "path": "proposals/quadratic-gravity-fakeon/scorecard/weinberg-witten.md",
    "label": "quadratic-gravity-fakeon x weinberg-witten",
    "kind": "scorecard",
-   "verdict": "consistent"
+   "verdict": "partial"
   },
   "scorecard:zero-action-gravity/bh-entropy": {
    "path": "proposals/zero-action-gravity/scorecard/bh-entropy.md",
@@ -15060,6 +15120,136 @@
    "to": "test:graviton-spin2"
   },
   {
+   "from": "development:quadratic-gravity-fakeon/ward-identities",
+   "rel": "bears-on",
+   "to": "file:proposals/quadratic-gravity-fakeon/requirements.md"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-identities",
+   "rel": "bears-on",
+   "to": "note:1809.05037"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-identities",
+   "rel": "bears-on",
+   "to": "requirement:6"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-identities",
+   "rel": "bears-on",
+   "to": "scorecard:quadratic-gravity-fakeon/lorentz-violation-photons"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-identities",
+   "rel": "bears-on",
+   "to": "scorecard:quadratic-gravity-fakeon/weinberg-witten"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-identities",
+   "rel": "bears-on",
+   "to": "test:equivalence-principle"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-identities",
+   "rel": "bears-on",
+   "to": "test:lorentz-violation-photons"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-identities",
+   "rel": "bears-on",
+   "to": "test:weinberg-witten"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-identities",
+   "rel": "cites",
+   "to": "paper:1704.07728"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-identities",
+   "rel": "cites",
+   "to": "paper:1801.00915"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-identities",
+   "rel": "cites",
+   "to": "paper:1803.07777"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-identities",
+   "rel": "cites",
+   "to": "paper:1806.03605"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-identities",
+   "rel": "cites",
+   "to": "paper:1809.05037"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-identities",
+   "rel": "cites",
+   "to": "paper:2109.06889"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-identities",
+   "rel": "cites",
+   "to": "paper:2203.02516"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-identities",
+   "rel": "cites",
+   "to": "paper:2207.12401"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-identities",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-identities",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/ward-identities#1"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-identities",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/ward-identities#2"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-identities",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/ward-identities#3"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-identities",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/ward-identities#4"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-identities",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/ward-identities#5"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-identities",
+   "rel": "refers",
+   "to": "note:1809.05037"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-identities",
+   "rel": "refers",
+   "to": "test:equivalence-principle"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-identities",
+   "rel": "refers",
+   "to": "test:lorentz-violation-photons"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-identities",
+   "rel": "refers",
+   "to": "test:weinberg-witten"
+  },
+  {
    "from": "development:zero-action-gravity/collapse-exterior",
    "rel": "bears-on",
    "to": "development:zero-action-gravity/kerr"
@@ -18112,6 +18302,11 @@
   {
    "from": "proposal:fakeon-finite-inputs",
    "rel": "refers",
+   "to": "development:quadratic-gravity-fakeon/ward-identities"
+  },
+  {
+   "from": "proposal:fakeon-finite-inputs",
+   "rel": "refers",
    "to": "proposal:quadratic-gravity-fakeon"
   },
   {
@@ -19490,6 +19685,31 @@
    "to": "proposal:quadratic-gravity-fakeon"
   },
   {
+   "from": "question:development:quadratic-gravity-fakeon/ward-identities#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/ward-identities#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/ward-identities#3",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/ward-identities#4",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/ward-identities#5",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
    "from": "question:development:zero-action-gravity/collapse-exterior#1",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
@@ -20303,6 +20523,11 @@
    "from": "question:scorecard:quadratic-gravity-fakeon/weinberg-witten#1",
    "rel": "on",
    "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:scorecard:quadratic-gravity-fakeon/weinberg-witten#1",
+   "rel": "refers",
+   "to": "development:quadratic-gravity-fakeon/ward-identities"
   },
   {
    "from": "question:scorecard:quadratic-gravity-fakeon/weinberg-witten#2",
@@ -21436,6 +21661,11 @@
   },
   {
    "from": "scorecard:quadratic-gravity-fakeon/weinberg-witten",
+   "rel": "cites",
+   "to": "paper:1803.07777"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/weinberg-witten",
    "rel": "of",
    "to": "proposal:quadratic-gravity-fakeon"
   },
@@ -21453,6 +21683,11 @@
    "from": "scorecard:quadratic-gravity-fakeon/weinberg-witten",
    "rel": "raises",
    "to": "question:scorecard:quadratic-gravity-fakeon/weinberg-witten#2"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/weinberg-witten",
+   "rel": "refers",
+   "to": "development:quadratic-gravity-fakeon/ward-identities"
   },
   {
    "from": "scorecard:quadratic-gravity-fakeon/weinberg-witten",

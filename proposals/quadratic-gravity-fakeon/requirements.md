@@ -13,7 +13,7 @@
 | 3 | Compute the tested quantity for the tested object | **partly** | Computed in an opened source for this theory: r, n_T and the scalar tilt [3, Eq. 7.3] (cell tensor-modes). Computed in the cells at tree level: the static potential with both Yukawa terms (cell inverse-square-short-range); γ(r) (cell gr-limit). Mapped: the one-loop counterterms onto the action's terms (cell one-loop-gravity) | Any of: the two-body one-loop amplitude with the purely-virtual rule; the 220 mode; the photon self-energy |
 | 4 | List every light mode besides the graviton, with mass, coupling and speed | **partly** | None is light. φ: 2.9 × 10¹³ GeV, strength ⅓, range 6.9 × 10⁻³⁰ m. χ: above 7.2 × 10¹² GeV, strength −4/3, no states (cells inverse-square-short-range, graviton-mass) | The list is complete for the action as written; it rests on assumption 2 for m_φ and on a bound for m_χ. Decided by r |
 | 5 | Results on an expanding 4D background with positive Λ | **partly** | Inflating background: spectra and the consistency bound [3]. Late time: de Sitter with any Λ solves the field equations (cell cosmological-constant, Calculation), and carries the massless tensor mode unchanged, with c_T² = 1 − 4εH²/m_χ² at first order off it (`development/late-time-tensor.md`) | Unitarity is shown for Λ = 0 only; [2, Sec. 6] calls it "anomalous" otherwise. Decided by the size of that effect (kill condition 6) and by the tensor wave equation on a late-time background |
-| 6 | Lorentz and diffeomorphism invariance: exact, emergent or broken, shown | **not met** | Said: exact, inputs (rule 1; proposal row 6, "exact by construction"). The action is invariant. Not shown anywhere in the repository, and not found in the parts of [2] opened, that the purely-virtual prescription keeps either symmetry (cell lorentz-violation-photons); microcausality is given up below 9 × 10⁻³⁸ s | A source or development file with the Ward identities under the prescription at one loop, and the prescription's Lorentz invariance |
+| 6 | Lorentz and diffeomorphism invariance: exact, emergent or broken, shown | **partly** | Said: exact, inputs (rule 1). The action is invariant. `development/ward-identities.md` (task 3452), from opened sources: the one-loop absorptive graviton self-energy under the prescription is covariant and gauge independent (arXiv:1803.07777, Eq. 4.8; cell weinberg-witten); the prescription is Lorentz invariant with the loop momentum domain deformed (arXiv:1801.00915, introduction). All orders is an argument (arXiv:2203.02516, Sec. 3); microcausality is given up below 9 × 10⁻³⁸ s | The momentum shift on the deformed domain, or a second one-loop identity with a χ line (the development file's Step 3); attack 3410 |
 | 7 | What a black hole and its states are in its own variables | **not met** | Proposal row 7; cell bh-entropy: Schwarzschild and Kerr are solutions, the Noether charge is A/4G plus a constant, no states | A state space; the high-energy density of states of a weakly coupled field theory of the metric against that of black holes |
 | 8 | Derive black-hole thermodynamics without importing it | **not met** | Proposal row 8, "not derived"; cell hawking-temperature: Hawking's calculation applies unchanged, nothing of the framework's own | The flux or entropy from the framework's rules for the metric's fluctuations |
 | 9 | Hold for the observed matter content | **partly** | The one-loop divergences with any numbers of vectors, fermions and scalars renormalise only f₂ and f₀ [1, Eq. 34]; Standard Model bracket 18.0 (proposal, "Running"; cell one-loop-gravity). No new light field is required | One loop only. The cost of the observed Higgs mass is in `proposals/fakeon-content-cost/proposal.md`: gravity loops add at least (1.1 × 10⁷ GeV)² to its mass term, a tuning of one part in 8 × 10⁹ [1, Eq. 58]; row 9 falls to not met if that is counted as failing. Neutrino masses, dark matter and the stability of the Higgs potential up to m_φ are not examined |
@@ -28,17 +28,17 @@
 
 ## Against the proposal's own line
 
-The proposal's table has partly for 1 to 6 and 9, not met for 7, 8 and 10, and "met in perturbation theory, per [2]" for 11. Two rows are downgraded here. Row 6, partly to **not met**: the symmetries are stated and hold for the action, but nothing shown in the repository or in an opened passage establishes them for the quantised theory with the prescription. Row 11, to **partly**: the cell's power counting is a calculation, the rest is a claim not rechecked. No row is upgraded.
+The proposal's table has partly for 1 to 6 and 9, not met for 7, 8 and 10, and "met in perturbation theory, per [2]" for 11. Two rows were downgraded here. Row 6, partly to not met: the symmetries were stated and held for the action, but nothing established them for the quantised theory with the prescription; task 3452 supplied the one-loop check and row 6 is partly again. Row 11, to **partly**: the cell's power counting is a calculation, the rest is a claim not rechecked. No row is upgraded.
 
-Against `zero-action-gravity` (its table, revision 6): this framework is ahead on 9 and 11 (partly against not met), level on 1, 2, 3, 4, 5, 7 and 10, and behind on 6 and 8 (not met against partly).
+Against `zero-action-gravity` (its table, revision 6): this framework is ahead on 9 and 11 (partly against not met), level on 1 to 7 and 10, and behind on 8 (not met against partly).
 
 ```check
-status = "partly partly partly partly partly no no no partly no partly".split()
-assert len(status) == 11 and status.count("partly") == 7 and status.count("no") == 4
+status = "partly partly partly partly partly partly no no partly no partly".split()
+assert len(status) == 11 and status.count("partly") == 8 and status.count("no") == 3
 zag = "partly partly partly partly partly partly no partly no no no".split()
 ahead = [i + 1 for i in range(11) if status[i] == "partly" and zag[i] == "no"]
 behind = [i + 1 for i in range(11) if status[i] == "no" and zag[i] == "partly"]
-assert ahead == [9, 11] and behind == [6, 8]
+assert ahead == [9, 11] and behind == [8]
 assert abs(133 / 10 + 12 / 5 + 45 / 20 + 4 / 60 - 18.02) < 0.01          # row 9
 ```
 
