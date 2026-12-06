@@ -13,7 +13,7 @@
 - [6]: the spectral index depends on the inflation model and the dispersion relation.
 - [7], detailed balance: gravitational waves are circularly polarised for generic parameters. For r = 0.05 and its γ = 1, they are detectable through temperature–B-mode correlation if its parameter β (the departure from Einstein theory) exceeds 0.2.
 
-**Against the bound.** r depends on the inflaton potential and couplings, so the theory alone doesn't fix it. [4] compares with Planck data before today's limit of 0.036. I haven't checked its curves against that. The r = 0.05 in [7] is an illustration, now excluded as a value.
+**Against the bound.** r depends on the inflaton potential and couplings, so the theory alone doesn't fix it. [4] compares with Planck data before today's limit of 0.036. I haven't checked its curves against that. The r = 0.05 in [7] is an illustration, now excluded as a value. Its detectability condition, |Π| ≳ 0.35(r/0.05)^−0.6 taken from another paper, rises to about 0.43 at r = 0.036, so β must exceed 0.2 by an amount only [7]'s Fig. 2 gives (codinhood's source check, task 4087).
 
 **Against the entry.** Agreement needs a choice of model and parameters, and no conflict was found. Consistent.
 
