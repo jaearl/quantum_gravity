@@ -1978,6 +1978,12 @@
    "opened": true
   },
   {
+   "id": "paper:0706.2050",
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:0707.4026",
    "label": "Jacobson 2007, \"Renormalization and black hole entropy in Loop Quantum Gravity\"",
    "kind": "paper",
@@ -2104,6 +2110,12 @@
    "opened": true
   },
   {
+   "id": "paper:0805.2909",
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:0805.3511",
    "label": "Ashtekar & Wilson-Ewing 2008, \"The covariant entropy bound and loop quantum cosmology\"",
    "kind": "paper",
@@ -2168,6 +2180,12 @@
    "label": "Hořava 2009, \"Quantum gravity at a Lifshitz point\"",
    "kind": "paper",
    "opened": true
+  },
+  {
+   "id": "paper:0902.1487",
+   "label": "",
+   "kind": "paper",
+   "opened": false
   },
   {
    "id": "paper:0902.4630",
@@ -2812,6 +2830,12 @@
    "opened": false
   },
   {
+   "id": "paper:1207.4253",
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:1208.5288",
    "label": "Toma et al. 2012",
    "kind": "paper",
@@ -2838,6 +2862,12 @@
   {
    "id": "paper:1210.8355",
    "label": "Yoon 2016",
+   "kind": "paper",
+   "opened": false
+  },
+  {
+   "id": "paper:1211.0281",
+   "label": "",
    "kind": "paper",
    "opened": false
   },
@@ -3134,6 +3164,12 @@
    "opened": false
   },
   {
+   "id": "paper:1407.3141",
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:1407.3331",
    "label": "Biswas & Okada 2015, \"Towards LHC Physics with Non-local Standard Model\"",
    "kind": "paper",
@@ -3261,6 +3297,12 @@
    "opened": true
   },
   {
+   "id": "paper:1501.06692",
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:1502.00106",
    "label": "Shapiro 2015",
    "kind": "paper",
@@ -3367,6 +3409,12 @@
    "label": "Deser, Kay & Stelle 1977, \"Renormalizability Properties of Supergravity\", Phys. Rev. Lett. 38, 527; reposted as",
    "kind": "paper",
    "opened": true
+  },
+  {
+   "id": "paper:1506.04065",
+   "label": "",
+   "kind": "paper",
+   "opened": false
   },
   {
    "id": "paper:1506.04589",
@@ -3545,6 +3593,12 @@
   {
    "id": "paper:1605.01186",
    "label": "Pradhan 2016",
+   "kind": "paper",
+   "opened": false
+  },
+  {
+   "id": "paper:1606.01250",
+   "label": "",
    "kind": "paper",
    "opened": false
   },
@@ -3785,6 +3839,12 @@
   {
    "id": "paper:1712.06517",
    "label": "Conklin, Holdom & Ren 2018, \"Gravitational wave echoes through new windows\", Phys. Rev. D 98, 044021",
+   "kind": "paper",
+   "opened": false
+  },
+  {
+   "id": "paper:1712.09903",
+   "label": "",
    "kind": "paper",
    "opened": false
   },
@@ -4171,6 +4231,12 @@
    "opened": true
   },
   {
+   "id": "paper:2001.01942",
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:2001.08833",
    "label": "Ashtekar 2020, \"Black Hole evaporation: A Perspective from Loop Quantum Gravity\"",
    "kind": "paper",
@@ -4452,6 +4518,12 @@
    "label": "BICEP/Keck Collaboration 2021, \"BICEP/Keck XIII\", Phys. Rev. Lett. (4 October 2021)",
    "kind": "paper",
    "opened": true
+  },
+  {
+   "id": "paper:2110.06258",
+   "label": "",
+   "kind": "paper",
+   "opened": false
   },
   {
    "id": "paper:2110.10670",
@@ -4755,6 +4827,18 @@
    "opened": false
   },
   {
+   "id": "paper:2308.03832",
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
+  {
+   "id": "paper:2308.09006",
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:2309.00722",
    "label": "Gingrich 2023, \"Quasinormal modes of loop quantum black holes near the Planck scale\"",
    "kind": "paper",
@@ -4895,6 +4979,12 @@
   {
    "id": "paper:2407.07892",
    "label": "Stashko 2024",
+   "kind": "paper",
+   "opened": false
+  },
+  {
+   "id": "paper:2408.00226",
+   "label": "",
    "kind": "paper",
    "opened": false
   },
@@ -5169,6 +5259,12 @@
    "label": "Koch, Laporte & Saueressig 2026",
    "kind": "paper",
    "opened": true
+  },
+  {
+   "id": "paper:2607.10199",
+   "label": "",
+   "kind": "paper",
+   "opened": false
   },
   {
    "id": "paper:2607.14790",
@@ -5534,6 +5630,12 @@
   {
    "id": "paper:gr-qc/9409008",
    "label": "Unruh 1995, \"Dumb Holes and the Effects of High Frequencies on Black Hole Evaporation\"",
+   "kind": "paper",
+   "opened": false
+  },
+  {
+   "id": "paper:gr-qc/9512024",
+   "label": "",
    "kind": "paper",
    "opened": false
   },
@@ -11796,9 +11898,29 @@
    "to": "proposal:cdt-newton-binding"
   },
   {
+   "from": "attack:cdt-newton-binding/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:2102.04492"
+  },
+  {
    "from": "attack:cdt-newton-binding/jaearl-2",
    "rel": "attacks",
    "to": "proposal:cdt-newton-binding"
+  },
+  {
+   "from": "attack:cdt-newton-binding/jaearl-2",
+   "rel": "mentions",
+   "to": "paper:0712.2485"
+  },
+  {
+   "from": "attack:cdt-newton-binding/jaearl-2",
+   "rel": "mentions",
+   "to": "paper:1002.4618"
+  },
+  {
+   "from": "attack:cdt-newton-binding/jaearl-2",
+   "rel": "mentions",
+   "to": "paper:2102.04492"
   },
   {
    "from": "attack:cdt-spherical-force/jaearl-1",
@@ -11971,9 +12093,54 @@
    "to": "proposal:log-neutral-spectrum"
   },
   {
+   "from": "attack:log-neutral-spectrum/codinhood-1-ensemble",
+   "rel": "mentions",
+   "to": "paper:1205.0971"
+  },
+  {
+   "from": "attack:log-neutral-spectrum/codinhood-1-ensemble",
+   "rel": "mentions",
+   "to": "paper:1505.01156"
+  },
+  {
+   "from": "attack:log-neutral-spectrum/codinhood-1-ensemble",
+   "rel": "mentions",
+   "to": "paper:1607.07312"
+  },
+  {
+   "from": "attack:log-neutral-spectrum/codinhood-1-ensemble",
+   "rel": "mentions",
+   "to": "paper:1612.08978"
+  },
+  {
+   "from": "attack:log-neutral-spectrum/codinhood-1-ensemble",
+   "rel": "mentions",
+   "to": "paper:1907.07916"
+  },
+  {
    "from": "attack:log-neutral-spectrum/codinhood-2-prior-work-and-loops",
    "rel": "attacks",
    "to": "proposal:log-neutral-spectrum"
+  },
+  {
+   "from": "attack:log-neutral-spectrum/codinhood-2-prior-work-and-loops",
+   "rel": "mentions",
+   "to": "paper:1607.07312"
+  },
+  {
+   "from": "attack:log-neutral-spectrum/codinhood-2-prior-work-and-loops",
+   "rel": "mentions",
+   "to": "paper:1612.08978"
+  },
+  {
+   "from": "attack:log-neutral-spectrum/codinhood-2-prior-work-and-loops",
+   "rel": "mentions",
+   "to": "paper:1907.07916"
+  },
+  {
+   "from": "attack:log-neutral-spectrum/codinhood-2-prior-work-and-loops",
+   "rel": "mentions",
+   "to": "paper:2110.06258"
   },
   {
    "from": "attack:log-neutral-spectrum/codinhood-3-numerology",
@@ -11987,6 +12154,51 @@
   },
   {
    "from": "attack:one-length/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:0710.1675"
+  },
+  {
+   "from": "attack:one-length/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:1001.2725"
+  },
+  {
+   "from": "attack:one-length/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:1909.08620"
+  },
+  {
+   "from": "attack:one-length/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:2304.03819"
+  },
+  {
+   "from": "attack:one-length/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:2404.11670"
+  },
+  {
+   "from": "attack:one-length/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:2407.03395"
+  },
+  {
+   "from": "attack:one-length/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:gr-qc/0503057"
+  },
+  {
+   "from": "attack:one-length/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:gr-qc/0606065"
+  },
+  {
+   "from": "attack:one-length/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:gr-qc/0703099"
+  },
+  {
+   "from": "attack:one-length/jaearl-1",
    "rel": "uses",
    "to": "number:planck-length"
   },
@@ -11994,6 +12206,31 @@
    "from": "attack:one-length/jaearl-2",
    "rel": "attacks",
    "to": "proposal:one-length"
+  },
+  {
+   "from": "attack:one-length/jaearl-2",
+   "rel": "mentions",
+   "to": "paper:2304.03819"
+  },
+  {
+   "from": "attack:one-length/jaearl-2",
+   "rel": "mentions",
+   "to": "paper:2307.13743"
+  },
+  {
+   "from": "attack:one-length/jaearl-2",
+   "rel": "mentions",
+   "to": "paper:2404.11670"
+  },
+  {
+   "from": "attack:one-length/jaearl-2",
+   "rel": "mentions",
+   "to": "paper:gr-qc/0503057"
+  },
+  {
+   "from": "attack:one-length/jaearl-2",
+   "rel": "mentions",
+   "to": "paper:gr-qc/0606065"
   },
   {
    "from": "attack:one-length/jaearl-3",
@@ -12024,6 +12261,31 @@
    "from": "attack:rotating-ringdown-estimate/jaearl-1",
    "rel": "attacks",
    "to": "proposal:rotating-ringdown-estimate"
+  },
+  {
+   "from": "attack:rotating-ringdown-estimate/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:2404.07589"
+  },
+  {
+   "from": "attack:rotating-ringdown-estimate/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:2408.00226"
+  },
+  {
+   "from": "attack:rotating-ringdown-estimate/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:2504.21460"
+  },
+  {
+   "from": "attack:rotating-ringdown-estimate/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:2607.10199"
+  },
+  {
+   "from": "attack:rotating-ringdown-estimate/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:hep-th/0002196"
   },
   {
    "from": "attack:rotating-ringdown-estimate/jaearl-1",
@@ -12066,6 +12328,11 @@
    "to": "proposal:rotating-ringdown-estimate"
   },
   {
+   "from": "attack:rotating-ringdown-estimate/jaearl-3",
+   "rel": "mentions",
+   "to": "paper:1207.4253"
+  },
+  {
    "from": "attack:ww-asymptotic-safety/jaearl-2",
    "rel": "attacks",
    "to": "proposal:ww-asymptotic-safety"
@@ -12102,6 +12369,11 @@
   },
   {
    "from": "attack:zero-action-gravity/codinhood-2",
+   "rel": "mentions",
+   "to": "paper:1203.2034"
+  },
+  {
+   "from": "attack:zero-action-gravity/codinhood-2",
    "rel": "refers",
    "to": "test:graviton-spin2"
   },
@@ -12109,6 +12381,26 @@
    "from": "attack:zero-action-gravity/codinhood-3",
    "rel": "attacks",
    "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "attack:zero-action-gravity/codinhood-3",
+   "rel": "mentions",
+   "to": "paper:1202.1859"
+  },
+  {
+   "from": "attack:zero-action-gravity/codinhood-3",
+   "rel": "mentions",
+   "to": "paper:1311.2898"
+  },
+  {
+   "from": "attack:zero-action-gravity/codinhood-3",
+   "rel": "mentions",
+   "to": "paper:1409.2509"
+  },
+  {
+   "from": "attack:zero-action-gravity/codinhood-3",
+   "rel": "mentions",
+   "to": "paper:1512.07600"
   },
   {
    "from": "attack:zero-action-gravity/codinhood-3",
@@ -12127,6 +12419,11 @@
   },
   {
    "from": "attack:zero-action-gravity/codinhood-4",
+   "rel": "mentions",
+   "to": "paper:1203.2034"
+  },
+  {
+   "from": "attack:zero-action-gravity/codinhood-4",
    "rel": "refers",
    "to": "test:equivalence-principle"
   },
@@ -12142,6 +12439,16 @@
   },
   {
    "from": "attack:zero-action-gravity/codinhood-5",
+   "rel": "mentions",
+   "to": "paper:0805.2909"
+  },
+  {
+   "from": "attack:zero-action-gravity/codinhood-5",
+   "rel": "mentions",
+   "to": "paper:1712.09903"
+  },
+  {
+   "from": "attack:zero-action-gravity/codinhood-5",
    "rel": "uses",
    "to": "number:zag-metric-loop-g"
   },
@@ -12149,6 +12456,16 @@
    "from": "attack:zero-action-gravity/codinhood-6",
    "rel": "attacks",
    "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "attack:zero-action-gravity/codinhood-6",
+   "rel": "mentions",
+   "to": "paper:1403.4226"
+  },
+  {
+   "from": "attack:zero-action-gravity/codinhood-6",
+   "rel": "mentions",
+   "to": "paper:gr-qc/9512024"
   },
   {
    "from": "attack:zero-action-gravity/codinhood-6",
@@ -12159,6 +12476,31 @@
    "from": "attack:zero-action-gravity/codinhood-7",
    "rel": "attacks",
    "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "attack:zero-action-gravity/codinhood-7",
+   "rel": "mentions",
+   "to": "paper:0706.2050"
+  },
+  {
+   "from": "attack:zero-action-gravity/codinhood-7",
+   "rel": "mentions",
+   "to": "paper:1211.0281"
+  },
+  {
+   "from": "attack:zero-action-gravity/codinhood-7",
+   "rel": "mentions",
+   "to": "paper:1407.3141"
+  },
+  {
+   "from": "attack:zero-action-gravity/codinhood-7",
+   "rel": "mentions",
+   "to": "paper:1506.04065"
+  },
+  {
+   "from": "attack:zero-action-gravity/codinhood-7",
+   "rel": "mentions",
+   "to": "paper:1807.06209"
   },
   {
    "from": "attack:zero-action-gravity/codinhood-7",
@@ -14667,6 +15009,11 @@
   },
   {
    "from": "cell:horava-lifshitz/cosmological-constant",
+   "rel": "mentions",
+   "to": "paper:1007.5199"
+  },
+  {
+   "from": "cell:horava-lifshitz/cosmological-constant",
    "rel": "of",
    "to": "approach:horava-lifshitz"
   },
@@ -14877,6 +15224,11 @@
   },
   {
    "from": "cell:horava-lifshitz/graviton-mass",
+   "rel": "mentions",
+   "to": "paper:2603.19020"
+  },
+  {
+   "from": "cell:horava-lifshitz/graviton-mass",
    "rel": "of",
    "to": "approach:horava-lifshitz"
   },
@@ -15024,6 +15376,11 @@
    "from": "cell:horava-lifshitz/hawking-temperature",
    "rel": "cites",
    "to": "paper:2310.01472"
+  },
+  {
+   "from": "cell:horava-lifshitz/hawking-temperature",
+   "rel": "mentions",
+   "to": "paper:1110.2195"
   },
   {
    "from": "cell:horava-lifshitz/hawking-temperature",
@@ -15244,6 +15601,11 @@
    "from": "cell:horava-lifshitz/newton-quantum-correction",
    "rel": "cites",
    "to": "paper:2411.13574"
+  },
+  {
+   "from": "cell:horava-lifshitz/newton-quantum-correction",
+   "rel": "mentions",
+   "to": "paper:2103.00929"
   },
   {
    "from": "cell:horava-lifshitz/newton-quantum-correction",
@@ -16974,6 +17336,11 @@
    "from": "cell:non-commutative-geometry/one-loop-gravity",
    "rel": "cites",
    "to": "paper:hep-th/9606001"
+  },
+  {
+   "from": "cell:non-commutative-geometry/one-loop-gravity",
+   "rel": "mentions",
+   "to": "paper:hep-th/0610241"
   },
   {
    "from": "cell:non-commutative-geometry/one-loop-gravity",
@@ -19712,6 +20079,21 @@
   },
   {
    "from": "development:quadratic-gravity-fakeon/ward-identities",
+   "rel": "mentions",
+   "to": "paper:1501.06692"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-identities",
+   "rel": "mentions",
+   "to": "paper:2001.01942"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-identities",
+   "rel": "mentions",
+   "to": "paper:2308.09006"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-identities",
    "rel": "of",
    "to": "proposal:quadratic-gravity-fakeon"
   },
@@ -20967,6 +21349,11 @@
   },
   {
    "from": "development:zero-action-gravity/kerr",
+   "rel": "mentions",
+   "to": "paper:1704.00261"
+  },
+  {
+   "from": "development:zero-action-gravity/kerr",
    "rel": "of",
    "to": "proposal:zero-action-gravity"
   },
@@ -21499,6 +21886,11 @@
    "from": "development:zero-action-gravity/ringdown-kappa",
    "rel": "cites",
    "to": "paper:hep-th/9404187"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-kappa",
+   "rel": "mentions",
+   "to": "paper:0902.1487"
   },
   {
    "from": "development:zero-action-gravity/ringdown-kappa",
@@ -22162,6 +22554,11 @@
   },
   {
    "from": "file:project/platform-friction.md",
+   "rel": "mentions",
+   "to": "paper:0805.2909"
+  },
+  {
+   "from": "file:project/platform-friction.md",
    "rel": "refers",
    "to": "cell:supergravity/gr-limit"
   },
@@ -22199,6 +22596,56 @@
    "from": "file:project/start-here.md",
    "rel": "refers",
    "to": "test:gw-speed"
+  },
+  {
+   "from": "file:proposals/entire-form-factor-gravity/requirements.md",
+   "rel": "mentions",
+   "to": "paper:1107.2403"
+  },
+  {
+   "from": "file:proposals/entire-form-factor-gravity/requirements.md",
+   "rel": "mentions",
+   "to": "paper:1110.5249"
+  },
+  {
+   "from": "file:proposals/entire-form-factor-gravity/requirements.md",
+   "rel": "mentions",
+   "to": "paper:1502.00106"
+  },
+  {
+   "from": "file:proposals/entire-form-factor-gravity/requirements.md",
+   "rel": "mentions",
+   "to": "paper:1503.00261"
+  },
+  {
+   "from": "file:proposals/entire-form-factor-gravity/requirements.md",
+   "rel": "mentions",
+   "to": "paper:1503.05568"
+  },
+  {
+   "from": "file:proposals/entire-form-factor-gravity/requirements.md",
+   "rel": "mentions",
+   "to": "paper:1506.04589"
+  },
+  {
+   "from": "file:proposals/entire-form-factor-gravity/requirements.md",
+   "rel": "mentions",
+   "to": "paper:1602.08475"
+  },
+  {
+   "from": "file:proposals/entire-form-factor-gravity/requirements.md",
+   "rel": "mentions",
+   "to": "paper:1604.01989"
+  },
+  {
+   "from": "file:proposals/entire-form-factor-gravity/requirements.md",
+   "rel": "mentions",
+   "to": "paper:1606.01250"
+  },
+  {
+   "from": "file:proposals/entire-form-factor-gravity/requirements.md",
+   "rel": "mentions",
+   "to": "paper:1803.08827"
   },
   {
    "from": "file:proposals/entire-form-factor-gravity/requirements.md",
@@ -22247,8 +22694,43 @@
   },
   {
    "from": "file:proposals/log-neutral-spectrum/coefficient.py",
+   "rel": "mentions",
+   "to": "paper:1205.0971"
+  },
+  {
+   "from": "file:proposals/log-neutral-spectrum/coefficient.py",
    "rel": "of",
    "to": "proposal:log-neutral-spectrum"
+  },
+  {
+   "from": "file:proposals/quadratic-gravity-fakeon/requirements.md",
+   "rel": "mentions",
+   "to": "paper:1403.4226"
+  },
+  {
+   "from": "file:proposals/quadratic-gravity-fakeon/requirements.md",
+   "rel": "mentions",
+   "to": "paper:1704.07728"
+  },
+  {
+   "from": "file:proposals/quadratic-gravity-fakeon/requirements.md",
+   "rel": "mentions",
+   "to": "paper:1801.00915"
+  },
+  {
+   "from": "file:proposals/quadratic-gravity-fakeon/requirements.md",
+   "rel": "mentions",
+   "to": "paper:1803.07777"
+  },
+  {
+   "from": "file:proposals/quadratic-gravity-fakeon/requirements.md",
+   "rel": "mentions",
+   "to": "paper:2005.10293"
+  },
+  {
+   "from": "file:proposals/quadratic-gravity-fakeon/requirements.md",
+   "rel": "mentions",
+   "to": "paper:2203.02516"
   },
   {
    "from": "file:proposals/quadratic-gravity-fakeon/requirements.md",
@@ -22289,6 +22771,21 @@
    "from": "file:proposals/quadratic-gravity-fakeon/requirements.md",
    "rel": "refers",
    "to": "synthesis:requirements"
+  },
+  {
+   "from": "file:proposals/zero-action-gravity/kernel_poles.py",
+   "rel": "mentions",
+   "to": "paper:1203.2034"
+  },
+  {
+   "from": "file:proposals/zero-action-gravity/kernel_poles.py",
+   "rel": "mentions",
+   "to": "paper:1311.2898"
+  },
+  {
+   "from": "file:proposals/zero-action-gravity/kernel_poles.py",
+   "rel": "mentions",
+   "to": "paper:1501.05848"
   },
   {
    "from": "file:proposals/zero-action-gravity/kernel_poles.py",
@@ -22399,6 +22896,11 @@
    "from": "note:1205.0971",
    "rel": "cites",
    "to": "paper:1205.0971"
+  },
+  {
+   "from": "note:1205.0971",
+   "rel": "mentions",
+   "to": "paper:1907.07916"
   },
   {
    "from": "note:1205.0971",
@@ -22607,6 +23109,16 @@
   },
   {
    "from": "note:1911.02967",
+   "rel": "mentions",
+   "to": "paper:2004.06810"
+  },
+  {
+   "from": "note:1911.02967",
+   "rel": "mentions",
+   "to": "paper:2606.21522"
+  },
+  {
+   "from": "note:1911.02967",
    "rel": "notes",
    "to": "paper:1911.02967"
   },
@@ -22669,6 +23181,11 @@
    "from": "note:2606.21522",
    "rel": "cites",
    "to": "paper:2606.21522"
+  },
+  {
+   "from": "note:2606.21522",
+   "rel": "mentions",
+   "to": "paper:1911.02967"
   },
   {
    "from": "note:2606.21522",
@@ -23677,6 +24194,11 @@
   },
   {
    "from": "proposal:frg-two-loop-log",
+   "rel": "mentions",
+   "to": "paper:2509.07058"
+  },
+  {
+   "from": "proposal:frg-two-loop-log",
    "rel": "raises",
    "to": "question:proposal:frg-two-loop-log#1"
   },
@@ -24192,6 +24714,16 @@
   },
   {
    "from": "proposal:ringdown-one-loop-constant",
+   "rel": "mentions",
+   "to": "paper:2308.03832"
+  },
+  {
+   "from": "proposal:ringdown-one-loop-constant",
+   "rel": "mentions",
+   "to": "paper:2511.11726"
+  },
+  {
+   "from": "proposal:ringdown-one-loop-constant",
    "rel": "raises",
    "to": "question:proposal:ringdown-one-loop-constant#1"
   },
@@ -24299,6 +24831,11 @@
    "from": "proposal:rotating-ringdown-estimate",
    "rel": "cites",
    "to": "paper:hep-th/0002196"
+  },
+  {
+   "from": "proposal:rotating-ringdown-estimate",
+   "rel": "mentions",
+   "to": "paper:1705.05928"
   },
   {
    "from": "proposal:rotating-ringdown-estimate",
@@ -28572,6 +29109,11 @@
   },
   {
    "from": "scorecard:quadratic-gravity-fakeon/equivalence-principle",
+   "rel": "mentions",
+   "to": "paper:1803.07777"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/equivalence-principle",
    "rel": "of",
    "to": "proposal:quadratic-gravity-fakeon"
   },
@@ -28997,6 +29539,11 @@
   },
   {
    "from": "scorecard:quadratic-gravity-fakeon/lorentz-violation-photons",
+   "rel": "mentions",
+   "to": "paper:1801.00915"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/lorentz-violation-photons",
    "rel": "of",
    "to": "proposal:quadratic-gravity-fakeon"
   },
@@ -29034,6 +29581,11 @@
    "from": "scorecard:quadratic-gravity-fakeon/lorentz-violation-photons",
    "rel": "refers",
    "to": "test:lorentz-violation-photons"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/newton-quantum-correction",
+   "rel": "mentions",
+   "to": "paper:1809.05037"
   },
   {
    "from": "scorecard:quadratic-gravity-fakeon/newton-quantum-correction",
@@ -30349,6 +30901,11 @@
    "from": "scorecard:zero-action-gravity/two-loop-divergence",
    "rel": "uses",
    "to": "qg:seeley_dewitt"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/weinberg-witten",
+   "rel": "mentions",
+   "to": "paper:1409.2509"
   },
   {
    "from": "scorecard:zero-action-gravity/weinberg-witten",

@@ -13,7 +13,7 @@ python scripts/trace.py proposals/zero-action-gravity/proposal.md
 python scripts/trace.py number:zag-metric-loop-g
 ```
 
-Counts: 8 approach, 29 attack, 144 cell, 47 development, 19 file, 23 note, 12 number, 678 paper, 30 proposal, 7 qg, 494 question, 11 requirement, 64 scorecard, 19 synthesis, 18 test; 3981 links.
+Counts: 8 approach, 29 attack, 144 cell, 47 development, 19 file, 23 note, 12 number, 695 paper, 30 proposal, 7 qg, 494 question, 11 requirement, 64 scorecard, 19 synthesis, 18 test; 4072 links.
 
 ## Numbers
 
@@ -43,25 +43,25 @@ Papers by the number of files that cite them. A challenge to one of these reache
 | Paper | Cited by | Reading note |
 |---|---|---|
 | arXiv:1905.08669, [L] Loll 2019, "Quantum Gravity from Causal Dynamical Triangulations: A Review" | 20 | `sources/notes/1905.08669.md` |
-| arXiv:2004.06810, Bonanno, Eichhorn, Gies, Pawlowski, Percacci, Reuter, Saueressig & Vacca 2020, "Critical reflections on asymptotically safe gravity" | 19 | `sources/notes/2004.06810.md` |
+| arXiv:2004.06810, Bonanno, Eichhorn, Gies, Pawlowski, Percacci, Reuter, Saueressig & Vacca 2020, "Critical reflections on asymptotically safe gravity" | 20 | `sources/notes/2004.06810.md` |
 | arXiv:1903.11544, Surya 2019, "The causal set approach to quantum gravity", Living Rev. Relativ | 17 | `sources/notes/1903.11544.md` |
+| arXiv:1205.0971, Sen 2012, "Logarithmic Corrections to Schwarzschild and Other Non-extremal Black Hole Entropy in Different Dimensions", JHEP04(2013)156 | 13 | `sources/notes/1205.0971.md` |
+| arXiv:1704.07728, Anselmi 2017, "On the quantum field theory of the gravitational interactions" | 13 | - |
 | arXiv:2604.05641, Ambjørn & Loll 2026, "Causal Dynamical Triangulations: New Lattice Theory of Quantum Gravity" | 13 | `sources/notes/2604.05641.md` |
 | arXiv:0704.0777, Green, Ooguri & Schwarz 2007, "Decoupling Supergravity from the Superstring" | 12 | - |
-| arXiv:1704.07728, Anselmi 2017, "On the quantum field theory of the gravitational interactions" | 12 | - |
+| arXiv:2606.21522, Eichhorn 2026, "Asymptotically safe quantum gravity and its phenomenology -- a review" | 12 | `sources/notes/2606.21522.md` |
 | arXiv:0904.0453, Jenkins 2009, "Constraints on emergent gravity" | 11 | `sources/notes/0904.0453.md` |
-| arXiv:1205.0971, Sen 2012, "Logarithmic Corrections to Schwarzschild and Other Non-extremal Black Hole Entropy in Different Dimensions", JHEP04(2013)156 | 11 | `sources/notes/1205.0971.md` |
-| arXiv:2606.21522, Eichhorn 2026, "Asymptotically safe quantum gravity and its phenomenology -- a review" | 11 | `sources/notes/2606.21522.md` |
+| arXiv:1911.02967, Donoghue 2020, "A Critique of the Asymptotic Safety Program", Frontiers in Physics 8, 56 | 11 | `sources/notes/1911.02967.md` |
 | arXiv:hep-th/0303185, Smolin 2003, "How far are we from the quantum theory of gravity?" | 11 | `sources/notes/hep-th_0303185.md` |
 | arXiv:1311.2938, McGady & Rodina 2014, "Higher-spin massless S-matrices in four-dimensions" | 10 | `sources/notes/1311.2938.md` |
-| arXiv:1911.02967, Donoghue 2020, "A Critique of the Asymptotic Safety Program", Frontiers in Physics 8, 56 | 10 | `sources/notes/1911.02967.md` |
+| arXiv:1809.05037, Anselmi 2018, "Fakeons, microcausality and the classical limit of quantum gravity" | 10 | `sources/notes/1809.05037.md` |
 | arXiv:1012.4707, Rovelli 2010, "Loop quantum gravity: the first twenty five years" | 9 | `sources/notes/1012.4707.md` |
-| arXiv:1809.05037, Anselmi 2018, "Fakeons, microcausality and the classical limit of quantum gravity" | 9 | `sources/notes/1809.05037.md` |
+| arXiv:2005.10293, Anselmi, Bianchi & Piva 2020, "Predictions of quantum gravity in inflationary cosmology: effects of the Weyl-squared term" | 9 | - |
+| arXiv:1002.4618, Khavkine, Loll & Reska 2010, "Coupling a Point-Like Mass to Quantum Gravity with Causal Dynamical Triangulations" | 8 | `sources/notes/1002.4618.md` |
+| arXiv:1203.2034, `proposals/zero-action-gravity/proposal.md` (revision 4; its source [14], Codello & Zanusso 2012 | 8 | - |
 | arXiv:1403.1622, Aslanbeigi, Saravani & Sorkin 2014, "Generalized Causal Set d'Alembertians" | 8 | `sources/notes/1403.1622.md` |
-| arXiv:2005.10293, Anselmi, Bianchi & Piva 2020, "Predictions of quantum gravity in inflationary cosmology: effects of the Weyl-squared term" | 8 | - |
+| arXiv:2404.11670, Homsak & Veroni 2024, "Boltzmannian state counting for black hole entropy in Causal Set Theory" | 8 | - |
 | arXiv:hep-th/0501114, Nicolai, Peeters & Zamaklar 2005, "Loop quantum gravity: an outside view" | 8 | `sources/notes/hep-th_0501114.md` |
-| arXiv:0908.0333, Tong 2009, "Lectures on String Theory" | 7 | - |
-| arXiv:1002.4618, Khavkine, Loll & Reska 2010, "Coupling a Point-Like Mass to Quantum Gravity with Causal Dynamical Triangulations" | 7 | `sources/notes/1002.4618.md` |
-| arXiv:1711.08845, Emir Gümrükçüoğlu, Saravani & Sotiriou 2018, "Hořava Gravity after GW170817", Phys. Rev. D 97, 024032 | 7 | - |
 
 ## Frameworks
 

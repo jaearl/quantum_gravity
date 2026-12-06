@@ -15,7 +15,8 @@ map/README.md by hand.
 Nodes: test, approach, cell (approach x test), synthesis, proposal, attack, development,
 scorecard (framework x test), note, paper (arXiv id), qg (module), number, file (anything else).
 Edges: on (a cell, synthesis file or scorecard cell is about a test), of (a cell is of an approach;
-a scorecard cell or development file is of a proposal), attacks, cites, notes (a reading note is
+a scorecard cell or development file is of a proposal), attacks, cites (an arXiv id in a file's
+Sources section), mentions (an arXiv id elsewhere in its text), notes (a reading note is
 about a paper), refers (a file names another by path), uses (a file imports qg or states a
 registered number), source (where a number comes from).
 
@@ -193,6 +194,17 @@ def build_graph() -> tuple[dict, list[str]]:
                 if len(label) > len(paper["label"]):
                     paper["label"] = label[:160]
                 edges.add((nid, "cites", pid))
+    # papers named outside the Sources section (attacks without one, development files citing in the text)
+    for nid, text in texts.items():
+        if nodes[nid]["kind"] == "qg":
+            continue
+        for ident in set(ARXIV.findall(text)):
+            ident = ident.lower() if "/" in ident else ident
+            pid = f"paper:{ident}"
+            if (nid, "cites", pid) in edges:
+                continue
+            nodes.setdefault(pid, {"label": "", "kind": "paper", "opened": False})
+            edges.add((nid, "mentions", pid))
     for stem, nid in notes.items():
         ident = stem.replace("_", "/")
         pid = f"paper:{ident}"
