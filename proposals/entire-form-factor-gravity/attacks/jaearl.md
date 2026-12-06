@@ -18,7 +18,7 @@ Attacker: jaearl (not the author). How fatal: **needs a change.** Outcome needs-
 - even in a finite theory, massive matter leaves "sub-logarithmic contributions" that "can not be canceled by the QG part", and "Starting from the second loop" higher powers of the logarithm;
 - for pure gravity the same is expected, but "explicit results … are not available".
 
-It is an argument, not a theorem, written for the exponential only. On the poles' nature [1, Sec. 2]: "We postpone the discussion".
+An argument, not a theorem, for the exponential only. On the poles' nature [1, Sec. 2]: "We postpone the discussion".
 
 ## 2. Is it the class or the choice of H? (target 1)
 
