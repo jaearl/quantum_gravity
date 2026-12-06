@@ -6244,6 +6244,76 @@
    "section": "What would kill it",
    "text": "Gravity shown unable to entangle two masses."
   },
+  "question:scorecard:quadratic-gravity-fakeon/graviton-spin2#1": {
+   "label": "To partial: the tree-level soft factor for emission from a scalar, a fermion and a graviton in this action, showing that the R² and C² vertices vanish as q → 0.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/graviton-spin2.md",
+   "section": "What would change the verdict",
+   "text": "To partial: the tree-level soft factor for emission from a scalar, a fermion and a graviton in this action, showing that the R² and C² vertices vanish as q → 0."
+  },
+  "question:scorecard:quadratic-gravity-fakeon/graviton-spin2#2": {
+   "label": "To in-tension: attack 3410 showing χ appears in a cut, or that Lorentz invariance of the S matrix fails; a non-zero cosmological constant spoiling the flat-s...",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/graviton-spin2.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: attack 3410 showing χ appears in a cut, or that Lorentz invariance of the S matrix fails; a non-zero cosmological constant spoiling the flat-space S matrix at a level its size does not suppress."
+  },
+  "question:scorecard:quadratic-gravity-fakeon/one-loop-gravity#1": {
+   "label": "To reproduces: a development file with the one-loop amplitude for two matter particles exchanging gravitons in this theory, its divergence absorbed and its l...",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/one-loop-gravity.md",
+   "section": "What would change the verdict",
+   "text": "To reproduces: a development file with the one-loop amplitude for two matter particles exchanging gravitons in this theory, its divergence absorbed and its ln(−q²) terms shown equal to general relativity's below m_χ."
+  },
+  "question:scorecard:quadratic-gravity-fakeon/one-loop-gravity#2": {
+   "label": "To in-tension: attack 3410 showing that the prescription changes the one-loop divergences or breaks a Ward identity.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/one-loop-gravity.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: attack 3410 showing that the prescription changes the one-loop divergences or breaks a Ward identity."
+  },
+  "question:scorecard:quadratic-gravity-fakeon/tensor-modes#1": {
+   "label": "To reproduces: a development file re-deriving the tensor and scalar mode equations of [1] from the action with the purely-virtual projection, to the next ord...",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/tensor-modes.md",
+   "section": "What would change the verdict",
+   "text": "To reproduces: a development file re-deriving the tensor and scalar mode equations of [1] from the action with the purely-virtual projection, to the next order in 1/N, with the check that the bound m_χ > m_φ/4 follows."
+  },
+  "question:scorecard:quadratic-gravity-fakeon/tensor-modes#2": {
+   "label": "To consistent: a reviewer's strict reading, above.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/tensor-modes.md",
+   "section": "What would change the verdict",
+   "text": "To consistent: a reviewer's strict reading, above."
+  },
+  "question:scorecard:quadratic-gravity-fakeon/tensor-modes#3": {
+   "label": "To in-tension: a detection of r above 12/N² (0.0046 for N ≥ 51), or n_T ≠ −r/8; attack 3411 failing the window.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/tensor-modes.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: a detection of r above 12/N² (0.0046 for N ≥ 51), or n_T ≠ −r/8; attack 3411 failing the window."
+  },
+  "question:scorecard:quadratic-gravity-fakeon/two-loop-divergence#1": {
+   "label": "To reproduces: the two-loop identical-helicity four-graviton amplitude of this theory below m_χ, with its logarithm's coefficient shown equal to −K(N_b − N_f...",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/two-loop-divergence.md",
+   "section": "What would change the verdict",
+   "text": "To reproduces: the two-loop identical-helicity four-graviton amplitude of this theory below m_χ, with its logarithm's coefficient shown equal to −K(N_b − N_f)/8 and μ replaced by the heavy masses."
+  },
+  "question:scorecard:quadratic-gravity-fakeon/two-loop-divergence#2": {
+   "label": "To consistent: a reviewer requiring the all-orders proof to be opened.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/two-loop-divergence.md",
+   "section": "What would change the verdict",
+   "text": "To consistent: a reviewer requiring the all-orders proof to be opened."
+  },
+  "question:scorecard:quadratic-gravity-fakeon/two-loop-divergence#3": {
+   "label": "To in-tension: attack 3410 finding that the prescription spoils locality of counterterms at two loops.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/two-loop-divergence.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: attack 3410 finding that the prescription spoils locality of counterterms at two loops."
+  },
   "question:scorecard:zero-action-gravity/bh-entropy#1": {
    "label": "Up to reproduces: the unimodular metric determinants evaluated on the cone giving −16; and a state space in which the contact terms are counted (edge modes),...",
    "kind": "question",
@@ -6641,6 +6711,30 @@
    "label": "requirement 9",
    "kind": "requirement",
    "path": "synthesis/requirements.md"
+  },
+  "scorecard:quadratic-gravity-fakeon/graviton-spin2": {
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/graviton-spin2.md",
+   "label": "quadratic-gravity-fakeon x graviton-spin2",
+   "kind": "scorecard",
+   "verdict": "consistent"
+  },
+  "scorecard:quadratic-gravity-fakeon/one-loop-gravity": {
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/one-loop-gravity.md",
+   "label": "quadratic-gravity-fakeon x one-loop-gravity",
+   "kind": "scorecard",
+   "verdict": "partial"
+  },
+  "scorecard:quadratic-gravity-fakeon/tensor-modes": {
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/tensor-modes.md",
+   "label": "quadratic-gravity-fakeon x tensor-modes",
+   "kind": "scorecard",
+   "verdict": "partial"
+  },
+  "scorecard:quadratic-gravity-fakeon/two-loop-divergence": {
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/two-loop-divergence.md",
+   "label": "quadratic-gravity-fakeon x two-loop-divergence",
+   "kind": "scorecard",
+   "verdict": "partial"
   },
   "scorecard:zero-action-gravity/bh-entropy": {
    "path": "proposals/zero-action-gravity/scorecard/bh-entropy.md",
@@ -18509,6 +18603,56 @@
    "to": "requirement:7"
   },
   {
+   "from": "question:scorecard:quadratic-gravity-fakeon/graviton-spin2#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:scorecard:quadratic-gravity-fakeon/graviton-spin2#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:scorecard:quadratic-gravity-fakeon/one-loop-gravity#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:scorecard:quadratic-gravity-fakeon/one-loop-gravity#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:scorecard:quadratic-gravity-fakeon/tensor-modes#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:scorecard:quadratic-gravity-fakeon/tensor-modes#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:scorecard:quadratic-gravity-fakeon/tensor-modes#3",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:scorecard:quadratic-gravity-fakeon/two-loop-divergence#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:scorecard:quadratic-gravity-fakeon/two-loop-divergence#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:scorecard:quadratic-gravity-fakeon/two-loop-divergence#3",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
    "from": "question:scorecard:zero-action-gravity/bh-entropy#1",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
@@ -18762,6 +18906,216 @@
    "from": "question:scorecard:zero-action-gravity/weinberg-witten#3",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/graviton-spin2",
+   "rel": "cites",
+   "to": "paper:1704.07728"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/graviton-spin2",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/graviton-spin2",
+   "rel": "on",
+   "to": "test:graviton-spin2"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/graviton-spin2",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/graviton-spin2#1"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/graviton-spin2",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/graviton-spin2#2"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/graviton-spin2",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/graviton-spin2",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/graviton-spin2",
+   "rel": "refers",
+   "to": "synthesis:graviton-spin2"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/graviton-spin2",
+   "rel": "refers",
+   "to": "test:graviton-spin2"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/one-loop-gravity",
+   "rel": "cites",
+   "to": "paper:1403.4226"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/one-loop-gravity",
+   "rel": "cites",
+   "to": "paper:1704.07728"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/one-loop-gravity",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/one-loop-gravity",
+   "rel": "on",
+   "to": "test:one-loop-gravity"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/one-loop-gravity",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/one-loop-gravity#1"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/one-loop-gravity",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/one-loop-gravity#2"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/one-loop-gravity",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/one-loop-gravity",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/one-loop-gravity",
+   "rel": "refers",
+   "to": "synthesis:one-loop-gravity"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/one-loop-gravity",
+   "rel": "refers",
+   "to": "test:one-loop-gravity"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/one-loop-gravity",
+   "rel": "uses",
+   "to": "number:one-loop-scalar-coefficient"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/tensor-modes",
+   "rel": "cites",
+   "to": "paper:2005.10293"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/tensor-modes",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/tensor-modes",
+   "rel": "on",
+   "to": "test:tensor-modes"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/tensor-modes",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/tensor-modes#1"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/tensor-modes",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/tensor-modes#2"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/tensor-modes",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/tensor-modes#3"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/tensor-modes",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/tensor-modes",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/tensor-modes",
+   "rel": "refers",
+   "to": "scorecard:zero-action-gravity/tensor-modes"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/tensor-modes",
+   "rel": "refers",
+   "to": "synthesis:tensor-modes"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/tensor-modes",
+   "rel": "refers",
+   "to": "test:tensor-modes"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/tensor-modes",
+   "rel": "uses",
+   "to": "number:tensor-to-scalar-bound"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/two-loop-divergence",
+   "rel": "cites",
+   "to": "paper:1704.07728"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/two-loop-divergence",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/two-loop-divergence",
+   "rel": "on",
+   "to": "test:two-loop-divergence"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/two-loop-divergence",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/two-loop-divergence#1"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/two-loop-divergence",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/two-loop-divergence#2"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/two-loop-divergence",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/two-loop-divergence#3"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/two-loop-divergence",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/two-loop-divergence",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/two-loop-divergence",
+   "rel": "refers",
+   "to": "synthesis:two-loop-divergence"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/two-loop-divergence",
+   "rel": "refers",
+   "to": "test:two-loop-divergence"
   },
   {
    "from": "scorecard:zero-action-gravity/bh-entropy",
