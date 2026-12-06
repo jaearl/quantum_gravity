@@ -74,6 +74,14 @@
    "route": "none"
   },
   {
+   "id": "attack:cdt-newton-binding/jaearl-1",
+   "path": "proposals/cdt-newton-binding/attacks/jaearl-1.md",
+   "label": "Attack: the observable on a causal triangulation",
+   "kind": "attack",
+   "outcome": "",
+   "route": ""
+  },
+  {
    "id": "attack:cdt-newton-binding/jaearl-2",
    "path": "proposals/cdt-newton-binding/attacks/jaearl-2.md",
    "label": "CDT binding design: curvature radius and usable time",
@@ -9674,6 +9682,11 @@
    "from": "attack:birefringence-separator/jaearl-3",
    "rel": "refers",
    "to": "cell:string-theory/bh-entropy"
+  },
+  {
+   "from": "attack:cdt-newton-binding/jaearl-1",
+   "rel": "attacks",
+   "to": "proposal:cdt-newton-binding"
   },
   {
    "from": "attack:cdt-newton-binding/jaearl-2",
