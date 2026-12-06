@@ -3,7 +3,7 @@
 - id: zero-action-gravity
 - kind: framework
 - status: speculative
-- revision: 5 (accepted development files folded in; task 3193)
+- revision: 6 (task 3357)
 
 ## The idea
 Take the metric as a field with no action of its own: no Einstein term, no cosmological term, no curvature-squared terms. Matter fields are quantised on it with one covariant short-distance cutoff ℓ, and their loops generate every gravitational coupling. This is Sakharov's induced gravity [1, 11] as pregeometry gave it [12], with the volume element fixed, read as an expansion in the number of light species. The induced graviton propagator has no free parameter, and asking for no tachyon below the cutoff gives a condition on what exists below 1/ℓ. The minimally coupled Standard Model fails it; the framework survives only with about 70 hidden scalars or a large negative Higgs ξ.
@@ -19,7 +19,7 @@ Take the metric as a field with no action of its own: no Einstein term, no cosmo
 2. The cutoff stands for some Lorentz-invariant structure at ℓ, not given. The framework claims nothing at momenta |Q| ≥ 1/ℓ.
 3. The 1/N expansion holds. g/N₁ is 0.22 for the 70-scalar content: not small.
 4. All species lighter than 1/ℓ count; masses are neglected in the kernels.
-5. All matter sits on one metric: Lorentz invariance and universal coupling are inputs.
+5. Fields that share an action term sit on one metric (`two-metrics.md`): Lorentz invariance and universal coupling are inputs.
 6. The hidden scalars are free, minimally coupled, and were never in the Standard Model's heat bath. Being free keeps them clear of fifth-force and equivalence-principle tests (`hidden-scalar-couplings.md`, Results 1–3).
 7. Euclidean action −R/(16πG) + C²/(2f²). ħ = c = 1, l_P² = G.
 
@@ -41,7 +41,7 @@ $$N_s(7.44 - 60\xi) + 4.19N_w - 48.8N_v > 10g = 160$$
 The metric's own Weyl term adds 31 to 108 to the right-hand side if its kernel at q = 1 lies within the range of the matter kernels (attack 6; assumed, only its logarithm is known). Complex poles above the cutoff exist (attack 4); assumption 2 leaves them unclaimed.
 
 Obligations:
-- **(a)** D₂ has a Euclidean zero at q = 1.02 (1.004 for the Higgs option). The structure at ℓ must remove it smoothly: kept, it adds an undecaying −2.9 cos(1.01 r/ℓ) to the static force (`static-potential.md`, Result 3).
+- **(a)** D₂ has a Euclidean zero at q = 1.02 (1.004 for the Higgs option). For hidden scalars only the metric's own loop can remove it (`smooth-cutoff.md`): kept, it adds an undecaying −2.9 cos(1.01 r/ℓ) to the static force (`static-potential.md`, Result 3).
 - **(b)** Tree-level exchange violates partial-wave unitarity at 0.5/ℓ (0.13/ℓ in the Higgs option's spin-0 channel) [18, Eq. 6]. From there to 1/ℓ everything relies on the whole resummed kernel, which rule 2 uses: unitary in the singlet channel at leading order (`unitarity.md`, Results 1–3).
 
 | Content beyond SM+3ν (N_s = 4, N_w = 48, N_v = 12), g = 16 | N₁ − g | Left side − 160 | Verdict |
@@ -80,7 +80,8 @@ near(math.sqrt(5 * 39.6 / (math.pi * 292)), 0.465, rel=0.003)        # the same,
 near(math.sqrt(1.021), 1.01, rel=0.001)                              # frequency of the pole term, obligation (a)
 near((70 * 0.267 + 0.134) / 0.134, 140, rel=0.005)                   # evaporation-rate.md, cold hole
 near(1.02e15 * ((1.584 + 70 * 0.267) / 15.35) ** (1 / 3), 1.12e15, rel=0.005)
-near(4e-12 * (0.038 / 0.962 * 2.1e-9 * 70 * 60 / 4), 3.5e-19, rel=0.02)   # hidden-scalars.md Step 4: isocurvature reach
+near(1e-18 * (1.64e-5 / 1.03e-5) ** 2, 2.5e-18, rel=0.02)               # isocurvature.md Result 3: reach at the highest H_I
+near(2.5e-18 * (0.036 / 0.005) ** 2, 1.3e-16, rel=0.02)                   # the same at r = 0.005, r = 0.036 (H_I/4.7e13 GeV)^2
 near(41 / (10 * math.pi), 1.305, rel=0.001); near((82 / 45 + 70 / 36) / math.pi, 1.20, rel=0.005)
 assert (74 - 48 * 2 + 12 * 2, 4 - 48 * 2 + 12 * 2) == (2, -68)   # N_b - N_f, the R^3 weight
 ```
@@ -94,7 +95,7 @@ Verdicts: `scorecard/README.md`. File names are in `development/`.
 - `kerr-ringdown`, `newton-quantum-correction`: matter corrects the exterior potential by 3.21 (l_P/r)² if all species are massless, the spin-0 part conditional; the 220 shift is estimated below 10⁻⁸⁰ (`kerr.md`).
 - `two-loop-divergence`: a finite matter-induced Riem³ term; the order-one term not computed (`induced-r3.md`).
 - `entropy-bounds`: no bound derived (`light-sheet-entropy.md`).
-- `bh-entropy`: induced A/4G is entanglement entropy up to contact terms [4–8]; on the flat cone the matter part is derived, the metric's −16 assumed (`cone-entropy.md`, `log-coefficient.md`).
+- `bh-entropy`: induced A/4G is entanglement entropy up to contact terms [4–8]; on the flat cone the matter part is derived, the metric's −16 argued (`cone-entropy.md`, `cone-metric-share.md`, `log-coefficient.md`).
 - `hawking-temperature`: a large hole's temperature and flux are unchanged, on a Euclidean reading of rule 2 (`hawking-temperature.md`).
 - `lorentz-violation-photons`: the proper-time cut keeps the photon's dispersion Lorentz invariant; the metric's loop is argued (`photon-dispersion.md`, Results 1–3).
 - `weinberg-witten`: argued, escape (b); attack 3 found it holds.
@@ -123,8 +124,8 @@ From `requirements.md` (task 3082).
 - Tomboulis 1977 (cited in [15]) finds complex poles; [2] runs 1/G with species; [3] studies the poles for a free scale; [9] notes the unimodular case.
 
 ## What it predicts
-1. **A condition on what exists below 1/ℓ:** N_s(7.44 − 60ξ) + 4.19N_w − 48.8N_v > 160. Beyond SM+3ν: 70 hidden minimal scalars (74 to 84 with attack 6's shift), or a Higgs ξ below about −2.15.
-2. **Where the hidden scalars sit.** Never thermalised (attack 7: at most about 10 may be). In mass: above the inflationary Hubble rate and below 1/ℓ; or light, with low-scale inflation (`hidden-scalars.md`). If light, superradiance excludes 3.8 × 10⁻¹⁴ to 2 × 10⁻¹¹ eV, 5.5 × 10⁻²⁰ to 1.3 × 10⁻¹⁶ eV and 2.5 × 10⁻²¹ to 1.2 × 10⁻²⁰ eV (`superradiance.md`); isocurvature at the highest inflation scale closes 3.5 × 10⁻¹⁹ eV upward (illustrative, `hidden-scalars.md`, Step 4); the critical primordial-hole mass is 1.1 × 10¹⁵ g (`evaporation-rate.md`).
+1. **A condition on what exists below 1/ℓ:** N_s(7.44 − 60ξ) + 4.19N_w − 48.8N_v > 160. Beyond SM+3ν: 70 hidden minimal scalars (74 to 84 with attack 6's shift; 51 to 70 for smoother cuts), or a Higgs ξ below about −2.15 (−1.67 for smoother cuts; `smooth-cutoff.md`).
+2. **Where the hidden scalars sit.** Never thermalised (attack 7: at most about 10 may be). In mass: above the inflationary Hubble rate and below 1/ℓ; or light, with low-scale inflation (`hidden-scalars.md`). If light, superradiance excludes 3.8 × 10⁻¹⁴ to 2 × 10⁻¹¹ eV, 5.5 × 10⁻²⁰ to 1.3 × 10⁻¹⁶ eV and 2.5 × 10⁻²¹ to 1.2 × 10⁻²⁰ eV (`superradiance.md`); isocurvature closes masses above 2.5 to 6.3 × 10⁻¹⁸ eV × (0.036/r)² (`isocurvature.md`, Result 3); the critical primordial-hole mass is 1.1 × 10¹⁵ g (`evaporation-rate.md`).
 3. **The Higgs option's price:** an inflationary Hubble rate below about 10⁸ GeV, or a stabilised potential; detected primordial tensor modes kill it (attack 7).
 4. **Gravity changes at ℓ** = 1.24 l_P for the 70-scalar content.
 5. **No free curvature-squared parameter.** The propagator deviates from 1/Q² by (N₂/(10(N₁ − g))) q (ln(1/q) + κ̄): 9.5 × 10⁻⁶ at Q = 10⁻³/ℓ. Newton's 1/r³ coefficient shifts by 0.085 to 1.20 against the graviton's 1.305. Unmeasurable.
@@ -136,17 +137,20 @@ From `requirements.md` (task 3082).
 4. No Lorentz-invariant structure reproducing the cutoff, or none that meets obligation (a).
 5. A regulator-independent definition of rule 2 in which the fixed volume element cannot be maintained, so that the 1/ℓ⁴ term gravitates.
 6. A bound, below what prediction 1 needs, on the number of species that are lighter than the inflationary Hubble rate or were ever thermalised.
-7. Primordial tensor modes detected near the present bound, together with evidence that the hidden scalars are light.
+7. Primordial tensor modes at r > 0.005 with a hidden scalar found above 1.3 × 10⁻¹⁶ eV (`isocurvature.md`).
 8. Gravity shown unable to entangle two masses.
 
-None fires. New files bear on 3 (`kernel-poles-g16.md`), 4 (obligation (a)), 6 and 7 (`hidden-scalars.md`, `superradiance.md`).
+None fires.
 
 ## Answers to the attacks
 Attacks 1–4: answered in revision 3. Attacks 5–7: accepted in revision 4.
 
-## What changed in revision 5
-- Sixteen new development files are cited. Obligations (a) and (b) are new; (a) enters kill condition 4.
-- Assumption 6, prediction 2 and requirements 3–6 and 8 updated. No verdict raised.
+## What changed in revision 6
+- `smooth-cutoff.md`: prediction 1, obligation (a).
+- `two-metrics.md`: assumption 5.
+- `isocurvature.md`: prediction 2, kill condition 7, one check line.
+- `cone-metric-share.md`: the `bh-entropy` line.
+- No verdict raised.
 
 ## Derived, argued, assumed
 Derived here or in `development/`: the pole condition, the table, and the results listed above. From sources: coefficients, form factors. From attacks: g, the Weyl shift. Argued: the 1/N reading.
@@ -168,5 +172,5 @@ Derived here or in `development/`: the pole condition, the table, and the result
 14. Codello & Zanusso 2012, arXiv:1203.2034, Eqs. 5.1–5.3. **Opened** (ar5iv).
 15. Modesto & Shapiro 2016, arXiv:1512.07600. **Not opened**; as quoted in attack 3.
 16. Eichhorn 2015, arXiv:1501.05848, Eq. 51 and the sentence after it. **Opened** (ar5iv).
-17. In this repository: `attacks/codinhood-1.md` to `-7.md`; in `development/`: `kerr.md`, `light-sheet-entropy.md`, `soft-factor.md`, `vacuum-term.md`, `induced-r3.md`, `log-coefficient.md`, `cone-entropy.md`, `ppn-gamma.md`, `superradiance.md`, `kernel-poles-g16.md`, `de-sitter-tensors.md`, `de-sitter-scalar.md`, `hidden-scalars.md`, `hidden-scalar-couplings.md`, `evaporation-rate.md`, `photon-dispersion.md`, `hawking-temperature.md`, `ward-identity.md`, `weak-field-classical.md`, `static-potential.md`, `unitarity.md`; `requirements.md`; `scorecard/README.md`. Sources [1]–[16] were opened by revision 3's author, not reopened for this revision.
+17. In this repository: `attacks/codinhood-1.md` to `-7.md`; in `development/`: `kerr.md`, `light-sheet-entropy.md`, `soft-factor.md`, `vacuum-term.md`, `induced-r3.md`, `log-coefficient.md`, `cone-entropy.md`, `ppn-gamma.md`, `superradiance.md`, `kernel-poles-g16.md`, `de-sitter-tensors.md`, `de-sitter-scalar.md`, `hidden-scalars.md`, `hidden-scalar-couplings.md`, `evaporation-rate.md`, `photon-dispersion.md`, `hawking-temperature.md`, `ward-identity.md`, `weak-field-classical.md`, `static-potential.md`, `unitarity.md`, `smooth-cutoff.md`, `two-metrics.md`, `isocurvature.md`, `cone-metric-share.md`; `requirements.md`; `scorecard/README.md`. Sources [1]–[16] were opened by revision 3's author, not reopened for this revision.
 18. Han & Willenbrock 2004, arXiv:hep-ph/0404182, Eqs. 2, 5, 6, 9. **Opened** for `development/unitarity.md`.
