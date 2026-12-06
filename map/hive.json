@@ -1452,6 +1452,12 @@
    "kind": "development"
   },
   {
+   "id": "development:zero-action-gravity/r2-inflation",
+   "path": "proposals/zero-action-gravity/development/r2-inflation.md",
+   "label": "zero-action-gravity: the induced R² term cannot drive Starobinsky-type inflation",
+   "kind": "development"
+  },
+  {
    "id": "development:zero-action-gravity/riem-box-riem",
    "path": "proposals/zero-action-gravity/development/riem-box-riem.md",
    "label": "zero-action-gravity: Riem∇²Riem = −3I₁ on every four-dimensional Ricci-flat background",
@@ -3874,7 +3880,7 @@
   },
   {
    "id": "paper:1807.06209",
-   "label": "[C] Planck Collaboration 2018 VI, \"Cosmological parameters\"",
+   "label": "Planck Collaboration 2018, \"Planck 2018 results. VI. Cosmological parameters\"",
    "kind": "paper",
    "opened": true
   },
@@ -7387,6 +7393,42 @@
    "path": "proposals/zero-action-gravity/development/ppn-gamma.md",
    "section": "What was tried and not done",
    "text": "[1] is for the minimal scalar only; it says conformal scalars, fermions and vectors were done earlier in its refs. 5 and 6, which I did not open. The N₂ weights for those species rest on kerr.md and the projector argument."
+  },
+  {
+   "id": "question:development:zero-action-gravity/r2-inflation#1",
+   "label": "Known case reproduced first: Starobinsky's n_s and r at N = 50 to 60, and the leading-order amplitude N²M²/(24π²M̄_Pl²) within 11% of the slow-roll value.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/r2-inflation.md",
+   "section": "What was tried and not done",
+   "text": "Known case reproduced first: Starobinsky's n_s and r at N = 50 to 60, and the leading-order amplitude N²M²/(24π²M̄_Pl²) within 11% of the slow-roll value."
+  },
+  {
+   "id": "question:development:zero-action-gravity/r2-inflation#2",
+   "label": "Not computed: the flow at H of order 1/ℓ, where the local R² form fails and the full kernel F_R decides (de-sitter-scalar.md, Step 2, finds no spin-0 mode th...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/r2-inflation.md",
+   "section": "What was tried and not done",
+   "text": "Not computed: the flow at H of order 1/ℓ, where the local R² form fails and the full kernel F_R decides (de-sitter-scalar.md, Step 2, finds no spin-0 mode there for k ≫ H); the metric's own contribution to the R² kernel (order one against S, per kernel-poles-g16.md's caveat); the initial state; inflation driven by one of the content's scalars."
+  },
+  {
+   "id": "question:development:zero-action-gravity/r2-inflation#3",
+   "label": "The constant inside the logarithm L is not fixed by de-sitter-scalar.md (\"up to a constant of order one\"); no conclusion here depends on it.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/r2-inflation.md",
+   "section": "What was tried and not done",
+   "text": "The constant inside the logarithm L is not fixed by de-sitter-scalar.md (\"up to a constant of order one\"); no conclusion here depends on it."
+  },
+  {
+   "id": "question:development:zero-action-gravity/r2-inflation#4",
+   "label": "Reheating, which sets N, is not modelled; N = 50 to 60 changes S·L by a factor 1.4.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/r2-inflation.md",
+   "section": "What was tried and not done",
+   "text": "Reheating, which sets N, is not modelled; N = 50 to 60 changes S·L by a factor 1.4."
   },
   {
    "id": "question:development:zero-action-gravity/riem-box-riem#1",
@@ -20269,6 +20311,66 @@
    "to": "number:newton-quantum-coefficient"
   },
   {
+   "from": "development:zero-action-gravity/r2-inflation",
+   "rel": "bears-on",
+   "to": "requirement:5"
+  },
+  {
+   "from": "development:zero-action-gravity/r2-inflation",
+   "rel": "bears-on",
+   "to": "scorecard:zero-action-gravity/tensor-modes"
+  },
+  {
+   "from": "development:zero-action-gravity/r2-inflation",
+   "rel": "bears-on",
+   "to": "test:tensor-modes"
+  },
+  {
+   "from": "development:zero-action-gravity/r2-inflation",
+   "rel": "cites",
+   "to": "paper:1807.06209"
+  },
+  {
+   "from": "development:zero-action-gravity/r2-inflation",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/r2-inflation",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/r2-inflation#1"
+  },
+  {
+   "from": "development:zero-action-gravity/r2-inflation",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/r2-inflation#2"
+  },
+  {
+   "from": "development:zero-action-gravity/r2-inflation",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/r2-inflation#3"
+  },
+  {
+   "from": "development:zero-action-gravity/r2-inflation",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/r2-inflation#4"
+  },
+  {
+   "from": "development:zero-action-gravity/r2-inflation",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/de-sitter-scalar"
+  },
+  {
+   "from": "development:zero-action-gravity/r2-inflation",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/r2-inflation",
+   "rel": "refers",
+   "to": "scorecard:zero-action-gravity/tensor-modes"
+  },
+  {
    "from": "development:zero-action-gravity/riem-box-riem",
    "rel": "bears-on",
    "to": "development:zero-action-gravity/induced-r3"
@@ -24407,6 +24509,41 @@
    "from": "question:development:zero-action-gravity/ppn-gamma#5",
    "rel": "refers",
    "to": "development:zero-action-gravity/kerr"
+  },
+  {
+   "from": "question:development:zero-action-gravity/r2-inflation#1",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/r2-inflation#2",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/r2-inflation#2",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/de-sitter-scalar"
+  },
+  {
+   "from": "question:development:zero-action-gravity/r2-inflation#2",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/kernel-poles-g16"
+  },
+  {
+   "from": "question:development:zero-action-gravity/r2-inflation#3",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/r2-inflation#3",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/de-sitter-scalar"
+  },
+  {
+   "from": "question:development:zero-action-gravity/r2-inflation#4",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
   },
   {
    "from": "question:development:zero-action-gravity/riem-box-riem#1",
