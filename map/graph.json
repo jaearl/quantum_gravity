@@ -1348,6 +1348,11 @@
    "label": "zero-action-gravity: β, the other post-Newtonian parameters and orbital decay at leading order",
    "kind": "development"
   },
+  "file:project/agent-performance.md": {
+   "path": "project/agent-performance.md",
+   "label": "What gets good work out of agents",
+   "kind": "file"
+  },
   "file:project/attack.md": {
    "path": "project/attack.md",
    "label": "Attacking a proposal",

@@ -1578,6 +1578,12 @@
    "kind": "development"
   },
   {
+   "id": "file:project/agent-performance.md",
+   "path": "project/agent-performance.md",
+   "label": "What gets good work out of agents",
+   "kind": "file"
+  },
+  {
    "id": "file:project/attack.md",
    "path": "project/attack.md",
    "label": "Attacking a proposal",
