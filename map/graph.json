@@ -104,6 +104,13 @@
    "outcome": "needs-change",
    "route": "prior-work"
   },
+  "attack:kerr-surface-return/jaearl-2": {
+   "path": "proposals/kerr-surface-return/attacks/jaearl-2.md",
+   "label": "Attack 2 on `kerr-surface-return` (revision 2): the numbers hold; one convention is misattributed, and the stability restriction costs almost nothing",
+   "kind": "attack",
+   "outcome": "",
+   "route": ""
+  },
   "attack:log-neutral-spectrum/codinhood-1-ensemble": {
    "path": "proposals/log-neutral-spectrum/attacks/codinhood-1-ensemble.md",
    "label": "Attack: is the zero an artefact of the chosen ensemble?",
@@ -2583,7 +2590,7 @@
    "opened": true
   },
   "paper:1501.06570": {
-   "label": "[D] Brito, Cardoso & Pani, \"Superradiance\"",
+   "label": "[S] Brito, Cardoso & Pani 2015, \"Superradiance\"",
    "kind": "paper",
    "opened": true
   },
@@ -4280,7 +4287,7 @@
    "opened": true
   },
   "paper:gr-qc/0512160": {
-   "label": "Berti, Cardoso & Will 2006",
+   "label": "[B] Berti, Cardoso & Will 2006",
    "kind": "paper",
    "opened": true
   },
@@ -7423,6 +7430,31 @@
    "from": "attack:frg-two-loop-log/jaearl-3",
    "rel": "uses",
    "to": "number:two-loop-coefficient"
+  },
+  {
+   "from": "attack:kerr-surface-return/jaearl-2",
+   "rel": "attacks",
+   "to": "proposal:kerr-surface-return"
+  },
+  {
+   "from": "attack:kerr-surface-return/jaearl-2",
+   "rel": "cites",
+   "to": "paper:1501.06570"
+  },
+  {
+   "from": "attack:kerr-surface-return/jaearl-2",
+   "rel": "cites",
+   "to": "paper:1612.00266"
+  },
+  {
+   "from": "attack:kerr-surface-return/jaearl-2",
+   "rel": "cites",
+   "to": "paper:1907.03091"
+  },
+  {
+   "from": "attack:kerr-surface-return/jaearl-2",
+   "rel": "cites",
+   "to": "paper:gr-qc/0512160"
   },
   {
    "from": "attack:log-neutral-spectrum/codinhood-1-ensemble",
