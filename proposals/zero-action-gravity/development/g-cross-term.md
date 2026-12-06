@@ -139,7 +139,7 @@ for (case, cut), (n0, n1, xi, g0, g1, z70, zh) in T.items():
 
 ## What is not controlled
 
-- **The continuation.** The on-shell value of k_met is not known (submission 883, Result 6), and it now decides a factor 2.3.
+- **The continuation.** The rows differ by a factor 2.3. Submission 918 (`development/continuation-ambiguity.md`, pending) argues that this spread is proportional to the equations of motion of the induced action and vanishes at the zero of D₂, so that only the linear rows (96 and 91 hidden scalars) are estimates and the other six are not alternatives. This file computes all eight as the task asked and does not use that argument.
 - **Curvature shifts and cubic terms.** As in submission 894, Result 6: a shift Δ → Δ + cR inside D₂ changes the zero-momentum part by a factor of order 1 − 3c, and the cubic terms of the induced action add to the second variation. The cross term inherits both.
 - **Gauge and parametrisation.** The split into a dressed tensor part and an undressed vector part is that of the unimodular integral of attack 5; another gauge would move pieces between them.
 - **Above the zero.** For contents below the threshold, g\*(q) beyond the zero of D₂ is not meaningful and is not reported.
