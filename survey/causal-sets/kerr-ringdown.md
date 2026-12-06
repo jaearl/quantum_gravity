@@ -16,7 +16,7 @@ I found no published calculation of quasinormal modes, ringdown, or any rotating
 
 ## Special cases and limits
 - **Schwarzschild only:** [2] gives an algorithm for the causal structure of Schwarzschild space-time. [3] uses it, with corrections, to build sets of over a million points. Both take general relativity's solution as given, so a Kerr-like ringing would not be a test of the theory's dynamics.
-- **Horizons:** [4] takes first steps to detect event and apparent horizons from the order alone, in a toy setting. It calls this a portion of a discrete horizon.
+- **Horizons:** [4] takes first steps to detect event and apparent horizons in sprinklings into a (1+1)-dimensional toy black hole. The event-horizon diagnostic uses the order alone. The "portion of a discrete horizon" it constructs was located with the embedding, as a proof of principle, and order-only methods are left for later [4, Secs. III, V.B, VI]. (Corrected 6 December 2026 after codinhood's source check, task 3924.)
 - **Curvature of a wave:** [5] asks whether the Weyl curvature of a given plane wave of amplitude 10⁻² can be read from a sprinkling. It estimates that about 10⁸ elements are needed, more than can be simulated now. Resolving a ringdown would need at least the ability to do this (my inference).
 - **Size of effect:** if causal sets reproduce general relativity up to effects of the discreteness scale, shifts for a 60–70 solar-mass remnant would be far below the entry's errors (my inference). No source computes one.
 - **Area increase:** horizon-molecule counts follow area, including for horizons of arbitrary kind (see `bh-entropy`); no merger has been treated.
