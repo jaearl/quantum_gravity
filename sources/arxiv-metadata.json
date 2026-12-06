@@ -893,6 +893,13 @@
   ],
   "published": "2011-07-07"
  },
+ "1107.2403": {
+  "title": "Super-renormalizable Quantum Gravity",
+  "authors": [
+   "Leonardo Modesto"
+  ],
+  "published": "2011-07-12"
+ },
  "1108.4686": {
   "title": "Lower bound on the spectral dimension near a black hole",
   "authors": [
@@ -944,6 +951,16 @@
    "Clifford M. Will"
   ],
   "published": "2011-10-12"
+ },
+ "1110.5249": {
+  "title": "Towards singularity and ghost free theories of gravity",
+  "authors": [
+   "Tirthabir Biswas",
+   "Erik Gerwick",
+   "Tomi Koivisto",
+   "Anupam Mazumdar"
+  ],
+  "published": "2011-10-24"
  },
  "1110.6244": {
   "title": "Evidence for a Phase Transition in 2D Causal Set Quantum Gravity",
@@ -1523,6 +1540,14 @@
   ],
   "published": "2014-07-22"
  },
+ "1407.8036": {
+  "title": "Super-renormalizable & Finite Gravitational Theories",
+  "authors": [
+   "Leonardo Modesto",
+   "Leslaw Rachwal"
+  ],
+  "published": "2014-07-30"
+ },
  "1409.2509": {
   "title": "Emergent Gravity requires (kinematic) non-locality",
   "authors": [
@@ -1652,6 +1677,13 @@
    "Paolo Pani"
   ],
   "published": "2015-01-26"
+ },
+ "1502.00106": {
+  "title": "Counting ghosts in the \"ghost-free\" non-local gravity",
+  "authors": [
+   "Ilya L. Shapiro"
+  ],
+  "published": "2015-01-31"
  },
  "1502.01028": {
   "title": "Black Holes in Higher-Derivative Gravity",
@@ -1968,6 +2000,15 @@
    "Gianluca Calcagni"
   ],
   "published": "2016-04-02"
+ },
+ "1604.01989": {
+  "title": "Behavior of the Newtonian potential for ghost-free gravity and singularity-free gravity",
+  "authors": [
+   "James Edholm",
+   "Alexey S. Koshelev",
+   "Anupam Mazumdar"
+  ],
+  "published": "2016-04-07"
  },
  "1604.02448": {
   "title": "Off-shell Dark Matter: A Cosmological relic of Quantum Gravity",
@@ -2372,6 +2413,14 @@
    "Marco Piva"
   ],
   "published": "2018-03-21"
+ },
+ "1803.08827": {
+  "title": "Cutkosky rules and perturbative unitarity in Euclidean nonlocal quantum field theories",
+  "authors": [
+   "Fabio Briscese",
+   "Leonardo Modesto"
+  ],
+  "published": "2018-03-23"
  },
  "1804.00012": {
   "title": "Effective universality in quantum gravity",
