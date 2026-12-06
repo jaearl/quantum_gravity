@@ -25,6 +25,6 @@ Inflation driven by the R² term is natural here, and gives small r. Gubitosi an
 ## Disputes
 - **Missing operator:** [6] and [2] note that R_{μν}R^{μν} belongs to the same relevant directions. [6] says it has not been studied whether R² can be large without it affecting the predictions; [2] says it could dramatically change the result.
 - **Data:** [6] reports hints that higher powers of R may be needed, which would have to be accommodated. I did not open the data papers.
-- **Method:** [7] says early-universe results from RG improvement are not derivations, and [8] calls running couplings from the cutoff inappropriate for phenomenology. [1] avoids the scale identification; [2, 3, 5] do not all do so.
+- **Method:** [7] says early-universe results from RG improvement are not derivations, and [8] calls running couplings from the cutoff inappropriate for phenomenology. [1] solves the flow without a scale identification, but matches observations by setting k equal to the Hubble rate at inflation and today; [2, 3, 5] do not all do so.
 
 Searched 30 November 2026.
