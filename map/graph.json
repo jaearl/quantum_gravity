@@ -7516,6 +7516,30 @@
    "section": "What would kill it",
    "text": "Gravity shown unable to entangle two masses."
   },
+  "question:scorecard:fixed-point-standard-model/lorentz-violation-photons#1": {
+   "label": "To partial: the photon's self-energy on a trajectory from the fixed point with Standard Model matter, shown to depend on p² alone, in a stated truncation; or...",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/lorentz-violation-photons.md",
+   "section": "What would change the verdict",
+   "text": "To partial: the photon's self-energy on a trajectory from the fixed point with Standard Model matter, shown to depend on p² alone, in a stated truncation; or a proof that no Lorentz-breaking direction is relevant with that matter."
+  },
+  "question:scorecard:fixed-point-standard-model/lorentz-violation-photons#2": {
+   "label": "To in-tension: a relevant Lorentz-breaking direction with Standard Model matter and no symmetry reason for its coupling to vanish, given item 3.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/lorentz-violation-photons.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: a relevant Lorentz-breaking direction with Standard Model matter and no symmetry reason for its coupling to vanish, given item 3."
+  },
+  "question:scorecard:fixed-point-standard-model/lorentz-violation-photons#3": {
+   "label": "Pending attacks (tasks 3696, 3697): 3697 bears on every cell of this framework; 3696 does not bear on this one.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/lorentz-violation-photons.md",
+   "section": "What would change the verdict",
+   "text": "Pending attacks (tasks 3696, 3697): 3697 bears on every cell of this framework; 3696 does not bear on this one."
+  },
   "question:scorecard:quadratic-gravity-fakeon/bh-entropy#1": {
    "label": "To partial: a state count giving a term proportional to area with a derived coefficient; or the entanglement entropy across the horizon computed with the gra...",
    "kind": "question",
@@ -8274,6 +8298,12 @@
    "label": "requirement 9",
    "kind": "requirement",
    "path": "synthesis/requirements.md"
+  },
+  "scorecard:fixed-point-standard-model/lorentz-violation-photons": {
+   "path": "proposals/fixed-point-standard-model/scorecard/lorentz-violation-photons.md",
+   "label": "fixed-point-standard-model x lorentz-violation-photons",
+   "kind": "scorecard",
+   "verdict": "consistent"
   },
   "scorecard:quadratic-gravity-fakeon/bh-entropy": {
    "path": "proposals/quadratic-gravity-fakeon/scorecard/bh-entropy.md",
@@ -21940,6 +21970,21 @@
    "to": "requirement:7"
   },
   {
+   "from": "question:scorecard:fixed-point-standard-model/lorentz-violation-photons#1",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/lorentz-violation-photons#2",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/lorentz-violation-photons#3",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
    "from": "question:scorecard:quadratic-gravity-fakeon/bh-entropy#1",
    "rel": "on",
    "to": "proposal:quadratic-gravity-fakeon"
@@ -22393,6 +22438,56 @@
    "from": "question:scorecard:zero-action-gravity/weinberg-witten#3",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/lorentz-violation-photons",
+   "rel": "of",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/lorentz-violation-photons",
+   "rel": "on",
+   "to": "test:lorentz-violation-photons"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/lorentz-violation-photons",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/lorentz-violation-photons#1"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/lorentz-violation-photons",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/lorentz-violation-photons#2"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/lorentz-violation-photons",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/lorentz-violation-photons#3"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/lorentz-violation-photons",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/lorentz-violation-photons"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/lorentz-violation-photons",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/lorentz-violation-photons",
+   "rel": "refers",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/lorentz-violation-photons",
+   "rel": "refers",
+   "to": "synthesis:lorentz-violation-photons"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/lorentz-violation-photons",
+   "rel": "refers",
+   "to": "test:lorentz-violation-photons"
   },
   {
    "from": "scorecard:quadratic-gravity-fakeon/bh-entropy",
