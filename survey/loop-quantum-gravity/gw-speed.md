@@ -8,7 +8,7 @@ Two calculations in the full theory, on semiclassical states built on cubic latt
 ## Sources
 1. Dapor & Liegener 2020, "Modifications to Gravitational Wave Equation from Canonical Quantum Gravity", arXiv:2002.00834, Eq. 29, Sec. VII. **Opened** in part.
 2. Han, Li & Liu 2020, "Manifestly Gauge-Invariant Cosmological Perturbation Theory from Full Loop Quantum Gravity", arXiv:2005.00883v3, Sec. 6.1, Eqs. 6.3–6.7. **Opened** in part.
-3. Bojowald & Hossain 2007, "Loop quantum gravity corrections to gravitational wave dispersion", arXiv:0709.2365v1, Eq. 70, Sec. 8. **Opened** in part.
+3. Bojowald & Hossain 2007, "Loop quantum gravity corrections to gravitational wave dispersion", arXiv:0709.2365v1, Eqs. 68–70, Sec. 6. **Opened** in part.
 4. Hinterleitner 2024 (revised 2025), arXiv:2403.11864v2, abstract, closing pages. **Opened** in part.
 5. Garcia-Chung et al. 2023, "Constraining the quantum gravity polymer scale using LIGO data", arXiv:2305.18192, abstract, Sec. IV. **Opened** in part.
 6. Arzano & Calcagni 2016, arXiv:1604.00541v3. **Abstract opened.**

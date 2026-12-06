@@ -16,7 +16,7 @@
 ## Sources
 1. Bellucci & Faraoni 1996, "Effects of the gravivector and graviscalar fields in N = 2, 8 supergravity", arXiv:hep-ph/9605443, Eqs. 1–8, 15–37. **Opened** in part.
 2. Bellucci 1997, "Phenomenology of Antigravity in N = 2, 8 Supergravity", arXiv:hep-ph/9710562, abstract, text on ranges, footnote 3. **Opened** in part.
-3. Bellucci & Faraoni 1995, "Experimental limits on antigravity in extended supergravity", arXiv:hep-ph/9508281. Abstract opened.
+3. Bellucci & Faraoni 1995, "Experimental limits on antigravity in extended supergravity", arXiv:hep-ph/9508281. Opened in full by the source check of task 3938. The earlier, weaker version of [1]; not cited in the text.
 
 Searched on 1 December 2026: INSPIRE titles with "supergravity" and "antigravity", "long-range", "equivalence principle". "Long range supergravity coupling strengths" was listed, not opened.
 
