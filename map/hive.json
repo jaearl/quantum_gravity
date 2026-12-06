@@ -1538,6 +1538,12 @@
    "kind": "file"
   },
   {
+   "id": "file:proposals/quadratic-gravity-fakeon/requirements.md",
+   "path": "proposals/quadratic-gravity-fakeon/requirements.md",
+   "label": "quadratic-gravity-fakeon against the 11 requirements",
+   "kind": "file"
+  },
+  {
    "id": "file:proposals/zero-action-gravity/kernel_poles.py",
    "path": "proposals/zero-action-gravity/kernel_poles.py",
    "label": "kernel_poles.py",
@@ -17789,6 +17795,26 @@
    "from": "file:proposals/log-neutral-spectrum/coefficient.py",
    "rel": "of",
    "to": "proposal:log-neutral-spectrum"
+  },
+  {
+   "from": "file:proposals/quadratic-gravity-fakeon/requirements.md",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "file:proposals/quadratic-gravity-fakeon/requirements.md",
+   "rel": "refers",
+   "to": "file:proposals/zero-action-gravity/requirements.md"
+  },
+  {
+   "from": "file:proposals/quadratic-gravity-fakeon/requirements.md",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "file:proposals/quadratic-gravity-fakeon/requirements.md",
+   "rel": "refers",
+   "to": "synthesis:requirements"
   },
   {
    "from": "file:proposals/zero-action-gravity/kernel_poles.py",

@@ -11,7 +11,7 @@ The earlier cell named its route to partial: "the induced R³ coefficient from m
 - **Finite and fixed** (Step 5): with the proper-time cutoff the ultraviolet end gives a local term ℓ²(N_b − N_f)/(483840π²) I₁. No divergence and no new input beyond the content, ℓ and the cutoff's shape. A massive field adds 1/m²; a massless one gives a non-local term, not computed.
 - **The contents:** N_b − N_f = +2 with 70 hidden scalars, −68 with the Higgs-ξ option.
 - **Correction to the earlier cell.** It guessed "of order N ℓ²". The count is N_b − N_f, not N: the hidden scalars that fix G nearly cancel this term.
-- **Against the metric's term** (Step 6): the entry's pure-gravity coefficient per unit logarithm is about 227 times the matter term for the first content and 9.8 times for the second (order of magnitude). The matter term does not dominate; the earlier cell's hope that the metric's part is "suppressed by 1/N relative to it" fails numerically.
+- **Against the metric's term** (Step 6): the entry's pure-gravity coefficient per unit logarithm is about 227 times the matter term for the first content and 9.8 times for the second (order of magnitude). So the earlier cell's hope that the metric's part is "suppressed by 1/N relative to it" fails numerically.
 
 The test's pass as a completion is "the R³ coefficient and all later ones fixed from finitely many inputs". The leading-order R³ coefficient is fixed, in a special case (matter loops, Ricci-flat background, one loop): **partial**.
 
@@ -30,7 +30,7 @@ assert abs(ratio(58, 2) - 227) < 0.1 and abs(ratio(39.6, -68) - 9.78) < 0.01
 ```
 
 ## Does it get past the published stopping point
-No. Of the three shared failures in `synthesis/two-loop-divergence.md`, all remain: the low-energy criterion unchecked, an ultraviolet answer in a restricted setting only, the cutoff not removed.
+No. All three shared failures in `synthesis/two-loop-divergence.md` remain: the low-energy criterion unchecked, an ultraviolet answer in a restricted setting only, the cutoff not removed.
 
 ## What would change the verdict
 - **To consistent or reproduces:** rule 2 defined at the next order in 1/N and the order-one R³ term computed; then the two-loop ln μ² coefficient for the light states, and the later coefficients shown fixed by the content and ℓ.

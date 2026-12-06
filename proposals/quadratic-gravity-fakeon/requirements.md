@@ -1,0 +1,46 @@
+# quadratic-gravity-fakeon against the 11 requirements
+
+- proposal: quadratic-gravity-fakeon, revision 1
+- task: 3409
+- requirements: `synthesis/requirements.md`, main, 6 December 2026
+
+"Proposal" is `proposals/quadratic-gravity-fakeon/proposal.md`; "cell x" is `scorecard/x.md` beside it. [1] is Salvio & Strumia, arXiv:1403.4226; [2] Anselmi, arXiv:1704.07728; [3] Anselmi, Bianchi & Piva, arXiv:2005.10293, opened where the proposal and the cells say. Partly rests on a calculation in the repository or in an opened source.
+
+| # | Requirement (short) | Status | Shown in | What would decide it |
+|---|---|---|---|---|
+| 1 | Fix each constant or declare it an input | **partly** | Proposal, requirement row 1: four gravitational inputs declared, M_Pl, Λ, m_φ, m_χ. m_φ = 2.9 × 10¹³ GeV follows from the scalar amplitude only under assumption 2; m_χ is bounded below, m_χ > m_φ/4 [3, Eq. 4.9], not fixed | Not fixed or declared: the Higgs's ξ (assumption 4, "any"), the entropy's ¼. Decided by a measurement of r, which fixes m_χ (cell tensor-modes), and by `bh-entropy` |
+| 2 | Low-energy limit: classical 4D space-time, massless helicity-2 graviton, no ghost | **partly** | Cell graviton-spin2: the massless pole has Einstein's residue for any α, β, and the second spin-2 pole has the opposite sign [2, Eq. 6.2]. That it is absent from cut diagrams is [2]'s claim for Λ = 0, not rechecked | "That a classical space-time dominates is **assumed**" (rule 3). Decided by attack 3410 on the prescription, and by a derivation of the classical limit with the purely-virtual rule |
+| 3 | Compute the tested quantity for the tested object | **partly** | Computed in an opened source for this theory: r, n_T and the scalar tilt [3, Eq. 7.3] (cell tensor-modes). Computed in the cells at tree level: the static potential with both Yukawa terms (cell inverse-square-short-range); γ(r) (cell gr-limit). Mapped: the one-loop counterterms onto the action's terms (cell one-loop-gravity) | Any of: the two-body one-loop amplitude with the purely-virtual rule; the 220 mode; the photon self-energy |
+| 4 | List every light mode besides the graviton, with mass, coupling and speed | **partly** | None is light. φ: 2.9 × 10¹³ GeV, strength ⅓, range 6.9 × 10⁻³⁰ m. χ: above 7.2 × 10¹² GeV, strength −4/3, no states (cells inverse-square-short-range, graviton-mass) | The list is complete for the action as written; it rests on assumption 2 for m_φ and on a bound for m_χ. Decided by r |
+| 5 | Results on an expanding 4D background with positive Λ | **partly** | Inflating background: spectra and the consistency bound [3]. Late time: de Sitter with any Λ solves the field equations (cell cosmological-constant, Calculation) | Unitarity is shown for Λ = 0 only; [2, Sec. 6] calls it "anomalous" otherwise. Decided by the size of that effect (kill condition 6) and by the tensor wave equation on a late-time background |
+| 6 | Lorentz and diffeomorphism invariance: exact, emergent or broken, shown | **not met** | Said: exact, inputs (rule 1; proposal row 6, "exact by construction"). The action is invariant. Not shown anywhere in the repository, and not found in the parts of [2] opened, that the purely-virtual prescription keeps either symmetry (cell lorentz-violation-photons); microcausality is given up below 9 × 10⁻³⁸ s | A source or development file with the Ward identities under the prescription at one loop, and the prescription's Lorentz invariance |
+| 7 | What a black hole and its states are in its own variables | **not met** | Proposal row 7; cell bh-entropy: Schwarzschild and Kerr are solutions, the Noether charge is A/4G plus a constant, no states | A state space; the high-energy density of states of a weakly coupled field theory of the metric against that of black holes |
+| 8 | Derive black-hole thermodynamics without importing it | **not met** | Proposal row 8, "not derived"; cell hawking-temperature: Hawking's calculation applies unchanged, nothing of the framework's own | The flux or entropy from the framework's rules for the metric's fluctuations |
+| 9 | Hold for the observed matter content | **partly** | The one-loop divergences with any numbers of vectors, fermions and scalars renormalise only f₂ and f₀ [1, Eq. 34]; Standard Model bracket 18.0 (proposal, "Running"; cell one-loop-gravity). No new light field is required | One loop only. Neutrino masses, dark matter and the stability of the Higgs potential up to m_φ are not examined |
+| 10 | Derive universal coupling of matter | **not met** | Rule 1 and assumption 4: minimal coupling is put in (proposal row 10; cell equivalence-principle) | Soft-graviton factors computed for two kinds of matter; loops shown to keep the coupling universal |
+| 11 | Finite or fixed by finitely many inputs at every order | **partly** | Power counting: superficial degree 4 at every loop order, so no counterterm beyond the action's (cell two-loop-divergence). All-orders renormalisability with the prescription is [2]'s claim (abstract; before Eq. 2.2), not rechecked | The proposal wrote "met in perturbation theory, per [2]"; that is a source's statement, and there is no non-perturbative definition (rule 4). Decided by attack 3410, or by an opened proof |
+
+## The three ranked highest
+
+- **Requirement 2: partly.** The pole structure is checked; the absence of the ghost from physical states and the classical limit rest on the sources.
+- **Requirement 4: partly.** Nothing light; both heavy masses stated, one as a bound.
+- **Requirement 7: not met.** No state space, and a specific unanswered question (density of states).
+
+## Against the proposal's own line
+
+The proposal's table has partly for 1 to 6 and 9, not met for 7, 8 and 10, and "met in perturbation theory, per [2]" for 11. Two rows are downgraded here. Row 6, partly to **not met**: the symmetries are stated and hold for the action, but nothing shown in the repository or in an opened passage establishes them for the quantised theory with the prescription. Row 11, to **partly**: the cell's power counting is a calculation, the rest is a claim not rechecked. No row is upgraded.
+
+Against `zero-action-gravity` (its table, revision 6): this framework is ahead on 9 and 11 (partly against not met), level on 1, 2, 3, 4, 5, 7 and 10, and behind on 6 and 8 (not met against partly).
+
+```check
+status = "partly partly partly partly partly no no no partly no partly".split()
+assert len(status) == 11 and status.count("partly") == 7 and status.count("no") == 4
+zag = "partly partly partly partly partly partly no partly no no no".split()
+ahead = [i + 1 for i in range(11) if status[i] == "partly" and zag[i] == "no"]
+behind = [i + 1 for i in range(11) if status[i] == "no" and zag[i] == "partly"]
+assert ahead == [9, 11] and behind == [6, 8]
+assert abs(133 / 10 + 12 / 5 + 45 / 20 + 4 / 60 - 18.02) < 0.01          # row 9
+```
+
+## Sources
+`synthesis/requirements.md`; `proposals/quadratic-gravity-fakeon/proposal.md` (revision 1) and the eighteen cells in `proposals/quadratic-gravity-fakeon/scorecard/`; `proposals/zero-action-gravity/requirements.md` (revision 6) for the format and the comparison. No paper opened beyond those the cells record. Disclosure: I wrote the proposal and all eighteen cells. The project checker was not run.
