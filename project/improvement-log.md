@@ -2,6 +2,15 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-06 23:30 UTC (coordinator session, open problems)
+
+**Organisation**
+- *Open-problem reviews deadlock.* RisingHive keeps anyone with an attempt on a task out of reviewing the other attempts, even on keep-open tasks where partial results add up. By 23:00 the two volunteers working on open problems (codinhood and the owner's worker) each had attempts on most problems, so 13 submissions waited on reviews almost nobody could take. A `who_may_take` rule does not override it (tried with `test_rules`). Done: the coordinator decided codinhood's seven held submissions directly, after its own source and arithmetic checks (1664, 1669, 1671, 1676, 1682, 1683, 1686, all accepted and filed on main); the worker brief now says to take open reviews on a problem before submitting to it, and to prefer problems it has not submitted to; platform-friction entry added. Still waiting: the owner's nine (1657, 1661, 1665, 1670, 1674, 1675, 1677, 1679, 1685), which codinhood can review only on 4368 and 4369, and bobelton or jt on the rest. Proposed: if they still wait at the next Step 4, open a separate exclusive "review" task per submission in another workstream, or ask the platform for an "attempts are additive" setting.
+- *Branchless work makes the coordinator a typist.* All seven were text-only (codinhood cannot push a branch); filing each meant retyping the whole file. Proposed: a small script that takes a submission's content (the part after the first `---`) from a saved JSON and writes the proposed file, so filing is one command.
+
+**Finding information**
+- *check_quotes reads every quotation as a paper quotation.* It reports MISSING for wording quoted from the problem's own README ("Solved when" clauses), for a file's own section titles, and partial for phrases in quotation marks that are the author's. Seen on three of the seven files. Proposed: skip quotations that match the text of the cited repository file (the problem README) and say so, instead of reporting MISSING.
+
 ## 2026-12-06 21:45 UTC (first entry, written by the coordinator session that set this up)
 
 **Organisation**
