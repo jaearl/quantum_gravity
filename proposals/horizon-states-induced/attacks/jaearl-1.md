@@ -1,10 +1,10 @@
 # Attack: Frolov and Fursaev's mechanism does no work for the hidden-scalar content and leaves a reading of the Higgs option open
 
-Target: `horizon-states-induced`. **Verdict: weakened. Outcome: needs stated changes. Route: the source says more than the note uses.** R3's equations are as cited and the −6ξ per scalar is right. But the count rests on three conditions the note does not state; under them R3 is empty for the content the note says it works for, and consequence 3's reason is not the paper's. Disclosure: not the note's author; `zero-action-gravity` files were committed under this account; I wrote attack 2.
+Target: `horizon-states-induced`. **Verdict: weakened. Outcome: needs stated changes. Route: the source says more than the note uses.** R3's equations are as cited and the −6ξ per scalar is right. But the count rests on three conditions the note does not state; under them R3 is empty for the content it is claimed for, and consequence 3's reason is not the paper's. Disclosure: not the note's author; `zero-action-gravity` files were committed under this account; I wrote attack 2.
 
-## 1. What the paper says (task lines 1 and 4)
+## 1. What the paper says
 
-- E = H − β_H⁻¹Q and Q = 2πξ∫_Σφ² are [1, Eqs. 3.11, 3.12], as cited. S^BH = S_R − Q̄ is [1, Eq. 1.1]. The count, ν(0) ~ exp(S_R − Q̄), is [1, Eq. 7.23], not Eq. 1.1.
+- E = H − β_H⁻¹Q and Q = 2πξ∫_Σφ² are [1, Eqs. 3.11, 3.12]. S^BH = S_R − Q̄ is [1, Eq. 1.1]. The count, ν(0) ~ exp(S_R − Q̄), is [1, Eq. 7.23], not Eq. 1.1.
 - −6ξ per real scalar: the proper-time cut gives ⟨φ²⟩ = 1/(16π²ℓ²), so Q̄ = ξA/(8πℓ²) = 6ξu. The paper's two-dimensional form agrees: Q̄ = ξS_χ [1, Eqs. 8.2, 8.5], and the heat kernel gives S_χ = 6u. **Survives.**
 
 ## 2. Three conditions behind the count
@@ -15,7 +15,7 @@ Target: `horizon-states-induced`. **Verdict: weakened. Outcome: needs stated cha
 
 ## 3. Hidden-scalar content: R3 is empty, and the overcount is still there
 
-With Q̄ = 0, Z = Z_R: nothing is separated, and R3 reduces to R1 and R2. The paper's mechanism exists because S_R "overcounts the degrees of freedom" [1, after Eq. 1.2]. In the note's table the overcount is present: bulk modes carry 146 units against 58, a factor 2.5. It is removed by the vector edge term and the metric (−88 units), neither of which is in the paper's model (condition 3). So "no charge is needed" is true only because sectors outside [1] do the subtracting. Condition 2 adds a constraint the note does not mention: with Q̄ = 0, ⟨H⟩ = 0, so the vacuum term of the Rindler partition function is μ_R = −S_R/(2β_H) [1, Eq. 6.8], or −0.63 M for 146 units.
+With Q̄ = 0, Z = Z_R: nothing is separated, and R3 reduces to R1 and R2. The paper's mechanism exists because S_R "overcounts the degrees of freedom" [1, after Eq. 1.2]. In the note's table it is present: bulk modes carry 146 units against 58, a factor 2.5. It is removed by the vector edge term and the metric (−88 units), neither of which is in the paper's model (condition 3). So "no charge is needed" is true only because sectors outside [1] do the subtracting. Condition 2 adds a constraint the note does not mention: with Q̄ = 0, ⟨H⟩ = 0, so the vacuum term of the Rindler partition function is μ_R = −S_R/(2β_H) [1, Eq. 6.8], or −0.63 M for 146 units.
 
 Why [1] has ξ > 0 is as the note says: the ξ_s are fixed by the conditions for a finite G [1, Eqs. 2.3 to 2.5]. **Survives.**
 
