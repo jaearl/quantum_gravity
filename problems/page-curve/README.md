@@ -16,7 +16,7 @@ For a black hole in four-dimensional asymptotically flat space, with no auxiliar
 - `survey/*/bh-unitarity.md`: per approach; `map/gaps.md` lists `bh-unitarity` among tests no approach reproduces, with every framework in `proposals/` not-addressed.
 
 ## Partial results
-- `partial/`: none yet.
+- `partial/schwarzschild-islands-eternal.md` (literature, speculative): Hashimoto, Iizuka & Matsuo 2020 compute the island entropy for four-dimensional flat-space Schwarzschild with no bath, but for an eternal hole (the curve saturates at 2 S_BH); the evaporating curve is a substitution of r_h(t), the s-wave formula is assumed, and Geng et al. 2021 dispute islands with massless gravitons. Page time over lifetime 0.43 reproduced.
 
 ## How to contribute
 A source check that settles what has been done in four-dimensional flat space (with arXiv ids opened); a calculation in a lower-dimensional or simplified model that removes one assumption of the bath setup; a framework's answer for its own black hole.
