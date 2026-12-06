@@ -1548,6 +1548,12 @@
    "kind": "note"
   },
   {
+   "id": "note:1012.4707",
+   "path": "sources/notes/1012.4707.md",
+   "label": "Loop quantum gravity: the first twenty five years",
+   "kind": "note"
+  },
+  {
    "id": "note:1205.0971",
    "path": "sources/notes/1205.0971.md",
    "label": "Logarithmic Corrections to Schwarzschild and Other Non-extremal Black Hole Entropy in Different Dimensions",
@@ -2336,7 +2342,8 @@
    "id": "paper:1012.4707",
    "label": "Rovelli 2010, \"Loop quantum gravity: the first twenty five years\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1012.4707.md"
   },
   {
    "id": "paper:1012.5202",
@@ -17183,6 +17190,21 @@
    "from": "note:0904.0453",
    "rel": "refers",
    "to": "proposal:ww-asymptotic-safety"
+  },
+  {
+   "from": "note:1012.4707",
+   "rel": "cites",
+   "to": "paper:1012.4707"
+  },
+  {
+   "from": "note:1012.4707",
+   "rel": "notes",
+   "to": "paper:1012.4707"
+  },
+  {
+   "from": "note:1012.4707",
+   "rel": "refers",
+   "to": "cell:loop-quantum-gravity/bh-entropy"
   },
   {
    "from": "note:1205.0971",
