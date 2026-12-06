@@ -10,7 +10,7 @@ The theorem limits theories that keep all its assumptions. Published work says s
 2. Horowitz & Polchinski 2006, "Gauge/gravity duality", arXiv:gr-qc/0602037, opening section. Review. **Opened** in part.
 3. Maldacena 1997, arXiv:hep-th/9711200. Original proposal. **Searched only**; not read through.
 4. Porrati 2008, arXiv:0804.4672v3, Sec. 1. **Opened.**
-5. Smolin 2003, arXiv:hep-th/0303185v2, Secs. 2, 6.5. **Opened** in part.
+5. Smolin 2003, arXiv:hep-th/0303185v2, Secs. 2.1, 6.4.3 (footnote 39), 6.5. **Opened** in part.
 
 ## Special cases and limits
 Against the entry's list:
