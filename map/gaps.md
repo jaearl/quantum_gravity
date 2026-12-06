@@ -268,3 +268,9 @@ Weight: files that rest on the raising file, plus three for each test, file, req
 | 213 | 0 | Unitarity. The sharp cut gives the kernels a zero just above the cutoff (development/kernel-poles-g16.md); a smooth cut moves it (smooth-cutoff.md) at the pr... | `proposals/proper-time-all-orders/proposal.md` (What would kill it) | - |
 | 214 | 0 | Dependence on the split into background and fluctuation, or on the choice of Δ, at two loops. | `proposals/proper-time-all-orders/proposal.md` (What would kill it) | - |
 | 215 | 0 | An expansion parameter of 0.65 that does not converge for the hidden-scalar content. | `proposals/proper-time-all-orders/proposal.md` (What would kill it) | - |
+
+## Parked: below observable reach
+
+Items their files mark "below observable reach" (`project/development.md`, When development stops). They stay open but are not ranked or turned into tasks.
+
+None yet.

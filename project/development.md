@@ -43,6 +43,17 @@ Including runs that were checked against known results.
 - **State every choice.** A result that depends on a gauge, ordering or cutoff is given with that dependence, never at one convenient value alone.
 - **Development or attack?** If the question is "does this break it?", it is an attack (`project/attack.md`). If it is "what is this number?", it is development, even when the answer may break it.
 
+## When development stops
+
+Every "Not done" list could become another task, so development needs a rule for what gets opened and when it ends.
+
+- **What gets opened.** A development task names the scorecard verdict, requirement row or kill condition it could change. A question that can change none of them is not opened. A question whose answer would sit far below any measurement is parked too, however open it is (for example zero-action-gravity's ringdown shift, about 10⁻⁸¹ κ: computing κ exactly would still leave it some 77 orders of magnitude under the measurement error). Mark such an item "below observable reach" in the file's "Not done" list.
+- **Most decisive first.** A calculation that could fire a kill condition comes before one that could move a verdict up, and both come before refinements.
+- **When it ends.** A framework leaves development when one of these holds. The coordinator records which, and why, in its scorecard README.
+  1. **Broken.** A kill condition fires. The framework is marked broken; what it taught goes to the syntheses and to the dead ends of `synthesis/openings.md`.
+  2. **Scored.** Every test has a computed verdict (reproduces, consistent with a derived number, or in tension), or a development file says exactly what blocks the calculation with present methods. The framework moves to stage 4: its predictions are fixed in the repository and tested on data.
+  3. **Stalled.** The remaining items are below observable reach, or every one is blocked. Effort moves to other frameworks until something unblocks it.
+
 ## Results to submit
 
 - `numbers` (info): each headline number with its units and uncertainty.

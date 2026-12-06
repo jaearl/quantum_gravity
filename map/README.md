@@ -34,11 +34,7 @@ Each number the project relies on in more than one file, from the register `map/
 | `zag-hidden-scalars`: Hidden minimal scalars zero-action-gravity needs beyond the Standard Model (range over g benchmarks) | 67, 110 scalars | speculative: computed in kernel_poles.py for revision 3 | `proposals/zero-action-gravity/proposal.md` | 5 file(s) |
 | `zag-metric-loop-g`: The metric's own loop g in zero-action-gravity's 1/G = (N1 - g)/(12 pi l^2): published benchmarks only, not computed for the proposal's rule | 0, 14, 16, 20, 22, 46 | speculative: benchmarks from other theories (unimodular 14 or 20, ordinary gravity 22 or 46; 16 from attack 1050) | `proposals/zero-action-gravity/proposal.md` | 20 file(s) |
 
-**Contradictions:**
-
-- proposals/zero-action-gravity/development/isocurvature.md:98: states tensor-to-scalar-bound as 0.005; the register (constraints/tensor-modes.md) has 0.036, 0.032, 0.034
-- proposals/zero-action-gravity/development/smooth-cutoff.md:17: states zag-hidden-scalars as 51; the register (proposals/zero-action-gravity/proposal.md) has 67, 110
-- proposals/zero-action-gravity/development/smooth-cutoff.md:17: states zag-hidden-scalars as 70; the register (proposals/zero-action-gravity/proposal.md) has 67, 110
+No file states a registered number with a value the register doesn't list.
 
 ## Most relied-on papers
 
