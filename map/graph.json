@@ -1108,6 +1108,11 @@
    "kind": "cell",
    "verdict": "partial"
   },
+  "development:quadratic-gravity-fakeon/euler-counterterm": {
+   "path": "proposals/quadratic-gravity-fakeon/development/euler-counterterm.md",
+   "label": "The Euler counterterm under the purely-virtual rule, and matter's coefficients from an opened source, for quadratic-gravity-fakeon",
+   "kind": "development"
+  },
   "development:quadratic-gravity-fakeon/late-time-tensor": {
    "path": "proposals/quadratic-gravity-fakeon/development/late-time-tensor.md",
    "label": "quadratic-gravity-fakeon: tensor waves on a late-time expanding background",
@@ -1126,6 +1131,11 @@
   "development:quadratic-gravity-fakeon/soft-factor": {
    "path": "proposals/quadratic-gravity-fakeon/development/soft-factor.md",
    "label": "quadratic-gravity-fakeon: the tree-level soft factor for graviton emission",
+   "kind": "development"
+  },
+  "development:quadratic-gravity-fakeon/static-potential": {
+   "path": "proposals/quadratic-gravity-fakeon/development/static-potential.md",
+   "label": "The static potential with χ purely virtual, for quadratic-gravity-fakeon",
    "kind": "development"
   },
   "development:quadratic-gravity-fakeon/ward-identities": {
@@ -3220,7 +3230,7 @@
    "opened": false
   },
   "paper:1806.03605": {
-   "label": "Anselmi & Piva 2018, \"Quantum gravity, fakeons and microcausality\"",
+   "label": "Anselmi & Piva 2018, \"Quantum Gravity, Fakeons And Microcausality\"",
    "kind": "paper",
    "opened": true
   },
@@ -4919,7 +4929,7 @@
   "paper:hep-th/9308075": {
    "label": "the E above gives 6 - 30 xi, -6 and -18: Table 1 times minus one in all three rows. Duff",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:hep-th/9401069": {
    "label": "Damour & Polyakov 1994, \"The String Dilaton and a Least Coupling Principle\"",
@@ -5398,6 +5408,38 @@
    "label": "Local heat-kernel (Seeley-DeWitt) coefficients of free fields in four dimensions, without boundary.",
    "kind": "qg"
   },
+  "question:development:quadratic-gravity-fakeon/euler-counterterm#1": {
+   "label": "Not computed: the gravitational coefficients 133/20 and −196/45 themselves (taken from [4] as the note quotes them, not reread); any two-loop term (Step 3);...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/euler-counterterm.md",
+   "section": "What was tried and not done",
+   "text": "Not computed: the gravitational coefficients 133/20 and −196/45 themselves (taken from [4] as the note quotes them, not reread); any two-loop term (Step 3); the Euler coefficient with the rule applied inside a curved-background calculation, which no source I opened does explicitly."
+  },
+  "question:development:quadratic-gravity-fakeon/euler-counterterm#2": {
+   "label": "The right-handed neutrinos: the proposal's content is \"the Standard Model fields\"; both 7.55 and 7.67 are given.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/euler-counterterm.md",
+   "section": "What was tried and not done",
+   "text": "The right-handed neutrinos: the proposal's content is \"the Standard Model fields\"; both 7.55 and 7.67 are given."
+  },
+  "question:development:quadratic-gravity-fakeon/euler-counterterm#3": {
+   "label": "Known cases reproduced first: [3]'s Table 1 from its Eqs. 30, 31 for three fields.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/euler-counterterm.md",
+   "section": "What was tried and not done",
+   "text": "Known cases reproduced first: [3]'s Table 1 from its Eqs. 30, 31 for three fields."
+  },
+  "question:development:quadratic-gravity-fakeon/euler-counterterm#4": {
+   "label": "The project checker and build_map.py were not run; the block runs in my own script.",
+   "kind": "question",
+   "type": "caveat",
+   "path": "proposals/quadratic-gravity-fakeon/development/euler-counterterm.md",
+   "section": "What was tried and not done",
+   "text": "The project checker and build_map.py were not run; the block runs in my own script."
+  },
   "question:development:quadratic-gravity-fakeon/late-time-tensor#1": {
    "label": "The projection on a background with ε ≠ 0 is assumed to pick the solutions regular as m_χ → ∞ (the perturbative reduction of Step 4). [1] inverts its operato...",
    "kind": "question",
@@ -5565,6 +5607,46 @@
    "path": "proposals/quadratic-gravity-fakeon/development/soft-factor.md",
    "section": "What was tried and not done",
    "text": "Loops: not treated. Vectors as external lines: not treated (the same minimal coupling applies)."
+  },
+  "question:development:quadratic-gravity-fakeon/static-potential#1": {
+   "label": "Not computed: any loop (Step 4 is an argument from the rule's statement); the weights −4/3 and +1/3 (taken from the cell); sources moving at relativistic spe...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/static-potential.md",
+   "section": "What was tried and not done",
+   "text": "Not computed: any loop (Step 4 is an argument from the rule's statement); the weights −4/3 and +1/3 (taken from the cell); sources moving at relativistic speed, where the direct channel could approach a χ threshold only at energies near m_χ."
+  },
+  "question:development:quadratic-gravity-fakeon/static-potential#2": {
+   "label": "Not done: the non-linear static problem (the solution around a mass with the projected equations of [1, Eq. 5.2]); proposals/fakeon-black-hole treats it.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/static-potential.md",
+   "section": "What was tried and not done",
+   "text": "Not done: the non-linear static problem (the solution around a mass with the projected equations of [1, Eq. 5.2]); proposals/fakeon-black-hole treats it."
+  },
+  "question:development:quadratic-gravity-fakeon/static-potential#3": {
+   "label": "Below observable reach: every departure in Step 3; the Yukawa terms themselves.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/static-potential.md",
+   "section": "What was tried and not done",
+   "text": "Below observable reach: every departure in Step 3; the Yukawa terms themselves."
+  },
+  "question:development:quadratic-gravity-fakeon/static-potential#4": {
+   "label": "Known case reproduced first: the Yukawa transform and the time integral of the retarded function, to 10⁻¹².",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/static-potential.md",
+   "section": "What was tried and not done",
+   "text": "Known case reproduced first: the Yukawa transform and the time integral of the retarded function, to 10⁻¹²."
+  },
+  "question:development:quadratic-gravity-fakeon/static-potential#5": {
+   "label": "The project checker and build_map.py were not run; the block runs in my own script with mpmath.",
+   "kind": "question",
+   "type": "caveat",
+   "path": "proposals/quadratic-gravity-fakeon/development/static-potential.md",
+   "section": "What was tried and not done",
+   "text": "The project checker and build_map.py were not run; the block runs in my own script with mpmath."
   },
   "question:development:quadratic-gravity-fakeon/ward-identities#1": {
    "label": "No calculation of a loop diagram was done here; the check block covers only the line identity.",
@@ -7966,6 +8048,30 @@
    "section": "What would change the verdict",
    "text": "Pending attacks (tasks 3696, 3697): 3697 (the fixed point beyond the truncation) bears on every cell of this framework; 3696 (the Higgs mass) does not bear on this one."
   },
+  "question:scorecard:fixed-point-standard-model/graviton-spin2#1": {
+   "label": "To partial: the graviton's spectral function computed on a trajectory with Standard Model matter, positive with one massless pole, in a stated truncation.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/graviton-spin2.md",
+   "section": "What would change the verdict",
+   "text": "To partial: the graviton's spectral function computed on a trajectory with Standard Model matter, positive with one massless pole, in a stated truncation."
+  },
+  "question:scorecard:fixed-point-standard-model/graviton-spin2#2": {
+   "label": "To in-tension: kill condition 5 firing, or matter loops giving species-dependent soft couplings.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/graviton-spin2.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: kill condition 5 firing, or matter loops giving species-dependent soft couplings."
+  },
+  "question:scorecard:fixed-point-standard-model/graviton-spin2#3": {
+   "label": "Pending attacks (tasks 3696, 3697): 3697 bears on every cell; 3696 does not bear on this one.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/graviton-spin2.md",
+   "section": "What would change the verdict",
+   "text": "Pending attacks (tasks 3696, 3697): 3697 bears on every cell; 3696 does not bear on this one."
+  },
   "question:scorecard:fixed-point-standard-model/gw-speed#1": {
    "label": "To partial: the tensor mode's propagator on a trajectory from the fixed point with Standard Model matter, showing the light-cone pole, in a stated truncation.",
    "kind": "question",
@@ -8085,6 +8191,62 @@
    "path": "proposals/fixed-point-standard-model/scorecard/lorentz-violation-photons.md",
    "section": "What would change the verdict",
    "text": "Pending attacks (tasks 3696, 3697): 3697 bears on every cell of this framework; 3696 does not bear on this one."
+  },
+  "question:scorecard:fixed-point-standard-model/newton-quantum-correction#1": {
+   "label": "To partial: the k → 0 effective action of a trajectory giving the non-analytic term, in a stated truncation.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/newton-quantum-correction.md",
+   "section": "What would change the verdict",
+   "text": "To partial: the k → 0 effective action of a trajectory giving the non-analytic term, in a stated truncation."
+  },
+  "question:scorecard:fixed-point-standard-model/newton-quantum-correction#2": {
+   "label": "To contested: an accepted attack showing that rule 4 cannot be separated from the running used in F1.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/newton-quantum-correction.md",
+   "section": "What would change the verdict",
+   "text": "To contested: an accepted attack showing that rule 4 cannot be separated from the running used in F1."
+  },
+  "question:scorecard:fixed-point-standard-model/newton-quantum-correction#3": {
+   "label": "Pending attacks (tasks 3696, 3697): 3697 bears on every cell; 3696 does not bear on this one.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/newton-quantum-correction.md",
+   "section": "What would change the verdict",
+   "text": "Pending attacks (tasks 3696, 3697): 3697 bears on every cell; 3696 does not bear on this one."
+  },
+  "question:scorecard:fixed-point-standard-model/two-loop-divergence#1": {
+   "label": "To partial: the Riemann-cubed coupling's fixed-point value and exponent computed with Standard Model matter in a stated truncation, shown irrelevant.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/two-loop-divergence.md",
+   "section": "What would change the verdict",
+   "text": "To partial: the Riemann-cubed coupling's fixed-point value and exponent computed with Standard Model matter in a stated truncation, shown irrelevant."
+  },
+  "question:scorecard:fixed-point-standard-model/two-loop-divergence#2": {
+   "label": "To in-tension: that coupling found relevant together with further ones without end, or kill condition 1.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/two-loop-divergence.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: that coupling found relevant together with further ones without end, or kill condition 1."
+  },
+  "question:scorecard:fixed-point-standard-model/two-loop-divergence#3": {
+   "label": "To contested: an accepted attack and an accepted reply on the framework's own use of the running.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/two-loop-divergence.md",
+   "section": "What would change the verdict",
+   "text": "To contested: an accepted attack and an accepted reply on the framework's own use of the running."
+  },
+  "question:scorecard:fixed-point-standard-model/two-loop-divergence#4": {
+   "label": "Pending attacks (tasks 3696, 3697): 3697 bears directly on item 1; 3696 does not bear on this cell.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/two-loop-divergence.md",
+   "section": "What would change the verdict",
+   "text": "Pending attacks (tasks 3696, 3697): 3697 bears directly on item 1; 3696 does not bear on this cell."
   },
   "question:scorecard:quadratic-gravity-fakeon/bh-entropy#1": {
    "label": "To partial: a state count giving a term proportional to area with a derived coefficient; or the entanglement entropy across the horizon computed with the gra...",
@@ -8947,6 +9109,12 @@
    "kind": "scorecard",
    "verdict": "consistent"
   },
+  "scorecard:fixed-point-standard-model/graviton-spin2": {
+   "path": "proposals/fixed-point-standard-model/scorecard/graviton-spin2.md",
+   "label": "fixed-point-standard-model x graviton-spin2",
+   "kind": "scorecard",
+   "verdict": "consistent"
+  },
   "scorecard:fixed-point-standard-model/gw-speed": {
    "path": "proposals/fixed-point-standard-model/scorecard/gw-speed.md",
    "label": "fixed-point-standard-model x gw-speed",
@@ -8974,6 +9142,18 @@
   "scorecard:fixed-point-standard-model/lorentz-violation-photons": {
    "path": "proposals/fixed-point-standard-model/scorecard/lorentz-violation-photons.md",
    "label": "fixed-point-standard-model x lorentz-violation-photons",
+   "kind": "scorecard",
+   "verdict": "consistent"
+  },
+  "scorecard:fixed-point-standard-model/newton-quantum-correction": {
+   "path": "proposals/fixed-point-standard-model/scorecard/newton-quantum-correction.md",
+   "label": "fixed-point-standard-model x newton-quantum-correction",
+   "kind": "scorecard",
+   "verdict": "consistent"
+  },
+  "scorecard:fixed-point-standard-model/two-loop-divergence": {
+   "path": "proposals/fixed-point-standard-model/scorecard/two-loop-divergence.md",
+   "label": "fixed-point-standard-model x two-loop-divergence",
    "kind": "scorecard",
    "verdict": "consistent"
   },
@@ -16387,6 +16567,81 @@
    "to": "test:weinberg-witten"
   },
   {
+   "from": "development:quadratic-gravity-fakeon/euler-counterterm",
+   "rel": "bears-on",
+   "to": "proposal:fakeon-entropy-constant"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/euler-counterterm",
+   "rel": "bears-on",
+   "to": "requirement:8"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/euler-counterterm",
+   "rel": "bears-on",
+   "to": "test:bh-entropy"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/euler-counterterm",
+   "rel": "cites",
+   "to": "paper:1806.03605"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/euler-counterterm",
+   "rel": "cites",
+   "to": "paper:1809.05037"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/euler-counterterm",
+   "rel": "cites",
+   "to": "paper:hep-th/0412249"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/euler-counterterm",
+   "rel": "cites",
+   "to": "paper:hep-th/9308075"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/euler-counterterm",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/euler-counterterm",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/euler-counterterm#1"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/euler-counterterm",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/euler-counterterm#2"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/euler-counterterm",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/euler-counterterm#3"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/euler-counterterm",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/euler-counterterm#4"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/euler-counterterm",
+   "rel": "refers",
+   "to": "development:quadratic-gravity-fakeon/ward-real-part"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/euler-counterterm",
+   "rel": "refers",
+   "to": "proposal:fakeon-entropy-constant"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/euler-counterterm",
+   "rel": "refers",
+   "to": "test:bh-entropy"
+  },
+  {
    "from": "development:quadratic-gravity-fakeon/late-time-tensor",
    "rel": "bears-on",
    "to": "requirement:5"
@@ -16735,6 +16990,76 @@
    "from": "development:quadratic-gravity-fakeon/soft-factor",
    "rel": "refers",
    "to": "test:graviton-spin2"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/static-potential",
+   "rel": "bears-on",
+   "to": "scorecard:quadratic-gravity-fakeon/inverse-square-short-range"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/static-potential",
+   "rel": "bears-on",
+   "to": "test:inverse-square-short-range"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/static-potential",
+   "rel": "cites",
+   "to": "paper:1806.03605"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/static-potential",
+   "rel": "cites",
+   "to": "paper:1809.05037"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/static-potential",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/static-potential",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/static-potential#1"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/static-potential",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/static-potential#2"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/static-potential",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/static-potential#3"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/static-potential",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/static-potential#4"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/static-potential",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/static-potential#5"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/static-potential",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/static-potential",
+   "rel": "refers",
+   "to": "scorecard:quadratic-gravity-fakeon/inverse-square-short-range"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/static-potential",
+   "rel": "refers",
+   "to": "test:inverse-square-short-range"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/static-potential",
+   "rel": "uses",
+   "to": "number:short-range-lambda"
   },
   {
    "from": "development:quadratic-gravity-fakeon/ward-identities",
@@ -21827,6 +22152,26 @@
    "to": "qg:heat_kernel"
   },
   {
+   "from": "question:development:quadratic-gravity-fakeon/euler-counterterm#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/euler-counterterm#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/euler-counterterm#3",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/euler-counterterm#4",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
    "from": "question:development:quadratic-gravity-fakeon/late-time-tensor#1",
    "rel": "on",
    "to": "proposal:quadratic-gravity-fakeon"
@@ -21938,6 +22283,31 @@
   },
   {
    "from": "question:development:quadratic-gravity-fakeon/soft-factor#3",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/static-potential#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/static-potential#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/static-potential#3",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/static-potential#4",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/static-potential#5",
    "rel": "on",
    "to": "proposal:quadratic-gravity-fakeon"
   },
@@ -22917,6 +23287,21 @@
    "to": "proposal:fixed-point-standard-model"
   },
   {
+   "from": "question:scorecard:fixed-point-standard-model/graviton-spin2#1",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/graviton-spin2#2",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/graviton-spin2#3",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
    "from": "question:scorecard:fixed-point-standard-model/gw-speed#1",
    "rel": "on",
    "to": "proposal:fixed-point-standard-model"
@@ -22988,6 +23373,41 @@
   },
   {
    "from": "question:scorecard:fixed-point-standard-model/lorentz-violation-photons#3",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/newton-quantum-correction#1",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/newton-quantum-correction#2",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/newton-quantum-correction#3",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/two-loop-divergence#1",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/two-loop-divergence#2",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/two-loop-divergence#3",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/two-loop-divergence#4",
    "rel": "on",
    "to": "proposal:fixed-point-standard-model"
   },
@@ -24367,6 +24787,61 @@
    "to": "test:graviton-mass"
   },
   {
+   "from": "scorecard:fixed-point-standard-model/graviton-spin2",
+   "rel": "of",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/graviton-spin2",
+   "rel": "on",
+   "to": "test:graviton-spin2"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/graviton-spin2",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/graviton-spin2#1"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/graviton-spin2",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/graviton-spin2#2"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/graviton-spin2",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/graviton-spin2#3"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/graviton-spin2",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/graviton-spin2"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/graviton-spin2",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/graviton-spin2",
+   "rel": "refers",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/graviton-spin2",
+   "rel": "refers",
+   "to": "synthesis:graviton-spin2"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/graviton-spin2",
+   "rel": "refers",
+   "to": "test:gr-limit"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/graviton-spin2",
+   "rel": "refers",
+   "to": "test:graviton-spin2"
+  },
+  {
    "from": "scorecard:fixed-point-standard-model/gw-speed",
    "rel": "of",
    "to": "proposal:fixed-point-standard-model"
@@ -24635,6 +25110,126 @@
    "from": "scorecard:fixed-point-standard-model/lorentz-violation-photons",
    "rel": "refers",
    "to": "test:lorentz-violation-photons"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/newton-quantum-correction",
+   "rel": "of",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/newton-quantum-correction",
+   "rel": "on",
+   "to": "test:newton-quantum-correction"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/newton-quantum-correction",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/newton-quantum-correction#1"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/newton-quantum-correction",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/newton-quantum-correction#2"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/newton-quantum-correction",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/newton-quantum-correction#3"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/newton-quantum-correction",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/newton-quantum-correction"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/newton-quantum-correction",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/newton-quantum-correction",
+   "rel": "refers",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/newton-quantum-correction",
+   "rel": "refers",
+   "to": "synthesis:newton-quantum-correction"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/newton-quantum-correction",
+   "rel": "refers",
+   "to": "test:gr-limit"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/newton-quantum-correction",
+   "rel": "refers",
+   "to": "test:newton-quantum-correction"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/newton-quantum-correction",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/two-loop-divergence",
+   "rel": "of",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/two-loop-divergence",
+   "rel": "on",
+   "to": "test:two-loop-divergence"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/two-loop-divergence",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/two-loop-divergence#1"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/two-loop-divergence",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/two-loop-divergence#2"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/two-loop-divergence",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/two-loop-divergence#3"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/two-loop-divergence",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/two-loop-divergence#4"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/two-loop-divergence",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/two-loop-divergence"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/two-loop-divergence",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/two-loop-divergence",
+   "rel": "refers",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/two-loop-divergence",
+   "rel": "refers",
+   "to": "synthesis:two-loop-divergence"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/two-loop-divergence",
+   "rel": "refers",
+   "to": "test:newton-quantum-correction"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/two-loop-divergence",
+   "rel": "refers",
+   "to": "test:two-loop-divergence"
   },
   {
    "from": "scorecard:quadratic-gravity-fakeon/bh-entropy",

@@ -13,7 +13,7 @@ python scripts/trace.py proposals/zero-action-gravity/proposal.md
 python scripts/trace.py number:zag-metric-loop-g
 ```
 
-Counts: 8 approach, 29 attack, 144 cell, 36 development, 19 file, 23 note, 12 number, 674 paper, 30 proposal, 7 qg, 424 question, 11 requirement, 58 scorecard, 19 synthesis, 18 test; 3685 links.
+Counts: 8 approach, 29 attack, 144 cell, 38 development, 19 file, 23 note, 12 number, 674 paper, 30 proposal, 7 qg, 443 question, 11 requirement, 61 scorecard, 19 synthesis, 18 test; 3768 links.
 
 ## Numbers
 
@@ -24,10 +24,10 @@ Each number the project relies on in more than one file, from the register `map/
 | `double-pulsar-ratio`: Double pulsar orbital decay, observed over predicted | 0.999963 | measurement | `constraints/gr-limit.md` | 1 file(s) |
 | `graviton-mass-bound`: Upper bound on the graviton mass from gravitational-wave dispersion | 1.92e-23 eV/c^2 | measurement, 90% credible | `constraints/graviton-mass.md` | 1 file(s) |
 | `gw-speed-window`: Allowed fractional difference between the speeds of gravity and light, GW170817 | 3e-15, 7e-16 | measurement | `constraints/gw-speed.md` | 0 file(s) |
-| `newton-quantum-coefficient`: Coefficient of the one-loop quantum correction to Newton's potential, in units of G hbar/(c^3 r^2) | 41 /(10π) | established calculation | `constraints/newton-quantum-correction.md` | 22 file(s) |
+| `newton-quantum-coefficient`: Coefficient of the one-loop quantum correction to Newton's potential, in units of G hbar/(c^3 r^2) | 41 /(10π) | established calculation | `constraints/newton-quantum-correction.md` | 23 file(s) |
 | `one-loop-scalar-coefficient`: One-loop R^2 counterterm coefficient for gravity with a minimally coupled scalar ('t Hooft-Veltman) | 203 /80 | established calculation | `constraints/one-loop-gravity.md` | 5 file(s) |
 | `planck-length`: Planck length | 1.616255e-35 m | CODATA 2018 | `qg/constants.py` | 4 file(s) |
-| `short-range-lambda`: Largest range of a gravitational-strength Yukawa force allowed (|alpha| = 1) | 38.6 µm | measurement, 95% confidence | `constraints/inverse-square-short-range.md` | 4 file(s) |
+| `short-range-lambda`: Largest range of a gravitational-strength Yukawa force allowed (|alpha| = 1) | 38.6 µm | measurement, 95% confidence | `constraints/inverse-square-short-range.md` | 5 file(s) |
 | `sm-weyl-weight`: Weyl-squared weight N2 = Ns + 3 Nw + 12 Nv of the Standard Model (283) and with three right-handed neutrinos (292) | 283, 292 | computed (qg.fields.n2, tested) | `qg/fields.py` | 1 file(s) |
 | `tensor-to-scalar-bound`: Upper bound on the tensor-to-scalar ratio r at 0.05/Mpc | 0.036, 0.032, 0.034 | measurement, 95% confidence (BICEP/Keck 2021; with Planck PR4 and BAO 2022; with SPT and ACT 2025) | `constraints/tensor-modes.md` | 12 file(s) |
 | `two-loop-coefficient`: Two-loop counterterm coefficient of pure gravity (Goroff-Sagnotti, van de Ven) | 209 /1440 or /2880, by normalisation | established calculation | `constraints/two-loop-divergence.md` | 3 file(s) |
@@ -56,17 +56,17 @@ Papers by the number of files that cite them. A challenge to one of these reache
 | arXiv:1911.02967, Donoghue 2020, "A Critique of the Asymptotic Safety Program", Frontiers in Physics 8, 56 | 10 | `sources/notes/1911.02967.md` |
 | arXiv:1012.4707, Rovelli 2010, "Loop quantum gravity: the first twenty five years" | 9 | `sources/notes/1012.4707.md` |
 | arXiv:1403.1622, Aslanbeigi, Saravani & Sorkin 2014, "Generalized Causal Set d'Alembertians" | 8 | `sources/notes/1403.1622.md` |
+| arXiv:1809.05037, Anselmi 2018, "Fakeons, microcausality and the classical limit of quantum gravity" | 8 | `sources/notes/1809.05037.md` |
 | arXiv:hep-th/0501114, Nicolai, Peeters & Zamaklar 2005, "Loop quantum gravity: an outside view" | 8 | `sources/notes/hep-th_0501114.md` |
 | arXiv:0908.0333, Tong 2009, "Lectures on String Theory" | 7 | - |
 | arXiv:1002.4618, Khavkine, Loll & Reska 2010, "Coupling a Point-Like Mass to Quantum Gravity with Causal Dynamical Triangulations" | 7 | `sources/notes/1002.4618.md` |
 | arXiv:1711.08845, Emir Gümrükçüoğlu, Saravani & Sotiriou 2018, "Hořava Gravity after GW170817", Phys. Rev. D 97, 024032 | 7 | - |
 | arXiv:2206.06762, Loll, Fabiano, Frattulillo & Wagner 2022, "Quantum Gravity in 30 Questions" | 7 | `sources/notes/2206.06762.md` |
-| arXiv:gr-qc/0605006, Bombelli, Henson & Sorkin 2006, "Discreteness without symmetry breaking: a theorem" | 7 | `sources/notes/gr-qc_0605006.md` |
 
 ## Frameworks
 
 - **entire-form-factor-gravity** (speculative): 0 attacks (); 12 of 18 scorecard cells (6 consistent, 4 not-addressed, 2 partial); 0 development files.
-- **fixed-point-standard-model** (speculative): 0 attacks (); 10 of 18 scorecard cells (8 consistent, 2 not-addressed); 0 development files.
-- **quadratic-gravity-fakeon** (speculative): 0 attacks (); 18 of 18 scorecard cells (5 consistent, 3 not-addressed, 10 partial); 6 development files.
+- **fixed-point-standard-model** (speculative): 0 attacks (); 13 of 18 scorecard cells (11 consistent, 2 not-addressed); 0 development files.
+- **quadratic-gravity-fakeon** (speculative): 0 attacks (); 18 of 18 scorecard cells (5 consistent, 3 not-addressed, 10 partial); 8 development files.
 - **zero-action-gravity** (speculative): 7 attacks (4 needs-change, 3 pending); 18 of 18 scorecard cells (6 consistent, 2 not-addressed, 10 partial); 30 development files.
 
