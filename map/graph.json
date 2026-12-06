@@ -1353,6 +1353,11 @@
    "label": "How far a quantised-gravity prediction can depart from the Newtonian rate in the two-mass experiment",
    "kind": "file"
   },
+  "file:problems/newton-41/partial/target-with-massless-matter.md": {
+   "path": "problems/newton-41/partial/target-with-massless-matter.md",
+   "label": "The number to reproduce depends on the massless fields in the loop",
+   "kind": "file"
+  },
   "file:problems/rotating-ringdown/partial/eft-rotating-modes-published.md": {
    "path": "problems/rotating-ringdown/partial/eft-rotating-modes-published.md",
    "label": "The rotating 220 mode is already computed for the general higher-derivative correction",
@@ -4683,7 +4688,7 @@
    "opened": false
   },
   "paper:gr-qc/0402018": {
-   "label": "Khriplovich & Kirilin 2004",
+   "label": "Khriplovich & Kirilin 2004, \"Quantum long-range interactions in general relativity\"",
    "kind": "paper",
    "opened": true
   },
@@ -21260,6 +21265,21 @@
   },
   {
    "from": "file:problems/gravitational-entanglement/partial/departure-from-newtonian-rate.md",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
+  },
+  {
+   "from": "file:problems/newton-41/partial/target-with-massless-matter.md",
+   "rel": "cites",
+   "to": "paper:1412.6021"
+  },
+  {
+   "from": "file:problems/newton-41/partial/target-with-massless-matter.md",
+   "rel": "cites",
+   "to": "paper:gr-qc/0402018"
+  },
+  {
+   "from": "file:problems/newton-41/partial/target-with-massless-matter.md",
    "rel": "uses",
    "to": "number:newton-quantum-coefficient"
   },
