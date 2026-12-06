@@ -1173,6 +1173,11 @@
    "label": "The static potential with χ purely virtual, for quadratic-gravity-fakeon",
    "kind": "development"
   },
+  "development:quadratic-gravity-fakeon/two-mass-one-loop": {
+   "path": "proposals/quadratic-gravity-fakeon/development/two-mass-one-loop.md",
+   "label": "The one-loop potential between two masses below m_χ: general relativity's long-range graviton-loop terms, a contact term at order 1/m_χ², and the matter-loop factor, for quadratic-gravity-fakeon",
+   "kind": "development"
+  },
   "development:quadratic-gravity-fakeon/ward-identities": {
    "path": "proposals/quadratic-gravity-fakeon/development/ward-identities.md",
    "label": "quadratic-gravity-fakeon: does the purely-virtual prescription keep the diffeomorphism Ward identities?",
@@ -3573,6 +3578,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1911.10108": {
+   "label": "Accettulli Huber, Brandhuber, De Angelis & Travaglini 2019, \"A note on the absence of R² corrections to Newton's potential\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:2001.01942": {
    "label": "",
    "kind": "paper",
@@ -4309,6 +4319,11 @@
    "label": "LIGO–Virgo–KAGRA 2025, \"Black Hole Spectroscopy and Tests of General Relativity with GW250114\"",
    "kind": "paper",
    "opened": true
+  },
+  "paper:2510.10270": {
+   "label": "Feng & Yang 2025",
+   "kind": "paper",
+   "opened": false
   },
   "paper:2510.14552": {
    "label": "Spina 2025, \"Black Holes in Asymptotic Safety\"",
@@ -6037,6 +6052,46 @@
    "path": "proposals/quadratic-gravity-fakeon/development/static-potential.md",
    "section": "What was tried and not done",
    "text": "The project checker and build_map.py were not run; the block runs in my own script with mpmath."
+  },
+  "question:development:quadratic-gravity-fakeon/two-mass-one-loop#1": {
+   "label": "No one-loop diagram computed here. That covers the coefficients of Step 5's poles and the one-loop part of Step 4's contact term.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/two-mass-one-loop.md",
+   "section": "What was tried and not done",
+   "text": "No one-loop diagram computed here. That covers the coefficients of Step 5's poles and the one-loop part of Step 4's contact term."
+  },
+  "question:development:quadratic-gravity-fakeon/two-mass-one-loop#2": {
+   "label": "Not checked: [1]'s second-order diagrams (its Sec. 4).",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/two-mass-one-loop.md",
+   "section": "What was tried and not done",
+   "text": "Not checked: [1]'s second-order diagrams (its Sec. 4)."
+  },
+  "question:development:quadratic-gravity-fakeon/two-mass-one-loop#3": {
+   "label": "Scope of [1]. It treats minimally coupled heavy scalars and has no light matter. Spin, the coupling ξRH†H and massless-matter loops are outside it; the last...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/two-mass-one-loop.md",
+   "section": "What was tried and not done",
+   "text": "Scope of [1]. It treats minimally coupled heavy scalars and has no light matter. Spin, the coupling ξRH†H and massless-matter loops are outside it; the last is covered by mixed-diagrams.md."
+  },
+  "question:development:quadratic-gravity-fakeon/two-mass-one-loop#4": {
+   "label": "Short distances. Above |q²| ~ m_χ² (distances below 10⁻²⁹ m) the expansion fails, and the full propagators with the average continuation are needed. Not atte...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/two-mass-one-loop.md",
+   "section": "What was tried and not done",
+   "text": "Short distances. Above |q²| ~ m_χ² (distances below 10⁻²⁹ m) the expansion fails, and the full propagators with the average continuation are needed. Not attempted."
+  },
+  "question:development:quadratic-gravity-fakeon/two-mass-one-loop#5": {
+   "label": "[3]. Downloaded, and its abstract page read; it concerns a different action.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/two-mass-one-loop.md",
+   "section": "What was tried and not done",
+   "text": "[3]. Downloaded, and its abstract page read; it concerns a different action."
   },
   "question:development:quadratic-gravity-fakeon/ward-identities#1": {
    "label": "No calculation of a loop diagram was done here; the check block covers only the line identity.",
@@ -18378,6 +18433,101 @@
    "to": "number:short-range-lambda"
   },
   {
+   "from": "development:quadratic-gravity-fakeon/two-mass-one-loop",
+   "rel": "bears-on",
+   "to": "development:quadratic-gravity-fakeon/mixed-diagrams"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/two-mass-one-loop",
+   "rel": "bears-on",
+   "to": "development:quadratic-gravity-fakeon/newton-correction"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/two-mass-one-loop",
+   "rel": "bears-on",
+   "to": "file:proposals/quadratic-gravity-fakeon/requirements.md"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/two-mass-one-loop",
+   "rel": "bears-on",
+   "to": "scorecard:quadratic-gravity-fakeon/newton-quantum-correction"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/two-mass-one-loop",
+   "rel": "bears-on",
+   "to": "scorecard:quadratic-gravity-fakeon/one-loop-gravity"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/two-mass-one-loop",
+   "rel": "bears-on",
+   "to": "test:newton-quantum-correction"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/two-mass-one-loop",
+   "rel": "bears-on",
+   "to": "test:one-loop-gravity"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/two-mass-one-loop",
+   "rel": "cites",
+   "to": "paper:1806.03605"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/two-mass-one-loop",
+   "rel": "cites",
+   "to": "paper:1911.10108"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/two-mass-one-loop",
+   "rel": "cites",
+   "to": "paper:2510.10270"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/two-mass-one-loop",
+   "rel": "cites",
+   "to": "paper:hep-th/0211072"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/two-mass-one-loop",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/two-mass-one-loop",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/two-mass-one-loop#1"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/two-mass-one-loop",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/two-mass-one-loop#2"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/two-mass-one-loop",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/two-mass-one-loop#3"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/two-mass-one-loop",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/two-mass-one-loop#4"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/two-mass-one-loop",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/two-mass-one-loop#5"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/two-mass-one-loop",
+   "rel": "refers",
+   "to": "development:quadratic-gravity-fakeon/mixed-diagrams"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/two-mass-one-loop",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
+  },
+  {
    "from": "development:quadratic-gravity-fakeon/ward-identities",
    "rel": "bears-on",
    "to": "file:proposals/quadratic-gravity-fakeon/requirements.md"
@@ -24069,6 +24219,36 @@
   },
   {
    "from": "question:development:quadratic-gravity-fakeon/static-potential#5",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/two-mass-one-loop#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/two-mass-one-loop#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/two-mass-one-loop#3",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/two-mass-one-loop#3",
+   "rel": "refers",
+   "to": "development:quadratic-gravity-fakeon/mixed-diagrams"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/two-mass-one-loop#4",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/two-mass-one-loop#5",
    "rel": "on",
    "to": "proposal:quadratic-gravity-fakeon"
   },
