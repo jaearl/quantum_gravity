@@ -1274,6 +1274,12 @@
    "verdict": "partial"
   },
   {
+   "id": "development:quadratic-gravity-fakeon/newton-correction",
+   "path": "proposals/quadratic-gravity-fakeon/development/newton-correction.md",
+   "label": "quadratic-gravity-fakeon: the quantum correction to Newton's potential",
+   "kind": "development"
+  },
+  {
    "id": "development:zero-action-gravity/collapse-exterior",
    "path": "proposals/zero-action-gravity/development/collapse-exterior.md",
    "label": "zero-action-gravity: the exterior of a hole that formed from matter",
@@ -3676,6 +3682,12 @@
    "opened": false
   },
   {
+   "id": "paper:1809.05037",
+   "label": "Anselmi 2018, \"Fakeons, microcausality and the classical limit of quantum gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1810.04694",
    "label": "Caron-Huot & Zahraee 2018, \"Integrability of Black Hole Orbits in Maximal Supergravity\"",
    "kind": "paper",
@@ -4038,6 +4050,12 @@
    "label": "Machet & Wang 2020, \"On the horizon entropy of a causal set\"",
    "kind": "paper",
    "opened": false
+  },
+  {
+   "id": "paper:2012.06254",
+   "label": "Burzillà, Giacchini, de Paula Netto & Modesto 2020, \"Newtonian potential in higher-derivative quantum gravity\"",
+   "kind": "paper",
+   "opened": true
   },
   {
    "id": "paper:2012.14822",
@@ -5964,6 +5982,46 @@
    "path": "qg/seeley_dewitt.py",
    "label": "Local heat-kernel (Seeley-DeWitt) coefficients of free fields in four dimensions, without boundary.",
    "kind": "qg"
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/newton-correction#1",
+   "label": "Not computed: any loop diagram. Steps 2 and 5 are arguments; the mixed diagrams' coefficient functions were not expanded, so \"of order 10/(mr)²\" is a calibra...",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/development/newton-correction.md",
+   "section": "What was tried and not done",
+   "text": "Not computed: any loop diagram. Steps 2 and 5 are arguments; the mixed diagrams' coefficient functions were not expanded, so \"of order 10/(mr)²\" is a calibration on [2]'s vacuum-polarisation term, not a bound."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/newton-correction#2",
+   "label": "Not found: a published one-loop scattering amplitude of two masses in this action with the purely-virtual rule. [2] is the nearest I opened; I did not search...",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/development/newton-correction.md",
+   "section": "What was tried and not done",
+   "text": "Not found: a published one-loop scattering amplitude of two masses in this action with the purely-virtual rule. [2] is the nearest I opened; I did not search further."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/newton-correction#3",
+   "label": "The field redefinition leading to [1, Eq. 1.2] is taken from [1] (its ref. 2); not re-derived. Non-analytic terms do not depend on local field redefinitions,...",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/development/newton-correction.md",
+   "section": "What was tried and not done",
+   "text": "The field redefinition leading to [1, Eq. 1.2] is taken from [1] (its ref. 2); not re-derived. Non-analytic terms do not depend on local field redefinitions, which is why Step 1 can use these variables (standard, not shown)."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/newton-correction#4",
+   "label": "The decoupling statement of Step 5 cites [4] from memory.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/development/newton-correction.md",
+   "section": "What was tried and not done",
+   "text": "The decoupling statement of Step 5 cites [4] from memory."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/newton-correction#5",
+   "label": "The project checker was not run; the block runs in my own script.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/development/newton-correction.md",
+   "section": "What was tried and not done",
+   "text": "The project checker was not run; the block runs in my own script."
   },
   {
    "id": "question:development:zero-action-gravity/collapse-exterior#1",
@@ -15654,6 +15712,106 @@
    "to": "test:weinberg-witten"
   },
   {
+   "from": "development:quadratic-gravity-fakeon/newton-correction",
+   "rel": "bears-on",
+   "to": "requirement:4"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/newton-correction",
+   "rel": "bears-on",
+   "to": "scorecard:quadratic-gravity-fakeon/newton-quantum-correction"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/newton-correction",
+   "rel": "bears-on",
+   "to": "scorecard:quadratic-gravity-fakeon/one-loop-gravity"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/newton-correction",
+   "rel": "bears-on",
+   "to": "test:newton-quantum-correction"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/newton-correction",
+   "rel": "bears-on",
+   "to": "test:one-loop-gravity"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/newton-correction",
+   "rel": "cites",
+   "to": "paper:1809.05037"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/newton-correction",
+   "rel": "cites",
+   "to": "paper:2012.06254"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/newton-correction",
+   "rel": "cites",
+   "to": "paper:hep-ph/0210388"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/newton-correction",
+   "rel": "cites",
+   "to": "paper:hep-th/0211072"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/newton-correction",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/newton-correction",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/newton-correction#1"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/newton-correction",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/newton-correction#2"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/newton-correction",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/newton-correction#3"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/newton-correction",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/newton-correction#4"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/newton-correction",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/newton-correction#5"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/newton-correction",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/newton-correction",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/newton-correction",
+   "rel": "refers",
+   "to": "test:newton-quantum-correction"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/newton-correction",
+   "rel": "refers",
+   "to": "test:one-loop-gravity"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/newton-correction",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
+  },
+  {
    "from": "development:zero-action-gravity/collapse-exterior",
    "rel": "bears-on",
    "to": "development:zero-action-gravity/kerr"
@@ -19752,6 +19910,31 @@
    "from": "qg:seeley_dewitt",
    "rel": "uses",
    "to": "qg:heat_kernel"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/newton-correction#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/newton-correction#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/newton-correction#3",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/newton-correction#4",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/newton-correction#5",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
   },
   {
    "from": "question:development:zero-action-gravity/collapse-exterior#1",
