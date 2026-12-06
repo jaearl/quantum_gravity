@@ -19,7 +19,7 @@ For causal sets sprinkled at random into Minkowski space, no energy-dependent ph
 - **What can change:** energy and direction. Massive particles may "swerve" [3]. For massless ones [4] finds a Lorentz-invariant drift and diffusion in energy, with worldlines still null. The shape of the microwave background bounds both: k₁ < 3 × 10⁻⁴⁴ and |k₂| < 1 × 10⁻⁴³ kg m² s⁻³, each with the other zero.
 - **Not a dispersion test:** these effects broaden spectra and do not delay photons with energy, so the entry's limits do not apply (my inference).
 - **Massive particles:** [5] bounds the diffusion constant at 10⁻⁶¹ GeV³, for relic neutrinos above 0.01 eV.
-- **Spurious signals:** [6] shows that assuming exact conservation could mimic Lorentz violation, at a size far too small to detect now.
+- **Spurious signals:** [6] shows that assuming exact conservation could mimic Lorentz violation, at a size far too small to detect now: for time-of-flight tests with gamma-ray-burst neutrinos it is 25 orders of magnitude below what would matter, and it broadens the GZK cutoff by at most 10⁻²⁰ GeV. Its worked cases are massive particles. For photons it assumes only the massless limit (codinhood's source check, task 4028).
 - **Model status:** [4] says modelling massless particles as an approximately local process on a causal set is problematic; its equation is the most general Lorentz-invariant one, not derived from the discrete structure.
 
 ## Disputes
