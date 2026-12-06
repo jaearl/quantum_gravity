@@ -4998,7 +4998,7 @@
    "id": "paper:2407.03395",
    "label": "Moradi, Yazdi & Zilhão 2024",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:2407.07892",
@@ -9107,12 +9107,12 @@
   },
   {
    "id": "question:proposal:one-length#1",
-   "label": "A calculation of μ, for instance from the variance of the causal set action, which [9] has begun. μ near 1/160 would turn the mismatch into agreement; anothe...",
+   "label": "A calculation of μ, for instance from the variance of the causal set action: [9] reduces that variance to \"a core set of integrals that need to be computed\"...",
    "kind": "question",
    "type": "kill",
    "path": "proposals/one-length/proposal.md",
    "section": "What would kill it",
-   "text": "A calculation of μ, for instance from the variance of the causal set action, which [9] has begun. μ near 1/160 would turn the mismatch into agreement; another value would kill the model or the count."
+   "text": "A calculation of μ, for instance from the variance of the causal set action: [9] reduces that variance to \"a core set of integrals that need to be computed\" but evaluates none, leaving Minkowski and FRW to future work [9, Conclusions and Outlook]. μ near 1/160 would turn the mismatch into agreement; another value would kill the model or the count."
   },
   {
    "id": "question:proposal:one-length#2",

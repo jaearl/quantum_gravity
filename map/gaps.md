@@ -349,7 +349,7 @@ Weight: files that rest on the raising file, plus three for each test, file, req
 | 296 | 3 | kill | Step 0 showing that [1, Eq. 44] is mis-normalised in a way that removes the mismatch. | `proposals/frg-two-loop-log/proposal.md` (What would kill it) | - |
 | 297 | 3 | kill | A published calculation beyond the derivative expansion. | `proposals/frg-two-loop-log/proposal.md` (What would kill it) | - |
 | 298 | 3 | kill | The operator becoming relevant in better truncations, adding a free parameter. | `proposals/frg-two-loop-log/proposal.md` (What would kill it) | - |
-| 299 | 3 | kill | A calculation of μ, for instance from the variance of the causal set action, which [9] has begun. μ near 1/160 would turn the mismatch into agreement; anothe... | `proposals/one-length/proposal.md` (What would kill it) | - |
+| 299 | 3 | kill | A calculation of μ, for instance from the variance of the causal set action: [9] reduces that variance to "a core set of integrals that need to be computed"... | `proposals/one-length/proposal.md` (What would kill it) | - |
 | 300 | 3 | kill | A reason for horizons and volumes to see different lengths. The nonlocality scale doesn't do it: the attack estimates α at 10⁻⁴¹ or less, where 5–13 times ℓ... | `proposals/one-length/proposal.md` (What would kill it) | - |
 | 301 | 3 | kill | Λ and V not conjugate, which [1] says isn't proved, or the uncertainty unsaturated; a larger α worsens the mismatch. Or Λ's mean is not zero. | `proposals/one-length/proposal.md` (What would kill it) | - |
 | 302 | 3 | kill | A different entropy count. [10] says other molecule definitions change the area coefficient by a factor of order one; that isn't 160. | `proposals/one-length/proposal.md` (What would kill it) | - |
