@@ -3,11 +3,11 @@
 - verdict: partial
 
 ## Basis
-Counts of structures that straddle a horizon are proportional to its area. Dou and Sorkin count causal links [1]. Barton et al. define "horizon molecules" whose expected number, for any causal horizon crossed by a spacelike surface, is the area in discreteness units times a factor of order one [2]. Simulations in Schwarzschild space-time agree with the area law up to a constant, read as the discreteness scale [4]. The ¼ is thus fixed by choosing that scale, which the entry calls `partial`. The count is kinematical: [2] says whether these are the right molecules is unknown until the statistical mechanics is understood within the full quantum theory.
+Counts of structures that straddle a horizon are proportional to its area. Dou and Sorkin count causal links [1]. Barton et al. define "horizon molecules" whose expected number, for any causal horizon crossed by a spacelike surface, is the area in discreteness units times a factor of order one [2], √3/10 ≈ 0.17 for a Rindler horizon in four dimensions [2, Sec. 3]. Simulations in Schwarzschild space-time agree with the area law up to a constant, read as the discreteness scale [4]. The ¼ is thus fixed by choosing that scale, which the entry calls `partial`. The count is kinematical: [2] says whether these are the right molecules is unknown until the statistical mechanics is understood within the full quantum theory.
 
 ## Sources
 1. Dou & Sorkin 2003, "Black Hole Entropy as Causal Links", arXiv:gr-qc/0302009. **Opened** in part (Eq. 8, conclusions).
-2. Barton et al. 2019, "horizon molecules", arXiv:1909.08620v1, abstract, Sec. 7. **Opened** in part.
+2. Barton et al. 2019, "horizon molecules", arXiv:1909.08620v1, abstract, Secs. 1–3, 7. **Opened** in part (task 3540).
 3. Machet & Wang 2020, "On the horizon entropy of a causal set", arXiv:2012.06212v2. **Abstract opened.**
 4. Homšak & Veroni 2024, arXiv:2404.11670, abstract, Secs. on results and VII B. **Opened** in part.
 5. Dou 2023, "On Horizon Molecules and Entropy in Causal Sets", arXiv:2307.04150v1, Sec. 3.7 heading, Sec. 4, conclusion. Review. **Opened** in part.
