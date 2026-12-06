@@ -7826,12 +7826,12 @@
   },
   {
    "id": "question:development:zero-action-gravity/log-coefficient#2",
-   "label": "Order in 1/N. The matter terms and the metric loop are the same order as the metric's g = 16 in attack 5; the framework is \"defined to this order only\", so t...",
+   "label": "Order in 1/N. The matter terms and the metric loop are the same order as the metric's g = 16 in attack 5; the framework is \"defined to this order only\" (prop...",
    "kind": "question",
    "type": "not-done",
    "path": "proposals/zero-action-gravity/development/log-coefficient.md",
    "section": "What was tried and not done",
-   "text": "Order in 1/N. The matter terms and the metric loop are the same order as the metric's g = 16 in attack 5; the framework is \"defined to this order only\", so the metric loop is inside it. That the fluctuation operator is Einstein's below 1/ℓ rests on the induced action; Sen cites an argument that higher-derivative terms do not change the coefficient [1, Sec. 1], not checked."
+   "text": "Order in 1/N. The matter terms and the metric loop are the same order as the metric's g = 16 in attack 5; the framework is \"defined to this order only\" (proposal.md, rule 2), so the metric loop is inside it. That the fluctuation operator is Einstein's below 1/ℓ rests on the induced action; Sen cites an argument that higher-derivative terms do not change the coefficient [1, Sec. 1], not checked."
   },
   {
    "id": "question:development:zero-action-gravity/log-coefficient#3",
@@ -26387,6 +26387,11 @@
   {
    "from": "question:development:zero-action-gravity/log-coefficient#2",
    "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/log-coefficient#2",
+   "rel": "refers",
    "to": "proposal:zero-action-gravity"
   },
   {
