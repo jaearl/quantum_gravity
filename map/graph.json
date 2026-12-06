@@ -1109,6 +1109,11 @@
    "label": "quadratic-gravity-fakeon: the quantum correction to Newton's potential",
    "kind": "development"
   },
+  "development:quadratic-gravity-fakeon/soft-factor": {
+   "path": "proposals/quadratic-gravity-fakeon/development/soft-factor.md",
+   "label": "quadratic-gravity-fakeon: the tree-level soft factor for graviton emission",
+   "kind": "development"
+  },
   "development:zero-action-gravity/collapse-exterior": {
    "path": "proposals/zero-action-gravity/development/collapse-exterior.md",
    "label": "zero-action-gravity: the exterior of a hole that formed from matter",
@@ -2839,6 +2844,11 @@
    "label": "Harikumar & Zuhair 2017, \"Hawking radiation in the kappa-spacetime\"",
    "kind": "paper",
    "opened": false
+  },
+  "paper:1611.07534": {
+   "label": "Elvang, Jones & Naculich 2016, \"Soft Photon and Graviton Theorems in Effective Field Theory\"",
+   "kind": "paper",
+   "opened": true
   },
   "paper:1611.10281": {
    "label": "Sorkin & Yazdi 2016, \"Entanglement entropy in causal set theory\"",
@@ -5221,6 +5231,27 @@
    "section": "What was tried and not done",
    "text": "The project checker was not run; the block runs in my own script."
   },
+  "question:development:quadratic-gravity-fakeon/soft-factor#1": {
+   "label": "Not written: the full Einstein three-graviton vertex in components; Step 4 uses its on-shell form from memory.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/development/soft-factor.md",
+   "section": "What was tried and not done",
+   "text": "Not written: the full Einstein three-graviton vertex in components; Step 4 uses its on-shell form from memory."
+  },
+  "question:development:quadratic-gravity-fakeon/soft-factor#2": {
+   "label": "Step 5's statement about orders q⁰ and q¹ rests on [2]'s abstract and an argument about which operators tree-level exchange generates.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/development/soft-factor.md",
+   "section": "What was tried and not done",
+   "text": "Step 5's statement about orders q⁰ and q¹ rests on [2]'s abstract and an argument about which operators tree-level exchange generates."
+  },
+  "question:development:quadratic-gravity-fakeon/soft-factor#3": {
+   "label": "Loops: not treated. Vectors as external lines: not treated (the same minimal coupling applies).",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/development/soft-factor.md",
+   "section": "What was tried and not done",
+   "text": "Loops: not treated. Vectors as external lines: not treated (the same minimal coupling applies)."
+  },
   "question:development:zero-action-gravity/collapse-exterior#1": {
    "label": "Not computed: the retarded kernel on a collapsing background; the decay law of Step 4, which rests on an analogy; the Weyl-term (spin-2) part of the star's c...",
    "kind": "question",
@@ -6636,11 +6667,11 @@
    "text": "To in-tension: attack 3410 showing the prescription breaks a diffeomorphism Ward identity, which would allow a mass."
   },
   "question:scorecard:quadratic-gravity-fakeon/graviton-spin2#1": {
-   "label": "To partial: the tree-level soft factor for emission from a scalar, a fermion and a graviton in this action, showing that the R² and C² vertices vanish as q → 0.",
+   "label": "To reproduces: the soft factor at one loop with the purely-virtual rule, with the Ward identities of task 3452.",
    "kind": "question",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/graviton-spin2.md",
    "section": "What would change the verdict",
-   "text": "To partial: the tree-level soft factor for emission from a scalar, a fermion and a graviton in this action, showing that the R² and C² vertices vanish as q → 0."
+   "text": "To reproduces: the soft factor at one loop with the purely-virtual rule, with the Ward identities of task 3452."
   },
   "question:scorecard:quadratic-gravity-fakeon/graviton-spin2#2": {
    "label": "To in-tension: attack 3410 showing χ appears in a cut, or that Lorentz invariance of the S matrix fails; a non-zero cosmological constant spoiling the flat-s...",
@@ -7247,7 +7278,7 @@
    "path": "proposals/quadratic-gravity-fakeon/scorecard/graviton-spin2.md",
    "label": "quadratic-gravity-fakeon x graviton-spin2",
    "kind": "scorecard",
-   "verdict": "consistent"
+   "verdict": "partial"
   },
   "scorecard:quadratic-gravity-fakeon/gw-speed": {
    "path": "proposals/quadratic-gravity-fakeon/scorecard/gw-speed.md",
@@ -14871,6 +14902,76 @@
    "to": "number:newton-quantum-coefficient"
   },
   {
+   "from": "development:quadratic-gravity-fakeon/soft-factor",
+   "rel": "bears-on",
+   "to": "scorecard:quadratic-gravity-fakeon/equivalence-principle"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/soft-factor",
+   "rel": "bears-on",
+   "to": "scorecard:quadratic-gravity-fakeon/graviton-spin2"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/soft-factor",
+   "rel": "bears-on",
+   "to": "test:equivalence-principle"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/soft-factor",
+   "rel": "bears-on",
+   "to": "test:graviton-spin2"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/soft-factor",
+   "rel": "bears-on",
+   "to": "test:weinberg-witten"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/soft-factor",
+   "rel": "cites",
+   "to": "paper:1611.07534"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/soft-factor",
+   "rel": "cites",
+   "to": "paper:1809.05037"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/soft-factor",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/soft-factor",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/soft-factor#1"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/soft-factor",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/soft-factor#2"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/soft-factor",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/soft-factor#3"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/soft-factor",
+   "rel": "refers",
+   "to": "note:1809.05037"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/soft-factor",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/soft-factor",
+   "rel": "refers",
+   "to": "test:graviton-spin2"
+  },
+  {
    "from": "development:zero-action-gravity/collapse-exterior",
    "rel": "bears-on",
    "to": "development:zero-action-gravity/kerr"
@@ -19196,6 +19297,21 @@
    "to": "proposal:quadratic-gravity-fakeon"
   },
   {
+   "from": "question:development:quadratic-gravity-fakeon/soft-factor#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/soft-factor#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/soft-factor#3",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
    "from": "question:development:zero-action-gravity/collapse-exterior#1",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
@@ -20634,6 +20750,11 @@
    "from": "scorecard:quadratic-gravity-fakeon/graviton-spin2",
    "rel": "raises",
    "to": "question:scorecard:quadratic-gravity-fakeon/graviton-spin2#2"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/graviton-spin2",
+   "rel": "refers",
+   "to": "development:quadratic-gravity-fakeon/soft-factor"
   },
   {
    "from": "scorecard:quadratic-gravity-fakeon/graviton-spin2",

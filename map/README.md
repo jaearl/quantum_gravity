@@ -13,7 +13,7 @@ python scripts/trace.py proposals/zero-action-gravity/proposal.md
 python scripts/trace.py number:zag-metric-loop-g
 ```
 
-Counts: 8 approach, 27 attack, 144 cell, 32 development, 18 file, 23 note, 12 number, 648 paper, 20 proposal, 7 qg, 293 question, 11 requirement, 36 scorecard, 19 synthesis, 18 test; 3163 links.
+Counts: 8 approach, 27 attack, 144 cell, 33 development, 18 file, 23 note, 12 number, 649 paper, 20 proposal, 7 qg, 296 question, 11 requirement, 36 scorecard, 19 synthesis, 18 test; 3181 links.
 
 ## Numbers
 
@@ -65,6 +65,6 @@ Papers by the number of files that cite them. A challenge to one of these reache
 
 ## Frameworks
 
-- **quadratic-gravity-fakeon** (speculative): 0 attacks (); 18 of 18 scorecard cells (7 consistent, 3 not-addressed, 8 partial); 3 development files.
+- **quadratic-gravity-fakeon** (speculative): 0 attacks (); 18 of 18 scorecard cells (6 consistent, 3 not-addressed, 9 partial); 4 development files.
 - **zero-action-gravity** (speculative): 7 attacks (4 needs-change, 3 pending); 18 of 18 scorecard cells (6 consistent, 2 not-addressed, 10 partial); 29 development files.
 
