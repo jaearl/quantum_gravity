@@ -5391,6 +5391,7 @@
   "question:development:quadratic-gravity-fakeon/late-time-tensor#1": {
    "label": "The projection on a background with ε ≠ 0 is assumed to pick the solutions regular as m_χ → ∞ (the perturbative reduction of Step 4). [1] inverts its operato...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/quadratic-gravity-fakeon/development/late-time-tensor.md",
    "section": "What was tried and not done",
    "text": "The projection on a background with ε ≠ 0 is assumed to pick the solutions regular as m_χ → ∞ (the perturbative reduction of Step 4). [1] inverts its operator Σ only on de Sitter."
@@ -5398,6 +5399,7 @@
   "question:development:quadratic-gravity-fakeon/late-time-tensor#2": {
    "label": "Unitarity of the prescription with Λ ≠ 0 is not addressed here or, in the parts opened, in [1].",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/quadratic-gravity-fakeon/development/late-time-tensor.md",
    "section": "What was tried and not done",
    "text": "Unitarity of the prescription with Λ ≠ 0 is not addressed here or, in the parts opened, in [1]."
@@ -5405,6 +5407,7 @@
   "question:development:quadratic-gravity-fakeon/late-time-tensor#3": {
    "label": "Scalar and vector modes, generation of waves by a binary, and the order 1/m_χ⁴ on a general background were not computed; Step 5's mass is an estimate from f...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/quadratic-gravity-fakeon/development/late-time-tensor.md",
    "section": "What was tried and not done",
    "text": "Scalar and vector modes, generation of waves by a binary, and the order 1/m_χ⁴ on a general background were not computed; Step 5's mass is an estimate from formulas used outside their range."
@@ -5412,6 +5415,7 @@
   "question:development:quadratic-gravity-fakeon/late-time-tensor#4": {
    "label": "The R² scalar is assumed at rest; its oscillations would add terms of order H²/m_φ².",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/quadratic-gravity-fakeon/development/late-time-tensor.md",
    "section": "What was tried and not done",
    "text": "The R² scalar is assumed at rest; its oscillations would add terms of order H²/m_φ²."
@@ -5419,6 +5423,7 @@
   "question:development:quadratic-gravity-fakeon/late-time-tensor#5": {
    "label": "ε = (3/2)Ω_m with Ω_m = 0.315 is from memory.",
    "kind": "question",
+   "type": "caveat",
    "path": "proposals/quadratic-gravity-fakeon/development/late-time-tensor.md",
    "section": "What was tried and not done",
    "text": "ε = (3/2)Ω_m with Ω_m = 0.315 is from memory."
@@ -5426,6 +5431,7 @@
   "question:development:quadratic-gravity-fakeon/late-time-tensor#6": {
    "label": "The project checker was not run; the block runs in my own script.",
    "kind": "question",
+   "type": "caveat",
    "path": "proposals/quadratic-gravity-fakeon/development/late-time-tensor.md",
    "section": "What was tried and not done",
    "text": "The project checker was not run; the block runs in my own script."
@@ -5433,6 +5439,7 @@
   "question:development:quadratic-gravity-fakeon/mixed-diagrams#1": {
    "label": "The numerators of rows d to h were not written; Step 5 needs only that they are polynomial.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/quadratic-gravity-fakeon/development/mixed-diagrams.md",
    "section": "What was tried and not done",
    "text": "The numerators of rows d to h were not written; Step 5 needs only that they are polynomial."
@@ -5440,6 +5447,7 @@
   "question:development:quadratic-gravity-fakeon/mixed-diagrams#2": {
    "label": "A(q²) and B(q²) for the Standard Model's massless fields were not evaluated; the result is a ratio.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/quadratic-gravity-fakeon/development/mixed-diagrams.md",
    "section": "What was tried and not done",
    "text": "A(q²) and B(q²) for the Standard Model's massless fields were not evaluated; the result is a ratio."
@@ -5447,6 +5455,7 @@
   "question:development:quadratic-gravity-fakeon/mixed-diagrams#3": {
    "label": "The propagator decomposition of Step 2 is quoted as standard; Stelle's papers were not opened.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/quadratic-gravity-fakeon/development/mixed-diagrams.md",
    "section": "What was tried and not done",
    "text": "The propagator decomposition of Step 2 is quoted as standard; Stelle's papers were not opened."
@@ -5454,6 +5463,7 @@
   "question:development:quadratic-gravity-fakeon/mixed-diagrams#4": {
    "label": "No published two-mass amplitude in this theory was found (searched for none beyond [2] of newton-correction.md).",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/quadratic-gravity-fakeon/development/mixed-diagrams.md",
    "section": "What was tried and not done",
    "text": "No published two-mass amplitude in this theory was found (searched for none beyond [2] of newton-correction.md)."
@@ -5461,6 +5471,7 @@
   "question:development:quadratic-gravity-fakeon/mixed-diagrams#5": {
    "label": "The purely-virtual rule is not used: everything is at spacelike q² (newton-correction.md, Step 3).",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/quadratic-gravity-fakeon/development/mixed-diagrams.md",
    "section": "What was tried and not done",
    "text": "The purely-virtual rule is not used: everything is at spacelike q² (newton-correction.md, Step 3)."
@@ -5468,6 +5479,7 @@
   "question:development:quadratic-gravity-fakeon/mixed-diagrams#6": {
    "label": "Two loops: not treated; there a χ line can sit beside a massless cut.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/quadratic-gravity-fakeon/development/mixed-diagrams.md",
    "section": "What was tried and not done",
    "text": "Two loops: not treated; there a χ line can sit beside a massless cut."
@@ -5475,6 +5487,7 @@
   "question:development:quadratic-gravity-fakeon/mixed-diagrams#7": {
    "label": "sympy is not installed here; the check block is plain Python and numerical. The project checker was not run.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/quadratic-gravity-fakeon/development/mixed-diagrams.md",
    "section": "What was tried and not done",
    "text": "sympy is not installed here; the check block is plain Python and numerical. The project checker was not run."
@@ -5482,6 +5495,7 @@
   "question:development:quadratic-gravity-fakeon/newton-correction#1": {
    "label": "Not computed: any loop diagram. Steps 2 and 5 are arguments; the mixed diagrams' coefficient functions were not expanded, so \"of order 10/(mr)²\" is a calibra...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/quadratic-gravity-fakeon/development/newton-correction.md",
    "section": "What was tried and not done",
    "text": "Not computed: any loop diagram. Steps 2 and 5 are arguments; the mixed diagrams' coefficient functions were not expanded, so \"of order 10/(mr)²\" is a calibration on [2]'s vacuum-polarisation term, not a bound."
@@ -5489,6 +5503,7 @@
   "question:development:quadratic-gravity-fakeon/newton-correction#2": {
    "label": "Not found: a published one-loop scattering amplitude of two masses in this action with the purely-virtual rule. [2] is the nearest I opened; I did not search...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/quadratic-gravity-fakeon/development/newton-correction.md",
    "section": "What was tried and not done",
    "text": "Not found: a published one-loop scattering amplitude of two masses in this action with the purely-virtual rule. [2] is the nearest I opened; I did not search further."
@@ -5496,6 +5511,7 @@
   "question:development:quadratic-gravity-fakeon/newton-correction#3": {
    "label": "The field redefinition leading to [1, Eq. 1.2] is taken from [1] (its ref. 2); not re-derived. Non-analytic terms do not depend on local field redefinitions,...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/quadratic-gravity-fakeon/development/newton-correction.md",
    "section": "What was tried and not done",
    "text": "The field redefinition leading to [1, Eq. 1.2] is taken from [1] (its ref. 2); not re-derived. Non-analytic terms do not depend on local field redefinitions, which is why Step 1 can use these variables (standard, not shown)."
@@ -5503,6 +5519,7 @@
   "question:development:quadratic-gravity-fakeon/newton-correction#4": {
    "label": "The decoupling statement of Step 5 cites [4] from memory.",
    "kind": "question",
+   "type": "caveat",
    "path": "proposals/quadratic-gravity-fakeon/development/newton-correction.md",
    "section": "What was tried and not done",
    "text": "The decoupling statement of Step 5 cites [4] from memory."
@@ -5510,6 +5527,7 @@
   "question:development:quadratic-gravity-fakeon/newton-correction#5": {
    "label": "The project checker was not run; the block runs in my own script.",
    "kind": "question",
+   "type": "caveat",
    "path": "proposals/quadratic-gravity-fakeon/development/newton-correction.md",
    "section": "What was tried and not done",
    "text": "The project checker was not run; the block runs in my own script."
@@ -5517,6 +5535,7 @@
   "question:development:quadratic-gravity-fakeon/soft-factor#1": {
    "label": "Not written: the full Einstein three-graviton vertex in components; Step 4 uses its on-shell form from memory.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/quadratic-gravity-fakeon/development/soft-factor.md",
    "section": "What was tried and not done",
    "text": "Not written: the full Einstein three-graviton vertex in components; Step 4 uses its on-shell form from memory."
@@ -5524,6 +5543,7 @@
   "question:development:quadratic-gravity-fakeon/soft-factor#2": {
    "label": "Step 5's statement about orders q⁰ and q¹ rests on [2]'s abstract and an argument about which operators tree-level exchange generates.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/quadratic-gravity-fakeon/development/soft-factor.md",
    "section": "What was tried and not done",
    "text": "Step 5's statement about orders q⁰ and q¹ rests on [2]'s abstract and an argument about which operators tree-level exchange generates."
@@ -5531,6 +5551,7 @@
   "question:development:quadratic-gravity-fakeon/soft-factor#3": {
    "label": "Loops: not treated. Vectors as external lines: not treated (the same minimal coupling applies).",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/quadratic-gravity-fakeon/development/soft-factor.md",
    "section": "What was tried and not done",
    "text": "Loops: not treated. Vectors as external lines: not treated (the same minimal coupling applies)."
@@ -5538,6 +5559,7 @@
   "question:development:quadratic-gravity-fakeon/ward-identities#1": {
    "label": "No calculation of a loop diagram was done here; the check block covers only the line identity.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/quadratic-gravity-fakeon/development/ward-identities.md",
    "section": "What was tried and not done",
    "text": "No calculation of a loop diagram was done here; the check block covers only the line identity."
@@ -5545,6 +5567,7 @@
   "question:development:quadratic-gravity-fakeon/ward-identities#2": {
    "label": "Opened by text search (for \"Ward\", \"WTST\", \"gauge independen\", \"gauge invarian\", \"BRST\", \"Batalin\") and by reading the passages found, not cover to cover. A...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/quadratic-gravity-fakeon/development/ward-identities.md",
    "section": "What was tried and not done",
    "text": "Opened by text search (for \"Ward\", \"WTST\", \"gauge independen\", \"gauge invarian\", \"BRST\", \"Batalin\") and by reading the passages found, not cover to cover. A proof in a part not matched by those words would have been missed."
@@ -5552,6 +5575,7 @@
   "question:development:quadratic-gravity-fakeon/ward-identities#3": {
    "label": "Not opened: arXiv:2001.01942, 1909.04955 (Λ ≠ 0), 2410.21599, and the reference [3] gives for the identities' general theory (arXiv:1501.06692).",
    "kind": "question",
+   "type": "caveat",
    "path": "proposals/quadratic-gravity-fakeon/development/ward-identities.md",
    "section": "What was tried and not done",
    "text": "Not opened: arXiv:2001.01942, 1909.04955 (Λ ≠ 0), 2410.21599, and the reference [3] gives for the identities' general theory (arXiv:1501.06692)."
@@ -5559,6 +5583,7 @@
   "question:development:quadratic-gravity-fakeon/ward-identities#4": {
    "label": "I searched only Anselmi's papers (arXiv listing by author); no independent group's check was looked for.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/quadratic-gravity-fakeon/development/ward-identities.md",
    "section": "What was tried and not done",
    "text": "I searched only Anselmi's papers (arXiv listing by author); no independent group's check was looked for."
@@ -5566,6 +5591,7 @@
   "question:development:quadratic-gravity-fakeon/ward-identities#5": {
    "label": "The project checker was not run; the block runs in my own script.",
    "kind": "question",
+   "type": "caveat",
    "path": "proposals/quadratic-gravity-fakeon/development/ward-identities.md",
    "section": "What was tried and not done",
    "text": "The project checker was not run; the block runs in my own script."
@@ -5573,6 +5599,7 @@
   "question:development:quadratic-gravity-fakeon/ward-real-part#1": {
    "label": "Not computed: the graviton diagram with its own vertices and the 1/p⁴ parts of the propagators (Step 5 is an argument about its form); gauge-parameter depend...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/quadratic-gravity-fakeon/development/ward-real-part.md",
    "section": "What was tried and not done",
    "text": "Not computed: the graviton diagram with its own vertices and the 1/p⁴ parts of the propagators (Step 5 is an argument about its form); gauge-parameter dependence; any two-loop identity."
@@ -5580,6 +5607,7 @@
   "question:development:quadratic-gravity-fakeon/ward-real-part#2": {
    "label": "The toy's identity has a breaking term (m²C); gravity's does not, but both are linear relations of the kind Step 5 uses.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/quadratic-gravity-fakeon/development/ward-real-part.md",
    "section": "What was tried and not done",
    "text": "The toy's identity has a breaking term (m²C); gravity's does not, but both are linear relations of the kind Step 5 uses."
@@ -5587,6 +5615,7 @@
   "question:development:quadratic-gravity-fakeon/ward-real-part#3": {
    "label": "The numerical tolerance in non-integer dimension is 3 × 10⁻³ because of the integrable singularities |Δ|^{−0.3} at the ends of the segment; in four dimension...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/quadratic-gravity-fakeon/development/ward-real-part.md",
    "section": "What was tried and not done",
    "text": "The numerical tolerance in non-integer dimension is 3 × 10⁻³ because of the integrable singularities |Δ|^{−0.3} at the ends of the segment; in four dimensions it is 2 × 10⁻⁵."
@@ -5594,6 +5623,7 @@
   "question:development:quadratic-gravity-fakeon/ward-real-part#4": {
    "label": "The project checker was not run; the block runs in my own script.",
    "kind": "question",
+   "type": "caveat",
    "path": "proposals/quadratic-gravity-fakeon/development/ward-real-part.md",
    "section": "What was tried and not done",
    "text": "The project checker was not run; the block runs in my own script."
@@ -5601,6 +5631,7 @@
   "question:development:zero-action-gravity/collapse-exterior#1": {
    "label": "Not computed: the retarded kernel on a collapsing background; the decay law of Step 4, which rests on an analogy; the Weyl-term (spin-2) part of the star's c...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/collapse-exterior.md",
    "section": "What was tried and not done",
    "text": "Not computed: the retarded kernel on a collapsing background; the decay law of Step 4, which rests on an analogy; the Weyl-term (spin-2) part of the star's correction, which [1] does not treat; rotation."
@@ -5608,6 +5639,7 @@
   "question:development:zero-action-gravity/collapse-exterior#2": {
    "label": "The light-cone form of the kernel in Step 2 is my inference from two published projections.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/collapse-exterior.md",
    "section": "What was tried and not done",
    "text": "The light-cone form of the kernel in Step 2 is my inference from two published projections."
@@ -5615,6 +5647,7 @@
   "question:development:zero-action-gravity/collapse-exterior#3": {
    "label": "The slower decay of massive-field tails is from memory. The ages of the merging holes are assumed (a million years is a floor for any plausible binary, not a...",
    "kind": "question",
+   "type": "caveat",
    "path": "proposals/zero-action-gravity/development/collapse-exterior.md",
    "section": "What was tried and not done",
    "text": "The slower decay of massive-field tails is from memory. The ages of the merging holes are assumed (a million years is a floor for any plausible binary, not a sourced number)."
@@ -5622,6 +5655,7 @@
   "question:development:zero-action-gravity/collapse-exterior#4": {
    "label": "The metric's own loop is excluded; fields counted as in development/decoupling.md (submission 852, pending).",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/collapse-exterior.md",
    "section": "What was tried and not done",
    "text": "The metric's own loop is excluded; fields counted as in development/decoupling.md (submission 852, pending)."
@@ -5629,6 +5663,7 @@
   "question:development:zero-action-gravity/collapse-exterior#5": {
    "label": "The project checker was not run; the block runs in my own script.",
    "kind": "question",
+   "type": "caveat",
    "path": "proposals/zero-action-gravity/development/collapse-exterior.md",
    "section": "What was tried and not done",
    "text": "The project checker was not run; the block runs in my own script."
@@ -5636,6 +5671,7 @@
   "question:development:zero-action-gravity/cone-entropy#1": {
    "label": "Steps 1 and 3 are my own mode sums, checked against [1] and [2]; the Bessel identity is the standard Laplace transform, not taken from a source.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/cone-entropy.md",
    "section": "What was tried and not done",
    "text": "Steps 1 and 3 are my own mode sums, checked against [1] and [2]; the Bessel identity is the standard Laplace transform, not taken from a source."
@@ -5643,6 +5679,7 @@
   "question:development:zero-action-gravity/cone-entropy#2": {
    "label": "Not done: the unimodular metric determinants on the cone; the Schwarzschild background; non-abelian or interacting fields; the logarithmic term (see developm...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/cone-entropy.md",
    "section": "What was tried and not done",
    "text": "Not done: the unimodular metric determinants on the cone; the Schwarzschild background; non-abelian or interacting fields; the logarithmic term (see development/log-coefficient.md); later work reading the vector contact term as edge modes (the proposal's [7], not opened)."
@@ -5650,6 +5687,7 @@
   "question:development:zero-action-gravity/cone-metric-share#1": {
    "label": "The unimodular determinants were not computed on the cone itself; Step 4 replaces that by a symmetry argument, and assumes the one-loop action is a local cov...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/cone-metric-share.md",
    "section": "What was tried and not done",
    "text": "The unimodular determinants were not computed on the cone itself; Step 4 replaces that by a symmetry argument, and assumes the one-loop action is a local covariant functional at order 1/ℓ²."
@@ -5657,6 +5695,7 @@
   "question:development:zero-action-gravity/cone-metric-share#2": {
    "label": "Spin-2 operators on a cone have surface terms that do not vanish at α = 1, found by Fursaev & Miele; [2, Sec. 7.3] argues they are absent on an n-fold cover....",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/cone-metric-share.md",
    "section": "What was tried and not done",
    "text": "Spin-2 operators on a cone have surface terms that do not vanish at α = 1, found by Fursaev & Miele; [2, Sec. 7.3] argues they are absent on an n-fold cover. Their paper was not opened, and I did not check the argument for the transverse-traceless operator."
@@ -5664,6 +5703,7 @@
   "question:development:zero-action-gravity/cone-metric-share#3": {
    "label": "The correction to g from the propagator near the cutoff (attack 5, item 3; kill condition 2) changes the −16 on the cone and in G together, by Step 4.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/cone-metric-share.md",
    "section": "What was tried and not done",
    "text": "The correction to g from the propagator near the cutoff (attack 5, item 3; kill condition 2) changes the −16 on the cone and in G together, by Step 4."
@@ -5671,6 +5711,7 @@
   "question:development:zero-action-gravity/cone-metric-share#4": {
    "label": "Kabat 1995 was not reopened; its vector result is the −6 per vector used here through cone-entropy.md.",
    "kind": "question",
+   "type": "caveat",
    "path": "proposals/zero-action-gravity/development/cone-metric-share.md",
    "section": "What was tried and not done",
    "text": "Kabat 1995 was not reopened; its vector result is the −6 per vector used here through cone-entropy.md."
@@ -5678,6 +5719,7 @@
   "question:development:zero-action-gravity/cone-metric-share#5": {
    "label": "The project checker was not run; the block runs in my own script.",
    "kind": "question",
+   "type": "caveat",
    "path": "proposals/zero-action-gravity/development/cone-metric-share.md",
    "section": "What was tried and not done",
    "text": "The project checker was not run; the block runs in my own script."
@@ -5685,6 +5727,7 @@
   "question:development:zero-action-gravity/de-sitter-scalar#1": {
    "label": "Not shown: Hℓ of order one; stability beyond linear order; the metric's own loop (its regulator is not defined by rule 2).",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/de-sitter-scalar.md",
    "section": "What was tried and not done",
    "text": "Not shown: Hℓ of order one; stability beyond linear order; the metric's own loop (its regulator is not defined by rule 2)."
@@ -5692,6 +5735,7 @@
   "question:development:zero-action-gravity/de-sitter-scalar#2": {
    "label": "Step 4 replaces the kernel's logarithm by ln(1/H²ℓ²) on the argument that curvature cuts it off. The exact one-loop effective action on de Sitter was not com...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/de-sitter-scalar.md",
    "section": "What was tried and not done",
    "text": "Step 4 replaces the kernel's logarithm by ln(1/H²ℓ²) on the argument that curvature cuts it off. The exact one-loop effective action on de Sitter was not computed. For massless minimally coupled scalars it has a known subtlety (no de Sitter-invariant vacuum state; from memory, not opened); their stress tensor is expected to add a term of order H⁴ that Λ absorbs, like Result 3."
@@ -5699,6 +5743,7 @@
   "question:development:zero-action-gravity/de-sitter-scalar#3": {
    "label": "M_H is quoted to leading logarithm; the constant inside it (Step 4's L − 3/2, plus the scheme) changes M_H by under 1 per cent at today's H and up to 10 per...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/de-sitter-scalar.md",
    "section": "What was tried and not done",
    "text": "M_H is quoted to leading logarithm; the constant inside it (Step 4's L − 3/2, plus the scheme) changes M_H by under 1 per cent at today's H and up to 10 per cent at Hℓ = 10⁻³."
@@ -5706,6 +5751,7 @@
   "question:development:zero-action-gravity/de-sitter-scalar#4": {
    "label": "The project checker was not run; the block runs in my own script (about 3 seconds).",
    "kind": "question",
+   "type": "caveat",
    "path": "proposals/zero-action-gravity/development/de-sitter-scalar.md",
    "section": "What was tried and not done",
    "text": "The project checker was not run; the block runs in my own script (about 3 seconds)."
@@ -5713,6 +5759,7 @@
   "question:development:zero-action-gravity/de-sitter-tensors#1": {
    "label": "Not done: the items of Step 5; the sign of the R² rescaling; power-law or slow-roll backgrounds, where [1] says the equation no longer splits but its solutio...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/de-sitter-tensors.md",
    "section": "What was tried and not done",
    "text": "Not done: the items of Step 5; the sign of the R² rescaling; power-law or slow-roll backgrounds, where [1] says the equation no longer splits but its solutions \"behave similarly\"; vector perturbations, which [1] finds cannot be ignored with a Weyl term."
@@ -5720,6 +5767,7 @@
   "question:development:zero-action-gravity/de-sitter-tensors#2": {
    "label": "A_s = 2.1 × 10⁻⁹ and P_t = 2H²/(π² M̄²) are from memory, not from a source opened here; r < 0.036 is constraints/tensor-modes.md.",
    "kind": "question",
+   "type": "caveat",
    "path": "proposals/zero-action-gravity/development/de-sitter-tensors.md",
    "section": "What was tried and not done",
    "text": "A_s = 2.1 × 10⁻⁹ and P_t = 2H²/(π² M̄²) are from memory, not from a source opened here; r < 0.036 is constraints/tensor-modes.md."
@@ -5727,6 +5775,7 @@
   "question:development:zero-action-gravity/de-sitter-tensors#3": {
    "label": "The project checker was not run; the block runs in my own script.",
    "kind": "question",
+   "type": "caveat",
    "path": "proposals/zero-action-gravity/development/de-sitter-tensors.md",
    "section": "What was tried and not done",
    "text": "The project checker was not run; the block runs in my own script."
@@ -5734,6 +5783,7 @@
   "question:development:zero-action-gravity/decoupling#1": {
    "label": "The spin-0 parts of massive fermions and vectors [2, Eqs. 4.21, 4.29, k_R] vanish in the massless limit and were not converted to a tail; they add a term tha...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/decoupling.md",
    "section": "What was tried and not done",
    "text": "The spin-0 parts of massive fermions and vectors [2, Eqs. 4.21, 4.29, k_R] vanish in the massless limit and were not converted to a tail; they add a term that exists only near mr ≈ 1."
@@ -5741,6 +5791,7 @@
   "question:development:zero-action-gravity/decoupling#2": {
    "label": "The form factors are for flat-space momentum; near a horizon the same decoupling is assumed, not derived.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/decoupling.md",
    "section": "What was tried and not done",
    "text": "The form factors are for flat-space momentum; near a horizon the same decoupling is assumed, not derived."
@@ -5748,6 +5799,7 @@
   "question:development:zero-action-gravity/decoupling#3": {
    "label": "Hadrons as composite fields (the pion at 135 MeV) were not counted; they matter only below 10⁻¹⁵ m.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/decoupling.md",
    "section": "What was tried and not done",
    "text": "Hadrons as composite fields (the pion at 135 MeV) were not counted; they matter only below 10⁻¹⁵ m."
@@ -5755,6 +5807,7 @@
   "question:development:zero-action-gravity/decoupling#4": {
    "label": "Neutrino masses are from memory. The metric's own loop is excluded.",
    "kind": "question",
+   "type": "caveat",
    "path": "proposals/zero-action-gravity/development/decoupling.md",
    "section": "What was tried and not done",
    "text": "Neutrino masses are from memory. The metric's own loop is excluded."
@@ -5762,6 +5815,7 @@
   "question:development:zero-action-gravity/decoupling#5": {
    "label": "The project checker was not run; the block runs in my own script. The numerical comparison of Step 2 with the complex formulas is in my script, not in the bl...",
    "kind": "question",
+   "type": "caveat",
    "path": "proposals/zero-action-gravity/development/decoupling.md",
    "section": "What was tried and not done",
    "text": "The project checker was not run; the block runs in my own script. The numerical comparison of Step 2 with the complex formulas is in my script, not in the block (it needs complex logarithms)."
@@ -5769,6 +5823,7 @@
   "question:development:zero-action-gravity/evaporation-rate#1": {
    "label": "Not done: the photon spectrum and the revised gamma-ray limits (Step 5 is an outline); the muon and pion contributions at 9.5 MeV (taken as zero); spinning o...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/evaporation-rate.md",
    "section": "What was tried and not done",
    "text": "Not done: the photon spectrum and the revised gamma-ray limits (Step 5 is an outline); the muon and pion contributions at 9.5 MeV (taken as zero); spinning or charged holes; the final stage near T = 1/ℓ, where the framework claims nothing."
@@ -5776,6 +5831,7 @@
   "question:development:zero-action-gravity/evaporation-rate#2": {
    "label": "The coefficients are for massless fields on Schwarzschild; a scalar with m near T is emitted at a reduced rate that I did not compute, so the thresholds in S...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/evaporation-rate.md",
    "section": "What was tried and not done",
    "text": "The coefficients are for massless fields on Schwarzschild; a scalar with m near T is emitted at a reduced rate that I did not compute, so the thresholds in Step 6 are to a factor of a few."
@@ -5783,6 +5839,7 @@
   "question:development:zero-action-gravity/evaporation-rate#3": {
    "label": "Page's and MacGibbon's papers were not opened; the neutrino-mass statement and the Dirac-neutrino remark are from memory.",
    "kind": "question",
+   "type": "caveat",
    "path": "proposals/zero-action-gravity/development/evaporation-rate.md",
    "section": "What was tried and not done",
    "text": "Page's and MacGibbon's papers were not opened; the neutrino-mass statement and the Dirac-neutrino remark are from memory."
@@ -5790,6 +5847,7 @@
   "question:development:zero-action-gravity/evaporation-rate#4": {
    "label": "The project checker was not run; the block runs in my own script.",
    "kind": "question",
+   "type": "caveat",
    "path": "proposals/zero-action-gravity/development/evaporation-rate.md",
    "section": "What was tried and not done",
    "text": "The project checker was not run; the block runs in my own script."
@@ -5797,6 +5855,7 @@
   "question:development:zero-action-gravity/hawking-temperature#1": {
    "label": "The Lorentzian question. If the cutoff is applied to the Lorentzian kernel, the local expansion of step 1 is not available [4, Sec. 2.3], and the outgoing mo...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/hawking-temperature.md",
    "section": "Not done",
    "text": "The Lorentzian question. If the cutoff is applied to the Lorentzian kernel, the local expansion of step 1 is not available [4, Sec. 2.3], and the outgoing modes trace back to trans-Planckian frequencies at the horizon. Whether the flux survives is then the trans-Planckian problem; [3] argues from its abstract that high-frequency changes need not alter evaporation, in a different (fluid) model. Nothing here decides it for rule 2."
@@ -5804,6 +5863,7 @@
   "question:development:zero-action-gravity/hawking-temperature#2": {
    "label": "The non-perturbative remainder of the Euclidean expansion (Result item 2), and partial waves with L ≳ r_s/ℓ.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/hawking-temperature.md",
    "section": "Not done",
    "text": "The non-perturbative remainder of the Euclidean expansion (Result item 2), and partial waves with L ≳ r_s/ℓ."
@@ -5811,6 +5871,7 @@
   "question:development:zero-action-gravity/hawking-temperature#3": {
    "label": "A derivation that the spectrum is thermal, as opposed to just the flux. That would need the Bogoliubov coefficients with the cutoff, or the Unruh argument th...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/hawking-temperature.md",
    "section": "Not done",
    "text": "A derivation that the spectrum is thermal, as opposed to just the flux. That would need the Bogoliubov coefficients with the cutoff, or the Unruh argument that high-frequency changes do not alter evaporation [3, abstract]. It is not done here."
@@ -5818,6 +5879,7 @@
   "question:development:zero-action-gravity/hawking-temperature#4": {
    "label": "Greybody factors for the framework's 194-state content.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/hawking-temperature.md",
    "section": "Not done",
    "text": "Greybody factors for the framework's 194-state content."
@@ -5825,6 +5887,7 @@
   "question:development:zero-action-gravity/hawking-temperature#5": {
    "label": "The 4D treatment without the partial-wave reduction (assumption 2).",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/hawking-temperature.md",
    "section": "Not done",
    "text": "The 4D treatment without the partial-wave reduction (assumption 2)."
@@ -5832,6 +5895,7 @@
   "question:development:zero-action-gravity/hawking-temperature#6": {
    "label": "The strong-field κ (step 4).",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/hawking-temperature.md",
    "section": "Not done",
    "text": "The strong-field κ (step 4)."
@@ -5839,6 +5903,7 @@
   "question:development:zero-action-gravity/hidden-scalar-couplings#1": {
    "label": "Not computed: the order-one mass renormalisation; the e^{−2mr} profile; the spin-0 part of the pair term under the unimodular rule (conditional, as in kerr.md).",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/hidden-scalar-couplings.md",
    "section": "What was tried and not done",
    "text": "Not computed: the order-one mass renormalisation; the e^{−2mr} profile; the spin-0 part of the pair term under the unimodular rule (conditional, as in kerr.md)."
@@ -5846,6 +5911,7 @@
   "question:development:zero-action-gravity/hidden-scalar-couplings#2": {
    "label": "Not opened: any paper. Every step is a symmetry argument or arithmetic on numbers already in the repository; the remark on non-perturbative symmetry breaking...",
    "kind": "question",
+   "type": "caveat",
    "path": "proposals/zero-action-gravity/development/hidden-scalar-couplings.md",
    "section": "What was tried and not done",
    "text": "Not opened: any paper. Every step is a symmetry argument or arithmetic on numbers already in the repository; the remark on non-perturbative symmetry breaking is from memory."
@@ -5853,6 +5919,7 @@
   "question:development:zero-action-gravity/hidden-scalar-couplings#3": {
    "label": "The project checker was not run; the block runs in my own script.",
    "kind": "question",
+   "type": "caveat",
    "path": "proposals/zero-action-gravity/development/hidden-scalar-couplings.md",
    "section": "What was tried and not done",
    "text": "The project checker was not run; the block runs in my own script."
@@ -5860,6 +5927,7 @@
   "question:development:zero-action-gravity/hidden-scalars#1": {
    "label": "The decay or stability of the scalars (assumption 1); with a decay to Standard Model particles the middle row changes.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/hidden-scalars.md",
    "section": "Not done",
    "text": "The decay or stability of the scalars (assumption 1); with a decay to Standard Model particles the middle row changes."
@@ -5867,6 +5935,7 @@
   "question:development:zero-action-gravity/hidden-scalars#2": {
    "label": "F(b), the number of heavy scalars made at the end of inflation (step 2b), for a transition the framework would have to specify.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/hidden-scalars.md",
    "section": "Not done",
    "text": "F(b), the number of heavy scalars made at the end of inflation (step 2b), for a transition the framework would have to specify."
@@ -5874,6 +5943,7 @@
   "question:development:zero-action-gravity/hidden-scalars#3": {
    "label": "The reheating history (assumption 3), including the highest temperature reached before T_RH, and an order-one factor in ρ_osc (gradient energy, the precise s...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/hidden-scalars.md",
    "section": "Not done",
    "text": "The reheating history (assumption 3), including the highest temperature reached before T_RH, and an order-one factor in ρ_osc (gradient energy, the precise start of oscillation)."
@@ -5881,6 +5951,7 @@
   "question:development:zero-action-gravity/hidden-scalars#4": {
    "label": "The pivot-scale background and abundance behind step 4's illustrative limit.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/hidden-scalars.md",
    "section": "Not done",
    "text": "The pivot-scale background and abundance behind step 4's illustrative limit."
@@ -5888,6 +5959,7 @@
   "question:development:zero-action-gravity/hidden-scalars#5": {
    "label": "Fifth forces: none, since the scalars couple to matter only through the metric; with a Higgs portal this would change.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/hidden-scalars.md",
    "section": "Not done",
    "text": "Fifth forces: none, since the scalars couple to matter only through the metric; with a Higgs portal this would change."
@@ -5895,6 +5967,7 @@
   "question:development:zero-action-gravity/higgs-xi-free-fall#1": {
    "label": "Loops: a ξ-dependent, composition-dependent coupling of the graviton to matter at one loop is not computed; it is suppressed by the same m_h.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/higgs-xi-free-fall.md",
    "section": "What was tried and not done",
    "text": "Loops: a ξ-dependent, composition-dependent coupling of the graviton to matter at one loop is not computed; it is suppressed by the same m_h."
@@ -5902,6 +5975,7 @@
   "question:development:zero-action-gravity/higgs-xi-free-fall#2": {
    "label": "The sensitivities: Q ≈ 0.3 is from memory; the mapping of [1, Eq. 58] onto the Higgs value is mine and ignores the strange quark's separate role.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/higgs-xi-free-fall.md",
    "section": "What was tried and not done",
    "text": "The sensitivities: Q ≈ 0.3 is from memory; the mapping of [1, Eq. 58] onto the Higgs value is mine and ignores the strange quark's separate role."
@@ -5909,6 +5983,7 @@
   "question:development:zero-action-gravity/higgs-xi-free-fall#3": {
    "label": "Time-dependent curvature (cosmology) and the Higgs value in the early universe: not treated.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/higgs-xi-free-fall.md",
    "section": "What was tried and not done",
    "text": "Time-dependent curvature (cosmology) and the Higgs value in the early universe: not treated."
@@ -5916,6 +5991,7 @@
   "question:development:zero-action-gravity/higgs-xi-free-fall#4": {
    "label": "Rows 2b and 2c take the test body to sit in the gradient; no experiment does this.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/higgs-xi-free-fall.md",
    "section": "What was tried and not done",
    "text": "Rows 2b and 2c take the test body to sit in the gradient; no experiment does this."
@@ -5923,6 +5999,7 @@
   "question:development:zero-action-gravity/higgs-xi-free-fall#5": {
    "label": "The project checker was not run; the block runs in my own script.",
    "kind": "question",
+   "type": "caveat",
    "path": "proposals/zero-action-gravity/development/higgs-xi-free-fall.md",
    "section": "What was tried and not done",
    "text": "The project checker was not run; the block runs in my own script."
@@ -5930,6 +6007,7 @@
   "question:development:zero-action-gravity/induced-r3#1": {
    "label": "Not done: the parity-odd part of the Weyl-fermion trace (it cancels for Dirac pairs; the Standard Model is chiral); the non-local term for massless fields; a...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/induced-r3.md",
    "section": "What was tried and not done",
    "text": "Not done: the parity-odd part of the Weyl-fermion trace (it cancels for Dirac pairs; the Standard Model is chiral); the non-local term for massless fields; a cutoff other than the sharp proper-time one (the ℓ² coefficient depends on its shape); backgrounds with R_{μν} ≠ 0, where ξ and E enter."
@@ -5937,6 +6015,7 @@
   "question:development:zero-action-gravity/induced-r3#2": {
    "label": "a₃ was not added to qg.seeley_dewitt: I cannot push a branch. The block above is the test it would need.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/induced-r3.md",
    "section": "What was tried and not done",
    "text": "a₃ was not added to qg.seeley_dewitt: I cannot push a branch. The block above is the test it would need."
@@ -5944,6 +6023,7 @@
   "question:development:zero-action-gravity/isocurvature#1": {
    "label": "The order-one constant from the quadratic term; a fit to the data with P_S ∝ ln k instead of n_II = 1; non-Gaussianity of S, which is large when N_bg is small.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/isocurvature.md",
    "section": "What was tried and not done",
    "text": "The order-one constant from the quadratic term; a fit to the data with P_S ∝ ln k instead of n_II = 1; non-Gaussianity of S, which is large when N_bg is small."
@@ -5951,6 +6031,7 @@
   "question:development:zero-action-gravity/isocurvature#2": {
    "label": "g_* across the QCD transition (hence the range in item 4) and near 0.5 MeV, where 1.3 × 10⁻¹⁶ eV starts to oscillate (7 per cent in H_I); a varying H_I, whic...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/isocurvature.md",
    "section": "What was tried and not done",
    "text": "g_* across the QCD transition (hence the range in item 4) and near 0.5 MeV, where 1.3 × 10⁻¹⁶ eV starts to oscillate (7 per cent in H_I); a varying H_I, which [1] treats; reheating enters only through the standard thermal history after H = m."
@@ -5958,6 +6039,7 @@
   "question:development:zero-action-gravity/isocurvature#3": {
    "label": "Unequal masses: each mass has its own f₁ and the sums run over fields.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/isocurvature.md",
    "section": "What was tried and not done",
    "text": "Unequal masses: each mass has its own f₁ and the sums run over fields."
@@ -5965,6 +6047,7 @@
   "question:development:zero-action-gravity/isocurvature#4": {
    "label": "Starobinsky & Yokoyama 1994 (astro-ph/9407016) could not be opened (no HTML version); [1] states the same equilibrium and the time-dependent variance.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/isocurvature.md",
    "section": "What was tried and not done",
    "text": "Starobinsky & Yokoyama 1994 (astro-ph/9407016) could not be opened (no HTML version); [1] states the same equilibrium and the time-dependent variance."
@@ -5972,6 +6055,7 @@
   "question:development:zero-action-gravity/isocurvature#5": {
    "label": "The project checker was not run; the block runs in my own script.",
    "kind": "question",
+   "type": "caveat",
    "path": "proposals/zero-action-gravity/development/isocurvature.md",
    "section": "What was tried and not done",
    "text": "The project checker was not run; the block runs in my own script."
@@ -5979,6 +6063,7 @@
   "question:development:zero-action-gravity/kernel-poles-g16#1": {
    "label": "Contents and radii in the table; ξ from −5 to −2.14; n from 67 to 110.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/kernel-poles-g16.md",
    "section": "What was tried and not done",
    "text": "Contents and radii in the table; ξ from −5 to −2.14; n from 67 to 110."
@@ -5986,6 +6071,7 @@
   "question:development:zero-action-gravity/kernel-poles-g16#2": {
    "label": "Not done: the metric's own kernels (attack 5, item 3: \"perhaps a few units of g\"), which would move both thresholds; masses for the hidden scalars; |q| > 25;...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/kernel-poles-g16.md",
    "section": "What was tried and not done",
    "text": "Not done: the metric's own kernels (attack 5, item 3: \"perhaps a few units of g\"), which would move both thresholds; masses for the hidden scalars; |q| > 25; smooth cutoffs; the scalar mode's coupling to matter at fixed volume (attack 4 assumed it propagates as in f(R) gravity)."
@@ -5993,6 +6079,7 @@
   "question:development:zero-action-gravity/kernel-poles-g16#3": {
    "label": "The project checker, qg.seeley_dewitt and kernel_poles.py were not run; the block runs in my own script (about one second).",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/kernel-poles-g16.md",
    "section": "What was tried and not done",
    "text": "The project checker, qg.seeley_dewitt and kernel_poles.py were not run; the block runs in my own script (about one second)."
@@ -6000,6 +6087,7 @@
   "question:development:zero-action-gravity/kerr#1": {
    "label": "Not done: the strong-field solution; the spin-dependent (Kerr) part of the correction; the h_ij potential; the metric's own loop (in general relativity, +41/...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/kerr.md",
    "section": "What was tried and not done",
    "text": "Not done: the strong-field solution; the spin-dependent (Kerr) part of the correction; the h_ij potential; the metric's own loop (in general relativity, +41/(10π) G/r² [2, Eq. I.1]); the spin-0 sector under the unimodular rule; the perturbation equation and its order-one factor; time-dependent (retarded) effects in a collapse."
@@ -6007,6 +6095,7 @@
   "question:development:zero-action-gravity/light-sheet-entropy#1": {
    "label": "Not done: a von Neumann entropy on the light-sheet; light-sheets with shear or initial contraction; a spherical ball of gas; masses; a smooth cutoff in place...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/light-sheet-entropy.md",
    "section": "What was tried and not done",
    "text": "Not done: a von Neumann entropy on the light-sheet; light-sheets with shear or initial contraction; a spherical ball of gas; masses; a smooth cutoff in place of the sharp one; the entropy of the metric's own modes."
@@ -6014,6 +6103,7 @@
   "question:development:zero-action-gravity/log-coefficient#1": {
    "label": "The unimodular rule. The 424 is for the full metric fluctuation. The framework integrates only tracefree fluctuations with volume-preserving gauge symmetry....",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/log-coefficient.md",
    "section": "What was tried and not done",
    "text": "The unimodular rule. The 424 is for the full metric fluctuation. The framework integrates only tracefree fluctuations with volume-preserving gauge symmetry. Whether that changes the on-shell one-loop logarithm on a Ricci-flat background is not derived here, and the literature that claims the two agree on shell was not opened. This is the main gap."
@@ -6021,6 +6111,7 @@
   "question:development:zero-action-gravity/log-coefficient#2": {
    "label": "Order in 1/N. The matter terms and the metric loop are the same order as the metric's g = 16 in attack 5; the framework is \"defined to this order only\", so t...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/log-coefficient.md",
    "section": "What was tried and not done",
    "text": "Order in 1/N. The matter terms and the metric loop are the same order as the metric's g = 16 in attack 5; the framework is \"defined to this order only\", so the metric loop is inside it. That the fluctuation operator is Einstein's below 1/ℓ rests on the induced action; Sen cites an argument that higher-derivative terms do not change the coefficient [1, Sec. 1], not checked."
@@ -6028,6 +6119,7 @@
   "question:development:zero-action-gravity/log-coefficient#3": {
    "label": "Interactions. Sen's formula is for fields \"minimally coupled to gravity without any other interactions\", with abelian vectors. The two \"every field massless\"...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/log-coefficient.md",
    "section": "What was tried and not done",
    "text": "Interactions. Sen's formula is for fields \"minimally coupled to gravity without any other interactions\", with abelian vectors. The two \"every field massless\" rows ignore the gauge and Yukawa couplings and are formal; sources/notes/1205.0971.md records a later argument that dimensionless couplings shift the coefficient at higher loops (not opened). The astrophysical rows involve only free fields."
@@ -6035,6 +6127,7 @@
   "question:development:zero-action-gravity/log-coefficient#4": {
    "label": "Zero modes and the ensemble terms are taken from Sen, not rederived. Charged or extremal holes, and holes in a universe with Λ > 0 (where Sen finds no ln a f...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/log-coefficient.md",
    "section": "What was tried and not done",
    "text": "Zero modes and the ensemble terms are taken from Sen, not rederived. Charged or extremal holes, and holes in a universe with Λ > 0 (where Sen finds no ln a from non-zero modes, Sec. 2.6 as recorded in the note), are not treated."
@@ -6042,6 +6135,7 @@
   "question:development:zero-action-gravity/photon-dispersion#1": {
    "label": "Not done: the W loop's weights; the coefficient of the graviton loop; anything on a curved or thermal background (the cosmic backgrounds change photon propag...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/photon-dispersion.md",
    "section": "What was tried and not done",
    "text": "Not done: the W loop's weights; the coefficient of the graviton loop; anything on a curved or thermal background (the cosmic backgrounds change photon propagation in the ordinary way); parity-odd terms and birefringence, which need chiral couplings at two loops; higher orders in α."
@@ -6049,6 +6143,7 @@
   "question:development:zero-action-gravity/photon-dispersion#2": {
    "label": "Kill condition 4 is untouched. The calculation shows the rule is invariant, not that a physical structure at ℓ implements it. A proper-time cutoff is not a r...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/photon-dispersion.md",
    "section": "What was tried and not done",
    "text": "Kill condition 4 is untouched. The calculation shows the rule is invariant, not that a physical structure at ℓ implements it. A proper-time cutoff is not a restriction on physical momenta: the regulated propagator e^{−ℓ²(p²+m²)}/(p² + m²) grows for timelike p beyond 1/ℓ, which is why the framework claims nothing there."
@@ -6056,6 +6151,7 @@
   "question:development:zero-action-gravity/photon-dispersion#3": {
    "label": "No paper was opened; [1] is used as transcribed in the repository. The project checker was not run; the block runs in my own script.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/photon-dispersion.md",
    "section": "What was tried and not done",
    "text": "No paper was opened; [1] is used as transcribed in the repository. The project checker was not run; the block runs in my own script."
@@ -6063,6 +6159,7 @@
   "question:development:zero-action-gravity/ppn-gamma#1": {
    "label": "β. It is second order in the mass and needs the cubic vertices of the induced action. Not attempted.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/ppn-gamma.md",
    "section": "What was tried and not done",
    "text": "β. It is second order in the mass and needs the cubic vertices of the induced action. Not attempted."
@@ -6070,6 +6167,7 @@
   "question:development:zero-action-gravity/ppn-gamma#2": {
    "label": "The metric's own loop. In general relativity it adds terms of the same form and order (kerr.md quotes +41/(10π) for Φ); its Ψ part under the unimodular rule...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/ppn-gamma.md",
    "section": "What was tried and not done",
    "text": "The metric's own loop. In general relativity it adds terms of the same form and order (kerr.md quotes +41/(10π) for Φ); its Ψ part under the unimodular rule is not derived, so the coefficients above are the matter part only."
@@ -6077,6 +6175,7 @@
   "question:development:zero-action-gravity/ppn-gamma#3": {
    "label": "The spin-0 response at fixed volume (Result 3).",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/ppn-gamma.md",
    "section": "What was tried and not done",
    "text": "The spin-0 response at fixed volume (Result 3)."
@@ -6084,6 +6183,7 @@
   "question:development:zero-action-gravity/ppn-gamma#4": {
    "label": "The path-integrated time delay (step 6); non-zero masses beyond the cut-off rule of step 5; time-dependent sources, for which [1] gives the equation.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/ppn-gamma.md",
    "section": "What was tried and not done",
    "text": "The path-integrated time delay (step 6); non-zero masses beyond the cut-off rule of step 5; time-dependent sources, for which [1] gives the equation."
@@ -6091,6 +6191,7 @@
   "question:development:zero-action-gravity/ppn-gamma#5": {
    "label": "[1] is for the minimal scalar only; it says conformal scalars, fermions and vectors were done earlier in its refs. 5 and 6, which I did not open. The N₂ weig...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/ppn-gamma.md",
    "section": "What was tried and not done",
    "text": "[1] is for the minimal scalar only; it says conformal scalars, fermions and vectors were done earlier in its refs. 5 and 6, which I did not open. The N₂ weights for those species rest on kerr.md and the projector argument."
@@ -6098,6 +6199,7 @@
   "question:development:zero-action-gravity/ringdown-220#1": {
    "label": "Not derived: κ. The task asked for δω/ω as numbers; they are given up to κ. I flag this as a departure from the task.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/ringdown-220.md",
    "section": "What was tried and not done",
    "text": "Not derived: κ. The task asked for δω/ω as numbers; they are given up to κ. I flag this as a departure from the task."
@@ -6105,6 +6207,7 @@
   "question:development:zero-action-gravity/ringdown-220#2": {
    "label": "Assumed: the metric's own loop is excluded (it would add to N₂ᴸ, with a gauge-dependent weight); the hole is treated as eternal, though a real one formed fro...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/ringdown-220.md",
    "section": "What was tried and not done",
    "text": "Assumed: the metric's own loop is excluded (it would add to N₂ᴸ, with a gauge-dependent weight); the hole is treated as eternal, though a real one formed from matter, a case [1] raises and leaves open; spin is ignored."
@@ -6112,6 +6215,7 @@
   "question:development:zero-action-gravity/ringdown-220#3": {
    "label": "Steps 1 (perturbations), 3 and the decoupling rule of Step 4 are my arguments, not checked against a paper. The Riemann⁴ coefficients for massive fields were...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/ringdown-220.md",
    "section": "What was tried and not done",
    "text": "Steps 1 (perturbations), 3 and the decoupling rule of Step 4 are my arguments, not checked against a paper. The Riemann⁴ coefficients for massive fields were not looked up."
@@ -6119,6 +6223,7 @@
   "question:development:zero-action-gravity/ringdown-220#4": {
    "label": "One web search for a computation of quasinormal shifts from the ln □ action found none; there may be one.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/ringdown-220.md",
    "section": "What was tried and not done",
    "text": "One web search for a computation of quasinormal shifts from the ln □ action found none; there may be one."
@@ -6126,6 +6231,7 @@
   "question:development:zero-action-gravity/ringdown-220#5": {
    "label": "The project checker was not run; the block runs in my own script.",
    "kind": "question",
+   "type": "caveat",
    "path": "proposals/zero-action-gravity/development/ringdown-220.md",
    "section": "What was tried and not done",
    "text": "The project checker was not run; the block runs in my own script."
@@ -6133,6 +6239,7 @@
   "question:development:zero-action-gravity/ringdown-kappa#1": {
    "label": "Not done: κ_response; the photon's and the Weyl fermion's stress tensors (Jensen & Ottewill and others computed them; not opened); the Unruh state; the sign...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/ringdown-kappa.md",
    "section": "What was tried and not done",
    "text": "Not done: κ_response; the photon's and the Weyl fermion's stress tensors (Jensen & Ottewill and others computed them; not opened); the Unruh state; the sign of κ_static."
@@ -6140,6 +6247,7 @@
   "question:development:zero-action-gravity/ringdown-kappa#2": {
    "label": "Not opened: [2] beyond its introduction; Page 1982; York 1985; Candelas 1980. Step 5 rests on a formula from memory and is an estimate.",
    "kind": "question",
+   "type": "caveat",
    "path": "proposals/zero-action-gravity/development/ringdown-kappa.md",
    "section": "What was tried and not done",
    "text": "Not opened: [2] beyond its introduction; Page 1982; York 1985; Candelas 1980. Step 5 rests on a formula from memory and is an estimate."
@@ -6147,6 +6255,7 @@
   "question:development:zero-action-gravity/ringdown-kappa#3": {
    "label": "Searched for the 220 shift from the semiclassical stress tensor of a neutral hole: found only test-field modes on corrected metrics [5] and charged cases (ar...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/ringdown-kappa.md",
    "section": "What was tried and not done",
    "text": "Searched for the 220 shift from the semiclassical stress tensor of a neutral hole: found only test-field modes on corrected metrics [5] and charged cases (arXiv:0902.1487, 1006.3802, seen in results, not opened)."
@@ -6154,6 +6263,7 @@
   "question:development:zero-action-gravity/ringdown-kappa#4": {
    "label": "The project checker was not run; the block runs in my own script.",
    "kind": "question",
+   "type": "caveat",
    "path": "proposals/zero-action-gravity/development/ringdown-kappa.md",
    "section": "What was tried and not done",
    "text": "The project checker was not run; the block runs in my own script."
@@ -6161,6 +6271,7 @@
   "question:development:zero-action-gravity/smooth-cutoff#1": {
    "label": "The metric's share is kept local and assumed to scale with c₁; its form factor is not computed.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/smooth-cutoff.md",
    "section": "What was tried and not done",
    "text": "The metric's share is kept local and assumed to scale with c₁; its form factor is not computed."
@@ -6168,6 +6279,7 @@
   "question:development:zero-action-gravity/smooth-cutoff#2": {
    "label": "No search of the complex plane beyond the two pairs given.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/smooth-cutoff.md",
    "section": "What was tried and not done",
    "text": "No search of the complex plane beyond the two pairs given."
@@ -6175,6 +6287,7 @@
   "question:development:zero-action-gravity/smooth-cutoff#3": {
    "label": "For family B the timelike series converges only below the first regulator threshold; enough for pair mass up to 1/ℓ.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/smooth-cutoff.md",
    "section": "What was tried and not done",
    "text": "For family B the timelike series converges only below the first regulator threshold; enough for pair mass up to 1/ℓ."
@@ -6182,6 +6295,7 @@
   "question:development:zero-action-gravity/smooth-cutoff#4": {
    "label": "Not tried: weights that change sign; regulators that are not functions of proper time.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/smooth-cutoff.md",
    "section": "What was tried and not done",
    "text": "Not tried: weights that change sign; regulators that are not functions of proper time."
@@ -6189,6 +6303,7 @@
   "question:development:zero-action-gravity/smooth-cutoff#5": {
    "label": "kernel_poles.py and qg were read, not run; the numbers and the block run in my own scripts (block: about 3 s). The project checker was not run.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/smooth-cutoff.md",
    "section": "What was tried and not done",
    "text": "kernel_poles.py and qg were read, not run; the numbers and the block run in my own scripts (block: about 3 s). The project checker was not run."
@@ -6196,6 +6311,7 @@
   "question:development:zero-action-gravity/soft-factor#1": {
    "label": "Not done: the metric's own loop in the propagator and vertex; massive lines; the subleading soft terms, which loops do change [1]; an S-matrix definition in...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/soft-factor.md",
    "section": "What was tried and not done",
    "text": "Not done: the metric's own loop in the propagator and vertex; massive lines; the subleading soft terms, which loops do change [1]; an S-matrix definition in the presence of the cut at Q² = 0 (infrared divergences are treated as in general relativity, by assumption); published statements that unimodular and ordinary gravity share tree amplitudes (not opened)."
@@ -6203,6 +6319,7 @@
   "question:development:zero-action-gravity/static-potential#1": {
    "label": "Not included: the metric's own loop (41/(10π) in general relativity, and attack 5's g); vertex corrections and two-exchange terms; moving sources; r < 3ℓ.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/static-potential.md",
    "section": "What was tried and not done",
    "text": "Not included: the metric's own loop (41/(10π) in general relativity, and attack 5's g); vertex corrections and two-exchange terms; moving sources; r < 3ℓ."
@@ -6210,6 +6327,7 @@
   "question:development:zero-action-gravity/static-potential#2": {
    "label": "Step 5's sharp-cut numbers were computed in my own script and are quoted, not asserted in the block; the block asserts the zero, the residue, the table's ent...",
    "kind": "question",
+   "type": "caveat",
    "path": "proposals/zero-action-gravity/development/static-potential.md",
    "section": "What was tried and not done",
    "text": "Step 5's sharp-cut numbers were computed in my own script and are quoted, not asserted in the block; the block asserts the zero, the residue, the table's entries at 10ℓ and 100ℓ, and the two distances."
@@ -6217,6 +6335,7 @@
   "question:development:zero-action-gravity/static-potential#3": {
    "label": "That 1/N gravity has a tachyonic pole near the Planck scale is an old observation (Tomboulis, 1977; from memory, not opened).",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/static-potential.md",
    "section": "What was tried and not done",
    "text": "That 1/N gravity has a tachyonic pole near the Planck scale is an old observation (Tomboulis, 1977; from memory, not opened)."
@@ -6224,6 +6343,7 @@
   "question:development:zero-action-gravity/static-potential#4": {
    "label": "qg.heat_kernel was read, not run. The block re-implements its three form factors (and the R² ones of kernel_poles.py) as power series, checks their values at...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/static-potential.md",
    "section": "What was tried and not done",
    "text": "qg.heat_kernel was read, not run. The block re-implements its three form factors (and the R² ones of kernel_poles.py) as power series, checks their values at x = 0, and reproduces the twelve values of D₂ and D₀ tabulated in kernel-poles-g16.md."
@@ -6231,6 +6351,7 @@
   "question:development:zero-action-gravity/static-potential#5": {
    "label": "The project checker was not run; the block runs in my own script (about 2 seconds).",
    "kind": "question",
+   "type": "caveat",
    "path": "proposals/zero-action-gravity/development/static-potential.md",
    "section": "What was tried and not done",
    "text": "The project checker was not run; the block runs in my own script (about 2 seconds)."
@@ -6238,6 +6359,7 @@
   "question:development:zero-action-gravity/superradiance#1": {
    "label": "The primary supermassive papers behind [D, Table 4] (its refs. 103, 11, 12, 124, 637, 714) were not opened; the ranges are taken from the review's table.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/superradiance.md",
    "section": "Not done",
    "text": "The primary supermassive papers behind [D, Table 4] (its refs. 103, 11, 12, 124, 637, 714) were not opened; the ranges are taken from the review's table."
@@ -6245,6 +6367,7 @@
   "question:development:zero-action-gravity/superradiance#2": {
    "label": "The upper end of [D]'s stellar range, printed \"2 × 3.4 × 10⁻¹¹\" on ar5iv, not checked against the journal version.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/superradiance.md",
    "section": "Not done",
    "text": "The upper end of [D]'s stellar range, printed \"2 × 3.4 × 10⁻¹¹\" on ar5iv, not checked against the journal version."
@@ -6252,6 +6375,7 @@
   "question:development:zero-action-gravity/superradiance#3": {
    "label": "Fuzzy-dark-matter and other cosmological limits below 10⁻²⁰ eV.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/superradiance.md",
    "section": "Not done",
    "text": "Fuzzy-dark-matter and other cosmological limits below 10⁻²⁰ eV."
@@ -6259,6 +6383,7 @@
   "question:development:zero-action-gravity/superradiance#4": {
    "label": "Cloud interactions and level mixing among 70 species (step 3, assumed).",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/superradiance.md",
    "section": "Not done",
    "text": "Cloud interactions and level mixing among 70 species (step 3, assumed)."
@@ -6266,6 +6391,7 @@
   "question:development:zero-action-gravity/superradiance#5": {
    "label": "The isocurvature limit below 6 × 10⁻¹³ eV (open in hidden-scalars.md).",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/superradiance.md",
    "section": "Not done",
    "text": "The isocurvature limit below 6 × 10⁻¹³ eV (open in hidden-scalars.md)."
@@ -6273,6 +6399,7 @@
   "question:development:zero-action-gravity/superradiance#6": {
    "label": "How [A]'s exclusion was derived (the spin data and ages used): its Sec. IV was read only in summary.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/superradiance.md",
    "section": "Not done",
    "text": "How [A]'s exclusion was derived (the spin data and ages used): its Sec. IV was read only in summary."
@@ -6280,6 +6407,7 @@
   "question:development:zero-action-gravity/superradiance#7": {
    "label": "[E]'s Eq. 57 (the number of quanta to spin a hole down) was read only in a summary; the \"of order 10² e-foldings\" also follows the reviewer's reading.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/superradiance.md",
    "section": "Not done",
    "text": "[E]'s Eq. 57 (the number of quanta to spin a hole down) was read only in a summary; the \"of order 10² e-foldings\" also follows the reviewer's reading."
@@ -6287,6 +6415,7 @@
   "question:development:zero-action-gravity/two-metrics#1": {
    "label": "Step 4's mass, sign and mode content; Step 5 beyond its leading term. Both are argued, not derived.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/two-metrics.md",
    "section": "What was tried and not done",
    "text": "Step 4's mass, sign and mode content; Step 5 beyond its leading term. Both are argued, not derived."
@@ -6294,6 +6423,7 @@
   "question:development:zero-action-gravity/two-metrics#2": {
    "label": "Sectors with different ω or different cutoffs: Step 1 does not use their equality.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/two-metrics.md",
    "section": "What was tried and not done",
    "text": "Sectors with different ω or different cutoffs: Step 1 does not use their equality."
@@ -6301,6 +6431,7 @@
   "question:development:zero-action-gravity/two-metrics#3": {
    "label": "Whether dark matter could sit on a second metric: by item 1 it would not gravitate with us, so no.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/two-metrics.md",
    "section": "What was tried and not done",
    "text": "Whether dark matter could sit on a second metric: by item 1 it would not gravitate with us, so no."
@@ -6308,6 +6439,7 @@
   "question:development:zero-action-gravity/two-metrics#4": {
    "label": "The project checker was not run; the block runs in my own script.",
    "kind": "question",
+   "type": "caveat",
    "path": "proposals/zero-action-gravity/development/two-metrics.md",
    "section": "What was tried and not done",
    "text": "The project checker was not run; the block runs in my own script."
@@ -6315,6 +6447,7 @@
   "question:development:zero-action-gravity/unitarity#1": {
    "label": "Not done: the items of Step 4; the later literature on restoring unitarity by resummation (Aydemir, Anber and Donoghue 2012 [2]; not opened by the author, ab...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/unitarity.md",
    "section": "What was tried and not done",
    "text": "Not done: the items of Step 4; the later literature on restoring unitarity by resummation (Aydemir, Anber and Donoghue 2012 [2]; not opened by the author, abstract since opened: review note 2)."
@@ -6322,6 +6455,7 @@
   "question:development:zero-action-gravity/unitarity#2": {
    "label": "The project checker was not run by the author; the block runs in their own script.",
    "kind": "question",
+   "type": "caveat",
    "path": "proposals/zero-action-gravity/development/unitarity.md",
    "section": "What was tried and not done",
    "text": "The project checker was not run by the author; the block runs in their own script."
@@ -6329,6 +6463,7 @@
   "question:development:zero-action-gravity/vacuum-term#1": {
    "label": "Not done: the curvature-squared terms in step 3; an explicit metric-loop trace (step 2 is the structure of its leading term, not a full evaluation); the trac...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/vacuum-term.md",
    "section": "What was tried and not done",
    "text": "Not done: the curvature-squared terms in step 3; an explicit metric-loop trace (step 2 is the structure of its leading term, not a full evaluation); the trace anomaly's part in R + 8πGT; whether a physical cutoff can respect the fixed volume element at all (kill condition 4 territory)."
@@ -6336,6 +6471,7 @@
   "question:development:zero-action-gravity/ward-identity#1": {
    "label": "Not done: the items of Step 5; the identity on a curved background; the explicit form factors (they are in kernel_poles.py and do not enter the identity).",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/ward-identity.md",
    "section": "What was tried and not done",
    "text": "Not done: the items of Step 5; the identity on a curved background; the explicit form factors (they are in kernel_poles.py and do not enter the identity)."
@@ -6343,6 +6479,7 @@
   "question:development:zero-action-gravity/ward-identity#2": {
    "label": "No paper was opened: the calculation is linear algebra on the form of the induced action already in the repository.",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/ward-identity.md",
    "section": "What was tried and not done",
    "text": "No paper was opened: the calculation is linear algebra on the form of the induced action already in the repository."
@@ -6350,6 +6487,7 @@
   "question:development:zero-action-gravity/ward-identity#3": {
    "label": "The project checker was not run; the block runs in my own script. Its test tensors are fixed pseudo-random numbers generated in the block, with no import.",
    "kind": "question",
+   "type": "caveat",
    "path": "proposals/zero-action-gravity/development/ward-identity.md",
    "section": "What was tried and not done",
    "text": "The project checker was not run; the block runs in my own script. Its test tensors are fixed pseudo-random numbers generated in the block, with no import."
@@ -6357,6 +6495,7 @@
   "question:development:zero-action-gravity/weak-field-classical#1": {
    "label": "Not computed: β − 1 from the kernels; the pair-emission coefficient; the metric loop's corrections (as for γ).",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/weak-field-classical.md",
    "section": "What was tried and not done",
    "text": "Not computed: β − 1 from the kernels; the pair-emission coefficient; the metric loop's corrections (as for γ)."
@@ -6364,6 +6503,7 @@
   "question:development:zero-action-gravity/weak-field-classical#2": {
    "label": "Assumed: the leading term of Γ is ∫ωR with the induced G; the metric integral is dominated by a classical space-time, its stationary point (rule 3; the cell'...",
    "kind": "question",
+   "type": "not-done",
    "path": "proposals/zero-action-gravity/development/weak-field-classical.md",
    "section": "What was tried and not done",
    "text": "Assumed: the leading term of Γ is ∫ωR with the induced G; the metric integral is dominated by a classical space-time, its stationary point (rule 3; the cell's third item); all matter couples to the one metric (assumption 5)."
@@ -6371,6 +6511,7 @@
   "question:development:zero-action-gravity/weak-field-classical#3": {
    "label": "The masses and periods of the two pulsars, Mercury's elements, Λ and the perihelion formula for Λ are from memory; no paper was opened. The measured ratio is...",
    "kind": "question",
+   "type": "caveat",
    "path": "proposals/zero-action-gravity/development/weak-field-classical.md",
    "section": "What was tried and not done",
    "text": "The masses and periods of the two pulsars, Mercury's elements, Λ and the perihelion formula for Λ are from memory; no paper was opened. The measured ratio is quoted from the library entry."
@@ -6378,6 +6519,7 @@
   "question:development:zero-action-gravity/weak-field-classical#4": {
    "label": "The project checker was not run; the block runs in my own script.",
    "kind": "question",
+   "type": "caveat",
    "path": "proposals/zero-action-gravity/development/weak-field-classical.md",
    "section": "What was tried and not done",
    "text": "The project checker was not run; the block runs in my own script."
@@ -6385,6 +6527,7 @@
   "question:proposal:birefringence-separator#1": {
    "label": "A loop derivation that fixes χ: the negative conclusion then ends, either way.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/birefringence-separator/proposal.md",
    "section": "What would kill it",
    "text": "A loop derivation that fixes χ: the negative conclusion then ends, either way."
@@ -6392,6 +6535,7 @@
   "question:proposal:birefringence-separator#2": {
    "label": "A causal-set calculation for a field with helicity that gives dispersion, breaking assumption 3. [11] hoped to find one and gives no number.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/birefringence-separator/proposal.md",
    "section": "What would kill it",
    "text": "A causal-set calculation for a field with helicity that gives dispersion, breaking assumption 3. [11] hoped to find one and gives no number."
@@ -6399,6 +6543,7 @@
   "question:proposal:birefringence-separator#3": {
    "label": "Another effect, such as [12]'s Lorentz-invariant random fluctuations of polarisation, mistaken for this one. It is stochastic, unlike θ ∝ k².",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/birefringence-separator/proposal.md",
    "section": "What would kill it",
    "text": "Another effect, such as [12]'s Lorentz-invariant random fluctuations of polarisation, mistaken for this one. It is stochastic, unlike θ ∝ k²."
@@ -6406,6 +6551,7 @@
   "question:proposal:birefringence-separator#4": {
    "label": "The bursts' polarisations being wrong; several have modest significance.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/birefringence-separator/proposal.md",
    "section": "What would kill it",
    "text": "The bursts' polarisations being wrong; several have modest significance."
@@ -6413,6 +6559,7 @@
   "question:proposal:cdt-newton-binding#1": {
    "label": "The approach fails if, after volume and spacing extrapolation, α is incompatible with 5 at 3σ while the large-scale dimension is 4; if E_b is negative (repul...",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/cdt-newton-binding/proposal.md",
    "section": "What would kill it",
    "text": "The approach fails if, after volume and spacing extrapolation, α is incompatible with 5 at 3σ while the large-scale dimension is 4; if E_b is negative (repulsion); or if G from binding differs from G from the volume profile."
@@ -6420,6 +6567,7 @@
   "question:proposal:cdt-newton-binding#2": {
    "label": "The design fails if the factorised control shows the same \"binding\", if no plateau in T appears before the blob ends (T ≲ πR), or if larger volumes don't sep...",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/cdt-newton-binding/proposal.md",
    "section": "What would kill it",
    "text": "The design fails if the factorised control shows the same \"binding\", if no plateau in T appears before the blob ends (T ≲ πR), or if larger volumes don't separate background and signal."
@@ -6427,6 +6575,7 @@
   "question:proposal:cdt-newton-binding#3": {
    "label": "Not failure: α of about 2–4 on present lattices, expected if the effective dimension there is about three [1].",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/cdt-newton-binding/proposal.md",
    "section": "What would kill it",
    "text": "Not failure: α of about 2–4 on present lattices, expected if the effective dimension there is about three [1]."
@@ -6434,6 +6583,7 @@
   "question:proposal:entire-form-factor-gravity#1": {
    "label": "A complex zero of the dressed propagator that is a state (the open half of [5]; attack tasks on the notes).",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/entire-form-factor-gravity/proposal.md",
    "section": "What would kill it",
    "text": "A complex zero of the dressed propagator that is a state (the open half of [5]; attack tasks on the notes)."
@@ -6441,6 +6591,7 @@
   "question:proposal:entire-form-factor-gravity#2": {
    "label": "The continuation from Euclidean momenta failing to give unitary amplitudes in gravity.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/entire-form-factor-gravity/proposal.md",
    "section": "What would kill it",
    "text": "The continuation from Euclidean momenta failing to give unitary amplitudes in gravity."
@@ -6448,6 +6599,7 @@
   "question:proposal:entire-form-factor-gravity#3": {
    "label": "A measured monotonic or Yukawa-type departure from the inverse-square law.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/entire-form-factor-gravity/proposal.md",
    "section": "What would kill it",
    "text": "A measured monotonic or Yukawa-type departure from the inverse-square law."
@@ -6455,6 +6607,7 @@
   "question:proposal:entire-form-factor-gravity#4": {
    "label": "A demonstration that nothing can fix H, or a consistency condition forcing F₃ ≠ 0 or the exponential class.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/entire-form-factor-gravity/proposal.md",
    "section": "What would kill it",
    "text": "A demonstration that nothing can fix H, or a consistency condition forcing F₃ ≠ 0 or the exponential class."
@@ -6462,6 +6615,7 @@
   "question:proposal:entire-form-factor-gravity#5": {
    "label": "Acausal effects at 1/M in conflict with a measurement.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/entire-form-factor-gravity/proposal.md",
    "section": "What would kill it",
    "text": "Acausal effects at 1/M in conflict with a measurement."
@@ -6469,6 +6623,7 @@
   "question:proposal:entire-form-factor-gravity#6": {
    "label": "The C² counterterm of matter loops entering otherwise than assumed in form-factor-matter-loops, in a way that gives this class a real pole.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/entire-form-factor-gravity/proposal.md",
    "section": "What would kill it",
    "text": "The C² counterterm of matter loops entering otherwise than assumed in form-factor-matter-loops, in a way that gives this class a real pole."
@@ -6476,6 +6631,7 @@
   "question:proposal:entire-form-factor-gravity#7": {
    "label": "Non-linear solutions with horizons below the threshold.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/entire-form-factor-gravity/proposal.md",
    "section": "What would kill it",
    "text": "Non-linear solutions with horizons below the threshold."
@@ -6483,6 +6639,7 @@
   "question:proposal:fakeon-black-hole#1": {
    "label": "A static solution above 16 g missed by [1]'s numerics, or the second branch extending above its quoted mass bound.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/fakeon-black-hole/proposal.md",
    "section": "What would kill it",
    "text": "A static solution above 16 g missed by [1]'s numerics, or the second branch extending above its quoted mass bound."
@@ -6490,6 +6647,7 @@
   "question:proposal:fakeon-black-hole#2": {
    "label": "B4 failing: a construction of the projection in which the second branch survives. Then holes below 16 g are not unique.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/fakeon-black-hole/proposal.md",
    "section": "What would kill it",
    "text": "B4 failing: a construction of the projection in which the second branch survives. Then holes below 16 g are not unique."
@@ -6497,6 +6655,7 @@
   "question:proposal:fakeon-black-hole#3": {
    "label": "S3 computed with a non-zero share for χ: requirement 7 goes back to not met by this route.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/fakeon-black-hole/proposal.md",
    "section": "What would kill it",
    "text": "S3 computed with a non-zero share for χ: requirement 7 goes back to not met by this route."
@@ -6504,6 +6663,7 @@
   "question:proposal:fakeon-black-hole#4": {
    "label": "Rotation: no analogue of [1] for Kerr is used here.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/fakeon-black-hole/proposal.md",
    "section": "What would kill it",
    "text": "Rotation: no analogue of [1] for Kerr is used here."
@@ -6511,6 +6671,7 @@
   "question:proposal:fakeon-black-hole#5": {
    "label": "A black hole formed by collapse keeping a massive spin-2 field outside for a long time; [2]'s averages make it decay within about 1/m_χ of the matter, but th...",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/fakeon-black-hole/proposal.md",
    "section": "What would kill it",
    "text": "A black hole formed by collapse keeping a massive spin-2 field outside for a long time; [2]'s averages make it decay within about 1/m_χ of the matter, but that is not computed."
@@ -6518,6 +6679,7 @@
   "question:proposal:fakeon-content-cost#1": {
    "label": "[1, Eq. 58]'s first term being wrong in coefficient or absent for an action with explicit M̄: [1] notes its mass runnings disagree in form with earlier gauge...",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/fakeon-content-cost/proposal.md",
    "section": "What would kill it",
    "text": "[1, Eq. 58]'s first term being wrong in coefficient or absent for an action with explicit M̄: [1] notes its mass runnings disagree in form with earlier gauge-dependent ones."
@@ -6525,6 +6687,7 @@
   "question:proposal:fakeon-content-cost#2": {
    "label": "The purely-virtual rule changing the finite, mass-dependent parts so that the additive term is absent below M̄: assumption 2 covers divergences only.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/fakeon-content-cost/proposal.md",
    "section": "What would kill it",
    "text": "The purely-virtual rule changing the finite, mass-dependent parts so that the additive term is absent below M̄: assumption 2 covers divergences only."
@@ -6532,6 +6695,7 @@
   "question:proposal:fakeon-content-cost#3": {
    "label": "A lower bound on m_χ below 3 × 10¹⁰ GeV (the bound 7.2 × 10¹² GeV failing): the cost disappears.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/fakeon-content-cost/proposal.md",
    "section": "What would kill it",
    "text": "A lower bound on m_χ below 3 × 10¹⁰ GeV (the bound 7.2 × 10¹² GeV failing): the cost disappears."
@@ -6539,6 +6703,7 @@
   "question:proposal:fakeon-content-cost#4": {
    "label": "A tuning of this size being counted as failing requirement 9: then the row is \"not met\", and this note is the evidence.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/fakeon-content-cost/proposal.md",
    "section": "What would kill it",
    "text": "A tuning of this size being counted as failing requirement 9: then the row is \"not met\", and this note is the evidence."
@@ -6546,6 +6711,7 @@
   "question:proposal:fakeon-entropy-constant#1": {
    "label": "The Euler counterterm of [1] being changed by the purely-virtual rule.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/fakeon-entropy-constant/proposal.md",
    "section": "What would kill it",
    "text": "The Euler counterterm of [1] being changed by the purely-virtual rule."
@@ -6553,6 +6719,7 @@
   "question:proposal:fakeon-entropy-constant#2": {
    "label": "A reason that the Gauss-Bonnet coupling is unobservable even through the entropy (for instance, if horizons never form or disappear).",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/fakeon-entropy-constant/proposal.md",
    "section": "What would kill it",
    "text": "A reason that the Gauss-Bonnet coupling is unobservable even through the entropy (for instance, if horizons never form or disappear)."
@@ -6560,6 +6727,7 @@
   "question:proposal:fakeon-entropy-constant#3": {
    "label": "Assumption 3 failing: a different scale in the logarithm.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/fakeon-entropy-constant/proposal.md",
    "section": "What would kill it",
    "text": "Assumption 3 failing: a different scale in the logarithm."
@@ -6567,6 +6735,7 @@
   "question:proposal:fakeon-entropy-constant#4": {
    "label": "Matter's Euler coefficients differing from assumption 4.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/fakeon-entropy-constant/proposal.md",
    "section": "What would kill it",
    "text": "Matter's Euler coefficients differing from assumption 4."
@@ -6574,6 +6743,7 @@
   "question:proposal:fakeon-finite-inputs#1": {
    "label": "A two-loop divergence not of the action's form under the rule (for instance R³ with a non-zero coefficient).",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/fakeon-finite-inputs/proposal.md",
    "section": "What would kill it",
    "text": "A two-loop divergence not of the action's form under the rule (for instance R³ with a non-zero coefficient)."
@@ -6581,6 +6751,7 @@
   "question:proposal:fakeon-finite-inputs#2": {
    "label": "A counterterm that is not diffeomorphism invariant: Step 2 failing through the Ward identities (task 3452).",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/fakeon-finite-inputs/proposal.md",
    "section": "What would kill it",
    "text": "A counterterm that is not diffeomorphism invariant: Step 2 failing through the Ward identities (task 3452)."
@@ -6588,6 +6759,7 @@
   "question:proposal:fakeon-finite-inputs#3": {
    "label": "The continuation of Step 3 failing for a real-mass fakeon coupled to a massless graviton.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/fakeon-finite-inputs/proposal.md",
    "section": "What would kill it",
    "text": "The continuation of Step 3 failing for a real-mass fakeon coupled to a massless graviton."
@@ -6595,6 +6767,7 @@
   "question:proposal:fakeon-finite-inputs#4": {
    "label": "The series not being asymptotic to anything: the requirement read non-perturbatively.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/fakeon-finite-inputs/proposal.md",
    "section": "What would kill it",
    "text": "The series not being asymptotic to anything: the requirement read non-perturbatively."
@@ -6602,6 +6775,7 @@
   "question:proposal:fakeon-reheating#1": {
    "label": "n_s measured above 0.970 or below 0.955 with errors of 0.002.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/fakeon-reheating/proposal.md",
    "section": "What would kill it",
    "text": "n_s measured above 0.970 or below 0.955 with errors of 0.002."
@@ -6609,6 +6783,7 @@
   "question:proposal:fakeon-reheating#2": {
    "label": "Dark matter detected non-gravitationally (kills prediction 2 only).",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/fakeon-reheating/proposal.md",
    "section": "What would kill it",
    "text": "Dark matter detected non-gravitationally (kills prediction 2 only)."
@@ -6616,6 +6791,7 @@
   "question:proposal:fakeon-reheating#3": {
    "label": "χ shown to be producible, or to change φ's width by a factor of order one.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/fakeon-reheating/proposal.md",
    "section": "What would kill it",
    "text": "χ shown to be producible, or to change φ's width by a factor of order one."
@@ -6623,6 +6799,7 @@
   "question:proposal:fakeon-reheating#4": {
    "label": "Preheating of the Higgs through ξ ≫ 1 dominating over R1.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/fakeon-reheating/proposal.md",
    "section": "What would kill it",
    "text": "Preheating of the Higgs through ξ ≫ 1 dominating over R1."
@@ -6630,6 +6807,7 @@
   "question:proposal:fakeon-state-count#1": {
    "label": "A demonstration that black-hole states are localised, countable states (for instance a microstate count by horizon fields that the framework's variables cann...",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/fakeon-state-count/proposal.md",
    "section": "What would kill it",
    "text": "A demonstration that black-hole states are localised, countable states (for instance a microstate count by horizon fields that the framework's variables cannot match): then [1] applies and the framework is not a quantum theory of black holes. Proposed as kill condition 7 of the framework."
@@ -6637,6 +6815,7 @@
   "question:proposal:fakeon-state-count#2": {
    "label": "Hawking radiation carrying less entropy than A/4G in this framework.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/fakeon-state-count/proposal.md",
    "section": "What would kill it",
    "text": "Hawking radiation carrying less entropy than A/4G in this framework."
@@ -6644,6 +6823,7 @@
   "question:proposal:fakeon-state-count#3": {
    "label": "The static potential under the purely-virtual rule differing from assumption 4.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/fakeon-state-count/proposal.md",
    "section": "What would kill it",
    "text": "The static potential under the purely-virtual rule differing from assumption 4."
@@ -6651,6 +6831,7 @@
   "question:proposal:fakeon-state-count#4": {
    "label": "A non-linear solution with a horizon well below N4's threshold.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/fakeon-state-count/proposal.md",
    "section": "What would kill it",
    "text": "A non-linear solution with a horizon well below N4's threshold."
@@ -6658,6 +6839,7 @@
   "question:proposal:fixed-point-standard-model#1": {
    "label": "The fixed point failing to exist with Standard Model matter in larger truncations.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/fixed-point-standard-model/proposal.md",
    "section": "What would kill it",
    "text": "The fixed point failing to exist with Standard Model matter in larger truncations."
@@ -6665,6 +6847,7 @@
   "question:proposal:fixed-point-standard-model#2": {
    "label": "A reliable computation giving a_λ < 0 or a_h > 0.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/fixed-point-standard-model/proposal.md",
    "section": "What would kill it",
    "text": "A reliable computation giving a_λ < 0 or a_h > 0."
@@ -6672,6 +6855,7 @@
   "question:proposal:fixed-point-standard-model#3": {
    "label": "m_t and m_H known well enough that λ(k_tr) ≈ 0 is excluded beyond the theory error: with F5, m_t above 173.1 GeV at a theory error of 1.1 GeV is 2σ.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/fixed-point-standard-model/proposal.md",
    "section": "What would kill it",
    "text": "m_t and m_H known well enough that λ(k_tr) ≈ 0 is excluded beyond the theory error: with F5, m_t above 173.1 GeV at a theory error of 1.1 GeV is 2σ."
@@ -6679,6 +6863,7 @@
   "question:proposal:fixed-point-standard-model#4": {
    "label": "Discovery of superpartners or of a large scalar sector.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/fixed-point-standard-model/proposal.md",
    "section": "What would kill it",
    "text": "Discovery of superpartners or of a large scalar sector."
@@ -6686,6 +6871,7 @@
   "question:proposal:fixed-point-standard-model#5": {
    "label": "Extra poles of negative residue on trajectories from the fixed point (assumption 3).",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/fixed-point-standard-model/proposal.md",
    "section": "What would kill it",
    "text": "Extra poles of negative residue on trajectories from the fixed point (assumption 3)."
@@ -6693,6 +6879,7 @@
   "question:proposal:form-factor-horizon-entropy#1": {
    "label": "The identities of [1] holding in a sense I have misread (the check is components of the metric of [1, Eq. 4]).",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/form-factor-horizon-entropy/proposal.md",
    "section": "What would kill it",
    "text": "The identities of [1] holding in a sense I have misread (the check is components of the metric of [1, Eq. 4])."
@@ -6700,6 +6887,7 @@
   "question:proposal:form-factor-horizon-entropy#2": {
    "label": "A non-linear solution with a horizon below the threshold of S3.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/form-factor-horizon-entropy/proposal.md",
    "section": "What would kill it",
    "text": "A non-linear solution with a horizon below the threshold of S3."
@@ -6707,6 +6895,7 @@
   "question:proposal:form-factor-horizon-entropy#3": {
    "label": "Wald's formula failing for non-local actions.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/form-factor-horizon-entropy/proposal.md",
    "section": "What would kill it",
    "text": "Wald's formula failing for non-local actions."
@@ -6714,6 +6903,7 @@
   "question:proposal:form-factor-horizon-entropy#4": {
    "label": "A consistency condition fixing F₃ from a.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/form-factor-horizon-entropy/proposal.md",
    "section": "What would kill it",
    "text": "A consistency condition fixing F₃ from a."
@@ -6721,6 +6911,7 @@
   "question:proposal:form-factor-matter-loops#1": {
    "label": "The C² term not adding to e^H as in Step 3 (assumption 3), for instance if consistency forces the counterterm inside the form factor.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/form-factor-matter-loops/proposal.md",
    "section": "What would kill it",
    "text": "The C² term not adding to e^H as in Step 3 (assumption 3), for instance if consistency forces the counterterm inside the form factor."
@@ -6728,6 +6919,7 @@
   "question:proposal:form-factor-matter-loops#2": {
    "label": "The dropped imaginary part moving the Step 4 zero off to where no pole remains.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/form-factor-matter-loops/proposal.md",
    "section": "What would kill it",
    "text": "The dropped imaginary part moving the Step 4 zero off to where no pole remains."
@@ -6735,6 +6927,7 @@
   "question:proposal:form-factor-matter-loops#3": {
    "label": "A complex zero near M for the power-law class: the split of Step 5 would be empty.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/form-factor-matter-loops/proposal.md",
    "section": "What would kill it",
    "text": "A complex zero near M for the power-law class: the split of Step 5 would be empty."
@@ -6742,6 +6935,7 @@
   "question:proposal:form-factor-matter-loops#4": {
    "label": "[1, Eq. 22] counting N_f differently from my reading: b changes by at most a factor of two and the table by under 1%.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/form-factor-matter-loops/proposal.md",
    "section": "What would kill it",
    "text": "[1, Eq. 22] counting N_f differently from my reading: b changes by at most a factor of two and the table by under 1%."
@@ -6749,6 +6943,7 @@
   "question:proposal:form-factor-observable-content#1": {
    "label": "Local matter vertices carrying a compensating factor e^{−s/M²} by some consistency requirement.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/form-factor-observable-content/proposal.md",
    "section": "What would kill it",
    "text": "Local matter vertices carrying a compensating factor e^{−s/M²} by some consistency requirement."
@@ -6756,6 +6951,7 @@
   "question:proposal:form-factor-observable-content#2": {
    "label": "The exponential growth being removed by resummation without a pole or strong coupling near 11.6 M.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/form-factor-observable-content/proposal.md",
    "section": "What would kill it",
    "text": "The exponential growth being removed by resummation without a pole or strong coupling near 11.6 M."
@@ -6763,6 +6959,7 @@
   "question:proposal:form-factor-observable-content#3": {
    "label": "[1]'s result failing when sources are present in a way that changes T1.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/form-factor-observable-content/proposal.md",
    "section": "What would kill it",
    "text": "[1]'s result failing when sources are present in a way that changes T1."
@@ -6770,6 +6967,7 @@
   "question:proposal:form-factor-observable-content#4": {
    "label": "An error in T3's contraction (it is in the check block).",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/form-factor-observable-content/proposal.md",
    "section": "What would kill it",
    "text": "An error in T3's contraction (it is in the check block)."
@@ -6777,6 +6975,7 @@
   "question:proposal:frg-newton-41#1": {
    "label": "Step 4 giving another sum, or a gauge-dependent one.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/frg-newton-41/proposal.md",
    "section": "What would kill it",
    "text": "Step 4 giving another sum, or a gauge-dependent one."
@@ -6784,6 +6983,7 @@
   "question:proposal:frg-newton-41#2": {
    "label": "Ward identities not restored at k = 0. [4] says the related shift identities lack a satisfactory solution, and that several Newton couplings can differ at lo...",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/frg-newton-41/proposal.md",
    "section": "What would kill it",
    "text": "Ward identities not restored at k = 0. [4] says the related shift identities lack a satisfactory solution, and that several Newton couplings can differ at low energy. If the h-couplings to matter and to itself differ, the table's entries are weighted differently and the sum changes."
@@ -6791,6 +6991,7 @@
   "question:proposal:frg-newton-41#3": {
    "label": "An extra massless mode at k = 0, or non-locality of the 1/□ type.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/frg-newton-41/proposal.md",
    "section": "What would kill it",
    "text": "An extra massless mode at k = 0, or non-locality of the 1/□ type."
@@ -6798,6 +6999,7 @@
   "question:proposal:frg-newton-41#4": {
    "label": "A non-negligible Λ: [2]'s expansion is about flat space. The observed Λ matters only at cosmological distance (judgment), but the order of limits k → 0, Λ →...",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/frg-newton-41/proposal.md",
    "section": "What would kill it",
    "text": "A non-negligible Λ: [2]'s expansion is about flat space. The observed Λ matters only at cosmological distance (judgment), but the order of limits k → 0, Λ → 0 needs care."
@@ -6805,6 +7007,7 @@
   "question:proposal:frg-newton-41#5": {
    "label": "Reading off the potential at k ≠ 0. [2, Eq. 40] shows the spurious, dominant and oscillating terms this gives.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/frg-newton-41/proposal.md",
    "section": "What would kill it",
    "text": "Reading off the potential at k ≠ 0. [2, Eq. 40] shows the spurious, dominant and oscillating terms this gives."
@@ -6812,6 +7015,7 @@
   "question:proposal:frg-two-loop-log#1": {
    "label": "A converged flow whose slope differs from the perturbative one: the approach's infrared limit is then not general relativity.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/frg-two-loop-log/proposal.md",
    "section": "What would kill it",
    "text": "A converged flow whose slope differs from the perturbative one: the approach's infrared limit is then not general relativity."
@@ -6819,6 +7023,7 @@
   "question:proposal:frg-two-loop-log#2": {
    "label": "Infrared logarithms that cannot be separated from b.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/frg-two-loop-log/proposal.md",
    "section": "What would kill it",
    "text": "Infrared logarithms that cannot be separated from b."
@@ -6826,6 +7031,7 @@
   "question:proposal:frg-two-loop-log#3": {
    "label": "Step 0 showing that [1, Eq. 44] is mis-normalised in a way that removes the mismatch.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/frg-two-loop-log/proposal.md",
    "section": "What would kill it",
    "text": "Step 0 showing that [1, Eq. 44] is mis-normalised in a way that removes the mismatch."
@@ -6833,6 +7039,7 @@
   "question:proposal:frg-two-loop-log#4": {
    "label": "A published calculation beyond the derivative expansion.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/frg-two-loop-log/proposal.md",
    "section": "What would kill it",
    "text": "A published calculation beyond the derivative expansion."
@@ -6840,6 +7047,7 @@
   "question:proposal:frg-two-loop-log#5": {
    "label": "The operator becoming relevant in better truncations, adding a free parameter.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/frg-two-loop-log/proposal.md",
    "section": "What would kill it",
    "text": "The operator becoming relevant in better truncations, adding a free parameter."
@@ -6847,6 +7055,7 @@
   "question:proposal:higgs-coupling-content#1": {
    "label": "Field values at the cutoff. At horizon exit the Higgs field is 9.4M_P/√ξ_h [1], which is 1.5/ℓ, so the W and top masses are near half the cutoff. Every kerne...",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/higgs-coupling-content/proposal.md",
    "section": "What would kill it",
    "text": "Field values at the cutoff. At horizon exit the Higgs field is 9.4M_P/√ξ_h [1], which is 1.5/ℓ, so the W and top masses are near half the cutoff. Every kernel used here is for massless fields on flat space. If the induced action at those field values has no plateau, the mechanism fails. This is the main gap."
@@ -6854,6 +7063,7 @@
   "question:proposal:higgs-coupling-content#2": {
    "label": "A measured tensor-to-scalar ratio above 0.01, or a spectral index excluding 0.96 to 0.97.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/higgs-coupling-content/proposal.md",
    "section": "What would kill it",
    "text": "A measured tensor-to-scalar ratio above 0.01, or a spectral index excluding 0.96 to 0.97."
@@ -6861,6 +7071,7 @@
   "question:proposal:higgs-coupling-content#3": {
    "label": "A demonstration that the resonance of step 2, which is broad here, does not restore unitarity as [2] and [3] find for the scalaron.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/higgs-coupling-content/proposal.md",
    "section": "What would kill it",
    "text": "A demonstration that the resonance of step 2, which is broad here, does not restore unitarity as [2] and [3] find for the scalaron."
@@ -6868,6 +7079,7 @@
   "question:proposal:higgs-coupling-content#4": {
    "label": "Any kill condition of zero-action-gravity itself.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/higgs-coupling-content/proposal.md",
    "section": "What would kill it",
    "text": "Any kill condition of zero-action-gravity itself."
@@ -6875,6 +7087,7 @@
   "question:proposal:horizon-states-induced#1": {
    "label": "The proper-time cut, applied to the edge sector from the Lorentzian theory, giving a measure other than that of [2, Eq. 16]: the count would not sum to A/4G.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/horizon-states-induced/proposal.md",
    "section": "What would kill it",
    "text": "The proper-time cut, applied to the edge sector from the Lorentzian theory, giving a measure other than that of [2, Eq. 16]: the count would not sum to A/4G."
@@ -6882,6 +7095,7 @@
   "question:proposal:horizon-states-induced#2": {
    "label": "The metric's −18 having no edge-state realisation under the unimodular rule.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/horizon-states-induced/proposal.md",
    "section": "What would kill it",
    "text": "The metric's −18 having no edge-state realisation under the unimodular rule."
@@ -6889,6 +7103,7 @@
   "question:proposal:horizon-states-induced#3": {
    "label": "Edge modes of the non-abelian vectors contributing other than −6 each at this order.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/horizon-states-induced/proposal.md",
    "section": "What would kill it",
    "text": "Edge modes of the non-abelian vectors contributing other than −6 each at this order."
@@ -6896,6 +7111,7 @@
   "question:proposal:horizon-states-induced#4": {
    "label": "A reading of a negative Q̄ as a count of states: consequence 3 would be wrong.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/horizon-states-induced/proposal.md",
    "section": "What would kill it",
    "text": "A reading of a negative Q̄ as a count of states: consequence 3 would be wrong."
@@ -6903,6 +7119,7 @@
   "question:proposal:horizon-states-induced#5": {
    "label": "The interior: if the exterior states of R1 are not all the hole's states, requirement 7 is not met by this route.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/horizon-states-induced/proposal.md",
    "section": "What would kill it",
    "text": "The interior: if the exterior states of R1 are not all the hole's states, requirement 7 is not met by this route."
@@ -6910,6 +7127,7 @@
   "question:proposal:log-neutral-spectrum#1": {
    "label": "Ensemble dependence. The −3 belongs to one ensemble. If no ensemble is physically preferred, the \"zero\" is a convention and the idea is empty. A different, e...",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/log-neutral-spectrum/proposal.md",
    "section": "What would kill it",
    "text": "Ensemble dependence. The −3 belongs to one ensemble. If no ensemble is physically preferred, the \"zero\" is a convention and the idea is empty. A different, equally natural ensemble giving a different constant kills the coincidence."
@@ -6917,6 +7135,7 @@
   "question:proposal:log-neutral-spectrum#2": {
    "label": "Higher loops. [2] argues the logarithmic term is modified beyond one loop when couplings are dimensionless. If so, the one-loop count is not the quantity tha...",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/log-neutral-spectrum/proposal.md",
    "section": "What would kill it",
    "text": "Higher loops. [2] argues the logarithmic term is modified beyond one loop when couplings are dimensionless. If so, the one-loop count is not the quantity that matters."
@@ -6924,6 +7143,7 @@
   "question:proposal:log-neutral-spectrum#3": {
    "label": "Wrong coefficients for real matter. Assumption 3 is for free, minimally coupled fields. A demonstrated change for chiral fermions, non-abelian gauge fields o...",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/log-neutral-spectrum/proposal.md",
    "section": "What would kill it",
    "text": "Wrong coefficients for real matter. Assumption 3 is for free, minimally coupled fields. A demonstrated change for chiral fermions, non-abelian gauge fields or a non-minimally coupled Higgs changes every number above."
@@ -6931,6 +7151,7 @@
   "question:proposal:log-neutral-spectrum#4": {
    "label": "Prior work. An earlier paper stating the same rule. Finding it settles the question of novelty, not of truth.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/log-neutral-spectrum/proposal.md",
    "section": "What would kill it",
    "text": "Prior work. An earlier paper stating the same rule. Finding it settles the question of novelty, not of truth."
@@ -6938,6 +7159,7 @@
   "question:proposal:log-neutral-spectrum#5": {
    "label": "A reason for zero. There is none here beyond the N = 4 example. An argument that the coefficient must be non-zero in any consistent theory kills it.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/log-neutral-spectrum/proposal.md",
    "section": "What would kill it",
    "text": "A reason for zero. There is none here beyond the N = 4 example. An argument that the coefficient must be non-zero in any consistent theory kills it."
@@ -6945,6 +7167,7 @@
   "question:proposal:log-neutral-spectrum#6": {
    "label": "Numerology. With three integers to choose and a target near the Standard Model's value, small solutions are not surprising. A count of how often random spect...",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/log-neutral-spectrum/proposal.md",
    "section": "What would kill it",
    "text": "Numerology. With three integers to choose and a target near the Standard Model's value, small solutions are not surprising. A count of how often random spectra of this size land within 1/12 would say how much the near-miss is worth."
@@ -6952,6 +7175,7 @@
   "question:proposal:log-neutral-spectrum#7": {
    "label": "Experiment. A complete, confirmed particle spectrum up to the Planck scale that violates the condition. Not achievable in practice.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/log-neutral-spectrum/proposal.md",
    "section": "What would kill it",
    "text": "Experiment. A complete, confirmed particle spectrum up to the Planck scale that violates the condition. Not achievable in practice."
@@ -6959,6 +7183,7 @@
   "question:proposal:one-length#1": {
    "label": "A calculation of μ, for instance from the variance of the causal set action, which [9] has begun. μ near 1/160 would turn the mismatch into agreement; anothe...",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/one-length/proposal.md",
    "section": "What would kill it",
    "text": "A calculation of μ, for instance from the variance of the causal set action, which [9] has begun. μ near 1/160 would turn the mismatch into agreement; another value would kill the model or the count."
@@ -6966,6 +7191,7 @@
   "question:proposal:one-length#2": {
    "label": "A reason for horizons and volumes to see different lengths. The nonlocality scale doesn't do it: the attack estimates α at 10⁻⁴¹ or less, where 5–13 times ℓ...",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/one-length/proposal.md",
    "section": "What would kill it",
    "text": "A reason for horizons and volumes to see different lengths. The nonlocality scale doesn't do it: the attack estimates α at 10⁻⁴¹ or less, where 5–13 times ℓ is needed."
@@ -6973,6 +7199,7 @@
   "question:proposal:one-length#3": {
    "label": "Λ and V not conjugate, which [1] says isn't proved, or the uncertainty unsaturated; a larger α worsens the mismatch. Or Λ's mean is not zero.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/one-length/proposal.md",
    "section": "What would kill it",
    "text": "Λ and V not conjugate, which [1] says isn't proved, or the uncertainty unsaturated; a larger α worsens the mismatch. Or Λ's mean is not zero."
@@ -6980,6 +7207,7 @@
   "question:proposal:one-length#4": {
    "label": "A different entropy count. [10] says other molecule definitions change the area coefficient by a factor of order one; that isn't 160.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/one-length/proposal.md",
    "section": "What would kill it",
    "text": "A different entropy count. [10] says other molecule definitions change the area coefficient by a factor of order one; that isn't 160."
@@ -6987,6 +7215,7 @@
   "question:proposal:proper-time-all-orders#1": {
    "label": "The symmetry of the fluctuations. Cutting each line breaks the Ward identities of the quantum field beyond one loop in gauge theories generally (from memory)...",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/proper-time-all-orders/proposal.md",
    "section": "What would kill it",
    "text": "The symmetry of the fluctuations. Cutting each line breaks the Ward identities of the quantum field beyond one loop in gauge theories generally (from memory). If the two-loop self-energy of the induced graviton is not transverse, the rule is inconsistent."
@@ -6994,6 +7223,7 @@
   "question:proposal:proper-time-all-orders#2": {
    "label": "Unitarity. The sharp cut gives the kernels a zero just above the cutoff (development/kernel-poles-g16.md); a smooth cut moves it (smooth-cutoff.md) at the pr...",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/proper-time-all-orders/proposal.md",
    "section": "What would kill it",
    "text": "Unitarity. The sharp cut gives the kernels a zero just above the cutoff (development/kernel-poles-g16.md); a smooth cut moves it (smooth-cutoff.md) at the price of a function's worth of inputs."
@@ -7001,6 +7231,7 @@
   "question:proposal:proper-time-all-orders#3": {
    "label": "Dependence on the split into background and fluctuation, or on the choice of Δ, at two loops.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/proper-time-all-orders/proposal.md",
    "section": "What would kill it",
    "text": "Dependence on the split into background and fluctuation, or on the choice of Δ, at two loops."
@@ -7008,6 +7239,7 @@
   "question:proposal:proper-time-all-orders#4": {
    "label": "An expansion parameter of 0.65 that does not converge for the hidden-scalar content.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/proper-time-all-orders/proposal.md",
    "section": "What would kill it",
    "text": "An expansion parameter of 0.65 that does not converge for the hidden-scalar content."
@@ -7015,6 +7247,7 @@
   "question:proposal:quadratic-gravity-fakeon#1": {
    "label": "Primordial tensor modes with r above 12/N² (0.005 for N ≥ 50).",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/quadratic-gravity-fakeon/proposal.md",
    "section": "What would kill it",
    "text": "Primordial tensor modes with r above 12/N² (0.005 for N ≥ 50)."
@@ -7022,6 +7255,7 @@
   "question:proposal:quadratic-gravity-fakeon#2": {
    "label": "A measured n_T that is not −r/8.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/quadratic-gravity-fakeon/proposal.md",
    "section": "What would kill it",
    "text": "A measured n_T that is not −r/8."
@@ -7029,6 +7263,7 @@
   "question:proposal:quadratic-gravity-fakeon#3": {
    "label": "A proof that the purely-virtual rule fails at some loop order, or breaks diffeomorphism Ward identities.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/quadratic-gravity-fakeon/proposal.md",
    "section": "What would kill it",
    "text": "A proof that the purely-virtual rule fails at some loop order, or breaks diffeomorphism Ward identities."
@@ -7036,6 +7271,7 @@
   "question:proposal:quadratic-gravity-fakeon#4": {
    "label": "A non-perturbative effect (for instance in black-hole formation) in which χ appears as a state.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/quadratic-gravity-fakeon/proposal.md",
    "section": "What would kill it",
    "text": "A non-perturbative effect (for instance in black-hole formation) in which χ appears as a state."
@@ -7043,6 +7279,7 @@
   "question:proposal:quadratic-gravity-fakeon#5": {
    "label": "Evidence that inflation was not driven by φ: prediction 1 then becomes a bound on nothing, and the framework has no number that differs from general relativi...",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/quadratic-gravity-fakeon/proposal.md",
    "section": "What would kill it",
    "text": "Evidence that inflation was not driven by φ: prediction 1 then becomes a bound on nothing, and the framework has no number that differs from general relativity at reachable scales."
@@ -7050,6 +7287,7 @@
   "question:proposal:quadratic-gravity-fakeon#6": {
    "label": "Unitarity failing for Λ > 0 in a way the size of Λ does not suppress.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/quadratic-gravity-fakeon/proposal.md",
    "section": "What would kill it",
    "text": "Unitarity failing for Λ > 0 in a way the size of Λ does not suppress."
@@ -7057,6 +7295,7 @@
   "question:proposal:ringdown-one-loop-constant#1": {
    "label": "A published value of κ, or of the full one-loop shift: then this is a citation, not a proposal.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/ringdown-one-loop-constant/proposal.md",
    "section": "What would kill it",
    "text": "A published value of κ, or of the full one-loop shift: then this is a citation, not a proposal."
@@ -7064,6 +7303,7 @@
   "question:proposal:ringdown-one-loop-constant#2": {
    "label": "κ_g gauge-dependent, or dependent on the state of the fields (Unruh against Hartle–Hawking) at this order: then there is no single number.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/ringdown-one-loop-constant/proposal.md",
    "section": "What would kill it",
    "text": "κ_g gauge-dependent, or dependent on the state of the fields (Unruh against Hartle–Hawking) at this order: then there is no single number."
@@ -7071,6 +7311,7 @@
   "question:proposal:ringdown-one-loop-constant#3": {
    "label": "The commutator terms and the cubic form factors cancelling for Ricci-flat backgrounds: κ = 0, and the first correction is the (l_P/GM)⁴ one with a free coeff...",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/ringdown-one-loop-constant/proposal.md",
    "section": "What would kill it",
    "text": "The commutator terms and the cubic form factors cancelling for Ricci-flat backgrounds: κ = 0, and the first correction is the (l_P/GM)⁴ one with a free coefficient."
@@ -7078,6 +7319,7 @@
   "question:proposal:ringdown-one-loop-constant#4": {
    "label": "The retarded kernel on a hole formed by collapse keeping a memory of the collapse that does not decay: then assumption 2 is never met.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/ringdown-one-loop-constant/proposal.md",
    "section": "What would kill it",
    "text": "The retarded kernel on a hole formed by collapse keeping a memory of the collapse that does not decay: then assumption 2 is never met."
@@ -7085,6 +7327,7 @@
   "question:proposal:ringdown-one-loop-constant#5": {
    "label": "An error in step 2: a perturbation with δR_μν = 0 that the local terms nevertheless shift.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/ringdown-one-loop-constant/proposal.md",
    "section": "What would kill it",
    "text": "An error in step 2: a perturbation with δR_μν = 0 that the local terms nevertheless shift."
@@ -7092,6 +7335,7 @@
   "question:proposal:rotating-ringdown-estimate#1": {
    "label": "A tensor calculation with a different sign or size at ℓ = 2.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/rotating-ringdown-estimate/proposal.md",
    "section": "What would kill it",
    "text": "A tensor calculation with a different sign or size at ℓ = 2."
@@ -7099,6 +7343,7 @@
   "question:proposal:rotating-ringdown-estimate#2": {
    "label": "A derived rotating metric not of the m(r) form.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/rotating-ringdown-estimate/proposal.md",
    "section": "What would kill it",
    "text": "A derived rotating metric not of the m(r) form."
@@ -7106,6 +7351,7 @@
   "question:proposal:rotating-ringdown-estimate#3": {
    "label": "Failure of the light-ring link for gravity, as in Einstein–Lovelock theory (arXiv:1705.05928, from attack jaearl-2).",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/rotating-ringdown-estimate/proposal.md",
    "section": "What would kill it",
    "text": "Failure of the light-ring link for gravity, as in Einstein–Lovelock theory (arXiv:1705.05928, from attack jaearl-2)."
@@ -7113,6 +7359,7 @@
   "question:proposal:sector-entropy-positivity#1": {
    "label": "A weight misread from [1] (Eqs. 126–128, 137, 141, 148): the table is then wrong.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/sector-entropy-positivity/proposal.md",
    "section": "What would kill it",
    "text": "A weight misread from [1] (Eqs. 126–128, 137, 141, 148): the table is then wrong."
@@ -7120,6 +7367,7 @@
   "question:proposal:sector-entropy-positivity#2": {
    "label": "A term in the framework that acts as a bare 1/G after all (from the measure, or from the metric loop), so that the split by sector depends on the regulator:...",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/sector-entropy-positivity/proposal.md",
    "section": "What would kill it",
    "text": "A term in the framework that acts as a bare 1/G after all (from the measure, or from the metric loop), so that the split by sector depends on the regulator: the test is then void, as in ordinary gravity."
@@ -7127,6 +7375,7 @@
   "question:proposal:sector-entropy-positivity#3": {
    "label": "Sectors that are not independent at this order, for instance through the metric loop: assumption 4 fails and only the total needs to be non-negative. It is,...",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/sector-entropy-positivity/proposal.md",
    "section": "What would kill it",
    "text": "Sectors that are not independent at this order, for instance through the metric loop: assumption 4 fails and only the total needs to be non-negative. It is, in every row."
@@ -7134,6 +7383,7 @@
   "question:proposal:sector-entropy-positivity#4": {
    "label": "A regulated Hilbert space for the Maxwell field in which the horizon entropy is non-negative and the field's share of the induced 1/G is still −4 times a sca...",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/sector-entropy-positivity/proposal.md",
    "section": "What would kill it",
    "text": "A regulated Hilbert space for the Maxwell field in which the horizon entropy is non-negative and the field's share of the induced 1/G is still −4 times a scalar's: horn (ii) is then false and horn (i) is forced."
@@ -7141,6 +7391,7 @@
   "question:proposal:tensor-ratio-separator#1": {
    "label": "The other rows are models, not approaches. Asymptotic safety and loop quantum cosmology do not derive the R² inflaton; a different potential gives them any r...",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/tensor-ratio-separator/proposal.md",
    "section": "What would kill it as a test",
    "text": "The other rows are models, not approaches. Asymptotic safety and loop quantum cosmology do not derive the R² inflaton; a different potential gives them any r (the supergravity cell: attractors reach r → 0 as 12α/N²). The test separates the fakeon framework from R² inflation without a light spin-2 fakeon, in whatever approach."
@@ -7148,6 +7399,7 @@
   "question:proposal:tensor-ratio-separator#2": {
    "label": "Corrections of order 1/N to n_s − 1 = −2/N, and the dependence of N on reheating: ρ = 1 becomes a band about 2/N ≈ 4 per cent wide (estimate, not computed).",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/tensor-ratio-separator/proposal.md",
    "section": "What would kill it as a test",
    "text": "Corrections of order 1/N to n_s − 1 = −2/N, and the dependence of N on reheating: ρ = 1 becomes a band about 2/N ≈ 4 per cent wide (estimate, not computed)."
@@ -7155,6 +7407,7 @@
   "question:proposal:tensor-ratio-separator#3": {
    "label": "The bound x > 1/16 failing (task 3411): the lower edge would move and prediction 2's mass range with it.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/tensor-ratio-separator/proposal.md",
    "section": "What would kill it as a test",
    "text": "The bound x > 1/16 failing (task 3411): the lower edge would move and prediction 2's mass range with it."
@@ -7162,6 +7415,7 @@
   "question:proposal:tensor-ratio-separator#4": {
    "label": "CMB-S4 not reaching its goal. LiteBIRD's target for r is of the same order (from memory; only its abstract was opened [3], and it gives no number).",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/tensor-ratio-separator/proposal.md",
    "section": "What would kill it as a test",
    "text": "CMB-S4 not reaching its goal. LiteBIRD's target for r is of the same order (from memory; only its abstract was opened [3], and it gives no number)."
@@ -7169,6 +7423,7 @@
   "question:proposal:tensor-ratio-separator#5": {
    "label": "A tilt measured to ± 0.002 would halve the error on ρ; without it the upper end of the window is not separable.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/tensor-ratio-separator/proposal.md",
    "section": "What would kill it as a test",
    "text": "A tilt measured to ± 0.002 would halve the error on ρ; without it the upper end of the window is not separable."
@@ -7176,6 +7431,7 @@
   "question:proposal:ww-asymptotic-safety#1": {
    "label": "A gauge-invariant, conserved, local T_{μν} with the right forward limit in the approach.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/ww-asymptotic-safety/proposal.md",
    "section": "What would kill it",
    "text": "A gauge-invariant, conserved, local T_{μν} with the right forward limit in the approach."
@@ -7183,6 +7439,7 @@
   "question:proposal:ww-asymptotic-safety#2": {
    "label": "A fully split-symmetric Γ₀ in which δΓ₀/δḡ still has non-zero matrix elements between physical gravitons, through gauge-fixing or boundary terms.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/ww-asymptotic-safety/proposal.md",
    "section": "What would kill it",
    "text": "A fully split-symmetric Γ₀ in which δΓ₀/δḡ still has non-zero matrix elements between physical gravitons, through gauge-fixing or boundary terms."
@@ -7190,6 +7447,7 @@
   "question:proposal:ww-asymptotic-safety#3": {
    "label": "A published treatment that concludes otherwise.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/ww-asymptotic-safety/proposal.md",
    "section": "What would kill it",
    "text": "A published treatment that concludes otherwise."
@@ -7197,6 +7455,7 @@
   "question:proposal:zero-action-gravity#1": {
    "label": "The metric's Weyl kernel at q = 1, once computed, requiring more hidden species than condition 6 allows.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/zero-action-gravity/proposal.md",
    "section": "What would kill it",
    "text": "The metric's Weyl kernel at q = 1, once computed, requiring more hidden species than condition 6 allows."
@@ -7204,6 +7463,7 @@
   "question:proposal:zero-action-gravity#2": {
    "label": "The content-dependent correction to g (attack 5, item 3) being of the order of g itself, so that the condition predicts nothing.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/zero-action-gravity/proposal.md",
    "section": "What would kill it",
    "text": "The content-dependent correction to g (attack 5, item 3) being of the order of g itself, so that the condition predicts nothing."
@@ -7211,6 +7471,7 @@
   "question:proposal:zero-action-gravity#3": {
    "label": "A pole with |Q| < 1/ℓ for content meeting the condition, from any effect at this order.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/zero-action-gravity/proposal.md",
    "section": "What would kill it",
    "text": "A pole with |Q| < 1/ℓ for content meeting the condition, from any effect at this order."
@@ -7218,6 +7479,7 @@
   "question:proposal:zero-action-gravity#4": {
    "label": "No Lorentz-invariant structure reproducing the cutoff, or none that meets obligation (a).",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/zero-action-gravity/proposal.md",
    "section": "What would kill it",
    "text": "No Lorentz-invariant structure reproducing the cutoff, or none that meets obligation (a)."
@@ -7225,6 +7487,7 @@
   "question:proposal:zero-action-gravity#5": {
    "label": "A regulator-independent definition of rule 2 in which the fixed volume element cannot be maintained, so that the 1/ℓ⁴ term gravitates.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/zero-action-gravity/proposal.md",
    "section": "What would kill it",
    "text": "A regulator-independent definition of rule 2 in which the fixed volume element cannot be maintained, so that the 1/ℓ⁴ term gravitates."
@@ -7232,6 +7495,7 @@
   "question:proposal:zero-action-gravity#6": {
    "label": "A bound, below what prediction 1 needs, on the number of species that are lighter than the inflationary Hubble rate or were ever thermalised.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/zero-action-gravity/proposal.md",
    "section": "What would kill it",
    "text": "A bound, below what prediction 1 needs, on the number of species that are lighter than the inflationary Hubble rate or were ever thermalised."
@@ -7239,6 +7503,7 @@
   "question:proposal:zero-action-gravity#7": {
    "label": "Primordial tensor modes at r > 0.005 with a hidden scalar found above 1.3 × 10⁻¹⁶ eV (isocurvature.md).",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/zero-action-gravity/proposal.md",
    "section": "What would kill it",
    "text": "Primordial tensor modes at r > 0.005 with a hidden scalar found above 1.3 × 10⁻¹⁶ eV (isocurvature.md)."
@@ -7246,6 +7511,7 @@
   "question:proposal:zero-action-gravity#8": {
    "label": "Gravity shown unable to entangle two masses.",
    "kind": "question",
+   "type": "kill",
    "path": "proposals/zero-action-gravity/proposal.md",
    "section": "What would kill it",
    "text": "Gravity shown unable to entangle two masses."
@@ -7253,6 +7519,7 @@
   "question:scorecard:quadratic-gravity-fakeon/bh-entropy#1": {
    "label": "To partial: a state count giving a term proportional to area with a derived coefficient; or the entanglement entropy across the horizon computed with the gra...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/bh-entropy.md",
    "section": "What would change the verdict",
    "text": "To partial: a state count giving a term proportional to area with a derived coefficient; or the entanglement entropy across the horizon computed with the graviton, φ and the purely-virtual χ, showing how the divergence is absorbed in the four inputs."
@@ -7260,6 +7527,7 @@
   "question:scorecard:quadratic-gravity-fakeon/bh-entropy#2": {
    "label": "To in-tension: the high-energy density of states of this theory shown to exceed that of black holes with no mechanism to reconcile them.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/bh-entropy.md",
    "section": "What would change the verdict",
    "text": "To in-tension: the high-energy density of states of this theory shown to exceed that of black holes with no mechanism to reconcile them."
@@ -7267,6 +7535,7 @@
   "question:scorecard:quadratic-gravity-fakeon/bh-unitarity#1": {
    "label": "To partial: an entropy curve from a calculation in this theory, even in a toy setting; or a proof that the unitary S matrix extends to processes that form an...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/bh-unitarity.md",
    "section": "What would change the verdict",
    "text": "To partial: an entropy curve from a calculation in this theory, even in a toy setting; or a proof that the unitary S matrix extends to processes that form and evaporate a hole."
@@ -7274,6 +7543,7 @@
   "question:scorecard:quadratic-gravity-fakeon/bh-unitarity#2": {
    "label": "To in-tension: χ appearing as a state in collapse (kill condition 4), or the endpoint below 1.5 grams being a remnant the theory cannot accommodate.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/bh-unitarity.md",
    "section": "What would change the verdict",
    "text": "To in-tension: χ appearing as a state in collapse (kill condition 4), or the endpoint below 1.5 grams being a remnant the theory cannot accommodate."
@@ -7281,6 +7551,7 @@
   "question:scorecard:quadratic-gravity-fakeon/cosmological-constant#1": {
    "label": "To in-tension: the unitarity anomaly for Λ > 0 computed and found not to be suppressed by Λ/m_χ² (kill condition 6).",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/cosmological-constant.md",
    "section": "What would change the verdict",
    "text": "To in-tension: the unitarity anomaly for Λ > 0 computed and found not to be suppressed by Λ/m_χ² (kill condition 6)."
@@ -7288,6 +7559,7 @@
   "question:scorecard:quadratic-gravity-fakeon/cosmological-constant#2": {
    "label": "Upward: none in sight; a strong pass needs a mechanism the framework does not have.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/cosmological-constant.md",
    "section": "What would change the verdict",
    "text": "Upward: none in sight; a strong pass needs a mechanism the framework does not have."
@@ -7295,6 +7567,7 @@
   "question:scorecard:quadratic-gravity-fakeon/entropy-bounds#1": {
    "label": "To consistent: a development file showing that in this theory a region's states above the collapse threshold are removed, with the running of f₂ and f₀ inclu...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/entropy-bounds.md",
    "section": "What would change the verdict",
    "text": "To consistent: a development file showing that in this theory a region's states above the collapse threshold are removed, with the running of f₂ and f₀ included, so that the low-energy argument above extends to all energies."
@@ -7302,6 +7575,7 @@
   "question:scorecard:quadratic-gravity-fakeon/entropy-bounds#2": {
    "label": "To in-tension: the opposite: a controlled family of states, on a genuine light-sheet, whose entropy exceeds A/4 because the high-energy theory is a weakly co...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/entropy-bounds.md",
    "section": "What would change the verdict",
    "text": "To in-tension: the opposite: a controlled family of states, on a genuine light-sheet, whose entropy exceeds A/4 because the high-energy theory is a weakly coupled field theory."
@@ -7309,6 +7583,7 @@
   "question:scorecard:quadratic-gravity-fakeon/equivalence-principle#1": {
    "label": "To partial: a development file showing that, with the purely-virtual rule, matter loops renormalise only the universal couplings (a Ward-identity argument wr...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/equivalence-principle.md",
    "section": "What would change the verdict",
    "text": "To partial: a development file showing that, with the purely-virtual rule, matter loops renormalise only the universal couplings (a Ward-identity argument written out)."
@@ -7316,6 +7591,7 @@
   "question:scorecard:quadratic-gravity-fakeon/equivalence-principle#2": {
    "label": "To in-tension: a non-minimal coupling forced by renormalisation that differs between species and survives at long range. For scalars the coupling ξ is known...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/equivalence-principle.md",
    "section": "What would change the verdict",
    "text": "To in-tension: a non-minimal coupling forced by renormalisation that differs between species and survives at long range. For scalars the coupling ξ is known to be needed and is species dependent, but it acts only through the heavy φ."
@@ -7323,6 +7599,7 @@
   "question:scorecard:quadratic-gravity-fakeon/gr-limit#1": {
    "label": "To reproduces: not available while G and the coupling are inputs; the test reserves it for a derivation of them.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/gr-limit.md",
    "section": "What would change the verdict",
    "text": "To reproduces: not available while G and the coupling are inputs; the test reserves it for a derivation of them."
@@ -7330,6 +7607,7 @@
   "question:scorecard:quadratic-gravity-fakeon/gr-limit#2": {
    "label": "Firmer partial: β and the quadrupole formula with their leading corrections in (ω/m_χ)² derived with the purely-virtual rule.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/gr-limit.md",
    "section": "What would change the verdict",
    "text": "Firmer partial: β and the quadrupole formula with their leading corrections in (ω/m_χ)² derived with the purely-virtual rule."
@@ -7337,6 +7615,7 @@
   "question:scorecard:quadratic-gravity-fakeon/gr-limit#3": {
    "label": "To in-tension: a classical solution of the full equations, selected by the prescription, that differs from Einstein's at long range (the classical limit of t...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/gr-limit.md",
    "section": "What would change the verdict",
    "text": "To in-tension: a classical solution of the full equations, selected by the prescription, that differs from Einstein's at long range (the classical limit of the purely-virtual rule is not treated in the repository)."
@@ -7344,6 +7623,7 @@
   "question:scorecard:quadratic-gravity-fakeon/graviton-mass#1": {
    "label": "To reproduces: the projection constructed on a matter-plus-Λ background, with generation of the waves.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/graviton-mass.md",
    "section": "What would change the verdict",
    "text": "To reproduces: the projection constructed on a matter-plus-Λ background, with generation of the waves."
@@ -7351,6 +7631,7 @@
   "question:scorecard:quadratic-gravity-fakeon/graviton-mass#2": {
    "label": "To in-tension: attack 3410 showing the prescription breaks a diffeomorphism Ward identity, which would allow a mass.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/graviton-mass.md",
    "section": "What would change the verdict",
    "text": "To in-tension: attack 3410 showing the prescription breaks a diffeomorphism Ward identity, which would allow a mass."
@@ -7358,6 +7639,7 @@
   "question:scorecard:quadratic-gravity-fakeon/graviton-spin2#1": {
    "label": "To reproduces: the soft factor at one loop with the purely-virtual rule, with the Ward identities of task 3452.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/graviton-spin2.md",
    "section": "What would change the verdict",
    "text": "To reproduces: the soft factor at one loop with the purely-virtual rule, with the Ward identities of task 3452."
@@ -7365,6 +7647,7 @@
   "question:scorecard:quadratic-gravity-fakeon/graviton-spin2#2": {
    "label": "To in-tension: attack 3410 showing χ appears in a cut, or that Lorentz invariance of the S matrix fails; a non-zero cosmological constant spoiling the flat-s...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/graviton-spin2.md",
    "section": "What would change the verdict",
    "text": "To in-tension: attack 3410 showing χ appears in a cut, or that Lorentz invariance of the S matrix fails; a non-zero cosmological constant spoiling the flat-space S matrix at a level its size does not suppress."
@@ -7372,6 +7655,7 @@
   "question:scorecard:quadratic-gravity-fakeon/gw-speed#1": {
    "label": "To reproduces: the projection constructed on a matter-plus-Λ background, confirming Step 4 of the development file without the regularity assumption.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/gw-speed.md",
    "section": "What would change the verdict",
    "text": "To reproduces: the projection constructed on a matter-plus-Λ background, confirming Step 4 of the development file without the regularity assumption."
@@ -7379,6 +7663,7 @@
   "question:scorecard:quadratic-gravity-fakeon/gw-speed#2": {
    "label": "To in-tension: attack 3410 showing the prescription is not Lorentz invariant, or that its violation of microcausality (proposal, \"Numbers\": below 9 × 10⁻³⁸ s...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/gw-speed.md",
    "section": "What would change the verdict",
    "text": "To in-tension: attack 3410 showing the prescription is not Lorentz invariant, or that its violation of microcausality (proposal, \"Numbers\": below 9 × 10⁻³⁸ s) accumulates over cosmological distances."
@@ -7386,6 +7671,7 @@
   "question:scorecard:quadratic-gravity-fakeon/hawking-temperature#1": {
    "label": "To partial: the leading correction to the flux computed in this theory: the one-loop stress tensor near the horizon with the graviton's modified propagator,...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/hawking-temperature.md",
    "section": "What would change the verdict",
    "text": "To partial: the leading correction to the flux computed in this theory: the one-loop stress tensor near the horizon with the graviton's modified propagator, or the greybody factor for gravitons with the Weyl term kept."
@@ -7393,6 +7679,7 @@
   "question:scorecard:quadratic-gravity-fakeon/hawking-temperature#2": {
    "label": "To in-tension: a result that the purely-virtual projection changes the vacuum state at the horizon at leading order, so that the flux is not thermal at κ/2π.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/hawking-temperature.md",
    "section": "What would change the verdict",
    "text": "To in-tension: a result that the purely-virtual projection changes the vacuum state at the horizon at leading order, so that the flux is not thermal at κ/2π."
@@ -7400,6 +7687,7 @@
   "question:scorecard:quadratic-gravity-fakeon/inverse-square-short-range#1": {
    "label": "To reproduces: the static limit derived with the purely-virtual rule itself, from [2] or a development file.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/inverse-square-short-range.md",
    "section": "What would change the verdict",
    "text": "To reproduces: the static limit derived with the purely-virtual rule itself, from [2] or a development file."
@@ -7407,6 +7695,7 @@
   "question:scorecard:quadratic-gravity-fakeon/inverse-square-short-range#2": {
    "label": "To in-tension: nothing at reachable distances; the ranges are 10⁻²⁹ m.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/inverse-square-short-range.md",
    "section": "What would change the verdict",
    "text": "To in-tension: nothing at reachable distances; the ranges are 10⁻²⁹ m."
@@ -7414,6 +7703,7 @@
   "question:scorecard:quadratic-gravity-fakeon/kerr-ringdown#1": {
    "label": "To partial: the perturbation equations of this action on Schwarzschild with the purely-virtual projection, and the 220 shift to first order in 1/(m_χ GM)².",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/kerr-ringdown.md",
    "section": "What would change the verdict",
    "text": "To partial: the perturbation equations of this action on Schwarzschild with the purely-virtual projection, and the 220 shift to first order in 1/(m_χ GM)²."
@@ -7421,6 +7711,7 @@
   "question:scorecard:quadratic-gravity-fakeon/kerr-ringdown#2": {
    "label": "To in-tension: a proof that the endpoint of collapse in this theory is not Kerr for astrophysical masses, or a long-lived mode the projection does not remove.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/kerr-ringdown.md",
    "section": "What would change the verdict",
    "text": "To in-tension: a proof that the endpoint of collapse in this theory is not Kerr for astrophysical masses, or a long-lived mode the projection does not remove."
@@ -7428,6 +7719,7 @@
   "question:scorecard:quadratic-gravity-fakeon/lorentz-violation-photons#1": {
    "label": "To partial: the photon self-energy at one loop with graviton, φ and purely-virtual χ exchange, shown to be a function of p² only.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/lorentz-violation-photons.md",
    "section": "What would change the verdict",
    "text": "To partial: the photon self-energy at one loop with graviton, φ and purely-virtual χ exchange, shown to be a function of p² only."
@@ -7435,6 +7727,7 @@
   "question:scorecard:quadratic-gravity-fakeon/lorentz-violation-photons#2": {
    "label": "To in-tension: attack 3410 finding that the prescription selects a frame (older Lee–Wick prescriptions did; from memory, not opened), with a linear term in t...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/lorentz-violation-photons.md",
    "section": "What would change the verdict",
    "text": "To in-tension: attack 3410 finding that the prescription selects a frame (older Lee–Wick prescriptions did; from memory, not opened), with a linear term in the photon dispersion."
@@ -7442,6 +7735,7 @@
   "question:scorecard:quadratic-gravity-fakeon/newton-quantum-correction#1": {
    "label": "To reproduces: the propagator decomposition from an opened source, and the two-loop case, where a χ line can sit beside a massless cut.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/newton-quantum-correction.md",
    "section": "What would change the verdict",
    "text": "To reproduces: the propagator decomposition from an opened source, and the two-loop case, where a χ line can sit beside a massless cut."
@@ -7449,6 +7743,7 @@
   "question:scorecard:quadratic-gravity-fakeon/newton-quantum-correction#2": {
    "label": "To in-tension: that calculation giving another coefficient; attack 3410 showing χ contributes a non-analytic term at low energy.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/newton-quantum-correction.md",
    "section": "What would change the verdict",
    "text": "To in-tension: that calculation giving another coefficient; attack 3410 showing χ contributes a non-analytic term at low energy."
@@ -7456,6 +7751,7 @@
   "question:scorecard:quadratic-gravity-fakeon/one-loop-gravity#1": {
    "label": "To reproduces: a development file with the one-loop amplitude for two matter particles exchanging gravitons in this theory, its divergence absorbed and its l...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/one-loop-gravity.md",
    "section": "What would change the verdict",
    "text": "To reproduces: a development file with the one-loop amplitude for two matter particles exchanging gravitons in this theory, its divergence absorbed and its ln(−q²) terms shown equal to general relativity's below m_χ."
@@ -7463,6 +7759,7 @@
   "question:scorecard:quadratic-gravity-fakeon/one-loop-gravity#2": {
    "label": "To in-tension: attack 3410 showing that the prescription changes the one-loop divergences or breaks a Ward identity.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/one-loop-gravity.md",
    "section": "What would change the verdict",
    "text": "To in-tension: attack 3410 showing that the prescription changes the one-loop divergences or breaks a Ward identity."
@@ -7470,6 +7767,7 @@
   "question:scorecard:quadratic-gravity-fakeon/tensor-modes#1": {
    "label": "To reproduces: a development file re-deriving the tensor and scalar mode equations of [1] from the action with the purely-virtual projection, to the next ord...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/tensor-modes.md",
    "section": "What would change the verdict",
    "text": "To reproduces: a development file re-deriving the tensor and scalar mode equations of [1] from the action with the purely-virtual projection, to the next order in 1/N, with the check that the bound m_χ > m_φ/4 follows."
@@ -7477,6 +7775,7 @@
   "question:scorecard:quadratic-gravity-fakeon/tensor-modes#2": {
    "label": "To consistent: a reviewer's strict reading, above.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/tensor-modes.md",
    "section": "What would change the verdict",
    "text": "To consistent: a reviewer's strict reading, above."
@@ -7484,6 +7783,7 @@
   "question:scorecard:quadratic-gravity-fakeon/tensor-modes#3": {
    "label": "To in-tension: a detection of r above 12/N² (0.0046 for N ≥ 51), or n_T ≠ −r/8; attack 3411 failing the window.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/tensor-modes.md",
    "section": "What would change the verdict",
    "text": "To in-tension: a detection of r above 12/N² (0.0046 for N ≥ 51), or n_T ≠ −r/8; attack 3411 failing the window."
@@ -7491,6 +7791,7 @@
   "question:scorecard:quadratic-gravity-fakeon/two-loop-divergence#1": {
    "label": "To reproduces: the two-loop identical-helicity four-graviton amplitude of this theory below m_χ, with its logarithm's coefficient shown equal to −K(N_b − N_f...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/two-loop-divergence.md",
    "section": "What would change the verdict",
    "text": "To reproduces: the two-loop identical-helicity four-graviton amplitude of this theory below m_χ, with its logarithm's coefficient shown equal to −K(N_b − N_f)/8 and μ replaced by the heavy masses."
@@ -7498,6 +7799,7 @@
   "question:scorecard:quadratic-gravity-fakeon/two-loop-divergence#2": {
    "label": "To consistent: a reviewer requiring the all-orders proof to be opened.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/two-loop-divergence.md",
    "section": "What would change the verdict",
    "text": "To consistent: a reviewer requiring the all-orders proof to be opened."
@@ -7505,6 +7807,7 @@
   "question:scorecard:quadratic-gravity-fakeon/two-loop-divergence#3": {
    "label": "To in-tension: attack 3410 finding that the prescription spoils locality of counterterms at two loops.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/two-loop-divergence.md",
    "section": "What would change the verdict",
    "text": "To in-tension: attack 3410 finding that the prescription spoils locality of counterterms at two loops."
@@ -7512,6 +7815,7 @@
   "question:scorecard:quadratic-gravity-fakeon/weinberg-witten#1": {
    "label": "To reproduces: the real part of a one-loop identity with a χ line (development/ward-identities.md, Step 3), or the three-graviton identity, under the rule.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/weinberg-witten.md",
    "section": "What would change the verdict",
    "text": "To reproduces: the real part of a one-loop identity with a χ line (development/ward-identities.md, Step 3), or the three-graviton identity, under the rule."
@@ -7519,6 +7823,7 @@
   "question:scorecard:quadratic-gravity-fakeon/weinberg-witten#2": {
    "label": "To in-tension: attack 3410 finding that the prescription breaks them.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/weinberg-witten.md",
    "section": "What would change the verdict",
    "text": "To in-tension: attack 3410 finding that the prescription breaks them."
@@ -7526,6 +7831,7 @@
   "question:scorecard:zero-action-gravity/bh-entropy#1": {
    "label": "Up to reproduces: the unimodular metric determinants evaluated on the cone giving −16; and a state space in which the contact terms are counted (edge modes),...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/bh-entropy.md",
    "section": "What would change the verdict",
    "text": "Up to reproduces: the unimodular metric determinants evaluated on the cone giving −16; and a state space in which the contact terms are counted (edge modes), so the total is a count."
@@ -7533,6 +7839,7 @@
   "question:scorecard:zero-action-gravity/bh-entropy#2": {
    "label": "Down to in-tension: the metric's share on the cone differing from −16, so that the sum misses A/4G (by 74/58 = 1.28 if the metric contributed nothing, for th...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/bh-entropy.md",
    "section": "What would change the verdict",
    "text": "Down to in-tension: the metric's share on the cone differing from −16, so that the sum misses A/4G (by 74/58 = 1.28 if the metric contributed nothing, for the 70-scalar content)."
@@ -7540,6 +7847,7 @@
   "question:scorecard:zero-action-gravity/bh-unitarity#1": {
    "label": "To consistent: a development file constructing the state space and showing that evolution below 1/ℓ is unitary at the order of the 1/N expansion used.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/bh-unitarity.md",
    "section": "What would change the verdict",
    "text": "To consistent: a development file constructing the state space and showing that evolution below 1/ℓ is unitary at the order of the 1/N expansion used."
@@ -7547,6 +7855,7 @@
   "question:scorecard:zero-action-gravity/bh-unitarity#2": {
    "label": "To partial: S_R(t) derived for a hole much larger than ℓ, with the endpoint stated as outside the framework.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/bh-unitarity.md",
    "section": "What would change the verdict",
    "text": "To partial: S_R(t) derived for a hole much larger than ℓ, with the endpoint stated as outside the framework."
@@ -7554,6 +7863,7 @@
   "question:scorecard:zero-action-gravity/bh-unitarity#3": {
    "label": "To in-tension: a calculation showing that the complex poles, or the constraint T_μν − ¼ g_μν T = 0 on states, make the evolution non-unitary at momenta below...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/bh-unitarity.md",
    "section": "What would change the verdict",
    "text": "To in-tension: a calculation showing that the complex poles, or the constraint T_μν − ¼ g_μν T = 0 on states, make the evolution non-unitary at momenta below 1/ℓ."
@@ -7561,6 +7871,7 @@
   "question:scorecard:zero-action-gravity/cosmological-constant#1": {
    "label": "Up to reproduces: something in the framework that fixes the integration constant. None is in sight.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/cosmological-constant.md",
    "section": "What would change the verdict",
    "text": "Up to reproduces: something in the framework that fixes the integration constant. None is in sight."
@@ -7568,6 +7879,7 @@
   "question:scorecard:zero-action-gravity/cosmological-constant#2": {
    "label": "Down to in-tension: the 1/ℓ⁴ term entering at the next order in 1/N, where the rule is not yet defined.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/cosmological-constant.md",
    "section": "What would change the verdict",
    "text": "Down to in-tension: the 1/ℓ⁴ term entering at the next order in 1/N, where the rule is not yet defined."
@@ -7575,6 +7887,7 @@
   "question:scorecard:zero-action-gravity/cosmological-constant#3": {
    "label": "Back to consistent: the fixed-volume argument failing on a curved background.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/cosmological-constant.md",
    "section": "What would change the verdict",
    "text": "Back to consistent: the fixed-volume argument failing on a curved background."
@@ -7582,6 +7895,7 @@
   "question:scorecard:zero-action-gravity/entropy-bounds#1": {
    "label": "To partial: the horizon entropy shown to be A/4G with every share derived (the bh-entropy and sector-entropy-positivity question).",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/entropy-bounds.md",
    "section": "What would change the verdict",
    "text": "To partial: the horizon entropy shown to be A/4G with every share derived (the bh-entropy and sector-entropy-positivity question)."
@@ -7589,6 +7903,7 @@
   "question:scorecard:zero-action-gravity/entropy-bounds#2": {
    "label": "To reproduces: a von Neumann entropy on the light-sheet defined in the framework, and S(L) ≤ A/4G derived for sheets longer than the cutoff wavelength.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/entropy-bounds.md",
    "section": "What would change the verdict",
    "text": "To reproduces: a von Neumann entropy on the light-sheet defined in the framework, and S(L) ≤ A/4G derived for sheets longer than the cutoff wavelength."
@@ -7596,6 +7911,7 @@
   "question:scorecard:zero-action-gravity/entropy-bounds#3": {
    "label": "To in-tension: a state with all momenta below 1/ℓ, on a sheet longer than 2πℓ, whose entropy exceeds A/4G. Gauge vectors are where to look: each adds 2 to g_...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/entropy-bounds.md",
    "section": "What would change the verdict",
    "text": "To in-tension: a state with all momenta below 1/ℓ, on a sheet longer than 2πℓ, whose entropy exceeds A/4G. Gauge vectors are where to look: each adds 2 to g_* and takes 4 from N₁."
@@ -7603,6 +7919,7 @@
   "question:scorecard:zero-action-gravity/equivalence-principle#1": {
    "label": "Up to partial or reproduces: universal coupling of ordinary matter derived, not assumed (assumption 5). The hidden scalars' share and the Higgs ξ's effect ar...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/equivalence-principle.md",
    "section": "What would change the verdict",
    "text": "Up to partial or reproduces: universal coupling of ordinary matter derived, not assumed (assumption 5). The hidden scalars' share and the Higgs ξ's effect are done."
@@ -7610,6 +7927,7 @@
   "question:scorecard:zero-action-gravity/equivalence-principle#2": {
    "label": "Down to in-tension: a calculation showing that a hidden massless scalar acquires a coupling to nucleons or electrons that gives η(Ti, Pt) above 3 × 10⁻¹⁵.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/equivalence-principle.md",
    "section": "What would change the verdict",
    "text": "Down to in-tension: a calculation showing that a hidden massless scalar acquires a coupling to nucleons or electrons that gives η(Ti, Pt) above 3 × 10⁻¹⁵."
@@ -7617,6 +7935,7 @@
   "question:scorecard:zero-action-gravity/gr-limit#1": {
    "label": "Up to reproduces: the metric loop's part of γ and β, and a demonstration that the metric integral is dominated by a classical four-dimensional space-time.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/gr-limit.md",
    "section": "What would change the verdict",
    "text": "Up to reproduces: the metric loop's part of γ and β, and a demonstration that the metric integral is dominated by a classical four-dimensional space-time."
@@ -7624,6 +7943,7 @@
   "question:scorecard:zero-action-gravity/gr-limit#2": {
    "label": "Down to in-tension: an induced R² or C² term, at the coefficients the content fixes, giving a Yukawa correction (γ is not: ppn-gamma.md); or g, recomputed wi...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/gr-limit.md",
    "section": "What would change the verdict",
    "text": "Down to in-tension: an induced R² or C² term, at the coefficients the content fixes, giving a Yukawa correction (γ is not: ppn-gamma.md); or g, recomputed with the induced propagator (accepted result of task 2840: 20 to 30 near the boundary), exceeding N₁ for every content otherwise allowed."
@@ -7631,6 +7951,7 @@
   "question:scorecard:zero-action-gravity/graviton-mass#1": {
    "label": "Up to reproduces: the helicity-2 dispersion relation on FLRW, a lasting de Sitter solution, and the first correction to the quadrupole formula from the metri...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/graviton-mass.md",
    "section": "What would change the verdict",
    "text": "Up to reproduces: the helicity-2 dispersion relation on FLRW, a lasting de Sitter solution, and the first correction to the quadrupole formula from the metric loop."
@@ -7638,6 +7959,7 @@
   "question:scorecard:zero-action-gravity/graviton-mass#2": {
    "label": "Down to in-tension: the unimodular constraint or the metric loop producing a mass term or an extra propagating mode at long wavelength; or a non-covariant cu...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/graviton-mass.md",
    "section": "What would change the verdict",
    "text": "Down to in-tension: the unimodular constraint or the metric loop producing a mass term or an extra propagating mode at long wavelength; or a non-covariant cutoff being forced, which would allow a mass."
@@ -7645,6 +7967,7 @@
   "question:scorecard:zero-action-gravity/graviton-spin2#1": {
    "label": "Up to reproduces: the soft factor for emission from gravitons with the induced propagator, with the four-dimensional infrared divergences treated; and univer...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/graviton-spin2.md",
    "section": "What would change the verdict",
    "text": "Up to reproduces: the soft factor for emission from gravitons with the induced propagator, with the four-dimensional infrared divergences treated; and universal coupling derived, not assumed."
@@ -7652,6 +7975,7 @@
   "question:scorecard:zero-action-gravity/graviton-spin2#2": {
    "label": "Down to in-tension: the complex poles shown to lie below 1/ℓ for content meeting the condition (kill condition 3); or a species-dependent residue at the next...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/graviton-spin2.md",
    "section": "What would change the verdict",
    "text": "Down to in-tension: the complex poles shown to lie below 1/ℓ for content meeting the condition (kill condition 3); or a species-dependent residue at the next order in 1/N."
@@ -7659,6 +7983,7 @@
   "question:scorecard:zero-action-gravity/gw-speed#1": {
    "label": "Up to partial: the photon's propagation with matter loops on the same de Sitter background, to set beside the tensor modes' (de-sitter-tensors.md).",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/gw-speed.md",
    "section": "What would change the verdict",
    "text": "Up to partial: the photon's propagation with matter loops on the same de Sitter background, to set beside the tensor modes' (de-sitter-tensors.md)."
@@ -7666,6 +7991,7 @@
   "question:scorecard:zero-action-gravity/gw-speed#2": {
    "label": "Up to reproduces: the same on FLRW at 10–1000 Hz, with every extra mode's speed given.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/gw-speed.md",
    "section": "What would change the verdict",
    "text": "Up to reproduces: the same on FLRW at 10–1000 Hz, with every extra mode's speed given."
@@ -7673,6 +7999,7 @@
   "question:scorecard:zero-action-gravity/gw-speed#3": {
    "label": "Down to in-tension: a demonstration that any structure reproducing the proper-time cutoff picks a frame; a Lorentz-violating correction at relative order (E...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/gw-speed.md",
    "section": "What would change the verdict",
    "text": "Down to in-tension: a demonstration that any structure reproducing the proper-time cutoff picks a frame; a Lorentz-violating correction at relative order (E ℓ)ⁿ would then have to be compared with the window."
@@ -7680,6 +8007,7 @@
   "question:scorecard:zero-action-gravity/hawking-temperature#1": {
    "label": "Up to reproduces: the spectrum derived with the cutoff (Bogoliubov coefficients, or rule 2 stated and applied on the Lorentzian section); the background from...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/hawking-temperature.md",
    "section": "What would change the verdict",
    "text": "Up to reproduces: the spectrum derived with the cutoff (Bogoliubov coefficients, or rule 2 stated and applied on the Lorentzian section); the background from the induced equations; greybody factors for the full content."
@@ -7687,6 +8015,7 @@
   "question:scorecard:zero-action-gravity/hawking-temperature#2": {
    "label": "Down to in-tension: a Lorentzian form of rule 2 that removes or alters the leading flux for large holes, with no reason given.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/hawking-temperature.md",
    "section": "What would change the verdict",
    "text": "Down to in-tension: a Lorentzian form of rule 2 that removes or alters the leading flux for large holes, with no reason given."
@@ -7694,6 +8023,7 @@
   "question:scorecard:zero-action-gravity/hawking-temperature#3": {
    "label": "Down to not-addressed: the Euclidean reading shown to be inconsistent with rule 2 as the proposal states it.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/hawking-temperature.md",
    "section": "What would change the verdict",
    "text": "Down to not-addressed: the Euclidean reading shown to be inconsistent with rule 2 as the proposal states it."
@@ -7701,6 +8031,7 @@
   "question:scorecard:zero-action-gravity/inverse-square-short-range#1": {
    "label": "Up to reproduces: the spin-0 mode's coupling to matter under the unimodular rule, and the metric loop's contribution (accepted result of task 2840) added to...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/inverse-square-short-range.md",
    "section": "What would change the verdict",
    "text": "Up to reproduces: the spin-0 mode's coupling to matter under the unimodular rule, and the metric loop's contribution (accepted result of task 2840) added to the static potential of static-potential.md."
@@ -7708,6 +8039,7 @@
   "question:scorecard:zero-action-gravity/inverse-square-short-range#2": {
    "label": "Down to in-tension: a spin-0 mode, or a hidden scalar with induced matter coupling, of range above 38.6 µm at gravitational strength.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/inverse-square-short-range.md",
    "section": "What would change the verdict",
    "text": "Down to in-tension: a spin-0 mode, or a hidden scalar with induced matter coupling, of range above 38.6 µm at gravitational strength."
@@ -7715,6 +8047,7 @@
   "question:scorecard:zero-action-gravity/kerr-ringdown#1": {
    "label": "To partial: κ, that is the 220 mode's δf and δτ for Schwarzschild from the one-loop stress tensor of the fields light at the hole, static part and linear res...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/kerr-ringdown.md",
    "section": "What would change the verdict",
    "text": "To partial: κ, that is the 220 mode's δf and δτ for Schwarzschild from the one-loop stress tensor of the fields light at the hole, static part and linear response to the wave, in the Unruh state (development/ringdown-kappa.md, Result 3; the response part is computed nowhere)."
@@ -7722,6 +8055,7 @@
   "question:scorecard:zero-action-gravity/kerr-ringdown#2": {
    "label": "Then: the same for Kerr.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/kerr-ringdown.md",
    "section": "What would change the verdict",
    "text": "Then: the same for Kerr."
@@ -7729,6 +8063,7 @@
   "question:scorecard:zero-action-gravity/kerr-ringdown#3": {
    "label": "Also open: the metric's own loop; the area theorem with the effective stress tensor of the induced terms. The spin-0 conditional of kerr.md drops out at this...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/kerr-ringdown.md",
    "section": "What would change the verdict",
    "text": "Also open: the metric's own loop; the area theorem with the effective stress tensor of the induced terms. The spin-0 conditional of kerr.md drops out at this order."
@@ -7736,6 +8071,7 @@
   "question:scorecard:zero-action-gravity/kerr-ringdown#4": {
    "label": "To in-tension: a horizon-scale effect not suppressed by (ℓ_P/GM)², such as an instability of the hole under the non-local terms, or superradiant clouds of hi...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/kerr-ringdown.md",
    "section": "What would change the verdict",
    "text": "To in-tension: a horizon-scale effect not suppressed by (ℓ_P/GM)², such as an instability of the hole under the non-local terms, or superradiant clouds of hidden scalars with masses near 10⁻¹² eV, which the content condition does not exclude."
@@ -7743,6 +8079,7 @@
   "question:scorecard:zero-action-gravity/lorentz-violation-photons#1": {
    "label": "Down to consistent: the metric loop shown to need a cut that is not O(4)-invariant.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/lorentz-violation-photons.md",
    "section": "What would change the verdict",
    "text": "Down to consistent: the metric loop shown to need a cut that is not O(4)-invariant."
@@ -7750,6 +8087,7 @@
   "question:scorecard:zero-action-gravity/lorentz-violation-photons#2": {
    "label": "Up to reproduces: a Lorentz-invariant structure reproducing the cutoff, with the dispersion relation derived from it.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/lorentz-violation-photons.md",
    "section": "What would change the verdict",
    "text": "Up to reproduces: a Lorentz-invariant structure reproducing the cutoff, with the dispersion relation derived from it."
@@ -7757,6 +8095,7 @@
   "question:scorecard:zero-action-gravity/lorentz-violation-photons#3": {
    "label": "Down to in-tension: a proof that any realisation of the proper-time cutoff as a physical structure selects a frame; the n = 1 limit would then exclude a term...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/lorentz-violation-photons.md",
    "section": "What would change the verdict",
    "text": "Down to in-tension: a proof that any realisation of the proper-time cutoff as a physical structure selects a frame; the n = 1 limit would then exclude a term at 1/ℓ with order-one coefficient."
@@ -7764,6 +8103,7 @@
   "question:scorecard:zero-action-gravity/newton-quantum-correction#1": {
    "label": "Up to reproduces: the two-body scattering calculation with the metric's loop included, giving 41/(10π) and the classical 3G(m₁ + m₂)/(c²r) term (the matter p...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/newton-quantum-correction.md",
    "section": "What would change the verdict",
    "text": "Up to reproduces: the two-body scattering calculation with the metric's loop included, giving 41/(10π) and the classical 3G(m₁ + m₂)/(c²r) term (the matter part at one exchange is done); and the spin-0 mode's propagation settled under the unimodular rule."
@@ -7771,6 +8111,7 @@
   "question:scorecard:zero-action-gravity/newton-quantum-correction#2": {
    "label": "Back to consistent: the scalar mode shown not to propagate, with the spin-2 part then judged too narrow a special case.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/newton-quantum-correction.md",
    "section": "What would change the verdict",
    "text": "Back to consistent: the scalar mode shown not to propagate, with the spin-2 part then judged too narrow a special case."
@@ -7778,6 +8119,7 @@
   "question:scorecard:zero-action-gravity/newton-quantum-correction#3": {
    "label": "Down to in-tension: a graviton-loop coefficient other than 41/(10π) with only a massless graviton at low energy.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/newton-quantum-correction.md",
    "section": "What would change the verdict",
    "text": "Down to in-tension: a graviton-loop coefficient other than 41/(10π) with only a massless graviton at low energy."
@@ -7785,6 +8127,7 @@
   "question:scorecard:zero-action-gravity/one-loop-gravity#1": {
    "label": "Up to partial: the one-loop amplitude for two matter particles exchanging the induced graviton, at leading order in 1/N, with its logarithms.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/one-loop-gravity.md",
    "section": "What would change the verdict",
    "text": "Up to partial: the one-loop amplitude for two matter particles exchanging the induced graviton, at leading order in 1/N, with its logarithms."
@@ -7792,6 +8135,7 @@
   "question:scorecard:zero-action-gravity/one-loop-gravity#2": {
    "label": "Up to reproduces: the same at next order, metric loop included, with the replacement for the entry's (203/80)R² derived for the framework's content.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/one-loop-gravity.md",
    "section": "What would change the verdict",
    "text": "Up to reproduces: the same at next order, metric loop included, with the replacement for the entry's (203/80)R² derived for the framework's content."
@@ -7799,6 +8143,7 @@
   "question:scorecard:zero-action-gravity/one-loop-gravity#3": {
    "label": "Down to in-tension: a one-loop term generated outside the induced action's form (for instance from the fixed volume element) whose coefficient the content an...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/one-loop-gravity.md",
    "section": "What would change the verdict",
    "text": "Down to in-tension: a one-loop term generated outside the induced action's form (for instance from the fixed volume element) whose coefficient the content and ℓ do not fix."
@@ -7806,6 +8151,7 @@
   "question:scorecard:zero-action-gravity/tensor-modes#1": {
    "label": "To consistent: a development file stating the early-universe background the framework's equations admit and showing nothing conflicts with r < 0.036.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/tensor-modes.md",
    "section": "What would change the verdict",
    "text": "To consistent: a development file stating the early-universe background the framework's equations admit and showing nothing conflicts with r < 0.036."
@@ -7813,6 +8159,7 @@
   "question:scorecard:zero-action-gravity/tensor-modes#2": {
    "label": "To partial or reproduces: the scalar amplitude, tilt and r from the induced R² term at its content-fixed coefficient, with the initial state derived.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/tensor-modes.md",
    "section": "What would change the verdict",
    "text": "To partial or reproduces: the scalar amplitude, tilt and r from the induced R² term at its content-fixed coefficient, with the initial state derived."
@@ -7820,6 +8167,7 @@
   "question:scorecard:zero-action-gravity/tensor-modes#3": {
    "label": "To in-tension: that calculation giving r above 0.036 or a scalar amplitude far from the measured one with no free parameter left to adjust; or, for hidden sc...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/tensor-modes.md",
    "section": "What would change the verdict",
    "text": "To in-tension: that calculation giving r above 0.036 or a scalar amplitude far from the measured one with no free parameter left to adjust; or, for hidden scalars lighter than H_I only, isocurvature power above the microwave-background limits (isocurvature.md, Result 3: closed above 2.5 to 6.3 × 10⁻¹⁸ eV × (0.036/r)²)."
@@ -7827,6 +8175,7 @@
   "question:scorecard:zero-action-gravity/two-loop-divergence#1": {
    "label": "To consistent or reproduces: rule 2 defined at the next order in 1/N and the order-one R³ term computed; then the two-loop ln μ² coefficient for the light st...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/two-loop-divergence.md",
    "section": "What would change the verdict",
    "text": "To consistent or reproduces: rule 2 defined at the next order in 1/N and the order-one R³ term computed; then the two-loop ln μ² coefficient for the light states, and the later coefficients shown fixed by the content and ℓ."
@@ -7834,6 +8183,7 @@
   "question:scorecard:zero-action-gravity/two-loop-divergence#2": {
    "label": "To in-tension: a term at the next order whose coefficient needs a new input beyond the content and ℓ.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/two-loop-divergence.md",
    "section": "What would change the verdict",
    "text": "To in-tension: a term at the next order whose coefficient needs a new input beyond the content and ℓ."
@@ -7841,6 +8191,7 @@
   "question:scorecard:zero-action-gravity/two-loop-divergence#3": {
    "label": "Back to not-addressed: the identity Riem∇²Riem = −3I₁, checked on Schwarzschild only, failing on other Ricci-flat backgrounds.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/two-loop-divergence.md",
    "section": "What would change the verdict",
    "text": "Back to not-addressed: the identity Riem∇²Riem = −3I₁, checked on Schwarzschild only, failing on other Ricci-flat backgrounds."
@@ -7848,6 +8199,7 @@
   "question:scorecard:zero-action-gravity/weinberg-witten#1": {
    "label": "Up to partial: the Ward identity for volume-preserving diffeomorphisms shown to hold at one loop with the proper-time cutoff.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/weinberg-witten.md",
    "section": "What would change the verdict",
    "text": "Up to partial: the Ward identity for volume-preserving diffeomorphisms shown to hold at one loop with the proper-time cutoff."
@@ -7855,6 +8207,7 @@
   "question:scorecard:zero-action-gravity/weinberg-witten#2": {
    "label": "Up to reproduces: ⟨p′|T_μν|p⟩ computed for the induced graviton, showing explicitly which assumption of the theorem fails.",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/weinberg-witten.md",
    "section": "What would change the verdict",
    "text": "Up to reproduces: ⟨p′|T_μν|p⟩ computed for the induced graviton, showing explicitly which assumption of the theorem fails."
@@ -7862,6 +8215,7 @@
   "question:scorecard:zero-action-gravity/weinberg-witten#3": {
    "label": "Down to in-tension: the cutoff, or the fixed volume element, leaving a conserved, Lorentz-covariant, gauge-invariant stress tensor under which the massless s...",
    "kind": "question",
+   "type": "verdict",
    "path": "proposals/zero-action-gravity/scorecard/weinberg-witten.md",
    "section": "What would change the verdict",
    "text": "Down to in-tension: the cutoff, or the fixed volume element, leaving a conserved, Lorentz-covariant, gauge-invariant stress tensor under which the massless spin-2 state carries energy-momentum."
