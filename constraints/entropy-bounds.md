@@ -11,9 +11,9 @@
 
 **Stronger form** [3, Eq. 1.2]: if L stops at area A′, then S ≤ (A − A′)/4.
 
-**Holographic principle** [2, 4]: a region with boundary area A is fully described by no more than about A/4 degrees of freedom.
+**Holographic principle** [2, 4]: for a region in asymptotically flat space bounded by a sphere of area A, about A/4 degrees of freedom suffice ([2]; [4, Sec. III.F]). [4, Sec. VIII.B] states it covariantly: the degrees of freedom describing a light-sheet L(B) must not exceed A(B)/4.
 
-**False:** "the entropy in any spatial region is at most a quarter of its boundary area" [4, Sec. IV].
+**False:** the spacelike entropy bound, S(V) ≤ A/4 for any spatial region V [4, Sec. IV.A, Eq. 4.1], "is violated by realistic matter systems" [4, Sec. IV].
 
 ## Why it constrains quantum gravity
 A local field theory has degrees of freedom per unit volume; these bounds allow only per unit area. A theory that satisfies them must explain why, and one that does not must say which condition fails.
@@ -49,6 +49,6 @@ A local field theory has degrees of freedom per unit volume; these bounds allow 
 - **Counter-examples to the simple version:** [4] lists cosmology and collapsing stars among them.
 - **Evidence in [1]:** tests in cosmology and inside black holes, where the bound can be saturated but not exceeded. That is evidence, not proof.
 - **Energy conditions:** quantum fields violate the classical ones, as [5] notes.
-- **Unitarity link:** [4] says the holographic principle would lose its basis if evaporation were not unitary; see `bh-unitarity`.
+- **Unitarity link:** [4, Sec. III.G] says the holographic principle would lose its basis if evaporation were not unitary, though [4, Sec. VIII.A] notes the covariant case no longer rests on unitarity; see `bh-unitarity`.
 - **Later proofs:** I did not survey results after 2014, and some may extend [3].
 - **Not measured.**
