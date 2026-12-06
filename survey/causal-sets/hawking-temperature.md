@@ -3,7 +3,7 @@
 - verdict: partial
 
 ## Basis
-I found no calculation of emission from a black hole on a causal set. One paper reaches a temperature indirectly: it takes the horizon-molecule entropy, sets its leading coefficient so that S = A/4, and applies the first law, which gives Hawking's temperature for large mass plus corrections [1, Eqs. 47–51]. The entry calls a temperature "obtained from the first law using an assumed entropy" `partial`, and this is the weakest form of that. A proponent's review lists Hawking radiation among the most interesting open questions [2].
+I found no calculation of emission from a black hole on a causal set. One paper reaches a temperature indirectly: it takes the horizon-molecule entropy, sets its leading coefficient so that S = A/4, and applies the first law, which gives Hawking's temperature for large mass plus corrections [1, Eqs. 47–51]. The entry calls a temperature obtained from the first law using an assumed entropy `partial`, and this is the weakest form of that. A proponent's review lists Hawking radiation among the most interesting open questions [2].
 
 ## Sources
 1. Homsak & Veroni 2024, "Boltzmannian state counting for black hole entropy in Causal Set Theory", arXiv:2404.11670, abstract, Secs. VII B–C, Eqs. 46–55. **Opened** in part.
