@@ -3050,6 +3050,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:1803.07777": {
+   "label": "Anselmi & Piva 2018",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1804.00012": {
    "label": "Eichhorn, Labus, Pawlowski & Reichert 2018",
    "kind": "paper",
@@ -4900,6 +4905,17 @@
     "7": "partly"
    }
   },
+  "proposal:fakeon-content-cost": {
+   "path": "proposals/fakeon-content-cost/proposal.md",
+   "label": "quadratic-gravity-fakeon needs no extra matter, and what the observed Higgs mass then costs",
+   "kind": "proposal",
+   "type": "note",
+   "status": "speculative",
+   "outcome": "",
+   "requirements": {
+    "9": "partly"
+   }
+  },
   "proposal:frg-crossed-cut-control": {
    "path": "proposals/frg-crossed-cut-control/proposal.md",
    "label": "A crossed-channel matching test for asymptotically safe gravity",
@@ -6084,6 +6100,34 @@
    "path": "proposals/fakeon-black-hole/proposal.md",
    "section": "What would kill it",
    "text": "A black hole formed by collapse keeping a massive spin-2 field outside for a long time; [2]'s averages make it decay within about 1/m_χ of the matter, but that is not computed."
+  },
+  "question:proposal:fakeon-content-cost#1": {
+   "label": "[1, Eq. 58]'s first term being wrong in coefficient or absent for an action with explicit M̄: [1] notes its mass runnings disagree in form with earlier gauge...",
+   "kind": "question",
+   "path": "proposals/fakeon-content-cost/proposal.md",
+   "section": "What would kill it",
+   "text": "[1, Eq. 58]'s first term being wrong in coefficient or absent for an action with explicit M̄: [1] notes its mass runnings disagree in form with earlier gauge-dependent ones."
+  },
+  "question:proposal:fakeon-content-cost#2": {
+   "label": "The purely-virtual rule changing the finite, mass-dependent parts so that the additive term is absent below M̄: assumption 2 covers divergences only.",
+   "kind": "question",
+   "path": "proposals/fakeon-content-cost/proposal.md",
+   "section": "What would kill it",
+   "text": "The purely-virtual rule changing the finite, mass-dependent parts so that the additive term is absent below M̄: assumption 2 covers divergences only."
+  },
+  "question:proposal:fakeon-content-cost#3": {
+   "label": "A lower bound on m_χ below 3 × 10¹⁰ GeV (the bound 7.2 × 10¹² GeV failing): the cost disappears.",
+   "kind": "question",
+   "path": "proposals/fakeon-content-cost/proposal.md",
+   "section": "What would kill it",
+   "text": "A lower bound on m_χ below 3 × 10¹⁰ GeV (the bound 7.2 × 10¹² GeV failing): the cost disappears."
+  },
+  "question:proposal:fakeon-content-cost#4": {
+   "label": "A tuning of this size being counted as failing requirement 9: then the row is \"not met\", and this note is the evidence.",
+   "kind": "question",
+   "path": "proposals/fakeon-content-cost/proposal.md",
+   "section": "What would kill it",
+   "text": "A tuning of this size being counted as failing requirement 9: then the row is \"not met\", and this note is the evidence."
   },
   "question:proposal:frg-newton-41#1": {
    "label": "Step 4 giving another sum, or a gauge-dependent one.",
@@ -17194,6 +17238,11 @@
   {
    "from": "file:proposals/quadratic-gravity-fakeon/requirements.md",
    "rel": "refers",
+   "to": "proposal:fakeon-content-cost"
+  },
+  {
+   "from": "file:proposals/quadratic-gravity-fakeon/requirements.md",
+   "rel": "refers",
    "to": "proposal:quadratic-gravity-fakeon"
   },
   {
@@ -17940,6 +17989,46 @@
    "from": "proposal:fakeon-black-hole",
    "rel": "refers",
    "to": "test:kerr-ringdown"
+  },
+  {
+   "from": "proposal:fakeon-content-cost",
+   "rel": "cites",
+   "to": "paper:1403.4226"
+  },
+  {
+   "from": "proposal:fakeon-content-cost",
+   "rel": "cites",
+   "to": "paper:1803.07777"
+  },
+  {
+   "from": "proposal:fakeon-content-cost",
+   "rel": "raises",
+   "to": "question:proposal:fakeon-content-cost#1"
+  },
+  {
+   "from": "proposal:fakeon-content-cost",
+   "rel": "raises",
+   "to": "question:proposal:fakeon-content-cost#2"
+  },
+  {
+   "from": "proposal:fakeon-content-cost",
+   "rel": "raises",
+   "to": "question:proposal:fakeon-content-cost#3"
+  },
+  {
+   "from": "proposal:fakeon-content-cost",
+   "rel": "raises",
+   "to": "question:proposal:fakeon-content-cost#4"
+  },
+  {
+   "from": "proposal:fakeon-content-cost",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "proposal:fakeon-content-cost",
+   "rel": "refers",
+   "to": "proposal:tensor-ratio-separator"
   },
   {
    "from": "proposal:frg-crossed-cut-control",
@@ -19925,6 +20014,11 @@
    "from": "question:proposal:fakeon-black-hole#3",
    "rel": "on",
    "to": "requirement:7"
+  },
+  {
+   "from": "question:proposal:fakeon-content-cost#4",
+   "rel": "on",
+   "to": "requirement:9"
   },
   {
    "from": "question:proposal:horizon-states-induced#5",
