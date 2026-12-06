@@ -2559,6 +2559,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1407.3331": {
+   "label": "Biswas & Okada 2015, \"Towards LHC Physics with Non-local Standard Model\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1407.5597": {
    "label": "Camanho, Edelstein, Maldacena & Zhiboedov 2014",
    "kind": "paper",
@@ -2687,6 +2692,11 @@
   },
   "paper:1502.07396": {
    "label": "Dietz & Morris 2015",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1503.00261": {
+   "label": "Modesto & Rachwał 2015, \"Universally Finite Gravitational & Gauge Theories\"",
    "kind": "paper",
    "opened": true
   },
@@ -5018,6 +5028,17 @@
     "11": "partly"
    }
   },
+  "proposal:form-factor-matter-loops": {
+   "path": "proposals/form-factor-matter-loops/proposal.md",
+   "label": "Local matter gives the exponential form factor a ghost near ten times its scale",
+   "kind": "proposal",
+   "type": "note",
+   "status": "speculative",
+   "outcome": "",
+   "requirements": {
+    "9": "partly"
+   }
+  },
   "proposal:frg-crossed-cut-control": {
    "path": "proposals/frg-crossed-cut-control/proposal.md",
    "label": "A crossed-channel matching test for asymptotically safe gravity",
@@ -6370,6 +6391,34 @@
    "path": "proposals/fakeon-finite-inputs/proposal.md",
    "section": "What would kill it",
    "text": "The series not being asymptotic to anything: the requirement read non-perturbatively."
+  },
+  "question:proposal:form-factor-matter-loops#1": {
+   "label": "The C² term not adding to e^H as in Step 3 (assumption 3), for instance if consistency forces the counterterm inside the form factor.",
+   "kind": "question",
+   "path": "proposals/form-factor-matter-loops/proposal.md",
+   "section": "What would kill it",
+   "text": "The C² term not adding to e^H as in Step 3 (assumption 3), for instance if consistency forces the counterterm inside the form factor."
+  },
+  "question:proposal:form-factor-matter-loops#2": {
+   "label": "The dropped imaginary part moving the Step 4 zero off to where no pole remains.",
+   "kind": "question",
+   "path": "proposals/form-factor-matter-loops/proposal.md",
+   "section": "What would kill it",
+   "text": "The dropped imaginary part moving the Step 4 zero off to where no pole remains."
+  },
+  "question:proposal:form-factor-matter-loops#3": {
+   "label": "A complex zero near M for the power-law class: the split of Step 5 would be empty.",
+   "kind": "question",
+   "path": "proposals/form-factor-matter-loops/proposal.md",
+   "section": "What would kill it",
+   "text": "A complex zero near M for the power-law class: the split of Step 5 would be empty."
+  },
+  "question:proposal:form-factor-matter-loops#4": {
+   "label": "[1, Eq. 22] counting N_f differently from my reading: b changes by at most a factor of two and the table by under 1%.",
+   "kind": "question",
+   "path": "proposals/form-factor-matter-loops/proposal.md",
+   "section": "What would kill it",
+   "text": "[1, Eq. 22] counting N_f differently from my reading: b changes by at most a factor of two and the table by under 1%."
   },
   "question:proposal:frg-newton-41#1": {
    "label": "Step 4 giving another sum, or a gauge-dependent one.",
@@ -17685,6 +17734,11 @@
   {
    "from": "file:proposals/entire-form-factor-gravity/requirements.md",
    "rel": "refers",
+   "to": "proposal:form-factor-matter-loops"
+  },
+  {
+   "from": "file:proposals/entire-form-factor-gravity/requirements.md",
+   "rel": "refers",
    "to": "synthesis:requirements"
   },
   {
@@ -18671,6 +18725,61 @@
    "from": "proposal:fakeon-finite-inputs",
    "rel": "refers",
    "to": "synthesis:two-loop-divergence"
+  },
+  {
+   "from": "proposal:form-factor-matter-loops",
+   "rel": "cites",
+   "to": "paper:1107.2403"
+  },
+  {
+   "from": "proposal:form-factor-matter-loops",
+   "rel": "cites",
+   "to": "paper:1110.5249"
+  },
+  {
+   "from": "proposal:form-factor-matter-loops",
+   "rel": "cites",
+   "to": "paper:1403.4226"
+  },
+  {
+   "from": "proposal:form-factor-matter-loops",
+   "rel": "cites",
+   "to": "paper:1407.3331"
+  },
+  {
+   "from": "proposal:form-factor-matter-loops",
+   "rel": "cites",
+   "to": "paper:1502.00106"
+  },
+  {
+   "from": "proposal:form-factor-matter-loops",
+   "rel": "cites",
+   "to": "paper:1503.00261"
+  },
+  {
+   "from": "proposal:form-factor-matter-loops",
+   "rel": "raises",
+   "to": "question:proposal:form-factor-matter-loops#1"
+  },
+  {
+   "from": "proposal:form-factor-matter-loops",
+   "rel": "raises",
+   "to": "question:proposal:form-factor-matter-loops#2"
+  },
+  {
+   "from": "proposal:form-factor-matter-loops",
+   "rel": "raises",
+   "to": "question:proposal:form-factor-matter-loops#3"
+  },
+  {
+   "from": "proposal:form-factor-matter-loops",
+   "rel": "raises",
+   "to": "question:proposal:form-factor-matter-loops#4"
+  },
+  {
+   "from": "proposal:form-factor-matter-loops",
+   "rel": "refers",
+   "to": "proposal:entire-form-factor-gravity"
   },
   {
    "from": "proposal:frg-crossed-cut-control",
