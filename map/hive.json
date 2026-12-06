@@ -8763,6 +8763,33 @@
    "text": "Gravity shown unable to entangle two masses."
   },
   {
+   "id": "question:scorecard:fixed-point-standard-model/cosmological-constant#1",
+   "label": "To partial: a trajectory from the fixed point with Standard Model matter reaching the observed G and Λ, with a de Sitter-like late phase shown to solve the f...",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/cosmological-constant.md",
+   "section": "What would change the verdict",
+   "text": "To partial: a trajectory from the fixed point with Standard Model matter reaching the observed G and Λ, with a de Sitter-like late phase shown to solve the flow's effective equations."
+  },
+  {
+   "id": "question:scorecard:fixed-point-standard-model/cosmological-constant#2",
+   "label": "To in-tension: the fixed point with Standard Model matter allowing only Λ ≤ 0 at low energy.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/cosmological-constant.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: the fixed point with Standard Model matter allowing only Λ ≤ 0 at low energy."
+  },
+  {
+   "id": "question:scorecard:fixed-point-standard-model/cosmological-constant#3",
+   "label": "Pending attacks (tasks 3696, 3697): 3697 (the fixed point beyond the truncation, where θ₁ and θ₂ come from) bears on item 1; 3696 does not bear on this cell.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/cosmological-constant.md",
+   "section": "What would change the verdict",
+   "text": "Pending attacks (tasks 3696, 3697): 3697 (the fixed point beyond the truncation, where θ₁ and θ₂ come from) bears on item 1; 3696 does not bear on this cell."
+  },
+  {
    "id": "question:scorecard:fixed-point-standard-model/equivalence-principle#1",
    "label": "To partial: the fixed-point values of the leading non-minimal gravity–matter couplings with Standard Model matter, and the η they imply for Ti and Pt.",
    "kind": "question",
@@ -8788,6 +8815,87 @@
    "path": "proposals/fixed-point-standard-model/scorecard/equivalence-principle.md",
    "section": "What would change the verdict",
    "text": "Pending attacks (tasks 3696, 3697): 3697 bears on every cell of this framework; 3696 does not bear on this one."
+  },
+  {
+   "id": "question:scorecard:fixed-point-standard-model/graviton-mass#1",
+   "label": "To partial: the graviton's spectral function computed on a trajectory from the fixed point with Standard Model matter, in a stated truncation, showing one ma...",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/graviton-mass.md",
+   "section": "What would change the verdict",
+   "text": "To partial: the graviton's spectral function computed on a trajectory from the fixed point with Standard Model matter, in a stated truncation, showing one massless pole."
+  },
+  {
+   "id": "question:scorecard:fixed-point-standard-model/graviton-mass#2",
+   "label": "To in-tension or contested: kill condition 5 firing: an extra pole with negative residue or a mass in reach of the bound.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/graviton-mass.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension or contested: kill condition 5 firing: an extra pole with negative residue or a mass in reach of the bound."
+  },
+  {
+   "id": "question:scorecard:fixed-point-standard-model/graviton-mass#3",
+   "label": "Pending attacks (tasks 3696, 3697): 3697 (the fixed point beyond the truncation) bears on every cell of this framework; 3696 (the Higgs mass) does not bear o...",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/graviton-mass.md",
+   "section": "What would change the verdict",
+   "text": "Pending attacks (tasks 3696, 3697): 3697 (the fixed point beyond the truncation) bears on every cell of this framework; 3696 (the Higgs mass) does not bear on this one."
+  },
+  {
+   "id": "question:scorecard:fixed-point-standard-model/gw-speed#1",
+   "label": "To partial: the tensor mode's propagator on a trajectory from the fixed point with Standard Model matter, showing the light-cone pole, in a stated truncation.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/gw-speed.md",
+   "section": "What would change the verdict",
+   "text": "To partial: the tensor mode's propagator on a trajectory from the fixed point with Standard Model matter, showing the light-cone pole, in a stated truncation."
+  },
+  {
+   "id": "question:scorecard:fixed-point-standard-model/gw-speed#2",
+   "label": "To in-tension or contested: a relevant Lorentz-breaking direction at the fixed point with Standard Model matter, with a size at low energy.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/gw-speed.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension or contested: a relevant Lorentz-breaking direction at the fixed point with Standard Model matter, with a size at low energy."
+  },
+  {
+   "id": "question:scorecard:fixed-point-standard-model/gw-speed#3",
+   "label": "Pending attacks (tasks 3696, 3697): 3697 bears on every cell of this framework; 3696 does not bear on this one.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/gw-speed.md",
+   "section": "What would change the verdict",
+   "text": "Pending attacks (tasks 3696, 3697): 3697 bears on every cell of this framework; 3696 does not bear on this one."
+  },
+  {
+   "id": "question:scorecard:fixed-point-standard-model/inverse-square-short-range#1",
+   "label": "To partial: the static potential derived from the flow with Standard Model matter, including the mode of the third relevant direction, in a stated truncation.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/inverse-square-short-range.md",
+   "section": "What would change the verdict",
+   "text": "To partial: the static potential derived from the flow with Standard Model matter, including the mode of the third relevant direction, in a stated truncation."
+  },
+  {
+   "id": "question:scorecard:fixed-point-standard-model/inverse-square-short-range#2",
+   "label": "To in-tension: an argument inside the framework fixing m₀ below the meV scale.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/inverse-square-short-range.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: an argument inside the framework fixing m₀ below the meV scale."
+  },
+  {
+   "id": "question:scorecard:fixed-point-standard-model/inverse-square-short-range#3",
+   "label": "Pending attacks (tasks 3696, 3697): 3697 (does the fixed point exist beyond the truncation) bears on every cell of this framework; 3696 (the Higgs mass) does...",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/inverse-square-short-range.md",
+   "section": "What would change the verdict",
+   "text": "Pending attacks (tasks 3696, 3697): 3697 (does the fixed point exist beyond the truncation) bears on every cell of this framework; 3696 (the Higgs mass) does not bear on this one."
   },
   {
    "id": "question:scorecard:fixed-point-standard-model/lorentz-violation-photons#1",
@@ -9675,9 +9783,37 @@
    "path": "synthesis/requirements.md"
   },
   {
+   "id": "scorecard:fixed-point-standard-model/cosmological-constant",
+   "path": "proposals/fixed-point-standard-model/scorecard/cosmological-constant.md",
+   "label": "fixed-point-standard-model x cosmological-constant",
+   "kind": "scorecard",
+   "verdict": "consistent"
+  },
+  {
    "id": "scorecard:fixed-point-standard-model/equivalence-principle",
    "path": "proposals/fixed-point-standard-model/scorecard/equivalence-principle.md",
    "label": "fixed-point-standard-model x equivalence-principle",
+   "kind": "scorecard",
+   "verdict": "consistent"
+  },
+  {
+   "id": "scorecard:fixed-point-standard-model/graviton-mass",
+   "path": "proposals/fixed-point-standard-model/scorecard/graviton-mass.md",
+   "label": "fixed-point-standard-model x graviton-mass",
+   "kind": "scorecard",
+   "verdict": "consistent"
+  },
+  {
+   "id": "scorecard:fixed-point-standard-model/gw-speed",
+   "path": "proposals/fixed-point-standard-model/scorecard/gw-speed.md",
+   "label": "fixed-point-standard-model x gw-speed",
+   "kind": "scorecard",
+   "verdict": "consistent"
+  },
+  {
+   "id": "scorecard:fixed-point-standard-model/inverse-square-short-range",
+   "path": "proposals/fixed-point-standard-model/scorecard/inverse-square-short-range.md",
+   "label": "fixed-point-standard-model x inverse-square-short-range",
    "kind": "scorecard",
    "verdict": "consistent"
   },
@@ -23426,6 +23562,21 @@
    "to": "requirement:7"
   },
   {
+   "from": "question:scorecard:fixed-point-standard-model/cosmological-constant#1",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/cosmological-constant#2",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/cosmological-constant#3",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
    "from": "question:scorecard:fixed-point-standard-model/equivalence-principle#1",
    "rel": "on",
    "to": "proposal:fixed-point-standard-model"
@@ -23437,6 +23588,51 @@
   },
   {
    "from": "question:scorecard:fixed-point-standard-model/equivalence-principle#3",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/graviton-mass#1",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/graviton-mass#2",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/graviton-mass#3",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/gw-speed#1",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/gw-speed#2",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/gw-speed#3",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/inverse-square-short-range#1",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/inverse-square-short-range#2",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/inverse-square-short-range#3",
    "rel": "on",
    "to": "proposal:fixed-point-standard-model"
   },
@@ -23911,6 +24107,56 @@
    "to": "proposal:zero-action-gravity"
   },
   {
+   "from": "scorecard:fixed-point-standard-model/cosmological-constant",
+   "rel": "of",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/cosmological-constant",
+   "rel": "on",
+   "to": "test:cosmological-constant"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/cosmological-constant",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/cosmological-constant#1"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/cosmological-constant",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/cosmological-constant#2"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/cosmological-constant",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/cosmological-constant#3"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/cosmological-constant",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/cosmological-constant"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/cosmological-constant",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/cosmological-constant",
+   "rel": "refers",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/cosmological-constant",
+   "rel": "refers",
+   "to": "synthesis:cosmological-constant"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/cosmological-constant",
+   "rel": "refers",
+   "to": "test:cosmological-constant"
+  },
+  {
    "from": "scorecard:fixed-point-standard-model/equivalence-principle",
    "rel": "of",
    "to": "proposal:fixed-point-standard-model"
@@ -23964,6 +24210,166 @@
    "from": "scorecard:fixed-point-standard-model/equivalence-principle",
    "rel": "refers",
    "to": "test:inverse-square-short-range"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/graviton-mass",
+   "rel": "of",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/graviton-mass",
+   "rel": "on",
+   "to": "test:graviton-mass"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/graviton-mass",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/graviton-mass#1"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/graviton-mass",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/graviton-mass#2"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/graviton-mass",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/graviton-mass#3"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/graviton-mass",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/graviton-mass"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/graviton-mass",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/graviton-mass",
+   "rel": "refers",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/graviton-mass",
+   "rel": "refers",
+   "to": "synthesis:graviton-mass"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/graviton-mass",
+   "rel": "refers",
+   "to": "test:graviton-mass"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/gw-speed",
+   "rel": "of",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/gw-speed",
+   "rel": "on",
+   "to": "test:gw-speed"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/gw-speed",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/gw-speed#1"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/gw-speed",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/gw-speed#2"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/gw-speed",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/gw-speed#3"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/gw-speed",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/gw-speed"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/gw-speed",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/gw-speed",
+   "rel": "refers",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/gw-speed",
+   "rel": "refers",
+   "to": "synthesis:gw-speed"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/gw-speed",
+   "rel": "refers",
+   "to": "test:gw-speed"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/gw-speed",
+   "rel": "refers",
+   "to": "test:lorentz-violation-photons"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/inverse-square-short-range",
+   "rel": "of",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/inverse-square-short-range",
+   "rel": "on",
+   "to": "test:inverse-square-short-range"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/inverse-square-short-range",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/inverse-square-short-range#1"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/inverse-square-short-range",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/inverse-square-short-range#2"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/inverse-square-short-range",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/inverse-square-short-range#3"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/inverse-square-short-range",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/inverse-square-short-range"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/inverse-square-short-range",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/inverse-square-short-range",
+   "rel": "refers",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/inverse-square-short-range",
+   "rel": "refers",
+   "to": "synthesis:inverse-square-short-range"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/inverse-square-short-range",
+   "rel": "refers",
+   "to": "test:inverse-square-short-range"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/inverse-square-short-range",
+   "rel": "uses",
+   "to": "number:short-range-lambda"
   },
   {
    "from": "scorecard:fixed-point-standard-model/lorentz-violation-photons",
