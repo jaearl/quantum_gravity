@@ -17,7 +17,6 @@ For a black hole in four-dimensional asymptotically flat space, with no auxiliar
 
 ## Partial results
 - `partial/schwarzschild-islands-eternal.md` (literature, speculative): Hashimoto, Iizuka & Matsuo 2020 compute the island entropy for four-dimensional flat-space Schwarzschild with no bath, but for an eternal hole (the curve saturates at 2 S_BH); the evaporating curve is a substitution of r_h(t), the s-wave formula is assumed, and Geng et al. 2021 dispute islands with massless gravitons. Page time over lifetime 0.43 reproduced.
-- `partial/null-infinity-constant-entropy.md` (literature, speculative): Laddha, Prabhu, Raju & Shrivastava 2020 argue that with gravity dynamical everywhere the fine-grained entropy of the radiation at null infinity is constant in time, given three stated assumptions; so the bar needs a stated definition of the radiation region before a curve that turns over can be asked for.
 
 ## How to contribute
 A source check that settles what has been done in four-dimensional flat space (with arXiv ids opened); a calculation in a lower-dimensional or simplified model that removes one assumption of the bath setup; a framework's answer for its own black hole.
