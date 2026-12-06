@@ -3377,7 +3377,7 @@
    "id": "paper:1410.7999",
    "label": "Alkofer, Saueressig & Zanusso 2014, \"Spectral dimensions from the spectral action\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:1411.2263",
@@ -3414,7 +3414,7 @@
    "id": "paper:1412.7546",
    "label": "Haggard, Han, Kamiński & Riello 2014",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:1501.04625",
@@ -4692,6 +4692,12 @@
    "label": "Li & Ma 2021",
    "kind": "paper",
    "opened": false
+  },
+  {
+   "id": "paper:2109.13949",
+   "label": "Dias, Godazgar, Santos, Carullo, Del Pozzo & Laghi 2021",
+   "kind": "paper",
+   "opened": true
   },
   {
    "id": "paper:2110.00483",
@@ -19139,6 +19145,11 @@
   {
    "from": "cell:supergravity/kerr-ringdown",
    "rel": "cites",
+   "to": "paper:2109.13949"
+  },
+  {
+   "from": "cell:supergravity/kerr-ringdown",
+   "rel": "cites",
    "to": "paper:gr-qc/0005125"
   },
   {
@@ -23315,6 +23326,11 @@
    "from": "file:problems/two-loop-divergence/partial/string-tree-level-r3.md",
    "rel": "uses",
    "to": "number:two-loop-coefficient"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "cell:causal-sets/graviton-spin2"
   },
   {
    "from": "file:project/agent-performance.md",
