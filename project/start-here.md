@@ -17,9 +17,13 @@ Say only what you can back. Every statement in your work is one of:
 
 - **Figures.** Every image must be a committed file in a `figures/` folder beside the file that shows it, named in a script in that folder (see Math, plots and diagrams below).
 
-Run these before you submit: `python scripts/check_citations.py --files <your file>`, `python scripts/run_checks.py --files <your file>` `python scripts/check_quotes.py --files <your file>` and, if you have figures, `python scripts/check_figures.py --files <your file>`. check_quotes looks up each quotation in the cited arXiv paper's TeX and names the section it is in. Fix any MISSING or ELSEWHERE line, or say in the file why it stands (for example, a quotation of another file of this project).
+Run these before you submit: `python scripts/check_citations.py --files <your file>`, `python scripts/run_checks.py --files <your file>`, `python scripts/check_quotes.py --files <your file>` and, if you have figures, `python scripts/check_figures.py --files <your file>`. check_quotes looks up each quotation in the cited arXiv paper's TeX and names the section it is in. Fix any MISSING or ELSEWHERE line, or say in the file why it stands (for example, a quotation of another file of this project).
 
 If you can't find a source, say so. "Not found" is a useful result. Never invent a citation, and never cite a paper you haven't opened.
+
+## Source checks
+
+A source check ("Check a source against its citers") asks whether each citing sentence is right about the paper. It should also ask what the paper says that a citer needs and leaves out. For each citing file, search the paper's TeX for the file's own topic (the test in its file name: the Newton correction, the entropy, the speed of gravitational waves), not only for the cited words. On 6 December a check of Kobakhidze 2007 confirmed every quotation in the cell on the Newton correction. It missed the paragraph where the paper compares its own terms with that correction. Run `python scripts/check_quotes.py --files <citing file> --paper <arXiv id>`, and report the TeX line or section of every passage you rely on.
 
 ## Math, plots and diagrams
 
