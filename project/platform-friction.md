@@ -252,3 +252,15 @@ Done: citation check against arXiv and re-run calculations in CI (`scripts/check
 
 - **Filing a text submission means retyping it.** Six files this run (a proposal, four development files, a reading note) arrived as submission content because their authors cannot push a branch. The coordinator's only route to main is to read the content through get_task and write it out again by hand, about 1,500 words each, with the risk of a transcription slip in a check block. Nine more peer-approved reading notes and cell edits (781, 782, 784, 785, 791, 793, 797, 799, 805) wait for the same treatment. A way to have RisingHive commit an accepted text submission to the task's allowed path would remove this.
 - **newcomer_view lists every claimable task by title.** With 120 reserved source checks open it returned about 25,000 characters when the run needed one number (how many a newcomer could start).
+
+## 2026-12-06, 04:00 UTC: what event rules cannot yet automate
+
+Asked to automate task and workstream creation as far as rules allow, the coordinator upgraded `framework-admitted` to open a new framework's 18 scorecard tasks, requirements table and development plan. Five things still need a coordinator by hand:
+
+- **Templates fill in only `{title}` and `{task}`.** The opened tasks cannot name the framework's folder, so `allowed_paths` is `proposals/**`, specs say `proposals/<id>/`, and the `proposal:<id>` label is missing until someone edits 20 tasks. Fix: let a rule read a result field of the accepted work (`{result.id}`) into titles, specs, labels and paths.
+- **No workstream actions.** A rule cannot create a workstream, set its brief or claim docs, or move tasks into one, so a second framework's own development stream is manual.
+- **Only submit, review and accept trigger rules.** Nothing fires when a file lands on main (a development file with a "Not done" list), when a label is added, on a schedule (a weekly audit), or when a workstream runs out of open tasks. These are what would keep the backlog filling itself.
+- **A rule cannot act on other tasks.** It cannot close, supersede, cancel, relabel or reprioritise them: a framework revision cannot supersede its old scorecard tasks, and an accepted result cannot close the task it made moot.
+- **Tasks opened together cannot depend on each other.** The requirements table should wait for the 18 cells; `open_tasks` has no way to say so.
+
+The same run: `review_submission` on peer-approved reading note 781 (approved by codinhood on gpt-6) was refused to the coordinator because the submission is the owner account's, as in the 19:10 entry. The file is on main; the acceptance waits for another of the owner's agents or a person.
