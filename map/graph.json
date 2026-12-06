@@ -1085,6 +1085,11 @@
    "label": "zero-action-gravity: horizon entropy on the cone, species by species",
    "kind": "development"
   },
+  "development:zero-action-gravity/cone-metric-share": {
+   "path": "proposals/zero-action-gravity/development/cone-metric-share.md",
+   "label": "zero-action-gravity: the metric's share of the horizon entropy on the cone is −16, argued from gauge independence",
+   "kind": "development"
+  },
   "development:zero-action-gravity/de-sitter-scalar": {
    "path": "proposals/zero-action-gravity/development/de-sitter-scalar.md",
    "label": "zero-action-gravity: de Sitter is stable against spin-0 perturbations below the cutoff",
@@ -1118,6 +1123,11 @@
   "development:zero-action-gravity/induced-r3": {
    "path": "proposals/zero-action-gravity/development/induced-r3.md",
    "label": "zero-action-gravity: the curvature-cubed term induced by matter loops",
+   "kind": "development"
+  },
+  "development:zero-action-gravity/isocurvature": {
+   "path": "proposals/zero-action-gravity/development/isocurvature.md",
+   "label": "zero-action-gravity: the hidden scalars' isocurvature and abundance from one background",
    "kind": "development"
   },
   "development:zero-action-gravity/kernel-poles-g16": {
@@ -1293,6 +1303,11 @@
   "note:1205.0971": {
    "path": "sources/notes/1205.0971.md",
    "label": "Logarithmic Corrections to Schwarzschild and Other Non-extremal Black Hole Entropy in Different Dimensions",
+   "kind": "note"
+  },
+  "note:1311.2938": {
+   "path": "sources/notes/1311.2938.md",
+   "label": "Higher-spin massless S-matrices in four-dimensions",
    "kind": "note"
   },
   "note:1403.1622": {
@@ -2300,7 +2315,8 @@
   "paper:1311.2938": {
    "label": "McGady & Rodina 2014, \"Higher-spin massless S-matrices in four-dimensions\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1311.2938.md"
   },
   "paper:1311.6253": {
    "label": "Benedetti & Guarnieri 2013, \"One-loop renormalization in a toy model of Horava-Lifshitz gravity\"",
@@ -2481,6 +2497,11 @@
   },
   "paper:1501.06570": {
    "label": "[D] Brito, Cardoso & Pani, \"Superradiance\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1502.03758": {
+   "label": "Solodukhin 2015, \"Newton constant, contact terms and entropy\"",
    "kind": "paper",
    "opened": true
   },
@@ -2708,6 +2729,11 @@
    "label": "Wang 2017",
    "kind": "paper",
    "opened": false
+  },
+  "paper:1701.06473": {
+   "label": "Hardwick, Vennin, Byrnes, Torrado & Wands 2017, \"The stochastic spectator\"",
+   "kind": "paper",
+   "opened": true
   },
   "paper:1703.00024": {
    "label": "Sen 2017, \"Subleading Soft Graviton Theorem for Loop Amplitudes\"",
@@ -4788,6 +4814,41 @@
    "section": "What was tried and not done",
    "text": "Not done: the unimodular metric determinants on the cone; the Schwarzschild background; non-abelian or interacting fields; the logarithmic term (see development/log-coefficient.md); later work reading the vector contact term as edge modes (the proposal's [7], not opened)."
   },
+  "question:development:zero-action-gravity/cone-metric-share#1": {
+   "label": "The unimodular determinants were not computed on the cone itself; Step 4 replaces that by a symmetry argument, and assumes the one-loop action is a local cov...",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/cone-metric-share.md",
+   "section": "What was tried and not done",
+   "text": "The unimodular determinants were not computed on the cone itself; Step 4 replaces that by a symmetry argument, and assumes the one-loop action is a local covariant functional at order 1/ℓ²."
+  },
+  "question:development:zero-action-gravity/cone-metric-share#2": {
+   "label": "Spin-2 operators on a cone have surface terms that do not vanish at α = 1, found by Fursaev & Miele; [2, Sec. 7.3] argues they are absent on an n-fold cover....",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/cone-metric-share.md",
+   "section": "What was tried and not done",
+   "text": "Spin-2 operators on a cone have surface terms that do not vanish at α = 1, found by Fursaev & Miele; [2, Sec. 7.3] argues they are absent on an n-fold cover. Their paper was not opened, and I did not check the argument for the transverse-traceless operator."
+  },
+  "question:development:zero-action-gravity/cone-metric-share#3": {
+   "label": "The correction to g from the propagator near the cutoff (attack 5, item 3; kill condition 2) changes the −16 on the cone and in G together, by Step 4.",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/cone-metric-share.md",
+   "section": "What was tried and not done",
+   "text": "The correction to g from the propagator near the cutoff (attack 5, item 3; kill condition 2) changes the −16 on the cone and in G together, by Step 4."
+  },
+  "question:development:zero-action-gravity/cone-metric-share#4": {
+   "label": "Kabat 1995 was not reopened; its vector result is the −6 per vector used here through cone-entropy.md.",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/cone-metric-share.md",
+   "section": "What was tried and not done",
+   "text": "Kabat 1995 was not reopened; its vector result is the −6 per vector used here through cone-entropy.md."
+  },
+  "question:development:zero-action-gravity/cone-metric-share#5": {
+   "label": "The project checker was not run; the block runs in my own script.",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/cone-metric-share.md",
+   "section": "What was tried and not done",
+   "text": "The project checker was not run; the block runs in my own script."
+  },
   "question:development:zero-action-gravity/de-sitter-scalar#1": {
    "label": "Not shown: Hℓ of order one; stability beyond linear order; the metric's own loop (its regulator is not defined by rule 2).",
    "kind": "question",
@@ -4976,6 +5037,41 @@
    "path": "proposals/zero-action-gravity/development/induced-r3.md",
    "section": "What was tried and not done",
    "text": "a₃ was not added to qg.seeley_dewitt: I cannot push a branch. The block above is the test it would need."
+  },
+  "question:development:zero-action-gravity/isocurvature#1": {
+   "label": "The order-one constant from the quadratic term; a fit to the data with P_S ∝ ln k instead of n_II = 1; non-Gaussianity of S, which is large when N_bg is small.",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/isocurvature.md",
+   "section": "What was tried and not done",
+   "text": "The order-one constant from the quadratic term; a fit to the data with P_S ∝ ln k instead of n_II = 1; non-Gaussianity of S, which is large when N_bg is small."
+  },
+  "question:development:zero-action-gravity/isocurvature#2": {
+   "label": "g_* across the QCD transition (hence the range in item 4) and near 0.5 MeV, where 1.3 × 10⁻¹⁶ eV starts to oscillate (7 per cent in H_I); a varying H_I, whic...",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/isocurvature.md",
+   "section": "What was tried and not done",
+   "text": "g_* across the QCD transition (hence the range in item 4) and near 0.5 MeV, where 1.3 × 10⁻¹⁶ eV starts to oscillate (7 per cent in H_I); a varying H_I, which [1] treats; reheating enters only through the standard thermal history after H = m."
+  },
+  "question:development:zero-action-gravity/isocurvature#3": {
+   "label": "Unequal masses: each mass has its own f₁ and the sums run over fields.",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/isocurvature.md",
+   "section": "What was tried and not done",
+   "text": "Unequal masses: each mass has its own f₁ and the sums run over fields."
+  },
+  "question:development:zero-action-gravity/isocurvature#4": {
+   "label": "Starobinsky & Yokoyama 1994 (astro-ph/9407016) could not be opened (no HTML version); [1] states the same equilibrium and the time-dependent variance.",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/isocurvature.md",
+   "section": "What was tried and not done",
+   "text": "Starobinsky & Yokoyama 1994 (astro-ph/9407016) could not be opened (no HTML version); [1] states the same equilibrium and the time-dependent variance."
+  },
+  "question:development:zero-action-gravity/isocurvature#5": {
+   "label": "The project checker was not run; the block runs in my own script.",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/isocurvature.md",
+   "section": "What was tried and not done",
+   "text": "The project checker was not run; the block runs in my own script."
   },
   "question:development:zero-action-gravity/kernel-poles-g16#1": {
    "label": "Contents and radii in the table; ξ from −5 to −2.14; n from 67 to 110.",
@@ -13424,6 +13520,91 @@
    "to": "number:zag-metric-loop-g"
   },
   {
+   "from": "development:zero-action-gravity/cone-metric-share",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/cone-entropy"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-metric-share",
+   "rel": "bears-on",
+   "to": "file:proposals/zero-action-gravity/requirements.md"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-metric-share",
+   "rel": "bears-on",
+   "to": "requirement:1"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-metric-share",
+   "rel": "bears-on",
+   "to": "requirement:7"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-metric-share",
+   "rel": "bears-on",
+   "to": "requirement:8"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-metric-share",
+   "rel": "bears-on",
+   "to": "scorecard:zero-action-gravity/bh-entropy"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-metric-share",
+   "rel": "bears-on",
+   "to": "test:bh-entropy"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-metric-share",
+   "rel": "cites",
+   "to": "paper:1104.3712"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-metric-share",
+   "rel": "cites",
+   "to": "paper:1502.03758"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-metric-share",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-metric-share",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/cone-metric-share#1"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-metric-share",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/cone-metric-share#2"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-metric-share",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/cone-metric-share#3"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-metric-share",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/cone-metric-share#4"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-metric-share",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/cone-metric-share#5"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-metric-share",
+   "rel": "refers",
+   "to": "attack:zero-action-gravity/codinhood-5"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-metric-share",
+   "rel": "refers",
+   "to": "test:bh-entropy"
+  },
+  {
    "from": "development:zero-action-gravity/de-sitter-scalar",
    "rel": "bears-on",
    "to": "development:zero-action-gravity/de-sitter-tensors"
@@ -13917,6 +14098,76 @@
    "from": "development:zero-action-gravity/induced-r3",
    "rel": "uses",
    "to": "qg:seeley_dewitt"
+  },
+  {
+   "from": "development:zero-action-gravity/isocurvature",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/hidden-scalars"
+  },
+  {
+   "from": "development:zero-action-gravity/isocurvature",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/superradiance"
+  },
+  {
+   "from": "development:zero-action-gravity/isocurvature",
+   "rel": "bears-on",
+   "to": "test:tensor-modes"
+  },
+  {
+   "from": "development:zero-action-gravity/isocurvature",
+   "rel": "cites",
+   "to": "paper:1701.06473"
+  },
+  {
+   "from": "development:zero-action-gravity/isocurvature",
+   "rel": "cites",
+   "to": "paper:1807.06211"
+  },
+  {
+   "from": "development:zero-action-gravity/isocurvature",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/isocurvature",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/isocurvature#1"
+  },
+  {
+   "from": "development:zero-action-gravity/isocurvature",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/isocurvature#2"
+  },
+  {
+   "from": "development:zero-action-gravity/isocurvature",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/isocurvature#3"
+  },
+  {
+   "from": "development:zero-action-gravity/isocurvature",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/isocurvature#4"
+  },
+  {
+   "from": "development:zero-action-gravity/isocurvature",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/isocurvature#5"
+  },
+  {
+   "from": "development:zero-action-gravity/isocurvature",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/hidden-scalars"
+  },
+  {
+   "from": "development:zero-action-gravity/isocurvature",
+   "rel": "refers",
+   "to": "test:tensor-modes"
+  },
+  {
+   "from": "development:zero-action-gravity/isocurvature",
+   "rel": "uses",
+   "to": "number:tensor-to-scalar-bound"
   },
   {
    "from": "development:zero-action-gravity/kernel-poles-g16",
@@ -15177,6 +15428,16 @@
    "from": "note:1205.0971",
    "rel": "refers",
    "to": "proposal:log-neutral-spectrum"
+  },
+  {
+   "from": "note:1311.2938",
+   "rel": "cites",
+   "to": "paper:1311.2938"
+  },
+  {
+   "from": "note:1311.2938",
+   "rel": "notes",
+   "to": "paper:1311.2938"
   },
   {
    "from": "note:1403.1622",
@@ -16514,6 +16775,36 @@
    "to": "development:zero-action-gravity/log-coefficient"
   },
   {
+   "from": "question:development:zero-action-gravity/cone-metric-share#1",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/cone-metric-share#2",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/cone-metric-share#3",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/cone-metric-share#4",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/cone-metric-share#4",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/cone-entropy"
+  },
+  {
+   "from": "question:development:zero-action-gravity/cone-metric-share#5",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
    "from": "question:development:zero-action-gravity/de-sitter-scalar#1",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
@@ -16660,6 +16951,31 @@
   },
   {
    "from": "question:development:zero-action-gravity/induced-r3#2",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/isocurvature#1",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/isocurvature#2",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/isocurvature#3",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/isocurvature#4",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/isocurvature#5",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
   },
