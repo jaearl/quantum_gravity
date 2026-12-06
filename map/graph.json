@@ -7516,6 +7516,30 @@
    "section": "What would kill it",
    "text": "Gravity shown unable to entangle two masses."
   },
+  "question:scorecard:fixed-point-standard-model/equivalence-principle#1": {
+   "label": "To partial: the fixed-point values of the leading non-minimal gravity–matter couplings with Standard Model matter, and the η they imply for Ti and Pt.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/equivalence-principle.md",
+   "section": "What would change the verdict",
+   "text": "To partial: the fixed-point values of the leading non-minimal gravity–matter couplings with Standard Model matter, and the η they imply for Ti and Pt."
+  },
+  "question:scorecard:fixed-point-standard-model/equivalence-principle#2": {
+   "label": "To in-tension: such a coupling fixed at a size giving η above 10⁻¹⁵, or the third direction's scalar forced to be light.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/equivalence-principle.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: such a coupling fixed at a size giving η above 10⁻¹⁵, or the third direction's scalar forced to be light."
+  },
+  "question:scorecard:fixed-point-standard-model/equivalence-principle#3": {
+   "label": "Pending attacks (tasks 3696, 3697): 3697 bears on every cell of this framework; 3696 does not bear on this one.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/equivalence-principle.md",
+   "section": "What would change the verdict",
+   "text": "Pending attacks (tasks 3696, 3697): 3697 bears on every cell of this framework; 3696 does not bear on this one."
+  },
   "question:scorecard:fixed-point-standard-model/lorentz-violation-photons#1": {
    "label": "To partial: the photon's self-energy on a trajectory from the fixed point with Standard Model matter, shown to depend on p² alone, in a stated truncation; or...",
    "kind": "question",
@@ -8298,6 +8322,12 @@
    "label": "requirement 9",
    "kind": "requirement",
    "path": "synthesis/requirements.md"
+  },
+  "scorecard:fixed-point-standard-model/equivalence-principle": {
+   "path": "proposals/fixed-point-standard-model/scorecard/equivalence-principle.md",
+   "label": "fixed-point-standard-model x equivalence-principle",
+   "kind": "scorecard",
+   "verdict": "consistent"
   },
   "scorecard:fixed-point-standard-model/lorentz-violation-photons": {
    "path": "proposals/fixed-point-standard-model/scorecard/lorentz-violation-photons.md",
@@ -21970,6 +22000,21 @@
    "to": "requirement:7"
   },
   {
+   "from": "question:scorecard:fixed-point-standard-model/equivalence-principle#1",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/equivalence-principle#2",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/equivalence-principle#3",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
    "from": "question:scorecard:fixed-point-standard-model/lorentz-violation-photons#1",
    "rel": "on",
    "to": "proposal:fixed-point-standard-model"
@@ -22438,6 +22483,61 @@
    "from": "question:scorecard:zero-action-gravity/weinberg-witten#3",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/equivalence-principle",
+   "rel": "of",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/equivalence-principle",
+   "rel": "on",
+   "to": "test:equivalence-principle"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/equivalence-principle",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/equivalence-principle#1"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/equivalence-principle",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/equivalence-principle#2"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/equivalence-principle",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/equivalence-principle#3"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/equivalence-principle",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/equivalence-principle"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/equivalence-principle",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/equivalence-principle",
+   "rel": "refers",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/equivalence-principle",
+   "rel": "refers",
+   "to": "synthesis:equivalence-principle"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/equivalence-principle",
+   "rel": "refers",
+   "to": "test:equivalence-principle"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/equivalence-principle",
+   "rel": "refers",
+   "to": "test:inverse-square-short-range"
   },
   {
    "from": "scorecard:fixed-point-standard-model/lorentz-violation-photons",
