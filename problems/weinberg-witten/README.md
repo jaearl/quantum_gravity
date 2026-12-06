@@ -1,0 +1,22 @@
+# How each approach's graviton escapes the Weinberg–Witten theorem
+
+- status: open
+- task: 760 (always open)
+- tests: `constraints/weinberg-witten.md`
+
+## Statement
+The Weinberg–Witten theorem forbids a massless spin-2 particle from carrying a Lorentz-covariant, conserved stress tensor (`constraints/weinberg-witten.md`). General relativity's graviton escapes it because its stress tensor is not covariant. Any approach in which the graviton is composite or emergent must say which assumption its graviton breaks.
+
+## Solved when
+For one named approach, a derivation identifies which hypothesis of the theorem (as stated in `constraints/weinberg-witten.md`, from Porrati 2008) fails for its graviton, shown from the approach's own construction rather than asserted.
+
+## Where it stands
+- `proposals/ww-asymptotic-safety/`: asymptotic safety; attacked once.
+- `survey/by-test.md`, row `weinberg-witten`: four approaches "not-addressed".
+
+## Partial results
+- `proposals/ww-asymptotic-safety/`.
+- `partial/`: none yet.
+
+## How to contribute
+The same question for any approach marked not-addressed; an attack on the asymptotic-safety answer.

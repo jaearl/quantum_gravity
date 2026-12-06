@@ -1,0 +1,22 @@
+# The two-loop divergence of pure gravity in a non-perturbative approach
+
+- status: open
+- task: 759 (always open)
+- tests: `constraints/two-loop-divergence.md`
+
+## Statement
+Perturbative pure gravity diverges at two loops with an R³ counterterm (Goroff & Sagnotti; `constraints/two-loop-divergence.md`). The entry recommends comparing the scheme-independent ln μ² coefficient rather than the original number. An approach that claims to complete gravity must say what happens to this term: whether it is fixed, cancelled or made finite, and by what.
+
+## Solved when
+For one named approach, a calculation from that approach shows how the R³ (Goroff–Sagnotti) term's coefficient is determined, for example by computing its flow or value, and the result is compared with the perturbative ln μ² coefficient as `constraints/two-loop-divergence.md` defines it.
+
+## Where it stands
+- `proposals/frg-two-loop-log/`: the known mismatch in asymptotic safety and a route to test it; attacked three times.
+- Survey cells `survey/*/two-loop-divergence.md` record each approach's statement; several were corrected on 6 December 2026 after source checks.
+
+## Partial results
+- `proposals/frg-two-loop-log/`.
+- `partial/`: none yet.
+
+## How to contribute
+A step of the route in `frg-two-loop-log`; the same question in another approach; a source check of a paper claiming the coefficient.

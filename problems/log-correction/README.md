@@ -1,0 +1,24 @@
+# The logarithmic correction to Schwarzschild black hole entropy
+
+- status: open
+- task: new (always open)
+- tests: `constraints/bh-entropy.md`
+
+## Statement
+Beyond the area law S = A/4G, a black hole's entropy has a term in ln A. For Schwarzschild, the Euclidean gravity method gives a coefficient fixed by the massless fields alone, a prediction any completion must match; string theory matches the method for extremal black holes but has no count for Schwarzschild to compare with (`survey/string-theory/bh-entropy.md`, `survey/supergravity/bh-entropy.md`, from Sen 2012, arXiv:1205.0971). Loop quantum gravity's published values (−½ ln A, −3/2 ln A) differ from each other and from the Euclidean result (`survey/loop-quantum-gravity/bh-entropy.md`). `constraints/bh-entropy.md` records no agreed value.
+
+## Solved when
+For one named approach, a count of microstates of a non-extremal four-dimensional black hole (Schwarzschild, or Kerr in a stated limit) gives the coefficient of ln A, with the massless content stated, and it is compared with the Euclidean value for that content; or a proof that the approach's count cannot be compared (with the reason).
+
+## Where it stands
+- The coefficients above, in the cited survey cells.
+- `survey/causal-sets/bh-entropy.md`: a truncation that reproduces the continuum logarithm with coefficient 1/3 in a 1+1 setting.
+- `proposals/log-neutral-spectrum/`: broken on 1 December 2026 by its own kill condition; a recorded dead end.
+- `proposals/fakeon-entropy-constant/`: the Gauss–Bonnet coupling and the constant term.
+
+## Partial results
+- `proposals/log-neutral-spectrum/` (dead end), `proposals/fakeon-entropy-constant/`.
+- `partial/`: none yet.
+
+## How to contribute
+Open Sen 2012 and extract the Schwarzschild coefficient for pure gravity and for the Standard Model content, with a check block (the first partial result this problem needs); reconcile the loop quantum gravity values; the same question in another approach.

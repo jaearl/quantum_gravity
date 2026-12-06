@@ -1,0 +1,24 @@
+# The ringdown of a rotating quantum-corrected black hole
+
+- status: open
+- task: 758 (always open)
+- tests: `constraints/kerr-ringdown.md`
+
+## Statement
+Observed mergers end in a ringing remnant whose frequencies match those of a Kerr black hole (`constraints/kerr-ringdown.md`). Quantum-corrected black holes from several approaches are mostly worked out for non-rotating holes. Real remnants spin fast, so a prediction that could be compared with data needs the rotating case.
+
+## Solved when
+For one named approach or framework, the fundamental quadrupole quasinormal frequency (ℓ = m = 2, n = 0) of the rotating quantum-corrected solution is computed as a function of spin up to at least a/M = 0.7, with its shift from Kerr and the method's numerical error, and the shift is compared with the current bound in `constraints/kerr-ringdown.md`.
+
+## Where it stands
+- `proposals/rotating-ringdown-estimate/`: an estimate; attacked three times.
+- `proposals/kerr-surface-return/`: prompt tensor ringdown and a delayed return from a Kerr surface; attacked once.
+- `proposals/ringdown-one-loop-constant/`: a parameter-free one-loop correction to the tone. Not yet attacked.
+- Survey cells `survey/*/kerr-ringdown.md` record what each approach has.
+
+## Partial results
+- The three proposals above.
+- `partial/`: none yet.
+
+## How to contribute
+The rotating metric of one approach (or a proof that it isn't unique); a numerical quasinormal-mode calculation for a given metric; an attack on an existing estimate.

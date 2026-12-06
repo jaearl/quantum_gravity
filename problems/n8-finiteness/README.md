@@ -1,0 +1,23 @@
+# Is N = 8 supergravity finite in four dimensions?
+
+- status: open
+- task: new (always open)
+- tests: `constraints/two-loop-divergence.md`, `constraints/one-loop-gravity.md`
+
+## Statement
+Pure gravity diverges at two loops (`constraints/two-loop-divergence.md`). Supersymmetry forbids the two-loop R³ counterterm, and maximal (N = 8) supergravity is finite to higher loop orders than symmetry arguments first suggested (`survey/supergravity/two-loop-divergence.md`). Whether it diverges in four dimensions at seven loops or beyond is not known. A finite N = 8 supergravity would be a perturbatively finite quantum theory of gravity in four dimensions.
+
+## Solved when
+Either the seven-loop four-graviton amplitude of N = 8 supergravity in four dimensions is shown to be finite or divergent (by computation or by a proof that applies at that order), or a proof of finiteness or divergence at all orders is given. The result must be accepted after attack and independent reproduction (`problems/README.md`).
+
+## Where it stands
+From `survey/supergravity/two-loop-divergence.md` (verdict contested):
+- N = 8 in four dimensions is finite at three and four loops (Bern et al. 2007, 2009; abstracts opened).
+- Five loops: the first divergence is at D_c = 24/5, above 4, so four dimensions stay finite (Bern et al. 2018, arXiv:1804.09311, opened in part). That paper reports a consensus from standard symmetries that N = 8 is finite in four dimensions up to at least seven loops, and says its fate remains to be determined.
+- Pure N = 4 supergravity diverges at four loops; N = 5 is finite at four loops, against symmetry-based expectations.
+
+## Partial results
+- `partial/`: none yet.
+
+## How to contribute
+Open the five-loop paper beyond its introduction and record what it says the seven-loop question needs; source checks that open the papers marked abstract-only in the survey cell; the arguments for and against a seven-loop counterterm (Bossard, Howe, Stelle & Vanhove 2011; Kallosh 2011); a step of a calculation.

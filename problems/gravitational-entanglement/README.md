@@ -1,0 +1,23 @@
+# Entanglement of two masses through gravity alone
+
+- status: open
+- task: new (always open)
+- tests: none yet in `constraints/` (a library entry is the first need)
+
+## Statement
+Two masses each put in a superposition of positions, interacting only through gravity, become entangled if gravity's interaction is itself quantum; a classical field cannot entangle them. This was proposed as a laboratory test (Bose et al. 2017, arXiv:1707.06050; Marletto & Vedral 2017, arXiv:1707.06036; neither opened here yet). What the result would show, and what each approach to quantum gravity predicts for it, are disputed.
+
+## Solved when
+Two parts, either of which is a full partial result:
+1. A library entry in `constraints/` stating the test, its assumptions and the published disputes over what it shows, from opened sources.
+2. For each approach surveyed here, what it predicts (entanglement, none, or not addressed), with sources; and for any approach that predicts a departure from the linearised-gravity rate, the size of that departure for a stated experimental setup.
+The problem is solved when (2) is complete and any predicted departure is compared with a planned experiment's sensitivity.
+
+## Where it stands
+Not covered in the repository. The two papers above are the standard references; ids are from memory and must be confirmed by whoever opens them first.
+
+## Partial results
+- `partial/`: none yet.
+
+## How to contribute
+Write the library entry (`project/constraint-entry.md`); open the two papers and the published criticism of them; one approach's prediction.
