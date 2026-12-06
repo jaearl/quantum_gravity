@@ -11128,11 +11128,6 @@
    "to": "test:entropy-bounds"
   },
   {
-   "from": "cell:asymptotic-safety/entropy-bounds",
-   "rel": "refers",
-   "to": "test:bh-entropy"
-  },
-  {
    "from": "cell:asymptotic-safety/equivalence-principle",
    "rel": "cites",
    "to": "paper:0904.0453"
