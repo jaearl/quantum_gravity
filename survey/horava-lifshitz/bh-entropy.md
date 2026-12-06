@@ -7,7 +7,7 @@
 
 **Which horizon?** Because signals can travel at any speed, the Killing horizon is not the causal boundary; a universal horizon inside it is, found numerically "in all of the several cases we have checked" [2, abstract, Sec. I]. [3] builds a Smarr formula and a slightly modified first law for it in Einstein-aether theory, offered for Hořava gravity's infrared limit too. [4] argues that it must have entropy if a generalised second law is to hold, and that the Killing horizon's entropy is not of interest. [5], computing radiation from large black holes, instead suggests that the universal horizon plays no role in their thermodynamics.
 
-**Consistency.** [6] finds that breaking Lorentz invariance in gravity gives tension with unitarity, by allowing processes that apparently violate the second law. It argues that aspherical perturbations turn the universal horizon into a finite-area singularity, so that the paradox might not arise.
+**Consistency.** [6] finds that breaking Lorentz invariance in gravity gives tension with unitarity, by allowing processes that apparently violate the second law. It argues that aspherical perturbations turn the universal horizon into a finite-area singularity, so that the paradox might not arise. It gives no entropy for the resulting core: "at the moment we cannot estimate the entropy of the core", and it only speculates that its increase saves the second law [6, Discussion].
 
 **No count.** Nothing read counts microstates. The theory offers a candidate ultraviolet completion, yet none of these papers uses its quantum degrees of freedom.
 
