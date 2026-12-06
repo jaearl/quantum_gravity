@@ -6,7 +6,7 @@
 I found no calculation of the long-distance quantum correction to the Newtonian potential in Hořava-Lifshitz gravity.
 
 **Where I looked (1 December 2026):**
-- The text of 52 downloaded papers, including three reviews [1, 2, 3], the renormalisation papers [4, 5] (an all-orders renormalisability proof and the one-loop beta functions) and the renormalisation-group papers [6, 7]: none contains "41/10", and the reviews have no "quantum correction" hit. "Donoghue" appears in four papers (1410.6360, 1805.10299, 1905.03798, 2411.13574), in reference lists or passing remarks.
+- The text of 52 downloaded papers, including three reviews [1, 2, 3], the renormalisation papers [4, 5] (an all-orders renormalisability proof and the one-loop beta functions) and the renormalisation-group papers [6, 7]: none contains "41/10", and the reviews have no hit for a quantum correction to Newton's potential (the phrase "quantum corrections" occurs in [3], Secs. 2.4.1–2.4.2, only for higher-derivative terms that renormalisation would not generate). "Donoghue" appears in four papers (1410.6360, 1805.10299, 1905.03798, 2411.13574), in reference lists or passing remarks.
 - INSPIRE titles for Hořava, khronometric or Lifshitz gravity with 25 terms, including "Newton", "potential" and "inverse square".
 
 The text search can miss hits broken across lines, and titles miss much; this is not an exhaustive search.

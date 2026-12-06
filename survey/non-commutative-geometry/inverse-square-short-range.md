@@ -16,7 +16,7 @@ Searched 2 December 2026 by web search; coverage is partial. Search listings (no
 ## Special cases and limits
 - **Against the entry's newer bound:** [1] uses Kapner et al. 2007 (56 µm for |α| ≤ 1) and older experiments, and states no confidence level. With the entry's 38.6 µm at |α| = 1, β > 1/(38.6 µm) = 2.6 × 10⁴ m⁻¹ (computed). The curve at |α| = 4/3 is slightly tighter; I did not read that point off.
 - **What sets β:** [1] gives no value. If f₀ were of order one, the formula gives 1/β ≈ 10⁻³⁵ m, far below the bound (my estimate).
-- **Second potential:** Ψ carries a (5/9)e^{−βr} term [1, Sec. 2]; the entry tests Φ.
+- **Second potential:** Ψ is printed as (GM/r)[1 + (5/9)e^{−βr}] [1, Eq. 2.31]. That sign looks like a misprint: the paper's own Eqs. 2.15, 2.25 and 2.30 give 1 − (4/9)e^{−βr}, and its Eq. 3.5 (the 20/27 in the geodesic-precession bound) needs that form (my recomputation). Φ is unaffected; the entry tests Φ.
 - **Other bounds on β:** Gravity Probe B gives β ≳ 10⁻⁶ m⁻¹ [1]; see also the `gw-speed` cell.
 - **Stability:** [1] restricts to α₀ < 0 "for Minkowski to be a stable vacuum of the theory", which makes β² > 0.
 - **Moyal and κ-Minkowski:** no derivation of (α, λ) found; the corrections in [2] are not of Yukawa form (judgment from the abstract), so the entry's "not comparable directly" applies.
