@@ -20,7 +20,7 @@ The cell `scorecard/inverse-square-short-range.md` moves to partial with "the st
    Φ(r) = −(Gm/r)[1 + ⅓ e^{−m₀r}], m₀ = M̄_P/√(−12g₂) for g₂ < 0,
 
    and for g₂ > 0 there is no Yukawa term: the pole is at Euclidean momentum (the sign at the fixed point, where m₀²/k² = −0.758).
-5. **Against the test.** The 95% curve of [2, Fig. 5] reaches α = ⅓ at a range of 53.8 µm (the entry's 38.6 µm is its |α| = 1 point), so m₀ > 3.67 meV and −g₂ < 3.7 × 10⁵⁸. The running in item 4 changes g₂ by 0.435 between M̄_P and 52 µm. A g₂ of order one at the Planck scale gives m₀ ≥ 0.44 M̄_P and a range below 1.9 × 10⁻³⁴ m; the excluded region is 59 orders away.
+5. **Against the test.** The 95% curve of [2, Fig. 5] reaches α = ⅓ at a range of 53.8 µm (the entry's 38.6 µm is its |α| = 1 point), so m₀ > 3.67 meV and −g₂ < 3.7 × 10⁵⁸. The running in item 4 lowers g₂ by 0.435 between M̄_P and 52 µm, so the mass depends on the integration constant c = g₂(M̄_P), which this truncation does not fix (Result 3): m₀ = M̄_P/√(12(0.435 − c)) for c < 0.435, and no Yukawa term for c ≥ 0.435. For |c| ≤ 1 that is m₀ ≥ 0.241 M̄_P (at c = −1) and a range of at most 3.4 × 10⁻³⁴ m; c = 0 gives 0.438 M̄_P, and m₀ grows without bound as c → 0.435. The excluded region needs −c above 3.7 × 10⁵⁸, 58 orders from order one. Revision 1 gave 0.44 M̄_P as a lower bound; that holds only for c ≥ 0 (review of submission 1459 by @codinhood).
 
 ## Conventions
 
@@ -104,7 +104,9 @@ near(B / c, 1.0, rel=1e-9); near(5 / 12 + 4 / 48 + 12 / 24, 1.0, rel=1e-12)
 bIR = beta(np.array([0.0, -1e12, -0.3]), SM); near(bIR[2], B, rel=1e-4); near(bIR[1] / 1e12, 2.0, rel=1e-4)   # g1 ~ k^-2, g2 logarithmic
 hc, Mbar = 1.973269804e-7, 2.435e27                                                          # eV m; reduced Planck mass in eV
 near(log(Mbar * 52e-6 / hc), 68.6, rel=2e-3); near(B * log(Mbar * 52e-6 / hc), 0.435, rel=3e-3)
-near(1 / sqrt(12 * 0.435), 0.438, rel=3e-3); near(hc / (0.438 * Mbar) , 1.85e-34, rel=0.01)
+m0 = lambda cc: 1 / sqrt(12 * (0.435 - cc))                                                    # in units of Mbar; cc = g2(Mbar)
+near(m0(0.0), 0.438, rel=3e-3); near(m0(-1.0), 0.241, rel=3e-3); near(hc / (m0(-1.0) * Mbar), 3.36e-34, rel=0.01)
+assert m0(0.4) > m0(0.0) > m0(-1.0) and m0(0.43) > 4                                          # 0.438 is not a lower bound for cc < 0; diverges at cc = 0.435
 # --- D. linearised f(R) = R + R^2/(6 m^2): the potential
 r, m, GM = sp.symbols('r m GM', positive=True)
 Phi = -GM / r * (1 + sp.exp(-m * r) / 3); Psi = -GM / r * (1 - sp.exp(-m * r) / 3)
@@ -117,7 +119,7 @@ assert sp.simplify(Psi - Phi - R / (3 * m**2)) == 0                             
 assert sp.simplify(r**2 * sp.diff(2 * Psi - R / (3 * m**2), r) - 2 * GM) == 0                # flux = 8 pi G M / 4 pi
 # --- E. the bound
 near(hc / 53.8e-6 * 1e3, 3.67, rel=3e-3); near(Mbar**2 / (12 * (hc / 53.8e-6)**2), 3.67e58, rel=0.01)
-near(log(3.67e58 / 0.435) / log(10), 58.9, abs=0.05)
+near(log(3.67e58 / 1.435) / log(10), 58.4, abs=0.05)
 ```
 
 ## What it changes
