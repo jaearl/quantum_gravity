@@ -1327,6 +1327,11 @@
    "label": "Coupling a Point-Like Mass to Quantum Gravity with Causal Dynamical Triangulations",
    "kind": "note"
   },
+  "note:1007.5199": {
+   "path": "sources/notes/1007.5199.md",
+   "label": "Hořava–Lifshitz Cosmology: A Review",
+   "kind": "note"
+  },
   "note:1012.4707": {
    "path": "sources/notes/1012.4707.md",
    "label": "Loop quantum gravity: the first twenty five years",
@@ -1965,9 +1970,10 @@
    "opened": true
   },
   "paper:1007.5199": {
-   "label": "Mukohyama 2010, \"Hořava-Lifshitz Cosmology: A Review\", Class. Quant. Grav. 27, 223101",
+   "label": "Mukohyama 2010, \"Hořava–Lifshitz Cosmology: A Review\", Class. Quantum Grav. 27, 223101",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1007.5199.md"
   },
   "paper:1008.3637": {
    "label": "Wang 2010",
@@ -16021,6 +16027,16 @@
    "from": "note:1002.4618",
    "rel": "refers",
    "to": "proposal:cdt-newton-binding"
+  },
+  {
+   "from": "note:1007.5199",
+   "rel": "cites",
+   "to": "paper:1007.5199"
+  },
+  {
+   "from": "note:1007.5199",
+   "rel": "notes",
+   "to": "paper:1007.5199"
   },
   {
    "from": "note:1012.4707",
