@@ -10,6 +10,7 @@ Every proposal, live or dead. Before writing a new one, look here and search thi
 | [cdt-newton-binding](cdt-newton-binding/proposal.md) | Measuring the force between two masses in causal dynamical triangulations | note | speculative | attacked; no outcome recorded | [1](cdt-newton-binding/attacks/) |
 | [cdt-spherical-force](cdt-spherical-force/proposal.md) | A compact-slice control for a two-mass force measurement | note | speculative | attacked; no outcome recorded | [1](cdt-spherical-force/attacks/) |
 | [fakeon-black-hole](fakeon-black-hole/proposal.md) | The black hole of quadratic-gravity-fakeon: Schwarzschild above 16 g, and whose states its horizon has | note | speculative | not yet attacked | 0 |
+| [fakeon-content-cost](fakeon-content-cost/proposal.md) | quadratic-gravity-fakeon needs no extra matter, and what the observed Higgs mass then costs | note | speculative | not yet attacked | 0 |
 | [frg-crossed-cut-control](frg-crossed-cut-control/proposal.md) | A crossed-channel matching test for asymptotically safe gravity | note | speculative | not yet attacked | 0 |
 | [frg-newton-41](frg-newton-41/proposal.md) | A route to 41/(10π) in asymptotic safety | note | speculative | attacked; no outcome recorded | [1](frg-newton-41/attacks/) |
 | [frg-two-loop-log](frg-two-loop-log/proposal.md) | The two-loop term in asymptotic safety: the known mismatch, and a route to test it | note | speculative | attacked; no outcome recorded | [3](frg-two-loop-log/attacks/) |
