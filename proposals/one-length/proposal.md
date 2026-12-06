@@ -41,7 +41,7 @@ Causal set theory builds space-time from discrete elements with a spacing ℓ. C
 
 **Closing the gap** needs μ/√v of about 1/160 for molecules. From v alone V would be 26,000 times the light cone's volume.
 
-If Λ also varies in space, the microwave background limits α further: below 10⁻⁵ [6] or 10⁻⁶–10⁻⁷ [7] (normalisations unchecked).
+If Λ also varies in space, the microwave background limits α further: below 10⁻⁵ [6], or 10⁻⁶ to 10⁻⁷ under two assumed closures, against the 10⁻² the same paper says acceleration needs [7, Sec. V] (normalisations unchecked).
 
 ## What it has been checked against
 - `bh-entropy`: the ¼ is an input (3). Partial, as in the survey cell.
