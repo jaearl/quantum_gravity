@@ -65,6 +65,19 @@ class HeatKernel(unittest.TestCase):
             self.assertAlmostEqual(float(heat_kernel.f_ric(x)),
                                    float(1 / (6 * x) + (heat_kernel.f(x) - 1) / x ** 2), places=6)
 
+    def test_f_at_large_x(self):
+        # f is an integral of a positive function below 1, and x f(x)/2 -> 1 + 2/x + 12/x^2 + 120/x^3
+        # (challenge by codinhood, submission 841: the closed form gave 5e557 at x = 1e20).
+        for k in (4, 8, 16, 18, 20):
+            x = mp.mpf(10) ** k
+            self.assertAlmostEqual(float(x * heat_kernel.f(x) / 2), float(1 + 2 / x + 12 / x ** 2 + 120 / x ** 3), places=11)
+        # the series joins the closed form at the switch, and an independent quadrature
+        with mp.workdps(30):
+            lo, hi = heat_kernel.f(mp.mpf(1000)), heat_kernel.f(mp.mpf("1000.001"))
+            quad = mp.quad(lambda t: mp.e ** (-1000 * t * (1 - t)), mp.linspace(0, 1, 41))
+        self.assertAlmostEqual(float(lo / hi), 1 + 1.002e-6, places=9)
+        self.assertAlmostEqual(float(lo / quad), 1, places=12)
+
     def test_log_kernel_constant(self):
         q = mp.mpf("1e-6")
         for s in heat_kernel.SPECIES:
