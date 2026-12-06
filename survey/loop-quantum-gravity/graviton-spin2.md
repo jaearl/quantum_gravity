@@ -3,7 +3,7 @@
 - verdict: contested
 
 ## Basis
-Loop quantum gravity has no graviton as a starting point; published work computes correlations of metric operators on a semiclassical boundary state and compares them with the graviton propagator of perturbative gravity. Proponents report that the newer spin foam models give the right scaling and tensor structure at lowest order in a vertex expansion and leading order in large spins [4, 5, 10]. Other published work argues that the same models do not give the desired large-distance propagator unless the vertex is modified [8, 9]. No opened source computes soft-graviton emission or couplings to matter, which is what the entry tests. Published work is split on the propagator itself, so `contested`.
+Loop quantum gravity has no graviton as a starting point; published work computes correlations of metric operators on a semiclassical boundary state and compares them with the graviton propagator of perturbative gravity. Proponents report that the newer spin foam models give the right scaling at lowest order in a vertex expansion and leading order in large spins [4, 5, 10]. For [4] the tensor structure matches only after its boundary state's three parameters are fitted, in the limit γ → 0 with γj₀ fixed [4, Sec. 8]. Other published work argues that the same models do not give the desired large-distance propagator unless the vertex is modified [8, 9]. No opened source computes soft-graviton emission or couplings to matter, which is what the entry tests. Published work is split on the propagator itself, so `contested`.
 
 ## Sources
 1. Rovelli 2006, "Graviton propagator from background-independent quantum gravity", arXiv:gr-qc/0508124v2. **Abstract opened.**
