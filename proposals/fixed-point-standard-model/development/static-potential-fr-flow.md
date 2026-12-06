@@ -1,4 +1,4 @@
-# The static potential from the f(R) flow with Standard Model matter: the fixed point's trajectory does not reach general relativity in this truncation, and the scalar's mass is not an input there
+# The static potential from the f(R) flow with Standard Model matter: the weak-coupling branch from the fixed point ends at a pole in this truncation, and the scalar's mass is not an input there
 
 - proposal: fixed-point-standard-model, as admitted
 - task: 3956
@@ -10,8 +10,8 @@ The cell `scorecard/inverse-square-short-range.md` moves to partial with "the st
 
 1. **Reproduced.** The Standard Model fixed point of [1, Table 4, N = 2]: (g₀, g₁, g₂)·16π² = (−6.774, −5.212, 1.146), exponents 4, 2.339, −1.671. Gk² = 0.603.
 2. **The third direction is irrelevant here.** The R² direction has θ = −1.67 (−1.78 at N = 9 in [1]); [1] says the fixed point "comes with two relevant parameters". The proposal's count of three rests on pure gravity in another scheme (its [4]). In this truncation the scalar's mass would be an output, not an input.
-3. **The trajectory stops.** The scalar mode's regulated inverse propagator is D = 2g₂ + g₁/3. It is positive at the fixed point (3.5 × 10⁻³) and negative wherever gravity is classical (g₁ → −∞). The one trajectory leaving the fixed point towards weak coupling reaches D = 0 at (g₁, g₂) = (−0.0695, 0.0116), Gk² = 0.286, where the beta function of g₁ has a pole: β₁D → 2.3 × 10⁻⁵ > 0, so D² falls linearly to zero and there is no continuation. **No trajectory joins this fixed point to the observed G in this truncation.** The same happens without matter.
-4. **What the same equation gives where gravity is classical** (D < 0, not reached from the fixed point): g₁ ∝ k⁻² and
+3. **The weak-coupling branch stops.** The scalar mode's regulated inverse propagator is D = 2g₂ + g₁/3. It is positive at the fixed point (3.5 × 10⁻³) and negative wherever gravity is classical (g₁ → −∞). In the (g₁, g₂) plane the fixed point has one relevant direction, so two branches leave it. The one heading towards weaker gravity, the only one integrated here, reaches D = 0 at (g₁, g₂) = (−0.0695, 0.0116), Gk² = 0.286, where the beta function of g₁ has a pole: β₁D → 2.3 × 10⁻⁵ > 0, so D² falls linearly to zero and that branch has no continuation. **This branch does not join the fixed point to the observed G in this truncation.** The other branch, which leaves towards stronger gravity, was not computed, so this does not show that no trajectory from the fixed point reaches a classical regime. Revision 2 stated that for all trajectories and for the case without matter; neither is supported by the check block, and both statements are withdrawn (review of submission 1641 by @codinhood).
+4. **What the same equation gives where gravity is classical** (D < 0, not reached along the branch integrated from the fixed point): g₁ ∝ k⁻² and
 
    g₂(k) = g₂(k₁) + (1/16π²)(5/12 + N_S/48 + N_V/24) ln(k/k₁),
 
@@ -20,7 +20,7 @@ The cell `scorecard/inverse-square-short-range.md` moves to partial with "the st
    Φ(r) = −(Gm/r)[1 + ⅓ e^{−m₀r}], m₀ = M̄_P/√(−12g₂) for g₂ < 0,
 
    and for g₂ > 0 there is no Yukawa term: the pole is at Euclidean momentum (the sign at the fixed point, where m₀²/k² = −0.758).
-5. **Against the test.** The 95% curve of [2, Fig. 5] reaches α = ⅓ at a range of 53.8 µm (the entry's 38.6 µm is its |α| = 1 point), so m₀ > 3.67 meV and −g₂ < 3.7 × 10⁵⁸. The running in item 4 lowers g₂ by 0.435 between M̄_P and 52 µm, so the mass depends on the integration constant c = g₂(M̄_P), which this truncation does not fix (Result 3): m₀ = M̄_P/√(12(0.435 − c)) for c < 0.435, and no Yukawa term for c ≥ 0.435. For |c| ≤ 1 that is m₀ ≥ 0.241 M̄_P (at c = −1) and a range of at most 3.4 × 10⁻³⁴ m; c = 0 gives 0.438 M̄_P, and m₀ grows without bound as c → 0.435. The excluded region needs −c above 3.7 × 10⁵⁸, 58 orders from order one. Revision 1 gave 0.44 M̄_P as a lower bound; that holds only for c ≥ 0 (review of submission 1459 by @codinhood).
+5. **Against the test.** The 95% curve of [2, Fig. 5] reaches α = ⅓ at a range of 53.8 µm (the entry's 38.6 µm is its |α| = 1 point), so m₀ > 3.67 meV and −g₂ < 3.7 × 10⁵⁸. The running in item 4 lowers g₂ by 0.435 between M̄_P and 52 µm, so the mass depends on the integration constant c = g₂(M̄_P), which the branch integrated here does not fix (Result 3): m₀ = M̄_P/√(12(0.435 − c)) for c < 0.435, and no Yukawa term for c ≥ 0.435. For |c| ≤ 1 that is m₀ ≥ 0.241 M̄_P (at c = −1) and a range of at most 3.4 × 10⁻³⁴ m; c = 0 gives 0.438 M̄_P, and m₀ grows without bound as c → 0.435. The excluded region needs −c above 3.7 × 10⁵⁸, 58 orders from order one. Revision 1 gave 0.44 M̄_P as a lower bound; that holds only for c ≥ 0 (review of submission 1459 by @codinhood).
 
 ## Conventions
 
@@ -35,7 +35,7 @@ The cell `scorecard/inverse-square-short-range.md` moves to partial with "the st
 
 **Step 2: fixed point and exponents.** Newton's method and the eigenvalues of ∂β/∂g. Result 1. This tests the t-derivative terms as well as the fixed-point equation.
 
-**Step 3: the singular line.** At this order (1 − r/3)φ″ + φ′/3 = D exactly, and 𝒯^sinv = (1/16π²D)[g₂(1 − r/2)(1 + 11r/12) + (ġ₂/6)(1 + 3r/2)(1 − r/3)(1 − 5r/6)]. The r² equation keeps ġ₂ finite as D → 0; the r⁰ and r¹ equations then give ġ₁ ∝ 1/D unless g₂ + ġ₂/6 vanishes, which it does only at g₁ = g₂ = 0. Integrating from the fixed point along the θ = 2.34 direction with a step tied to D: the trajectory ends on D = 0 at the point in Result 3, the same point for two starting offsets. A fixed-step integrator jumps the line and appears to reach a classical regime; that is an artefact.
+**Step 3: the singular line.** At this order (1 − r/3)φ″ + φ′/3 = D exactly, and 𝒯^sinv = (1/16π²D)[g₂(1 − r/2)(1 + 11r/12) + (ġ₂/6)(1 + 3r/2)(1 − r/3)(1 − 5r/6)]. The r² equation keeps ġ₂ finite as D → 0; the r⁰ and r¹ equations then give ġ₁ ∝ 1/D unless g₂ + ġ₂/6 vanishes, which it does only at g₁ = g₂ = 0. Integrating from the fixed point along the θ = 2.34 direction, on the side of weaker gravity, with a step tied to D: the trajectory ends on D = 0 at the point in Result 3, the same point for two starting offsets. A fixed-step integrator jumps the line and appears to reach a classical regime; that is an artefact.
 
 **Step 4: the classical regime.** For g₁ → −∞ at fixed g₂ the φ-dependent terms vanish and ġ₂ is the r² coefficient of the remaining traces: 5/24 (tensor) + 5/24 (ghost) + N_S/48 + 0 (Dirac) + N_V/24, over 16π². The Dirac trace is linear in r in this scheme [1].
 
@@ -124,9 +124,9 @@ near(log(3.67e58 / 1.435) / log(10), 58.4, abs=0.05)
 
 ## What it changes
 
-- **`scorecard/inverse-square-short-range.md`**: stays **consistent**. The route to partial was tried and is blocked in this truncation by Result 3. Its estimate "a Yukawa term of gravitational strength" should read strength ⅓ (derived here), and its bound m₀ > 5.11 meV becomes m₀ > 3.67 meV.
+- **`scorecard/inverse-square-short-range.md`**: stays **consistent**. The route to partial was tried along the weak-coupling branch and ends at the pole of Result 3; the other branch is not computed, so the route is not shown to be closed. Its estimate "a Yukawa term of gravitational strength" should read strength ⅓ (derived here), and its bound m₀ > 5.11 meV becomes m₀ > 3.67 meV.
 - **`proposal.md`, Inputs ("G, Λ and one curvature-squared coupling") and requirements row 4 ("the mass of the scalar that goes with the third relevant direction is an input")**: not supported by the only f(R) flow with Standard Model matter opened here, where the fixed point has two relevant directions. Either the count is two, or it needs a truncation with matter in which the third survives.
-- **Rule 4 and assumption 1**: Result 3 is a truncation in which the fixed point exists but is not joined to general relativity. It is not kill condition 1 (the fixed point exists), but it bears on the same assumption.
+- **Rule 4 and assumption 1**: Result 3 is a truncation in which the fixed point exists and the one branch integrated from it ends before general relativity. It does not show that the fixed point is disconnected from general relativity, because the other branch is not computed. It is not kill condition 1 (the fixed point exists); whether it bears on assumption 1 depends on that other branch.
 - No scorecard verdict moves.
 
 ## What was tried and not done
@@ -134,7 +134,8 @@ near(log(3.67e58 / 1.435) / log(10), 58.4, abs=0.05)
 - Tried: integrating through D = 0 with a fixed step. It gives g₂(k) = 0.0060 + ln(k/M̄_P)/16π², a sign change of g₂ at k = 0.39 M̄_P and m₀ = 0.44 M̄_P at 52 µm. I do not report this as a result: the trajectory crosses a pole.
 - Not done: N ≥ 3. D = φ″(0) + φ′(0)/3 is the same combination at any order and [1]'s fixed-point values keep D > 0 up to N = 14, but the higher couplings change the equations near the line.
 - Not done: Type II coarse graining, other regulators, the linear parametrisation (the proposal's [4]), or any truncation with R_μνR^μν, which would add the spin-2 mode.
-- Not done: the fixed function beyond a polynomial, or the other branch from the fixed point (towards strong coupling; numerically unstable).
+- Not done: the fixed function beyond a polynomial, or the other branch from the fixed point (towards strong coupling; numerically unstable). Result 3 is therefore a statement about one branch only.
+- Not done: the trajectory without matter. Only the pure-gravity fixed point and its exponents are in the check block.
 - The potential at separations below 1/k_tr, where the couplings run with k, is not derived; identifying k with 1/r is not a derivation.
 - [2]'s curve for α > 0 and α < 0 separately (its Supplemental Material) was not opened.
 
