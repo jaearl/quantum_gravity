@@ -1258,6 +1258,12 @@
    "verdict": "partial"
   },
   {
+   "id": "development:zero-action-gravity/collapse-exterior",
+   "path": "proposals/zero-action-gravity/development/collapse-exterior.md",
+   "label": "zero-action-gravity: the exterior of a hole that formed from matter",
+   "kind": "development"
+  },
+  {
    "id": "development:zero-action-gravity/cone-entropy",
    "path": "proposals/zero-action-gravity/development/cone-entropy.md",
    "label": "zero-action-gravity: horizon entropy on the cone, species by species",
@@ -1279,6 +1285,12 @@
    "id": "development:zero-action-gravity/de-sitter-tensors",
    "path": "proposals/zero-action-gravity/development/de-sitter-tensors.md",
    "label": "zero-action-gravity: tensor modes on de Sitter with the induced Weyl-squared term",
+   "kind": "development"
+  },
+  {
+   "id": "development:zero-action-gravity/decoupling",
+   "path": "proposals/zero-action-gravity/development/decoupling.md",
+   "label": "zero-action-gravity: which fields count at a given distance",
    "kind": "development"
   },
   {
@@ -2783,6 +2795,12 @@
    "opened": false
   },
   {
+   "id": "paper:1402.3252",
+   "label": "Donoghue & El-Menoufi 2014, \"Non-local quantum effects in cosmology 1: quantum memory, non-local FLRW equations and singularity avoidance\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1403.1622",
    "label": "Aslanbeigi, Saravani & Sorkin 2014, \"Generalized Causal Set d'Alembertians\"",
    "kind": "paper",
@@ -3554,7 +3572,7 @@
   },
   {
    "id": "paper:1808.08962",
-   "label": "Cardoso, Kimura, Maselli & Senatore 2018, \"Black holes in an Effective Field Theory extension of GR\"",
+   "label": "Cardoso, Kimura, Maselli & Senatore 2018, \"Black holes in an effective field theory extension of general relativity\"",
    "kind": "paper",
    "opened": true
   },
@@ -5101,6 +5119,12 @@
    "opened": true
   },
   {
+   "id": "paper:gr-qc/9909058",
+   "label": "Kokkotas & Schmidt 1999, \"Quasi-normal modes of stars and black holes\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:gr-qc/9911073",
    "label": "Deser 1999, \"Infinities in Quantum Gravities\"",
    "kind": "paper",
@@ -5120,7 +5144,13 @@
   },
   {
    "id": "paper:hep-ph/0210388",
-   "label": "Gorbar & Shapiro 2003",
+   "label": "Gorbar & Shapiro 2003, \"Renormalization group and decoupling in curved space\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:hep-ph/0303124",
+   "label": "Gorbar & Shapiro 2003, \"Renormalization group and decoupling in curved space: II. The Standard Model and beyond\"",
    "kind": "paper",
    "opened": true
   },
@@ -5772,6 +5802,46 @@
    "kind": "qg"
   },
   {
+   "id": "question:development:zero-action-gravity/collapse-exterior#1",
+   "label": "Not computed: the retarded kernel on a collapsing background; the decay law of Step 4, which rests on an analogy; the Weyl-term (spin-2) part of the star's c...",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/collapse-exterior.md",
+   "section": "What was tried and not done",
+   "text": "Not computed: the retarded kernel on a collapsing background; the decay law of Step 4, which rests on an analogy; the Weyl-term (spin-2) part of the star's correction, which [1] does not treat; rotation."
+  },
+  {
+   "id": "question:development:zero-action-gravity/collapse-exterior#2",
+   "label": "The light-cone form of the kernel in Step 2 is my inference from two published projections.",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/collapse-exterior.md",
+   "section": "What was tried and not done",
+   "text": "The light-cone form of the kernel in Step 2 is my inference from two published projections."
+  },
+  {
+   "id": "question:development:zero-action-gravity/collapse-exterior#3",
+   "label": "The slower decay of massive-field tails is from memory. The ages of the merging holes are assumed (a million years is a floor for any plausible binary, not a...",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/collapse-exterior.md",
+   "section": "What was tried and not done",
+   "text": "The slower decay of massive-field tails is from memory. The ages of the merging holes are assumed (a million years is a floor for any plausible binary, not a sourced number)."
+  },
+  {
+   "id": "question:development:zero-action-gravity/collapse-exterior#4",
+   "label": "The metric's own loop is excluded; fields counted as in development/decoupling.md (submission 852, pending).",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/collapse-exterior.md",
+   "section": "What was tried and not done",
+   "text": "The metric's own loop is excluded; fields counted as in development/decoupling.md (submission 852, pending)."
+  },
+  {
+   "id": "question:development:zero-action-gravity/collapse-exterior#5",
+   "label": "The project checker was not run; the block runs in my own script.",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/collapse-exterior.md",
+   "section": "What was tried and not done",
+   "text": "The project checker was not run; the block runs in my own script."
+  },
+  {
    "id": "question:development:zero-action-gravity/cone-entropy#1",
    "label": "Steps 1 and 3 are my own mode sums, checked against [1] and [2]; the Bessel identity is the standard Laplace transform, not taken from a source.",
    "kind": "question",
@@ -5882,6 +5952,46 @@
    "path": "proposals/zero-action-gravity/development/de-sitter-tensors.md",
    "section": "What was tried and not done",
    "text": "The project checker was not run; the block runs in my own script."
+  },
+  {
+   "id": "question:development:zero-action-gravity/decoupling#1",
+   "label": "The spin-0 parts of massive fermions and vectors [2, Eqs. 4.21, 4.29, k_R] vanish in the massless limit and were not converted to a tail; they add a term tha...",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/decoupling.md",
+   "section": "What was tried and not done",
+   "text": "The spin-0 parts of massive fermions and vectors [2, Eqs. 4.21, 4.29, k_R] vanish in the massless limit and were not converted to a tail; they add a term that exists only near mr ≈ 1."
+  },
+  {
+   "id": "question:development:zero-action-gravity/decoupling#2",
+   "label": "The form factors are for flat-space momentum; near a horizon the same decoupling is assumed, not derived.",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/decoupling.md",
+   "section": "What was tried and not done",
+   "text": "The form factors are for flat-space momentum; near a horizon the same decoupling is assumed, not derived."
+  },
+  {
+   "id": "question:development:zero-action-gravity/decoupling#3",
+   "label": "Hadrons as composite fields (the pion at 135 MeV) were not counted; they matter only below 10⁻¹⁵ m.",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/decoupling.md",
+   "section": "What was tried and not done",
+   "text": "Hadrons as composite fields (the pion at 135 MeV) were not counted; they matter only below 10⁻¹⁵ m."
+  },
+  {
+   "id": "question:development:zero-action-gravity/decoupling#4",
+   "label": "Neutrino masses are from memory. The metric's own loop is excluded.",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/decoupling.md",
+   "section": "What was tried and not done",
+   "text": "Neutrino masses are from memory. The metric's own loop is excluded."
+  },
+  {
+   "id": "question:development:zero-action-gravity/decoupling#5",
+   "label": "The project checker was not run; the block runs in my own script. The numerical comparison of Step 2 with the complex formulas is in my script, not in the bl...",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/decoupling.md",
+   "section": "What was tried and not done",
+   "text": "The project checker was not run; the block runs in my own script. The numerical comparison of Step 2 with the complex formulas is in my script, not in the block (it needs complex logarithms)."
   },
   {
    "id": "question:development:zero-action-gravity/evaporation-rate#1",
@@ -6893,19 +7003,11 @@
   },
   {
    "id": "question:proposal:rotating-ringdown-estimate#3",
-   "label": "Horizon-scale structure from another mechanism.",
+   "label": "Failure of the light-ring link for gravity, as in Einstein–Lovelock theory (arXiv:1705.05928, from attack jaearl-2).",
    "kind": "question",
    "path": "proposals/rotating-ringdown-estimate/proposal.md",
    "section": "What would kill it",
-   "text": "Horizon-scale structure from another mechanism."
-  },
-  {
-   "id": "question:proposal:rotating-ringdown-estimate#4",
-   "label": "Failure of the light-ring link for gravity, as found in Einstein–Lovelock theory (arXiv:1705.05928, from attack jaearl-2).",
-   "kind": "question",
-   "path": "proposals/rotating-ringdown-estimate/proposal.md",
-   "section": "What would kill it",
-   "text": "Failure of the light-ring link for gravity, as found in Einstein–Lovelock theory (arXiv:1705.05928, from attack jaearl-2)."
+   "text": "Failure of the light-ring link for gravity, as in Einstein–Lovelock theory (arXiv:1705.05928, from attack jaearl-2)."
   },
   {
    "id": "question:proposal:sector-entropy-positivity#1",
@@ -14767,6 +14869,111 @@
    "to": "test:weinberg-witten"
   },
   {
+   "from": "development:zero-action-gravity/collapse-exterior",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/kerr"
+  },
+  {
+   "from": "development:zero-action-gravity/collapse-exterior",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/ppn-gamma"
+  },
+  {
+   "from": "development:zero-action-gravity/collapse-exterior",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/ringdown-220"
+  },
+  {
+   "from": "development:zero-action-gravity/collapse-exterior",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/static-potential"
+  },
+  {
+   "from": "development:zero-action-gravity/collapse-exterior",
+   "rel": "bears-on",
+   "to": "file:proposals/zero-action-gravity/requirements.md"
+  },
+  {
+   "from": "development:zero-action-gravity/collapse-exterior",
+   "rel": "bears-on",
+   "to": "proposal:ringdown-one-loop-constant"
+  },
+  {
+   "from": "development:zero-action-gravity/collapse-exterior",
+   "rel": "bears-on",
+   "to": "requirement:3"
+  },
+  {
+   "from": "development:zero-action-gravity/collapse-exterior",
+   "rel": "bears-on",
+   "to": "scorecard:zero-action-gravity/kerr-ringdown"
+  },
+  {
+   "from": "development:zero-action-gravity/collapse-exterior",
+   "rel": "bears-on",
+   "to": "test:kerr-ringdown"
+  },
+  {
+   "from": "development:zero-action-gravity/collapse-exterior",
+   "rel": "cites",
+   "to": "paper:1402.3252"
+  },
+  {
+   "from": "development:zero-action-gravity/collapse-exterior",
+   "rel": "cites",
+   "to": "paper:1704.00261"
+  },
+  {
+   "from": "development:zero-action-gravity/collapse-exterior",
+   "rel": "cites",
+   "to": "paper:gr-qc/9909058"
+  },
+  {
+   "from": "development:zero-action-gravity/collapse-exterior",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/collapse-exterior",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/collapse-exterior#1"
+  },
+  {
+   "from": "development:zero-action-gravity/collapse-exterior",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/collapse-exterior#2"
+  },
+  {
+   "from": "development:zero-action-gravity/collapse-exterior",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/collapse-exterior#3"
+  },
+  {
+   "from": "development:zero-action-gravity/collapse-exterior",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/collapse-exterior#4"
+  },
+  {
+   "from": "development:zero-action-gravity/collapse-exterior",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/collapse-exterior#5"
+  },
+  {
+   "from": "development:zero-action-gravity/collapse-exterior",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/kerr"
+  },
+  {
+   "from": "development:zero-action-gravity/collapse-exterior",
+   "rel": "refers",
+   "to": "proposal:ringdown-one-loop-constant"
+  },
+  {
+   "from": "development:zero-action-gravity/collapse-exterior",
+   "rel": "refers",
+   "to": "test:kerr-ringdown"
+  },
+  {
    "from": "development:zero-action-gravity/cone-entropy",
    "rel": "bears-on",
    "to": "file:project/framework-cell.md"
@@ -15085,6 +15292,131 @@
    "from": "development:zero-action-gravity/de-sitter-tensors",
    "rel": "uses",
    "to": "number:tensor-to-scalar-bound"
+  },
+  {
+   "from": "development:zero-action-gravity/decoupling",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/kerr"
+  },
+  {
+   "from": "development:zero-action-gravity/decoupling",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/ppn-gamma"
+  },
+  {
+   "from": "development:zero-action-gravity/decoupling",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/ringdown-220"
+  },
+  {
+   "from": "development:zero-action-gravity/decoupling",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/static-potential"
+  },
+  {
+   "from": "development:zero-action-gravity/decoupling",
+   "rel": "bears-on",
+   "to": "file:proposals/zero-action-gravity/requirements.md"
+  },
+  {
+   "from": "development:zero-action-gravity/decoupling",
+   "rel": "bears-on",
+   "to": "requirement:3"
+  },
+  {
+   "from": "development:zero-action-gravity/decoupling",
+   "rel": "bears-on",
+   "to": "scorecard:zero-action-gravity/inverse-square-short-range"
+  },
+  {
+   "from": "development:zero-action-gravity/decoupling",
+   "rel": "bears-on",
+   "to": "scorecard:zero-action-gravity/kerr-ringdown"
+  },
+  {
+   "from": "development:zero-action-gravity/decoupling",
+   "rel": "bears-on",
+   "to": "scorecard:zero-action-gravity/newton-quantum-correction"
+  },
+  {
+   "from": "development:zero-action-gravity/decoupling",
+   "rel": "bears-on",
+   "to": "test:inverse-square-short-range"
+  },
+  {
+   "from": "development:zero-action-gravity/decoupling",
+   "rel": "bears-on",
+   "to": "test:kerr-ringdown"
+  },
+  {
+   "from": "development:zero-action-gravity/decoupling",
+   "rel": "bears-on",
+   "to": "test:newton-quantum-correction"
+  },
+  {
+   "from": "development:zero-action-gravity/decoupling",
+   "rel": "cites",
+   "to": "paper:hep-ph/0210388"
+  },
+  {
+   "from": "development:zero-action-gravity/decoupling",
+   "rel": "cites",
+   "to": "paper:hep-ph/0303124"
+  },
+  {
+   "from": "development:zero-action-gravity/decoupling",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/decoupling",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/decoupling#1"
+  },
+  {
+   "from": "development:zero-action-gravity/decoupling",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/decoupling#2"
+  },
+  {
+   "from": "development:zero-action-gravity/decoupling",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/decoupling#3"
+  },
+  {
+   "from": "development:zero-action-gravity/decoupling",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/decoupling#4"
+  },
+  {
+   "from": "development:zero-action-gravity/decoupling",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/decoupling#5"
+  },
+  {
+   "from": "development:zero-action-gravity/decoupling",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/kerr"
+  },
+  {
+   "from": "development:zero-action-gravity/decoupling",
+   "rel": "refers",
+   "to": "test:gr-limit"
+  },
+  {
+   "from": "development:zero-action-gravity/decoupling",
+   "rel": "refers",
+   "to": "test:inverse-square-short-range"
+  },
+  {
+   "from": "development:zero-action-gravity/decoupling",
+   "rel": "refers",
+   "to": "test:kerr-ringdown"
+  },
+  {
+   "from": "development:zero-action-gravity/decoupling",
+   "rel": "refers",
+   "to": "test:newton-quantum-correction"
   },
   {
    "from": "development:zero-action-gravity/evaporation-rate",
@@ -17774,6 +18106,16 @@
   {
    "from": "proposal:rotating-ringdown-estimate",
    "rel": "cites",
+   "to": "paper:1704.00261"
+  },
+  {
+   "from": "proposal:rotating-ringdown-estimate",
+   "rel": "cites",
+   "to": "paper:1808.08962"
+  },
+  {
+   "from": "proposal:rotating-ringdown-estimate",
+   "rel": "cites",
    "to": "paper:2207.03797"
   },
   {
@@ -17810,11 +18152,6 @@
    "from": "proposal:rotating-ringdown-estimate",
    "rel": "raises",
    "to": "question:proposal:rotating-ringdown-estimate#3"
-  },
-  {
-   "from": "proposal:rotating-ringdown-estimate",
-   "rel": "raises",
-   "to": "question:proposal:rotating-ringdown-estimate#4"
   },
   {
    "from": "proposal:rotating-ringdown-estimate",
@@ -18252,6 +18589,36 @@
    "to": "qg:heat_kernel"
   },
   {
+   "from": "question:development:zero-action-gravity/collapse-exterior#1",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/collapse-exterior#2",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/collapse-exterior#3",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/collapse-exterior#4",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/collapse-exterior#4",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/decoupling"
+  },
+  {
+   "from": "question:development:zero-action-gravity/collapse-exterior#5",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
    "from": "question:development:zero-action-gravity/cone-entropy#1",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
@@ -18338,6 +18705,31 @@
   },
   {
    "from": "question:development:zero-action-gravity/de-sitter-tensors#3",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/decoupling#1",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/decoupling#2",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/decoupling#3",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/decoupling#4",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/decoupling#5",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
   },
