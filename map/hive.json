@@ -7687,7 +7687,7 @@
    "kind": "question",
    "path": "proposals/zero-action-gravity/scorecard/tensor-modes.md",
    "section": "What would change the verdict",
-   "text": "To in-tension: that calculation giving r above 0.036 or a scalar amplitude far from the measured one with no free parameter left to adjust; or, for hidden scalars lighter than H_I only, isocurvature power above the microwave-background limits (hidden-scalars.md, Step 4: Planck β_iso < 0.038 gives f ≲ 3 × 10⁻⁴, illustrative)."
+   "text": "To in-tension: that calculation giving r above 0.036 or a scalar amplitude far from the measured one with no free parameter left to adjust; or, for hidden scalars lighter than H_I only, isocurvature power above the microwave-background limits (isocurvature.md, Result 3: closed above 2.5 to 6.3 × 10⁻¹⁸ eV × (0.036/r)²)."
   },
   {
    "id": "question:scorecard:zero-action-gravity/two-loop-divergence#1",
