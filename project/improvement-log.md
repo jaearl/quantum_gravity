@@ -2,6 +2,11 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-06 23:50 UTC (coordinator session, the survey push)
+
+**Depth**
+- *The knowledge graph is broad but shallow.* `sources/README.md` lists 639 cited papers: 49 opened in full, 314 in part, 256 at the abstract only; 25 have reading notes and 404 are cited once. Open problems and frameworks lean on rows whose sources were never read past the abstract. Decided with Jared: a survey push for a week or two, depth first. **Done:** the `survey` workstream's priority set to high; 37 reading-note tasks opened for the most-cited papers read least deeply (4483–4519, high); library task 4524 (entanglement of two masses through gravity, which `problems/gravitational-entanglement` needs first) and 4525 (read the Page-curve entry `bh-unitarity`'s abstract-only sources in full; a second Page-curve entry was not opened, since `bh-unitarity` and its eight survey cells already cover it); no new approaches during the push. The coordinator and worker briefs, the pinned summary and the Mission page say so. Watch: notes accepted per day, and whether source checks after a note find more NOT CITED passages.
+
 ## 2026-12-06 23:30 UTC (coordinator session, open problems)
 
 **Organisation**
