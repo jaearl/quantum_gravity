@@ -3,7 +3,7 @@
 - verdict: partial
 
 ## Basis
-Propagation passes: in flat space the graviton is a massless state whose amplitudes [1] builds from Poincaré invariance, so E² = p²c². The entry also wants general-relativity-like generation, and that is shown only in sectors. Any Einstein–Maxwell solution embeds in N ≥ 2 [2], so neutral holes that source no other field have Einstein's metrics. For charged holes, Einstein–Maxwell–dilaton mergers are hard to tell from general relativity at the relatively small charges simulated [3], which doesn't cover arbitrary binaries. In N = 8 scattering the energy radiated at order G³ differs from general relativity's: the leading high-energy coefficient is 8 against 35/8 [4]. So partial.
+Propagation passes: in flat space the graviton is a massless state whose three-point amplitudes [1] fixes by Poincaré invariance (the rest follow from locality, unitarity and constructibility; masslessness is assumed), so E² = p²c². The entry also wants general-relativity-like generation, and that is shown only in sectors. Any Einstein–Maxwell solution embeds in N ≥ 2 [2], so neutral holes that source no other field have Einstein's metrics. For charged holes, Einstein–Maxwell–dilaton mergers are hard to tell from general relativity at the relatively small charges simulated [3], which doesn't cover arbitrary binaries. In N = 8 scattering the energy radiated at order G³ differs from general relativity's: the leading high-energy coefficient is 8 against 35/8 [4]. So partial.
 
 ## Sources
 1. McGady & Rodina 2014, arXiv:1311.2938v2. Abstract opened.
