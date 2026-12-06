@@ -17,6 +17,9 @@ Each quotation is reported as
     partial  most are (usually math written differently in TeX, or an ellipsis);
     MISSING  few are: the paper does not say it in those words, or it is quoted from another source;
     no-text  the source has no arXiv id, or arXiv has no TeX for it (a PDF-only submission).
+Found and partial quotations are labelled with the section where most of their words occur
+("Sec. 2.4 (title)", numbered from the TeX's section commands, which may differ from the PDF's numbering).
+Compare it with the section the file cites: a quotation can be in the paper but about another case.
 Math is dropped on both sides before comparing, so a quotation that is mostly formula can come out
 partial while correct; read it. A MISSING quotation is worth opening the paper for.
 
@@ -137,6 +140,34 @@ def grams(w: list[str], n: int) -> set[tuple]:
     return {tuple(w[i:i + n]) for i in range(len(w) - n + 1)}
 
 
+SECTION = re.compile(r"\\(section|subsection|subsubsection|appendix)\*?(?:\{([^{}]*(?:\{[^{}]*\}[^{}]*)*)\})?")
+
+
+def index(t: str):
+    """word runs of the whole paper, and of each section, labelled like 'Sec. 2.4 (title)'"""
+    def runs(text):
+        # two readings: math dropped, and math kept as words (so "flows to z=1" matches "$z=1$")
+        kept = words(re.sub(r"\\[a-zA-Z@]+\*?", " ", re.sub(r"(?m)(?<!\\)%.*$", " ", text)))
+        return set().union(*(grams(w, n) for w in (tex_to_words(text), kept) for n in (2, N)))
+    body = t.split("\\begin{document}", 1)[-1]
+    cuts = list(SECTION.finditer(body))
+    secs, num, appendix = [("front matter", runs(body[:cuts[0].start()] if cuts else body))], [0, 0, 0], False
+    for i, m in enumerate(cuts):
+        kind, title = m.group(1), (m.group(2) or "").strip()
+        if kind == "appendix":
+            appendix, num = True, [0, 0, 0]
+            continue
+        level = ("section", "subsection", "subsubsection").index(kind)
+        num[level] += 1
+        num[level + 1:] = [0] * (2 - level)
+        first = chr(64 + num[0]) if appendix else str(num[0])
+        label = ".".join([first] + [str(x) for x in num[1:level + 1]])
+        end = cuts[i + 1].start() if i + 1 < len(cuts) else len(body)
+        title = re.sub(r"\\[a-zA-Z@]+\*?|[{}$]", "", title)[:40]
+        secs.append((f"{'App.' if appendix else 'Sec.'} {label} ({title})", runs(body[m.end():end])))
+    return runs(t), secs
+
+
 def check_file(path: Path, papers: dict, paper: str | None = None) -> list[tuple]:
     lines = path.read_text(encoding="utf-8").splitlines()
     src = sources(lines)
@@ -164,22 +195,19 @@ def check_file(path: Path, papers: dict, paper: str | None = None) -> list[tuple
             for ident in ids:
                 if ident not in papers:
                     t = fetch(ident)
-                    if t:
-                        # two readings of the text: math dropped, and math kept as words (so that
-                        # a quotation like "flows to z=1" matches TeX's "flows to $z=1$")
-                        kept = words(re.sub(r"\\[a-zA-Z@]+\*?", " ", re.sub(r"(?m)(?<!\\)%.*$", " ", t)))
-                        papers[ident] = set().union(*(grams(w, n) for w in (tex_to_words(t), kept) for n in (2, N)))
-                    else:
-                        papers[ident] = None
-                g = papers[ident]
-                if g is None:
+                    papers[ident] = index(t) if t else None
+                if papers[ident] is None:
                     continue
                 n = N if len(qw) >= N + 2 else 2
                 qg = grams(qw, n)
-                frac = sum(x in g for x in qg) / len(qg)
+                frac = sum(x in papers[ident][0] for x in qg) / len(qg)
                 if frac > best:
-                    best, where = frac, ident
+                    # the section where most of the quotation's word runs occur
+                    sec = max(papers[ident][1], key=lambda x: sum(g in x[1] for g in qg))[0]
+                    best, where = frac, f"{ident} {sec}"
             status = "no-text" if best < 0 else "found" if best >= 0.9 else "partial" if best >= 0.5 else "MISSING"
+            if status == "MISSING":
+                where = where.split(" ")[0]
             rows.append((no, status, where or ",".join(ids), q))
     return rows
 
