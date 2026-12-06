@@ -25,7 +25,11 @@ and q_max is 1, or the zero of D₂ if that comes first. The vector determinant'
 3. **The self-consistent condition still gives a number.** Write g* for the solution of g* = 16 + δg(content, g*), found by iteration. Then "no zero below 1/ℓ" needs **85 hidden scalars (proper-time cut) or 89 (momentum cut)**, with g* = 25 and 28 there, or **ξ below −2.62 or −2.76** (g* = 26 and 29). The proposal has 70 and −2.15.
 4. **The spin-0 analogue is small:** δg₀ = ∫₀¹ ln D₀ dq = 0.3 to 0.4 for hidden scalars and 2.3 to 2.5 for the Higgs option. For the coupling of `higgs-coupling-content` (ξ_h near 10⁴) it is about 9 and the tensor part is zero, against N₁ of 10⁵.
 5. **It adds to the momentum dependence of submission 883, without double counting.** That file varies the external momentum with undressed lines, g(q) − g(0); this one dresses the lines at zero external momentum, g(0) − 16. They are two parts of one self-energy. Added, with no cross term: 89, 92 and 118 hidden scalars (ξ below −2.76, −2.86, −3.66) for frozen g(q), the linear parametrisation and the exponential one. The cross term (dressed lines in the momentum-dependent part) is not computed; dressing enhances the lines, so these are lower estimates within each continuation.
-6. **Not controlled, at the same order.** On S⁴ the argument of D₂ is shifted by a multiple of R, and the cubic terms of Γ[g] add R̄ C G(□) C to the second variation. A shift Δ → Δ + cR changes δg by a factor of order 1 − 3c (Step 5). Neither is available without the third-order form factors. The numbers above are an estimate of size and sign, not a determination.
+6. **Not controlled, at the same order; even the direction of the curvature correction depends on where the cut sits.** On S⁴ the argument of D₂ is shifted by a multiple of R, and the cubic terms of Γ[g] add R̄ C G(□) C to the second variation. For a shift Δ → Δ + cR, with Δ = −∇² + R/6 the operator whose B₂ is −5R/3, the dressing's order-R term is multiplied by (Step 5):
+   - **1 + 3c** if the cut is on the argument of D₂ (the cut moves with the shift);
+   - **1 + 3c − 3cρ**, ρ = b ln D₂(b) / ∫₀ᵇ ln D₂ dq, if the cut stays at a fixed eigenvalue b of Δ.
+
+   ρ is 1.8 to 2.7 for the contents with no zero inside the cutoff (b = 1), and grows without bound as the content approaches the threshold, where D₂(1) → 0. For c = −1/6 (D₂ a function of −∇²) the factors are ½ and 1.4 to 1.8; for c = +1/6 they are 3/2 and 0.6 to 0.2. The two cuts move δg in opposite directions. When D₂ has a zero inside the cutoff, the fixed cut is not defined: the shifted operator is negative between the moved zero and b, so the integration must stop at the zero of the shifted argument, which is the first reading. The cubic terms are not available without the third-order form factors. The flat-background numbers of Results 2 to 5 are a separate calculation, an estimate of the size and sign of the flat-limit term, not a determination of δg on S⁴.
 
 ## Conventions
 
@@ -47,7 +51,11 @@ D₂ < 1 below the cutoff, so both are positive: a larger propagator makes the m
 
 **Step 4: self-consistency.** g enters D₂ through N₁ − g, so δg depends on g. Iterating g → 16 + 10 I(g) with damping ½ converges for every content with N₁ > g. Below the threshold the solution has a zero inside the cutoff (70 scalars: g* = 25.8, zero at q = 0.70). The threshold is the smallest content whose solution has none.
 
-**Step 5: what a shift does.** If the operator is D₂((Δ + cR)ℓ²), then Tr ln D₂ gains cR Tr[D₂′/D₂], whose B₀ term is cR · 5 · Q₂(∂_z ln D₂) = −5cR Q₁(ln D₂) by parts [1, Eq. A13]. Against the B₂ term (−5R/3)Q₁ that is the factor 1 − 3c, up to the end-point term at q_max. For c = 1/6, the shift between Δ_L2 − R/2 and −∇², the factor is ½. This is why Result 6 says size and sign only.
+**Step 5: what a shift does.** Write W(z) = ½ ln D₂(zℓ²) for zℓ² < b and 0 above, so the dressing is Tr W(Δ), with order-R term (−5R/3) Q₁(W) from B₂ [1, Eq. 16]. Let the operator inside D₂ be Δ + cR.
+- *Cut on the argument.* The dressing is Tr W(Δ + cR). Since e^{−s(Δ+cR)} = e^{−scR} e^{−sΔ}, B₂ becomes B₂ − cR B₀, and with B₀ = 5 per unit volume the order-R term is (−5R/3 − 5cR) Q₁(W): the factor is 1 + 3c. Both terms are negative multiples of Q₁, so they add.
+- *Cut fixed on Δ.* Expanding, Tr ln D₂ gains cR Tr[W′(Δ)] on eigenvalues below b, whose B₀ term is 5cR Q₂(W′) = 5cR ∫₀ᵇ z W′ dz = 5cR [b W(b) − Q₁(W)] by parts. The end-point term b W(b) = ½ b ln D₂(b) does not vanish, because W jumps at the cut. The factor is 1 + 3c − 3c · b ln D₂(b) / ∫₀ᵇ ln D₂ dq.
+
+The difference between the two is the levels that the shift carries across the cut. The check block tests both on the spectrum of TT tensors on S⁴ (λ_l = (l(l+3) − 2)/a², degeneracy (5/6)(l−1)(l+4)(2l+3), R = 12/a²): the smooth trace gives −5/3 − 5c, and a sharp cut at fixed eigenvalue reproduces the end-point term to under 1%. Revision 1 of this file had 1 − 3c and no end-point term; both were errors (review of submission 894).
 
 **Step 6: spin 0.** In the unimodular integral the scalar mode's determinant cancels against the measure at the Einstein-term level (attack 5, section 1). With the induced R² kernel its quadratic form carries D₀, leaving ½ Tr ln D₀ on a scalar: δg₀ = +∫₀¹ ln D₀ dq.
 
@@ -129,7 +137,23 @@ assert solve(4, -2.78, 0)[1] is None and solve(4, -2.74, 0)[1] is not None
 assert solve(4, -2.64, 1)[1] is None and solve(4, -2.60, 1)[1] is not None
 assert solve(4 + 92, 0, 0, 8)[1] is None and solve(4 + 91, 0, 0, 8)[1] is not None  # with g(q), linear parametrisation
 assert solve(4 + 118, 0, 0, 9)[1] is None and solve(4 + 117, 0, 0, 9)[1] is not None  # exponential
-assert abs(1 - 3 / 6 - 0.5) < 1e-12
+# Step 5 on S^4: TT spectrum of -nabla^2; Delta = -nabla^2 + R/6; Vol/(16 pi^2) = a^4/6, R Vol/(16 pi^2) = 2 a^2
+def lev(a, lmax): return [((l * (l + 3) - 2) / a**2, 5 * (l - 1) * (l + 4) * (2 * l + 3) / 6) for l in range(2, lmax)]
+for c in (0.0, 1 / 6, -1 / 6):                      # smooth trace: order-R coefficient is -5/3 - 5c
+    a = 40.0; S = sum(d * exp(-(lam + (1 / 6 + c) * 12 / a**2)) for lam, d in lev(a, 480))
+    assert abs((S - 5 * a**4 / 6) / (2 * a**2) - (-5 / 3 - 5 * c)) < 0.01
+f = lambda z: 0.5 * log(1 - 0.9 * z)                # model D = 1 - 0.9 z, cut at b = 1, D(b) = 0.1
+intf = sum(f((i + 0.5) / 4000) for i in range(4000)) / 4000
+for c in (1 / 6, -1 / 6):                           # sharp cut fixed on Delta: 10 c (b f(b) - int f) per a^2
+    acc = 0.0
+    for k in range(600):
+        a = 60 + 20 * ((k * 0.6180339887498949) % 1.0); R = 12 / a**2
+        acc += sum(d * (f(min(lam + R / 6 + c * R, 1 - 1e-12)) - f(lam + R / 6)) for lam, d in lev(a, int(1.2 * a) + 5) if lam + R / 6 < 1) / a**2
+    assert abs(acc / 600 / (10 * c * (f(1.0) - intf)) - 1) < 0.01
+def rho(Ns, xi, g): return log(D2(1.0, Ns, xi, g)) / -IJ(Ns, xi, g, n=1200)[0]
+assert abs(rho(154, 0, 16.0) - 1.79) < 0.03 and abs(rho(104, 0, 16.0) - 1.91) < 0.03 and abs(rho(84, 0, 16.0) - 2.17) < 0.03
+g93 = solve(93, 0, 0)[0]; assert abs(rho(93, 0, g93) - 2.68) < 0.06 and abs(rho(154, 0, solve(154, 0, 0)[0]) - 1.80) < 0.03
+assert abs(1 - 0.5 + 0.5 * 1.79 - 1.40) < 0.01 and abs(1 - 0.5 + 0.5 * 2.68 - 1.84) < 0.01 and abs(1.5 - 0.5 * 1.79 - 0.61) < 0.01 and abs(1.5 - 0.5 * 2.68 - 0.16) < 0.01
 ```
 
 ## What it changes
@@ -142,7 +166,8 @@ assert abs(1 - 3 / 6 - 0.5) < 1e-12
 
 ## What was tried and not done
 
-- Not done: the operator on S⁴ beyond the flat limit (Result 6); the cross term with g(q); dressing of the vector determinant, which has none at this order; smooth proper-time weights.
+- Not done: the operator on S⁴ beyond the flat limit (Result 6: which c, which cut, and the cubic terms); the cross term with g(q); dressing of the vector determinant, which has none at this order; smooth proper-time weights.
+- Tried: a sharp cut on the shifted argument, sampled over 3000 radii of S⁴, agrees with 1 + 3c to about 10% (levels crossing the cut are rare events, so the sample is noisy); the smooth trace in the check block is the exact form of the same statement.
 - Tried: iteration without damping oscillates near the threshold; damping ½ converges in under 60 steps.
 
 ## Sources
