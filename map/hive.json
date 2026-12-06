@@ -1622,6 +1622,12 @@
    "kind": "note"
   },
   {
+   "id": "note:1809.05037",
+   "path": "sources/notes/1809.05037.md",
+   "label": "Fakeons, Microcausality and the Classical Limit of Quantum Gravity",
+   "kind": "note"
+  },
+  {
    "id": "note:1903.11544",
    "path": "sources/notes/1903.11544.md",
    "label": "The causal set approach to quantum gravity",
@@ -3685,7 +3691,8 @@
    "id": "paper:1809.05037",
    "label": "Anselmi 2018, \"Fakeons, microcausality and the classical limit of quantum gravity\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1809.05037.md"
   },
   {
    "id": "paper:1810.04694",
@@ -18252,6 +18259,26 @@
    "to": "proposal:ww-asymptotic-safety"
   },
   {
+   "from": "note:1809.05037",
+   "rel": "cites",
+   "to": "paper:1809.05037"
+  },
+  {
+   "from": "note:1809.05037",
+   "rel": "notes",
+   "to": "paper:1809.05037"
+  },
+  {
+   "from": "note:1809.05037",
+   "rel": "refers",
+   "to": "development:quadratic-gravity-fakeon/newton-correction"
+  },
+  {
+   "from": "note:1809.05037",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
    "from": "note:1903.11544",
    "rel": "cites",
    "to": "paper:1903.11544"
@@ -21255,6 +21282,11 @@
    "from": "scorecard:quadratic-gravity-fakeon/gr-limit",
    "rel": "refers",
    "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/gr-limit",
+   "rel": "refers",
+   "to": "note:1809.05037"
   },
   {
    "from": "scorecard:quadratic-gravity-fakeon/gr-limit",
