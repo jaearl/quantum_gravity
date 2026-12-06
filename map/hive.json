@@ -82,6 +82,14 @@
    "route": ""
   },
   {
+   "id": "attack:cdt-spherical-force/jaearl-1",
+   "path": "proposals/cdt-spherical-force/attacks/jaearl-1.md",
+   "label": "Attack on cdt-spherical-force: general relativity does not give the compensated Poisson operator, and measured CDT slices are not round",
+   "kind": "attack",
+   "outcome": "needs-change",
+   "route": "inconsistency"
+  },
+  {
    "id": "attack:frg-newton-41/jaearl-2",
    "path": "proposals/frg-newton-41/attacks/jaearl-2.md",
    "label": "Attack on frg-newton-41: prior work, and the Ward identities",
@@ -3687,7 +3695,7 @@
   },
   {
    "id": "paper:1905.08669",
-   "label": "Loll 2019, \"Quantum Gravity from Causal Dynamical Triangulations: A Review\"",
+   "label": "[L] Loll 2019, \"Quantum Gravity from Causal Dynamical Triangulations: A Review\"",
    "kind": "paper",
    "opened": true,
    "note": "sources/notes/1905.08669.md"
@@ -4813,6 +4821,12 @@
    "opened": false
   },
   {
+   "id": "paper:astro-ph/0402129",
+   "label": "[D] Durrer 2004, \"Cosmological Perturbation Theory\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:astro-ph/0607485",
    "label": "Kaloper & Mattingly 2006",
    "kind": "paper",
@@ -5380,6 +5394,12 @@
   {
    "id": "paper:hep-th/0504183",
    "label": "Aschieri, Blohmann, Dimitrijević, Meyer, Schupp & Wess 2005, \"A Gravity Theory on Noncommutative Spaces\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:hep-th/0505154",
+   "label": "[AJL] Ambjørn, Jurkiewicz & Loll 2005, \"Reconstructing the Universe\"",
    "kind": "paper",
    "opened": true
   },
@@ -8077,6 +8097,26 @@
    "from": "attack:cdt-newton-binding/jaearl-2",
    "rel": "attacks",
    "to": "proposal:cdt-newton-binding"
+  },
+  {
+   "from": "attack:cdt-spherical-force/jaearl-1",
+   "rel": "attacks",
+   "to": "proposal:cdt-spherical-force"
+  },
+  {
+   "from": "attack:cdt-spherical-force/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1905.08669"
+  },
+  {
+   "from": "attack:cdt-spherical-force/jaearl-1",
+   "rel": "cites",
+   "to": "paper:astro-ph/0402129"
+  },
+  {
+   "from": "attack:cdt-spherical-force/jaearl-1",
+   "rel": "cites",
+   "to": "paper:hep-th/0505154"
   },
   {
    "from": "attack:frg-newton-41/jaearl-2",

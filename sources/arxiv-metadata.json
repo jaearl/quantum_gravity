@@ -14125,6 +14125,13 @@
   ],
   "published": "2002-09-13"
  },
+ "astro-ph/0402129": {
+  "title": "Cosmological perturbation theory",
+  "authors": [
+   "Ruth Durrer"
+  ],
+  "published": "2004-02-05"
+ },
  "astro-ph/0607485": {
   "title": "Low energy bounds on Poincare violation in causal set theory",
   "authors": [
@@ -14850,6 +14857,15 @@
    "Julius Wess"
   ],
   "published": "2005-04-22"
+ },
+ "hep-th/0505154": {
+  "title": "Reconstructing the Universe",
+  "authors": [
+   "J. Ambjorn",
+   "J. Jurkiewicz",
+   "R. Loll"
+  ],
+  "published": "2005-05-17"
  },
  "hep-th/0507253": {
   "title": "Quantum Gravity, Torsion, Parity Violation and all that",
