@@ -7346,6 +7346,22 @@
    "text": "Gravity shown unable to entangle two masses."
   },
   {
+   "id": "question:scorecard:quadratic-gravity-fakeon/graviton-mass#1",
+   "label": "To partial: the tensor wave equation of this action on a late-time expanding background with Λ, with the purely-virtual projection, showing the correction to...",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/graviton-mass.md",
+   "section": "What would change the verdict",
+   "text": "To partial: the tensor wave equation of this action on a late-time expanding background with Λ, with the purely-virtual projection, showing the correction to E = pc explicitly. The inflationary case is done in arXiv:2005.10293; the late-time case is the same calculation with H₀ in place of the inflationary H."
+  },
+  {
+   "id": "question:scorecard:quadratic-gravity-fakeon/graviton-mass#2",
+   "label": "To in-tension: attack 3410 showing the prescription breaks a diffeomorphism Ward identity, which would allow a mass.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/graviton-mass.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: attack 3410 showing the prescription breaks a diffeomorphism Ward identity, which would allow a mass."
+  },
+  {
    "id": "question:scorecard:quadratic-gravity-fakeon/graviton-spin2#1",
    "label": "To partial: the tree-level soft factor for emission from a scalar, a fermion and a graviton in this action, showing that the R² and C² vertices vanish as q → 0.",
    "kind": "question",
@@ -7360,6 +7376,38 @@
    "path": "proposals/quadratic-gravity-fakeon/scorecard/graviton-spin2.md",
    "section": "What would change the verdict",
    "text": "To in-tension: attack 3410 showing χ appears in a cut, or that Lorentz invariance of the S matrix fails; a non-zero cosmological constant spoiling the flat-space S matrix at a level its size does not suppress."
+  },
+  {
+   "id": "question:scorecard:quadratic-gravity-fakeon/inverse-square-short-range#1",
+   "label": "To reproduces: the static limit derived with the purely-virtual rule itself, from [2] or a development file.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/inverse-square-short-range.md",
+   "section": "What would change the verdict",
+   "text": "To reproduces: the static limit derived with the purely-virtual rule itself, from [2] or a development file."
+  },
+  {
+   "id": "question:scorecard:quadratic-gravity-fakeon/inverse-square-short-range#2",
+   "label": "To in-tension: nothing at reachable distances; the ranges are 10⁻²⁹ m.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/inverse-square-short-range.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: nothing at reachable distances; the ranges are 10⁻²⁹ m."
+  },
+  {
+   "id": "question:scorecard:quadratic-gravity-fakeon/newton-quantum-correction#1",
+   "label": "To partial: the one-loop scattering of two heavy scalars with the propagator of this action and the purely-virtual rule for χ, showing the logarithm's coeffi...",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/newton-quantum-correction.md",
+   "section": "What would change the verdict",
+   "text": "To partial: the one-loop scattering of two heavy scalars with the propagator of this action and the purely-virtual rule for χ, showing the logarithm's coefficient is 41/(10π) up to terms of order q²/m_χ²."
+  },
+  {
+   "id": "question:scorecard:quadratic-gravity-fakeon/newton-quantum-correction#2",
+   "label": "To in-tension: that calculation giving another coefficient; attack 3410 showing χ contributes a non-analytic term at low energy.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/newton-quantum-correction.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: that calculation giving another coefficient; attack 3410 showing χ contributes a non-analytic term at low energy."
   },
   {
    "id": "question:scorecard:quadratic-gravity-fakeon/one-loop-gravity#1",
@@ -7884,9 +7932,30 @@
    "path": "synthesis/requirements.md"
   },
   {
+   "id": "scorecard:quadratic-gravity-fakeon/graviton-mass",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/graviton-mass.md",
+   "label": "quadratic-gravity-fakeon x graviton-mass",
+   "kind": "scorecard",
+   "verdict": "consistent"
+  },
+  {
    "id": "scorecard:quadratic-gravity-fakeon/graviton-spin2",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/graviton-spin2.md",
    "label": "quadratic-gravity-fakeon x graviton-spin2",
+   "kind": "scorecard",
+   "verdict": "consistent"
+  },
+  {
+   "id": "scorecard:quadratic-gravity-fakeon/inverse-square-short-range",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/inverse-square-short-range.md",
+   "label": "quadratic-gravity-fakeon x inverse-square-short-range",
+   "kind": "scorecard",
+   "verdict": "partial"
+  },
+  {
+   "id": "scorecard:quadratic-gravity-fakeon/newton-quantum-correction",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/newton-quantum-correction.md",
+   "label": "quadratic-gravity-fakeon x newton-quantum-correction",
    "kind": "scorecard",
    "verdict": "consistent"
   },
@@ -19833,12 +19902,42 @@
    "to": "requirement:7"
   },
   {
+   "from": "question:scorecard:quadratic-gravity-fakeon/graviton-mass#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:scorecard:quadratic-gravity-fakeon/graviton-mass#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
    "from": "question:scorecard:quadratic-gravity-fakeon/graviton-spin2#1",
    "rel": "on",
    "to": "proposal:quadratic-gravity-fakeon"
   },
   {
    "from": "question:scorecard:quadratic-gravity-fakeon/graviton-spin2#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:scorecard:quadratic-gravity-fakeon/inverse-square-short-range#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:scorecard:quadratic-gravity-fakeon/inverse-square-short-range#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:scorecard:quadratic-gravity-fakeon/newton-quantum-correction#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:scorecard:quadratic-gravity-fakeon/newton-quantum-correction#2",
    "rel": "on",
    "to": "proposal:quadratic-gravity-fakeon"
   },
@@ -20138,6 +20237,61 @@
    "to": "proposal:zero-action-gravity"
   },
   {
+   "from": "scorecard:quadratic-gravity-fakeon/graviton-mass",
+   "rel": "cites",
+   "to": "paper:1704.07728"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/graviton-mass",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/graviton-mass",
+   "rel": "on",
+   "to": "test:graviton-mass"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/graviton-mass",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/graviton-mass#1"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/graviton-mass",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/graviton-mass#2"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/graviton-mass",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/graviton-mass",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/graviton-mass",
+   "rel": "refers",
+   "to": "scorecard:quadratic-gravity-fakeon/graviton-spin2"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/graviton-mass",
+   "rel": "refers",
+   "to": "synthesis:graviton-mass"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/graviton-mass",
+   "rel": "refers",
+   "to": "test:graviton-mass"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/graviton-mass",
+   "rel": "uses",
+   "to": "number:graviton-mass-bound"
+  },
+  {
    "from": "scorecard:quadratic-gravity-fakeon/graviton-spin2",
    "rel": "cites",
    "to": "paper:1704.07728"
@@ -20181,6 +20335,111 @@
    "from": "scorecard:quadratic-gravity-fakeon/graviton-spin2",
    "rel": "refers",
    "to": "test:graviton-spin2"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/inverse-square-short-range",
+   "rel": "cites",
+   "to": "paper:1403.4226"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/inverse-square-short-range",
+   "rel": "cites",
+   "to": "paper:1704.07728"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/inverse-square-short-range",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/inverse-square-short-range",
+   "rel": "on",
+   "to": "test:inverse-square-short-range"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/inverse-square-short-range",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/inverse-square-short-range#1"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/inverse-square-short-range",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/inverse-square-short-range#2"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/inverse-square-short-range",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/inverse-square-short-range",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/inverse-square-short-range",
+   "rel": "refers",
+   "to": "synthesis:inverse-square-short-range"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/inverse-square-short-range",
+   "rel": "refers",
+   "to": "test:inverse-square-short-range"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/inverse-square-short-range",
+   "rel": "uses",
+   "to": "number:short-range-lambda"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/newton-quantum-correction",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/newton-quantum-correction",
+   "rel": "on",
+   "to": "test:newton-quantum-correction"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/newton-quantum-correction",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/newton-quantum-correction#1"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/newton-quantum-correction",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/newton-quantum-correction#2"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/newton-quantum-correction",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/static-potential"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/newton-quantum-correction",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/newton-quantum-correction",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/newton-quantum-correction",
+   "rel": "refers",
+   "to": "synthesis:newton-quantum-correction"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/newton-quantum-correction",
+   "rel": "refers",
+   "to": "test:newton-quantum-correction"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/newton-quantum-correction",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
   },
   {
    "from": "scorecard:quadratic-gravity-fakeon/one-loop-gravity",
