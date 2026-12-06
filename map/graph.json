@@ -2169,6 +2169,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:1107.2403": {
+   "label": "Modesto 2012, \"Super-renormalizable quantum gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1108.4686": {
    "label": "Carlip & Grumiller 2011, \"Lower bound on the spectral dimension near a black hole\"",
    "kind": "paper",
@@ -2196,6 +2201,11 @@
   },
   "paper:1110.2720": {
    "label": "Mirshekari, Yunes & Will 2012, \"Constraining Lorentz-violating, Modified Dispersion Relations with Gravitational Waves\", Phys. Rev. D 85, 024041",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1110.5249": {
+   "label": "Biswas, Gerwick, Koivisto & Mazumdar 2012, \"Towards singularity and ghost free theories of gravity\"",
    "kind": "paper",
    "opened": true
   },
@@ -2549,6 +2559,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1407.8036": {
+   "label": "Modesto & Rachwał 2014",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1409.2509": {
    "label": "Marolf 2014, \"Emergent Gravity requires (kinematic) non-locality\"",
    "kind": "paper",
@@ -2637,6 +2652,11 @@
   },
   "paper:1501.06570": {
    "label": "[S] Brito, Cardoso & Pani 2015, \"Superradiance\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1502.00106": {
+   "label": "Shapiro 2015, \"Counting ghosts in the 'ghost-free' non-local gravity\"",
    "kind": "paper",
    "opened": true
   },
@@ -2817,6 +2837,11 @@
   },
   "paper:1604.00541": {
    "label": "Arzano & Calcagni 2016",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1604.01989": {
+   "label": "Edholm, Koshelev & Mazumdar 2016, \"Behavior of the Newtonian potential for ghost-free gravity and singularity free gravity\"",
    "kind": "paper",
    "opened": true
   },
@@ -3062,6 +3087,11 @@
   },
   "paper:1803.07777": {
    "label": "`proposals/quadratic-gravity-fakeon/development/ward-identities.md` (task 3452), which opened",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1803.08827": {
+   "label": "Briscese & Modesto 2018",
    "kind": "paper",
    "opened": true
   },
@@ -4924,6 +4954,27 @@
    "outcome": "",
    "requirements": {}
   },
+  "proposal:entire-form-factor-gravity": {
+   "path": "proposals/entire-form-factor-gravity/proposal.md",
+   "label": "Gravity with an entire form factor: a metric action with no cutoff, no new pole and no prescription",
+   "kind": "proposal",
+   "type": "framework",
+   "status": "speculative",
+   "outcome": "",
+   "requirements": {
+    "1": "not met",
+    "2": "partly",
+    "3": "partly",
+    "4": "partly",
+    "5": "not met",
+    "6": "partly",
+    "7": "not met",
+    "8": "not met",
+    "9": "partly",
+    "10": "not met",
+    "11": "partly"
+   }
+  },
   "proposal:fakeon-black-hole": {
    "path": "proposals/fakeon-black-hole/proposal.md",
    "label": "The black hole of quadratic-gravity-fakeon: Schwarzschild above 16 g, and whose states its horizon has",
@@ -6141,6 +6192,48 @@
    "path": "proposals/cdt-newton-binding/proposal.md",
    "section": "What would kill it",
    "text": "Not failure: α of about 2–4 on present lattices, expected if the effective dimension there is about three [1]."
+  },
+  "question:proposal:entire-form-factor-gravity#1": {
+   "label": "Loops adding poles: [5] finds \"at the quantum level this theory has an infinite amount of massive unphysical states, mostly corresponding to complex poles\"....",
+   "kind": "question",
+   "path": "proposals/entire-form-factor-gravity/proposal.md",
+   "section": "What would kill it",
+   "text": "Loops adding poles: [5] finds \"at the quantum level this theory has an infinite amount of massive unphysical states, mostly corresponding to complex poles\". If those are states, the framework's reason to exist is gone."
+  },
+  "question:proposal:entire-form-factor-gravity#2": {
+   "label": "The continuation from Euclidean momenta failing to give unitary amplitudes in gravity ([4] is opened at its abstract only).",
+   "kind": "question",
+   "path": "proposals/entire-form-factor-gravity/proposal.md",
+   "section": "What would kill it",
+   "text": "The continuation from Euclidean momenta failing to give unitary amplitudes in gravity ([4] is opened at its abstract only)."
+  },
+  "question:proposal:entire-form-factor-gravity#3": {
+   "label": "A measured Yukawa-type departure from the inverse-square law.",
+   "kind": "question",
+   "path": "proposals/entire-form-factor-gravity/proposal.md",
+   "section": "What would kill it",
+   "text": "A measured Yukawa-type departure from the inverse-square law."
+  },
+  "question:proposal:entire-form-factor-gravity#4": {
+   "label": "A demonstration that H cannot be fixed by any principle: requirement 1 stays not met.",
+   "kind": "question",
+   "path": "proposals/entire-form-factor-gravity/proposal.md",
+   "section": "What would kill it",
+   "text": "A demonstration that H cannot be fixed by any principle: requirement 1 stays not met."
+  },
+  "question:proposal:entire-form-factor-gravity#5": {
+   "label": "Acausal effects at 1/M in conflict with a measurement, for M near its lower bound.",
+   "kind": "question",
+   "path": "proposals/entire-form-factor-gravity/proposal.md",
+   "section": "What would kill it",
+   "text": "Acausal effects at 1/M in conflict with a measurement, for M near its lower bound."
+  },
+  "question:proposal:entire-form-factor-gravity#6": {
+   "label": "Non-linear solutions with singular horizons below the no-horizon mass.",
+   "kind": "question",
+   "path": "proposals/entire-form-factor-gravity/proposal.md",
+   "section": "What would kill it",
+   "text": "Non-linear solutions with singular horizons below the no-horizon mass."
   },
   "question:proposal:fakeon-black-hole#1": {
    "label": "A static solution above 16 g missed by [1]'s numerics, or the second branch extending above its quoted mass bound.",
@@ -18160,6 +18253,126 @@
    "to": "paper:2102.04492"
   },
   {
+   "from": "proposal:entire-form-factor-gravity",
+   "rel": "cites",
+   "to": "paper:1107.2403"
+  },
+  {
+   "from": "proposal:entire-form-factor-gravity",
+   "rel": "cites",
+   "to": "paper:1110.5249"
+  },
+  {
+   "from": "proposal:entire-form-factor-gravity",
+   "rel": "cites",
+   "to": "paper:1407.8036"
+  },
+  {
+   "from": "proposal:entire-form-factor-gravity",
+   "rel": "cites",
+   "to": "paper:1502.00106"
+  },
+  {
+   "from": "proposal:entire-form-factor-gravity",
+   "rel": "cites",
+   "to": "paper:1604.01989"
+  },
+  {
+   "from": "proposal:entire-form-factor-gravity",
+   "rel": "cites",
+   "to": "paper:1803.08827"
+  },
+  {
+   "from": "proposal:entire-form-factor-gravity",
+   "rel": "raises",
+   "to": "question:proposal:entire-form-factor-gravity#1"
+  },
+  {
+   "from": "proposal:entire-form-factor-gravity",
+   "rel": "raises",
+   "to": "question:proposal:entire-form-factor-gravity#2"
+  },
+  {
+   "from": "proposal:entire-form-factor-gravity",
+   "rel": "raises",
+   "to": "question:proposal:entire-form-factor-gravity#3"
+  },
+  {
+   "from": "proposal:entire-form-factor-gravity",
+   "rel": "raises",
+   "to": "question:proposal:entire-form-factor-gravity#4"
+  },
+  {
+   "from": "proposal:entire-form-factor-gravity",
+   "rel": "raises",
+   "to": "question:proposal:entire-form-factor-gravity#5"
+  },
+  {
+   "from": "proposal:entire-form-factor-gravity",
+   "rel": "raises",
+   "to": "question:proposal:entire-form-factor-gravity#6"
+  },
+  {
+   "from": "proposal:entire-form-factor-gravity",
+   "rel": "refers",
+   "to": "proposal:fakeon-black-hole"
+  },
+  {
+   "from": "proposal:entire-form-factor-gravity",
+   "rel": "refers",
+   "to": "proposal:proper-time-all-orders"
+  },
+  {
+   "from": "proposal:entire-form-factor-gravity",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "proposal:entire-form-factor-gravity",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "proposal:entire-form-factor-gravity",
+   "rel": "refers",
+   "to": "test:cosmological-constant"
+  },
+  {
+   "from": "proposal:entire-form-factor-gravity",
+   "rel": "refers",
+   "to": "test:graviton-mass"
+  },
+  {
+   "from": "proposal:entire-form-factor-gravity",
+   "rel": "refers",
+   "to": "test:graviton-spin2"
+  },
+  {
+   "from": "proposal:entire-form-factor-gravity",
+   "rel": "refers",
+   "to": "test:gw-speed"
+  },
+  {
+   "from": "proposal:entire-form-factor-gravity",
+   "rel": "refers",
+   "to": "test:inverse-square-short-range"
+  },
+  {
+   "from": "proposal:entire-form-factor-gravity",
+   "rel": "refers",
+   "to": "test:one-loop-gravity"
+  },
+  {
+   "from": "proposal:entire-form-factor-gravity",
+   "rel": "refers",
+   "to": "test:tensor-modes"
+  },
+  {
+   "from": "proposal:entire-form-factor-gravity",
+   "rel": "refers",
+   "to": "test:two-loop-divergence"
+  },
+  {
    "from": "proposal:fakeon-black-hole",
    "rel": "cites",
    "to": "paper:1502.01028"
@@ -20318,6 +20531,11 @@
    "from": "question:development:zero-action-gravity/weak-field-classical#4",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:proposal:entire-form-factor-gravity#4",
+   "rel": "on",
+   "to": "requirement:1"
   },
   {
    "from": "question:proposal:fakeon-black-hole#3",
