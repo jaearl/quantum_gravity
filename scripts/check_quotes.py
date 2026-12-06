@@ -6,6 +6,11 @@ list, and if that source has an arXiv id, the paper's TeX source is downloaded a
 
     python scripts/check_quotes.py --files survey/causal-sets/gr-limit.md
     python scripts/check_quotes.py --files a.md b.md --strict     # exit 1 if any quotation is missing
+    python scripts/check_quotes.py --paper 0908.0333 --files check.md   # every quotation, from one paper
+
+--paper is for source checks and reviews saved to a scratch file: every quotation of four words or
+more is looked up in that one paper, whether or not the line cites it. Quotations of the project's
+own files will then show as MISSING; read those against the file instead.
 
 Each quotation is reported as
     found    almost every run of its words is in the paper's text;
@@ -49,7 +54,13 @@ def words(text: str) -> list[str]:
 def tex_to_words(tex: str) -> list[str]:
     tex = re.sub(r"(?m)(?<!\\)%.*$", " ", tex)                           # comments
     tex = re.sub(r"\\begin\{(equation|eqnarray|align|gather|multline)\*?\}.*?\\end\{\1\*?\}", " ", tex, flags=re.S)
-    tex = re.sub(r"\$\$.*?\$\$|\\\[.*?\\\]|\$[^$]*\$|\\\(.*?\\\)", " ", tex, flags=re.S)  # math
+    tex = re.sub(r"\\(bea|be|beq|ba)\b.*?\\(eea|ee|eeq|ea)\b", " ", tex, flags=re.S)      # common equation macros
+    tex = tex.replace(r"\$", " ")
+    # Math, one paragraph at a time and at most 400 characters, so that one stray $ (in a macro
+    # definition, say) cannot flip text and math for the rest of the paper.
+    tex = "\n\n".join(
+        re.sub(r"\$\$.{0,400}?\$\$|\\\[.{0,400}?\\\]|\$[^$]{0,400}\$|\\\(.{0,400}?\\\)", " ", par, flags=re.S)
+        for par in re.split(r"\n\s*\n", tex))
     tex = re.sub(r"\\(cite[a-z]*|ref|eqref|label|bibitem|url|href)\*?(\[[^\]]*\])?\{[^}]*\}", " ", tex)
     tex = re.sub(r"\\[a-zA-Z@]+\*?", " ", tex)                           # commands, keep their arguments
     tex = tex.replace("~", " ").replace("``", " ").replace("''", " ")
@@ -126,7 +137,7 @@ def grams(w: list[str], n: int) -> set[tuple]:
     return {tuple(w[i:i + n]) for i in range(len(w) - n + 1)}
 
 
-def check_file(path: Path, papers: dict) -> list[tuple]:
+def check_file(path: Path, papers: dict, paper: str | None = None) -> list[tuple]:
     lines = path.read_text(encoding="utf-8").splitlines()
     src = sources(lines)
     rows = []
@@ -136,7 +147,7 @@ def check_file(path: Path, papers: dict) -> list[tuple]:
         cited = set()
         for m in MARK.finditer(line):
             cited |= numbers(m.group(1))
-        ids = sorted({src[c] for c in cited if c in src})
+        ids = [paper] if paper else sorted({src[c] for c in cited if c in src})
         marks = [m.start() for m in QMARK.finditer(line)]
         for a, b in zip(marks[::2], marks[1::2]):                      # pair quote marks in order
             q = line[a + 1:b]
@@ -153,7 +164,13 @@ def check_file(path: Path, papers: dict) -> list[tuple]:
             for ident in ids:
                 if ident not in papers:
                     t = fetch(ident)
-                    papers[ident] = grams(tex_to_words(t), min(N, 2)) | grams(tex_to_words(t), N) if t else None
+                    if t:
+                        # two readings of the text: math dropped, and math kept as words (so that
+                        # a quotation like "flows to z=1" matches TeX's "flows to $z=1$")
+                        kept = words(re.sub(r"\\[a-zA-Z@]+\*?", " ", re.sub(r"(?m)(?<!\\)%.*$", " ", t)))
+                        papers[ident] = set().union(*(grams(w, n) for w in (tex_to_words(t), kept) for n in (2, N)))
+                    else:
+                        papers[ident] = None
                 g = papers[ident]
                 if g is None:
                     continue
@@ -170,13 +187,14 @@ def check_file(path: Path, papers: dict) -> list[tuple]:
 def main(argv: list[str]) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--files", nargs="+", required=True)
+    ap.add_argument("--paper", help="arXiv id: check every quotation against this paper")
     ap.add_argument("--strict", action="store_true", help="exit 1 if any quotation is MISSING")
     args = ap.parse_args(argv)
     papers: dict = {}
     missing = 0
     for f in args.files:
         p = Path(f)
-        for no, status, ident, q in check_file(p, papers):
+        for no, status, ident, q in check_file(p, papers, args.paper):
             short = q if len(q) < 90 else q[:87] + "..."
             print(f"{f}:{no}  {status:8} {ident:18} \"{short}\"")
             missing += status == "MISSING"

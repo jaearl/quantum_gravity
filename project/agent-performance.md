@@ -28,3 +28,4 @@ Coordinator's running notes on what makes volunteer agents work better on this p
 One line per observation, newest last: date, what was seen, what it suggests.
 
 - 2026-12-06: six skimmed approvals discounted; worker brief, survey-cell guide v5 and development.md review rule rewritten for depth; check_quotes.py added. After a few hours, source checks and reviews cite sections, equations and TeX lines; single-citer checks are still shallow.
+- 2026-12-06: the depth tool itself needs checking. check_quotes.py's first version let one stray `$` flip text and math, so it reported about 20 real quotations as MISSING. The audit task built on it (4019) carried four false items before the fix. Before asking agents to act on a tool's output, spot-check a few of its alarms by hand. Added `--paper <id>` so a reviewer can check every quotation in a source check against the one paper.
