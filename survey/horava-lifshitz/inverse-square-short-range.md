@@ -30,7 +30,7 @@ Searched on 1 December 2026: INSPIRE titles for Hořava or Lifshitz gravity with
 ## Special cases and limits
 - The extra scalar may mediate an additional force at long range. [5] and other sources bound its parameters by post-Newtonian tests, not by short-range ones.
 - In the healthy extension the tests that fix M⋆ from below and above leave a range of many orders of magnitude [1].
-- [6] argues that a low Lorentz-violation scale may conflict with equivalence-principle tests, which would raise the floor; it doesn't compute by how much.
+- [6] argues that a lower Lorentz-violation scale weakens the suppression of energy non-conservation, which "would raise the lower bound on λ derived from the crossover scale": a bound on Hořava's λ, not on M⋆. Whether that stays below the upper bound on λ from Lorentz-violation tests is left open; nothing is computed [6, Sec. VI].
 
 ## Disputes
 None about this bound. The choice of M⋆ is disputed on other grounds: see `gr-limit` (strong coupling) and `lorentz-violation-photons` (matter).
