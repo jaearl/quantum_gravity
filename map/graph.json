@@ -1119,6 +1119,11 @@
    "label": "quadratic-gravity-fakeon: does the purely-virtual prescription keep the diffeomorphism Ward identities?",
    "kind": "development"
   },
+  "development:quadratic-gravity-fakeon/ward-real-part": {
+   "path": "proposals/quadratic-gravity-fakeon/development/ward-real-part.md",
+   "label": "quadratic-gravity-fakeon: a Ward identity across a fakeon threshold, checked on a bubble with one massless and one fakeon line",
+   "kind": "development"
+  },
   "development:zero-action-gravity/collapse-exterior": {
    "path": "proposals/zero-action-gravity/development/collapse-exterior.md",
    "label": "zero-action-gravity: the exterior of a hole that formed from matter",
@@ -5462,6 +5467,34 @@
    "label": "The project checker was not run; the block runs in my own script.",
    "kind": "question",
    "path": "proposals/quadratic-gravity-fakeon/development/ward-identities.md",
+   "section": "What was tried and not done",
+   "text": "The project checker was not run; the block runs in my own script."
+  },
+  "question:development:quadratic-gravity-fakeon/ward-real-part#1": {
+   "label": "Not computed: the graviton diagram with its own vertices and the 1/p⁴ parts of the propagators (Step 5 is an argument about its form); gauge-parameter depend...",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/development/ward-real-part.md",
+   "section": "What was tried and not done",
+   "text": "Not computed: the graviton diagram with its own vertices and the 1/p⁴ parts of the propagators (Step 5 is an argument about its form); gauge-parameter dependence; any two-loop identity."
+  },
+  "question:development:quadratic-gravity-fakeon/ward-real-part#2": {
+   "label": "The toy's identity has a breaking term (m²C); gravity's does not, but both are linear relations of the kind Step 5 uses.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/development/ward-real-part.md",
+   "section": "What was tried and not done",
+   "text": "The toy's identity has a breaking term (m²C); gravity's does not, but both are linear relations of the kind Step 5 uses."
+  },
+  "question:development:quadratic-gravity-fakeon/ward-real-part#3": {
+   "label": "The numerical tolerance in non-integer dimension is 3 × 10⁻³ because of the integrable singularities |Δ|^{−0.3} at the ends of the segment; in four dimension...",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/development/ward-real-part.md",
+   "section": "What was tried and not done",
+   "text": "The numerical tolerance in non-integer dimension is 3 × 10⁻³ because of the integrable singularities |Δ|^{−0.3} at the ends of the segment; in four dimensions it is 2 × 10⁻⁵."
+  },
+  "question:development:quadratic-gravity-fakeon/ward-real-part#4": {
+   "label": "The project checker was not run; the block runs in my own script.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/development/ward-real-part.md",
    "section": "What was tried and not done",
    "text": "The project checker was not run; the block runs in my own script."
   },
@@ -15532,6 +15565,61 @@
    "to": "test:weinberg-witten"
   },
   {
+   "from": "development:quadratic-gravity-fakeon/ward-real-part",
+   "rel": "bears-on",
+   "to": "development:quadratic-gravity-fakeon/ward-identities"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-real-part",
+   "rel": "bears-on",
+   "to": "file:proposals/quadratic-gravity-fakeon/requirements.md"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-real-part",
+   "rel": "bears-on",
+   "to": "requirement:6"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-real-part",
+   "rel": "cites",
+   "to": "paper:1803.07777"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-real-part",
+   "rel": "cites",
+   "to": "paper:1806.03605"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-real-part",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-real-part",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/ward-real-part#1"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-real-part",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/ward-real-part#2"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-real-part",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/ward-real-part#3"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-real-part",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/ward-real-part#4"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-real-part",
+   "rel": "refers",
+   "to": "development:quadratic-gravity-fakeon/ward-identities"
+  },
+  {
    "from": "development:zero-action-gravity/collapse-exterior",
    "rel": "bears-on",
    "to": "development:zero-action-gravity/kerr"
@@ -20373,6 +20461,26 @@
   },
   {
    "from": "question:development:quadratic-gravity-fakeon/ward-identities#5",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/ward-real-part#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/ward-real-part#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/ward-real-part#3",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/ward-real-part#4",
    "rel": "on",
    "to": "proposal:quadratic-gravity-fakeon"
   },

@@ -34,7 +34,7 @@ for any complex energies, before any rule for the poles is chosen. The fakeon ru
 
 **Step 2: the gap (my remark, not from the sources).** A full Ward identity also needs the loop momentum shifted, p → p + q, in one of the two terms on the right. With the prescription the space-momentum domain is deformed into complex values [5]; the sources opened do not display that the shift is allowed on the deformed domain. The published one-loop result of item 3 shows it works there. A two-loop case, or the three-graviton identity at one loop with a χ line, would be the next test: [3] uses the identities to avoid computing the three-graviton diagrams, so it assumes them there and does not test them.
 
-**Step 3: the simplest further check.** The real part of the graviton self-energy with one χ and one graviton in the loop, contracted with the external momentum, at s above (m_χ)²: the prescription changes this diagram (the threshold at s = m_χ² is dropped), and transversality after the average continuation is the statement. Not carried out here.
+**Step 3: the simplest further check.** The real part of the graviton self-energy with one χ and one graviton in the loop, contracted with the external momentum, at s above (m_χ)²: the prescription changes this diagram (the threshold at s = m_χ² is dropped), and transversality after the average continuation is the statement. Carried out on a scalar toy in `development/ward-real-part.md` (task 3469): it holds.
 
 ```check
 # the line identity at complex energies, and its failure for a propagator-by-propagator pole rule
