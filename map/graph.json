@@ -1363,6 +1363,16 @@
    "label": "The number to reproduce depends on the massless fields in the loop",
    "kind": "file"
   },
+  "file:problems/page-curve/partial/islands-paper-beta-two.md": {
+   "path": "problems/page-curve/partial/islands-paper-beta-two.md",
+   "label": "The four-dimensional island calculation has the one-dimensional emission in it: its Page time corresponds to β = 2, not Page's 1.4847",
+   "kind": "file"
+  },
+  "file:problems/page-curve/partial/page-2013-target-curve.md": {
+   "path": "problems/page-curve/partial/page-2013-target-curve.md",
+   "label": "The curve a flat-space derivation has to reproduce: Page's 2013 numbers and what they assume",
+   "kind": "file"
+  },
   "file:problems/rotating-ringdown/partial/eft-rotating-modes-published.md": {
    "path": "problems/rotating-ringdown/partial/eft-rotating-modes-published.md",
    "label": "The rotating 220 mode is already computed for the general higher-derivative correction",
@@ -2516,6 +2526,11 @@
   },
   "paper:1301.4191": {
    "label": "Falls, Litim, Nikolakopoulos & Rahmede 2013, \"A bootstrap strategy for asymptotic safety\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1301.4995": {
+   "label": "Page 2013, \"Time Dependence of Hawking Radiation Entropy\"",
    "kind": "paper",
    "opened": true
   },
@@ -3680,6 +3695,11 @@
   },
   "paper:2004.00479": {
    "label": "Odintsov & Oikonomou 2020",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:2004.05863": {
+   "label": "Hashimoto, Iizuka & Matsuo 2020, \"Islands in Schwarzschild black holes\"",
    "kind": "paper",
    "opened": true
   },
@@ -21352,6 +21372,21 @@
    "from": "file:problems/newton-41/partial/target-with-massless-matter.md",
    "rel": "uses",
    "to": "number:newton-quantum-coefficient"
+  },
+  {
+   "from": "file:problems/page-curve/partial/islands-paper-beta-two.md",
+   "rel": "cites",
+   "to": "paper:1301.4995"
+  },
+  {
+   "from": "file:problems/page-curve/partial/islands-paper-beta-two.md",
+   "rel": "cites",
+   "to": "paper:2004.05863"
+  },
+  {
+   "from": "file:problems/page-curve/partial/page-2013-target-curve.md",
+   "rel": "cites",
+   "to": "paper:1301.4995"
   },
   {
    "from": "file:problems/rotating-ringdown/partial/eft-rotating-modes-published.md",
