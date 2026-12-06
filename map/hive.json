@@ -1562,6 +1562,12 @@
    "kind": "file"
   },
   {
+   "id": "file:proposals/entire-form-factor-gravity/requirements.md",
+   "path": "proposals/entire-form-factor-gravity/requirements.md",
+   "label": "entire-form-factor-gravity against the 11 requirements",
+   "kind": "file"
+  },
+  {
    "id": "file:proposals/log-neutral-spectrum/coefficient.py",
    "path": "proposals/log-neutral-spectrum/coefficient.py",
    "label": "coefficient.py",
@@ -18897,6 +18903,36 @@
    "from": "file:project/start-here.md",
    "rel": "refers",
    "to": "test:gw-speed"
+  },
+  {
+   "from": "file:proposals/entire-form-factor-gravity/requirements.md",
+   "rel": "of",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "file:proposals/entire-form-factor-gravity/requirements.md",
+   "rel": "refers",
+   "to": "development:quadratic-gravity-fakeon/soft-factor"
+  },
+  {
+   "from": "file:proposals/entire-form-factor-gravity/requirements.md",
+   "rel": "refers",
+   "to": "file:proposals/quadratic-gravity-fakeon/requirements.md"
+  },
+  {
+   "from": "file:proposals/entire-form-factor-gravity/requirements.md",
+   "rel": "refers",
+   "to": "file:proposals/zero-action-gravity/requirements.md"
+  },
+  {
+   "from": "file:proposals/entire-form-factor-gravity/requirements.md",
+   "rel": "refers",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "file:proposals/entire-form-factor-gravity/requirements.md",
+   "rel": "refers",
+   "to": "synthesis:requirements"
   },
   {
    "from": "file:proposals/log-neutral-spectrum/coefficient.py",
