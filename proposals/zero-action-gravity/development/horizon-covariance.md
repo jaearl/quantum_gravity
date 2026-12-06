@@ -20,7 +20,11 @@ For one real scalar with coupling ξ, in the Rindler thermal state of the canoni
 2. **Var(E) = u(1 − 12ξ + 8.32ξ²).** This is 928's sharp-cone prescription, term by term. So that prescription is the operator statement: the variance of Frolov and Fursaev's own E in their own state, with rule 2's cut. For the Higgs option (ξ = −2.15, four components) it gives 261 units and the ratio 8.41 of 928's third row.
 3. **Cauchy-Schwarz fails.** Any state on any Hilbert space has Cov(H,Q)² ≤ Var(H) Var(Q). Here 36ξ²u² against 8.32ξ²u²: too large by 3/ln 2 = **4.33**, for every ξ ≠ 0, every area and every ℓ. Equivalently Var(H − tQ) is negative for t between 0.089/ξ and 1.35/ξ; at t = 1 that is 928's negative band.
 4. **Where it fails.** The three entries are sums over the transverse wavenumber k, with x = k²ℓ² and E₁ the exponential integral: Var(H)_k = E₁(x)/12, Cov_k = ξE₁(x)/2, Var(Q)_k = ξ²E₁(x)²/2. Mode by mode the inequality reads E₁(x) ≥ 6, true only for kℓ < 0.037. It fails for every mode within a factor 27 of the cutoff, and those carry the area terms.
-5. **What a positive regulator must change.** For a Gaussian state the inequality per mode is (∂_α ln⟨φ²⟩_k)² ≤ 2 Var(H)_k. If the horizon value of ⟨φ²⟩ in a mode scales as the temperature (the 1/α above), that mode needs an energy variance of at least ½ in units of T_H². Rule 2 has 12u transverse modes per scalar and a variance of u: one twelfth per mode, six times too little. So a lattice or a brick wall that keeps the thermal scaling of ⟨φ²⟩ has Var(H) ≥ 6u per scalar; one that keeps Var(H) = u has a covariance smaller by at least 2.08. Either way one of rule 2's three numbers moves. Not computed.
+5. **What a repair must change, and under which assumptions.** Point 3 alone shows that no state has all three of rule 2's numbers at ξ ≠ 0, so a state must move at least one of them. Which one, and by how much, depends on what is held fixed:
+   - *Var(H) = u and Var(Q) = 8.32 ξ²u held fixed.* Then the summed inequality gives |Cov(H,Q)| ≤ √(12 ln 2) |ξ|u = 2.88 |ξ|u: smaller than rule 2's 6ξu by a factor of at least 2.08. This needs no count of modes.
+   - *The thermal scaling of ⟨φ²⟩ held fixed, mode by mode.* For a Gaussian state the inequality per mode is (∂_α ln⟨φ²⟩_k)² ≤ 2 Var(H)_k. A mode whose horizon value of ⟨φ²⟩ scales as the temperature (the 1/α above) needs an energy variance of at least ½ in units of T_H². This is a statement about one mode. A bound on the total needs a number of modes, and the proper-time cut does not supply one: it is smooth, it keeps every k with weight E₁(x), and 12u is the prefactor of the mode density Σ_k = 12u∫dx, not a count. So no lower bound on the total Var(H) follows for rule 2 as it stands.
+   - *The same, with a sharp band added as a separate assumption.* Suppose a regulator keeps exactly the modes with x < x_max, the same set in all three moments, each with the thermal scaling. That is N = 12u·x_max modes, and Var(H) ≥ N/2 = 6u·x_max. For x_max = 1 (kℓ < 1) this is 6u, six times rule 2's value. The number 6 is a property of that assumed band, not of rule 2.
+   Not computed for any actual lattice or brick wall here.
 6. **Consequences.**
    - **Requirement 7.** A state space reproducing rule 2's entropy, (1 − 6ξ)u per scalar, cannot also reproduce rule 2's Var(H), ⟨Q⟩(T) and Var(Q). This holds for a single non-minimal scalar and does not involve vectors or the metric. It is a second-order statement: the count exp(A/4G) is not touched.
    - **Hidden-scalar content.** ξ = 0, Q = 0: no constraint from this test; the ratio 2.52 of 927 stands.
@@ -41,7 +45,7 @@ For one real scalar with coupling ξ, in the Rindler thermal state of the canoni
 
 **Threshold.** E₁(x) = 6 at x = 0.00139, kℓ = 0.037; 1/0.037 = 27.
 
-**Point 5.** Per mode Cov_k² ≤ Var(H)_k Var(Q)_k with Var(Q)_k = 2(2πξ)²G_k² and Cov_k = −2πξ∂_αG_k gives (∂_α ln G_k)² ≤ 2 Var(H)_k. With ∂_α ln G = −1: Var(H)_k ≥ ½. Over 12u modes: 6u.
+**Point 5.** Summed: Cov² ≤ Var(H) Var(Q) = u · 12 ln 2 · ξ²u, so |Cov| ≤ 2.88 |ξ|u, and 6/2.88 = 2.08. Per mode: Cov_k² ≤ Var(H)_k Var(Q)_k with Var(Q)_k = 2(2πξ)²G_k² and Cov_k = −2πξ∂_αG_k gives (∂_α ln G_k)² ≤ 2 Var(H)_k. With ∂_α ln G = −1: Var(H)_k ≥ ½. With a sharp band x < x_max assumed, the number of modes is 12u·x_max and the total is at least 6u·x_max; without that assumption there is no count.
 
 ```check
 from math import log, exp, pi, sqrt
@@ -77,7 +81,8 @@ for x in (1e-4, 1e-3):
     e = E1(x); assert (e / 2)**2 <= (e / 12) * (e**2 / 2)
 for x in (2e-3, 0.1, 1.0):
     e = E1(x); assert (e / 2)**2 > (e / 12) * (e**2 / 2)
-assert abs(N * 0.5 - 6) < 1e-12 and abs(sqrt(3 / log(2)) - 2.08) < 0.005
+xmax = 1.0; assert abs(12 * u * xmax * 0.5 - 6) < 1e-12              # sharp band x < 1 assumed: 12u modes, 1/2 each
+assert abs(sqrt(3 / log(2)) - 2.08) < 0.005 and abs(sqrt(12 * log(2)) - 2.88) < 0.005
 xi = -2.15; per = 1 - 12 * xi + k * xi**2
 assert abs(4 * per - 261.0) < 0.05 and abs((72 + 4 * per) / 39.6 - 8.41) < 0.005
 assert abs(6 / k - 0.72) < 0.005                             # Cov = Var(Q) only at this xi
@@ -85,7 +90,7 @@ assert abs(6 / k - 0.72) < 0.005                             # Cov = Var(Q) only
 
 ## What was assumed, and not done
 
-- **Assumed:** flat cone times flat surface; free field; the temperature dependence of the horizon value of ⟨φ²⟩ is the cone's (a point-split or lattice definition can scale differently, which is point 5's second branch).
+- **Assumed:** flat cone times flat surface; free field; the temperature dependence of the horizon value of ⟨φ²⟩ is the cone's (a point-split or lattice definition can scale differently; then point 5's first case applies, with the covariance reduced).
 - **Scope of the failure.** The proper-time cut regulates each heat kernel separately; it was never claimed to be a state. The finding is that requirement 7 asks for one, and at second order no state matches.
 - Not done: the same test with Pauli-Villars regulators (the regulator of [1]); a lattice or brick-wall computation of the three entries; the analogous test for a vector (H and the edge sector) and for the metric.
 
