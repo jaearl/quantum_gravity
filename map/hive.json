@@ -3185,6 +3185,12 @@
    "opened": true
   },
   {
+   "id": "paper:1503.05568",
+   "label": "Conroy, Mazumdar & Teimouri 2015, \"Wald's gravitational entropy for ghost-free, infinite derivative theories of Gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1503.06472",
    "label": "Saueressig, Alkofer, D'Odorico & Vidotto 2015, \"Black holes in Asymptotically Safe Gravity\"",
    "kind": "paper",
@@ -5967,6 +5973,19 @@
    }
   },
   {
+   "id": "proposal:form-factor-horizon-entropy",
+   "path": "proposals/form-factor-horizon-entropy/proposal.md",
+   "label": "A horizon in entire-form-factor-gravity: when there is one, and what its Wald entropy is",
+   "kind": "proposal",
+   "type": "note",
+   "status": "speculative",
+   "outcome": "",
+   "requirements": {
+    "7": "not met",
+    "8": "partly"
+   }
+  },
+  {
    "id": "proposal:form-factor-matter-loops",
    "path": "proposals/form-factor-matter-loops/proposal.md",
    "label": "Local matter gives the exponential form factor a ghost near ten times its scale",
@@ -7517,6 +7536,38 @@
    "path": "proposals/fakeon-finite-inputs/proposal.md",
    "section": "What would kill it",
    "text": "The series not being asymptotic to anything: the requirement read non-perturbatively."
+  },
+  {
+   "id": "question:proposal:form-factor-horizon-entropy#1",
+   "label": "The identities of [1] holding in a sense I have misread (the check is components of the metric of [1, Eq. 4]).",
+   "kind": "question",
+   "path": "proposals/form-factor-horizon-entropy/proposal.md",
+   "section": "What would kill it",
+   "text": "The identities of [1] holding in a sense I have misread (the check is components of the metric of [1, Eq. 4])."
+  },
+  {
+   "id": "question:proposal:form-factor-horizon-entropy#2",
+   "label": "A non-linear solution with a horizon below the threshold of S3.",
+   "kind": "question",
+   "path": "proposals/form-factor-horizon-entropy/proposal.md",
+   "section": "What would kill it",
+   "text": "A non-linear solution with a horizon below the threshold of S3."
+  },
+  {
+   "id": "question:proposal:form-factor-horizon-entropy#3",
+   "label": "Wald's formula failing for non-local actions.",
+   "kind": "question",
+   "path": "proposals/form-factor-horizon-entropy/proposal.md",
+   "section": "What would kill it",
+   "text": "Wald's formula failing for non-local actions."
+  },
+  {
+   "id": "question:proposal:form-factor-horizon-entropy#4",
+   "label": "A consistency condition fixing F₃ from a.",
+   "kind": "question",
+   "path": "proposals/form-factor-horizon-entropy/proposal.md",
+   "section": "What would kill it",
+   "text": "A consistency condition fixing F₃ from a."
   },
   {
    "id": "question:proposal:form-factor-matter-loops#1",
@@ -19104,6 +19155,11 @@
   {
    "from": "file:proposals/entire-form-factor-gravity/requirements.md",
    "rel": "refers",
+   "to": "proposal:form-factor-horizon-entropy"
+  },
+  {
+   "from": "file:proposals/entire-form-factor-gravity/requirements.md",
+   "rel": "refers",
    "to": "proposal:form-factor-matter-loops"
   },
   {
@@ -20095,6 +20151,46 @@
    "from": "proposal:fakeon-finite-inputs",
    "rel": "refers",
    "to": "synthesis:two-loop-divergence"
+  },
+  {
+   "from": "proposal:form-factor-horizon-entropy",
+   "rel": "cites",
+   "to": "paper:1110.5249"
+  },
+  {
+   "from": "proposal:form-factor-horizon-entropy",
+   "rel": "cites",
+   "to": "paper:1503.05568"
+  },
+  {
+   "from": "proposal:form-factor-horizon-entropy",
+   "rel": "raises",
+   "to": "question:proposal:form-factor-horizon-entropy#1"
+  },
+  {
+   "from": "proposal:form-factor-horizon-entropy",
+   "rel": "raises",
+   "to": "question:proposal:form-factor-horizon-entropy#2"
+  },
+  {
+   "from": "proposal:form-factor-horizon-entropy",
+   "rel": "raises",
+   "to": "question:proposal:form-factor-horizon-entropy#3"
+  },
+  {
+   "from": "proposal:form-factor-horizon-entropy",
+   "rel": "raises",
+   "to": "question:proposal:form-factor-horizon-entropy#4"
+  },
+  {
+   "from": "proposal:form-factor-horizon-entropy",
+   "rel": "refers",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "proposal:form-factor-horizon-entropy",
+   "rel": "refers",
+   "to": "proposal:form-factor-matter-loops"
   },
   {
    "from": "proposal:form-factor-matter-loops",
