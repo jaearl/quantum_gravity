@@ -1,7 +1,7 @@
 # The force between two masses in causal dynamical triangulations
 
 - status: open
-- task: 761 (always open)
+- task: 4369 (always open); earlier answers to the same question are on task 761
 - tests: `constraints/newton-quantum-correction.md`, `constraints/gr-limit.md`
 
 ## Statement

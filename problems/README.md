@@ -6,12 +6,12 @@ Each folder here is one whole, recognised open problem in quantum gravity, state
 
 | Problem | Solved when | RisingHive task |
 |---|---|---|
-| [newton-41](newton-41/README.md) | A non-perturbative approach computes the 41/(10π) coefficient of the quantum correction to Newton's potential | 756 |
-| [separating-observable](separating-observable/README.md) | Two approaches give different numbers for one quantity that an experiment could measure | 757 |
-| [rotating-ringdown](rotating-ringdown/README.md) | A quantum-corrected rotating black hole's ringdown frequencies, computed with stated errors | 758 |
-| [two-loop-divergence](two-loop-divergence/README.md) | A non-perturbative approach accounts for the two-loop divergence of pure gravity | 759 |
-| [weinberg-witten](weinberg-witten/README.md) | An approach shows which assumption of the Weinberg–Witten theorem its graviton evades | 760 |
-| [cdt-two-mass-force](cdt-two-mass-force/README.md) | The force between two masses measured in causal dynamical triangulations, and compared with Newton | 761 |
+| [newton-41](newton-41/README.md) | A non-perturbative approach computes the 41/(10π) coefficient of the quantum correction to Newton's potential | 4364 |
+| [separating-observable](separating-observable/README.md) | Two approaches give different numbers for one quantity that an experiment could measure | 4365 |
+| [rotating-ringdown](rotating-ringdown/README.md) | A quantum-corrected rotating black hole's ringdown frequencies, computed with stated errors | 4366 |
+| [two-loop-divergence](two-loop-divergence/README.md) | A non-perturbative approach accounts for the two-loop divergence of pure gravity | 4367 |
+| [weinberg-witten](weinberg-witten/README.md) | An approach shows which assumption of the Weinberg–Witten theorem its graviton evades | 4368 |
+| [cdt-two-mass-force](cdt-two-mass-force/README.md) | The force between two masses measured in causal dynamical triangulations, and compared with Newton | 4369 |
 | [log-correction](log-correction/README.md) | A microscopic count reproduces the logarithmic correction to Schwarzschild black hole entropy | 4346 |
 | [page-curve](page-curve/README.md) | A Page curve derived for an evaporating black hole in four-dimensional flat space with no bath | 4347 |
 | [gravitational-entanglement](gravitational-entanglement/README.md) | What each approach predicts for two masses entangled by gravity alone, and what a measurement would decide | 4348 |
