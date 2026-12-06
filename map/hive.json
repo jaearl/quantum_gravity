@@ -1452,6 +1452,12 @@
    "kind": "development"
   },
   {
+   "id": "development:zero-action-gravity/horizon-lattice-fermions",
+   "path": "proposals/zero-action-gravity/development/horizon-lattice-fermions.md",
+   "label": "zero-action-gravity: fermions on the horizon lattice: variance equals entropy at small mass, and a fermion carries 1.4 to 2.3 times a scalar's entropy there",
+   "kind": "development"
+  },
+  {
    "id": "development:zero-action-gravity/horizon-lattice-matched",
    "path": "proposals/zero-action-gravity/development/horizon-lattice-matched.md",
    "label": "zero-action-gravity: equal entropy per component on the horizon lattice needs a fermion spacing 2.5 to 3.9 times the scalar's; the widths barely move",
@@ -2350,6 +2356,12 @@
    "kind": "paper",
    "opened": true,
    "note": "sources/notes/0905.4082.md"
+  },
+  {
+   "id": "paper:0906.1663",
+   "label": "Peschel & Eisler 2009",
+   "kind": "paper",
+   "opened": false
   },
   {
    "id": "paper:0906.3046",
@@ -21532,6 +21544,31 @@
    "from": "development:zero-action-gravity/higgs-xi-free-fall",
    "rel": "refers",
    "to": "test:equivalence-principle"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-lattice-fermions",
+   "rel": "bears-on",
+   "to": "requirement:7"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-lattice-fermions",
+   "rel": "cites",
+   "to": "paper:0906.1663"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-lattice-fermions",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-lattice-fermions",
+   "rel": "refers",
+   "to": "test:bh-entropy"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-lattice-matched",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/horizon-lattice-fermions"
   },
   {
    "from": "development:zero-action-gravity/horizon-lattice-matched",
