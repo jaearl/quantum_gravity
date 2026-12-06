@@ -3581,6 +3581,12 @@
    "opened": true
   },
   {
+   "id": "paper:1801.00915",
+   "label": "Anselmi 2018, \"Fakeons and Lee-Wick models\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1801.01926",
    "label": "Castro, Godet, Larsen & Zeng 2018",
    "kind": "paper",
@@ -5837,6 +5843,18 @@
    }
   },
   {
+   "id": "proposal:fakeon-finite-inputs",
+   "path": "proposals/fakeon-finite-inputs/proposal.md",
+   "label": "Finitely many inputs at every order: the published proof for quadratic-gravity-fakeon, opened, and what it leaves",
+   "kind": "proposal",
+   "type": "note",
+   "status": "speculative",
+   "outcome": "",
+   "requirements": {
+    "11": "partly"
+   }
+  },
+  {
    "id": "proposal:frg-crossed-cut-control",
    "path": "proposals/frg-crossed-cut-control/proposal.md",
    "label": "A crossed-channel matching test for asymptotically safe gravity",
@@ -7215,6 +7233,38 @@
    "path": "proposals/fakeon-content-cost/proposal.md",
    "section": "What would kill it",
    "text": "A tuning of this size being counted as failing requirement 9: then the row is \"not met\", and this note is the evidence."
+  },
+  {
+   "id": "question:proposal:fakeon-finite-inputs#1",
+   "label": "A two-loop divergence not of the action's form under the rule (for instance R³ with a non-zero coefficient).",
+   "kind": "question",
+   "path": "proposals/fakeon-finite-inputs/proposal.md",
+   "section": "What would kill it",
+   "text": "A two-loop divergence not of the action's form under the rule (for instance R³ with a non-zero coefficient)."
+  },
+  {
+   "id": "question:proposal:fakeon-finite-inputs#2",
+   "label": "A counterterm that is not diffeomorphism invariant: Step 2 failing through the Ward identities (task 3452).",
+   "kind": "question",
+   "path": "proposals/fakeon-finite-inputs/proposal.md",
+   "section": "What would kill it",
+   "text": "A counterterm that is not diffeomorphism invariant: Step 2 failing through the Ward identities (task 3452)."
+  },
+  {
+   "id": "question:proposal:fakeon-finite-inputs#3",
+   "label": "The continuation of Step 3 failing for a real-mass fakeon coupled to a massless graviton.",
+   "kind": "question",
+   "path": "proposals/fakeon-finite-inputs/proposal.md",
+   "section": "What would kill it",
+   "text": "The continuation of Step 3 failing for a real-mass fakeon coupled to a massless graviton."
+  },
+  {
+   "id": "question:proposal:fakeon-finite-inputs#4",
+   "label": "The series not being asymptotic to anything: the requirement read non-perturbatively.",
+   "kind": "question",
+   "path": "proposals/fakeon-finite-inputs/proposal.md",
+   "section": "What would kill it",
+   "text": "The series not being asymptotic to anything: the requirement read non-perturbatively."
   },
   {
    "id": "question:proposal:frg-newton-41#1",
@@ -18570,6 +18620,11 @@
   {
    "from": "file:proposals/quadratic-gravity-fakeon/requirements.md",
    "rel": "refers",
+   "to": "proposal:fakeon-finite-inputs"
+  },
+  {
+   "from": "file:proposals/quadratic-gravity-fakeon/requirements.md",
+   "rel": "refers",
    "to": "proposal:quadratic-gravity-fakeon"
   },
   {
@@ -19356,6 +19411,46 @@
    "from": "proposal:fakeon-content-cost",
    "rel": "refers",
    "to": "proposal:tensor-ratio-separator"
+  },
+  {
+   "from": "proposal:fakeon-finite-inputs",
+   "rel": "cites",
+   "to": "paper:1801.00915"
+  },
+  {
+   "from": "proposal:fakeon-finite-inputs",
+   "rel": "cites",
+   "to": "paper:1803.07777"
+  },
+  {
+   "from": "proposal:fakeon-finite-inputs",
+   "rel": "raises",
+   "to": "question:proposal:fakeon-finite-inputs#1"
+  },
+  {
+   "from": "proposal:fakeon-finite-inputs",
+   "rel": "raises",
+   "to": "question:proposal:fakeon-finite-inputs#2"
+  },
+  {
+   "from": "proposal:fakeon-finite-inputs",
+   "rel": "raises",
+   "to": "question:proposal:fakeon-finite-inputs#3"
+  },
+  {
+   "from": "proposal:fakeon-finite-inputs",
+   "rel": "raises",
+   "to": "question:proposal:fakeon-finite-inputs#4"
+  },
+  {
+   "from": "proposal:fakeon-finite-inputs",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "proposal:fakeon-finite-inputs",
+   "rel": "refers",
+   "to": "synthesis:two-loop-divergence"
   },
   {
    "from": "proposal:frg-crossed-cut-control",
