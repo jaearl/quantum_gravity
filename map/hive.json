@@ -8963,12 +8963,12 @@
   },
   {
    "id": "question:proposal:higgs-coupling-content#1",
-   "label": "Field values at the cutoff. At horizon exit the Higgs field is 9.4M_P/√ξ_h [1], which is 1.5/ℓ, so the W and top masses are near half the cutoff. Every kerne...",
+   "label": "Field values at the cutoff. When the COBE scale exits the horizon (N ≃ 62) the Higgs field is 9.4M_P/√ξ_h [1, Sec. 2], which is 1.5/ℓ, so the W and top masse...",
    "kind": "question",
    "type": "kill",
    "path": "proposals/higgs-coupling-content/proposal.md",
    "section": "What would kill it",
-   "text": "Field values at the cutoff. At horizon exit the Higgs field is 9.4M_P/√ξ_h [1], which is 1.5/ℓ, so the W and top masses are near half the cutoff. Every kernel used here is for massless fields on flat space. If the induced action at those field values has no plateau, the mechanism fails. This is the main gap."
+   "text": "Field values at the cutoff. When the COBE scale exits the horizon (N ≃ 62) the Higgs field is 9.4M_P/√ξ_h [1, Sec. 2], which is 1.5/ℓ, so the W and top masses are near half the cutoff. Every kernel used here is for massless fields on flat space. If the induced action at those field values has no plateau, the mechanism fails. This is the main gap."
   },
   {
    "id": "question:proposal:higgs-coupling-content#2",

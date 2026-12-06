@@ -480,7 +480,7 @@ Weight: files that rest on the raising file, plus three for each test, file, req
 | 427 | 1 | kill | The exponential growth being removed by resummation without a pole or strong coupling near 11.6 M. | `proposals/form-factor-observable-content/proposal.md` (What would kill it) | - |
 | 428 | 1 | kill | [1]'s result failing when sources are present in a way that changes T1. | `proposals/form-factor-observable-content/proposal.md` (What would kill it) | - |
 | 429 | 1 | kill | An error in T3's contraction (it is in the check block). | `proposals/form-factor-observable-content/proposal.md` (What would kill it) | - |
-| 430 | 1 | kill | Field values at the cutoff. At horizon exit the Higgs field is 9.4M_P/√ξ_h [1], which is 1.5/ℓ, so the W and top masses are near half the cutoff. Every kerne... | `proposals/higgs-coupling-content/proposal.md` (What would kill it) | - |
+| 430 | 1 | kill | Field values at the cutoff. When the COBE scale exits the horizon (N ≃ 62) the Higgs field is 9.4M_P/√ξ_h [1, Sec. 2], which is 1.5/ℓ, so the W and top masse... | `proposals/higgs-coupling-content/proposal.md` (What would kill it) | - |
 | 431 | 1 | kill | A measured tensor-to-scalar ratio above 0.01, or a spectral index excluding 0.96 to 0.97. | `proposals/higgs-coupling-content/proposal.md` (What would kill it) | - |
 | 432 | 1 | kill | A demonstration that the resonance of step 2, which is broad here, does not restore unitarity as [2] and [3] find for the scalaron. | `proposals/higgs-coupling-content/proposal.md` (What would kill it) | - |
 | 433 | 1 | kill | Any kill condition of zero-action-gravity itself. | `proposals/higgs-coupling-content/proposal.md` (What would kill it) | - |
