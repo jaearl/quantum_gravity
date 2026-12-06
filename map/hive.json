@@ -1634,6 +1634,12 @@
    "kind": "note"
   },
   {
+   "id": "note:1411.6513",
+   "path": "sources/notes/1411.6513.md",
+   "label": "Nonlocal Scalar Quantum Field Theory from Causal Sets",
+   "kind": "note"
+  },
+  {
    "id": "note:1809.05037",
    "path": "sources/notes/1809.05037.md",
    "label": "Fakeons, Microcausality and the Classical Limit of Quantum Gravity",
@@ -1679,6 +1685,12 @@
    "id": "note:2606.21522",
    "path": "sources/notes/2606.21522.md",
    "label": "Asymptotically safe quantum gravity and its phenomenology -- a review",
+   "kind": "note"
+  },
+  {
+   "id": "note:gr-qc_0605006",
+   "path": "sources/notes/gr-qc_0605006.md",
+   "label": "Discreteness without symmetry breaking: a theorem",
    "kind": "note"
   },
   {
@@ -3043,7 +3055,8 @@
    "id": "paper:1411.6513",
    "label": "Belenchia, Benincasa & Liberati 2014, \"Nonlocal Scalar Quantum Field Theory from Causal Sets\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1411.6513.md"
   },
   {
    "id": "paper:1411.7712",
@@ -5169,7 +5182,8 @@
    "id": "paper:gr-qc/0605006",
    "label": "Bombelli, Henson & Sorkin 2006, \"Discreteness without symmetry breaking: a theorem\"",
    "kind": "paper",
-   "opened": false
+   "opened": true,
+   "note": "sources/notes/gr-qc_0605006.md"
   },
   {
    "id": "paper:gr-qc/0605123",
@@ -18560,6 +18574,21 @@
    "to": "proposal:ww-asymptotic-safety"
   },
   {
+   "from": "note:1411.6513",
+   "rel": "cites",
+   "to": "paper:1403.1622"
+  },
+  {
+   "from": "note:1411.6513",
+   "rel": "cites",
+   "to": "paper:1411.6513"
+  },
+  {
+   "from": "note:1411.6513",
+   "rel": "notes",
+   "to": "paper:1411.6513"
+  },
+  {
    "from": "note:1809.05037",
    "rel": "cites",
    "to": "paper:1809.05037"
@@ -18718,6 +18747,21 @@
    "from": "note:2606.21522",
    "rel": "refers",
    "to": "cell:asymptotic-safety/gr-limit"
+  },
+  {
+   "from": "note:gr-qc_0605006",
+   "rel": "cites",
+   "to": "paper:gr-qc/0605006"
+  },
+  {
+   "from": "note:gr-qc_0605006",
+   "rel": "notes",
+   "to": "paper:gr-qc/0605006"
+  },
+  {
+   "from": "note:gr-qc_0605006",
+   "rel": "refers",
+   "to": "proposal:birefringence-separator"
   },
   {
    "from": "note:hep-th_0211072",

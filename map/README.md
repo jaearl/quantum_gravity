@@ -13,7 +13,7 @@ python scripts/trace.py proposals/zero-action-gravity/proposal.md
 python scripts/trace.py number:zag-metric-loop-g
 ```
 
-Counts: 8 approach, 27 attack, 144 cell, 32 development, 18 file, 21 note, 12 number, 647 paper, 19 proposal, 7 qg, 288 question, 11 requirement, 36 scorecard, 19 synthesis, 18 test; 3142 links.
+Counts: 8 approach, 27 attack, 144 cell, 32 development, 18 file, 23 note, 12 number, 647 paper, 19 proposal, 7 qg, 288 question, 11 requirement, 36 scorecard, 19 synthesis, 18 test; 3148 links.
 
 ## Numbers
 
@@ -55,13 +55,13 @@ Papers by the number of files that cite them. A challenge to one of these reache
 | arXiv:1311.2938, McGady & Rodina 2014, "Higher-spin massless S-matrices in four-dimensions" | 10 | `sources/notes/1311.2938.md` |
 | arXiv:1911.02967, Donoghue 2020, "A Critique of the Asymptotic Safety Program", Frontiers in Physics 8, 56 | 10 | `sources/notes/1911.02967.md` |
 | arXiv:1012.4707, Rovelli 2010, "Loop quantum gravity: the first twenty five years" | 9 | `sources/notes/1012.4707.md` |
+| arXiv:1403.1622, Aslanbeigi, Saravani & Sorkin 2014, "Generalized Causal Set d'Alembertians" | 8 | `sources/notes/1403.1622.md` |
 | arXiv:hep-th/0501114, Nicolai, Peeters & Zamaklar 2005, "Loop quantum gravity: an outside view" | 8 | `sources/notes/hep-th_0501114.md` |
 | arXiv:0908.0333, Tong 2009, "Lectures on String Theory" | 7 | - |
 | arXiv:1002.4618, Khavkine, Loll & Reska 2010, "Coupling a Point-Like Mass to Quantum Gravity with Causal Dynamical Triangulations" | 7 | `sources/notes/1002.4618.md` |
-| arXiv:1403.1622, Aslanbeigi, Saravani & Sorkin 2014, "Generalized Causal Set d'Alembertians" | 7 | `sources/notes/1403.1622.md` |
 | arXiv:1711.08845, Emir Gümrükçüoğlu, Saravani & Sotiriou 2018, "Hořava Gravity after GW170817", Phys. Rev. D 97, 024032 | 7 | - |
 | arXiv:2206.06762, Loll, Fabiano, Frattulillo & Wagner 2022, "Quantum Gravity in 30 Questions" | 7 | `sources/notes/2206.06762.md` |
-| arXiv:0804.4672, Porrati 2008, "Universal Limits on Massless High-Spin Particles" | 6 | - |
+| arXiv:gr-qc/0605006, Bombelli, Henson & Sorkin 2006, "Discreteness without symmetry breaking: a theorem" | 7 | `sources/notes/gr-qc_0605006.md` |
 
 ## Frameworks
 
