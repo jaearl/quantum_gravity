@@ -6,16 +6,16 @@
 - task: 3339 (opening, requirement 7)
 
 ## The idea
-Requirement 7 asks what a black hole's states are in a theory's own variables. For one class of holes a published calculation answers part of that with nothing but the metric and the Maxwell field: Iliesiu and Turiaci compute the density of states of a nearly extremal charged hole from the path integral over the metric itself [1]. The states that matter at low energy are those of a single mode of the metric, the reparametrisation of time at the mouth of the hole's throat. The result has no free parameter beyond G and departs from Hawking's thermodynamics below a scale M_SL = M_Pl⁴/M₀³. The repository does not use it. This note states it as a rule, works out its numbers, and says what it demands of the four frameworks here: any of them in which the metric is integrated over must reproduce a term (3/2) ln T in the entropy, and none may give an extremal hole e^{S₀} degenerate states.
+Requirement 7 asks what a black hole's states are in a theory's own variables. For one class of holes a published calculation answers part of that with nothing but the metric and the Maxwell field: Iliesiu and Turiaci compute the density of states of a nearly extremal charged hole from the path integral over the metric itself [1]. At low energy the states are those of one mode of the metric, the reparametrisation of time at the mouth of the hole's throat. The result has no free parameter beyond G and departs from Hawking's thermodynamics below M_SL = M_Pl⁴/M₀³. This note states it as a rule, works out its numbers, and says what it demands of the frameworks here: any in which the metric is integrated over must give a term (3/2) ln T in the entropy, and none may give an extremal hole e^{S₀} degenerate states.
 
 ## Assumptions
 1. Below the framework's own short scale the action is Einstein's with a Maxwell field, and the metric is integrated over. **Assumed** for each framework; not checked one by one.
-2. The Euclidean path integral with fixed charge and temperature at infinity is a sum over states, Tr e^{−βH}. **Assumed**, as in [1]; requirement 8 objects to exactly this.
+2. The Euclidean path integral at fixed charge and temperature is Tr e^{−βH}. **Assumed**, as in [1]; requirement 8 objects to this.
 3. No supersymmetry near the horizon. With it the answer changes: the N = 2 version "indeed exhibits a gap" [1, Sec. 5.1].
 4. The hole keeps its charge: "Charged particle emission from black holes with sufficiently large charge is exponentially suppressed" [3, abstract].
 
 ## Mathematical structure
-**R1, the background (from [1, Eqs. 2.3, 2.6, 2.12]).** In flat space f(r) = 1 − 2GM/r + GQ²/(4πr²). At extremality f has a double zero at r₀, with r₀² = GQ²/4π, M₀ = r₀/G and S₀ = πr₀²/G. For r − r₀ ≪ r₀ the solution is AdS₂ × S², both of radius r₀. This is derived from the field equations, not put in.
+**R1, the background (from [1, Eqs. 2.3, 2.6, 2.12]).** In flat space f(r) = 1 − 2GM/r + GQ²/(4πr²). At extremality f has a double zero at r₀, with r₀² = GQ²/4π, M₀ = r₀/G and S₀ = πr₀²/G. For r − r₀ ≪ r₀ the solution is AdS₂ × S², both of radius r₀.
 
 **R2, the variables (from [1, Eqs. 2.37, 3.9]).** At temperature T ≪ 1/r₀, fixed charge and zero angular momentum, the partition function is
 
@@ -38,7 +38,7 @@ $$M_{SL}=\frac{M_{\rm Pl}^4}{M_0^3}=\frac{M_{\rm Pl}}{\alpha^{3/2}Z^3}.$$
 | Hole | M_SL |
 |---|---|
 | Z = 1000 (M₀ = 85 M_Pl, S₀ = 2.3 × 10⁴) | 1.6 × 10⁻⁶ M_Pl = 2.0 × 10¹³ GeV |
-| M₀ = M_Pl²/m_χ = 37 g, the lightest hole whose throat is wider than 1/m_χ in `quadratic-gravity-fakeon` (m_χ = 7.2 × 10¹² GeV) | m_χ³/M_Pl² = 2.5 GeV |
+| M₀ = M_Pl²/m_χ = 37 g: throat as wide as 1/m_χ in `quadratic-gravity-fakeon` (m_χ = 7.2 × 10¹² GeV) | m_χ³/M_Pl² = 2.5 GeV |
 | M₀ = one solar mass | 1.6 × 10⁻⁹⁵ GeV = 1.9 × 10⁻⁸² K |
 
 **R5, where it departs from Hawking's thermodynamics (derived from R3).** The term 3T/2 exceeds the semiclassical 2π²T²/M_SL below T = 3M_SL/4π² = 0.076 M_SL. The entropy falls below S₀ for T < 0.0655 M_SL and has no lower limit, so S₀ is not the logarithm of a ground-state degeneracy. Near extremality ρ ≈ 2π e^{S₀}√(2(E − M₀)/M_SL): a square-root edge, no gap, "a continuum of states" [1, abstract]. Against the semiclassical exponential ρ is lower by the factor 1 − e^{−2x}, x = 2π√(2(E − M₀)/M_SL): one half at E − M₀ = 1.5 × 10⁻³ M_SL.
@@ -84,9 +84,9 @@ assert abs(sinh(2 * pi * sqrt(2 * e)) / (2 * pi * sqrt(2 * e)) - 1) < 1e-4
 
 ## What it has been checked against
 - `bh-entropy`, `hawking-temperature`: at T ≫ M_SL, R3 is the area law and Hawking's temperature expanded about extremality [1, Sec. 3.3]. Passed, by the source.
-- The steps from the Schwarzian integral to ρ, E and S: redone in the check block.
-- `proposals/horizon-states-induced`: its states are Fock states of matter and vector edge modes, and it says the metric's "edge states are not constructed here". R2 is such a mode of the metric, so near extremality that list is incomplete. Argued, not computed.
-- Not checked: assumption 1 for each framework; rotation beyond an abstract [2]; any published criticism of [1], which I did not search for.
+- From the Schwarzian integral to ρ, E and S: redone in the check block.
+- `proposals/horizon-states-induced`: its states are Fock states of matter and vector edge modes, and it says the metric's "edge states are not constructed here". R2 is such a mode, so near extremality that list is incomplete. Argued.
+- Not checked: assumption 1 per framework; rotation beyond an abstract [2]. I did not search for published criticism of [1].
 
 ## Requirements it meets
 
@@ -95,22 +95,22 @@ assert abs(sinh(2 * pi * sqrt(2 * e)) / (2 * pi * sqrt(2 * e)) - 1) < 1e-4
 | 7 | partly | R1: the background from the field equations. R2, R3: the variable and the density of states. Missing: the states one by one ("an ultraviolet completion of the gravitational theory is necessary" [1, Sec. 1]), the meaning of e^{S₀}, holes far from extremality |
 | 8 | not met | the Euclidean path integral is imported (assumption 2) |
 
-Open questions next to requirement 7 that it bears on: which states the entropy counts (near extremality: at low energy, one mode of the metric); whether a framework with no fundamental metric action, such as `zero-action-gravity`, has that mode. It closes neither for a Schwarzschild hole.
+Open questions it bears on: which states the entropy counts (near extremality, at low energy: one mode of the metric); whether `zero-action-gravity`, with no fundamental metric action, has that mode. It closes neither for a Schwarzschild hole.
 
 ## How it differs from existing approaches
-All of R1 to R3 is [1]; the same logarithm is found for Kerr, which "predicts a lifting of the ground state degeneracy for the extremal Kerr black hole" [2, abstract]. This note's own: R4, the numbers of R5, and the use as a test of the repository's frameworks. Searched: `proposals/README.md`, the Dead ends list and the repository for "Schwarzian", "near-extremal" and "JT"; only the string-theory survey cells mention near-extremal holes, for a different count. The dead proposal `log-neutral-spectrum` concerned the logarithm of the area, which [1, footnote 4] says "should not be confused" with this one.
+All of R1 to R3 is [1]; the same logarithm is found for Kerr, which "predicts a lifting of the ground state degeneracy for the extremal Kerr black hole" [2, abstract]. This note's own: R4, the numbers of R5, and the use as a test of the repository's frameworks. Searched: `proposals/README.md`, the Dead ends list, and the repository for "Schwarzian" and "near-extremal": only string-theory survey cells, for a different count. The dead proposal `log-neutral-spectrum` concerned the logarithm of the area, which [1, footnote 4] says "should not be confused" with this one.
 
 ## What it predicts
 1. A cold charged hole has E − M₀ = 3T/2, not 2π²T²/M_SL, below 0.076 M_SL, and no state at E = M₀ with degeneracy e^{S₀}.
-2. A framework whose metric does not fluctuate gives 0 in place of 3/2. That is a number on which frameworks can differ with no cutoff or new mass involved.
-3. Semiclassical evaporation fails near extremality: it "gives completely wrong predictions for almost the entire evaporation history" of a large charged hole [3, abstract].
-4. None of this is measurable: for a solar mass M_SL is 10⁻⁸² K.
+2. A framework whose metric does not fluctuate gives 0 in place of 3/2.
+3. Semiclassical evaporation "gives completely wrong predictions for almost the entire evaporation history" of a large charged hole [3, abstract].
+4. Not measurable: for a solar mass M_SL is 10⁻⁸² K.
 
 ## What would kill it
 1. A framework's light modes changing the throat: a superpartner spectrum (assumption 3), or a mode lighter than 1/r₀ that mixes with F.
 2. Effects outside the throat dominating at T near M_SL: "multi-black hole solutions or topology changes that involve the whole 4D space" [1, Sec. 5.2].
 3. Charged matter with charge above its mass changing the count, which [1, Sec. 5.1] leaves open; [3] reports the emission rate "essentially unchanged".
-4. Assumption 2 failing: ρ is continuous, so it is not literally a count, and a framework with discrete states must show its levels average to it.
+4. Assumption 2 failing: ρ is continuous, not literally a count; a framework with discrete states must show its levels average to it.
 
 ## Derived, argued, assumed
 Derived: R4, R5, the check block. From sources: R1 to R3. Argued: the bearing on `horizon-states-induced` and `zero-action-gravity`. Assumed: 1 to 4.
