@@ -10,11 +10,11 @@ Assumption 1 makes the Standard Model the whole content, so λ_h at high scales 
 - **λ_h = 0.01.** [1]'s formula needs M_t = 169.7 GeV, more than 8 experimental errors low.
 - **λ_h negative, ξ_h = +6.9 × 10⁴.** The note's source for the amplitude finds inflation in three cases only: (a) ξ_h > 0, λ_h > 0; (b) ξ_h < 0, λ_h > 0; (c) ξ_h < 0, λ_h < 0 [3, Sec. V]. In (c) the Higgs "stays at h = 0 during inflation", and after inflation the vacuum survives only for |ξ_h| ≲ O(10) [3, Eqs. 54–55]. The note needs ξ_h > 0 to get G > 0, so with λ_h < 0 it is in none of the three cases: the origin is unstable during inflation and the quartic term does not stop the field. `attacks/codinhood-7.md` (Sec. 2) argued the same for ξ = −2.06.
 
-What is left is 0 < λ_h ≲ 0.005, the 1.9σ corner. There ξ_h ≲ 3.2 × 10³ and 1/ℓ ≳ 2.7 × 10¹⁷ GeV. The note's range "4 × 10³ to 7 × 10⁴" becomes "below about 3 × 10³, if the vacuum is stable". Not checked: threshold corrections near M_P/ξ_h, which the Higgs-inflation literature invokes; they would be new parameters.
+What is left is 0 < λ_h ≲ 0.005, the 1.9σ corner. There ξ_h ≲ 3.2 × 10³ and 1/ℓ ≳ 2.7 × 10¹⁷ GeV. The note's range "4 × 10³ to 7 × 10⁴" becomes "below about 3 × 10³, if the vacuum is stable". Not checked: threshold corrections near M_P/ξ_h; they would be new parameters.
 
 ## 2. Unitarity: consistent, at leading order in 1/4
 
-`development/unitarity.md` puts the spin-0 tree bound at a₀πm = ½ with a₀ = S/(2(N₁ − g)). For this content a₀ ≈ 3ξ_h, and the bound is E = 1.45 M_P/ξ_h for every row (check block): the published M_P/ξ_h cutoff of Higgs inflation, quoted in [3, Sec. V]. The note's resonance lies below it in each row. No inconsistency.
+`development/unitarity.md` puts the spin-0 tree bound at a₀πm = ½ with a₀ = S/(2(N₁ − g)). For this content a₀ ≈ 3ξ_h, and the bound is E = 1.45 M_P/ξ_h for every row: the published M_P/ξ_h cutoff of Higgs inflation, quoted in [3, Sec. V]. The note's resonance lies below it in each row. No inconsistency.
 
 The range where only the resummed propagator is usable (`unitarity.md`, Result 3) now starts at 0.001/ℓ to 0.004/ℓ, not 0.13/ℓ. And the resummation is leading order in one over the number of scalars. Ema [4, Sec. 3.3] says the large-N_s limit "could be a subject of discussion for the Higgs inflation with N_s = 4". Here the four Higgs components carry all but 10⁻⁴ of 1/G, so the framework's 1/N expansion is one in 1/4 here.
 
