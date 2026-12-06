@@ -1614,6 +1614,12 @@
    "kind": "note"
   },
   {
+   "id": "note:hep-th_0501114",
+   "path": "sources/notes/hep-th_0501114.md",
+   "label": "Loop quantum gravity: an outside view",
+   "kind": "note"
+  },
+  {
    "id": "number:double-pulsar-ratio",
    "label": "Double pulsar orbital decay, observed over predicted",
    "kind": "number",
@@ -5377,7 +5383,8 @@
    "id": "paper:hep-th/0501114",
    "label": "Nicolai, Peeters & Zamaklar 2005, \"Loop quantum gravity: an outside view\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/hep-th_0501114.md"
   },
   {
    "id": "paper:hep-th/0502144",
@@ -17412,6 +17419,16 @@
    "from": "note:hep-th_0211072",
    "rel": "uses",
    "to": "number:newton-quantum-coefficient"
+  },
+  {
+   "from": "note:hep-th_0501114",
+   "rel": "cites",
+   "to": "paper:hep-th/0501114"
+  },
+  {
+   "from": "note:hep-th_0501114",
+   "rel": "notes",
+   "to": "paper:hep-th/0501114"
   },
   {
    "from": "number:double-pulsar-ratio",

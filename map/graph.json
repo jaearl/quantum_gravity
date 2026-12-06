@@ -1377,6 +1377,11 @@
    "label": "Quantum Gravitational Corrections to the Nonrelativistic Scattering Potential of Two Masses",
    "kind": "note"
   },
+  "note:hep-th_0501114": {
+   "path": "sources/notes/hep-th_0501114.md",
+   "label": "Loop quantum gravity: an outside view",
+   "kind": "note"
+  },
   "number:double-pulsar-ratio": {
    "label": "Double pulsar orbital decay, observed over predicted",
    "kind": "number",
@@ -4527,7 +4532,8 @@
   "paper:hep-th/0501114": {
    "label": "Nicolai, Peeters & Zamaklar 2005, \"Loop quantum gravity: an outside view\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/hep-th_0501114.md"
   },
   "paper:hep-th/0502144": {
    "label": "Gruppuso 2005, \"Newton's law in an effective non commutative space-time\", J. Phys. A 38, 2039",
@@ -16220,6 +16226,16 @@
    "from": "note:hep-th_0211072",
    "rel": "uses",
    "to": "number:newton-quantum-coefficient"
+  },
+  {
+   "from": "note:hep-th_0501114",
+   "rel": "cites",
+   "to": "paper:hep-th/0501114"
+  },
+  {
+   "from": "note:hep-th_0501114",
+   "rel": "notes",
+   "to": "paper:hep-th/0501114"
   },
   {
    "from": "number:double-pulsar-ratio",
