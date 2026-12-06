@@ -75,6 +75,14 @@
   ],
   "published": "2007-10-09"
  },
+ "0710.3755": {
+  "title": "The Standard Model Higgs boson as the inflaton",
+  "authors": [
+   "F. L. Bezrukov",
+   "M. E. Shaposhnikov"
+  ],
+  "published": "2007-10-19"
+ },
  "0711.2797": {
   "title": "Emergent Gravity And The Cosmological Constant Problem",
   "authors": [
@@ -2024,6 +2032,13 @@
   ],
   "published": "2017-01-21"
  },
+ "1701.07665": {
+  "title": "Higgs Scalaron Mixed Inflation",
+  "authors": [
+   "Yohei Ema"
+  ],
+  "published": "2017-01-26"
+ },
  "1703.00024": {
   "title": "Subleading Soft Graviton Theorem for Loop Amplitudes",
   "authors": [
@@ -2836,6 +2851,13 @@
   ],
   "published": "2019-06-23"
  },
+ "1907.00993": {
+  "title": "Dynamical Emergence of Scalaron in Higgs Inflation",
+  "authors": [
+   "Yohei Ema"
+  ],
+  "published": "2019-07-01"
+ },
  "1907.03091": {
   "title": "Analytical model for gravitational-wave echoes from spinning remnants",
   "authors": [
@@ -2934,6 +2956,15 @@
    "Klaus Liegener"
   ],
   "published": "2020-02-03"
+ },
+ "2002.11739": {
+  "title": "Higgs Inflation as Nonlinear Sigma Model and Scalaron as its $σ$-meson",
+  "authors": [
+   "Yohei Ema",
+   "Kyohei Mukaida",
+   "Jorinde van de Vis"
+  ],
+  "published": "2020-02-26"
  },
  "2002.11761": {
   "title": "New Test of the Gravitational $1/r^2$ Law at Separations down to 52 $μ$m",

@@ -1360,6 +1360,12 @@
    "kind": "development"
   },
   {
+   "id": "development:zero-action-gravity/ringdown-kappa",
+   "path": "proposals/zero-action-gravity/development/ringdown-kappa.md",
+   "label": "zero-action-gravity: why κ, the 220 shift's coefficient, cannot be taken from the cubic form factors",
+   "kind": "development"
+  },
+  {
    "id": "development:zero-action-gravity/smooth-cutoff",
    "path": "proposals/zero-action-gravity/development/smooth-cutoff.md",
    "label": "zero-action-gravity: a smooth proper-time cut does not remove the spin-2 zero for the hidden-scalar content, and can for the Higgs option",
@@ -1790,6 +1796,12 @@
    "opened": true
   },
   {
+   "id": "paper:0710.3755",
+   "label": "Bezrukov & Shaposhnikov 2008, \"The Standard Model Higgs boson as the inflaton\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:0711.2797",
    "label": "Yang (2007), *Emergent Gravity And The Cosmological Constant Problem*",
    "kind": "paper",
@@ -2095,6 +2107,12 @@
    "label": "Bianchi, Ferrara & Kallosh 2009, \"Perturbative and Non-perturbative N = 8 supergravity\"",
    "kind": "paper",
    "opened": false
+  },
+  {
+   "id": "paper:0911.1168",
+   "label": "Barvinsky, Gusev, Zhytnikov & Vilkovisky 1993/2009, \"Covariant perturbation theory (IV). Third order in the curvature\"",
+   "kind": "paper",
+   "opened": true
   },
   {
    "id": "paper:0911.1299",
@@ -3229,6 +3247,12 @@
    "opened": true
   },
   {
+   "id": "paper:1701.07665",
+   "label": "Ema 2017, \"Higgs scalaron mixed inflation\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1703.00024",
    "label": "Sen 2017, \"Subleading Soft Graviton Theorem for Loop Amplitudes\"",
    "kind": "paper",
@@ -3669,6 +3693,12 @@
    "opened": true
   },
   {
+   "id": "paper:1907.00993",
+   "label": "Ema 2019, \"Dynamical emergence of scalaron in Higgs inflation\"",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:1907.03091",
    "label": "[M] Maggio, Testa, Bhagwat & Pani 2019",
    "kind": "paper",
@@ -3734,6 +3764,12 @@
    "label": "Dapor & Liegener 2020, \"Modifications to Gravitational Wave Equation from Canonical Quantum Gravity\"",
    "kind": "paper",
    "opened": true
+  },
+  {
+   "id": "paper:2002.11739",
+   "label": "Ema 2019, \"Dynamical emergence of scalaron in Higgs inflation\"",
+   "kind": "paper",
+   "opened": false
   },
   {
    "id": "paper:2002.11761",
@@ -3959,6 +3995,12 @@
    "opened": false
   },
   {
+   "id": "paper:2108.06824",
+   "label": "Calmet & Kuipers 2021, \"Quantum gravitational corrections to the entropy of a Schwarzschild black hole\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:2109.07096",
    "label": "Li & Ma 2021",
    "kind": "paper",
@@ -4027,6 +4069,12 @@
   {
    "id": "paper:2112.07961",
    "label": "Tristram et al. 2022",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:2201.05174",
+   "label": "Taylor, Breen & Ottewill 2022, \"A mode-sum prescription for the renormalized stress energy tensor on black hole spacetimes\"",
    "kind": "paper",
    "opened": true
   },
@@ -4359,6 +4407,12 @@
    "label": "Bellorín, Bórquez & Droguett 2024, \"Renormalization of the nonprojectable Hořava theory\"",
    "kind": "paper",
    "opened": false
+  },
+  {
+   "id": "paper:2405.13552",
+   "label": "Dubinsky 2024, \"Quantum gravitational corrections to the Schwarzschild spacetime and quasinormal frequencies\"",
+   "kind": "paper",
+   "opened": true
   },
   {
    "id": "paper:2406.03353",
@@ -5390,6 +5444,12 @@
    "opened": true
   },
   {
+   "id": "paper:hep-th/9404187",
+   "label": "Barvinsky, Gusev, Vilkovisky & Zhytnikov 1994, \"The one-loop effective action and trace anomaly in four dimensions\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:hep-th/9503016",
    "label": "Kabat 1995, \"Black hole entropy and entropy of entanglement\"",
    "kind": "paper",
@@ -5558,6 +5618,16 @@
    "requirements": {}
   },
   {
+   "id": "proposal:higgs-coupling-content",
+   "path": "proposals/higgs-coupling-content/proposal.md",
+   "label": "The Higgs curvature coupling that inflation needs is enough matter content for zero-action-gravity",
+   "kind": "proposal",
+   "type": "note",
+   "status": "speculative",
+   "outcome": "",
+   "requirements": {}
+  },
+  {
    "id": "proposal:kerr-surface-return",
    "path": "proposals/kerr-surface-return/proposal.md",
    "label": "Prompt tensor ringdown and a delayed return from a Kerr surface",
@@ -5581,6 +5651,16 @@
    "id": "proposal:one-length",
    "path": "proposals/one-length/proposal.md",
    "label": "One length: horizon entropy fixes how much Λ fluctuates in causal set theory",
+   "kind": "proposal",
+   "type": "note",
+   "status": "speculative",
+   "outcome": "",
+   "requirements": {}
+  },
+  {
+   "id": "proposal:proper-time-all-orders",
+   "path": "proposals/proper-time-all-orders/proposal.md",
+   "label": "Every loop cut in proper time: a rule that is finite at every order, and where it could fail",
    "kind": "proposal",
    "type": "note",
    "status": "speculative",
@@ -6180,6 +6260,38 @@
    "text": "The project checker was not run; the block runs in my own script."
   },
   {
+   "id": "question:development:zero-action-gravity/ringdown-kappa#1",
+   "label": "Not done: κ_response; the photon's and the Weyl fermion's stress tensors (Jensen & Ottewill and others computed them; not opened); the Unruh state; the sign...",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/ringdown-kappa.md",
+   "section": "What was tried and not done",
+   "text": "Not done: κ_response; the photon's and the Weyl fermion's stress tensors (Jensen & Ottewill and others computed them; not opened); the Unruh state; the sign of κ_static."
+  },
+  {
+   "id": "question:development:zero-action-gravity/ringdown-kappa#2",
+   "label": "Not opened: [2] beyond its introduction; Page 1982; York 1985; Candelas 1980. Step 5 rests on a formula from memory and is an estimate.",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/ringdown-kappa.md",
+   "section": "What was tried and not done",
+   "text": "Not opened: [2] beyond its introduction; Page 1982; York 1985; Candelas 1980. Step 5 rests on a formula from memory and is an estimate."
+  },
+  {
+   "id": "question:development:zero-action-gravity/ringdown-kappa#3",
+   "label": "Searched for the 220 shift from the semiclassical stress tensor of a neutral hole: found only test-field modes on corrected metrics [5] and charged cases (ar...",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/ringdown-kappa.md",
+   "section": "What was tried and not done",
+   "text": "Searched for the 220 shift from the semiclassical stress tensor of a neutral hole: found only test-field modes on corrected metrics [5] and charged cases (arXiv:0902.1487, 1006.3802, seen in results, not opened)."
+  },
+  {
+   "id": "question:development:zero-action-gravity/ringdown-kappa#4",
+   "label": "The project checker was not run; the block runs in my own script.",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/ringdown-kappa.md",
+   "section": "What was tried and not done",
+   "text": "The project checker was not run; the block runs in my own script."
+  },
+  {
    "id": "question:development:zero-action-gravity/smooth-cutoff#1",
    "label": "The metric's share is kept local and assumed to scale with c₁; its form factor is not computed.",
    "kind": "question",
@@ -6572,6 +6684,38 @@
    "text": "The operator becoming relevant in better truncations, adding a free parameter."
   },
   {
+   "id": "question:proposal:higgs-coupling-content#1",
+   "label": "Field values at the cutoff. At horizon exit the Higgs field is 9.4M_P/√ξ_h [1], which is 1.5/ℓ, so the W and top masses are near half the cutoff. Every kerne...",
+   "kind": "question",
+   "path": "proposals/higgs-coupling-content/proposal.md",
+   "section": "What would kill it",
+   "text": "Field values at the cutoff. At horizon exit the Higgs field is 9.4M_P/√ξ_h [1], which is 1.5/ℓ, so the W and top masses are near half the cutoff. Every kernel used here is for massless fields on flat space. If the induced action at those field values has no plateau, the mechanism fails. This is the main gap."
+  },
+  {
+   "id": "question:proposal:higgs-coupling-content#2",
+   "label": "A measured tensor-to-scalar ratio above 0.01, or a spectral index excluding 0.96 to 0.97.",
+   "kind": "question",
+   "path": "proposals/higgs-coupling-content/proposal.md",
+   "section": "What would kill it",
+   "text": "A measured tensor-to-scalar ratio above 0.01, or a spectral index excluding 0.96 to 0.97."
+  },
+  {
+   "id": "question:proposal:higgs-coupling-content#3",
+   "label": "A demonstration that the resonance of step 2, which is broad here, does not restore unitarity as [2] and [3] find for the scalaron.",
+   "kind": "question",
+   "path": "proposals/higgs-coupling-content/proposal.md",
+   "section": "What would kill it",
+   "text": "A demonstration that the resonance of step 2, which is broad here, does not restore unitarity as [2] and [3] find for the scalaron."
+  },
+  {
+   "id": "question:proposal:higgs-coupling-content#4",
+   "label": "Any kill condition of zero-action-gravity itself.",
+   "kind": "question",
+   "path": "proposals/higgs-coupling-content/proposal.md",
+   "section": "What would kill it",
+   "text": "Any kill condition of zero-action-gravity itself."
+  },
+  {
    "id": "question:proposal:log-neutral-spectrum#1",
    "label": "Ensemble dependence. The −3 belongs to one ensemble. If no ensemble is physically preferred, the \"zero\" is a convention and the idea is empty. A different, e...",
    "kind": "question",
@@ -6658,6 +6802,38 @@
    "path": "proposals/one-length/proposal.md",
    "section": "What would kill it",
    "text": "A different entropy count. [10] says other molecule definitions change the area coefficient by a factor of order one; that isn't 160."
+  },
+  {
+   "id": "question:proposal:proper-time-all-orders#1",
+   "label": "The symmetry of the fluctuations. Cutting each line breaks the Ward identities of the quantum field beyond one loop in gauge theories generally (from memory)...",
+   "kind": "question",
+   "path": "proposals/proper-time-all-orders/proposal.md",
+   "section": "What would kill it",
+   "text": "The symmetry of the fluctuations. Cutting each line breaks the Ward identities of the quantum field beyond one loop in gauge theories generally (from memory). If the two-loop self-energy of the induced graviton is not transverse, the rule is inconsistent."
+  },
+  {
+   "id": "question:proposal:proper-time-all-orders#2",
+   "label": "Unitarity. The sharp cut gives the kernels a zero just above the cutoff (development/kernel-poles-g16.md); a smooth cut moves it (smooth-cutoff.md) at the pr...",
+   "kind": "question",
+   "path": "proposals/proper-time-all-orders/proposal.md",
+   "section": "What would kill it",
+   "text": "Unitarity. The sharp cut gives the kernels a zero just above the cutoff (development/kernel-poles-g16.md); a smooth cut moves it (smooth-cutoff.md) at the price of a function's worth of inputs."
+  },
+  {
+   "id": "question:proposal:proper-time-all-orders#3",
+   "label": "Dependence on the split into background and fluctuation, or on the choice of Δ, at two loops.",
+   "kind": "question",
+   "path": "proposals/proper-time-all-orders/proposal.md",
+   "section": "What would kill it",
+   "text": "Dependence on the split into background and fluctuation, or on the choice of Δ, at two loops."
+  },
+  {
+   "id": "question:proposal:proper-time-all-orders#4",
+   "label": "An expansion parameter of 0.65 that does not converge for the hidden-scalar content.",
+   "kind": "question",
+   "path": "proposals/proper-time-all-orders/proposal.md",
+   "section": "What would kill it",
+   "text": "An expansion parameter of 0.65 that does not converge for the hidden-scalar content."
   },
   {
    "id": "question:proposal:ringdown-one-loop-constant#1",
@@ -7069,35 +7245,35 @@
   },
   {
    "id": "question:scorecard:zero-action-gravity/kerr-ringdown#1",
-   "label": "To partial: the 220 mode's δf and δτ for Schwarzschild from the induced kernels. This needs the strong-field solution, the perturbation equation with the non...",
+   "label": "To partial: κ, that is the 220 mode's δf and δτ for Schwarzschild from the non-local form factors cubic in curvature, for the fields light at the hole only (...",
    "kind": "question",
    "path": "proposals/zero-action-gravity/scorecard/kerr-ringdown.md",
    "section": "What would change the verdict",
-   "text": "To partial: the 220 mode's δf and δτ for Schwarzschild from the induced kernels. This needs the strong-field solution, the perturbation equation with the non-local kernel, and the terms cubic in curvature, which the proposal does not have; it would fix the order-one factor that development/kerr.md leaves open."
+   "text": "To partial: κ, that is the 220 mode's δf and δτ for Schwarzschild from the non-local form factors cubic in curvature, for the fields light at the hole only (development/ringdown-220.md, \"What it changes\"; task 3337)."
   },
   {
    "id": "question:scorecard:zero-action-gravity/kerr-ringdown#2",
-   "label": "Then: the spin-dependent part of the exterior correction, for Kerr.",
+   "label": "Then: the same for Kerr.",
    "kind": "question",
    "path": "proposals/zero-action-gravity/scorecard/kerr-ringdown.md",
    "section": "What would change the verdict",
-   "text": "Then: the spin-dependent part of the exterior correction, for Kerr."
+   "text": "Then: the same for Kerr."
   },
   {
    "id": "question:scorecard:zero-action-gravity/kerr-ringdown#3",
-   "label": "Also open: the spin-0 term under the unimodular rule (it is derived only if the scalar mode propagates as in f(R) gravity); the metric's own loop; the area t...",
+   "label": "Also open: the metric's own loop; the area theorem with the effective stress tensor of the induced terms. The spin-0 conditional of kerr.md drops out at this...",
    "kind": "question",
    "path": "proposals/zero-action-gravity/scorecard/kerr-ringdown.md",
    "section": "What would change the verdict",
-   "text": "Also open: the spin-0 term under the unimodular rule (it is derived only if the scalar mode propagates as in f(R) gravity); the metric's own loop; the area theorem with the effective stress tensor of the curvature-squared terms."
+   "text": "Also open: the metric's own loop; the area theorem with the effective stress tensor of the induced terms. The spin-0 conditional of kerr.md drops out at this order."
   },
   {
    "id": "question:scorecard:zero-action-gravity/kerr-ringdown#4",
-   "label": "To in-tension: a horizon-scale effect not suppressed by (ℓ_P/r)², such as an instability of Kerr under the non-local terms, or superradiant clouds of hidden...",
+   "label": "To in-tension: a horizon-scale effect not suppressed by (ℓ_P/GM)², such as an instability of the hole under the non-local terms, or superradiant clouds of hi...",
    "kind": "question",
    "path": "proposals/zero-action-gravity/scorecard/kerr-ringdown.md",
    "section": "What would change the verdict",
-   "text": "To in-tension: a horizon-scale effect not suppressed by (ℓ_P/r)², such as an instability of Kerr under the non-local terms, or superradiant clouds of hidden scalars with masses near 10⁻¹² eV, which the content condition does not exclude."
+   "text": "To in-tension: a horizon-scale effect not suppressed by (ℓ_P/GM)², such as an instability of the hole under the non-local terms, or superradiant clouds of hidden scalars with masses near 10⁻¹² eV, which the content condition does not exclude."
   },
   {
    "id": "question:scorecard:zero-action-gravity/lorentz-violation-photons#1",
@@ -15418,6 +15594,11 @@
   {
    "from": "development:zero-action-gravity/kerr",
    "rel": "bears-on",
+   "to": "development:zero-action-gravity/ringdown-220"
+  },
+  {
+   "from": "development:zero-action-gravity/kerr",
+   "rel": "bears-on",
    "to": "scorecard:zero-action-gravity/kerr-ringdown"
   },
   {
@@ -15797,6 +15978,91 @@
   },
   {
    "from": "development:zero-action-gravity/ringdown-220",
+   "rel": "refers",
+   "to": "test:kerr-ringdown"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-kappa",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/ringdown-220"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-kappa",
+   "rel": "bears-on",
+   "to": "file:proposals/zero-action-gravity/requirements.md"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-kappa",
+   "rel": "bears-on",
+   "to": "requirement:3"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-kappa",
+   "rel": "bears-on",
+   "to": "scorecard:zero-action-gravity/kerr-ringdown"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-kappa",
+   "rel": "bears-on",
+   "to": "test:kerr-ringdown"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-kappa",
+   "rel": "cites",
+   "to": "paper:0911.1168"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-kappa",
+   "rel": "cites",
+   "to": "paper:2108.06824"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-kappa",
+   "rel": "cites",
+   "to": "paper:2201.05174"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-kappa",
+   "rel": "cites",
+   "to": "paper:2405.13552"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-kappa",
+   "rel": "cites",
+   "to": "paper:hep-th/9404187"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-kappa",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-kappa",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/ringdown-kappa#1"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-kappa",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/ringdown-kappa#2"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-kappa",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/ringdown-kappa#3"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-kappa",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/ringdown-kappa#4"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-kappa",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/ringdown-220"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-kappa",
    "rel": "refers",
    "to": "test:kerr-ringdown"
   },
@@ -17131,6 +17397,56 @@
    "to": "number:two-loop-coefficient"
   },
   {
+   "from": "proposal:higgs-coupling-content",
+   "rel": "cites",
+   "to": "paper:0710.3755"
+  },
+  {
+   "from": "proposal:higgs-coupling-content",
+   "rel": "cites",
+   "to": "paper:1701.07665"
+  },
+  {
+   "from": "proposal:higgs-coupling-content",
+   "rel": "cites",
+   "to": "paper:1907.00993"
+  },
+  {
+   "from": "proposal:higgs-coupling-content",
+   "rel": "cites",
+   "to": "paper:2002.11739"
+  },
+  {
+   "from": "proposal:higgs-coupling-content",
+   "rel": "raises",
+   "to": "question:proposal:higgs-coupling-content#1"
+  },
+  {
+   "from": "proposal:higgs-coupling-content",
+   "rel": "raises",
+   "to": "question:proposal:higgs-coupling-content#2"
+  },
+  {
+   "from": "proposal:higgs-coupling-content",
+   "rel": "raises",
+   "to": "question:proposal:higgs-coupling-content#3"
+  },
+  {
+   "from": "proposal:higgs-coupling-content",
+   "rel": "raises",
+   "to": "question:proposal:higgs-coupling-content#4"
+  },
+  {
+   "from": "proposal:higgs-coupling-content",
+   "rel": "refers",
+   "to": "file:proposals/zero-action-gravity/requirements.md"
+  },
+  {
+   "from": "proposal:higgs-coupling-content",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
    "from": "proposal:kerr-surface-return",
    "rel": "cites",
    "to": "paper:1612.00266"
@@ -17334,6 +17650,31 @@
    "from": "proposal:one-length",
    "rel": "refers",
    "to": "test:entropy-bounds"
+  },
+  {
+   "from": "proposal:proper-time-all-orders",
+   "rel": "raises",
+   "to": "question:proposal:proper-time-all-orders#1"
+  },
+  {
+   "from": "proposal:proper-time-all-orders",
+   "rel": "raises",
+   "to": "question:proposal:proper-time-all-orders#2"
+  },
+  {
+   "from": "proposal:proper-time-all-orders",
+   "rel": "raises",
+   "to": "question:proposal:proper-time-all-orders#3"
+  },
+  {
+   "from": "proposal:proper-time-all-orders",
+   "rel": "raises",
+   "to": "question:proposal:proper-time-all-orders#4"
+  },
+  {
+   "from": "proposal:proper-time-all-orders",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
   },
   {
    "from": "proposal:ringdown-one-loop-constant",
@@ -18261,6 +18602,26 @@
    "to": "proposal:zero-action-gravity"
   },
   {
+   "from": "question:development:zero-action-gravity/ringdown-kappa#1",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/ringdown-kappa#2",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/ringdown-kappa#3",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/ringdown-kappa#4",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
    "from": "question:development:zero-action-gravity/smooth-cutoff#1",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
@@ -18593,7 +18954,7 @@
   {
    "from": "question:scorecard:zero-action-gravity/kerr-ringdown#1",
    "rel": "refers",
-   "to": "development:zero-action-gravity/kerr"
+   "to": "development:zero-action-gravity/ringdown-220"
   },
   {
    "from": "question:scorecard:zero-action-gravity/kerr-ringdown#2",
@@ -19347,6 +19708,11 @@
   },
   {
    "from": "scorecard:zero-action-gravity/kerr-ringdown",
+   "rel": "cites",
+   "to": "paper:1704.00261"
+  },
+  {
+   "from": "scorecard:zero-action-gravity/kerr-ringdown",
    "rel": "of",
    "to": "proposal:zero-action-gravity"
   },
@@ -19378,7 +19744,7 @@
   {
    "from": "scorecard:zero-action-gravity/kerr-ringdown",
    "rel": "refers",
-   "to": "development:zero-action-gravity/kerr"
+   "to": "development:zero-action-gravity/ringdown-220"
   },
   {
    "from": "scorecard:zero-action-gravity/kerr-ringdown",
