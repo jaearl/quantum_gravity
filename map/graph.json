@@ -1322,6 +1322,11 @@
    "label": "Constraints on emergent gravity",
    "kind": "note"
   },
+  "note:0905.4082": {
+   "path": "sources/notes/0905.4082.md",
+   "label": "LQG propagator from the new spin foams",
+   "kind": "note"
+  },
   "note:1002.4618": {
    "path": "sources/notes/1002.4618.md",
    "label": "Coupling a Point-Like Mass to Quantum Gravity with Causal Dynamical Triangulations",
@@ -1776,7 +1781,8 @@
   "paper:0905.4082": {
    "label": "Bianchi, Magliaro & Perini 2009, \"LQG propagator from the new spin foams\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/0905.4082.md"
   },
   "paper:0906.3046": {
    "label": "Blas, Pujolàs & Sibiryakov 2009",
@@ -16022,6 +16028,16 @@
    "from": "note:0904.0453",
    "rel": "refers",
    "to": "proposal:ww-asymptotic-safety"
+  },
+  {
+   "from": "note:0905.4082",
+   "rel": "cites",
+   "to": "paper:0905.4082"
+  },
+  {
+   "from": "note:0905.4082",
+   "rel": "notes",
+   "to": "paper:0905.4082"
   },
   {
    "from": "note:1002.4618",
