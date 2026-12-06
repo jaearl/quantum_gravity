@@ -6412,6 +6412,20 @@
    "section": "What would change the verdict",
    "text": "To in-tension: attack 3410 finding that the prescription spoils locality of counterterms at two loops."
   },
+  "question:scorecard:quadratic-gravity-fakeon/weinberg-witten#1": {
+   "label": "To partial: the Ward identities of diffeomorphism invariance checked at one loop with the purely-virtual rule, from a source or a development file.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/weinberg-witten.md",
+   "section": "What would change the verdict",
+   "text": "To partial: the Ward identities of diffeomorphism invariance checked at one loop with the purely-virtual rule, from a source or a development file."
+  },
+  "question:scorecard:quadratic-gravity-fakeon/weinberg-witten#2": {
+   "label": "To in-tension: attack 3410 finding that the prescription breaks them.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/weinberg-witten.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: attack 3410 finding that the prescription breaks them."
+  },
   "question:scorecard:zero-action-gravity/bh-entropy#1": {
    "label": "Up to reproduces: the unimodular metric determinants evaluated on the cone giving −16; and a state space in which the contact terms are counted (edge modes),...",
    "kind": "question",
@@ -6869,6 +6883,12 @@
    "label": "quadratic-gravity-fakeon x two-loop-divergence",
    "kind": "scorecard",
    "verdict": "partial"
+  },
+  "scorecard:quadratic-gravity-fakeon/weinberg-witten": {
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/weinberg-witten.md",
+   "label": "quadratic-gravity-fakeon x weinberg-witten",
+   "kind": "scorecard",
+   "verdict": "consistent"
   },
   "scorecard:zero-action-gravity/bh-entropy": {
    "path": "proposals/zero-action-gravity/scorecard/bh-entropy.md",
@@ -18877,6 +18897,16 @@
    "to": "proposal:quadratic-gravity-fakeon"
   },
   {
+   "from": "question:scorecard:quadratic-gravity-fakeon/weinberg-witten#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:scorecard:quadratic-gravity-fakeon/weinberg-witten#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
    "from": "question:scorecard:zero-action-gravity/bh-entropy#1",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
@@ -19645,6 +19675,56 @@
    "from": "scorecard:quadratic-gravity-fakeon/two-loop-divergence",
    "rel": "refers",
    "to": "test:two-loop-divergence"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/weinberg-witten",
+   "rel": "cites",
+   "to": "paper:1704.07728"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/weinberg-witten",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/weinberg-witten",
+   "rel": "on",
+   "to": "test:weinberg-witten"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/weinberg-witten",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/weinberg-witten#1"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/weinberg-witten",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/weinberg-witten#2"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/weinberg-witten",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/weinberg-witten",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/weinberg-witten",
+   "rel": "refers",
+   "to": "scorecard:quadratic-gravity-fakeon/graviton-spin2"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/weinberg-witten",
+   "rel": "refers",
+   "to": "synthesis:weinberg-witten"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/weinberg-witten",
+   "rel": "refers",
+   "to": "test:weinberg-witten"
   },
   {
    "from": "scorecard:zero-action-gravity/bh-entropy",
