@@ -18,13 +18,13 @@ Counts of structures that straddle a horizon are proportional to its area. Dou a
 - **Dimension:** [1] computed exactly only for two-dimensional reductions, with π²/6 links each time, for an equilibrium and a collapsing hole; the four-dimensional area law was argued.
 - **Four dimensions:** [4] fits a coefficient of 0.1757 ± 0.0004 for links in discreteness units, neglecting curvature corrections, from sets of over a million points.
 - **Universality:** [2]'s result holds for black hole, cosmological and Rindler horizons alike.
-- **Entanglement entropy:** for a scalar field on a causal set it follows a volume law; an area law appears only after truncating the spectrum, in two dimensions [6] and for de Sitter horizons in two and four [7].
+- **Entanglement entropy:** for a scalar field on a causal set it follows a volume law (also in 3+1 and for massive fields [6, App. C]); an area law appears only after truncating the spectrum, in two dimensions [6] and for de Sitter horizons in two and four [7].
 - **Rotating or charged holes:** none found in these sources.
 
 ## Disputes
 - **Links:** [5] describes the failure of the links proposal above 1+1 dimensions, and says simple changes cannot save it.
 - **Null surfaces:** [3] argues that the molecules of [2], extended to null surfaces, fail to give a local entropy in curved space. [5] accepts this if one accepts [3], and still finds the spacelike version promising.
 - **Interpretation:** [5] says all proposals share the weakness of being purely kinematical.
-- **The truncation** in [6, 7] is imposed to obtain the area law; [7] compares schemes using that as the criterion.
+- **The truncation** in [6, 7] removes modes below a discreteness scale (λ̃ ~ √N/4π in 1+1) and then reproduces the continuum logarithm with its coefficient 1/3 [6, Sec. 3]; [7] compares schemes using the area law as the criterion. (Corrected 6 December 2026 after codinhood's source check, task 3328.)
 
 Searched 30 November 2026.
