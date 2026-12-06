@@ -117,7 +117,7 @@
    "source": "proposals/zero-action-gravity/proposal.md",
    "files": "proposals/zero-action-gravity/",
    "patterns": ["(?P<v>\\d+) to (?P<w>\\d+) hidden"],
-   "historical": {"51": "development/smooth-cutoff.md: lower end of the range with ℓ defined through G and the smooth weight", "70": "development/smooth-cutoff.md: upper end of that range, and the 70-scalar content of hidden-scalars.md"}
+   "historical": {"51": "development/smooth-cutoff.md: lower end of the range with ℓ defined through G and the smooth weight", "70": "development/smooth-cutoff.md: upper end of that range, and the 70-scalar content of hidden-scalars.md", "72": "development/metric-form-factor.md: lower end with the metric's own Weyl kernel, over four off-shell continuations", "174": "development/metric-form-factor.md: upper end of that range"}
   }
  ]
 }
