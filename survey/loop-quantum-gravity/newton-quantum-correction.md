@@ -3,7 +3,7 @@
 - verdict: consistent
 
 ## Basis
-I found no calculation of 41/(10π), or of any definite coefficient, from loop quantum gravity or spin foams. The closest work studied area correlations in the older Barrett–Crane model. Its next-to-leading term goes as 1/j₀² (area ∝ j₀), which the authors call a consistent scaling with the quantum term of the Newton force [1]. They add that they are "far from" the real calculation, which needs matter, more than one 4-simplex and a dynamical boundary state. No conflict is known. I chose `consistent` rather than `not-addressed` because the correction has been discussed, but the support is weak.
+I found no calculation of 41/(10π), or of any definite coefficient, from loop quantum gravity or spin foams. The closest work studied area correlations in the older Barrett–Crane model. Its next-to-leading term goes as 1/j₀² (area ∝ j₀), which the authors tentatively call ("we might say") a consistent scaling with the quantum term of the Newton force; its coefficient depends on the measure, the leading one does not [1, Secs. I, IV]. They add that they are "far from" the real calculation, which needs matter, more than one 4-simplex and a dynamical boundary state. No conflict is known. I chose `consistent` rather than `not-addressed` because the correction has been discussed, but the support is weak.
 
 ## Sources
 1. Christensen, Khavkine, Livine & Speziale 2009, "Sub-leading asymptotic behaviour of area correlations in the Barrett-Crane model", arXiv:0908.4476v1, Secs. I, IV, Eqs. 13–14. **Opened** in part.
