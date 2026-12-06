@@ -7191,11 +7191,11 @@
   },
   {
    "id": "question:proposal:zero-action-gravity#7",
-   "label": "Primordial tensor modes detected near the present bound, together with evidence that the hidden scalars are light.",
+   "label": "Primordial tensor modes at r > 0.005 with a hidden scalar found above 1.3 × 10⁻¹⁶ eV (isocurvature.md).",
    "kind": "question",
    "path": "proposals/zero-action-gravity/proposal.md",
    "section": "What would kill it",
-   "text": "Primordial tensor modes detected near the present bound, together with evidence that the hidden scalars are light."
+   "text": "Primordial tensor modes at r > 0.005 with a hidden scalar found above 1.3 × 10⁻¹⁶ eV (isocurvature.md)."
   },
   {
    "id": "question:proposal:zero-action-gravity#8",
