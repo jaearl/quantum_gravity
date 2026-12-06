@@ -9189,6 +9189,33 @@
    "text": "Pending attacks (tasks 3696, 3697): 3697 (the fixed point beyond the truncation, where θ₁ and θ₂ come from) bears on item 1; 3696 does not bear on this cell."
   },
   {
+   "id": "question:scorecard:fixed-point-standard-model/entropy-bounds#1",
+   "label": "To consistent: a development file showing the bound in the regime of rule 4 and answering the scaling objection above k_tr.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/entropy-bounds.md",
+   "section": "What would change the verdict",
+   "text": "To consistent: a development file showing the bound in the regime of rule 4 and answering the scaling objection above k_tr."
+  },
+  {
+   "id": "question:scorecard:fixed-point-standard-model/entropy-bounds#2",
+   "label": "To in-tension or contested: an accepted attack applying the scaling objection to this framework.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/entropy-bounds.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension or contested: an accepted attack applying the scaling objection to this framework."
+  },
+  {
+   "id": "question:scorecard:fixed-point-standard-model/entropy-bounds#3",
+   "label": "Pending attacks (tasks 3696, 3697): 3697 bears on every cell; 3696 does not bear on this one.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/entropy-bounds.md",
+   "section": "What would change the verdict",
+   "text": "Pending attacks (tasks 3696, 3697): 3697 bears on every cell; 3696 does not bear on this one."
+  },
+  {
    "id": "question:scorecard:fixed-point-standard-model/equivalence-principle#1",
    "label": "To partial: the fixed-point values of the leading non-minimal gravity–matter couplings with Standard Model matter, and the η they imply for Ti and Pt.",
    "kind": "question",
@@ -10332,6 +10359,13 @@
    "label": "fixed-point-standard-model x cosmological-constant",
    "kind": "scorecard",
    "verdict": "consistent"
+  },
+  {
+   "id": "scorecard:fixed-point-standard-model/entropy-bounds",
+   "path": "proposals/fixed-point-standard-model/scorecard/entropy-bounds.md",
+   "label": "fixed-point-standard-model x entropy-bounds",
+   "kind": "scorecard",
+   "verdict": "not-addressed"
   },
   {
    "id": "scorecard:fixed-point-standard-model/equivalence-principle",
@@ -24350,6 +24384,21 @@
    "to": "proposal:fixed-point-standard-model"
   },
   {
+   "from": "question:scorecard:fixed-point-standard-model/entropy-bounds#1",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/entropy-bounds#2",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/entropy-bounds#3",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
    "from": "question:scorecard:fixed-point-standard-model/equivalence-principle#1",
    "rel": "on",
    "to": "proposal:fixed-point-standard-model"
@@ -25673,6 +25722,56 @@
    "from": "scorecard:fixed-point-standard-model/cosmological-constant",
    "rel": "refers",
    "to": "test:cosmological-constant"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/entropy-bounds",
+   "rel": "of",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/entropy-bounds",
+   "rel": "on",
+   "to": "test:entropy-bounds"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/entropy-bounds",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/entropy-bounds#1"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/entropy-bounds",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/entropy-bounds#2"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/entropy-bounds",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/entropy-bounds#3"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/entropy-bounds",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/entropy-bounds"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/entropy-bounds",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/entropy-bounds",
+   "rel": "refers",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/entropy-bounds",
+   "rel": "refers",
+   "to": "synthesis:entropy-bounds"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/entropy-bounds",
+   "rel": "refers",
+   "to": "test:entropy-bounds"
   },
   {
    "from": "scorecard:fixed-point-standard-model/equivalence-principle",
