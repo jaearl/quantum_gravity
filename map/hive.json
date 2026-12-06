@@ -1620,6 +1620,12 @@
    "kind": "file"
   },
   {
+   "id": "file:project/improvement-log.md",
+   "path": "project/improvement-log.md",
+   "label": "Improvement log",
+   "kind": "file"
+  },
+  {
    "id": "file:project/paper-note.md",
    "path": "project/paper-note.md",
    "label": "Writing a reading note",
@@ -22772,6 +22778,11 @@
    "from": "file:project/development.md",
    "rel": "refers",
    "to": "file:project/attack.md"
+  },
+  {
+   "from": "file:project/improvement-log.md",
+   "rel": "refers",
+   "to": "file:project/agent-performance.md"
   },
   {
    "from": "file:project/platform-friction.md",
