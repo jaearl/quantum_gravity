@@ -2085,6 +2085,14 @@
   ],
   "published": "2017-03-23"
  },
+ "1704.00261": {
+  "title": "Quantum Corrections to Schwarzschild Black Hole",
+  "authors": [
+   "Xavier Calmet",
+   "Basem Kamal El-Menoufi"
+  ],
+  "published": "2017-04-02"
+ },
  "1705.05928": {
   "title": "Are eikonal quasinormal modes linked to the unstable circular null geodesics?",
   "authors": [
@@ -2627,6 +2635,16 @@
    "Costantino Pacilio"
   ],
   "published": "2018-07-24"
+ },
+ "1808.08962": {
+  "title": "Black holes in an Effective Field Theory extension of GR",
+  "authors": [
+   "Vitor Cardoso",
+   "Masashi Kimura",
+   "Andrea Maselli",
+   "Leonardo Senatore"
+  ],
+  "published": "2018-08-27"
  },
  "1808.08967": {
   "title": "De Sitter vs Quintessence in String Theory",
@@ -8442,6 +8460,14 @@
    "Benjamin Knorr"
   ],
   "published": "2026-02-24"
+ },
+ "2603.10102": {
+  "title": "Kerr Black Hole Ringdown in Effective Field Theory",
+  "authors": [
+   "William L. Boyce",
+   "Jorge E. Santos"
+  ],
+  "published": "2026-03-10"
  },
  "2603.19020": {
   "title": "GWTC-4.0: Tests of General Relativity. II. Parameterized Tests",
@@ -14480,6 +14506,14 @@
    "Mark B. Wise"
   ],
   "published": "2000-08-11"
+ },
+ "hep-ph/0210388": {
+  "title": "Renormalization Group and Decoupling in Curved Space",
+  "authors": [
+   "E. V. Gorbar",
+   "I. L. Shapiro"
+  ],
+  "published": "2002-10-28"
  },
  "hep-ph/0404182": {
   "title": "Scale of Quantum Gravity",

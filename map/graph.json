@@ -1155,6 +1155,11 @@
    "label": "zero-action-gravity: the 220 mode's shift, what is published and what it gives",
    "kind": "development"
   },
+  "development:zero-action-gravity/smooth-cutoff": {
+   "path": "proposals/zero-action-gravity/development/smooth-cutoff.md",
+   "label": "zero-action-gravity: a smooth proper-time cut does not remove the spin-2 zero for the hidden-scalar content, and can for the Higgs option",
+   "kind": "development"
+  },
   "development:zero-action-gravity/soft-factor": {
    "path": "proposals/zero-action-gravity/development/soft-factor.md",
    "label": "The soft-graviton factor with the induced propagator, for zero-action-gravity",
@@ -1168,6 +1173,11 @@
   "development:zero-action-gravity/superradiance": {
    "path": "proposals/zero-action-gravity/development/superradiance.md",
    "label": "Black-hole superradiance and the hidden scalars of zero-action-gravity",
+   "kind": "development"
+  },
+  "development:zero-action-gravity/two-metrics": {
+   "path": "proposals/zero-action-gravity/development/two-metrics.md",
+   "label": "zero-action-gravity: rule 2 with two metrics gives parallel worlds, and the Standard Model cannot have one to itself",
    "kind": "development"
   },
   "development:zero-action-gravity/unitarity": {
@@ -2092,7 +2102,7 @@
    "opened": false
   },
   "paper:1203.2034": {
-   "label": "From Codello-Zanusso, \"On the non-local heat kernel expansion\"",
+   "label": "`proposals/zero-action-gravity/proposal.md` (revision 4; its source [14], Codello & Zanusso 2012",
    "kind": "paper",
    "opened": true
   },
@@ -3828,6 +3838,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:2603.10102": {
+   "label": "Boyce & Santos 2026, \"Kerr black hole ringdown in effective field theory\"",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:2603.19020": {
    "label": "LIGO–Virgo–KAGRA 2026, \"GWTC-4.0: Tests of General Relativity. II\"",
    "kind": "paper",
@@ -4225,6 +4240,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:hep-ph/0210388": {
+   "label": "Gorbar & Shapiro 2003",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:hep-ph/0404182": {
    "label": "Han & Willenbrock 2005, \"Scale of quantum gravity\"",
    "kind": "paper",
@@ -4284,6 +4304,11 @@
    "label": "Maldacena & Núñez 2000",
    "kind": "paper",
    "opened": false
+  },
+  "paper:hep-th/0007220": {
+   "label": "Boulanger, Damour, Gualtieri & Henneaux 2000, \"Inconsistency of interacting, multi-graviton theories\"",
+   "kind": "paper",
+   "opened": true
   },
   "paper:hep-th/0008089": {
    "label": "Moffat 2000, \"Perturbative Noncommutative Quantum Gravity\"",
@@ -4651,6 +4676,15 @@
   "proposal:one-length": {
    "path": "proposals/one-length/proposal.md",
    "label": "One length: horizon entropy fixes how much Λ fluctuates in causal set theory",
+   "kind": "proposal",
+   "type": "note",
+   "status": "speculative",
+   "outcome": "",
+   "requirements": {}
+  },
+  "proposal:ringdown-one-loop-constant": {
+   "path": "proposals/ringdown-one-loop-constant/proposal.md",
+   "label": "The ringdown constant: a parameter-free quantum correction to a black hole's tone",
    "kind": "proposal",
    "type": "note",
    "status": "speculative",
@@ -5097,6 +5131,41 @@
    "section": "What was tried and not done",
    "text": "The project checker was not run; the block runs in my own script."
   },
+  "question:development:zero-action-gravity/smooth-cutoff#1": {
+   "label": "The metric's share is kept local and assumed to scale with c₁; its form factor is not computed.",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/smooth-cutoff.md",
+   "section": "What was tried and not done",
+   "text": "The metric's share is kept local and assumed to scale with c₁; its form factor is not computed."
+  },
+  "question:development:zero-action-gravity/smooth-cutoff#2": {
+   "label": "No search of the complex plane beyond the two pairs given.",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/smooth-cutoff.md",
+   "section": "What was tried and not done",
+   "text": "No search of the complex plane beyond the two pairs given."
+  },
+  "question:development:zero-action-gravity/smooth-cutoff#3": {
+   "label": "For family B the timelike series converges only below the first regulator threshold; enough for pair mass up to 1/ℓ.",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/smooth-cutoff.md",
+   "section": "What was tried and not done",
+   "text": "For family B the timelike series converges only below the first regulator threshold; enough for pair mass up to 1/ℓ."
+  },
+  "question:development:zero-action-gravity/smooth-cutoff#4": {
+   "label": "Not tried: weights that change sign; regulators that are not functions of proper time.",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/smooth-cutoff.md",
+   "section": "What was tried and not done",
+   "text": "Not tried: weights that change sign; regulators that are not functions of proper time."
+  },
+  "question:development:zero-action-gravity/smooth-cutoff#5": {
+   "label": "kernel_poles.py and qg were read, not run; the numbers and the block run in my own scripts (block: about 3 s). The project checker was not run.",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/smooth-cutoff.md",
+   "section": "What was tried and not done",
+   "text": "kernel_poles.py and qg were read, not run; the numbers and the block run in my own scripts (block: about 3 s). The project checker was not run."
+  },
   "question:development:zero-action-gravity/soft-factor#1": {
    "label": "Not done: the metric's own loop in the propagator and vertex; massive lines; the subleading soft terms, which loops do change [1]; an S-matrix definition in...",
    "kind": "question",
@@ -5187,6 +5256,34 @@
    "path": "proposals/zero-action-gravity/development/superradiance.md",
    "section": "Not done",
    "text": "[E]'s Eq. 57 (the number of quanta to spin a hole down) was read only in a summary; the \"of order 10² e-foldings\" also follows the reviewer's reading."
+  },
+  "question:development:zero-action-gravity/two-metrics#1": {
+   "label": "Step 4's mass, sign and mode content; Step 5 beyond its leading term. Both are argued, not derived.",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/two-metrics.md",
+   "section": "What was tried and not done",
+   "text": "Step 4's mass, sign and mode content; Step 5 beyond its leading term. Both are argued, not derived."
+  },
+  "question:development:zero-action-gravity/two-metrics#2": {
+   "label": "Sectors with different ω or different cutoffs: Step 1 does not use their equality.",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/two-metrics.md",
+   "section": "What was tried and not done",
+   "text": "Sectors with different ω or different cutoffs: Step 1 does not use their equality."
+  },
+  "question:development:zero-action-gravity/two-metrics#3": {
+   "label": "Whether dark matter could sit on a second metric: by item 1 it would not gravitate with us, so no.",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/two-metrics.md",
+   "section": "What was tried and not done",
+   "text": "Whether dark matter could sit on a second metric: by item 1 it would not gravitate with us, so no."
+  },
+  "question:development:zero-action-gravity/two-metrics#4": {
+   "label": "The project checker was not run; the block runs in my own script.",
+   "kind": "question",
+   "path": "proposals/zero-action-gravity/development/two-metrics.md",
+   "section": "What was tried and not done",
+   "text": "The project checker was not run; the block runs in my own script."
   },
   "question:development:zero-action-gravity/unitarity#1": {
    "label": "Not done: the items of Step 4; the later literature on restoring unitarity by resummation (Aydemir, Anber and Donoghue 2012 [2]; not opened by the author, ab...",
@@ -5453,6 +5550,41 @@
    "path": "proposals/one-length/proposal.md",
    "section": "What would kill it",
    "text": "A different entropy count. [10] says other molecule definitions change the area coefficient by a factor of order one; that isn't 160."
+  },
+  "question:proposal:ringdown-one-loop-constant#1": {
+   "label": "A published value of κ, or of the full one-loop shift: then this is a citation, not a proposal.",
+   "kind": "question",
+   "path": "proposals/ringdown-one-loop-constant/proposal.md",
+   "section": "What would kill it",
+   "text": "A published value of κ, or of the full one-loop shift: then this is a citation, not a proposal."
+  },
+  "question:proposal:ringdown-one-loop-constant#2": {
+   "label": "κ_g gauge-dependent, or dependent on the state of the fields (Unruh against Hartle–Hawking) at this order: then there is no single number.",
+   "kind": "question",
+   "path": "proposals/ringdown-one-loop-constant/proposal.md",
+   "section": "What would kill it",
+   "text": "κ_g gauge-dependent, or dependent on the state of the fields (Unruh against Hartle–Hawking) at this order: then there is no single number."
+  },
+  "question:proposal:ringdown-one-loop-constant#3": {
+   "label": "The commutator terms and the cubic form factors cancelling for Ricci-flat backgrounds: κ = 0, and the first correction is the (l_P/GM)⁴ one with a free coeff...",
+   "kind": "question",
+   "path": "proposals/ringdown-one-loop-constant/proposal.md",
+   "section": "What would kill it",
+   "text": "The commutator terms and the cubic form factors cancelling for Ricci-flat backgrounds: κ = 0, and the first correction is the (l_P/GM)⁴ one with a free coefficient."
+  },
+  "question:proposal:ringdown-one-loop-constant#4": {
+   "label": "The retarded kernel on a hole formed by collapse keeping a memory of the collapse that does not decay: then assumption 2 is never met.",
+   "kind": "question",
+   "path": "proposals/ringdown-one-loop-constant/proposal.md",
+   "section": "What would kill it",
+   "text": "The retarded kernel on a hole formed by collapse keeping a memory of the collapse that does not decay: then assumption 2 is never met."
+  },
+  "question:proposal:ringdown-one-loop-constant#5": {
+   "label": "An error in step 2: a perturbation with δR_μν = 0 that the local terms nevertheless shift.",
+   "kind": "question",
+   "path": "proposals/ringdown-one-loop-constant/proposal.md",
+   "section": "What would kill it",
+   "text": "An error in step 2: a perturbation with δR_μν = 0 that the local terms nevertheless shift."
   },
   "question:proposal:rotating-ringdown-estimate#1": {
    "label": "A tensor calculation with a different sign or size at ℓ = 2.",
@@ -14267,6 +14399,81 @@
    "to": "test:kerr-ringdown"
   },
   {
+   "from": "development:zero-action-gravity/smooth-cutoff",
+   "rel": "bears-on",
+   "to": "file:proposals/zero-action-gravity/requirements.md"
+  },
+  {
+   "from": "development:zero-action-gravity/smooth-cutoff",
+   "rel": "bears-on",
+   "to": "requirement:2"
+  },
+  {
+   "from": "development:zero-action-gravity/smooth-cutoff",
+   "rel": "bears-on",
+   "to": "scorecard:zero-action-gravity/inverse-square-short-range"
+  },
+  {
+   "from": "development:zero-action-gravity/smooth-cutoff",
+   "rel": "bears-on",
+   "to": "test:inverse-square-short-range"
+  },
+  {
+   "from": "development:zero-action-gravity/smooth-cutoff",
+   "rel": "bears-on",
+   "to": "test:newton-quantum-correction"
+  },
+  {
+   "from": "development:zero-action-gravity/smooth-cutoff",
+   "rel": "cites",
+   "to": "paper:1203.2034"
+  },
+  {
+   "from": "development:zero-action-gravity/smooth-cutoff",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/smooth-cutoff",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/smooth-cutoff#1"
+  },
+  {
+   "from": "development:zero-action-gravity/smooth-cutoff",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/smooth-cutoff#2"
+  },
+  {
+   "from": "development:zero-action-gravity/smooth-cutoff",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/smooth-cutoff#3"
+  },
+  {
+   "from": "development:zero-action-gravity/smooth-cutoff",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/smooth-cutoff#4"
+  },
+  {
+   "from": "development:zero-action-gravity/smooth-cutoff",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/smooth-cutoff#5"
+  },
+  {
+   "from": "development:zero-action-gravity/smooth-cutoff",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/smooth-cutoff",
+   "rel": "uses",
+   "to": "number:zag-hidden-scalars"
+  },
+  {
+   "from": "development:zero-action-gravity/smooth-cutoff",
+   "rel": "uses",
+   "to": "number:zag-metric-loop-g"
+  },
+  {
    "from": "development:zero-action-gravity/soft-factor",
    "rel": "bears-on",
    "to": "requirement:10"
@@ -14480,6 +14687,86 @@
    "from": "development:zero-action-gravity/superradiance",
    "rel": "refers",
    "to": "test:kerr-ringdown"
+  },
+  {
+   "from": "development:zero-action-gravity/two-metrics",
+   "rel": "bears-on",
+   "to": "file:proposals/zero-action-gravity/requirements.md"
+  },
+  {
+   "from": "development:zero-action-gravity/two-metrics",
+   "rel": "bears-on",
+   "to": "requirement:10"
+  },
+  {
+   "from": "development:zero-action-gravity/two-metrics",
+   "rel": "bears-on",
+   "to": "scorecard:zero-action-gravity/equivalence-principle"
+  },
+  {
+   "from": "development:zero-action-gravity/two-metrics",
+   "rel": "bears-on",
+   "to": "scorecard:zero-action-gravity/graviton-spin2"
+  },
+  {
+   "from": "development:zero-action-gravity/two-metrics",
+   "rel": "bears-on",
+   "to": "test:equivalence-principle"
+  },
+  {
+   "from": "development:zero-action-gravity/two-metrics",
+   "rel": "bears-on",
+   "to": "test:graviton-spin2"
+  },
+  {
+   "from": "development:zero-action-gravity/two-metrics",
+   "rel": "cites",
+   "to": "paper:hep-th/0007220"
+  },
+  {
+   "from": "development:zero-action-gravity/two-metrics",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/two-metrics",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/two-metrics#1"
+  },
+  {
+   "from": "development:zero-action-gravity/two-metrics",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/two-metrics#2"
+  },
+  {
+   "from": "development:zero-action-gravity/two-metrics",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/two-metrics#3"
+  },
+  {
+   "from": "development:zero-action-gravity/two-metrics",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/two-metrics#4"
+  },
+  {
+   "from": "development:zero-action-gravity/two-metrics",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/two-metrics",
+   "rel": "refers",
+   "to": "test:equivalence-principle"
+  },
+  {
+   "from": "development:zero-action-gravity/two-metrics",
+   "rel": "refers",
+   "to": "test:graviton-spin2"
+  },
+  {
+   "from": "development:zero-action-gravity/two-metrics",
+   "rel": "uses",
+   "to": "number:zag-metric-loop-g"
   },
   {
    "from": "development:zero-action-gravity/unitarity",
@@ -15637,6 +15924,91 @@
    "to": "test:entropy-bounds"
   },
   {
+   "from": "proposal:ringdown-one-loop-constant",
+   "rel": "cites",
+   "to": "paper:1704.00261"
+  },
+  {
+   "from": "proposal:ringdown-one-loop-constant",
+   "rel": "cites",
+   "to": "paper:1808.08962"
+  },
+  {
+   "from": "proposal:ringdown-one-loop-constant",
+   "rel": "cites",
+   "to": "paper:2603.10102"
+  },
+  {
+   "from": "proposal:ringdown-one-loop-constant",
+   "rel": "cites",
+   "to": "paper:hep-ph/0210388"
+  },
+  {
+   "from": "proposal:ringdown-one-loop-constant",
+   "rel": "raises",
+   "to": "question:proposal:ringdown-one-loop-constant#1"
+  },
+  {
+   "from": "proposal:ringdown-one-loop-constant",
+   "rel": "raises",
+   "to": "question:proposal:ringdown-one-loop-constant#2"
+  },
+  {
+   "from": "proposal:ringdown-one-loop-constant",
+   "rel": "raises",
+   "to": "question:proposal:ringdown-one-loop-constant#3"
+  },
+  {
+   "from": "proposal:ringdown-one-loop-constant",
+   "rel": "raises",
+   "to": "question:proposal:ringdown-one-loop-constant#4"
+  },
+  {
+   "from": "proposal:ringdown-one-loop-constant",
+   "rel": "raises",
+   "to": "question:proposal:ringdown-one-loop-constant#5"
+  },
+  {
+   "from": "proposal:ringdown-one-loop-constant",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/induced-r3"
+  },
+  {
+   "from": "proposal:ringdown-one-loop-constant",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/kerr"
+  },
+  {
+   "from": "proposal:ringdown-one-loop-constant",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/ringdown-220"
+  },
+  {
+   "from": "proposal:ringdown-one-loop-constant",
+   "rel": "refers",
+   "to": "test:gr-limit"
+  },
+  {
+   "from": "proposal:ringdown-one-loop-constant",
+   "rel": "refers",
+   "to": "test:graviton-spin2"
+  },
+  {
+   "from": "proposal:ringdown-one-loop-constant",
+   "rel": "refers",
+   "to": "test:kerr-ringdown"
+  },
+  {
+   "from": "proposal:ringdown-one-loop-constant",
+   "rel": "refers",
+   "to": "test:newton-quantum-correction"
+  },
+  {
+   "from": "proposal:ringdown-one-loop-constant",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
+  },
+  {
    "from": "proposal:rotating-ringdown-estimate",
    "rel": "cites",
    "to": "paper:1302.6075"
@@ -16422,6 +16794,36 @@
    "to": "proposal:zero-action-gravity"
   },
   {
+   "from": "question:development:zero-action-gravity/smooth-cutoff#1",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/smooth-cutoff#2",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/smooth-cutoff#3",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/smooth-cutoff#4",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/smooth-cutoff#5",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/smooth-cutoff#5",
+   "rel": "refers",
+   "to": "file:proposals/zero-action-gravity/kernel_poles.py"
+  },
+  {
    "from": "question:development:zero-action-gravity/soft-factor#1",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
@@ -16498,6 +16900,26 @@
   },
   {
    "from": "question:development:zero-action-gravity/superradiance#7",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/two-metrics#1",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/two-metrics#2",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/two-metrics#3",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/two-metrics#4",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
   },
