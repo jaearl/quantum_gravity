@@ -182,7 +182,7 @@ Library entry: [graviton-mass](../constraints/graviton-mass.md) (observational-b
 | [Causal sets](causal-sets/graviton-mass.md) | not-addressed | I found no published dispersion relation for gravitational waves or gravitons in causal set theory, so no mass to compare with the bound. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/graviton-mass.md) | partial | The published dispersion relations of the tensor graviton have no mass term. |
 | [Non-commutative geometry](non-commutative-geometry/graviton-mass.md) | partial | **Spectral action (Connes' strand).** Linearised about Minkowski space, the spectral action's gravity sector obeys (□ − β²)□h^{μν} = β²(16πG/c⁴)T^{μν} [1, Eq. 13], with β² = −1/(32πGα₀) [1, Eq. 15]. |
-| [Supergravity](supergravity/graviton-mass.md) | partial | Propagation passes: in flat space the graviton is a massless state whose amplitudes [1] builds from Poincaré invariance, so E² = p²c². |
+| [Supergravity](supergravity/graviton-mass.md) | partial | Propagation passes: in flat space the graviton is a massless state whose three-point amplitudes [1] fixes by Poincaré invariance (the rest follow from locality, unitarity and constructibility; masslessness is assumed), so E² = p²c². |
 
 ## Energy-dependent photon speed from gamma-ray bursts
 
