@@ -2316,7 +2316,7 @@
   "paper:1110.2195": {
    "label": "Blas & Sibiryakov 2011",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:1110.2720": {
    "label": "Mirshekari, Yunes & Will 2012, \"Constraining Lorentz-violating, Modified Dispersion Relations with Gravitational Waves\", Phys. Rev. D 85, 024041",
@@ -13831,6 +13831,11 @@
   {
    "from": "cell:horava-lifshitz/hawking-temperature",
    "rel": "cites",
+   "to": "paper:1110.2195"
+  },
+  {
+   "from": "cell:horava-lifshitz/hawking-temperature",
+   "rel": "cites",
    "to": "paper:1210.4940"
   },
   {
@@ -13857,11 +13862,6 @@
    "from": "cell:horava-lifshitz/hawking-temperature",
    "rel": "cites",
    "to": "paper:2310.01472"
-  },
-  {
-   "from": "cell:horava-lifshitz/hawking-temperature",
-   "rel": "mentions",
-   "to": "paper:1110.2195"
   },
   {
    "from": "cell:horava-lifshitz/hawking-temperature",

@@ -2724,7 +2724,7 @@
    "id": "paper:1110.2195",
    "label": "Blas & Sibiryakov 2011",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:1110.2720",
@@ -15466,6 +15466,11 @@
   {
    "from": "cell:horava-lifshitz/hawking-temperature",
    "rel": "cites",
+   "to": "paper:1110.2195"
+  },
+  {
+   "from": "cell:horava-lifshitz/hawking-temperature",
+   "rel": "cites",
    "to": "paper:1210.4940"
   },
   {
@@ -15492,11 +15497,6 @@
    "from": "cell:horava-lifshitz/hawking-temperature",
    "rel": "cites",
    "to": "paper:2310.01472"
-  },
-  {
-   "from": "cell:horava-lifshitz/hawking-temperature",
-   "rel": "mentions",
-   "to": "paper:1110.2195"
   },
   {
    "from": "cell:horava-lifshitz/hawking-temperature",
