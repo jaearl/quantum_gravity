@@ -5617,9 +5617,9 @@
   },
   {
    "id": "paper:hep-th/9703178",
-   "label": "Frolov & Fursaev 1997",
+   "label": "Frolov & Fursaev 1997, \"Mechanism of generation of black hole entropy in Sakharov's induced gravity\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:hep-th/9711200",
@@ -5732,6 +5732,18 @@
    "status": "speculative",
    "outcome": "",
    "requirements": {}
+  },
+  {
+   "id": "proposal:horizon-states-induced",
+   "path": "proposals/horizon-states-induced/proposal.md",
+   "label": "What a horizon's states are when gravity is induced: bulk modes, edge modes and a horizon charge",
+   "kind": "proposal",
+   "type": "note",
+   "status": "speculative",
+   "outcome": "",
+   "requirements": {
+    "7": "partly"
+   }
   },
   {
    "id": "proposal:kerr-surface-return",
@@ -6900,6 +6912,46 @@
    "path": "proposals/higgs-coupling-content/proposal.md",
    "section": "What would kill it",
    "text": "Any kill condition of zero-action-gravity itself."
+  },
+  {
+   "id": "question:proposal:horizon-states-induced#1",
+   "label": "The proper-time cut, applied to the edge sector from the Lorentzian theory, giving a measure other than that of [2, Eq. 16]: the count would not sum to A/4G.",
+   "kind": "question",
+   "path": "proposals/horizon-states-induced/proposal.md",
+   "section": "What would kill it",
+   "text": "The proper-time cut, applied to the edge sector from the Lorentzian theory, giving a measure other than that of [2, Eq. 16]: the count would not sum to A/4G."
+  },
+  {
+   "id": "question:proposal:horizon-states-induced#2",
+   "label": "The metric's −18 having no edge-state realisation under the unimodular rule.",
+   "kind": "question",
+   "path": "proposals/horizon-states-induced/proposal.md",
+   "section": "What would kill it",
+   "text": "The metric's −18 having no edge-state realisation under the unimodular rule."
+  },
+  {
+   "id": "question:proposal:horizon-states-induced#3",
+   "label": "Edge modes of the non-abelian vectors contributing other than −6 each at this order.",
+   "kind": "question",
+   "path": "proposals/horizon-states-induced/proposal.md",
+   "section": "What would kill it",
+   "text": "Edge modes of the non-abelian vectors contributing other than −6 each at this order."
+  },
+  {
+   "id": "question:proposal:horizon-states-induced#4",
+   "label": "A reading of a negative Q̄ as a count of states: consequence 3 would be wrong.",
+   "kind": "question",
+   "path": "proposals/horizon-states-induced/proposal.md",
+   "section": "What would kill it",
+   "text": "A reading of a negative Q̄ as a count of states: consequence 3 would be wrong."
+  },
+  {
+   "id": "question:proposal:horizon-states-induced#5",
+   "label": "The interior: if the exterior states of R1 are not all the hole's states, requirement 7 is not met by this route.",
+   "kind": "question",
+   "path": "proposals/horizon-states-induced/proposal.md",
+   "section": "What would kill it",
+   "text": "The interior: if the exterior states of R1 are not all the hole's states, requirement 7 is not met by this route."
   },
   {
    "id": "question:proposal:log-neutral-spectrum#1",
@@ -17985,6 +18037,76 @@
    "to": "proposal:zero-action-gravity"
   },
   {
+   "from": "proposal:horizon-states-induced",
+   "rel": "cites",
+   "to": "paper:1412.1895"
+  },
+  {
+   "from": "proposal:horizon-states-induced",
+   "rel": "cites",
+   "to": "paper:hep-th/9503016"
+  },
+  {
+   "from": "proposal:horizon-states-induced",
+   "rel": "cites",
+   "to": "paper:hep-th/9703178"
+  },
+  {
+   "from": "proposal:horizon-states-induced",
+   "rel": "raises",
+   "to": "question:proposal:horizon-states-induced#1"
+  },
+  {
+   "from": "proposal:horizon-states-induced",
+   "rel": "raises",
+   "to": "question:proposal:horizon-states-induced#2"
+  },
+  {
+   "from": "proposal:horizon-states-induced",
+   "rel": "raises",
+   "to": "question:proposal:horizon-states-induced#3"
+  },
+  {
+   "from": "proposal:horizon-states-induced",
+   "rel": "raises",
+   "to": "question:proposal:horizon-states-induced#4"
+  },
+  {
+   "from": "proposal:horizon-states-induced",
+   "rel": "raises",
+   "to": "question:proposal:horizon-states-induced#5"
+  },
+  {
+   "from": "proposal:horizon-states-induced",
+   "rel": "refers",
+   "to": "proposal:sector-entropy-positivity"
+  },
+  {
+   "from": "proposal:horizon-states-induced",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "proposal:horizon-states-induced",
+   "rel": "refers",
+   "to": "synthesis:requirements"
+  },
+  {
+   "from": "proposal:horizon-states-induced",
+   "rel": "refers",
+   "to": "test:bh-entropy"
+  },
+  {
+   "from": "proposal:horizon-states-induced",
+   "rel": "refers",
+   "to": "test:bh-unitarity"
+  },
+  {
+   "from": "proposal:horizon-states-induced",
+   "rel": "refers",
+   "to": "test:hawking-temperature"
+  },
+  {
    "from": "proposal:kerr-surface-return",
    "rel": "cites",
    "to": "paper:1612.00266"
@@ -19403,6 +19525,11 @@
    "from": "question:development:zero-action-gravity/weak-field-classical#4",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:proposal:horizon-states-induced#5",
+   "rel": "on",
+   "to": "requirement:7"
   },
   {
    "from": "question:scorecard:zero-action-gravity/bh-entropy#1",
