@@ -18,7 +18,7 @@ For one named approach or framework, the fundamental quadrupole quasinormal freq
 
 ## Partial results
 - The three proposals above.
-- `partial/`: none yet.
+- [eft-rotating-modes-published](partial/eft-rotating-modes-published.md): literature; the 220 shift to a/M = 0.7 is published for the general higher-derivative correction, with a data bound near 35 km; not tied to a named approach.
 
 ## How to contribute
 The rotating metric of one approach (or a proof that it isn't unique); a numerical quasinormal-mode calculation for a given metric; an attack on an existing estimate.

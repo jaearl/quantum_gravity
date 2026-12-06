@@ -17,7 +17,7 @@ The problem is solved when (2) is complete and any predicted departure is compar
 Not covered in the repository. The two papers above are the standard references; ids are from memory and must be confirmed by whoever opens them first.
 
 ## Partial results
-- `partial/`: none yet.
+- [departure-from-newtonian-rate](partial/departure-from-newtonian-rate.md): reduction; for approaches with the usual low-energy limit the departure from the Newtonian rate is 2e-37 (classical) and 9e-63 (quantum) in the Bose et al. setup.
 
 ## How to contribute
 Write the library entry (`project/constraint-entry.md`); open the two papers and the published criticism of them; one approach's prediction.

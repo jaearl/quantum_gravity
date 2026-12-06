@@ -16,7 +16,7 @@ For one named approach, a calculation from that approach shows how the R³ (Goro
 
 ## Partial results
 - `proposals/frg-two-loop-log/`.
-- `partial/`: none yet.
+- [string-tree-level-r3](partial/string-tree-level-r3.md): special case; in string theory the R³ coefficient is fixed at tree level (zero with supersymmetry, α′²/48 in the bosonic string); the ln μ² comparison is not done.
 
 ## How to contribute
 A step of the route in `frg-two-loop-log`; the same question in another approach; a source check of a paper claiming the coefficient.
