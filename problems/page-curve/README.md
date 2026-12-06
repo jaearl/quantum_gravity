@@ -16,7 +16,8 @@ For a black hole in four-dimensional asymptotically flat space, with no auxiliar
 - `survey/*/bh-unitarity.md`: per approach; `map/gaps.md` lists `bh-unitarity` among tests no approach reproduces, with every framework in `proposals/` not-addressed.
 
 ## Partial results
-- `partial/`: none yet.
+- [page-2013-target-curve](partial/page-2013-target-curve.md): step; the curve a derivation must reproduce (Page 2013): turn-over at 53.81% of the lifetime and 59.75% of the initial entropy for photon and graviton emission; assumed, not derived.
+- [islands-paper-beta-two](partial/islands-paper-beta-two.md): special case; the four-dimensional island calculation of Hashimoto, Iizuka & Matsuo corresponds to β = 2 (one-dimensional emission), giving a Page time of 0.456 of the lifetime when integrated, 0.43 as printed, against Page's 0.538.
 
 ## How to contribute
 A source check that settles what has been done in four-dimensional flat space (with arXiv ids opened); a calculation in a lower-dimensional or simplified model that removes one assumption of the bath setup; a framework's answer for its own black hole.
