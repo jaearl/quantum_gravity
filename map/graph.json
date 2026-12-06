@@ -1353,6 +1353,11 @@
    "label": "How far a quantised-gravity prediction can depart from the Newtonian rate in the two-mass experiment",
    "kind": "file"
   },
+  "file:problems/n8-finiteness/partial/seven-loop-counterterm-dispute.md": {
+   "path": "problems/n8-finiteness/partial/seven-loop-counterterm-dispute.md",
+   "label": "The seven-loop counterterm of N = 8 supergravity: the two 2011 arguments contradict each other, and neither has been withdrawn",
+   "kind": "file"
+  },
   "file:problems/newton-41/partial/target-with-massless-matter.md": {
    "path": "problems/newton-41/partial/target-with-massless-matter.md",
    "label": "The number to reproduce depends on the massless fields in the loop",
@@ -2178,7 +2183,7 @@
    "opened": false
   },
   "paper:1009.1643": {
-   "label": "Beisert et al. 2010",
+   "label": "Beisert, Elvang, Freedman, Kiermaier, Morales & Stieberger 2010, \"E7(7) constraints on counterterms in N=8 supergravity\"",
    "kind": "paper",
    "opened": false
   },
@@ -2233,6 +2238,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:1103.4115": {
+   "label": "Kallosh 2011, \"E₇₍₇₎ Symmetry and Finiteness of N = 8 Supergravity\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1103.6272": {
    "label": "Surya 2011, \"Directions in Causal Set Quantum Gravity\"",
    "kind": "paper",
@@ -2264,7 +2274,7 @@
    "opened": false
   },
   "paper:1104.5480": {
-   "label": "Kallosh 2011",
+   "label": "Kallosh 2011, \"N=8 Counterterms and E7(7) Current Conservation\"",
    "kind": "paper",
    "opened": false
   },
@@ -2275,6 +2285,11 @@
   },
   "paper:1105.0566": {
    "label": "Rovelli & Zhang 2011",
+   "kind": "paper",
+   "opened": false
+  },
+  "paper:1105.1273": {
+   "label": "Bossard & Nicolai 2011, \"Counterterms vs. Dualities\", JHEP 08 (2011) 074",
    "kind": "paper",
    "opened": false
   },
@@ -2289,9 +2304,9 @@
    "opened": true
   },
   "paper:1105.6087": {
-   "label": "Bossard, Howe, Stelle & Vanhove 2011",
+   "label": "Bossard, Howe, Stelle & Vanhove 2011, \"The vanishing volume of D = 4 superspace\", Class. Quant. Grav. 28, 215005",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:1106.0080": {
    "label": "Banerjee, Gupta, Mandal & Sen 2011, \"Logarithmic Corrections to N=4 and N=8 Black Hole Entropy: A One Loop Test of Quantum Gravity\", JHEP 1111:143",
@@ -4200,6 +4215,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:2312.06794": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:2312.13935": {
    "label": "Borissova, Dittrich & Krasnov 2023 (revised 2024), \"Area-metric gravity revisited\"",
    "kind": "paper",
@@ -4270,6 +4290,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:2405.20275": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:2406.03353": {
    "label": "Batic & Dutykh 2024, \"Quasinormal Modes in Noncommutative Schwarzschild Black Holes: A Spectral Analysis\"",
    "kind": "paper",
@@ -4302,6 +4327,11 @@
   },
   "paper:2409.04517": {
    "label": "Cano, Capuano, Franchini, Maenaut & Völkel 2024, \"Higher-derivative corrections to the Kerr quasinormal mode spectrum\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:2409.18656": {
+   "label": "Nicolai 2024, \"N=8 Supergravity, and beyond\"",
    "kind": "paper",
    "opened": true
   },
@@ -21267,6 +21297,46 @@
    "from": "file:problems/gravitational-entanglement/partial/departure-from-newtonian-rate.md",
    "rel": "uses",
    "to": "number:newton-quantum-coefficient"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/seven-loop-counterterm-dispute.md",
+   "rel": "cites",
+   "to": "paper:1009.1643"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/seven-loop-counterterm-dispute.md",
+   "rel": "cites",
+   "to": "paper:1103.4115"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/seven-loop-counterterm-dispute.md",
+   "rel": "cites",
+   "to": "paper:1104.5480"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/seven-loop-counterterm-dispute.md",
+   "rel": "cites",
+   "to": "paper:1105.1273"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/seven-loop-counterterm-dispute.md",
+   "rel": "cites",
+   "to": "paper:1105.6087"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/seven-loop-counterterm-dispute.md",
+   "rel": "cites",
+   "to": "paper:2409.18656"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/seven-loop-counterterm-dispute.md",
+   "rel": "mentions",
+   "to": "paper:2312.06794"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/seven-loop-counterterm-dispute.md",
+   "rel": "mentions",
+   "to": "paper:2405.20275"
   },
   {
    "from": "file:problems/newton-41/partial/target-with-massless-matter.md",
