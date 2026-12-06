@@ -7346,6 +7346,46 @@
    "text": "Gravity shown unable to entangle two masses."
   },
   {
+   "id": "question:scorecard:quadratic-gravity-fakeon/equivalence-principle#1",
+   "label": "To partial: a development file showing that, with the purely-virtual rule, matter loops renormalise only the universal couplings (a Ward-identity argument wr...",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/equivalence-principle.md",
+   "section": "What would change the verdict",
+   "text": "To partial: a development file showing that, with the purely-virtual rule, matter loops renormalise only the universal couplings (a Ward-identity argument written out)."
+  },
+  {
+   "id": "question:scorecard:quadratic-gravity-fakeon/equivalence-principle#2",
+   "label": "To in-tension: a non-minimal coupling forced by renormalisation that differs between species and survives at long range. For scalars the coupling ξ is known...",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/equivalence-principle.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: a non-minimal coupling forced by renormalisation that differs between species and survives at long range. For scalars the coupling ξ is known to be needed and is species dependent, but it acts only through the heavy φ."
+  },
+  {
+   "id": "question:scorecard:quadratic-gravity-fakeon/gr-limit#1",
+   "label": "To reproduces: not available while G and the coupling are inputs; the test reserves it for a derivation of them.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/gr-limit.md",
+   "section": "What would change the verdict",
+   "text": "To reproduces: not available while G and the coupling are inputs; the test reserves it for a derivation of them."
+  },
+  {
+   "id": "question:scorecard:quadratic-gravity-fakeon/gr-limit#2",
+   "label": "Firmer partial: β and the quadrupole formula with their leading corrections in (ω/m_χ)² derived with the purely-virtual rule.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/gr-limit.md",
+   "section": "What would change the verdict",
+   "text": "Firmer partial: β and the quadrupole formula with their leading corrections in (ω/m_χ)² derived with the purely-virtual rule."
+  },
+  {
+   "id": "question:scorecard:quadratic-gravity-fakeon/gr-limit#3",
+   "label": "To in-tension: a classical solution of the full equations, selected by the prescription, that differs from Einstein's at long range (the classical limit of t...",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/gr-limit.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: a classical solution of the full equations, selected by the prescription, that differs from Einstein's at long range (the classical limit of the purely-virtual rule is not treated in the repository)."
+  },
+  {
    "id": "question:scorecard:quadratic-gravity-fakeon/graviton-mass#1",
    "label": "To partial: the tensor wave equation of this action on a late-time expanding background with Λ, with the purely-virtual projection, showing the correction to...",
    "kind": "question",
@@ -7376,6 +7416,22 @@
    "path": "proposals/quadratic-gravity-fakeon/scorecard/graviton-spin2.md",
    "section": "What would change the verdict",
    "text": "To in-tension: attack 3410 showing χ appears in a cut, or that Lorentz invariance of the S matrix fails; a non-zero cosmological constant spoiling the flat-space S matrix at a level its size does not suppress."
+  },
+  {
+   "id": "question:scorecard:quadratic-gravity-fakeon/gw-speed#1",
+   "label": "To partial: the tensor wave equation of this action on a late-time FLRW background with the purely-virtual projection, as arXiv:2005.10293 does for inflation...",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/gw-speed.md",
+   "section": "What would change the verdict",
+   "text": "To partial: the tensor wave equation of this action on a late-time FLRW background with the purely-virtual projection, as arXiv:2005.10293 does for inflation, showing the propagation speed."
+  },
+  {
+   "id": "question:scorecard:quadratic-gravity-fakeon/gw-speed#2",
+   "label": "To in-tension: attack 3410 showing the prescription is not Lorentz invariant, or that its violation of microcausality (proposal, \"Numbers\": below 9 × 10⁻³⁸ s...",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/gw-speed.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: attack 3410 showing the prescription is not Lorentz invariant, or that its violation of microcausality (proposal, \"Numbers\": below 9 × 10⁻³⁸ s) accumulates over cosmological distances."
   },
   {
    "id": "question:scorecard:quadratic-gravity-fakeon/inverse-square-short-range#1",
@@ -7932,6 +7988,20 @@
    "path": "synthesis/requirements.md"
   },
   {
+   "id": "scorecard:quadratic-gravity-fakeon/equivalence-principle",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/equivalence-principle.md",
+   "label": "quadratic-gravity-fakeon x equivalence-principle",
+   "kind": "scorecard",
+   "verdict": "consistent"
+  },
+  {
+   "id": "scorecard:quadratic-gravity-fakeon/gr-limit",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/gr-limit.md",
+   "label": "quadratic-gravity-fakeon x gr-limit",
+   "kind": "scorecard",
+   "verdict": "partial"
+  },
+  {
    "id": "scorecard:quadratic-gravity-fakeon/graviton-mass",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/graviton-mass.md",
    "label": "quadratic-gravity-fakeon x graviton-mass",
@@ -7942,6 +8012,13 @@
    "id": "scorecard:quadratic-gravity-fakeon/graviton-spin2",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/graviton-spin2.md",
    "label": "quadratic-gravity-fakeon x graviton-spin2",
+   "kind": "scorecard",
+   "verdict": "consistent"
+  },
+  {
+   "id": "scorecard:quadratic-gravity-fakeon/gw-speed",
+   "path": "proposals/quadratic-gravity-fakeon/scorecard/gw-speed.md",
+   "label": "quadratic-gravity-fakeon x gw-speed",
    "kind": "scorecard",
    "verdict": "consistent"
   },
@@ -19902,6 +19979,31 @@
    "to": "requirement:7"
   },
   {
+   "from": "question:scorecard:quadratic-gravity-fakeon/equivalence-principle#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:scorecard:quadratic-gravity-fakeon/equivalence-principle#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:scorecard:quadratic-gravity-fakeon/gr-limit#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:scorecard:quadratic-gravity-fakeon/gr-limit#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:scorecard:quadratic-gravity-fakeon/gr-limit#3",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
    "from": "question:scorecard:quadratic-gravity-fakeon/graviton-mass#1",
    "rel": "on",
    "to": "proposal:quadratic-gravity-fakeon"
@@ -19918,6 +20020,16 @@
   },
   {
    "from": "question:scorecard:quadratic-gravity-fakeon/graviton-spin2#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:scorecard:quadratic-gravity-fakeon/gw-speed#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:scorecard:quadratic-gravity-fakeon/gw-speed#2",
    "rel": "on",
    "to": "proposal:quadratic-gravity-fakeon"
   },
@@ -20237,6 +20349,101 @@
    "to": "proposal:zero-action-gravity"
   },
   {
+   "from": "scorecard:quadratic-gravity-fakeon/equivalence-principle",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/equivalence-principle",
+   "rel": "on",
+   "to": "test:equivalence-principle"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/equivalence-principle",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/equivalence-principle#1"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/equivalence-principle",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/equivalence-principle#2"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/equivalence-principle",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/equivalence-principle",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/equivalence-principle",
+   "rel": "refers",
+   "to": "scorecard:quadratic-gravity-fakeon/inverse-square-short-range"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/equivalence-principle",
+   "rel": "refers",
+   "to": "synthesis:equivalence-principle"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/equivalence-principle",
+   "rel": "refers",
+   "to": "test:equivalence-principle"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/gr-limit",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/gr-limit",
+   "rel": "on",
+   "to": "test:gr-limit"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/gr-limit",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/gr-limit#1"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/gr-limit",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/gr-limit#2"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/gr-limit",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/gr-limit#3"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/gr-limit",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/gr-limit",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/gr-limit",
+   "rel": "refers",
+   "to": "scorecard:quadratic-gravity-fakeon/inverse-square-short-range"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/gr-limit",
+   "rel": "refers",
+   "to": "synthesis:gr-limit"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/gr-limit",
+   "rel": "refers",
+   "to": "test:gr-limit"
+  },
+  {
    "from": "scorecard:quadratic-gravity-fakeon/graviton-mass",
    "rel": "cites",
    "to": "paper:1704.07728"
@@ -20335,6 +20542,56 @@
    "from": "scorecard:quadratic-gravity-fakeon/graviton-spin2",
    "rel": "refers",
    "to": "test:graviton-spin2"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/gw-speed",
+   "rel": "cites",
+   "to": "paper:1704.07728"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/gw-speed",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/gw-speed",
+   "rel": "on",
+   "to": "test:gw-speed"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/gw-speed",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/gw-speed#1"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/gw-speed",
+   "rel": "raises",
+   "to": "question:scorecard:quadratic-gravity-fakeon/gw-speed#2"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/gw-speed",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/gw-speed",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/gw-speed",
+   "rel": "refers",
+   "to": "scorecard:quadratic-gravity-fakeon/graviton-spin2"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/gw-speed",
+   "rel": "refers",
+   "to": "synthesis:gw-speed"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/gw-speed",
+   "rel": "refers",
+   "to": "test:gw-speed"
   },
   {
    "from": "scorecard:quadratic-gravity-fakeon/inverse-square-short-range",
