@@ -1337,6 +1337,11 @@
    "label": "Logarithmic Corrections to Schwarzschild and Other Non-extremal Black Hole Entropy in Different Dimensions",
    "kind": "note"
   },
+  "note:1302.2336": {
+   "path": "sources/notes/1302.2336.md",
+   "label": "Constraints on NonCommutative Spectral Action from Gravity Probe B and Torsion Balance Experiments",
+   "kind": "note"
+  },
   "note:1311.2938": {
    "path": "sources/notes/1311.2938.md",
    "label": "Higher-spin massless S-matrices in four-dimensions",
@@ -2274,7 +2279,8 @@
   "paper:1302.2336": {
    "label": "Lambiase, Sakellariadou & Stabile 2013, \"Constraints on NonCommutative Spectral Action from Gravity Probe B and Torsion Balance Experiments\", JCAP 12 (2013) 020",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1302.2336.md"
   },
   "paper:1302.5092": {
    "label": "Malaeb 2013, \"Massive Gravity with N=1 local Supersymmetry\"",
@@ -16085,6 +16091,16 @@
    "from": "note:1205.0971",
    "rel": "refers",
    "to": "proposal:log-neutral-spectrum"
+  },
+  {
+   "from": "note:1302.2336",
+   "rel": "cites",
+   "to": "paper:1302.2336"
+  },
+  {
+   "from": "note:1302.2336",
+   "rel": "notes",
+   "to": "paper:1302.2336"
   },
   {
    "from": "note:1311.2938",
