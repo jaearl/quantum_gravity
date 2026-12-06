@@ -23,7 +23,7 @@ Published work argues both that black hole entropy rules the approach out, and t
 - **Improved metrics:** [4] warns that RG improvement is not a derivation.
 
 ## Disputes
-- **Scaling:** [2] says [1]'s entropy–energy relation ignores that the radius depends on mass, and finds conformal scaling for the smallest black holes.
+- **Scaling:** [2] says [1]'s entropy–energy relation ignores that the radius depends on mass, and finds conformal scaling in the limit of vanishing horizon area, which it identifies with the Cauchy (inner) horizon [2, Secs. IV E, VI].
 - **Dominance:** [3] finds that mandatory black hole formation can fail, depending on the fixed-point couplings, though it argues a horizon forms further out.
 - **Other replies:** [4] lists dimensional reduction and the unproved assumption of black hole dominance.
 - **Both sides:** [7] calls the semi-classical extrapolations of both highly problematic, and shows that a large class of dimensional-reduction scenarios makes the Bekenstein–Hawking entropy blow up.
