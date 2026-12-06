@@ -7540,6 +7540,11 @@
   },
   {
    "from": "cell:asymptotic-safety/gr-limit",
+   "rel": "cites",
+   "to": "paper:hep-th/0303185"
+  },
+  {
+   "from": "cell:asymptotic-safety/gr-limit",
    "rel": "of",
    "to": "approach:asymptotic-safety"
   },
@@ -10882,6 +10887,11 @@
    "from": "cell:loop-quantum-gravity/gr-limit",
    "rel": "cites",
    "to": "paper:2609.37179"
+  },
+  {
+   "from": "cell:loop-quantum-gravity/gr-limit",
+   "rel": "cites",
+   "to": "paper:hep-th/0303185"
   },
   {
    "from": "cell:loop-quantum-gravity/gr-limit",
