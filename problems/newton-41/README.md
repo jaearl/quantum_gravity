@@ -24,7 +24,7 @@ For one named non-perturbative approach, a calculation from that approach's own 
 - `proposals/frg-crossed-cut-control/` (a matching test for the same route).
 - `proposals/cdt-newton-binding/`, `proposals/cdt-spherical-force/` (a lattice route).
 - `proposals/zero-action-gravity/` (its static-potential gaps; `python scripts/trace.py --open test:newton-quantum-correction`).
-- `partial/`: none yet.
+- `partial/regge-lattice-potential.md` (literature: the 1994 Regge-calculus measurement of the static potential; Yukawa-like, about 20% errors, the 1/r³ term one to two orders below its resolution).
 
 ## How to contribute
 Any step of a route in one approach; a proof that a route is blocked; a source check on a paper that claims the coefficient. `python scripts/trace.py --open test:newton-quantum-correction` lists the open gaps.
