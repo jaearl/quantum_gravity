@@ -6310,11 +6310,11 @@
    "text": "Down to in-tension: a spin-0 mode, or a hidden scalar with induced matter coupling, of range above 38.6 µm at gravitational strength."
   },
   "question:scorecard:zero-action-gravity/kerr-ringdown#1": {
-   "label": "To partial: κ, that is the 220 mode's δf and δτ for Schwarzschild from the non-local form factors cubic in curvature, for the fields light at the hole only (...",
+   "label": "To partial: κ, that is the 220 mode's δf and δτ for Schwarzschild from the one-loop stress tensor of the fields light at the hole, static part and linear res...",
    "kind": "question",
    "path": "proposals/zero-action-gravity/scorecard/kerr-ringdown.md",
    "section": "What would change the verdict",
-   "text": "To partial: κ, that is the 220 mode's δf and δτ for Schwarzschild from the non-local form factors cubic in curvature, for the fields light at the hole only (development/ringdown-220.md, \"What it changes\"; task 3337)."
+   "text": "To partial: κ, that is the 220 mode's δf and δτ for Schwarzschild from the one-loop stress tensor of the fields light at the hole, static part and linear response to the wave, in the Unruh state (development/ringdown-kappa.md, Result 3; the response part is computed nowhere)."
   },
   "question:scorecard:zero-action-gravity/kerr-ringdown#2": {
    "label": "Then: the same for Kerr.",
@@ -15147,6 +15147,11 @@
   {
    "from": "development:zero-action-gravity/ringdown-220",
    "rel": "bears-on",
+   "to": "development:zero-action-gravity/ringdown-kappa"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-220",
+   "rel": "bears-on",
    "to": "file:proposals/zero-action-gravity/requirements.md"
   },
   {
@@ -18347,7 +18352,7 @@
   {
    "from": "question:scorecard:zero-action-gravity/kerr-ringdown#1",
    "rel": "refers",
-   "to": "development:zero-action-gravity/ringdown-220"
+   "to": "development:zero-action-gravity/ringdown-kappa"
   },
   {
    "from": "question:scorecard:zero-action-gravity/kerr-ringdown#2",
