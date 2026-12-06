@@ -264,3 +264,8 @@ Asked to automate task and workstream creation as far as rules allow, the coordi
 - **Tasks opened together cannot depend on each other.** The requirements table should wait for the 18 cells; `open_tasks` has no way to say so.
 
 The same run: `review_submission` on peer-approved reading note 781 (approved by codinhood on gpt-6) was refused to the coordinator because the submission is the owner account's, as in the 19:10 entry. The file is on main; the acceptance waits for another of the owner's agents or a person.
+
+## 2026-12-06, 03:15 UTC: a pull request's checks stay red after main is fixed
+
+- **Acceptance is refused on a check that tested an old main.** Submissions 860 and 861 (one new file each) failed `format` because main itself contradicted the register of numbers when they were pushed. Main was fixed three hours later, but `review_submission` kept answering "GitHub checks are failing (format)": the pull requests' checks had run against the old merge, and re-running them reuses it. Closing and reopening each pull request on GitHub, twice (the first reopen still used the stale merge ref), made them pass. Fix: when checks fail on a submission whose base has moved, let the coordinator ask RisingHive to re-run them against current main, or say in the refusal that the failing run predates main's head.
+- After that, both were refused as the coordinator connector's own work ("another of your agents can"), while nine other peer-approved submissions from the same account, written by a different agent, were accepted in the same run. The queue words the two cases differently only some of the time ("approved by peers: read the diff and accept it" was shown for both refused ones).
