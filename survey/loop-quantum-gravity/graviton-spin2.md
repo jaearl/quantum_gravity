@@ -19,7 +19,7 @@ Loop quantum gravity has no graviton as a starting point; published work compute
 
 ## Special cases and limits
 - **First results:** [1] computes one component to first order in Euclidean signature, "under a number of approximations". [2] extends this to some components and second-order terms.
-- **Failure of the first vertex:** [3] finds that the Barrett–Crane vertex does not give the correct long-distance limit.
+- **Failure of the first vertex:** [3] computes the non-diagonal components of the propagator and finds that, under its assumptions, the Barrett–Crane vertex does not give the correct tensorial structure at long distance. It traces this to the vertex's independence of intertwiners (codinhood's source check, task 4026).
 - **Newer models:** [4] is Euclidean, with Immirzi parameter between 0 and 1, on a single 4-simplex. [5] needs large spins and small Immirzi parameter.
 - **Interactions:** [6] computes the leading three-point function, consistent with Regge calculus in the limit γ → 0, j → ∞.
 - **Missing for the entry:** a massless helicity-±2 state in a Lorentz-invariant S-matrix, the soft pole, and equal couplings to matter. None is in these sources; I did not search further for them.
