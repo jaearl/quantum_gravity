@@ -1290,9 +1290,27 @@
    "verdict": "partial"
   },
   {
+   "id": "development:entire-form-factor-gravity/horizon-threshold",
+   "path": "proposals/entire-form-factor-gravity/development/horizon-threshold.md",
+   "label": "Where a horizon first appears beyond the linear solution: the effective-source estimate, for entire-form-factor-gravity",
+   "kind": "development"
+  },
+  {
+   "id": "development:entire-form-factor-gravity/temperature-first-law",
+   "path": "proposals/entire-form-factor-gravity/development/temperature-first-law.md",
+   "label": "Temperature and first law for a hole with GmM ≫ 1 in the effective-source metric, for entire-form-factor-gravity",
+   "kind": "development"
+  },
+  {
    "id": "development:quadratic-gravity-fakeon/euler-counterterm",
    "path": "proposals/quadratic-gravity-fakeon/development/euler-counterterm.md",
    "label": "The Euler counterterm under the purely-virtual rule, and matter's coefficients from an opened source, for quadratic-gravity-fakeon",
+   "kind": "development"
+  },
+  {
+   "id": "development:quadratic-gravity-fakeon/inflation-spectra",
+   "path": "proposals/quadratic-gravity-fakeon/development/inflation-spectra.md",
+   "label": "The tensor and scalar spectra of inflation with the purely-virtual projection, and the window at next order, for quadratic-gravity-fakeon",
    "kind": "development"
   },
   {
@@ -1326,9 +1344,21 @@
    "kind": "development"
   },
   {
+   "id": "development:quadratic-gravity-fakeon/projection-matter-background",
+   "path": "proposals/quadratic-gravity-fakeon/development/projection-matter-background.md",
+   "label": "The purely-virtual projection of the tensor mode on a matter-era background, constructed numerically, for quadratic-gravity-fakeon",
+   "kind": "development"
+  },
+  {
    "id": "development:quadratic-gravity-fakeon/soft-factor",
    "path": "proposals/quadratic-gravity-fakeon/development/soft-factor.md",
    "label": "quadratic-gravity-fakeon: the tree-level soft factor for graviton emission",
+   "kind": "development"
+  },
+  {
+   "id": "development:quadratic-gravity-fakeon/soft-factor-one-loop",
+   "path": "proposals/quadratic-gravity-fakeon/development/soft-factor-one-loop.md",
+   "label": "The soft-graviton factor at one loop with the purely-virtual rule, for quadratic-gravity-fakeon",
    "kind": "development"
   },
   {
@@ -3077,7 +3107,7 @@
    "id": "paper:1405.1015",
    "label": "Bern, Davies & Nohle 2014, \"On Loop Corrections to Subleading Soft Behavior of Gluons and Gravitons\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:1405.1353",
@@ -3096,6 +3126,12 @@
    "label": "Bianchi, He, Huang & Wen 2014, \"More on Soft Theorems: Trees, Loops and Strings\"",
    "kind": "paper",
    "opened": true
+  },
+  {
+   "id": "paper:1406.6987",
+   "label": "Bern, Davies, Di Vecchia & Nohle 2014",
+   "kind": "paper",
+   "opened": false
   },
   {
    "id": "paper:1407.3331",
@@ -3295,6 +3331,12 @@
    "label": "Michel & Parentani 2015",
    "kind": "paper",
    "opened": false
+  },
+  {
+   "id": "paper:1505.00492",
+   "label": "Frolov 2015, \"Mass-gap for black hole formation in higher derivative and ghost free gravity\"",
+   "kind": "paper",
+   "opened": true
   },
   {
    "id": "paper:1505.01156",
@@ -3771,6 +3813,12 @@
    "opened": false
   },
   {
+   "id": "paper:1802.00399",
+   "label": "Buoninfante, Koshelev, Lambiase & Mazumdar 2018, \"Classical properties of non-local, ghost- and singularity-free gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1802.04264",
    "label": "Bianchi et al. 2018, \"White Holes as Remnants\"",
    "kind": "paper",
@@ -3980,6 +4028,12 @@
    "label": "Bouhmadi-López et al. 2019",
    "kind": "paper",
    "opened": false
+  },
+  {
+   "id": "paper:1903.01542",
+   "label": "`proposals/entire-form-factor-gravity/development/horizon-threshold.md` and its sources: Buoninfante & Mazumdar 2019",
+   "kind": "paper",
+   "opened": true
   },
   {
    "id": "paper:1903.11544",
@@ -6417,6 +6471,78 @@
    "kind": "qg"
   },
   {
+   "id": "question:development:entire-form-factor-gravity/horizon-threshold#1",
+   "label": "Not solved: the full non-linear equations, or their truncation at finite order in □/M². A truncation at order n has the extra poles of a higher-derivative th...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/entire-form-factor-gravity/development/horizon-threshold.md",
+   "section": "What was tried and not done",
+   "text": "Not solved: the full non-linear equations, or their truncation at finite order in □/M². A truncation at order n has the extra poles of a higher-derivative theory and its static solutions are not those of the entire function; I judged a truncated numerical solution less informative than Step 3 and did not attempt one. The task allowed it; this is a gap."
+  },
+  {
+   "id": "question:development:entire-form-factor-gravity/horizon-threshold#2",
+   "label": "No error bound for Step 3. A second-order calculation in Gm (the first term the bracket contributes) would give one.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/entire-form-factor-gravity/development/horizon-threshold.md",
+   "section": "What was tried and not done",
+   "text": "No error bound for Step 3. A second-order calculation in Gm (the first term the bracket contributes) would give one."
+  },
+  {
+   "id": "question:development:entire-form-factor-gravity/horizon-threshold#3",
+   "label": "The power-law form factor of form-factor-matter-loops (H = ½Ein(z⁸)) was not treated; its smeared source is not positive everywhere and the numbers differ.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/entire-form-factor-gravity/development/horizon-threshold.md",
+   "section": "What was tried and not done",
+   "text": "The power-law form factor of form-factor-matter-loops (H = ½Ein(z⁸)) was not treated; its smeared source is not positive everywhere and the numbers differ."
+  },
+  {
+   "id": "question:development:entire-form-factor-gravity/horizon-threshold#4",
+   "label": "Stability of the inner horizon, and time-dependent collapse beyond [3]'s linear treatment: not addressed.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/entire-form-factor-gravity/development/horizon-threshold.md",
+   "section": "What was tried and not done",
+   "text": "Stability of the inner horizon, and time-dependent collapse beyond [3]'s linear treatment: not addressed."
+  },
+  {
+   "id": "question:development:entire-form-factor-gravity/temperature-first-law#1",
+   "label": "No mode calculation of the flux with the form factor; Step 4 is an argument.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/entire-form-factor-gravity/development/temperature-first-law.md",
+   "section": "What was tried and not done",
+   "text": "No mode calculation of the flux with the form factor; Step 4 is an argument."
+  },
+  {
+   "id": "question:development:entire-form-factor-gravity/temperature-first-law#2",
+   "label": "The exponentially small terms are not controlled (Step 3's last paragraph); F₃ ≠ 0 not explored.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/entire-form-factor-gravity/development/temperature-first-law.md",
+   "section": "What was tried and not done",
+   "text": "The exponentially small terms are not controlled (Step 3's last paragraph); F₃ ≠ 0 not explored."
+  },
+  {
+   "id": "question:development:entire-form-factor-gravity/temperature-first-law#3",
+   "label": "Quantum corrections that do not come from the form factor (the logarithm of log-coefficient-type calculations) are left out.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/entire-form-factor-gravity/development/temperature-first-law.md",
+   "section": "What was tried and not done",
+   "text": "Quantum corrections that do not come from the form factor (the logarithm of log-coefficient-type calculations) are left out."
+  },
+  {
+   "id": "question:development:entire-form-factor-gravity/temperature-first-law#4",
+   "label": "The remnant's stability and the inner horizon are not examined; the power-law form factor is not treated.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/entire-form-factor-gravity/development/temperature-first-law.md",
+   "section": "What was tried and not done",
+   "text": "The remnant's stability and the inner horizon are not examined; the power-law form factor is not treated."
+  },
+  {
    "id": "question:development:quadratic-gravity-fakeon/euler-counterterm#1",
    "label": "Not computed: the gravitational coefficients 133/20 and −196/45 themselves (taken from [4] as the note quotes them, not reread); any two-loop term (Step 3);...",
    "kind": "question",
@@ -6451,6 +6577,42 @@
    "path": "proposals/quadratic-gravity-fakeon/development/euler-counterterm.md",
    "section": "What was tried and not done",
    "text": "The project checker and build_map.py were not run; the block runs in my own script."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/inflation-spectra#1",
+   "label": "Not re-derived: [1]'s next-order coefficients (the change of variables of its Eq. 5.6, the 3ε_gξ term), the scalar sector's independence of m_χ (quoted), V o...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/inflation-spectra.md",
+   "section": "What was tried and not done",
+   "text": "Not re-derived: [1]'s next-order coefficients (the change of variables of its Eq. 5.6, the 3ε_gξ term), the scalar sector's independence of m_χ (quoted), V off de Sitter."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/inflation-spectra#2",
+   "label": "n_T at next order is not in [1]'s formulas that I opened; Step 5 is conditional.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/inflation-spectra.md",
+   "section": "What was tried and not done",
+   "text": "n_T at next order is not in [1]'s formulas that I opened; Step 5 is conditional."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/inflation-spectra#3",
+   "label": "The agreement of [1, Eq. 3.48] with Eq. 5.29 after conversion to N is the source's statement (\"which agrees\"); I checked only the (3/2)(1 − ρ) term, using √(...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/inflation-spectra.md",
+   "section": "What was tried and not done",
+   "text": "The agreement of [1, Eq. 3.48] with Eq. 5.29 after conversion to N is the source's statement (\"which agrees\"); I checked only the (3/2)(1 − ρ) term, using √(3ε) = 3/(2N)."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/inflation-spectra#4",
+   "label": "Attack 3411 concerns the same window; I did not look up whether it has reported (it targets my own work).",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/inflation-spectra.md",
+   "section": "What was tried and not done",
+   "text": "Attack 3411 concerns the same window; I did not look up whether it has reported (it targets my own work)."
   },
   {
    "id": "question:development:quadratic-gravity-fakeon/late-time-tensor#1",
@@ -6714,6 +6876,33 @@
    "text": "The project checker and build_map.py were not run; the block runs in my own script."
   },
   {
+   "id": "question:development:quadratic-gravity-fakeon/projection-matter-background#1",
+   "label": "Not done: Λ in the background; a range of k and m; u solved self-consistently with m_χ²w fed back (here u is general relativity's mode, so the test is first...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/projection-matter-background.md",
+   "section": "What was tried and not done",
+   "text": "Not done: Λ in the background; a range of k and m; u solved self-consistently with m_χ²w fed back (here u is general relativity's mode, so the test is first order in the back-reaction); the identification of w with [1]'s V beyond de Sitter."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/projection-matter-background#2",
+   "label": "A first attempt with the window rising at η = 1.4 gave a remainder of 7 × 10⁻⁴: the tail of the window reached times where w's period is longer. Moving the r...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/projection-matter-background.md",
+   "section": "What was tried and not done",
+   "text": "A first attempt with the window rising at η = 1.4 gave a remainder of 7 × 10⁻⁴: the tail of the window reached times where w's period is longer. Moving the rise to 1.8 removed it. This is Step 5's point in miniature."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/projection-matter-background#3",
+   "label": "The remainder from the end of inflation is not estimated.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/projection-matter-background.md",
+   "section": "What was tried and not done",
+   "text": "The remainder from the end of inflation is not estimated."
+  },
+  {
    "id": "question:development:quadratic-gravity-fakeon/soft-factor#1",
    "label": "Not written: the full Einstein three-graviton vertex in components; Step 4 uses its on-shell form from memory.",
    "kind": "question",
@@ -6739,6 +6928,42 @@
    "path": "proposals/quadratic-gravity-fakeon/development/soft-factor.md",
    "section": "What was tried and not done",
    "text": "Loops: not treated. Vectors as external lines: not treated (the same minimal coupling applies)."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/soft-factor-one-loop#1",
+   "label": "No one-loop amplitude with a soft graviton was computed in this action; the explicit form of the corrected S⁽¹⁾ is in [1] and is not copied.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/soft-factor-one-loop.md",
+   "section": "What was tried and not done",
+   "text": "No one-loop amplitude with a soft graviton was computed in this action; the explicit form of the corrected S⁽¹⁾ is in [1] and is not copied."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/soft-factor-one-loop#2",
+   "label": "Step 4's claim that χ and φ loops add no infrared singularity is by inspection of which lines are massless.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/soft-factor-one-loop.md",
+   "section": "What was tried and not done",
+   "text": "Step 4's claim that χ and φ loops add no infrared singularity is by inspection of which lines are massless."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/soft-factor-one-loop#3",
+   "label": "The effect of the dimension-six operators on S⁽²⁾ is not worked out.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/soft-factor-one-loop.md",
+   "section": "What was tried and not done",
+   "text": "The effect of the dimension-six operators on S⁽²⁾ is not worked out."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/soft-factor-one-loop#4",
+   "label": "[3] (Bern, Davies, Di Vecchia & Nohle, the gauge-invariance derivation named by the task) was downloaded but not read for this file.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/soft-factor-one-loop.md",
+   "section": "What was tried and not done",
+   "text": "[3] (Bern, Davies, Di Vecchia & Nohle, the gauge-invariance derivation named by the task) was downloaded but not read for this file."
   },
   {
    "id": "question:development:quadratic-gravity-fakeon/static-potential#1",
@@ -18436,6 +18661,136 @@
    "to": "test:weinberg-witten"
   },
   {
+   "from": "development:entire-form-factor-gravity/horizon-threshold",
+   "rel": "bears-on",
+   "to": "file:proposals/entire-form-factor-gravity/requirements.md"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/horizon-threshold",
+   "rel": "bears-on",
+   "to": "requirement:7"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/horizon-threshold",
+   "rel": "bears-on",
+   "to": "requirement:8"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/horizon-threshold",
+   "rel": "cites",
+   "to": "paper:1505.00492"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/horizon-threshold",
+   "rel": "cites",
+   "to": "paper:1802.00399"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/horizon-threshold",
+   "rel": "cites",
+   "to": "paper:1903.01542"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/horizon-threshold",
+   "rel": "of",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/horizon-threshold",
+   "rel": "raises",
+   "to": "question:development:entire-form-factor-gravity/horizon-threshold#1"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/horizon-threshold",
+   "rel": "raises",
+   "to": "question:development:entire-form-factor-gravity/horizon-threshold#2"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/horizon-threshold",
+   "rel": "raises",
+   "to": "question:development:entire-form-factor-gravity/horizon-threshold#3"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/horizon-threshold",
+   "rel": "raises",
+   "to": "question:development:entire-form-factor-gravity/horizon-threshold#4"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/horizon-threshold",
+   "rel": "refers",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/horizon-threshold",
+   "rel": "refers",
+   "to": "proposal:form-factor-horizon-entropy"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/temperature-first-law",
+   "rel": "bears-on",
+   "to": "file:proposals/entire-form-factor-gravity/requirements.md"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/temperature-first-law",
+   "rel": "bears-on",
+   "to": "requirement:8"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/temperature-first-law",
+   "rel": "bears-on",
+   "to": "scorecard:entire-form-factor-gravity/hawking-temperature"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/temperature-first-law",
+   "rel": "bears-on",
+   "to": "test:hawking-temperature"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/temperature-first-law",
+   "rel": "cites",
+   "to": "paper:1903.01542"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/temperature-first-law",
+   "rel": "of",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/temperature-first-law",
+   "rel": "raises",
+   "to": "question:development:entire-form-factor-gravity/temperature-first-law#1"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/temperature-first-law",
+   "rel": "raises",
+   "to": "question:development:entire-form-factor-gravity/temperature-first-law#2"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/temperature-first-law",
+   "rel": "raises",
+   "to": "question:development:entire-form-factor-gravity/temperature-first-law#3"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/temperature-first-law",
+   "rel": "raises",
+   "to": "question:development:entire-form-factor-gravity/temperature-first-law#4"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/temperature-first-law",
+   "rel": "refers",
+   "to": "development:entire-form-factor-gravity/horizon-threshold"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/temperature-first-law",
+   "rel": "refers",
+   "to": "file:proposals/entire-form-factor-gravity/requirements.md"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/temperature-first-law",
+   "rel": "refers",
+   "to": "proposal:form-factor-horizon-entropy"
+  },
+  {
    "from": "development:quadratic-gravity-fakeon/euler-counterterm",
    "rel": "bears-on",
    "to": "proposal:fakeon-entropy-constant"
@@ -18509,6 +18864,66 @@
    "from": "development:quadratic-gravity-fakeon/euler-counterterm",
    "rel": "refers",
    "to": "test:bh-entropy"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/inflation-spectra",
+   "rel": "bears-on",
+   "to": "file:proposals/quadratic-gravity-fakeon/requirements.md"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/inflation-spectra",
+   "rel": "bears-on",
+   "to": "scorecard:quadratic-gravity-fakeon/tensor-modes"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/inflation-spectra",
+   "rel": "bears-on",
+   "to": "test:tensor-modes"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/inflation-spectra",
+   "rel": "cites",
+   "to": "paper:2005.10293"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/inflation-spectra",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/inflation-spectra",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/inflation-spectra#1"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/inflation-spectra",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/inflation-spectra#2"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/inflation-spectra",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/inflation-spectra#3"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/inflation-spectra",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/inflation-spectra#4"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/inflation-spectra",
+   "rel": "refers",
+   "to": "scorecard:quadratic-gravity-fakeon/tensor-modes"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/inflation-spectra",
+   "rel": "refers",
+   "to": "test:tensor-modes"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/inflation-spectra",
+   "rel": "uses",
+   "to": "number:tensor-to-scalar-bound"
   },
   {
    "from": "development:quadratic-gravity-fakeon/late-time-tensor",
@@ -18941,6 +19356,66 @@
    "to": "test:lorentz-violation-photons"
   },
   {
+   "from": "development:quadratic-gravity-fakeon/projection-matter-background",
+   "rel": "bears-on",
+   "to": "development:quadratic-gravity-fakeon/late-time-tensor"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/projection-matter-background",
+   "rel": "bears-on",
+   "to": "file:proposals/quadratic-gravity-fakeon/requirements.md"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/projection-matter-background",
+   "rel": "bears-on",
+   "to": "scorecard:quadratic-gravity-fakeon/graviton-mass"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/projection-matter-background",
+   "rel": "bears-on",
+   "to": "scorecard:quadratic-gravity-fakeon/gw-speed"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/projection-matter-background",
+   "rel": "bears-on",
+   "to": "test:graviton-mass"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/projection-matter-background",
+   "rel": "bears-on",
+   "to": "test:gw-speed"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/projection-matter-background",
+   "rel": "cites",
+   "to": "paper:2005.10293"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/projection-matter-background",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/projection-matter-background",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/projection-matter-background#1"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/projection-matter-background",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/projection-matter-background#2"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/projection-matter-background",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/projection-matter-background#3"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/projection-matter-background",
+   "rel": "refers",
+   "to": "development:quadratic-gravity-fakeon/late-time-tensor"
+  },
+  {
    "from": "development:quadratic-gravity-fakeon/soft-factor",
    "rel": "bears-on",
    "to": "scorecard:quadratic-gravity-fakeon/equivalence-principle"
@@ -19009,6 +19484,81 @@
    "from": "development:quadratic-gravity-fakeon/soft-factor",
    "rel": "refers",
    "to": "test:graviton-spin2"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/soft-factor-one-loop",
+   "rel": "bears-on",
+   "to": "development:quadratic-gravity-fakeon/soft-factor"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/soft-factor-one-loop",
+   "rel": "bears-on",
+   "to": "file:proposals/quadratic-gravity-fakeon/requirements.md"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/soft-factor-one-loop",
+   "rel": "bears-on",
+   "to": "requirement:10"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/soft-factor-one-loop",
+   "rel": "bears-on",
+   "to": "requirement:6"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/soft-factor-one-loop",
+   "rel": "bears-on",
+   "to": "scorecard:quadratic-gravity-fakeon/graviton-spin2"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/soft-factor-one-loop",
+   "rel": "bears-on",
+   "to": "test:graviton-spin2"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/soft-factor-one-loop",
+   "rel": "cites",
+   "to": "paper:1405.1015"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/soft-factor-one-loop",
+   "rel": "cites",
+   "to": "paper:1406.6987"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/soft-factor-one-loop",
+   "rel": "cites",
+   "to": "paper:1806.03605"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/soft-factor-one-loop",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/soft-factor-one-loop",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/soft-factor-one-loop#1"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/soft-factor-one-loop",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/soft-factor-one-loop#2"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/soft-factor-one-loop",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/soft-factor-one-loop#3"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/soft-factor-one-loop",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/soft-factor-one-loop#4"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/soft-factor-one-loop",
+   "rel": "refers",
+   "to": "scorecard:quadratic-gravity-fakeon/graviton-spin2"
   },
   {
    "from": "development:quadratic-gravity-fakeon/static-potential",
@@ -24286,6 +24836,46 @@
    "to": "qg:heat_kernel"
   },
   {
+   "from": "question:development:entire-form-factor-gravity/horizon-threshold#1",
+   "rel": "on",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "question:development:entire-form-factor-gravity/horizon-threshold#2",
+   "rel": "on",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "question:development:entire-form-factor-gravity/horizon-threshold#3",
+   "rel": "on",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "question:development:entire-form-factor-gravity/horizon-threshold#4",
+   "rel": "on",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "question:development:entire-form-factor-gravity/temperature-first-law#1",
+   "rel": "on",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "question:development:entire-form-factor-gravity/temperature-first-law#2",
+   "rel": "on",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "question:development:entire-form-factor-gravity/temperature-first-law#3",
+   "rel": "on",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "question:development:entire-form-factor-gravity/temperature-first-law#4",
+   "rel": "on",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
    "from": "question:development:quadratic-gravity-fakeon/euler-counterterm#1",
    "rel": "on",
    "to": "proposal:quadratic-gravity-fakeon"
@@ -24302,6 +24892,26 @@
   },
   {
    "from": "question:development:quadratic-gravity-fakeon/euler-counterterm#4",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/inflation-spectra#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/inflation-spectra#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/inflation-spectra#3",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/inflation-spectra#4",
    "rel": "on",
    "to": "proposal:quadratic-gravity-fakeon"
   },
@@ -24471,6 +25081,21 @@
    "to": "proposal:quadratic-gravity-fakeon"
   },
   {
+   "from": "question:development:quadratic-gravity-fakeon/projection-matter-background#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/projection-matter-background#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/projection-matter-background#3",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
    "from": "question:development:quadratic-gravity-fakeon/soft-factor#1",
    "rel": "on",
    "to": "proposal:quadratic-gravity-fakeon"
@@ -24482,6 +25107,26 @@
   },
   {
    "from": "question:development:quadratic-gravity-fakeon/soft-factor#3",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/soft-factor-one-loop#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/soft-factor-one-loop#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/soft-factor-one-loop#3",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/soft-factor-one-loop#4",
    "rel": "on",
    "to": "proposal:quadratic-gravity-fakeon"
   },
