@@ -22,7 +22,7 @@ with c_U = 5 + 4y + 2y², where y is the coefficient of the Ricci terms in the t
 | y = +1 | 522 | 35.0 | 93.9 | 123 | 90 | 0.227 | 0.153 | 174 | −5.39 |
 
 3. **Fall, stay or grow?** Below the cutoff g grows in every member, because k_met(0) > 0: the metric's Weyl kernel weighs 42 to 522 in the units in which all matter weighs N₂ = 362. Far above the cutoff it tends to −6, 18, 30 or 90: the limit depends on the continuation and has either sign.
-4. **The zero near q = 1 survives and moves inward in every member**, to q = 0.95, 0.55, 0.45 or 0.23 for 70 hidden scalars. "No zero below 1/ℓ" then needs 72 to 174 hidden scalars, or ξ below −2.2 to −5.4.
+4. **The zero near q = 1 survives and moves inward in every member**, to q = 0.95, 0.55, 0.45 or 0.23 for 70 hidden scalars. "No zero below 1/ℓ" then needs 72, 98, 111 or 174 hidden scalars, or ξ below −2.2, −3.0, −3.4 or −5.4.
 5. **A gauge-independent benchmark points the same way.** Where the induced C² term dominates the metric's propagator, the metric's contribution to the running of the Weyl coupling is 133/10 against N_s/60 per scalar [4, Eq. 34a]: 798 units, for ordinary gravity; a unimodular counterpart was not looked for. Positive, and twice all matter.
 6. **What blocks a definite g(q), and the least calculation that removes it.** The one-loop spin-2 self-energy is gauge independent only at a zero of the leading two-point function. The least calculation is that self-energy at the leading-order zero, with the induced propagators 1/(Q²D₂), 1/(Q²D₀) inside the loop and the cubic vertex of Γ[g] for one on-shell and two off-shell legs. The vertex needs the third-order form factors, which [2] does not give.
 
