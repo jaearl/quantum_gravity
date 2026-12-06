@@ -12,7 +12,7 @@
 **Against the entry.** A pass asks for the temperature at leading order with greybody factors and a stated size of corrections. [1] gives the temperature from the tunnelling method on a fixed background, without greybody factors. I found none computed in supergravity for large, slowly evolving holes. Partial.
 
 ## Sources
-1. Yale & Mann 2008, arXiv:0808.2820. Abstract opened.
+1. Yale & Mann 2008, arXiv:0808.2820. Abstract and Sec. 1 opened (task 4044).
 2. Kallosh, Linde, Ortín, Peet & Van Proeyen 1992, arXiv:hep-th/9205027. Abstract, Secs. 1 and 5 opened (Sec. 5 by the source check of task 3948).
 3. Charles & Larsen 2015, arXiv:1505.01156, abstract, Sec. 2. **Opened** in part.
 4. Heydeman, Iliesiu, Turiaci & Zhao 2020, arXiv:2011.01953. Abstract opened.
