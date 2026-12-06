@@ -3598,7 +3598,7 @@
   },
   {
    "id": "paper:1604.03127",
-   "label": "Koshelev, Modesto, Rachwał & Starobinsky 2016",
+   "label": "Koshelev, Modesto, Rachwał & Starobinsky 2016, \"Occurrence of exact R² inflation in non-local UV-complete gravity\"",
    "kind": "paper",
    "opened": true
   },
@@ -3827,6 +3827,12 @@
   {
    "id": "paper:1711.08845",
    "label": "Emir Gümrükçüoğlu, Saravani & Sotiriou 2018, \"Hořava Gravity after GW170817\", Phys. Rev. D 97, 024032",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:1711.08864",
+   "label": "Koshelev, Kumar & Starobinsky 2017, \"R² inflation to probe non-perturbative quantum gravity\"",
    "kind": "paper",
    "opened": true
   },
@@ -6506,6 +6512,16 @@
    "id": "proposal:sector-entropy-positivity",
    "path": "proposals/sector-entropy-positivity/proposal.md",
    "label": "A positivity test for induced gravity: the horizon entropy of each free sector",
+   "kind": "proposal",
+   "type": "note",
+   "status": "speculative",
+   "outcome": "",
+   "requirements": {}
+  },
+  {
+   "id": "proposal:tensor-form-factor-separator",
+   "path": "proposals/tensor-form-factor-separator/proposal.md",
+   "label": "Two frameworks, one inflaton: the tensor ratio and tilt with a form factor against a purely-virtual spin-2 particle",
    "kind": "proposal",
    "type": "note",
    "status": "speculative",
@@ -9322,6 +9338,42 @@
    "path": "proposals/sector-entropy-positivity/proposal.md",
    "section": "What would kill it",
    "text": "A regulated Hilbert space for the Maxwell field in which the horizon entropy is non-negative and the field's share of the induced 1/G is still −4 times a scalar's: horn (ii) is then false and horn (i) is forced."
+  },
+  {
+   "id": "question:proposal:tensor-form-factor-separator#1",
+   "label": "The inflaton is put in; with another potential both rows move (r = 16ε e^{−H} for the form factor).",
+   "kind": "question",
+   "type": "kill",
+   "path": "proposals/tensor-form-factor-separator/proposal.md",
+   "section": "What would kill it as a test",
+   "text": "The inflaton is put in; with another potential both rows move (r = 16ε e^{−H} for the form factor)."
+  },
+  {
+   "id": "question:proposal:tensor-form-factor-separator#2",
+   "label": "Assumption 2: a different statement of rule 2 on the background changes z by a constant factor, and the table's M column with it.",
+   "kind": "question",
+   "type": "kill",
+   "path": "proposals/tensor-form-factor-separator/proposal.md",
+   "section": "What would kill it as a test",
+   "text": "Assumption 2: a different statement of rule 2 on the background changes z by a constant factor, and the table's M column with it."
+  },
+  {
+   "id": "question:proposal:tensor-form-factor-separator#3",
+   "label": "The exponential form factor in place of assumption 3: the factor is e^{+z}, an enhancement, and r < 0.036 then forces M > 4 m (z < 2.3).",
+   "kind": "question",
+   "type": "kill",
+   "path": "proposals/tensor-form-factor-separator/proposal.md",
+   "section": "What would kill it as a test",
+   "text": "The exponential form factor in place of assumption 3: the factor is e^{+z}, an enhancement, and r < 0.036 then forces M > 4 m (z < 2.3)."
+  },
+  {
+   "id": "question:proposal:tensor-form-factor-separator#4",
+   "label": "F3's coefficient.",
+   "kind": "question",
+   "type": "kill",
+   "path": "proposals/tensor-form-factor-separator/proposal.md",
+   "section": "What would kill it as a test",
+   "text": "F3's coefficient."
   },
   {
    "id": "question:proposal:tensor-ratio-separator#1",
@@ -25070,6 +25122,56 @@
    "from": "proposal:sector-entropy-positivity",
    "rel": "refers",
    "to": "test:entropy-bounds"
+  },
+  {
+   "from": "proposal:tensor-form-factor-separator",
+   "rel": "cites",
+   "to": "paper:1602.08475"
+  },
+  {
+   "from": "proposal:tensor-form-factor-separator",
+   "rel": "cites",
+   "to": "paper:1604.03127"
+  },
+  {
+   "from": "proposal:tensor-form-factor-separator",
+   "rel": "cites",
+   "to": "paper:1711.08864"
+  },
+  {
+   "from": "proposal:tensor-form-factor-separator",
+   "rel": "cites",
+   "to": "paper:2008.12619"
+  },
+  {
+   "from": "proposal:tensor-form-factor-separator",
+   "rel": "raises",
+   "to": "question:proposal:tensor-form-factor-separator#1"
+  },
+  {
+   "from": "proposal:tensor-form-factor-separator",
+   "rel": "raises",
+   "to": "question:proposal:tensor-form-factor-separator#2"
+  },
+  {
+   "from": "proposal:tensor-form-factor-separator",
+   "rel": "raises",
+   "to": "question:proposal:tensor-form-factor-separator#3"
+  },
+  {
+   "from": "proposal:tensor-form-factor-separator",
+   "rel": "raises",
+   "to": "question:proposal:tensor-form-factor-separator#4"
+  },
+  {
+   "from": "proposal:tensor-form-factor-separator",
+   "rel": "refers",
+   "to": "test:tensor-modes"
+  },
+  {
+   "from": "proposal:tensor-form-factor-separator",
+   "rel": "uses",
+   "to": "number:tensor-to-scalar-bound"
   },
   {
    "from": "proposal:tensor-ratio-separator",

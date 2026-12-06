@@ -2038,6 +2038,15 @@
   ],
   "published": "2016-01-24"
  },
+ "1602.08475": {
+  "title": "Gravitational theories with stable (anti-)de Sitter backgrounds",
+  "authors": [
+   "Tirthabir Biswas",
+   "Alexey S. Koshelev",
+   "Anupam Mazumdar"
+  ],
+  "published": "2016-02-26"
+ },
  "1603.01558": {
   "title": "Lifshitz-scaling to Lorentz-violating high derivative operator and gamma-ray busts",
   "authors": [
@@ -2111,6 +2120,16 @@
    "J. T. Neelakanta"
   ],
   "published": "2016-04-10"
+ },
+ "1604.03127": {
+  "title": "Occurrence of exact $R^2$ inflation in non-local UV-complete gravity",
+  "authors": [
+   "Alexey S. Koshelev",
+   "Leonardo Modesto",
+   "Leslaw Rachwal",
+   "Alexei A. Starobinsky"
+  ],
+  "published": "2016-04-11"
  },
  "1605.01186": {
   "title": "Thermodynamic Properties of Kehagias-Sfetsos Black Hole \\& KS/CFT Correspondence",
@@ -2401,6 +2420,15 @@
    "A. Emir Gumrukcuoglu",
    "Mehdi Saravani",
    "Thomas P. Sotiriou"
+  ],
+  "published": "2017-11-24"
+ },
+ "1711.08864": {
+  "title": "$R^2$ inflation to probe non-perturbative quantum gravity",
+  "authors": [
+   "Alexey S. Koshelev",
+   "K. Sravan Kumar",
+   "Alexei A. Starobinsky"
   ],
   "published": "2017-11-24"
  },
