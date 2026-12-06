@@ -1099,6 +1099,11 @@
    "label": "quadratic-gravity-fakeon: tensor waves on a late-time expanding background",
    "kind": "development"
   },
+  "development:quadratic-gravity-fakeon/mixed-diagrams": {
+   "path": "proposals/quadratic-gravity-fakeon/development/mixed-diagrams.md",
+   "label": "quadratic-gravity-fakeon: the one-loop diagrams with a heavy line, expanded below m_χ",
+   "kind": "development"
+  },
   "development:quadratic-gravity-fakeon/newton-correction": {
    "path": "proposals/quadratic-gravity-fakeon/development/newton-correction.md",
    "label": "quadratic-gravity-fakeon: the quantum correction to Newton's potential",
@@ -5104,6 +5109,55 @@
    "section": "What was tried and not done",
    "text": "The project checker was not run; the block runs in my own script."
   },
+  "question:development:quadratic-gravity-fakeon/mixed-diagrams#1": {
+   "label": "The numerators of rows d to h were not written; Step 5 needs only that they are polynomial.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/development/mixed-diagrams.md",
+   "section": "What was tried and not done",
+   "text": "The numerators of rows d to h were not written; Step 5 needs only that they are polynomial."
+  },
+  "question:development:quadratic-gravity-fakeon/mixed-diagrams#2": {
+   "label": "A(q²) and B(q²) for the Standard Model's massless fields were not evaluated; the result is a ratio.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/development/mixed-diagrams.md",
+   "section": "What was tried and not done",
+   "text": "A(q²) and B(q²) for the Standard Model's massless fields were not evaluated; the result is a ratio."
+  },
+  "question:development:quadratic-gravity-fakeon/mixed-diagrams#3": {
+   "label": "The propagator decomposition of Step 2 is quoted as standard; Stelle's papers were not opened.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/development/mixed-diagrams.md",
+   "section": "What was tried and not done",
+   "text": "The propagator decomposition of Step 2 is quoted as standard; Stelle's papers were not opened."
+  },
+  "question:development:quadratic-gravity-fakeon/mixed-diagrams#4": {
+   "label": "No published two-mass amplitude in this theory was found (searched for none beyond [2] of newton-correction.md).",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/development/mixed-diagrams.md",
+   "section": "What was tried and not done",
+   "text": "No published two-mass amplitude in this theory was found (searched for none beyond [2] of newton-correction.md)."
+  },
+  "question:development:quadratic-gravity-fakeon/mixed-diagrams#5": {
+   "label": "The purely-virtual rule is not used: everything is at spacelike q² (newton-correction.md, Step 3).",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/development/mixed-diagrams.md",
+   "section": "What was tried and not done",
+   "text": "The purely-virtual rule is not used: everything is at spacelike q² (newton-correction.md, Step 3)."
+  },
+  "question:development:quadratic-gravity-fakeon/mixed-diagrams#6": {
+   "label": "Two loops: not treated; there a χ line can sit beside a massless cut.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/development/mixed-diagrams.md",
+   "section": "What was tried and not done",
+   "text": "Two loops: not treated; there a χ line can sit beside a massless cut."
+  },
+  "question:development:quadratic-gravity-fakeon/mixed-diagrams#7": {
+   "label": "sympy is not installed here; the check block is plain Python and numerical. The project checker was not run.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/development/mixed-diagrams.md",
+   "section": "What was tried and not done",
+   "text": "sympy is not installed here; the check block is plain Python and numerical. The project checker was not run."
+  },
   "question:development:quadratic-gravity-fakeon/newton-correction#1": {
    "label": "Not computed: any loop diagram. Steps 2 and 5 are arguments; the mixed diagrams' coefficient functions were not expanded, so \"of order 10/(mr)²\" is a calibra...",
    "kind": "question",
@@ -6603,11 +6657,11 @@
    "text": "To in-tension: attack 3410 finding that the prescription selects a frame (older Lee–Wick prescriptions did; from memory, not opened), with a linear term in the photon dispersion."
   },
   "question:scorecard:quadratic-gravity-fakeon/newton-quantum-correction#1": {
-   "label": "To partial: the one-loop scattering of two heavy scalars with the propagator of this action and the purely-virtual rule for χ, showing the logarithm's coeffi...",
+   "label": "To reproduces: the propagator decomposition from an opened source, and the two-loop case, where a χ line can sit beside a massless cut.",
    "kind": "question",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/newton-quantum-correction.md",
    "section": "What would change the verdict",
-   "text": "To partial: the one-loop scattering of two heavy scalars with the propagator of this action and the purely-virtual rule for χ, showing the logarithm's coefficient is 41/(10π) up to terms of order q²/m_χ²."
+   "text": "To reproduces: the propagator decomposition from an opened source, and the two-loop case, where a χ line can sit beside a massless cut."
   },
   "question:scorecard:quadratic-gravity-fakeon/newton-quantum-correction#2": {
    "label": "To in-tension: that calculation giving another coefficient; attack 3410 showing χ contributes a non-analytic term at low energy.",
@@ -7166,7 +7220,7 @@
    "path": "proposals/quadratic-gravity-fakeon/scorecard/newton-quantum-correction.md",
    "label": "quadratic-gravity-fakeon x newton-quantum-correction",
    "kind": "scorecard",
-   "verdict": "consistent"
+   "verdict": "partial"
   },
   "scorecard:quadratic-gravity-fakeon/one-loop-gravity": {
    "path": "proposals/quadratic-gravity-fakeon/scorecard/one-loop-gravity.md",
@@ -14559,6 +14613,101 @@
    "to": "test:gw-speed"
   },
   {
+   "from": "development:quadratic-gravity-fakeon/mixed-diagrams",
+   "rel": "bears-on",
+   "to": "development:quadratic-gravity-fakeon/newton-correction"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/mixed-diagrams",
+   "rel": "bears-on",
+   "to": "scorecard:quadratic-gravity-fakeon/newton-quantum-correction"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/mixed-diagrams",
+   "rel": "bears-on",
+   "to": "scorecard:quadratic-gravity-fakeon/one-loop-gravity"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/mixed-diagrams",
+   "rel": "bears-on",
+   "to": "test:newton-quantum-correction"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/mixed-diagrams",
+   "rel": "bears-on",
+   "to": "test:one-loop-gravity"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/mixed-diagrams",
+   "rel": "cites",
+   "to": "paper:1809.05037"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/mixed-diagrams",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/mixed-diagrams",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/mixed-diagrams#1"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/mixed-diagrams",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/mixed-diagrams#2"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/mixed-diagrams",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/mixed-diagrams#3"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/mixed-diagrams",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/mixed-diagrams#4"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/mixed-diagrams",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/mixed-diagrams#5"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/mixed-diagrams",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/mixed-diagrams#6"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/mixed-diagrams",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/mixed-diagrams#7"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/mixed-diagrams",
+   "rel": "refers",
+   "to": "development:quadratic-gravity-fakeon/newton-correction"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/mixed-diagrams",
+   "rel": "refers",
+   "to": "note:1809.05037"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/mixed-diagrams",
+   "rel": "refers",
+   "to": "test:newton-quantum-correction"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/mixed-diagrams",
+   "rel": "refers",
+   "to": "test:one-loop-gravity"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/mixed-diagrams",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
+  },
+  {
    "from": "development:quadratic-gravity-fakeon/newton-correction",
    "rel": "bears-on",
    "to": "requirement:4"
@@ -18814,6 +18963,51 @@
    "to": "proposal:quadratic-gravity-fakeon"
   },
   {
+   "from": "question:development:quadratic-gravity-fakeon/mixed-diagrams#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/mixed-diagrams#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/mixed-diagrams#3",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/mixed-diagrams#4",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/mixed-diagrams#4",
+   "rel": "refers",
+   "to": "development:quadratic-gravity-fakeon/newton-correction"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/mixed-diagrams#5",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/mixed-diagrams#5",
+   "rel": "refers",
+   "to": "development:quadratic-gravity-fakeon/newton-correction"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/mixed-diagrams#6",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/mixed-diagrams#7",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
    "from": "question:development:quadratic-gravity-fakeon/newton-correction#1",
    "rel": "on",
    "to": "proposal:quadratic-gravity-fakeon"
@@ -20562,6 +20756,11 @@
    "from": "scorecard:quadratic-gravity-fakeon/newton-quantum-correction",
    "rel": "raises",
    "to": "question:scorecard:quadratic-gravity-fakeon/newton-quantum-correction#2"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/newton-quantum-correction",
+   "rel": "refers",
+   "to": "development:quadratic-gravity-fakeon/newton-correction"
   },
   {
    "from": "scorecard:quadratic-gravity-fakeon/newton-quantum-correction",
