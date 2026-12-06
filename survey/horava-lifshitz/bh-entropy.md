@@ -31,5 +31,5 @@ Searched on 1 December 2026: INSPIRE titles for Hořava or Lifshitz gravity (ent
 
 ## Disputes
 - [4] against [5], on which horizon matters. See `hawking-temperature`.
-- Stability of the universal horizon: [6] says it is unstable in Hořava gravity, though it appears stable in Einstein-aether theory.
+- Stability of the universal horizon: [6] argues it is unstable at non-linear level in Hořava gravity (it is stable at linear order), though it appears stable in Einstein-aether theory.
 - [7] reports that the first law and Smarr–Gibbs–Duhem relations fail for the Kehagias–Sfetsos black hole. [1] obtains consistent thermodynamics for its own family.
