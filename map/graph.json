@@ -15435,6 +15435,11 @@
   },
   {
    "from": "cell:non-commutative-geometry/equivalence-principle",
+   "rel": "cites",
+   "to": "paper:hep-th/0610241"
+  },
+  {
+   "from": "cell:non-commutative-geometry/equivalence-principle",
    "rel": "of",
    "to": "approach:non-commutative-geometry"
   },
