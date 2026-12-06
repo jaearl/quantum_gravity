@@ -29,4 +29,4 @@ The framework `proposals/quadratic-gravity-fakeon/proposal.md` (revision 1) scor
 
 **Against `zero-action-gravity`** (`../../zero-action-gravity/scorecard/README.md`): 10 partial against 10, 5 consistent against 6, 3 not-addressed against 2. The difference is the trade the proposal names: G is an input here, so most tests that zero-action-gravity scores partial through its derived G, spin-2 propagator and content-specific numbers fall back to consistent, while tensor-modes and one-loop-gravity move up from not-addressed and consistent.
 
-**Requirements:** `../requirements.md` (task 3409): none met; partly 1–6, 9 and 11; not met 7, 8 and 10.
+**Requirements:** `../requirements.md` (task 3409): none met; partly 1–6, 8, 9 and 11; not met 7 and 10.

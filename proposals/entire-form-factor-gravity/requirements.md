@@ -30,18 +30,18 @@
 
 The proposal's table has not met for 1, 5, 7, 8 and 10 and partly for 2, 3, 4, 6, 9 and 11. One row is downgraded here. Row 9, partly to **not met**: nothing opened treats matter loops in this action, and the proposal's own text said they were "not examined". Row 5 stays not met: the two passages found are a citation and an abstract. The others stand, each now with its passage.
 
-Against `zero-action-gravity` (its table, revision 6): ahead on 11 (partly against not met); behind on 1 and 5 (not met against partly); level on the rest. Against `quadratic-gravity-fakeon` (its table as on main today): ahead on 8; behind on 1, 5 and 9; level on the rest. (Row 8 moved to partly after task 3339's note `form-factor-horizon-entropy`.) On this count it is the weakest of the three. What it has that they lack is not a row: no cutoff structure to supply and no prescription to defend.
+Against `zero-action-gravity` (its table, revision 6): ahead on 11 (partly against not met); behind on 1 and 5 (not met against partly); level on the rest. Against `quadratic-gravity-fakeon` (its table as on main today): ahead on none; behind on 1, 5 and 9; level on the rest. (Row 8 moved to partly here after `form-factor-horizon-entropy`, and there after `fakeon-entropy-constant`.) On this count it is the weakest of the three. What it has that they lack is not a row: no cutoff structure to supply and no prescription to defend.
 
 ```check
 names = "1 2 3 4 5 6 7 8 9 10 11".split()
 efg = "no partly partly partly no partly no partly no no partly".split()
 zag = "partly partly partly partly partly partly no partly no no no".split()
-fak = "partly partly partly partly partly partly no no partly no partly".split()
+fak = "partly partly partly partly partly partly no partly partly no partly".split()
 assert len(efg) == len(zag) == len(fak) == 11
 assert efg.count("partly") == 6 and efg.count("no") == 5
 ahead = lambda a, b: [i + 1 for i in range(11) if a[i] == "partly" and b[i] == "no"]
 assert ahead(efg, zag) == [11] and ahead(zag, efg) == [1, 5]
-assert ahead(efg, fak) == [8] and ahead(fak, efg) == [1, 5, 9]
+assert ahead(efg, fak) == [] and ahead(fak, efg) == [1, 5, 9]
 prop = "no partly partly partly no partly no no partly no partly".split()      # the proposal's own table
 assert [i + 1 for i in range(11) if prop[i] != efg[i]] == [8, 9]
 D = lambda L, g: 4 - 2 * g * (L - 1)                                           # row 11

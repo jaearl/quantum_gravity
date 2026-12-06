@@ -4766,6 +4766,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:hep-th/0412249": {
+   "label": "de Berredo-Peixoto & Shapiro 2005, \"Higher Derivative Quantum Gravity with Gauss-Bonnet Term\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:hep-th/0501114": {
    "label": "Nicolai, Peeters & Zamaklar 2005, \"Loop quantum gravity: an outside view\"",
    "kind": "paper",
@@ -5030,6 +5035,18 @@
    "outcome": "",
    "requirements": {
     "9": "partly"
+   }
+  },
+  "proposal:fakeon-entropy-constant": {
+   "path": "proposals/fakeon-entropy-constant/proposal.md",
+   "label": "The fifth coupling of quadratic-gravity-fakeon: the Gauss-Bonnet term runs and sets the constant in a hole's entropy",
+   "kind": "proposal",
+   "type": "note",
+   "status": "speculative",
+   "outcome": "",
+   "requirements": {
+    "7": "not met",
+    "8": "partly"
    }
   },
   "proposal:fakeon-finite-inputs": {
@@ -6437,6 +6454,34 @@
    "path": "proposals/fakeon-content-cost/proposal.md",
    "section": "What would kill it",
    "text": "A tuning of this size being counted as failing requirement 9: then the row is \"not met\", and this note is the evidence."
+  },
+  "question:proposal:fakeon-entropy-constant#1": {
+   "label": "The Euler counterterm of [1] being changed by the purely-virtual rule.",
+   "kind": "question",
+   "path": "proposals/fakeon-entropy-constant/proposal.md",
+   "section": "What would kill it",
+   "text": "The Euler counterterm of [1] being changed by the purely-virtual rule."
+  },
+  "question:proposal:fakeon-entropy-constant#2": {
+   "label": "A reason that the Gauss-Bonnet coupling is unobservable even through the entropy (for instance, if horizons never form or disappear).",
+   "kind": "question",
+   "path": "proposals/fakeon-entropy-constant/proposal.md",
+   "section": "What would kill it",
+   "text": "A reason that the Gauss-Bonnet coupling is unobservable even through the entropy (for instance, if horizons never form or disappear)."
+  },
+  "question:proposal:fakeon-entropy-constant#3": {
+   "label": "Assumption 3 failing: a different scale in the logarithm.",
+   "kind": "question",
+   "path": "proposals/fakeon-entropy-constant/proposal.md",
+   "section": "What would kill it",
+   "text": "Assumption 3 failing: a different scale in the logarithm."
+  },
+  "question:proposal:fakeon-entropy-constant#4": {
+   "label": "Matter's Euler coefficients differing from assumption 4.",
+   "kind": "question",
+   "path": "proposals/fakeon-entropy-constant/proposal.md",
+   "section": "What would kill it",
+   "text": "Matter's Euler coefficients differing from assumption 4."
   },
   "question:proposal:fakeon-finite-inputs#1": {
    "label": "A two-loop divergence not of the action's form under the rule (for instance R³ with a non-zero coefficient).",
@@ -17964,6 +18009,11 @@
   {
    "from": "file:proposals/quadratic-gravity-fakeon/requirements.md",
    "rel": "refers",
+   "to": "proposal:fakeon-entropy-constant"
+  },
+  {
+   "from": "file:proposals/quadratic-gravity-fakeon/requirements.md",
+   "rel": "refers",
    "to": "proposal:fakeon-finite-inputs"
   },
   {
@@ -18880,6 +18930,46 @@
    "from": "proposal:fakeon-content-cost",
    "rel": "refers",
    "to": "proposal:tensor-ratio-separator"
+  },
+  {
+   "from": "proposal:fakeon-entropy-constant",
+   "rel": "cites",
+   "to": "paper:1502.01028"
+  },
+  {
+   "from": "proposal:fakeon-entropy-constant",
+   "rel": "cites",
+   "to": "paper:1503.00261"
+  },
+  {
+   "from": "proposal:fakeon-entropy-constant",
+   "rel": "cites",
+   "to": "paper:hep-th/0412249"
+  },
+  {
+   "from": "proposal:fakeon-entropy-constant",
+   "rel": "raises",
+   "to": "question:proposal:fakeon-entropy-constant#1"
+  },
+  {
+   "from": "proposal:fakeon-entropy-constant",
+   "rel": "raises",
+   "to": "question:proposal:fakeon-entropy-constant#2"
+  },
+  {
+   "from": "proposal:fakeon-entropy-constant",
+   "rel": "raises",
+   "to": "question:proposal:fakeon-entropy-constant#3"
+  },
+  {
+   "from": "proposal:fakeon-entropy-constant",
+   "rel": "raises",
+   "to": "question:proposal:fakeon-entropy-constant#4"
+  },
+  {
+   "from": "proposal:fakeon-entropy-constant",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
   },
   {
    "from": "proposal:fakeon-finite-inputs",
