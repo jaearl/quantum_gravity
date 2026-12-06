@@ -1274,6 +1274,12 @@
    "verdict": "partial"
   },
   {
+   "id": "development:quadratic-gravity-fakeon/late-time-tensor",
+   "path": "proposals/quadratic-gravity-fakeon/development/late-time-tensor.md",
+   "label": "quadratic-gravity-fakeon: tensor waves on a late-time expanding background",
+   "kind": "development"
+  },
+  {
    "id": "development:quadratic-gravity-fakeon/newton-correction",
    "path": "proposals/quadratic-gravity-fakeon/development/newton-correction.md",
    "label": "quadratic-gravity-fakeon: the quantum correction to Newton's potential",
@@ -5991,6 +5997,54 @@
    "kind": "qg"
   },
   {
+   "id": "question:development:quadratic-gravity-fakeon/late-time-tensor#1",
+   "label": "The projection on a background with ε ≠ 0 is assumed to pick the solutions regular as m_χ → ∞ (the perturbative reduction of Step 4). [1] inverts its operato...",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/development/late-time-tensor.md",
+   "section": "What was tried and not done",
+   "text": "The projection on a background with ε ≠ 0 is assumed to pick the solutions regular as m_χ → ∞ (the perturbative reduction of Step 4). [1] inverts its operator Σ only on de Sitter."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/late-time-tensor#2",
+   "label": "Unitarity of the prescription with Λ ≠ 0 is not addressed here or, in the parts opened, in [1].",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/development/late-time-tensor.md",
+   "section": "What was tried and not done",
+   "text": "Unitarity of the prescription with Λ ≠ 0 is not addressed here or, in the parts opened, in [1]."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/late-time-tensor#3",
+   "label": "Scalar and vector modes, generation of waves by a binary, and the order 1/m_χ⁴ on a general background were not computed; Step 5's mass is an estimate from f...",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/development/late-time-tensor.md",
+   "section": "What was tried and not done",
+   "text": "Scalar and vector modes, generation of waves by a binary, and the order 1/m_χ⁴ on a general background were not computed; Step 5's mass is an estimate from formulas used outside their range."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/late-time-tensor#4",
+   "label": "The R² scalar is assumed at rest; its oscillations would add terms of order H²/m_φ².",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/development/late-time-tensor.md",
+   "section": "What was tried and not done",
+   "text": "The R² scalar is assumed at rest; its oscillations would add terms of order H²/m_φ²."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/late-time-tensor#5",
+   "label": "ε = (3/2)Ω_m with Ω_m = 0.315 is from memory.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/development/late-time-tensor.md",
+   "section": "What was tried and not done",
+   "text": "ε = (3/2)Ω_m with Ω_m = 0.315 is from memory."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/late-time-tensor#6",
+   "label": "The project checker was not run; the block runs in my own script.",
+   "kind": "question",
+   "path": "proposals/quadratic-gravity-fakeon/development/late-time-tensor.md",
+   "section": "What was tried and not done",
+   "text": "The project checker was not run; the block runs in my own script."
+  },
+  {
    "id": "question:development:quadratic-gravity-fakeon/newton-correction#1",
    "label": "Not computed: any loop diagram. Steps 2 and 5 are arguments; the mixed diagrams' coefficient functions were not expanded, so \"of order 10/(mr)²\" is a calibra...",
    "kind": "question",
@@ -7592,11 +7646,11 @@
   },
   {
    "id": "question:scorecard:quadratic-gravity-fakeon/graviton-mass#1",
-   "label": "To partial: the tensor wave equation of this action on a late-time expanding background with Λ, with the purely-virtual projection, showing the correction to...",
+   "label": "To reproduces: the projection constructed on a matter-plus-Λ background, with generation of the waves.",
    "kind": "question",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/graviton-mass.md",
    "section": "What would change the verdict",
-   "text": "To partial: the tensor wave equation of this action on a late-time expanding background with Λ, with the purely-virtual projection, showing the correction to E = pc explicitly. The inflationary case is done in arXiv:2005.10293; the late-time case is the same calculation with H₀ in place of the inflationary H."
+   "text": "To reproduces: the projection constructed on a matter-plus-Λ background, with generation of the waves."
   },
   {
    "id": "question:scorecard:quadratic-gravity-fakeon/graviton-mass#2",
@@ -7624,11 +7678,11 @@
   },
   {
    "id": "question:scorecard:quadratic-gravity-fakeon/gw-speed#1",
-   "label": "To partial: the tensor wave equation of this action on a late-time FLRW background with the purely-virtual projection, as arXiv:2005.10293 does for inflation...",
+   "label": "To reproduces: the projection constructed on a matter-plus-Λ background, confirming Step 4 of the development file without the regularity assumption.",
    "kind": "question",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/gw-speed.md",
    "section": "What would change the verdict",
-   "text": "To partial: the tensor wave equation of this action on a late-time FLRW background with the purely-virtual projection, as arXiv:2005.10293 does for inflation, showing the propagation speed."
+   "text": "To reproduces: the projection constructed on a matter-plus-Λ background, confirming Step 4 of the development file without the regularity assumption."
   },
   {
    "id": "question:scorecard:quadratic-gravity-fakeon/gw-speed#2",
@@ -8303,7 +8357,7 @@
    "path": "proposals/quadratic-gravity-fakeon/scorecard/graviton-mass.md",
    "label": "quadratic-gravity-fakeon x graviton-mass",
    "kind": "scorecard",
-   "verdict": "consistent"
+   "verdict": "partial"
   },
   {
    "id": "scorecard:quadratic-gravity-fakeon/graviton-spin2",
@@ -8317,7 +8371,7 @@
    "path": "proposals/quadratic-gravity-fakeon/scorecard/gw-speed.md",
    "label": "quadratic-gravity-fakeon x gw-speed",
    "kind": "scorecard",
-   "verdict": "consistent"
+   "verdict": "partial"
   },
   {
    "id": "scorecard:quadratic-gravity-fakeon/hawking-temperature",
@@ -15719,6 +15773,91 @@
    "to": "test:weinberg-witten"
   },
   {
+   "from": "development:quadratic-gravity-fakeon/late-time-tensor",
+   "rel": "bears-on",
+   "to": "requirement:5"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/late-time-tensor",
+   "rel": "bears-on",
+   "to": "scorecard:quadratic-gravity-fakeon/graviton-mass"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/late-time-tensor",
+   "rel": "bears-on",
+   "to": "scorecard:quadratic-gravity-fakeon/gw-speed"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/late-time-tensor",
+   "rel": "bears-on",
+   "to": "test:graviton-mass"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/late-time-tensor",
+   "rel": "bears-on",
+   "to": "test:gw-speed"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/late-time-tensor",
+   "rel": "cites",
+   "to": "paper:2005.10293"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/late-time-tensor",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/late-time-tensor",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/late-time-tensor#1"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/late-time-tensor",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/late-time-tensor#2"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/late-time-tensor",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/late-time-tensor#3"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/late-time-tensor",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/late-time-tensor#4"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/late-time-tensor",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/late-time-tensor#5"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/late-time-tensor",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/late-time-tensor#6"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/late-time-tensor",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/late-time-tensor",
+   "rel": "refers",
+   "to": "scorecard:quadratic-gravity-fakeon/gw-speed"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/late-time-tensor",
+   "rel": "refers",
+   "to": "test:graviton-mass"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/late-time-tensor",
+   "rel": "refers",
+   "to": "test:gw-speed"
+  },
+  {
    "from": "development:quadratic-gravity-fakeon/newton-correction",
    "rel": "bears-on",
    "to": "requirement:4"
@@ -19939,6 +20078,36 @@
    "to": "qg:heat_kernel"
   },
   {
+   "from": "question:development:quadratic-gravity-fakeon/late-time-tensor#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/late-time-tensor#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/late-time-tensor#3",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/late-time-tensor#4",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/late-time-tensor#5",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/late-time-tensor#6",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
    "from": "question:development:quadratic-gravity-fakeon/newton-correction#1",
    "rel": "on",
    "to": "proposal:quadratic-gravity-fakeon"
@@ -21315,6 +21484,11 @@
   },
   {
    "from": "scorecard:quadratic-gravity-fakeon/graviton-mass",
+   "rel": "cites",
+   "to": "paper:2005.10293"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/graviton-mass",
    "rel": "of",
    "to": "proposal:quadratic-gravity-fakeon"
   },
@@ -21332,6 +21506,11 @@
    "from": "scorecard:quadratic-gravity-fakeon/graviton-mass",
    "rel": "raises",
    "to": "question:scorecard:quadratic-gravity-fakeon/graviton-mass#2"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/graviton-mass",
+   "rel": "refers",
+   "to": "development:quadratic-gravity-fakeon/late-time-tensor"
   },
   {
    "from": "scorecard:quadratic-gravity-fakeon/graviton-mass",
@@ -21415,6 +21594,11 @@
   },
   {
    "from": "scorecard:quadratic-gravity-fakeon/gw-speed",
+   "rel": "cites",
+   "to": "paper:2005.10293"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/gw-speed",
    "rel": "of",
    "to": "proposal:quadratic-gravity-fakeon"
   },
@@ -21432,6 +21616,11 @@
    "from": "scorecard:quadratic-gravity-fakeon/gw-speed",
    "rel": "raises",
    "to": "question:scorecard:quadratic-gravity-fakeon/gw-speed#2"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/gw-speed",
+   "rel": "refers",
+   "to": "development:quadratic-gravity-fakeon/late-time-tensor"
   },
   {
    "from": "scorecard:quadratic-gravity-fakeon/gw-speed",

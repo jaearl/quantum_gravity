@@ -8,11 +8,11 @@ The framework `proposals/quadratic-gravity-fakeon/proposal.md` (revision 1) scor
 | `one-loop-gravity` | partial | the one-loop two-body amplitude in this theory, its ln(−q²) terms equal to general relativity's below m_χ |
 | `two-loop-divergence` | partial | the two-loop identical-helicity amplitude below m_χ with μ replaced by the heavy masses |
 | `inverse-square-short-range` | partial | the static limit derived with the purely-virtual rule itself |
+| `graviton-mass` | partial | derived on de Sitter (`../development/late-time-tensor.md`); the projection constructed off de Sitter |
+| `gw-speed` | partial | c_T² = 1 − 4εH²/m_χ² at first order; the projection constructed off de Sitter |
 | `gr-limit` | partial | β and the quadrupole formula with corrections in (ω/m_χ)²; reproduces is closed while G and the coupling are inputs |
 | `graviton-spin2` | consistent | the tree-level soft factor for a scalar, a fermion and a graviton |
 | `newton-quantum-correction` | consistent | two heavy scalars at one loop with the purely-virtual rule for χ: 41/(10π) up to q²/m_χ² |
-| `graviton-mass` | consistent | the tensor wave equation on a late-time background with Λ, with the projection |
-| `gw-speed` | consistent | the same equation, giving the propagation speed |
 | `equivalence-principle` | consistent | matter loops shown to renormalise only universal couplings with the purely-virtual rule |
 | `weinberg-witten` | consistent | diffeomorphism Ward identities checked at one loop with the purely-virtual rule |
 | `lorentz-violation-photons` | consistent | the photon self-energy at one loop shown to depend on p² only |
@@ -23,10 +23,10 @@ The framework `proposals/quadratic-gravity-fakeon/proposal.md` (revision 1) scor
 | `bh-unitarity` | not-addressed | an entropy curve in this theory, or the S matrix extended to formation and evaporation |
 | `entropy-bounds` | not-addressed | states above the collapse threshold shown to be removed, with f₂ and f₀ running |
 
-**Tally:** 5 partial, 10 consistent, 3 not-addressed; none reproduces, none in tension.
+**Tally:** 7 partial, 8 consistent, 3 not-addressed; none reproduces, none in tension.
 
-**What the scorecard says.** This is a published theory scored as a framework, so most cells add nothing to published work; where they add something it is numbers for the masses fixed by inflation. Its strength is the ultraviolet: finite inputs at every order by power counting, with nothing light besides the graviton, and the only definite prediction is the tensor-to-scalar ratio, 4/3 < N²r < 12. Its weakness is everything the purely-virtual rule has to carry: that the rule keeps Lorentz and diffeomorphism invariance, extends to Λ > 0, and survives black-hole formation is the sources' claim, not checked here, so four consistent cells (graviton-mass, gw-speed, weinberg-witten, equivalence-principle) would move to partial with one of two calculations: the diffeomorphism Ward identities at one loop, or the late-time tensor wave equation. It has no account of black-hole states, and as a weakly coupled field theory up to the Planck energy it faces the entropy-bound question directly. Attack 3410 on the prescription is the single largest exposure.
+**What the scorecard says.** This is a published theory scored as a framework, so most cells add nothing to published work; where they add something it is numbers for the masses fixed by inflation. Its strength is the ultraviolet: finite inputs at every order by power counting, with nothing light besides the graviton, and the only definite prediction is the tensor-to-scalar ratio, 4/3 < N²r < 12. Its weakness is everything the purely-virtual rule has to carry: that the rule keeps Lorentz and diffeomorphism invariance, extends to Λ > 0, and survives black-hole formation is the sources' claim, not checked here, so weinberg-witten and equivalence-principle would move to partial with one calculation of the diffeomorphism Ward identities at one loop; the late-time tensor wave equation (task 3437) has already moved graviton-mass and gw-speed. It has no account of black-hole states, and as a weakly coupled field theory up to the Planck energy it faces the entropy-bound question directly. Attack 3410 on the prescription is the single largest exposure.
 
-**Against `zero-action-gravity`** (`../../zero-action-gravity/scorecard/README.md`): 5 partial against 10, 10 consistent against 6, 3 not-addressed against 2. The difference is the trade the proposal names: G is an input here, so most tests that zero-action-gravity scores partial through its derived G, spin-2 propagator and content-specific numbers fall back to consistent, while tensor-modes and one-loop-gravity move up from not-addressed and consistent.
+**Against `zero-action-gravity`** (`../../zero-action-gravity/scorecard/README.md`): 7 partial against 10, 8 consistent against 6, 3 not-addressed against 2. The difference is the trade the proposal names: G is an input here, so most tests that zero-action-gravity scores partial through its derived G, spin-2 propagator and content-specific numbers fall back to consistent, while tensor-modes and one-loop-gravity move up from not-addressed and consistent.
 
 **Requirements:** `../requirements.md` (task 3409): none met; partly 1–5, 9 and 11; not met 6–8 and 10.
