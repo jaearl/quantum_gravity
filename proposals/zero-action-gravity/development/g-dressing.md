@@ -13,7 +13,7 @@ $$I = -\int_0^{q_{\max}} dq\,\ln D_2(q)\quad\text{(momentum cut)},\qquad J = \in
 and q_max is 1, or the zero of D₂ if that comes first. The vector determinant's 6 units are not dressed. So δg = 10 I or 10 J.
 2. **It is of the order of g at the threshold contents, not "a few units".**
 
-| Content | N₁ − 16 | δg, momentum cut | δg, proper-time cut | spin-0 part | self-consistent g | zero of D₂ at that g |
+| Content | N₁ − 16 | δg, momentum cut | δg, proper-time cut | spin-0 part | self-consistent g* | zero of D₂ at g* |
 |---|---|---|---|---|---|---|
 | 70 hidden scalars | 58 | 13.8 | 10.6 | 0.36 | 25.8 / 24.5 | 0.70 / 0.74 |
 | 80 | 68 | 9.9 | 7.0 | 0.35 | 28.2 / 26.4 | 0.86 / 0.92 |
@@ -22,7 +22,7 @@ and q_max is 1, or the zero of D₂ if that comes first. The vector determinant'
 | Higgs ξ = −2.15 | 39.6 | 15.4 | 12.0 | 2.3 | 24.4 / 23.5 | 0.59 / 0.62 |
 | Higgs ξ = −3 | 60 | 6.2 | 4.1 | 2.5 | 23.7 / 20.7 | none below 1 |
 
-3. **The self-consistent condition still gives a number.** With g replaced by 16 + δg(content, g) and solved by iteration, "no zero below 1/ℓ" needs **85 hidden scalars (proper-time cut) or 89 (momentum cut)**, with g = 25 and 28 there, or **ξ below −2.62 or −2.76** (g = 26 and 29). The proposal has 70 and −2.15.
+3. **The self-consistent condition still gives a number.** Write g* for the solution of g* = 16 + δg(content, g*), found by iteration. Then "no zero below 1/ℓ" needs **85 hidden scalars (proper-time cut) or 89 (momentum cut)**, with g* = 25 and 28 there, or **ξ below −2.62 or −2.76** (g* = 26 and 29). The proposal has 70 and −2.15.
 4. **The spin-0 analogue is small:** δg₀ = ∫₀¹ ln D₀ dq = 0.3 to 0.4 for hidden scalars and 2.3 to 2.5 for the Higgs option. For the coupling of `higgs-coupling-content` (ξ_h near 10⁴) it is about 9 and the tensor part is zero, against N₁ of 10⁵.
 5. **It adds to the momentum dependence of submission 883, without double counting.** That file varies the external momentum with undressed lines, g(q) − g(0); this one dresses the lines at zero external momentum, g(0) − 16. They are two parts of one self-energy. Added, with no cross term: 89, 92 and 118 hidden scalars (ξ below −2.76, −2.86, −3.66) for frozen g(q), the linear parametrisation and the exponential one. The cross term (dressed lines in the momentum-dependent part) is not computed; dressing enhances the lines, so these are lower estimates within each continuation.
 6. **Not controlled, at the same order.** On S⁴ the argument of D₂ is shifted by a multiple of R, and the cubic terms of Γ[g] add R̄ C G(□) C to the second variation. A shift Δ → Δ + cR changes δg by a factor of order 1 − 3c (Step 5). Neither is available without the third-order form factors. The numbers above are an estimate of size and sign, not a determination.
@@ -45,7 +45,7 @@ D₂ < 1 below the cutoff, so both are positive: a larger propagator makes the m
 
 **Step 3: numbers.** I is integrated with q = q_max(1 − u²), which removes the logarithmic end-point singularity. One step from g = 16 gives the δg columns.
 
-**Step 4: self-consistency.** g enters D₂ through N₁ − g, so δg depends on g. Iterating g → 16 + 10 I(g) with damping ½ converges for every content with N₁ > g. Below the threshold the solution has a zero inside the cutoff (70 scalars: g = 25.8, zero at q = 0.70). The threshold is the smallest content whose solution has none.
+**Step 4: self-consistency.** g enters D₂ through N₁ − g, so δg depends on g. Iterating g → 16 + 10 I(g) with damping ½ converges for every content with N₁ > g. Below the threshold the solution has a zero inside the cutoff (70 scalars: g* = 25.8, zero at q = 0.70). The threshold is the smallest content whose solution has none.
 
 **Step 5: what a shift does.** If the operator is D₂((Δ + cR)ℓ²), then Tr ln D₂ gains cR Tr[D₂′/D₂], whose B₀ term is cR · 5 · Q₂(∂_z ln D₂) = −5cR Q₁(ln D₂) by parts [1, Eq. A13]. Against the B₂ term (−5R/3)Q₁ that is the factor 1 − 3c, up to the end-point term at q_max. For c = 1/6, the shift between Δ_L2 − R/2 and −∇², the factor is ½. This is why Result 6 says size and sign only.
 
