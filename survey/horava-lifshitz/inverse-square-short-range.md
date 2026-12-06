@@ -29,7 +29,7 @@ Searched on 1 December 2026: INSPIRE titles for Hořava or Lifshitz gravity with
 
 ## Special cases and limits
 - The extra scalar may mediate an additional force at long range. [5] and other sources bound its parameters by post-Newtonian tests, not by short-range ones.
-- In the healthy extension the tests that fix M⋆ from below and above leave a range of many orders of magnitude [1].
+- In the healthy extension the gravity tests that fix M⋆ from below and the strong-coupling limit from above leave a range of many orders of magnitude [1]. [1] then shows that if M⋆ is also the scale of Lorentz violation in matter, Crab constraints close it ("closing the available window"), unless some mechanism suppresses the violation's passage into matter.
 - [6] argues that a lower Lorentz-violation scale weakens the suppression of energy non-conservation, which "would raise the lower bound on λ derived from the crossover scale": a bound on Hořava's λ, not on M⋆. Whether that stays below the upper bound on λ from Lorentz-violation tests is left open; nothing is computed [6, Sec. VI].
 
 ## Disputes
