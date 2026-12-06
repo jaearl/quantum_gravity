@@ -16,6 +16,7 @@ Each quotation is reported as
     found    almost every run of its words is in the paper's text;
     partial  most are (usually math written differently in TeX, or an ellipsis);
     MISSING  few are: the paper does not say it in those words, or it is quoted from another source;
+    ELSEWHERE  the words are in the paper, but not in any section the line cites: check its context;
     no-text  the source has no arXiv id, or arXiv has no TeX for it (a PDF-only submission).
 Found and partial quotations are labelled with the section where most of their words occur
 ("Sec. 2.4 (title)", numbered from the TeX's section commands, which may differ from the PDF's numbering).
@@ -168,6 +169,47 @@ def index(t: str):
     return runs(t), secs
 
 
+ROMAN = {"i": 1, "ii": 2, "iii": 3, "iv": 4, "v": 5, "vi": 6, "vii": 7, "viii": 8, "ix": 9, "x": 10,
+         "xi": 11, "xii": 12}
+CITED_SEC = re.compile(r"(?:Secs?|Sections?|§)\.?\s*((?:[0-9]+|[IVX]+|[A-Z])(?:[.–-][0-9A-Za-z.]+)?(?:\s*(?:,|and|–)\s*(?:[0-9]+|[IVX]+|[A-Z])(?:\.[0-9A-Za-z.]+)?)*)")
+
+
+def norm(label: str) -> str:
+    """a section label as dotted numbers: '2.4' -> '2.4', 'IV.A' -> '4.1', 'B.1' -> 'B.1'"""
+    parts = [x for x in re.split(r"[.]", label.strip()) if x]
+    out = []
+    for i, x in enumerate(parts):
+        if x.isupper() and x.lower() in ROMAN and i == 0:
+            out.append(str(ROMAN[x.lower()]))
+        elif len(x) == 1 and x.isalpha() and i > 0:
+            out.append(str(ord(x.upper()) - 64))
+        else:
+            out.append(x)
+    return ".".join(out)
+
+
+def elsewhere(status: str, line: str, paper, qg) -> str:
+    """'ELSEWHERE' when the line names sections of the paper and the quotation is in none of them"""
+    cited = set()
+    for m in MARK.finditer(line):
+        for c in CITED_SEC.finditer(m.group(0)):
+            for part in re.split(r"\s*(?:,|and)\s*", c.group(1)):
+                ends = [norm(e) for e in re.split(r"\s*[–-]\s*", part) if e]
+                if len(ends) == 2 and ends[0].isdigit() and ends[1].isdigit():
+                    cited |= {str(k) for k in range(int(ends[0]), int(ends[1]) + 1)}
+                else:
+                    cited |= set(ends)
+    if not cited:
+        return status
+    for label, g in paper[1]:
+        m = re.match(r"(?:Sec|App)\. ([0-9A-Z.]+)", label)
+        here = m.group(1) if m else ""
+        near = label == "front matter" or any(here == c or here.startswith(c + ".") or c.startswith(here + ".") for c in cited)
+        if near and sum(x in g for x in qg) >= 0.5 * len(qg):
+            return status
+    return "ELSEWHERE"
+
+
 def check_file(path: Path, papers: dict, paper: str | None = None) -> list[tuple]:
     lines = path.read_text(encoding="utf-8").splitlines()
     src = sources(lines)
@@ -206,6 +248,8 @@ def check_file(path: Path, papers: dict, paper: str | None = None) -> list[tuple
                     sec = max(papers[ident][1], key=lambda x: sum(g in x[1] for g in qg))[0]
                     best, where = frac, f"{ident} {sec}"
             status = "no-text" if best < 0 else "found" if best >= 0.9 else "partial" if best >= 0.5 else "MISSING"
+            if status in ("found", "partial") and len(ids) == 1:
+                status = elsewhere(status, line, papers[ids[0]], qg) if papers[ids[0]] else status
             if status == "MISSING":
                 where = where.split(" ")[0]
             rows.append((no, status, where or ",".join(ids), q))
