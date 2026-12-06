@@ -13,7 +13,7 @@ python scripts/trace.py proposals/zero-action-gravity/proposal.md
 python scripts/trace.py number:zag-metric-loop-g
 ```
 
-Counts: 8 approach, 29 attack, 144 cell, 40 development, 19 file, 23 note, 12 number, 674 paper, 30 proposal, 7 qg, 464 question, 11 requirement, 64 scorecard, 19 synthesis, 18 test; 3854 links.
+Counts: 8 approach, 29 attack, 144 cell, 42 development, 19 file, 23 note, 12 number, 674 paper, 30 proposal, 7 qg, 475 question, 11 requirement, 64 scorecard, 19 synthesis, 18 test; 3897 links.
 
 ## Numbers
 
@@ -55,8 +55,8 @@ Papers by the number of files that cite them. A challenge to one of these reache
 | arXiv:1311.2938, McGady & Rodina 2014, "Higher-spin massless S-matrices in four-dimensions" | 10 | `sources/notes/1311.2938.md` |
 | arXiv:1911.02967, Donoghue 2020, "A Critique of the Asymptotic Safety Program", Frontiers in Physics 8, 56 | 10 | `sources/notes/1911.02967.md` |
 | arXiv:1012.4707, Rovelli 2010, "Loop quantum gravity: the first twenty five years" | 9 | `sources/notes/1012.4707.md` |
+| arXiv:1809.05037, Anselmi 2018, "Fakeons, microcausality and the classical limit of quantum gravity" | 9 | `sources/notes/1809.05037.md` |
 | arXiv:1403.1622, Aslanbeigi, Saravani & Sorkin 2014, "Generalized Causal Set d'Alembertians" | 8 | `sources/notes/1403.1622.md` |
-| arXiv:1809.05037, Anselmi 2018, "Fakeons, microcausality and the classical limit of quantum gravity" | 8 | `sources/notes/1809.05037.md` |
 | arXiv:hep-th/0501114, Nicolai, Peeters & Zamaklar 2005, "Loop quantum gravity: an outside view" | 8 | `sources/notes/hep-th_0501114.md` |
 | arXiv:0908.0333, Tong 2009, "Lectures on String Theory" | 7 | - |
 | arXiv:1002.4618, Khavkine, Loll & Reska 2010, "Coupling a Point-Like Mass to Quantum Gravity with Causal Dynamical Triangulations" | 7 | `sources/notes/1002.4618.md` |
@@ -67,6 +67,6 @@ Papers by the number of files that cite them. A challenge to one of these reache
 
 - **entire-form-factor-gravity** (speculative): 0 attacks (); 12 of 18 scorecard cells (6 consistent, 4 not-addressed, 2 partial); 0 development files.
 - **fixed-point-standard-model** (speculative): 0 attacks (); 16 of 18 scorecard cells (11 consistent, 5 not-addressed); 0 development files.
-- **quadratic-gravity-fakeon** (speculative): 0 attacks (); 18 of 18 scorecard cells (5 consistent, 3 not-addressed, 10 partial); 8 development files.
+- **quadratic-gravity-fakeon** (speculative): 0 attacks (); 18 of 18 scorecard cells (5 consistent, 3 not-addressed, 10 partial); 10 development files.
 - **zero-action-gravity** (speculative): 7 attacks (4 needs-change, 3 pending); 18 of 18 scorecard cells (6 consistent, 2 not-addressed, 10 partial); 32 development files.
 

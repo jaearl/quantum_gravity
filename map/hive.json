@@ -1302,6 +1302,12 @@
    "kind": "development"
   },
   {
+   "id": "development:quadratic-gravity-fakeon/matter-loops-universality",
+   "path": "proposals/quadratic-gravity-fakeon/development/matter-loops-universality.md",
+   "label": "Which couplings to curvature matter loops renormalise, and their size at Eötvös distances, for quadratic-gravity-fakeon",
+   "kind": "development"
+  },
+  {
    "id": "development:quadratic-gravity-fakeon/mixed-diagrams",
    "path": "proposals/quadratic-gravity-fakeon/development/mixed-diagrams.md",
    "label": "quadratic-gravity-fakeon: the one-loop diagrams with a heavy line, expanded below m_χ",
@@ -1311,6 +1317,12 @@
    "id": "development:quadratic-gravity-fakeon/newton-correction",
    "path": "proposals/quadratic-gravity-fakeon/development/newton-correction.md",
    "label": "quadratic-gravity-fakeon: the quantum correction to Newton's potential",
+   "kind": "development"
+  },
+  {
+   "id": "development:quadratic-gravity-fakeon/photon-self-energy",
+   "path": "proposals/quadratic-gravity-fakeon/development/photon-self-energy.md",
+   "label": "The one-loop photon self-energy is a function of p² only below the χ threshold, for quadratic-gravity-fakeon",
    "kind": "development"
   },
   {
@@ -6495,6 +6507,60 @@
    "text": "The project checker was not run; the block runs in my own script."
   },
   {
+   "id": "question:development:quadratic-gravity-fakeon/matter-loops-universality#1",
+   "label": "No loop computed. Step 2's coefficient is from memory and unopened; metric-loop contributions to the running of ξ are not computed.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/matter-loops-universality.md",
+   "section": "What was tried and not done",
+   "text": "No loop computed. Step 2's coefficient is from memory and unopened; metric-loop contributions to the running of ξ are not computed."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/matter-loops-universality#2",
+   "label": "Step 5 inherits the open part of requirement 6: the Ward identity with gravitational vertices, and anything at two loops.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/matter-loops-universality.md",
+   "section": "What was tried and not done",
+   "text": "Step 5 inherits the open part of requirement 6: the Ward identity with gravitational vertices, and anything at two loops."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/matter-loops-universality#3",
+   "label": "Step 6's coefficients are orders of magnitude; the electron-loop coefficient is from memory.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/matter-loops-universality.md",
+   "section": "What was tried and not done",
+   "text": "Step 6's coefficients are orders of magnitude; the electron-loop coefficient is from memory."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/matter-loops-universality#4",
+   "label": "Strong-field tests (the strong equivalence principle, pulsars) are not addressed: the bodies' self-gravity is general relativity's below m_φ by the framework...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/matter-loops-universality.md",
+   "section": "What was tried and not done",
+   "text": "Strong-field tests (the strong equivalence principle, pulsars) are not addressed: the bodies' self-gravity is general relativity's below m_φ by the framework's own statement."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/matter-loops-universality#5",
+   "label": "If ξ is large (of order 10⁴, as in Higgs inflation) nothing above changes at Eötvös distances, but the framework's inflation would.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/matter-loops-universality.md",
+   "section": "What was tried and not done",
+   "text": "If ξ is large (of order 10⁴, as in Higgs inflation) nothing above changes at Eötvös distances, but the framework's inflation would."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/matter-loops-universality#6",
+   "label": "The project checker and build_map.py were not run; the block runs in my own script.",
+   "kind": "question",
+   "type": "caveat",
+   "path": "proposals/quadratic-gravity-fakeon/development/matter-loops-universality.md",
+   "section": "What was tried and not done",
+   "text": "The project checker and build_map.py were not run; the block runs in my own script."
+  },
+  {
    "id": "question:development:quadratic-gravity-fakeon/mixed-diagrams#1",
    "label": "The numerators of rows d to h were not written; Step 5 needs only that they are polynomial.",
    "kind": "question",
@@ -6601,6 +6667,51 @@
    "path": "proposals/quadratic-gravity-fakeon/development/newton-correction.md",
    "section": "What was tried and not done",
    "text": "The project checker was not run; the block runs in my own script."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/photon-self-energy#1",
+   "label": "Not computed: c₁, c₂ and the φ, χ coefficients with the gravitational vertices; gauge-parameter dependence of the off-shell function; two loops.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/photon-self-energy.md",
+   "section": "What was tried and not done",
+   "text": "Not computed: c₁, c₂ and the φ, χ coefficients with the gravitational vertices; gauge-parameter dependence of the off-shell function; two loops."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/photon-self-energy#2",
+   "label": "The region p² > m_χ² rests on [2]'s statement; I did not reproduce the limit of the Lee–Wick regions.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/photon-self-energy.md",
+   "section": "What was tried and not done",
+   "text": "The region p² > m_χ² rests on [2]'s statement; I did not reproduce the limit of the Lee–Wick regions."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/photon-self-energy#3",
+   "label": "Step 2 assumes the photon's identity in the presence of graviton loops; ward-real-part.md treats the analogous identity in a scalar toy.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/photon-self-energy.md",
+   "section": "What was tried and not done",
+   "text": "Step 2 assumes the photon's identity in the presence of graviton loops; ward-real-part.md treats the analogous identity in a scalar toy."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/photon-self-energy#4",
+   "label": "A background with curvature, or a thermal bath, selects a frame and can change the speed of light by ordinary physics; that is outside this cell, which conce...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/photon-self-energy.md",
+   "section": "What was tried and not done",
+   "text": "A background with curvature, or a thermal bath, selects a frame and can change the speed of light by ordinary physics; that is outside this cell, which concerns the vacuum."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/photon-self-energy#5",
+   "label": "The project checker and build_map.py were not run; the block runs in my own script.",
+   "kind": "question",
+   "type": "caveat",
+   "path": "proposals/quadratic-gravity-fakeon/development/photon-self-energy.md",
+   "section": "What was tried and not done",
+   "text": "The project checker and build_map.py were not run; the block runs in my own script."
   },
   {
    "id": "question:development:quadratic-gravity-fakeon/soft-factor#1",
@@ -18485,6 +18596,76 @@
    "to": "test:gw-speed"
   },
   {
+   "from": "development:quadratic-gravity-fakeon/matter-loops-universality",
+   "rel": "bears-on",
+   "to": "file:proposals/quadratic-gravity-fakeon/requirements.md"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/matter-loops-universality",
+   "rel": "bears-on",
+   "to": "requirement:10"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/matter-loops-universality",
+   "rel": "bears-on",
+   "to": "scorecard:quadratic-gravity-fakeon/equivalence-principle"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/matter-loops-universality",
+   "rel": "bears-on",
+   "to": "test:equivalence-principle"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/matter-loops-universality",
+   "rel": "cites",
+   "to": "paper:1806.03605"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/matter-loops-universality",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/matter-loops-universality",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/matter-loops-universality#1"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/matter-loops-universality",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/matter-loops-universality#2"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/matter-loops-universality",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/matter-loops-universality#3"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/matter-loops-universality",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/matter-loops-universality#4"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/matter-loops-universality",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/matter-loops-universality#5"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/matter-loops-universality",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/matter-loops-universality#6"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/matter-loops-universality",
+   "rel": "refers",
+   "to": "file:project/development.md"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/matter-loops-universality",
+   "rel": "refers",
+   "to": "scorecard:quadratic-gravity-fakeon/equivalence-principle"
+  },
+  {
    "from": "development:quadratic-gravity-fakeon/mixed-diagrams",
    "rel": "bears-on",
    "to": "development:quadratic-gravity-fakeon/newton-correction"
@@ -18678,6 +18859,86 @@
    "from": "development:quadratic-gravity-fakeon/newton-correction",
    "rel": "uses",
    "to": "number:newton-quantum-coefficient"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/photon-self-energy",
+   "rel": "bears-on",
+   "to": "file:proposals/quadratic-gravity-fakeon/requirements.md"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/photon-self-energy",
+   "rel": "bears-on",
+   "to": "requirement:6"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/photon-self-energy",
+   "rel": "bears-on",
+   "to": "scorecard:quadratic-gravity-fakeon/lorentz-violation-photons"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/photon-self-energy",
+   "rel": "bears-on",
+   "to": "test:lorentz-violation-photons"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/photon-self-energy",
+   "rel": "cites",
+   "to": "paper:1806.03605"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/photon-self-energy",
+   "rel": "cites",
+   "to": "paper:1809.05037"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/photon-self-energy",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/photon-self-energy",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/photon-self-energy#1"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/photon-self-energy",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/photon-self-energy#2"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/photon-self-energy",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/photon-self-energy#3"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/photon-self-energy",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/photon-self-energy#4"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/photon-self-energy",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/photon-self-energy#5"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/photon-self-energy",
+   "rel": "refers",
+   "to": "development:quadratic-gravity-fakeon/ward-real-part"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/photon-self-energy",
+   "rel": "refers",
+   "to": "file:project/development.md"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/photon-self-energy",
+   "rel": "refers",
+   "to": "scorecard:quadratic-gravity-fakeon/lorentz-violation-photons"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/photon-self-energy",
+   "rel": "refers",
+   "to": "test:lorentz-violation-photons"
   },
   {
    "from": "development:quadratic-gravity-fakeon/soft-factor",
@@ -24075,6 +24336,41 @@
    "to": "proposal:quadratic-gravity-fakeon"
   },
   {
+   "from": "question:development:quadratic-gravity-fakeon/matter-loops-universality#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/matter-loops-universality#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/matter-loops-universality#2",
+   "rel": "on",
+   "to": "requirement:6"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/matter-loops-universality#3",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/matter-loops-universality#4",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/matter-loops-universality#5",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/matter-loops-universality#6",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
    "from": "question:development:quadratic-gravity-fakeon/mixed-diagrams#1",
    "rel": "on",
    "to": "proposal:quadratic-gravity-fakeon"
@@ -24141,6 +24437,36 @@
   },
   {
    "from": "question:development:quadratic-gravity-fakeon/newton-correction#5",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/photon-self-energy#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/photon-self-energy#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/photon-self-energy#3",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/photon-self-energy#3",
+   "rel": "refers",
+   "to": "development:quadratic-gravity-fakeon/ward-real-part"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/photon-self-energy#4",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/photon-self-energy#5",
    "rel": "on",
    "to": "proposal:quadratic-gravity-fakeon"
   },
