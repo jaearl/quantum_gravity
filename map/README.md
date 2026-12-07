@@ -13,7 +13,7 @@ python scripts/trace.py proposals/zero-action-gravity/proposal.md
 python scripts/trace.py number:zag-metric-loop-g
 ```
 
-Counts: 8 approach, 29 attack, 144 cell, 51 development, 35 file, 23 note, 12 number, 729 paper, 31 proposal, 7 qg, 503 question, 11 requirement, 64 scorecard, 19 synthesis, 18 test; 4202 links.
+Counts: 8 approach, 29 attack, 144 cell, 51 development, 36 file, 23 note, 12 number, 729 paper, 31 proposal, 7 qg, 503 question, 11 requirement, 64 scorecard, 19 synthesis, 18 test; 4208 links.
 
 ## Numbers
 
@@ -24,7 +24,7 @@ Each number the project relies on in more than one file, from the register `map/
 | `double-pulsar-ratio`: Double pulsar orbital decay, observed over predicted | 0.999963 | measurement | `constraints/gr-limit.md` | 1 file(s) |
 | `graviton-mass-bound`: Upper bound on the graviton mass from gravitational-wave dispersion | 1.92e-23 eV/c^2 | measurement, 90% credible | `constraints/graviton-mass.md` | 1 file(s) |
 | `gw-speed-window`: Allowed fractional difference between the speeds of gravity and light, GW170817 | 3e-15, 7e-16 | measurement | `constraints/gw-speed.md` | 0 file(s) |
-| `newton-quantum-coefficient`: Coefficient of the one-loop quantum correction to Newton's potential, in units of G hbar/(c^3 r^2) | 41 /(10π) | established calculation | `constraints/newton-quantum-correction.md` | 26 file(s) |
+| `newton-quantum-coefficient`: Coefficient of the one-loop quantum correction to Newton's potential, in units of G hbar/(c^3 r^2) | 41 /(10π) | established calculation | `constraints/newton-quantum-correction.md` | 27 file(s) |
 | `one-loop-scalar-coefficient`: One-loop R^2 counterterm coefficient for gravity with a minimally coupled scalar ('t Hooft-Veltman) | 203 /80 | established calculation | `constraints/one-loop-gravity.md` | 5 file(s) |
 | `planck-length`: Planck length | 1.616255e-35 m | CODATA 2018 | `qg/constants.py` | 4 file(s) |
 | `short-range-lambda`: Largest range of a gravitational-strength Yukawa force allowed (|alpha| = 1) | 38.6 µm | measurement, 95% confidence | `constraints/inverse-square-short-range.md` | 5 file(s) |
@@ -54,13 +54,13 @@ Papers by the number of files that cite them. A challenge to one of these reache
 | arXiv:1911.02967, Donoghue 2020, "A Critique of the Asymptotic Safety Program", Frontiers in Physics 8, 56 | 11 | `sources/notes/1911.02967.md` |
 | arXiv:hep-th/0303185, Smolin 2003, "How far are we from the quantum theory of gravity?" | 11 | `sources/notes/hep-th_0303185.md` |
 | arXiv:1311.2938, McGady & Rodina 2014, "Higher-spin massless S-matrices in four-dimensions" | 10 | `sources/notes/1311.2938.md` |
+| arXiv:1403.1622, Aslanbeigi, Saravani & Sorkin 2014, "Generalized Causal Set d'Alembertians" | 10 | `sources/notes/1403.1622.md` |
 | arXiv:1809.05037, Anselmi 2018, "Fakeons, microcausality and the classical limit of quantum gravity" | 10 | `sources/notes/1809.05037.md` |
 | arXiv:1012.4707, Rovelli 2010, "Loop quantum gravity: the first twenty five years" | 9 | `sources/notes/1012.4707.md` |
-| arXiv:1403.1622, Aslanbeigi, Saravani & Sorkin 2014, "Generalized Causal Set d'Alembertians" | 9 | `sources/notes/1403.1622.md` |
+| arXiv:1411.6513, Belenchia, Benincasa & Liberati 2014, "Nonlocal Scalar Quantum Field Theory from Causal Sets" | 9 | `sources/notes/1411.6513.md` |
 | arXiv:2005.10293, Anselmi, Bianchi & Piva 2020, "Predictions of quantum gravity in inflationary cosmology: effects of the Weyl-squared term" | 9 | - |
 | arXiv:1002.4618, Khavkine, Loll & Reska 2010, "Coupling a Point-Like Mass to Quantum Gravity with Causal Dynamical Triangulations" | 8 | `sources/notes/1002.4618.md` |
 | arXiv:1203.2034, `proposals/zero-action-gravity/proposal.md` (revision 4; its source [14], Codello & Zanusso 2012 | 8 | - |
-| arXiv:1411.6513, Belenchia, Benincasa & Liberati 2014, "Nonlocal Scalar Quantum Field Theory from Causal Sets" | 8 | `sources/notes/1411.6513.md` |
 | arXiv:1711.08845, Emir Gümrükçüoğlu, Saravani & Sotiriou 2018, "Hořava Gravity after GW170817", Phys. Rev. D 97, 024032 | 8 | - |
 
 ## Frameworks

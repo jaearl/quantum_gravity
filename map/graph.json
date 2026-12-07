@@ -1388,6 +1388,11 @@
    "label": "The seven-loop counterterm of N = 8 supergravity: the two 2011 arguments contradict each other, and neither has been withdrawn",
    "kind": "file"
   },
+  "file:problems/newton-41/partial/causal-set-tree-level-term.md": {
+   "path": "problems/newton-41/partial/causal-set-tree-level-term.md",
+   "label": "A causal-set scalar already has a 1/r³ term at tree level, with coefficient √6/π in units of the nonlocality length",
+   "kind": "file"
+  },
   "file:problems/newton-41/partial/target-with-massless-matter.md": {
    "path": "problems/newton-41/partial/target-with-massless-matter.md",
    "label": "The number to reproduce depends on the massless fields in the loop",
@@ -21627,6 +21632,36 @@
    "from": "file:problems/n8-finiteness/partial/seven-loop-counterterm-dispute.md",
    "rel": "mentions",
    "to": "paper:2405.20275"
+  },
+  {
+   "from": "file:problems/newton-41/partial/causal-set-tree-level-term.md",
+   "rel": "cites",
+   "to": "paper:1403.1622"
+  },
+  {
+   "from": "file:problems/newton-41/partial/causal-set-tree-level-term.md",
+   "rel": "cites",
+   "to": "paper:1411.6513"
+  },
+  {
+   "from": "file:problems/newton-41/partial/causal-set-tree-level-term.md",
+   "rel": "cites",
+   "to": "paper:gr-qc/0703099"
+  },
+  {
+   "from": "file:problems/newton-41/partial/causal-set-tree-level-term.md",
+   "rel": "refers",
+   "to": "cell:causal-sets/graviton-spin2"
+  },
+  {
+   "from": "file:problems/newton-41/partial/causal-set-tree-level-term.md",
+   "rel": "refers",
+   "to": "cell:causal-sets/inverse-square-short-range"
+  },
+  {
+   "from": "file:problems/newton-41/partial/causal-set-tree-level-term.md",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
   },
   {
    "from": "file:problems/newton-41/partial/target-with-massless-matter.md",
