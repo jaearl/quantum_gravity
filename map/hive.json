@@ -24336,6 +24336,11 @@
   {
    "from": "file:project/agent-performance.md",
    "rel": "refers",
+   "to": "development:fixed-point-standard-model/static-potential-fr-flow"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
    "to": "proposal:entire-form-factor-gravity"
   },
   {
