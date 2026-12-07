@@ -1118,6 +1118,11 @@
    "label": "Temperature and first law for a hole with GmM ≫ 1 in the effective-source metric, for entire-form-factor-gravity",
    "kind": "development"
   },
+  "development:fixed-point-standard-model/static-potential-fr-flow": {
+   "path": "proposals/fixed-point-standard-model/development/static-potential-fr-flow.md",
+   "label": "The static potential from the f(R) flow with Standard Model matter: the weak-coupling branch from the fixed point ends at a pole in this truncation, and the scalar's mass is not an input there",
+   "kind": "development"
+  },
   "development:quadratic-gravity-fakeon/euler-counterterm": {
    "path": "proposals/quadratic-gravity-fakeon/development/euler-counterterm.md",
    "label": "The Euler counterterm under the purely-virtual rule, and matter's coefficients from an opened source, for quadratic-gravity-fakeon",
@@ -3546,6 +3551,11 @@
   },
   "paper:1802.00399": {
    "label": "Buoninfante, Koshelev, Lambiase & Mazumdar 2018, \"Classical properties of non-local, ghost- and singularity-free gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1802.00498": {
+   "label": "Alkofer & Saueressig 2018, \"Asymptotically safe f(R)-gravity coupled to matter I: the polynomial case\"",
    "kind": "paper",
    "opened": true
   },
@@ -6029,6 +6039,62 @@
    "path": "proposals/entire-form-factor-gravity/development/temperature-first-law.md",
    "section": "What was tried and not done",
    "text": "The remnant's stability and the inner horizon are not examined; the power-law form factor is not treated."
+  },
+  "question:development:fixed-point-standard-model/static-potential-fr-flow#1": {
+   "label": "Tried: integrating through D = 0 with a fixed step. It gives g₂(k) = 0.0060 + ln(k/M̄_P)/16π², a sign change of g₂ at k = 0.39 M̄_P and m₀ = 0.44 M̄_P at 52...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/fixed-point-standard-model/development/static-potential-fr-flow.md",
+   "section": "What was tried and not done",
+   "text": "Tried: integrating through D = 0 with a fixed step. It gives g₂(k) = 0.0060 + ln(k/M̄_P)/16π², a sign change of g₂ at k = 0.39 M̄_P and m₀ = 0.44 M̄_P at 52 µm. I do not report this as a result: the trajectory crosses a pole."
+  },
+  "question:development:fixed-point-standard-model/static-potential-fr-flow#2": {
+   "label": "Not done: N ≥ 3. D = φ″(0) + φ′(0)/3 is the same combination at any order and [1]'s fixed-point values keep D > 0 up to N = 14, but the higher couplings chan...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/fixed-point-standard-model/development/static-potential-fr-flow.md",
+   "section": "What was tried and not done",
+   "text": "Not done: N ≥ 3. D = φ″(0) + φ′(0)/3 is the same combination at any order and [1]'s fixed-point values keep D > 0 up to N = 14, but the higher couplings change the equations near the line."
+  },
+  "question:development:fixed-point-standard-model/static-potential-fr-flow#3": {
+   "label": "Not done: Type II coarse graining, other regulators, the linear parametrisation (the proposal's [4]), or any truncation with R_μνR^μν, which would add the sp...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/fixed-point-standard-model/development/static-potential-fr-flow.md",
+   "section": "What was tried and not done",
+   "text": "Not done: Type II coarse graining, other regulators, the linear parametrisation (the proposal's [4]), or any truncation with R_μνR^μν, which would add the spin-2 mode."
+  },
+  "question:development:fixed-point-standard-model/static-potential-fr-flow#4": {
+   "label": "Not done: the fixed function beyond a polynomial, or the other branch from the fixed point (towards strong coupling; numerically unstable). Result 3 is there...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/fixed-point-standard-model/development/static-potential-fr-flow.md",
+   "section": "What was tried and not done",
+   "text": "Not done: the fixed function beyond a polynomial, or the other branch from the fixed point (towards strong coupling; numerically unstable). Result 3 is therefore a statement about one branch only."
+  },
+  "question:development:fixed-point-standard-model/static-potential-fr-flow#5": {
+   "label": "Not done: the trajectory without matter. Only the pure-gravity fixed point and its exponents are in the check block.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/fixed-point-standard-model/development/static-potential-fr-flow.md",
+   "section": "What was tried and not done",
+   "text": "Not done: the trajectory without matter. Only the pure-gravity fixed point and its exponents are in the check block."
+  },
+  "question:development:fixed-point-standard-model/static-potential-fr-flow#6": {
+   "label": "The potential at separations below 1/k_tr, where the couplings run with k, is not derived; identifying k with 1/r is not a derivation.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/fixed-point-standard-model/development/static-potential-fr-flow.md",
+   "section": "What was tried and not done",
+   "text": "The potential at separations below 1/k_tr, where the couplings run with k, is not derived; identifying k with 1/r is not a derivation."
+  },
+  "question:development:fixed-point-standard-model/static-potential-fr-flow#7": {
+   "label": "[2]'s curve for α > 0 and α < 0 separately (its Supplemental Material) was not opened.",
+   "kind": "question",
+   "type": "caveat",
+   "path": "proposals/fixed-point-standard-model/development/static-potential-fr-flow.md",
+   "section": "What was tried and not done",
+   "text": "[2]'s curve for α > 0 and α < 0 separately (its Supplemental Material) was not opened."
   },
   "question:development:quadratic-gravity-fakeon/euler-counterterm#1": {
    "label": "Not computed: the gravitational coefficients 133/20 and −196/45 themselves (taken from [4] as the note quotes them, not reread); any two-loop term (Step 3);...",
@@ -18162,6 +18228,81 @@
    "to": "proposal:form-factor-horizon-entropy"
   },
   {
+   "from": "development:fixed-point-standard-model/static-potential-fr-flow",
+   "rel": "bears-on",
+   "to": "requirement:4"
+  },
+  {
+   "from": "development:fixed-point-standard-model/static-potential-fr-flow",
+   "rel": "bears-on",
+   "to": "scorecard:fixed-point-standard-model/inverse-square-short-range"
+  },
+  {
+   "from": "development:fixed-point-standard-model/static-potential-fr-flow",
+   "rel": "bears-on",
+   "to": "test:inverse-square-short-range"
+  },
+  {
+   "from": "development:fixed-point-standard-model/static-potential-fr-flow",
+   "rel": "cites",
+   "to": "paper:1802.00498"
+  },
+  {
+   "from": "development:fixed-point-standard-model/static-potential-fr-flow",
+   "rel": "cites",
+   "to": "paper:2002.11761"
+  },
+  {
+   "from": "development:fixed-point-standard-model/static-potential-fr-flow",
+   "rel": "of",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "development:fixed-point-standard-model/static-potential-fr-flow",
+   "rel": "raises",
+   "to": "question:development:fixed-point-standard-model/static-potential-fr-flow#1"
+  },
+  {
+   "from": "development:fixed-point-standard-model/static-potential-fr-flow",
+   "rel": "raises",
+   "to": "question:development:fixed-point-standard-model/static-potential-fr-flow#2"
+  },
+  {
+   "from": "development:fixed-point-standard-model/static-potential-fr-flow",
+   "rel": "raises",
+   "to": "question:development:fixed-point-standard-model/static-potential-fr-flow#3"
+  },
+  {
+   "from": "development:fixed-point-standard-model/static-potential-fr-flow",
+   "rel": "raises",
+   "to": "question:development:fixed-point-standard-model/static-potential-fr-flow#4"
+  },
+  {
+   "from": "development:fixed-point-standard-model/static-potential-fr-flow",
+   "rel": "raises",
+   "to": "question:development:fixed-point-standard-model/static-potential-fr-flow#5"
+  },
+  {
+   "from": "development:fixed-point-standard-model/static-potential-fr-flow",
+   "rel": "raises",
+   "to": "question:development:fixed-point-standard-model/static-potential-fr-flow#6"
+  },
+  {
+   "from": "development:fixed-point-standard-model/static-potential-fr-flow",
+   "rel": "raises",
+   "to": "question:development:fixed-point-standard-model/static-potential-fr-flow#7"
+  },
+  {
+   "from": "development:fixed-point-standard-model/static-potential-fr-flow",
+   "rel": "refers",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "development:fixed-point-standard-model/static-potential-fr-flow",
+   "rel": "refers",
+   "to": "test:inverse-square-short-range"
+  },
+  {
    "from": "development:quadratic-gravity-fakeon/euler-counterterm",
    "rel": "bears-on",
    "to": "proposal:fakeon-entropy-constant"
@@ -25505,6 +25646,41 @@
    "from": "question:development:entire-form-factor-gravity/temperature-first-law#4",
    "rel": "on",
    "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "question:development:fixed-point-standard-model/static-potential-fr-flow#1",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:development:fixed-point-standard-model/static-potential-fr-flow#2",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:development:fixed-point-standard-model/static-potential-fr-flow#3",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:development:fixed-point-standard-model/static-potential-fr-flow#4",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:development:fixed-point-standard-model/static-potential-fr-flow#5",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:development:fixed-point-standard-model/static-potential-fr-flow#6",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:development:fixed-point-standard-model/static-potential-fr-flow#7",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
   },
   {
    "from": "question:development:quadratic-gravity-fakeon/euler-counterterm#1",
