@@ -1686,6 +1686,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/rotating-ringdown/partial/scalar-220-direct.md",
+   "path": "problems/rotating-ringdown/partial/scalar-220-direct.md",
+   "label": "The ℓ = m = 2 scalar mode of two rotating quantum-corrected model metrics, computed directly: the light-ring estimate is 22–24% high at a/M = 0.68",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/separating-observable/partial/horava-against-gr-limit.md",
    "path": "problems/separating-observable/partial/horava-against-gr-limit.md",
    "label": "Hořava gravity against approaches with the general-relativity limit: every low-energy difference has an allowed range that reaches zero",
@@ -5428,9 +5434,9 @@
   },
   {
    "id": "paper:2504.21460",
-   "label": "Peng & Huang 2025",
+   "label": "Peng & Huang 2025, \"Scalar quasinormal modes, Lyapunov exponents and radii of null geodesics of rotating regular black holes\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:2505.09157",
@@ -23845,6 +23851,11 @@
    "from": "file:problems/rotating-ringdown/partial/eft-rotating-modes-published.md",
    "rel": "refers",
    "to": "test:kerr-ringdown"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/scalar-220-direct.md",
+   "rel": "cites",
+   "to": "paper:2504.21460"
   },
   {
    "from": "file:problems/separating-observable/partial/horava-against-gr-limit.md",
