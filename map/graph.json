@@ -1243,6 +1243,11 @@
    "label": "zero-action-gravity: what the Higgs curvature coupling ξ = −2.15 does to free fall",
    "kind": "development"
   },
+  "development:zero-action-gravity/horizon-covariance-regulators": {
+   "path": "proposals/zero-action-gravity/development/horizon-covariance-regulators.md",
+   "label": "zero-action-gravity: a necessary covariance test on horizon moments: the proper-time and Pauli-Villars cuts fail it; in a two-scale model the summed test needs a/ε ≥ 11.2 and the test on every retained mode a/ε ≥ 20.1",
+   "kind": "development"
+  },
   "development:zero-action-gravity/horizon-energy-width": {
    "path": "proposals/zero-action-gravity/development/horizon-energy-width.md",
    "label": "zero-action-gravity: the width of the horizon-energy distribution, sector by sector, if the sectors are independent",
@@ -3051,6 +3056,11 @@
   },
   "paper:1506.04589": {
    "label": "Donà, Giaccari, Modesto, Rachwał & Zhu 2015, \"Scattering amplitudes in super-renormalizable gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1506.05792": {
+   "label": "Donnelly & Wall 2016",
    "kind": "paper",
    "opened": true
   },
@@ -6814,6 +6824,22 @@
    "path": "proposals/zero-action-gravity/development/higgs-xi-free-fall.md",
    "section": "What was tried and not done",
    "text": "The project checker was not run; the block runs in my own script."
+  },
+  "question:development:zero-action-gravity/horizon-covariance-regulators#1": {
+   "label": "Assumed: flat cone times flat surface; free field; Gaussian state; the 2D relations S_k = Var(H)_k = L_k/12 carry over to the two-scale cut (they are the sta...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/horizon-covariance-regulators.md",
+   "section": "What was assumed, and not done",
+   "text": "Assumed: flat cone times flat surface; free field; Gaussian state; the 2D relations S_k = Var(H)_k = L_k/12 carry over to the two-scale cut (they are the standard half-line entropy (1/6) ln(correlation length/ε) of a massive field in two dimensions; not re-derived here)."
+  },
+  "question:development:zero-action-gravity/horizon-covariance-regulators#2": {
+   "label": "Not done: an actual lattice or brick-wall evaluation of the three moments; the additive constant in L for a given radial cut; the same test for a vector's ed...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/horizon-covariance-regulators.md",
+   "section": "What was assumed, and not done",
+   "text": "Not done: an actual lattice or brick-wall evaluation of the three moments; the additive constant in L for a given radial cut; the same test for a vector's edge sector and for the metric; whether a two-scale horizon cut is compatible with the covariant bulk loop that fixes G."
   },
   "question:development:zero-action-gravity/horizon-energy-width#1": {
    "label": "Not done: the edge sector's partition function from [2]'s longer companion paper; the metric's sector; rotation; the dependence of N′ on the regulator beyond...",
@@ -19990,6 +20016,41 @@
    "to": "test:equivalence-principle"
   },
   {
+   "from": "development:zero-action-gravity/horizon-covariance-regulators",
+   "rel": "bears-on",
+   "to": "requirement:7"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-covariance-regulators",
+   "rel": "cites",
+   "to": "paper:1506.05792"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-covariance-regulators",
+   "rel": "cites",
+   "to": "paper:hep-th/9703178"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-covariance-regulators",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-covariance-regulators",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/horizon-covariance-regulators#1"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-covariance-regulators",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/horizon-covariance-regulators#2"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-covariance-regulators",
+   "rel": "refers",
+   "to": "test:bh-entropy"
+  },
+  {
    "from": "development:zero-action-gravity/horizon-energy-width",
    "rel": "bears-on",
    "to": "requirement:7"
@@ -20033,6 +20094,11 @@
    "from": "development:zero-action-gravity/horizon-energy-width",
    "rel": "refers",
    "to": "test:bh-entropy"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-lattice",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/horizon-covariance-regulators"
   },
   {
    "from": "development:zero-action-gravity/horizon-lattice",
@@ -25491,6 +25557,16 @@
   },
   {
    "from": "question:development:zero-action-gravity/higgs-xi-free-fall#5",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/horizon-covariance-regulators#1",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/horizon-covariance-regulators#2",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
   },
