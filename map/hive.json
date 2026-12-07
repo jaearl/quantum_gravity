@@ -1662,6 +1662,18 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/two-loop-divergence/partial/log-coefficient-by-field-content.md",
+   "path": "problems/two-loop-divergence/partial/log-coefficient-by-field-content.md",
+   "label": "The ln μ² coefficient by field content: −1/4 for pure gravity, zero with supersymmetry, about +8 with the Standard Model's states",
+   "kind": "file"
+  },
+  {
+   "id": "file:problems/two-loop-divergence/partial/spectral-action-a6.md",
+   "path": "problems/two-loop-divergence/partial/spectral-action-a6.md",
+   "label": "The spectral action's R³ coefficient on a Ricci-flat background: 1/3780 per Dirac fermion, times one free moment of the cutoff function",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/two-loop-divergence/partial/string-tree-level-r3.md",
    "path": "problems/two-loop-divergence/partial/string-tree-level-r3.md",
    "label": "In string theory the R³ coefficient is fixed at tree level: zero with supersymmetry, α′²/48 in the bosonic string",
@@ -3808,7 +3820,7 @@
   },
   {
    "id": "paper:1701.02422",
-   "label": "Bern, Chi, Dixon & Edison 2017, \"Two-Loop Renormalization of Quantum Gravity Simplified\"",
+   "label": "Bern, Chi, Dixon & Edison 2017, \"Two-Loop Renormalization of Quantum Gravity Simplified\", Phys. Rev. D 95, 046013",
    "kind": "paper",
    "opened": true
   },
@@ -4732,6 +4744,12 @@
   {
    "id": "paper:2109.13949",
    "label": "Dias, Godazgar, Santos, Carullo, Del Pozzo & Laghi 2021",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:2109.15070",
+   "label": "McPeak 2020, \"Holography, Supergravity, and the Weak Gravity Conjecture\" (PhD thesis, University of Michigan)",
    "kind": "paper",
    "opened": true
   },
@@ -23403,6 +23421,61 @@
    "from": "file:problems/separating-observable/partial/log-coefficient-no-experiment.md",
    "rel": "refers",
    "to": "cell:loop-quantum-gravity/bh-entropy"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/log-coefficient-by-field-content.md",
+   "rel": "cites",
+   "to": "paper:1507.06118"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/log-coefficient-by-field-content.md",
+   "rel": "cites",
+   "to": "paper:1701.02422"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/log-coefficient-by-field-content.md",
+   "rel": "refers",
+   "to": "cell:non-commutative-geometry/tensor-modes"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/spectral-action-a6.md",
+   "rel": "cites",
+   "to": "paper:2109.15070"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/spectral-action-a6.md",
+   "rel": "cites",
+   "to": "paper:hep-th/0306138"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/spectral-action-a6.md",
+   "rel": "cites",
+   "to": "paper:hep-th/9606001"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/spectral-action-a6.md",
+   "rel": "refers",
+   "to": "cell:supergravity/two-loop-divergence"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/spectral-action-a6.md",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/induced-r3"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/spectral-action-a6.md",
+   "rel": "refers",
+   "to": "test:two-loop-divergence"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/spectral-action-a6.md",
+   "rel": "uses",
+   "to": "number:two-loop-coefficient"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/spectral-action-a6.md",
+   "rel": "uses",
+   "to": "qg:seeley_dewitt"
   },
   {
    "from": "file:problems/two-loop-divergence/partial/string-tree-level-r3.md",
