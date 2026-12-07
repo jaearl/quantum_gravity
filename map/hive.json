@@ -1488,6 +1488,12 @@
    "kind": "development"
   },
   {
+   "id": "development:zero-action-gravity/horizon-width-bound",
+   "path": "proposals/zero-action-gravity/development/horizon-width-bound.md",
+   "label": "zero-action-gravity: a state's horizon-energy variance is at least S²/S_R; for the Higgs option that is 21 times T_H² A/4G, against 2.5 for hidden scalars",
+   "kind": "development"
+  },
+  {
    "id": "development:zero-action-gravity/induced-r3",
    "path": "proposals/zero-action-gravity/development/induced-r3.md",
    "label": "zero-action-gravity: the curvature-cubed term induced by matter loops",
@@ -8087,6 +8093,24 @@
    "path": "proposals/zero-action-gravity/development/horizon-energy-width.md",
    "section": "What was tried and not done",
    "text": "Not checked: whether [1]'s factor is corrected in the published version (Nucl. Phys. B); only the arXiv source was read."
+  },
+  {
+   "id": "question:development:zero-action-gravity/horizon-width-bound#1",
+   "label": "A lattice evaluation, which would give the scaling exponent p and the actual value above the bound.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/horizon-width-bound.md",
+   "section": "Not done",
+   "text": "A lattice evaluation, which would give the scaling exponent p and the actual value above the bound."
+  },
+  {
+   "id": "question:development:zero-action-gravity/horizon-width-bound#2",
+   "label": "Interactions: the Higgs field's self-coupling and gauge couplings are ignored.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/horizon-width-bound.md",
+   "section": "Not done",
+   "text": "Interactions: the Higgs field's self-coupling and gauge couplings are ignored."
   },
   {
    "id": "question:development:zero-action-gravity/induced-r3#1",
@@ -21878,6 +21902,11 @@
   {
    "from": "development:zero-action-gravity/horizon-lattice",
    "rel": "bears-on",
+   "to": "development:zero-action-gravity/horizon-width-bound"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-lattice",
+   "rel": "bears-on",
    "to": "requirement:7"
   },
   {
@@ -21937,6 +21966,56 @@
   },
   {
    "from": "development:zero-action-gravity/horizon-lattice-matched",
+   "rel": "refers",
+   "to": "test:bh-entropy"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-width-bound",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/horizon-covariance"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-width-bound",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/horizon-covariance-regulators"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-width-bound",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/log-coefficient"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-width-bound",
+   "rel": "bears-on",
+   "to": "requirement:7"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-width-bound",
+   "rel": "cites",
+   "to": "paper:hep-th/9703178"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-width-bound",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-width-bound",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/horizon-width-bound#1"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-width-bound",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/horizon-width-bound#2"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-width-bound",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/log-coefficient"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-width-bound",
    "rel": "refers",
    "to": "test:bh-entropy"
   },
@@ -27367,6 +27446,16 @@
   },
   {
    "from": "question:development:zero-action-gravity/horizon-energy-width#2",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/horizon-width-bound#1",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/horizon-width-bound#2",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
   },
