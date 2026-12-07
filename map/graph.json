@@ -21761,6 +21761,11 @@
   {
    "from": "file:project/agent-performance.md",
    "rel": "refers",
+   "to": "cell:non-commutative-geometry/gw-speed"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
    "to": "proposal:entire-form-factor-gravity"
   },
   {
