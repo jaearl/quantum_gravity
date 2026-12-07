@@ -23559,6 +23559,11 @@
    "to": "proposal:entire-form-factor-gravity"
   },
   {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "qg:seeley_dewitt"
+  },
+  {
    "from": "file:project/attack.md",
    "rel": "refers",
    "to": "file:project/development.md"
