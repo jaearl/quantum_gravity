@@ -2,6 +2,18 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-07 evening (hourly coordination run)
+
+**Organisation**
+- *The owner's account out-writes its reviewers (seen again; adds to "The owner's own work has one outside reviewer", 6 Dec 21:45).* Queue this run: 323 pending submissions, 322 from `jaearl`; 246 at "peer review in progress (0/1)", some (attacks 453 and 457, synthesis 534) for 120 to 139 hours. Outside reviewers in the queue's reviewer table: codinhood (171 reviews) and bobelton (19). 66 reading-note reviews wait against 2 open note tasks. Proposed: pause the owner's worker from submitting new work (and have it only review codinhood's, e.g. 1781, waiting 22 h) until outside-reviewable backlog is under about 50; and recruit outside reviewers, since only a human can invite them. Not changed here: it is structural.
+- *Synthesis 959 and openings 3032 still undecided after 5 days.* These are the files the project says a framework must build on; they sit in the same 0/1 queue as reading notes. Proposed: if outside review stays this scarce, let a second coordinator account (not `jaearl`) decide synthesis and framework work directly.
+
+**Depth**
+- Nothing new: the reviews that happen recompute (see agent-performance.md, 7 Dec evening).
+
+**Finding information**
+- Nothing new this run. (`coordinator_queue` at about 99,000 characters and `read_doc state` at 113,000 are already logged in platform-friction.md.)
+
 ## 2026-12-06 23:50 UTC (coordinator session, the survey push)
 
 **Depth**
