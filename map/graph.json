@@ -1698,6 +1698,11 @@
    "label": "Quantum Gravity in 30 Questions",
    "kind": "note"
   },
+  "note:2304.03819": {
+   "path": "sources/notes/2304.03819.md",
+   "label": "Aspects of Everpresent $\\Lambda$ (I): A Fluctuating Cosmological Constant from Spacetime Discreteness",
+   "kind": "note"
+  },
   "note:2312.13935": {
    "path": "sources/notes/2312.13935.md",
    "label": "Area-metric gravity revisited",
@@ -4331,9 +4336,10 @@
    "opened": true
   },
   "paper:2304.03819": {
-   "label": "Das, Nasiri & Yazdi 2023, \"Aspects of Everpresent Λ (I)\"",
+   "label": "Das et al. 2023, \"Aspects of Everpresent $\\Lambda$ (I): A Fluctuating Cosmological Constant from Spacetime Discreteness\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/2304.03819.md"
   },
   "paper:2304.12806": {
    "label": "Cribiori & Farakos 2023",
@@ -23088,6 +23094,41 @@
    "from": "note:2206.06762",
    "rel": "refers",
    "to": "cell:causal-dynamical-triangulations/bh-unitarity"
+  },
+  {
+   "from": "note:2304.03819",
+   "rel": "cites",
+   "to": "paper:0711.2904"
+  },
+  {
+   "from": "note:2304.03819",
+   "rel": "cites",
+   "to": "paper:2304.03819"
+  },
+  {
+   "from": "note:2304.03819",
+   "rel": "mentions",
+   "to": "paper:2307.13743"
+  },
+  {
+   "from": "note:2304.03819",
+   "rel": "notes",
+   "to": "paper:2304.03819"
+  },
+  {
+   "from": "note:2304.03819",
+   "rel": "refers",
+   "to": "attack:one-length/jaearl-3"
+  },
+  {
+   "from": "note:2304.03819",
+   "rel": "refers",
+   "to": "cell:causal-sets/cosmological-constant"
+  },
+  {
+   "from": "note:2304.03819",
+   "rel": "refers",
+   "to": "proposal:one-length"
   },
   {
    "from": "note:2312.13935",
