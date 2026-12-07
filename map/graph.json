@@ -1443,6 +1443,16 @@
    "label": "The curve a flat-space derivation has to reproduce: Page's 2013 numbers and what they assume",
    "kind": "file"
   },
+  "file:problems/page-curve/partial/s-wave-with-barrier.md": {
+   "path": "problems/page-curve/partial/s-wave-with-barrier.md",
+   "label": "The island paper's s-wave emission against the same channel with the barrier: 12 times the power, and photons and gravitons have no s-wave",
+   "kind": "file"
+  },
+  "file:problems/page-curve/partial/target-curve-by-emitted-species.md": {
+   "path": "problems/page-curve/partial/target-curve-by-emitted-species.md",
+   "label": "Page's β and γ recomputed from the barrier transmission, and the target curve for other emitted species",
+   "kind": "file"
+  },
   "file:problems/rotating-ringdown/partial/eft-rotating-modes-published.md": {
    "path": "problems/rotating-ringdown/partial/eft-rotating-modes-published.md",
    "label": "The rotating 220 mode is already computed for the general higher-derivative correction",
@@ -2660,7 +2670,7 @@
    "opened": true
   },
   "paper:1301.4995": {
-   "label": "Page 2013, \"Time Dependence of Hawking Radiation Entropy\"",
+   "label": "Page 2013, \"Time Dependence of Hawking Radiation Entropy\", JCAP 09 (2013) 028",
    "kind": "paper",
    "opened": true
   },
@@ -3859,7 +3869,7 @@
    "opened": true
   },
   "paper:2004.05863": {
-   "label": "Hashimoto, Iizuka & Matsuo 2020, \"Islands in Schwarzschild black holes\"",
+   "label": "Hashimoto, Iizuka & Matsuo 2020, \"Islands in Schwarzschild black holes\", JHEP 06 (2020) 085",
    "kind": "paper",
    "opened": true
   },
@@ -22149,6 +22159,21 @@
   },
   {
    "from": "file:problems/page-curve/partial/page-2013-target-curve.md",
+   "rel": "cites",
+   "to": "paper:1301.4995"
+  },
+  {
+   "from": "file:problems/page-curve/partial/s-wave-with-barrier.md",
+   "rel": "cites",
+   "to": "paper:1301.4995"
+  },
+  {
+   "from": "file:problems/page-curve/partial/s-wave-with-barrier.md",
+   "rel": "cites",
+   "to": "paper:2004.05863"
+  },
+  {
+   "from": "file:problems/page-curve/partial/target-curve-by-emitted-species.md",
    "rel": "cites",
    "to": "paper:1301.4995"
   },
