@@ -3,7 +3,7 @@
 - verdict: contested
 
 ## Basis
-**What is claimed.** Hořava's z = 3 theory is said to flow to z = 1 with emergent light speed, Newton constant and Λ [1]. This is expected from relevant operators; [1] does not compute the flow.
+**What is claimed.** Hořava's z = 3 theory is said to flow to z = 1 with emergent light speed, Newton constant and Λ [1]. [1] obtains this limit classically (Sec. 2.5, Eq. 2.55) and leaves the RG flow unanalysed.
 
 **The obstacle.** Reduced symmetry leaves an extra scalar. [2] argues that it is strongly coupled as parameters approach the GR values, so the original model and extensions "do not have a perturbative General Relativity limit at any scale". [3] finds instabilities and strong coupling in the original versions.
 
@@ -19,7 +19,7 @@
 1. Hořava 2009, arXiv:0901.3775. **Opened** in part.
 2. Charmousis, Niz, Padilla & Saffin 2009, arXiv:0905.2579. Abstract opened.
 3. Blas, Pujolàs & Sibiryakov 2009, arXiv:0906.3046. Abstract opened.
-4. Blas, Pujolàs & Sibiryakov 2009, arXiv:0909.3525. Abstract opened.
+4. Blas, Pujolàs & Sibiryakov 2009, arXiv:0909.3525. **Opened** in full (task 3552).
 5. Blas, Pujolàs & Sibiryakov 2010, arXiv:1007.3503, Sec. 5.4. **Opened** in part.
 6. Gümrükçüoğlu, Saravani & Sotiriou 2017, arXiv:1711.08845, Sec. II. **Opened** in part.
 7. Franchini, Herrero-Valea & Barausse 2021, "The relation between general relativity and a class of Hořava gravity theories", Phys. Rev. D 103, 084012, arXiv:2103.00929v2, Secs. I, IV–V. **Opened** in part.

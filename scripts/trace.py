@@ -9,6 +9,7 @@
     python scripts/trace.py --depth 3 1311.2898              follow dependents further (default 2)
     python scripts/trace.py --find heat kernel               search node names and labels
     python scripts/trace.py --brief <path> [<path> ...]      one Markdown line each: what depends on it
+    python scripts/trace.py --open zero-action-gravity      open questions on it and next to it (see map/gaps.md)
 
 Reads map/graph.json (python scripts/build_map.py rebuilds it). Standard library only.
 """
@@ -21,7 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 # a link X -rel-> Y means X depends on Y for these relations
-DEPENDS = {"cites", "uses", "refers", "on", "of", "attacks", "notes"}
+DEPENDS = {"cites", "mentions", "uses", "refers", "on", "of", "attacks", "notes"}
 
 
 def resolve(q: str, nodes: dict) -> list[str]:
@@ -59,6 +60,40 @@ def dependents(nid: str, edges: list, nodes: dict, depth: int) -> list[str]:
                    if nodes[s].get("path") and not nodes[s]["path"].endswith("/") and nodes[s]["path"] != own})
 
 
+def open_questions(nid: str, edges: list, nodes: dict, limit: int = 12) -> list[tuple[str, str]]:
+    """Open questions on nid or one link from it: (how it is near, question id), nearest first."""
+    nbrs = {e["to"] for e in edges if e["from"] == nid} | {e["from"] for e in edges if e["to"] == nid}
+    nbrs = {n for n in nbrs if nodes[n].get("kind") != "question"}
+    found: dict[str, str] = {}
+    via: dict[str, str] = {}
+    degree: dict[str, int] = defaultdict(int)
+    for e in edges:
+        degree[e["from"]] += 1
+        degree[e["to"]] += 1
+    for e in edges:
+        q, other = (e["to"], e["from"]) if e["rel"] == "raises" else (e["from"], e["to"])
+        if nodes.get(q, {}).get("kind") != "question" or q in found:
+            continue
+        if other == nid:
+            found[q] = "raised here" if e["rel"] == "raises" else "names it"
+    for e in edges:
+        q, other = (e["to"], e["from"]) if e["rel"] == "raises" else (e["from"], e["to"])
+        if nodes.get(q, {}).get("kind") == "question" and q not in found and other in nbrs:
+            found[q] = f"{'raised by' if e['rel'] == 'raises' else 'names'} {other}"
+            via[q] = other
+    order = {"raised here": 0, "names it": 1}
+    # nearest first; among neighbours, the most specific (fewest links) first, so a hub doesn't fill the view
+    ranked = sorted(((v, k) for k, v in found.items()),
+                    key=lambda x: (order.get(x[0], 2), degree[via.get(x[1], "")], x[1]))
+    per_file: dict[str, int] = defaultdict(int)
+    out = []
+    for how, q in ranked:  # at most two from any one file, so one long list doesn't fill the view
+        per_file[nodes[q].get("path", "")] += 1
+        if per_file[nodes[q].get("path", "")] <= 2 or how in order:
+            out.append((how, q))
+    return out[:limit]
+
+
 def main(argv: list[str]) -> int:
     graph = json.loads((ROOT / "map" / "graph.json").read_text(encoding="utf-8"))
     nodes, edges = graph["nodes"], graph["edges"]
@@ -81,6 +116,14 @@ def main(argv: list[str]) -> int:
             if deps:
                 shown = ", ".join(f"`{d}`" for d in deps[:8]) + (f" and {len(deps) - 8} more" if len(deps) > 8 else "")
                 print(f"- `{q}`: {len(deps)} file(s) rest on it within {depth} links: {shown}")
+        return 0
+    if argv[:1] == ["--open"]:
+        hits = resolve(" ".join(argv[1:]), nodes)
+        if not hits:
+            print(f"nothing in map/graph.json matches {' '.join(argv[1:])!r}; try --find")
+            return 1
+        for how, q in open_questions(hits[0], edges, nodes, limit=40):
+            print(f"- {nodes[q]['label']} (`{nodes[q]['path']}`, {nodes[q]['section']}; {how})")
         return 0
     if not argv:
         print(__doc__)

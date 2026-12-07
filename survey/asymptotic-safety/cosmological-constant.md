@@ -22,7 +22,7 @@ The measured value can be accommodated but is not predicted. The cosmological co
 
 ## Disputes
 - **Is the problem solved?** [1] says the unimodular theory has no fine-tuning or technical-naturalness problem for Λ. [5] says Λ is still a free parameter that has to be fixed, and that within its approximations unimodular and ordinary theories cannot be told apart. [1] notes that their equivalence is debated.
-- **Does Λ run?** [6] argues that the running of Λ and G in present practice is not realised in the real world. If so, [2]'s and [3]'s scale dependence has no direct physical meaning (my reading).
+- **Does Λ run?** [6] argues that the running of Λ and G in present practice is not realised in the real world. If so, [2]'s and [3]'s scale dependence has no direct physical meaning (my reading). In [2] the running at these scales is the one-loop term (5/48π)Gk⁴ (its Eqs. 4.3, 4.6), which equals the observed Λ near k = 10⁻² eV and gives 2 × 10³⁰ eV² at 10²² eV: a regulator-dependent quartic term, the kind of running [6] objects to (computed from [2]'s formulas, source check of task 3609).
 - **Evolving dark energy:** [1] says that if confirmed it would need, for example, a scalar, whose potential asymptotic safety strongly constrains, so some models may be incompatible.
 
 Searched 30 November 2026.

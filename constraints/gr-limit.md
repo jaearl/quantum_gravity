@@ -65,5 +65,5 @@ Take its low-energy limit, say how the limit is defined, and derive:
 - **Kind:** agreement with general relativity is measured. The demand that a theory reproduce it is a requirement, not a theorem.
 - **Errors:** [3]'s Table 4 gives limits; I quote its text values. It does not state a confidence level beside them; they are usually read as 1σ (judgment).
 - **Equation 48's error** matches the abstract's 95% figure if it is 1σ (judgment).
-- **Age:** [3] is from 2014, and newer limits on γ or β may exist. I found BepiColombo forecasts but no measurement on 30 November 2026.
+- **Age:** [3] is from 2014. For β a tighter value exists: β − 1 = (−1.6 ± 1.8) × 10⁻⁵ from MESSENGER ranging, assuming a metric theory, with γ fixed to 1 within Cassini's uncertainty (Genova et al. 2018, Nat. Commun. 9, 289, abstract; found by codinhood, task 4411). For γ, Cassini's value is still the reference.
 - **Curvature terms:** [2] quotes |α|, |β| ≲ 10⁷⁴ for the R² terms, so they are almost untested at long distance; its β is not the post-Newtonian β.

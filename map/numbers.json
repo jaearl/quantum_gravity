@@ -28,7 +28,8 @@
    "status": "measurement, 95% confidence (BICEP/Keck 2021; with Planck PR4 and BAO 2022; with SPT and ACT 2025)",
    "source": "constraints/tensor-modes.md",
    "patterns": ["\\br(?:₀\\.₀₅|_\\{?0\\.05\\}?|0\\.05)?\\s*<\\s*(?P<v>0\\.\\d+)"],
-   "historical": {"0.042": "BICEP/Keck alone with cosmology freed (tensor-modes.md, Caveats)", "0.07": "the BICEP2/Keck 2015-era bound an older paper used (survey/causal-dynamical-triangulations/tensor-modes.md)"}
+   "historical": {"0.042": "BICEP/Keck alone with cosmology freed (tensor-modes.md, Caveats)", "0.07": "the BICEP2/Keck 2015-era bound an older paper used (survey/causal-dynamical-triangulations/tensor-modes.md)", "0.005": "not a bound: the r below which zero-action-gravity's light window exists (proposals/zero-action-gravity/development/isocurvature.md)",
+   "0.001": "not a bound: CMB-S4's forecast 95% upper limit in the absence of a detection (proposals/tensor-ratio-separator/proposal.md)"}
   },
   {
    "id": "gw-speed-window",
@@ -116,7 +117,8 @@
    "status": "speculative: computed in kernel_poles.py for revision 3",
    "source": "proposals/zero-action-gravity/proposal.md",
    "files": "proposals/zero-action-gravity/",
-   "patterns": ["(?P<v>\\d+) to (?P<w>\\d+) hidden"]
+   "patterns": ["(?P<v>\\d+) to (?P<w>\\d+) hidden"],
+   "historical": {"51": "development/smooth-cutoff.md: lower end of the range with ℓ defined through G and the smooth weight", "70": "development/smooth-cutoff.md: upper end of that range, and the 70-scalar content of hidden-scalars.md", "72": "development/metric-form-factor.md: lower end with the metric's own Weyl kernel, over four off-shell continuations", "174": "development/metric-form-factor.md: upper end of that range"}
   }
  ]
 }

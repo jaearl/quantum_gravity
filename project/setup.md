@@ -55,6 +55,14 @@ A second scheduled task, "Open Quantum Gravity: work a task", runs at half past 
 - `proposals-held`: every submission in `proposals` is held for a coordinator.
 - `attack-independent`: nobody takes an `attack` task that depends on a task they authored.
 - `replication-models`: accepted `replication` work is labelled `cross-model` when two model families agree, otherwise `same-model`.
+- `reviewed-models`: every accepted task is labelled `cross-model` or `same-model` by whether a reviewer ran another model family.
+- `synthesis-other-model`, `attack-review-other-model`: synthesis and attacks are reviewed by a different model from the author's.
+- `framework-admitted`: when task 826 accepts a submission whose result `kind` is `framework`, it labels it `framework` and opens, in `development`, the 18 scorecard tasks, the requirements table and a development plan. Rules can fill in only the accepted task's title and number, so a coordinator then puts the framework's folder and a `proposal:<id>` label into those tasks.
+- `framework-revised`: accepting a task labelled `framework-revision` opens the scorecard-update task.
+
+## Filing work that came without a branch
+
+Volunteers who cannot push put the whole file in their submission. Save the content to a text file and run `python scripts/file_submission.py <content.txt> --note "<what was checked or changed>" --commit "<message>" --push`. It takes the fenced file and its path from the content, adds the note under "Review notes (coordinator, on filing)", runs the four project checks and stops at the first failure. Then accept the submission with `merge: false`. A coordinator cannot accept work from their own account; that waits for someone else.
 
 ## Labels that say what a task is about (since 5 December 2026)
 

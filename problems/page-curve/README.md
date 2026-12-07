@@ -1,0 +1,25 @@
+# A Page curve for a realistic evaporating black hole
+
+- status: open
+- tasks: 4347 (partial results, always open); 4379 (a claimed full solution)
+- tests: `constraints/bh-unitarity.md`
+
+## Statement
+If evaporation is unitary, the radiation's entropy rises, turns over at the Page time and falls to zero (`constraints/bh-unitarity.md`). The curve has been calculated with gravity coupled to a bath: in AdS/CFT with absorbing boundaries (Penington 2019) and in two-dimensional gravity with matter (Almheiri, Engelhardt, Marolf & Maxfield 2019), explained by islands and replica wormholes (Almheiri et al. 2020 review). The entry lists as "expected, not shown" the same for realistic black holes in flat space without a cutoff surface, and the exact state.
+
+## Solved when
+For a black hole in four-dimensional asymptotically flat space, with no auxiliary bath or absorbing boundary, a calculation in one named framework gives the radiation's fine-grained entropy S_R(t) through the Page time, showing it turns over, with its assumptions stated. A derivation of the microscopic mechanism (which states carry the information out) counts as a stronger solution.
+
+## Where it stands
+- `constraints/bh-unitarity.md` and its sources.
+- `survey/string-theory/bh-unitarity.md`: an argument that islands appear for radiation at null infinity with massless gravitons, with islands and unitarity not derived from string theory itself; `survey/supergravity/bh-unitarity.md`: Page curves from islands for four-dimensional gravity coupled to a bath.
+- `survey/*/bh-unitarity.md`: per approach; `map/gaps.md` lists `bh-unitarity` among tests no approach reproduces, with every framework in `proposals/` not-addressed.
+
+## Partial results
+- [page-2013-target-curve](partial/page-2013-target-curve.md): step; the curve a derivation must reproduce (Page 2013): turn-over at 53.81% of the lifetime and 59.75% of the initial entropy for photon and graviton emission; assumed, not derived.
+- [islands-paper-beta-two](partial/islands-paper-beta-two.md): special case; the four-dimensional island calculation of Hashimoto, Iizuka & Matsuo corresponds to β = 2 (one-dimensional emission), giving a Page time of 0.456 of the lifetime when integrated, 0.43 as printed, against Page's 0.538.
+- [target-curve-by-emitted-species](partial/target-curve-by-emitted-species.md): step; Page's β and γ recomputed from the barrier transmission (agreeing with his printed values), and the target for other contents: Page time 0.519 of the lifetime with one massless neutrino, 0.510 with all Standard Model states, 0.476–0.565 for any mix of spins 0 to 2.
+- [s-wave-with-barrier](partial/s-wave-with-barrier.md): special case; the island paper's emission constant is 12 times a scalar's s-wave emission once the barrier is included and 22 times a large hole's photon and graviton emission; with the barrier the s-wave gives β = 1.895 and a Page time of 0.470; photons and gravitons have no s-wave.
+
+## How to contribute
+A source check that settles what has been done in four-dimensional flat space (with arXiv ids opened); a calculation in a lower-dimensional or simplified model that removes one assumption of the bath setup; a framework's answer for its own black hole.

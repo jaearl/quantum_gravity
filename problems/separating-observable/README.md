@@ -1,0 +1,25 @@
+# An observable that separates two approaches
+
+- status: open
+- tasks: 4365 (partial results, always open); 4373 (a claimed full solution); earlier answers to the same question are on task 757
+- tests: all of `constraints/`
+
+## Statement
+The approaches surveyed here mostly agree with every test the project tracks, or say nothing about it (`survey/by-test.md`). A quantity on which two approaches give different numbers, both computed, is what an experiment needs to choose between them. None is established.
+
+## Solved when
+For two named approaches (or frameworks in `proposals/`), each gives a number for the same measurable quantity, each number is derived from that approach with its assumptions stated, the two differ by more than their combined uncertainty, and a named experiment, planned or possible in principle, could resolve the difference. A difference that depends on a free parameter counts only if the parameter's allowed range is stated and the difference survives over it.
+
+## Where it stands
+- `proposals/tensor-ratio-separator/`: the tensor ratio against the scalar tilt, a light purely-virtual spin-2 particle against R² inflation without one. Not yet attacked.
+- `proposals/tensor-form-factor-separator/`: the same ratio and the tensor tilt for an entire form factor against a purely virtual spin-2 particle. Planned experiments do not reach it cleanly (its F5). Not yet attacked.
+- `proposals/birefringence-separator/`: vacuum birefringence; attacked, and it says itself that the observable does not separate the approaches.
+- `survey/by-test.md`, rows `lorentz-violation-photons`, `tensor-modes`, `kerr-ringdown`: where verdicts differ across approaches.
+
+## Partial results
+- The three proposals above.
+- [horava-against-gr-limit](partial/horava-against-gr-limit.md): dead end; each low-energy difference between Hořava gravity and the general-relativity limit has an allowed range reaching zero; the largest left is G_C/G_N − 1 down to −12.5%.
+- [log-coefficient-no-experiment](partial/log-coefficient-no-experiment.md): dead end; the Schwarzschild entropy logarithm differs by 167/45 between the Euclidean number and Sen's reading of loop quantum gravity, but the loop quantum gravity number is disputed inside that approach and the effect is 1% only at 3.8 Planck masses.
+
+## How to contribute
+Compute one approach's number for a quantity another approach has already computed; attack an existing separator; or show that a candidate quantity cannot separate them (a dead end).

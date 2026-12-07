@@ -1,0 +1,26 @@
+# The force between two masses in causal dynamical triangulations
+
+- status: open
+- tasks: 4369 (partial results, always open); 4377 (a claimed full solution); earlier answers to the same question are on task 761
+- tests: `constraints/newton-quantum-correction.md`, `constraints/gr-limit.md`
+
+## Statement
+Causal dynamical triangulations reproduce a de Sitter-like universe at large scales, but nobody has measured, in the lattice itself, the attraction between two point masses. That is the most direct test that the theory contains Newtonian gravity.
+
+## Solved when
+A lattice simulation of causal dynamical triangulations with two massive sources measures their effective interaction at several separations, extrapolated toward the continuum, and compares its distance dependence with 1/r with stated statistical and systematic errors. A full answer to `newton-41` would follow from the same setup at much higher precision; this problem asks only for the leading term.
+
+## Where it stands
+- `proposals/cdt-newton-binding/`: a measurement design; attacked twice.
+- `proposals/cdt-spherical-force/`: a compact-slice control; attacked once.
+- `survey/causal-dynamical-triangulations/`: the approach's cells.
+
+## Partial results
+- The two proposals above.
+- `partial/`:
+  - [exact-curve-for-the-binding-ratio](partial/exact-curve-for-the-binding-ratio.md): step; the curve ln F(E_b r) for exact Newtonian attraction; the three-parameter fit returns E_b and the exponent 5 only when the lattice is about ten binding times long (5/2 on a short one); a short-distance form, ln F = G m^(5/2) √(πr), that gives G and the power of 1/r without a plateau.
+  - [free-particle-controls](partial/free-particle-controls.md): special case, with code; the binding estimator returns E_b > 0 for free particles on regular lattices (two and four dimensions) and on two-dimensional causal triangulations, with exponents 0.6 to 2.6; all of the signal is present on single configurations; the factorised control cannot see it.
+  - [binding-method-tests-an-exponent](partial/binding-method-tests-an-exponent.md): literature; the 1996 Euclidean table quantified (local exponent 0.8 against Newton's 5), and why the binding-energy method tests 1/r only through a mass exponent, not at several separations.
+
+## How to contribute
+A small simulation (code welcome, with its parameters); an estimate of the lattice size needed; a source check on published CDT work with matter.

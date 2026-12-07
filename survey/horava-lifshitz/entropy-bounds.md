@@ -7,13 +7,13 @@
 
 **What isn't done.** The entry asks for "entropy on a light-sheet". Light-sheets need a metric light cone, which the theory has only at low energy. I found no definition of such entropy and no check of Bousso's bound in collapse or cosmology.
 
-**Special cases.** For horizons, area-proportional entropy is obtained thermodynamically: ¼ is recovered for λ = 1 in the infrared for one family of static solutions [2], and a Smarr formula is found for universal horizons [3]. [4] derives area and entropy bounds for both horizons of the Kehagias–Sfetsos black hole, finding no universal behaviour except the area product; those are inequalities between horizon quantities, not the light-sheet bound.
+**Special cases.** For horizons, area-proportional entropy is obtained thermodynamically: ¼ is recovered for λ = 1 in the infrared for one family of static solutions, with a logarithmic correction for curved horizons [2, Eq. 47], and a Smarr formula is found for universal horizons [3]. [4] derives area and entropy bounds for both horizons of the Kehagias–Sfetsos black hole, finding no universal behaviour except the area product; those are inequalities between horizon quantities, not the light-sheet bound.
 
 **Against the entry.** Horizon cases are "partial". The claimed evasion at high energy would be a "fail" only with a controlled entropy on a genuine light-sheet, and none is given. Partial.
 
 ## Sources
 1. Hořava 2009, arXiv:0901.3775, conclusions, Eq. 4.1. **Opened** in part.
-2. Cai, Cao & Ohta 2009, arXiv:0905.0751v3. Abstract opened.
+2. Cai, Cao & Ohta 2009, arXiv:0905.0751v3. **Opened**: abstract, Secs. 1, 3 (task 3519).
 3. Berglund, Bhattacharyya & Mattingly 2012, arXiv:1202.4497. Abstract opened.
 4. Pradhan 2016, arXiv:1605.01186. Abstract opened.
 5. Wang 2017, arXiv:1701.06087 (review). Searched.

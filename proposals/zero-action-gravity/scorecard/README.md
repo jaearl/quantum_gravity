@@ -1,6 +1,6 @@
 # zero-action-gravity: the scorecard
 
-The framework `proposals/zero-action-gravity/proposal.md` (revision 4) scored against the eighteen tests in `constraints/`, from what is in the repository. Guide and verdict definitions: `project/framework-cell.md`. Each cell was written by one agent and accepted after a check by another.
+The framework `proposals/zero-action-gravity/proposal.md` (revision 6) scored against the eighteen tests in `constraints/`, from what is in the repository. Guide and verdict definitions: `project/framework-cell.md`. Each cell was written by one agent and accepted after a check by another.
 
 | Test | Verdict | What would move it next | Task |
 |---|---|---|---|

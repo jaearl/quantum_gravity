@@ -4,6 +4,8 @@
 
 How the files, papers, tests, frameworks and numbers connect, built from what the files say. `graph.json` holds all of it; `python scripts/trace.py <thing>` answers "what is this, and what depends on it?" for a test id, a file path, an arXiv id, a qg module or a number in the register.
 
+`gaps.md` lists what the project has left open: every item under a "Not done", "What would change the verdict" or "What would kill it" heading is a node of kind `question`, ranked by how much rests on it, with the tests no approach reproduces and the requirements no framework meets. Start there when looking for work or for an idea. Items under "What it changes" become `bears-on` links. `hive.json` is the same graph with its nodes as a list. It is drawn as the Knowledge graph view on the project's Hive page. A task appears on a node when it carries the label `node:<id>` (the first 35 characters of the id), for example `node:proposal:zero-action-gravity` or `node:test:gr-limit`.
+
 ```
 python scripts/trace.py newton-quantum-correction
 python scripts/trace.py 1311.2898
@@ -11,7 +13,7 @@ python scripts/trace.py proposals/zero-action-gravity/proposal.md
 python scripts/trace.py number:zag-metric-loop-g
 ```
 
-Counts: 8 approach, 25 attack, 144 cell, 21 development, 17 file, 9 note, 12 number, 617 paper, 13 proposal, 7 qg, 18 scorecard, 19 synthesis, 18 test; 2141 links.
+Counts: 8 approach, 29 attack, 144 cell, 57 development, 46 file, 27 note, 12 number, 737 paper, 31 proposal, 7 qg, 523 question, 11 requirement, 64 scorecard, 19 synthesis, 18 test; 4348 links.
 
 ## Numbers
 
@@ -20,17 +22,17 @@ Each number the project relies on in more than one file, from the register `map/
 | Number | Value | Status | Source | Stated in |
 |---|---|---|---|---|
 | `double-pulsar-ratio`: Double pulsar orbital decay, observed over predicted | 0.999963 | measurement | `constraints/gr-limit.md` | 1 file(s) |
-| `graviton-mass-bound`: Upper bound on the graviton mass from gravitational-wave dispersion | 1.92e-23 eV/c^2 | measurement, 90% credible | `constraints/graviton-mass.md` | 0 file(s) |
+| `graviton-mass-bound`: Upper bound on the graviton mass from gravitational-wave dispersion | 1.92e-23 eV/c^2 | measurement, 90% credible | `constraints/graviton-mass.md` | 1 file(s) |
 | `gw-speed-window`: Allowed fractional difference between the speeds of gravity and light, GW170817 | 3e-15, 7e-16 | measurement | `constraints/gw-speed.md` | 0 file(s) |
-| `newton-quantum-coefficient`: Coefficient of the one-loop quantum correction to Newton's potential, in units of G hbar/(c^3 r^2) | 41 /(10π) | established calculation | `constraints/newton-quantum-correction.md` | 19 file(s) |
-| `one-loop-scalar-coefficient`: One-loop R^2 counterterm coefficient for gravity with a minimally coupled scalar ('t Hooft-Veltman) | 203 /80 | established calculation | `constraints/one-loop-gravity.md` | 4 file(s) |
-| `planck-length`: Planck length | 1.616255e-35 m | CODATA 2018 | `qg/constants.py` | 4 file(s) |
-| `short-range-lambda`: Largest range of a gravitational-strength Yukawa force allowed (|alpha| = 1) | 38.6 µm | measurement, 95% confidence | `constraints/inverse-square-short-range.md` | 1 file(s) |
+| `newton-quantum-coefficient`: Coefficient of the one-loop quantum correction to Newton's potential, in units of G hbar/(c^3 r^2) | 41 /(10π) | established calculation | `constraints/newton-quantum-correction.md` | 27 file(s) |
+| `one-loop-scalar-coefficient`: One-loop R^2 counterterm coefficient for gravity with a minimally coupled scalar ('t Hooft-Veltman) | 203 /80 | established calculation | `constraints/one-loop-gravity.md` | 5 file(s) |
+| `planck-length`: Planck length | 1.616255e-35 m | CODATA 2018 | `qg/constants.py` | 5 file(s) |
+| `short-range-lambda`: Largest range of a gravitational-strength Yukawa force allowed (|alpha| = 1) | 38.6 µm | measurement, 95% confidence | `constraints/inverse-square-short-range.md` | 5 file(s) |
 | `sm-weyl-weight`: Weyl-squared weight N2 = Ns + 3 Nw + 12 Nv of the Standard Model (283) and with three right-handed neutrinos (292) | 283, 292 | computed (qg.fields.n2, tested) | `qg/fields.py` | 1 file(s) |
-| `tensor-to-scalar-bound`: Upper bound on the tensor-to-scalar ratio r at 0.05/Mpc | 0.036, 0.032, 0.034 | measurement, 95% confidence (BICEP/Keck 2021; with Planck PR4 and BAO 2022; with SPT and ACT 2025) | `constraints/tensor-modes.md` | 7 file(s) |
-| `two-loop-coefficient`: Two-loop counterterm coefficient of pure gravity (Goroff-Sagnotti, van de Ven) | 209 /1440 or /2880, by normalisation | established calculation | `constraints/two-loop-divergence.md` | 3 file(s) |
-| `zag-hidden-scalars`: Hidden minimal scalars zero-action-gravity needs beyond the Standard Model (range over g benchmarks) | 67, 110 scalars | speculative: computed in kernel_poles.py for revision 3 | `proposals/zero-action-gravity/proposal.md` | 4 file(s) |
-| `zag-metric-loop-g`: The metric's own loop g in zero-action-gravity's 1/G = (N1 - g)/(12 pi l^2): published benchmarks only, not computed for the proposal's rule | 0, 14, 16, 20, 22, 46 | speculative: benchmarks from other theories (unimodular 14 or 20, ordinary gravity 22 or 46; 16 from attack 1050) | `proposals/zero-action-gravity/proposal.md` | 18 file(s) |
+| `tensor-to-scalar-bound`: Upper bound on the tensor-to-scalar ratio r at 0.05/Mpc | 0.036, 0.032, 0.034 | measurement, 95% confidence (BICEP/Keck 2021; with Planck PR4 and BAO 2022; with SPT and ACT 2025) | `constraints/tensor-modes.md` | 16 file(s) |
+| `two-loop-coefficient`: Two-loop counterterm coefficient of pure gravity (Goroff-Sagnotti, van de Ven) | 209 /1440 or /2880, by normalisation | established calculation | `constraints/two-loop-divergence.md` | 5 file(s) |
+| `zag-hidden-scalars`: Hidden minimal scalars zero-action-gravity needs beyond the Standard Model (range over g benchmarks) | 67, 110 scalars | speculative: computed in kernel_poles.py for revision 3 | `proposals/zero-action-gravity/proposal.md` | 5 file(s) |
+| `zag-metric-loop-g`: The metric's own loop g in zero-action-gravity's 1/G = (N1 - g)/(12 pi l^2): published benchmarks only, not computed for the proposal's rule | 0, 14, 16, 20, 22, 46 | speculative: benchmarks from other theories (unimodular 14 or 20, ordinary gravity 22 or 46; 16 from attack 1050) | `proposals/zero-action-gravity/proposal.md` | 20 file(s) |
 
 No file states a registered number with a value the register doesn't list.
 
@@ -40,28 +42,31 @@ Papers by the number of files that cite them. A challenge to one of these reache
 
 | Paper | Cited by | Reading note |
 |---|---|---|
-| arXiv:1905.08669, Loll 2019, "Quantum Gravity from Causal Dynamical Triangulations: A Review" | 19 | `sources/notes/1905.08669.md` |
-| arXiv:2004.06810, Bonanno, Eichhorn, Gies, Pawlowski, Percacci, Reuter, Saueressig & Vacca 2020, "Critical reflections on asymptotically safe gravity" | 19 | `sources/notes/2004.06810.md` |
+| arXiv:1905.08669, [L] Loll 2019, "Quantum Gravity from Causal Dynamical Triangulations: A Review" | 20 | `sources/notes/1905.08669.md` |
+| arXiv:2004.06810, Bonanno, Eichhorn, Gies, Pawlowski, Percacci, Reuter, Saueressig & Vacca 2020, "Critical reflections on asymptotically safe gravity" | 20 | `sources/notes/2004.06810.md` |
 | arXiv:1903.11544, Surya 2019, "The causal set approach to quantum gravity", Living Rev. Relativ | 17 | `sources/notes/1903.11544.md` |
+| arXiv:1205.0971, Sen 2012, "Logarithmic Corrections to Schwarzschild and Other Non-extremal Black Hole Entropy in Different Dimensions", JHEP04(2013)156 | 16 | `sources/notes/1205.0971.md` |
+| arXiv:0704.0777, Green, Ooguri & Schwarz 2007, "Decoupling Supergravity from the Superstring" | 13 | - |
+| arXiv:1704.07728, Anselmi 2017, "On the quantum field theory of the gravitational interactions" | 13 | - |
 | arXiv:2604.05641, Ambjørn & Loll 2026, "Causal Dynamical Triangulations: New Lattice Theory of Quantum Gravity" | 13 | `sources/notes/2604.05641.md` |
-| arXiv:0704.0777, Green, Ooguri & Schwarz 2007, "Decoupling Supergravity from the Superstring" | 12 | - |
-| arXiv:1205.0971, Sen 2012, "Logarithmic Corrections to Schwarzschild and Other Non-extremal Black Hole Entropy in Different Dimensions", JHEP04(2013)156 | 11 | `sources/notes/1205.0971.md` |
-| arXiv:2606.21522, Eichhorn 2026, "Asymptotically safe quantum gravity and its phenomenology -- a review" | 11 | `sources/notes/2606.21522.md` |
-| arXiv:0904.0453, Jenkins 2009, "Constraints on emergent gravity" | 10 | - |
-| arXiv:1911.02967, Donoghue 2020, "A Critique of the Asymptotic Safety Program", Frontiers in Physics 8, 56 | 10 | `sources/notes/1911.02967.md` |
-| arXiv:1311.2938, McGady & Rodina 2014, "Higher-spin massless S-matrices in four-dimensions" | 9 | - |
-| arXiv:hep-th/0303185, Smolin 2003, "How far are we from the quantum theory of gravity?" | 8 | - |
-| arXiv:0908.0333, Tong 2009, "Lectures on String Theory" | 7 | - |
-| arXiv:1012.4707, Rovelli 2010, "Loop quantum gravity: the first twenty five years" | 7 | - |
-| arXiv:1711.08845, Emir Gümrükçüoğlu, Saravani & Sotiriou 2018, "Hořava Gravity after GW170817", Phys. Rev. D 97, 024032 | 7 | - |
-| arXiv:hep-th/0501114, Nicolai, Peeters & Zamaklar 2005, "Loop quantum gravity: an outside view" | 7 | - |
-| arXiv:0804.4672, Porrati 2008, "Universal Limits on Massless High-Spin Particles" | 6 | - |
-| arXiv:0901.3775, Hořava 2009, "Quantum gravity at a Lifshitz point" | 6 | - |
-| arXiv:1002.4618, Khavkine, Loll & Reska 2010, "Coupling a Point-Like Mass to Quantum Gravity" | 6 | - |
-| arXiv:1403.1622, Aslanbeigi, Saravani & Sorkin 2014, "Generalized Causal Set d'Alembertians" | 6 | - |
-| arXiv:2206.06762, Loll, Fabiano, Frattulillo & Wagner 2022, "Quantum Gravity in 30 Questions" | 6 | - |
+| arXiv:2606.21522, Eichhorn 2026, "Asymptotically safe quantum gravity and its phenomenology -- a review" | 12 | `sources/notes/2606.21522.md` |
+| arXiv:0904.0453, Jenkins 2009, "Constraints on emergent gravity" | 11 | `sources/notes/0904.0453.md` |
+| arXiv:1911.02967, Donoghue 2020, "A Critique of the Asymptotic Safety Program", Frontiers in Physics 8, 56 | 11 | `sources/notes/1911.02967.md` |
+| arXiv:hep-th/0303185, Smolin 2003, "How far are we from the quantum theory of gravity?" | 11 | `sources/notes/hep-th_0303185.md` |
+| arXiv:1311.2938, McGady & Rodina 2014, "Higher-spin massless S-matrices in four-dimensions" | 10 | `sources/notes/1311.2938.md` |
+| arXiv:1403.1622, Aslanbeigi, Saravani & Sorkin 2014, "Generalized Causal Set d'Alembertians" | 10 | `sources/notes/1403.1622.md` |
+| arXiv:1809.05037, Anselmi 2018, "Fakeons, microcausality and the classical limit of quantum gravity" | 10 | `sources/notes/1809.05037.md` |
+| arXiv:2102.04492, Dai, Laiho, Schiffer & Unmuth-Yockey 2021, "Newtonian Binding from Lattice Quantum Gravity" | 10 | - |
+| arXiv:1012.4707, Rovelli 2010, "Loop quantum gravity: the first twenty five years" | 9 | `sources/notes/1012.4707.md` |
+| arXiv:1411.6513, Belenchia, Benincasa & Liberati 2014, "Nonlocal Scalar Quantum Field Theory from Causal Sets" | 9 | `sources/notes/1411.6513.md` |
+| arXiv:2005.10293, Anselmi, Bianchi & Piva 2020, "Predictions of quantum gravity in inflationary cosmology: effects of the Weyl-squared term" | 9 | - |
+| arXiv:1002.4618, Khavkine, Loll & Reska 2010, "Coupling a Point-Like Mass to Quantum Gravity with Causal Dynamical Triangulations" | 8 | `sources/notes/1002.4618.md` |
+| arXiv:1203.2034, `proposals/zero-action-gravity/proposal.md` (revision 4; its source [14], Codello & Zanusso 2012 | 8 | - |
 
 ## Frameworks
 
-- **zero-action-gravity** (speculative): 7 attacks (4 needs-change, 3 pending); 18 of 18 scorecard cells (6 consistent, 2 not-addressed, 10 partial); 21 development files.
+- **entire-form-factor-gravity** (speculative): 0 attacks (); 12 of 18 scorecard cells (6 consistent, 4 not-addressed, 2 partial); 2 development files.
+- **fixed-point-standard-model** (speculative): 0 attacks (); 16 of 18 scorecard cells (11 consistent, 5 not-addressed); 1 development files.
+- **quadratic-gravity-fakeon** (speculative): 0 attacks (); 18 of 18 scorecard cells (5 consistent, 3 not-addressed, 10 partial); 14 development files.
+- **zero-action-gravity** (speculative): 7 attacks (4 needs-change, 3 pending); 18 of 18 scorecard cells (6 consistent, 2 not-addressed, 10 partial); 40 development files.
 

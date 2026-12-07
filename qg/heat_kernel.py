@@ -27,6 +27,18 @@ def f(x):
     x = mp.mpf(x)
     if abs(x) < mp.mpf("1e-8"):
         return 1 - x / 6
+    if x > 1000:
+        # The closed form loses digits as x grows (14% off at 1e16, overflow at 1e20: challenge by
+        # codinhood, submission 841). Large x: f = (2/x) sum_n (2n)!/(n! x^n), an asymptotic series
+        # whose smallest term, near n = x/4, is below exp(-x/4).
+        tol = mp.mpf(10) ** (-mp.mp.dps - 2)
+        term = total = mp.mpf(1)
+        n = 0
+        while term > tol * total and n < x / 4:
+            n += 1
+            term *= mp.mpf(2 * (2 * n - 1)) / x
+            total += term
+        return 2 * total / x
     r = mp.sqrt(x)
     return mp.e ** (-x / 4) * mp.sqrt(mp.pi) / r * mp.erfi(r / 2)
 

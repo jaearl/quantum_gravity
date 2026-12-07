@@ -1,0 +1,30 @@
+# Newton's law at one loop from a non-perturbative approach
+
+- status: open
+- tasks: 4364 (partial results, always open); 4372 (a claimed full solution); earlier answers to the same question are on task 756
+- tests: `constraints/newton-quantum-correction.md`
+
+## Statement
+At long distance, the potential between two masses is fixed by low-energy physics alone:
+
+V(r) = −(G m₁m₂/r) [1 + 3G(m₁+m₂)/(c²r) + (41/10π) Għ/(c³r²)]
+
+(`constraints/newton-quantum-correction.md`). Any theory whose low-energy limit is general relativity with a massless graviton must give 41/(10π). Effective field theory computes it; no non-perturbative approach (loop quantum gravity, asymptotic safety, causal dynamical triangulations, causal sets, ...) has computed it from its own dynamics. Doing so would be the first quantitative check that such an approach has the right low-energy limit beyond the classical level.
+
+## Solved when
+For one named non-perturbative approach, a calculation from that approach's own definition (not by assuming its low-energy limit is Einstein gravity plus effective field theory) yields the coefficient of Għ/(c³r²) in the static potential, with an error estimate, and the result agrees with 41/(10π) or disagrees by a stated amount. Matter loops must be included or removed consistently with the constraint entry's convention.
+
+## Where it stands
+- The survey cells for loop quantum gravity, asymptotic safety and causal dynamical triangulations report no derivation (`survey/by-test.md`, row `newton-quantum-correction`).
+- Asymptotic safety, one-loop flow: the effective average action reproduces the vacuum-polarisation part, 43/(30π) (Satz, Codello & Mazzitelli 2010, accepted submission 285 on task 756). The rest is argued, not derived. See `proposals/frg-newton-41/` and its attacks.
+- Causal dynamical triangulations: a measurement design exists (`proposals/cdt-newton-binding/`, `proposals/cdt-spherical-force/`); no measurement has been made. That is problem `cdt-two-mass-force`.
+
+## Partial results
+- `proposals/frg-newton-41/` (route in asymptotic safety; attacked).
+- `proposals/cdt-newton-binding/`, `proposals/cdt-spherical-force/` (a lattice route).
+- `proposals/zero-action-gravity/` (its static-potential gaps; `python scripts/trace.py --open test:newton-quantum-correction`).
+- [target-with-massless-matter](partial/target-with-massless-matter.md): step; the coefficient to reproduce is 41/(10π) + (9N₀/4 + 3N_½ + 12N₁)/(45π) when massless scalars, Weyl fermions or vectors are in the loop; one scalar adds 1.2%.
+- [causal-set-tree-level-term](partial/causal-set-tree-level-term.md): step; a scalar obeying the averaged four-dimensional causal-set d'Alembertian has a tree-level 1/r³ term, (√6/π) ℓ²/r² with ℓ the nonlocality length, 0.60 of the 41/(10π) term at ℓ = ℓ_P; a causal-set route must separate it.
+
+## How to contribute
+Any step of a route in one approach; a proof that a route is blocked; a source check on a paper that claims the coefficient. `python scripts/trace.py --open test:newton-quantum-correction` lists the open gaps.

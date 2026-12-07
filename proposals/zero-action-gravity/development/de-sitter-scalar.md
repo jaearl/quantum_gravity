@@ -8,13 +8,13 @@
 
 For de Sitter space with H ≪ 1/ℓ and the matter-induced action:
 
-1. **There is no free spin-0 mode below the cutoff, so nothing to grow.** A scalar perturbation of physical momentum k ≫ H obeys D₀(k²ℓ²) δR = (source), with corrections of relative order H²/k² and H²ℓ² ln(1/H²ℓ²). D₀ has no zero anywhere in the cut plane with |q| < 3, for either content (counted by the argument principle in the check block; the same count finds the known spin-2 zero at q = 1.02, which validates it). On the timelike axis |D₀| ≥ 0.81 (70 scalars) and ≥ 0.49 (Higgs ξ = −2.15).
+1. **There is no free spin-0 mode below the cutoff, so nothing to grow.** A scalar perturbation of physical momentum k ≫ H obeys D₀(k²ℓ²) δR = (source), with corrections of relative order H²/k² and H²ℓ² ln(1/H²ℓ²). D₀ has no zero anywhere in the cut plane with |q| < 3, for either content (counted by the argument principle in the check block; the same count finds the known spin-2 zero at q = 1.02, which validates it). On the timelike axis |D₀| ≥ 0.81 (70 scalars) and ≥ 0.48 (Higgs ξ = −2.15).
 2. **At the scale of the background the induced R² term has the Starobinsky sign, for any content.** Only scalars feed its logarithm, with weight S = Σ(1 − 6ξ)² ≥ 0. The effective scalar mass on de Sitter is
 
 $$M_H^2=\frac{2(N_1-g)}{S\,\ell^2\ln(1/H^2\ell^2)} ,$$
 
 positive, and far above H: M_H ℓ = 0.075 (70 scalars) and 0.019 (ξ) for today's H; 0.24 and 0.061 for Hℓ = 10⁻⁶. The f(R) stability condition f′/f″ > R holds by a factor above 10¹¹⁷ today.
-3. **The background is shifted, unobservably.** The logarithm adds −(S/(12(N₁ − g))) ℓ²R² to the trace equation: H² = Λ/3 − (S/(N₁ − g)) ℓ²H⁴, a relative change 1.3 (Hℓ)² (20 (Hℓ)² for ξ), 10⁻¹²² today. Λ is an integration constant, so this only relabels it.
+3. **The background is shifted, unobservably.** The logarithm adds −(S/(12(N₁ − g))) ℓ²R² to the trace equation: H² = Λ/3 − (S/(N₁ − g)) ℓ²H⁴, a relative change 1.3 (Hℓ)² (20 (Hℓ)² for ξ), 3 × 10⁻¹²² today (4 × 10⁻¹²¹ for ξ). Λ is an integration constant, so this only relabels it.
 4. **The ξ content has a broad spin-0 resonance** at timelike q ≈ 0.02 (mass 0.14/ℓ), where Re D₀ = 0 and Im D₀ = 0.6: it decays into matter pairs and does not grow.
 
 **Requirement 5 stays "partly"**: this removes "that de Sitter is stable (spin-0 perturbations)" and "the sign of the R² rescaling" from its undone list, at linear order and H ≪ 1/ℓ. No cell moves.
@@ -126,6 +126,8 @@ for al, R0 in ((0.638, 1e-4), (9.758, 1e-6)):
 ## Review notes
 
 1. (Coordinator, 5 December 2026.) Filed with two corrections: `cosmological-constant` is partial (since task 3147), not consistent; `static-potential.md` is accepted, not pending. Step 4's trace equation f′R − 2f + 3□f′ = 8πGT + constant, its linearisation and m² = (f′ − R̄f″)/(3f″) agree with the standard f(R) results, here obtained in the framework's variables. The check block passes the project checker.
+
+2. (Coordinator, 5 December 2026; independent audit.) The scalaron sign, M_H², the mass formula with the logarithm's R-dependence, the zero counts (none for D₀ with |q| < 9) and the resonance at 0.139/ℓ recompute. Corrected: Result 3's "10⁻¹²² today" holds for 70 scalars (2.8 × 10⁻¹²²); for ξ it is 4.2 × 10⁻¹²¹. The minimum of |D₀| for ξ is 0.484, as the check block asserts.
 
 ## Sources
 
