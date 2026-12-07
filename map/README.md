@@ -13,7 +13,7 @@ python scripts/trace.py proposals/zero-action-gravity/proposal.md
 python scripts/trace.py number:zag-metric-loop-g
 ```
 
-Counts: 8 approach, 29 attack, 144 cell, 56 development, 45 file, 23 note, 12 number, 735 paper, 31 proposal, 7 qg, 516 question, 11 requirement, 64 scorecard, 19 synthesis, 18 test; 4296 links.
+Counts: 8 approach, 29 attack, 144 cell, 56 development, 45 file, 24 note, 12 number, 735 paper, 31 proposal, 7 qg, 516 question, 11 requirement, 64 scorecard, 19 synthesis, 18 test; 4301 links.
 
 ## Numbers
 
@@ -26,7 +26,7 @@ Each number the project relies on in more than one file, from the register `map/
 | `gw-speed-window`: Allowed fractional difference between the speeds of gravity and light, GW170817 | 3e-15, 7e-16 | measurement | `constraints/gw-speed.md` | 0 file(s) |
 | `newton-quantum-coefficient`: Coefficient of the one-loop quantum correction to Newton's potential, in units of G hbar/(c^3 r^2) | 41 /(10π) | established calculation | `constraints/newton-quantum-correction.md` | 27 file(s) |
 | `one-loop-scalar-coefficient`: One-loop R^2 counterterm coefficient for gravity with a minimally coupled scalar ('t Hooft-Veltman) | 203 /80 | established calculation | `constraints/one-loop-gravity.md` | 5 file(s) |
-| `planck-length`: Planck length | 1.616255e-35 m | CODATA 2018 | `qg/constants.py` | 4 file(s) |
+| `planck-length`: Planck length | 1.616255e-35 m | CODATA 2018 | `qg/constants.py` | 5 file(s) |
 | `short-range-lambda`: Largest range of a gravitational-strength Yukawa force allowed (|alpha| = 1) | 38.6 µm | measurement, 95% confidence | `constraints/inverse-square-short-range.md` | 5 file(s) |
 | `sm-weyl-weight`: Weyl-squared weight N2 = Ns + 3 Nw + 12 Nv of the Standard Model (283) and with three right-handed neutrinos (292) | 283, 292 | computed (qg.fields.n2, tested) | `qg/fields.py` | 1 file(s) |
 | `tensor-to-scalar-bound`: Upper bound on the tensor-to-scalar ratio r at 0.05/Mpc | 0.036, 0.032, 0.034 | measurement, 95% confidence (BICEP/Keck 2021; with Planck PR4 and BAO 2022; with SPT and ACT 2025) | `constraints/tensor-modes.md` | 16 file(s) |
