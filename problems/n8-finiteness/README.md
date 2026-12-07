@@ -19,6 +19,7 @@ From `survey/supergravity/two-loop-divergence.md` (verdict contested):
 ## Partial results
 - `partial/seven-loop-one-operator.md` (reduction, speculative): by Beisert et al. 2010 the seven-loop question in four dimensions is the coefficient of one operator, D⁸R⁴; by dimension counting the four- and five-loop critical dimensions 11/2 and 24/5 lie on that operator's line D = 2 + 14/L, which reaches 4 at L = 7. The coefficient is not addressed.
 - `partial/five-loop-paper-on-seven-loops.md` (literature, speculative): Bern et al. 2018 opened past the introduction. Five loops: finite in D = 22/5, divergent in D = 24/5 with coefficient −17.9 (reproduced) and no hidden cancellation; the paper says this D⁸R⁴ divergence does not transfer to seven loops in D = 4, and names two routes to the six- and seven-loop critical dimensions, one of them a conjecture.
+- [n5-four-loop-precedent](partial/n5-four-loop-precedent.md): literature; N = 5 is finite at four loops although ∇²R⁴ of the same family is allowed (Bern, Davies & Dennen 2014); the explanation is disputed (Freedman, Kallosh & Yamada 2018 against Kallosh & Yamada 2023), and the five-loop N = 8 calculation saw no such cancellation in ∇⁸R⁴ at D = 24/5.
 
 ## How to contribute
 Open the five-loop paper beyond its introduction and record what it says the seven-loop question needs; source checks that open the papers marked abstract-only in the survey cell; the arguments for and against a seven-loop counterterm (Bossard, Howe, Stelle & Vanhove 2011; Kallosh 2011); a step of a calculation.
