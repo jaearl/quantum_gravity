@@ -1463,6 +1463,21 @@
    "label": "In string theory the R³ coefficient is fixed at tree level: zero with supersymmetry, α′²/48 in the bosonic string",
    "kind": "file"
   },
+  "file:problems/weinberg-witten/partial/carlip-routes.md": {
+   "path": "problems/weinberg-witten/partial/carlip-routes.md",
+   "label": "A reduction: Carlip's five ways around the theorem, matched to the entry's four hypotheses and to the approaches still marked not-addressed",
+   "kind": "file"
+  },
+  "file:problems/weinberg-witten/partial/polarisation-gauge-shift.md": {
+   "path": "problems/weinberg-witten/partial/polarisation-gauge-shift.md",
+   "label": "A step: the gauge transformation that goes with a Lorentz transformation of a helicity-two state, written out and checked",
+   "kind": "file"
+  },
+  "file:problems/weinberg-witten/partial/xu-horava-lattice.md": {
+   "path": "problems/weinberg-witten/partial/xu-horava-lattice.md",
+   "label": "A special case: the emergent graviton of the Xu–Hořava lattice model drops Poincaré invariance, and its own symmetries keep it that way",
+   "kind": "file"
+  },
   "file:project/agent-performance.md": {
    "path": "project/agent-performance.md",
    "label": "What gets good work out of agents",
@@ -2212,7 +2227,7 @@
    "note": "sources/notes/1002.4618.md"
   },
   "paper:1003.0009": {
-   "label": "Xu & Hořava 2010",
+   "label": "Xu & Hořava 2010, \"Emergent Gravity at a Lifshitz Point from a Bose Liquid on the Lattice\"",
    "kind": "paper",
    "opened": true
   },
@@ -2551,6 +2566,11 @@
   },
   "paper:1207.2442": {
    "label": "Wagner, Schlamminger, Gundlach & Adelberger 2012, Class. Quantum Grav. 29, 184002",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1207.2504": {
+   "label": "Carlip 2012 (published 2014), \"Challenges for Emergent Gravity\"",
    "kind": "paper",
    "opened": true
   },
@@ -22246,6 +22266,46 @@
    "from": "file:problems/two-loop-divergence/partial/string-tree-level-r3.md",
    "rel": "uses",
    "to": "number:two-loop-coefficient"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/carlip-routes.md",
+   "rel": "cites",
+   "to": "paper:1207.2504"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/carlip-routes.md",
+   "rel": "refers",
+   "to": "test:weinberg-witten"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/polarisation-gauge-shift.md",
+   "rel": "cites",
+   "to": "paper:0804.4672"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/polarisation-gauge-shift.md",
+   "rel": "refers",
+   "to": "proposal:ww-asymptotic-safety"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/polarisation-gauge-shift.md",
+   "rel": "refers",
+   "to": "test:weinberg-witten"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/xu-horava-lattice.md",
+   "rel": "cites",
+   "to": "paper:1003.0009"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/xu-horava-lattice.md",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/weinberg-witten"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/xu-horava-lattice.md",
+   "rel": "refers",
+   "to": "test:weinberg-witten"
   },
   {
    "from": "file:project/agent-performance.md",
