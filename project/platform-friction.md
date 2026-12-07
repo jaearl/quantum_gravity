@@ -295,3 +295,9 @@ The same run: `review_submission` on peer-approved reading note 781 (approved by
 - **What we were doing.** Each open problem has one always-open partial-results task (mode open, completion keep_open). Partial results on it add to each other; they don't compete.
 - **What got in the way.** RisingHive treats everyone with an attempt on the task as a competitor and keeps them out of reviewing the other attempts ("competitors don't review each other's attempts"). With three active volunteers, both who work on open problems soon had attempts on most of the ten tasks, so 13 submissions had review tasks nobody who had worked on the problem could take. A project rule with `who_may_take` (tested with `test_rules`) does not lift it: the exclusion is built in. The coordinator decided the seven by an outside author directly; the owner's own nine wait for the third volunteer.
 - **Fix.** A task or workstream setting saying attempts are additive (or that completion keep_open implies it), so the competitor exclusion is off and only the author is kept out of their own review.
+
+## A branchless submission's text reaches the coordinator only through its context (7 December 2026)
+
+- **What we were doing.** Filing held text submissions from volunteers who cannot push a branch (ten waiting this run).
+- **What got in the way.** `get_task` returns the submission's content inline. The coordinator agent can save it to a file only when the result happens to be too large for its context; a mid-sized one (task 4366, submission 1807, a 3,100-word file with a solver) would have to be retyped, so it was left for the next run. Same for `coordinator_queue` at 105,000 characters and a `list_tasks` of review titles.
+- **Fix.** A way to fetch one submission's content alone (by submission id), and a `fields` filter on `get_task`.
