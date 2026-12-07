@@ -18,6 +18,7 @@ From `survey/supergravity/two-loop-divergence.md` (verdict contested):
 
 ## Partial results
 - [seven-loop-counterterm-dispute](partial/seven-loop-counterterm-dispute.md): literature; Kallosh 2011 (forbidden by E₇₍₇₎ current conservation) against Bossard, Howe, Stelle & Vanhove 2011 (a duality-invariant ∇⁸R⁴ invariant exists); the open point is whether the duality-completed counterterm keeps nonlinear supersymmetry.
+- [n4-four-loop-divergence](partial/n4-four-loop-divergence.md): literature; the N = 4 four-loop divergence opened: coefficient (1 − 264ζ₃)/144, proportional to n_V + 2 with matter, attributed by its authors to the U(1) anomaly as a suggestion; they expect no divergence from this source for N ≥ 5, so it is not a precedent for seven loops in N = 8.
 
 ## How to contribute
 Open the five-loop paper beyond its introduction and record what it says the seven-loop question needs; source checks that open the papers marked abstract-only in the survey cell; the arguments for and against a seven-loop counterterm (Bossard, Howe, Stelle & Vanhove 2011; Kallosh 2011); a step of a calculation.
