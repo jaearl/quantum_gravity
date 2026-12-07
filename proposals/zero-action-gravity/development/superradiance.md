@@ -13,7 +13,7 @@
 
 4. **Supermassive holes: published exclusions** [D, Table 4], from mass-spin measurements: 5.5 × 10⁻²⁰ to 1.3 × 10⁻¹⁶ eV and 2.5 × 10⁻²¹ to 1.2 × 10⁻²⁰ eV. M87's mass and spin add 2.9 to 4.6 × 10⁻²¹ eV, inside the second range. The same table lists null continuous-wave and background searches, 1.2 × 10⁻¹³ to 2.5 × 10⁻¹² eV in pieces, also inside item 1's range.
 
-5. **Combined with the hidden-scalars note** (task 3135, `development/hidden-scalars.md`, on branch task/3135; overclosure above about 4 × 10⁻¹² eV at H_I = 4.7 × 10¹³ GeV):
+5. **Combined with the hidden-scalars note** (task 3135, `development/hidden-scalars.md`, on branch task/3135; overclosure above about 4 × 10⁻¹² eV at H_I = 4.7 × 10¹³ GeV, a threshold `isocurvature.md` raises to 2 to 5 × 10⁻¹¹ eV; the rows below keep the earlier boundary. Up to 2 × 10⁻¹¹ eV superradiance excludes the mass anyway, and from there to the new threshold isocurvature does at this H_I, by `isocurvature.md` Result 3):
 
 | Mass of a hidden scalar | Inflation at its upper bound (H_I ≈ 5 × 10¹³ GeV) | Low-scale inflation (H_I ≲ 10⁷ GeV) |
 |---|---|---|
@@ -21,9 +21,9 @@
 | 2 × 10⁻¹¹ eV < m < H_I | excluded (overclosure) | allowed |
 | 4 × 10⁻¹² to 2 × 10⁻¹¹ eV | excluded (superradiance and overclosure) | excluded (superradiance) |
 | 3.8 × 10⁻¹⁴ to 4 × 10⁻¹² eV | excluded (superradiance only; 6 × 10⁻¹³ upward from [A], below that from [D] at 1σ) | excluded (superradiance) |
-| 1.3 × 10⁻¹⁶ to 3.8 × 10⁻¹⁴ eV | allowed (isocurvature not settled) | allowed |
+| 1.3 × 10⁻¹⁶ to 3.8 × 10⁻¹⁴ eV | excluded (isocurvature) for H_I > 1.8 × 10¹³ GeV (r > 0.005); partly open below that, wholly open only for H_I < 4.6 × 10¹² GeV (r < 3.4 × 10⁻⁴) (`isocurvature.md`) | allowed |
 | 5.5 × 10⁻²⁰ to 1.3 × 10⁻¹⁶ eV | excluded (supermassive, [D]) | excluded (supermassive, [D]) |
-| 1.2 × 10⁻²⁰ to 5.5 × 10⁻²⁰ eV | allowed (isocurvature not settled) | allowed |
+| 1.2 × 10⁻²⁰ to 5.5 × 10⁻²⁰ eV | allowed (isocurvature never closes it: that would need r > 0.24; `isocurvature.md`) | allowed |
 | 2.5 × 10⁻²¹ to 1.2 × 10⁻²⁰ eV | excluded (supermassive, [D]) | excluded (supermassive, [D]) |
 | below 2.5 × 10⁻²¹ eV | not covered by superradiance | not covered |
 
@@ -82,13 +82,15 @@ assert 0.03 < math.log(70) / 100 < 0.05
 - The upper end of [D]'s stellar range, printed "2 × 3.4 × 10⁻¹¹" on ar5iv, not checked against the journal version.
 - Fuzzy-dark-matter and other cosmological limits below 10⁻²⁰ eV.
 - Cloud interactions and level mixing among 70 species (step 3, assumed).
-- The isocurvature limit below 6 × 10⁻¹³ eV (open in `hidden-scalars.md`).
+- (Done since: the isocurvature limit, in `development/isocurvature.md`: m > 2.5 to 6.3 × 10⁻¹⁸ eV × (4.7 × 10¹³ GeV/H_I)⁴ is excluded.)
 - How [A]'s exclusion was derived (the spin data and ages used): its Sec. IV was read only in summary.
 - [E]'s Eq. 57 (the number of quanta to spin a hole down) was read only in a summary; the "of order 10² e-foldings" also follows the reviewer's reading.
 
 ## Review notes
 
 1. (Coordinator, 5 December 2026.) `hidden-scalars.md` Step 4 is now evaluated (correction of submission 804): with Planck's β_iso < 0.038 and N_pre = 60, isocurvature closes the light range above about 3.5 × 10⁻¹⁹ eV at the highest H_I, illustratively. In the high-scale column, "allowed (isocurvature not settled)" for 1.3 × 10⁻¹⁶ to 3.8 × 10⁻¹⁴ eV then reads excluded (isocurvature, illustrative); 1.2 to 5.5 × 10⁻²⁰ eV and below 2.5 × 10⁻²¹ eV survive.
+
+2. (Task 3356, 7 December 2026, from `development/isocurvature.md`.) "Isocurvature not settled" in Result 5 is replaced by that file's table: the window 1.3 × 10⁻¹⁶ to 3.8 × 10⁻¹⁴ eV is closed for H_I > 1.8 × 10¹³ GeV, partly open below that and whole only for H_I < 4.6 × 10¹² GeV; 1.2 to 5.5 × 10⁻²⁰ eV and masses below 2.5 × 10⁻²¹ eV stay open at every allowed H_I. The row "2 × 10⁻¹¹ eV < m < H_I, excluded (overclosure)" keeps the earlier overclosure boundary; with the new threshold (up to 5 × 10⁻¹¹ eV) the stretch from 2 × 10⁻¹¹ eV to it is excluded at the highest H_I by isocurvature instead, so the row's verdict stands. Review note 1's "3.5 × 10⁻¹⁹ eV, illustratively" is superseded by 2.5 to 6.3 × 10⁻¹⁸ eV. No band of this file's own (items 1 to 4) changes.
 
 ## Sources
 
