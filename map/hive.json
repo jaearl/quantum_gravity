@@ -1602,6 +1602,18 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/gravitational-entanglement/partial/who-predicts-what.md",
+   "path": "problems/gravitational-entanglement/partial/who-predicts-what.md",
+   "label": "Who predicts what in the two-mass experiment, and what the \"no entanglement\" theories predict instead",
+   "kind": "file"
+  },
+  {
+   "id": "file:problems/log-correction/partial/lqg-values-two-ensembles.md",
+   "path": "problems/log-correction/partial/lqg-values-two-ensembles.md",
+   "label": "Loop quantum gravity's −½ ln A and −3/2 ln A are one count in two ensembles; both miss the Euclidean value by the same 167/90 ln A",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/log-correction/partial/sen-coefficient-by-size.md",
    "path": "problems/log-correction/partial/sen-coefficient-by-size.md",
    "label": "Sen's coefficient for pure gravity and for the Standard Model, by the size of the hole",
@@ -2805,6 +2817,12 @@
    "opened": true
   },
   {
+   "id": "paper:1107.4605",
+   "label": "Mitra 2011, \"Area law for black hole entropy in the SU(2) quantum geometry approach\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1108.4686",
    "label": "Carlip & Grumiller 2011, \"Lower bound on the spectral dimension near a black hole\"",
    "kind": "paper",
@@ -3220,6 +3238,12 @@
    "label": "Gupta, Harikumar, Jurić, Meljanac & Samsarov 2013, \"Effects of Noncommutativity on the Black Hole Entropy\"",
    "kind": "paper",
    "opened": false
+  },
+  {
+   "id": "paper:1401.0946",
+   "label": "Kafri, Taylor & Milburn 2014, \"A classical channel model for gravitational decoherence\"",
+   "kind": "paper",
+   "opened": true
   },
   {
    "id": "paper:1402.3252",
@@ -4059,6 +4083,12 @@
    "opened": true
   },
   {
+   "id": "paper:1803.09124",
+   "label": "Marletto & Vedral 2018, \"When can gravity path-entangle two spatially superposed masses?\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1804.00012",
    "label": "Eichhorn, Labus, Pawlowski & Reichert 2018",
    "kind": "paper",
@@ -4171,6 +4201,12 @@
    "label": "Pacilio & Brito 2018, \"Quasinormal modes of weakly charged Einstein-Maxwell-dilaton black holes\"",
    "kind": "paper",
    "opened": false
+  },
+  {
+   "id": "paper:1808.05842",
+   "label": "Christodoulou & Rovelli 2018, \"On the possibility of laboratory evidence for quantum superposition of geometries\"",
+   "kind": "paper",
+   "opened": true
   },
   {
    "id": "paper:1808.08962",
@@ -4788,6 +4824,12 @@
    "label": "Pourhassan 2022, \"Resolving the information loss paradox from the five-dimensional minimal supergravity black hole\"",
    "kind": "paper",
    "opened": false
+  },
+  {
+   "id": "paper:2203.01982",
+   "label": "Oppenheim, Sparaciari, Šoda & Weller-Davies 2022, \"Gravitationally induced decoherence vs space-time diffusion: testing the quantum nature of gravity\"",
+   "kind": "paper",
+   "opened": true
   },
   {
    "id": "paper:2203.02516",
@@ -14825,6 +14867,11 @@
   {
    "from": "cell:causal-sets/gw-speed",
    "rel": "cites",
+   "to": "paper:1411.6513"
+  },
+  {
+   "from": "cell:causal-sets/gw-speed",
+   "rel": "cites",
    "to": "paper:1903.11544"
   },
   {
@@ -14836,6 +14883,11 @@
    "from": "cell:causal-sets/gw-speed",
    "rel": "cites",
    "to": "paper:gr-qc/0605006"
+  },
+  {
+   "from": "cell:causal-sets/gw-speed",
+   "rel": "cites",
+   "to": "paper:gr-qc/0703099"
   },
   {
    "from": "cell:causal-sets/gw-speed",
@@ -14990,6 +15042,16 @@
   {
    "from": "cell:causal-sets/lorentz-violation-photons",
    "rel": "cites",
+   "to": "paper:1403.1622"
+  },
+  {
+   "from": "cell:causal-sets/lorentz-violation-photons",
+   "rel": "cites",
+   "to": "paper:1411.6513"
+  },
+  {
+   "from": "cell:causal-sets/lorentz-violation-photons",
+   "rel": "cites",
    "to": "paper:astro-ph/0607485"
   },
   {
@@ -15001,6 +15063,11 @@
    "from": "cell:causal-sets/lorentz-violation-photons",
    "rel": "cites",
    "to": "paper:gr-qc/0605006"
+  },
+  {
+   "from": "cell:causal-sets/lorentz-violation-photons",
+   "rel": "cites",
+   "to": "paper:gr-qc/0703099"
   },
   {
    "from": "cell:causal-sets/lorentz-violation-photons",
@@ -23121,6 +23188,46 @@
    "from": "file:problems/gravitational-entanglement/partial/departure-from-newtonian-rate.md",
    "rel": "uses",
    "to": "number:newton-quantum-coefficient"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/who-predicts-what.md",
+   "rel": "cites",
+   "to": "paper:1401.0946"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/who-predicts-what.md",
+   "rel": "cites",
+   "to": "paper:1803.09124"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/who-predicts-what.md",
+   "rel": "cites",
+   "to": "paper:1808.05842"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/who-predicts-what.md",
+   "rel": "cites",
+   "to": "paper:2203.01982"
+  },
+  {
+   "from": "file:problems/log-correction/partial/lqg-values-two-ensembles.md",
+   "rel": "cites",
+   "to": "paper:0906.4529"
+  },
+  {
+   "from": "file:problems/log-correction/partial/lqg-values-two-ensembles.md",
+   "rel": "cites",
+   "to": "paper:1107.4605"
+  },
+  {
+   "from": "file:problems/log-correction/partial/lqg-values-two-ensembles.md",
+   "rel": "cites",
+   "to": "paper:1205.0971"
+  },
+  {
+   "from": "file:problems/log-correction/partial/lqg-values-two-ensembles.md",
+   "rel": "cites",
+   "to": "paper:gr-qc/0407052"
   },
   {
    "from": "file:problems/log-correction/partial/sen-coefficient-by-size.md",
