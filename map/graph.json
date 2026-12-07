@@ -4369,7 +4369,7 @@
   "paper:2305.07595": {
    "label": "de Brito, Eichhorn & Fausten 2023, \"Towards a bound on the Higgs mass in causal set quantum gravity\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:2305.18192": {
    "label": "Garcia-Chung et al. 2023, \"Constraining the quantum gravity polymer scale using LIGO data\"",
