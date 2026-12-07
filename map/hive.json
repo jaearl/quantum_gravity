@@ -1452,6 +1452,12 @@
    "kind": "development"
   },
   {
+   "id": "development:zero-action-gravity/horizon-energy-width",
+   "path": "proposals/zero-action-gravity/development/horizon-energy-width.md",
+   "label": "zero-action-gravity: the width of the horizon-energy distribution, sector by sector, if the sectors are independent",
+   "kind": "development"
+  },
+  {
    "id": "development:zero-action-gravity/horizon-lattice",
    "path": "proposals/zero-action-gravity/development/horizon-lattice.md",
    "label": "zero-action-gravity: the horizon moments on a lattice: every cutoff ratio is a state, Var(H) = S fails by a constant per mode, and the two contents' widths are 4 to 7 and 10 to 24",
@@ -8000,6 +8006,24 @@
    "path": "proposals/zero-action-gravity/development/higgs-xi-free-fall.md",
    "section": "What was tried and not done",
    "text": "The project checker was not run; the block runs in my own script."
+  },
+  {
+   "id": "question:development:zero-action-gravity/horizon-energy-width#1",
+   "label": "Not done: the edge sector's partition function from [2]'s longer companion paper; the metric's sector; rotation; the dependence of N′ on the regulator beyond...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/horizon-energy-width.md",
+   "section": "What was tried and not done",
+   "text": "Not done: the edge sector's partition function from [2]'s longer companion paper; the metric's sector; rotation; the dependence of N′ on the regulator beyond the two cases; any covariance between sectors."
+  },
+  {
+   "id": "question:development:zero-action-gravity/horizon-energy-width#2",
+   "label": "Not checked: whether [1]'s factor is corrected in the published version (Nucl. Phys. B); only the arXiv source was read.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/horizon-energy-width.md",
+   "section": "What was tried and not done",
+   "text": "Not checked: whether [1]'s factor is corrected in the published version (Nucl. Phys. B); only the arXiv source was read."
   },
   {
    "id": "question:development:zero-action-gravity/induced-r3#1",
@@ -21654,6 +21678,56 @@
    "to": "test:equivalence-principle"
   },
   {
+   "from": "development:zero-action-gravity/horizon-energy-width",
+   "rel": "bears-on",
+   "to": "requirement:7"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-energy-width",
+   "rel": "bears-on",
+   "to": "test:bh-entropy"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-energy-width",
+   "rel": "cites",
+   "to": "paper:1412.1895"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-energy-width",
+   "rel": "cites",
+   "to": "paper:hep-th/9703178"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-energy-width",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-energy-width",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/horizon-energy-width#1"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-energy-width",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/horizon-energy-width#2"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-energy-width",
+   "rel": "refers",
+   "to": "proposal:horizon-states-induced"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-energy-width",
+   "rel": "refers",
+   "to": "test:bh-entropy"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-lattice",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/horizon-energy-width"
+  },
+  {
    "from": "development:zero-action-gravity/horizon-lattice",
    "rel": "bears-on",
    "to": "requirement:7"
@@ -27105,6 +27179,16 @@
   },
   {
    "from": "question:development:zero-action-gravity/higgs-xi-free-fall#5",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/horizon-energy-width#1",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/horizon-energy-width#2",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
   },
