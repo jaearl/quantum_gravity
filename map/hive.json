@@ -1632,6 +1632,12 @@
    "kind": "development"
   },
   {
+   "id": "file:problems/cdt-two-mass-force/partial/binding-method-tests-an-exponent.md",
+   "path": "problems/cdt-two-mass-force/partial/binding-method-tests-an-exponent.md",
+   "label": "The binding-energy method tests the 1/r law only through a mass exponent: what the 1996 table shows and what the 2021 exponent constrains",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/cdt-two-mass-force/partial/exact-curve-for-the-binding-ratio.md",
    "path": "problems/cdt-two-mass-force/partial/exact-curve-for-the-binding-ratio.md",
    "label": "The curve the binding ratio follows for exact Newtonian attraction: what the three-parameter fit returns on a short lattice, and a short-distance form that measures G and the power of 1/r",
@@ -4808,6 +4814,12 @@
    "opened": false
   },
   {
+   "id": "paper:2101.01028",
+   "label": "Smit 2021, \"Three models of non-perturbative quantum-gravitational binding\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:2102.02217",
    "label": "Bonanno, Denz, Pawlowski & Reichert 2021, \"Reconstructing the graviton\"",
    "kind": "paper",
@@ -6166,7 +6178,7 @@
   },
   {
    "id": "paper:hep-lat/9604023",
-   "label": "de Bakker & Smit 1996, \"Gravitational binding in 4D dynamical triangulation\"",
+   "label": "de Bakker & Smit 1996, \"Gravitational binding in 4D dynamical triangulation\", Nucl. Phys. B 484, 476 (1997)",
    "kind": "paper",
    "opened": true
   },
@@ -23827,6 +23839,21 @@
    "from": "development:zero-action-gravity/weak-field-classical",
    "rel": "uses",
    "to": "number:double-pulsar-ratio"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/binding-method-tests-an-exponent.md",
+   "rel": "cites",
+   "to": "paper:2101.01028"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/binding-method-tests-an-exponent.md",
+   "rel": "cites",
+   "to": "paper:2102.04492"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/binding-method-tests-an-exponent.md",
+   "rel": "cites",
+   "to": "paper:hep-lat/9604023"
   },
   {
    "from": "file:problems/cdt-two-mass-force/partial/exact-curve-for-the-binding-ratio.md",
