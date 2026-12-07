@@ -1388,6 +1388,16 @@
    "label": "zero-action-gravity: β, the other post-Newtonian parameters and orbital decay at leading order",
    "kind": "development"
   },
+  "file:problems/cdt-two-mass-force/partial/exact-curve-for-the-binding-ratio.md": {
+   "path": "problems/cdt-two-mass-force/partial/exact-curve-for-the-binding-ratio.md",
+   "label": "The curve the binding ratio follows for exact Newtonian attraction: what the three-parameter fit returns on a short lattice, and a short-distance form that measures G and the power of 1/r",
+   "kind": "file"
+  },
+  "file:problems/cdt-two-mass-force/partial/free-particle-controls.md": {
+   "path": "problems/cdt-two-mass-force/partial/free-particle-controls.md",
+   "label": "Free particles give a positive \"binding energy\": the estimator on regular lattices and on two-dimensional causal triangulations",
+   "kind": "file"
+  },
   "file:problems/gravitational-entanglement/partial/departure-from-newtonian-rate.md": {
    "path": "problems/gravitational-entanglement/partial/departure-from-newtonian-rate.md",
    "label": "How far a quantised-gravity prediction can depart from the Newtonian rate in the two-mass experiment",
@@ -5115,6 +5125,11 @@
   },
   "paper:gr-qc/9912119": {
    "label": "Wald 2001, \"The Thermodynamics of Black Holes\", Living Rev. Relativ",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:hep-lat/9604023": {
+   "label": "de Bakker & Smit 1996, \"Gravitational binding in 4D dynamical triangulation\"",
    "kind": "paper",
    "opened": true
   },
@@ -21891,6 +21906,36 @@
    "from": "development:zero-action-gravity/weak-field-classical",
    "rel": "uses",
    "to": "number:double-pulsar-ratio"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/exact-curve-for-the-binding-ratio.md",
+   "rel": "cites",
+   "to": "paper:2102.04492"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/exact-curve-for-the-binding-ratio.md",
+   "rel": "cites",
+   "to": "paper:hep-lat/9604023"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/exact-curve-for-the-binding-ratio.md",
+   "rel": "refers",
+   "to": "proposal:cdt-newton-binding"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/free-particle-controls.md",
+   "rel": "cites",
+   "to": "paper:2102.04492"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/free-particle-controls.md",
+   "rel": "cites",
+   "to": "paper:hep-lat/9604023"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/free-particle-controls.md",
+   "rel": "refers",
+   "to": "proposal:cdt-newton-binding"
   },
   {
    "from": "file:problems/gravitational-entanglement/partial/departure-from-newtonian-rate.md",
