@@ -120,7 +120,9 @@ Hr = [c / sqrt(x) * 5e10 for x in (2.32, 2.38)]
 rr = [2 * h ** 2 / (pi ** 2 * MP ** 2 * 2.1e-9) for h in Hr]
 assert abs(Hr[0] / 1.77e8 - 1) < 0.005 and abs(Hr[1] / 1.75e8 - 1) < 0.005
 assert abs(rr[0] / 5.1e-13 - 1) < 0.02 and abs(rr[1] / 5.0e-13 - 1) < 0.02
-assert abs(c / sqrt(2.32) - 0.00354) < 1e-5 and 0.035 < 1 - Hr[0] / H < 1 - Hr[1] / H < 0.051
+assert abs(c / sqrt(2.32) - 0.00354) < 1e-5
+Hx = [c / sqrt(-(1 / 6 + (x - 1 / 6) * hi)) * 5e10 for x in (-2.8, -5.4)]   # pending thresholds
+assert abs(Hx[0] / 1.55e8 - 1) < 0.01 and abs(Hx[1] / 1.1e8 - 1) < 0.03 and 0.035 < 1 - Hr[0] / H < 1 - Hr[1] / H < 0.051
 assert abs(0.005 / sqrt(2.15) * 4.64e10 / 1.6e8 - 1) < 0.02
 assert abs(sqrt(12 * 2.15 / 0.01) - 50.8) < 0.1 and abs(sqrt(12 * 2.15 / 0.1) - 16.1) < 0.1
 # Steps 5, 6
@@ -144,7 +146,7 @@ assert 1.8e-9 < (2.15 / 49000) ** 2 < 2.0e-9
 
 ## What was tried and not done
 
-- Tried: both neutrino cases at g = 14, 16, 20, 46; the collider number, Joti et al.'s coefficient and the running to the barrier scale recomputed; the running factor compared with [2].
+- Caveat: −2.147 uses the frozen g = 16. Pending files (`g-dressing.md`, `metric-form-factor.md`) find ξ(1/ℓ) below −2.6 to −2.8, or −2.2 to −5.4; run to the barrier, −2.8 gives H < 1.55 × 10⁸ GeV and −5.4 gives 1.1 × 10⁸ GeV.
 - Not done: the tree-unitarity scale ~M_P/|ξ| (near 1/ℓ here); reheating with ξ < 0 at low H; Espinosa et al.'s bound (arXiv:1505.04825, not opened; see Step 4); two-loop running; the top-mass dependence of h_cr, larger than the running's effect.
 - `scripts/run_checks.py` passes on this file.
 
