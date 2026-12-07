@@ -2028,6 +2028,12 @@
    "kind": "note"
   },
   {
+   "id": "note:gr-qc_0703099",
+   "path": "sources/notes/gr-qc_0703099.md",
+   "label": "Does Locality Fail at Intermediate Length-Scales",
+   "kind": "note"
+  },
+  {
    "id": "note:hep-ph_0008116",
    "path": "sources/notes/hep-ph_0008116.md",
    "label": "Couplings of a Light Dilaton and Violations of the Equivalence Principle",
@@ -6053,7 +6059,8 @@
    "id": "paper:gr-qc/0703099",
    "label": "Sorkin 2007, \"Does Locality Fail at Intermediate Length-Scales\" (chapter)",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/gr-qc_0703099.md"
   },
   {
    "id": "paper:gr-qc/9305007",
@@ -24915,6 +24922,41 @@
    "from": "note:gr-qc_0605006",
    "rel": "refers",
    "to": "proposal:birefringence-separator"
+  },
+  {
+   "from": "note:gr-qc_0703099",
+   "rel": "cites",
+   "to": "paper:gr-qc/0703099"
+  },
+  {
+   "from": "note:gr-qc_0703099",
+   "rel": "notes",
+   "to": "paper:gr-qc/0703099"
+  },
+  {
+   "from": "note:gr-qc_0703099",
+   "rel": "refers",
+   "to": "cell:causal-sets/gw-speed"
+  },
+  {
+   "from": "note:gr-qc_0703099",
+   "rel": "refers",
+   "to": "cell:causal-sets/inverse-square-short-range"
+  },
+  {
+   "from": "note:gr-qc_0703099",
+   "rel": "refers",
+   "to": "cell:causal-sets/lorentz-violation-photons"
+  },
+  {
+   "from": "note:gr-qc_0703099",
+   "rel": "refers",
+   "to": "cell:causal-sets/newton-quantum-correction"
+  },
+  {
+   "from": "note:gr-qc_0703099",
+   "rel": "refers",
+   "to": "cell:causal-sets/two-loop-divergence"
   },
   {
    "from": "note:hep-ph_0008116",
