@@ -24331,12 +24331,22 @@
   {
    "from": "file:project/agent-performance.md",
    "rel": "refers",
+   "to": "cell:loop-quantum-gravity/two-loop-divergence"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
    "to": "cell:non-commutative-geometry/gw-speed"
   },
   {
    "from": "file:project/agent-performance.md",
    "rel": "refers",
    "to": "development:fixed-point-standard-model/static-potential-fr-flow"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "note:1012.4707"
   },
   {
    "from": "file:project/agent-performance.md",
