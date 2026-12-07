@@ -1662,6 +1662,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/n8-finiteness/partial/n4-four-loop-divergence.md",
+   "path": "problems/n8-finiteness/partial/n4-four-loop-divergence.md",
+   "label": "The N = 4 four-loop divergence, opened: the coefficient, the matter dependence, and why the authors tie it to the anomaly",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/n8-finiteness/partial/seven-loop-counterterm-dispute.md",
    "path": "problems/n8-finiteness/partial/seven-loop-counterterm-dispute.md",
    "label": "The seven-loop counterterm of N = 8 supergravity: the two 2011 arguments contradict each other, and neither has been withdrawn",
@@ -3252,9 +3258,9 @@
   },
   {
    "id": "paper:1309.2498",
-   "label": "Bern et al. 2013",
+   "label": "Bern, Davies, Dennen, Smirnov & Smirnov 2013, \"The Ultraviolet Properties of N = 4 Supergravity at Four Loops\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:1309.4563",
@@ -4115,6 +4121,12 @@
   {
    "id": "paper:1712.00483",
    "label": "Bergé et al. 2018",
+   "kind": "paper",
+   "opened": false
+  },
+  {
+   "id": "paper:1712.03928",
+   "label": "",
    "kind": "paper",
    "opened": false
   },
@@ -5431,6 +5443,12 @@
    "label": "Basile, Knorr, Platania & Schiffer 2026",
    "kind": "paper",
    "opened": true
+  },
+  {
+   "id": "paper:2503.01648",
+   "label": "",
+   "kind": "paper",
+   "opened": false
   },
   {
    "id": "paper:2503.14738",
@@ -23776,6 +23794,31 @@
    "from": "file:problems/log-correction/partial/sen-coefficient-by-size.md",
    "rel": "refers",
    "to": "note:1205.0971"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/n4-four-loop-divergence.md",
+   "rel": "cites",
+   "to": "paper:1309.2498"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/n4-four-loop-divergence.md",
+   "rel": "mentions",
+   "to": "paper:0704.0777"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/n4-four-loop-divergence.md",
+   "rel": "mentions",
+   "to": "paper:1712.03928"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/n4-four-loop-divergence.md",
+   "rel": "mentions",
+   "to": "paper:2503.01648"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/n4-four-loop-divergence.md",
+   "rel": "refers",
+   "to": "cell:supergravity/two-loop-divergence"
   },
   {
    "from": "file:problems/n8-finiteness/partial/seven-loop-counterterm-dispute.md",
