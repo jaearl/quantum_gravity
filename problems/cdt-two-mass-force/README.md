@@ -20,6 +20,7 @@ A lattice simulation of causal dynamical triangulations with two massive sources
 - `partial/`:
   - [exact-curve-for-the-binding-ratio](partial/exact-curve-for-the-binding-ratio.md): step; the curve ln F(E_b r) for exact Newtonian attraction; the three-parameter fit returns E_b and the exponent 5 only when the lattice is about ten binding times long (5/2 on a short one); a short-distance form, ln F = G m^(5/2) √(πr), that gives G and the power of 1/r without a plateau.
   - [free-particle-controls](partial/free-particle-controls.md): special case, with code; the binding estimator returns E_b > 0 for free particles on regular lattices (two and four dimensions) and on two-dimensional causal triangulations, with exponents 0.6 to 2.6; all of the signal is present on single configurations; the factorised control cannot see it.
+  - [closed-slice-offset](partial/closed-slice-offset.md): step; on a closed S³ slice the pair potential carries a constant 3Gm²/(2πR) for both the compensated Poisson operator and ∇² + 3/R², so the slope of ln F is E_b − 3Gm²/(2πR): 13 to 60% of the binding lost and a mass exponent of 5.5 to 10 at the proposal's sizes; the R-extrapolation needs a 1/R term.
 
 ## How to contribute
 A small simulation (code welcome, with its parameters); an estimate of the lattice size needed; a source check on published CDT work with matter.
