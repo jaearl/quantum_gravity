@@ -2022,6 +2022,12 @@
    "kind": "note"
   },
   {
+   "id": "note:hep-ph_0008116",
+   "path": "sources/notes/hep-ph_0008116.md",
+   "label": "Couplings of a Light Dilaton and Violations of the Equivalence Principle",
+   "kind": "note"
+  },
+  {
    "id": "note:hep-th_0211072",
    "path": "sources/notes/hep-th_0211072.md",
    "label": "Quantum Gravitational Corrections to the Nonrelativistic Scattering Potential of Two Masses",
@@ -6140,9 +6146,10 @@
   },
   {
    "id": "paper:hep-ph/0008116",
-   "label": "Kaplan & Wise 2000",
+   "label": "Kaplan & Wise 2000, \"Couplings of a Light Dilaton and Violations of the Equivalence Principle\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/hep-ph_0008116.md"
   },
   {
    "id": "paper:hep-ph/0210388",
@@ -24866,6 +24873,26 @@
    "from": "note:gr-qc_0605006",
    "rel": "refers",
    "to": "proposal:birefringence-separator"
+  },
+  {
+   "from": "note:hep-ph_0008116",
+   "rel": "cites",
+   "to": "paper:hep-ph/0008116"
+  },
+  {
+   "from": "note:hep-ph_0008116",
+   "rel": "notes",
+   "to": "paper:hep-ph/0008116"
+  },
+  {
+   "from": "note:hep-ph_0008116",
+   "rel": "refers",
+   "to": "cell:string-theory/equivalence-principle"
+  },
+  {
+   "from": "note:hep-ph_0008116",
+   "rel": "refers",
+   "to": "cell:string-theory/inverse-square-short-range"
   },
   {
    "from": "note:hep-th_0211072",
