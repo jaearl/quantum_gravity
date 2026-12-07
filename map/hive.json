@@ -1404,6 +1404,12 @@
    "kind": "development"
   },
   {
+   "id": "development:zero-action-gravity/cone-nonminimal-width",
+   "path": "proposals/zero-action-gravity/development/cone-nonminimal-width.md",
+   "label": "zero-action-gravity: the cone does not fix the energy width of a non-minimally coupled scalar; the Higgs option's value is 1.92, 3.22 or 8.4 by prescription",
+   "kind": "development"
+  },
+  {
    "id": "development:zero-action-gravity/de-sitter-scalar",
    "path": "proposals/zero-action-gravity/development/de-sitter-scalar.md",
    "label": "zero-action-gravity: de Sitter is stable against spin-0 perturbations below the cutoff",
@@ -6417,6 +6423,12 @@
    "opened": true
   },
   {
+   "id": "paper:hep-th/9504022",
+   "label": "Solodukhin 1995, \"One-loop renormalization of black hole entropy due to non-minimally coupled matter\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:hep-th/9506066",
    "label": "Larsen & Wilczek 1995",
    "kind": "paper",
@@ -7715,6 +7727,42 @@
    "path": "proposals/zero-action-gravity/development/cone-metric-share.md",
    "section": "What was tried and not done",
    "text": "The project checker was not run; the block runs in my own script."
+  },
+  {
+   "id": "question:development:zero-action-gravity/cone-nonminimal-width#1",
+   "label": "Assumed: the conical angle is the variable conjugate to the energy, β = 2πα in units of β_H/2π; a flat cone times a flat surface stands for the neighbourhood...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/cone-nonminimal-width.md",
+   "section": "What was assumed, and not done",
+   "text": "Assumed: the conical angle is the variable conjugate to the energy, β = 2πα in units of β_H/2π; a flat cone times a flat surface stands for the neighbourhood of a horizon; the Higgs option's four components are free fields with one ξ."
+  },
+  {
+   "id": "question:development:zero-action-gravity/cone-nonminimal-width#2",
+   "label": "Mine, not from a source: point 4 (the 1/α at the tip and the ln 2 term) and the table's third row. A smoothed cone would give other numbers; that is the sour...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/cone-nonminimal-width.md",
+   "section": "What was assumed, and not done",
+   "text": "Mine, not from a source: point 4 (the 1/α at the tip and the ln 2 term) and the table's third row. A smoothed cone would give other numbers; that is the sources' point."
+  },
+  {
+   "id": "question:development:zero-action-gravity/cone-nonminimal-width#3",
+   "label": "Equation numbers of [1] were counted from the TeX source and may be off by one or two; the labels are K expansion (68), a-singular (71), heat kernel with del...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/cone-nonminimal-width.md",
+   "section": "What was assumed, and not done",
+   "text": "Equation numbers of [1] were counted from the TeX source and may be off by one or two; the labels are K expansion (68), a-singular (71), heat kernel with delta term (144), entropy with non-min coupling (145). Those of [2] are the paper's own labels."
+  },
+  {
+   "id": "question:development:zero-action-gravity/cone-nonminimal-width#4",
+   "label": "Not done: a regularised cone (Fursaev and Solodukhin's method, cited in [2]); the Lorentzian fluctuation of the boost energy with the improved stress tensor,...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/cone-nonminimal-width.md",
+   "section": "What was assumed, and not done",
+   "text": "Not done: a regularised cone (Fursaev and Solodukhin's method, cited in [2]); the Lorentzian fluctuation of the boost energy with the improved stress tensor, which would give a definite answer and is the natural next calculation."
   },
   {
    "id": "question:development:zero-action-gravity/de-sitter-scalar#1",
@@ -21135,6 +21183,61 @@
    "to": "test:bh-entropy"
   },
   {
+   "from": "development:zero-action-gravity/cone-nonminimal-width",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/horizon-energy-width"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-nonminimal-width",
+   "rel": "bears-on",
+   "to": "requirement:7"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-nonminimal-width",
+   "rel": "cites",
+   "to": "paper:1104.3712"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-nonminimal-width",
+   "rel": "cites",
+   "to": "paper:hep-th/9504022"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-nonminimal-width",
+   "rel": "cites",
+   "to": "paper:hep-th/9703178"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-nonminimal-width",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-nonminimal-width",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/cone-nonminimal-width#1"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-nonminimal-width",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/cone-nonminimal-width#2"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-nonminimal-width",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/cone-nonminimal-width#3"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-nonminimal-width",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/cone-nonminimal-width#4"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-nonminimal-width",
+   "rel": "refers",
+   "to": "test:bh-entropy"
+  },
+  {
    "from": "development:zero-action-gravity/de-sitter-scalar",
    "rel": "bears-on",
    "to": "development:zero-action-gravity/de-sitter-tensors"
@@ -21763,6 +21866,11 @@
    "from": "development:zero-action-gravity/higgs-xi-free-fall",
    "rel": "refers",
    "to": "test:equivalence-principle"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-covariance",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/cone-nonminimal-width"
   },
   {
    "from": "development:zero-action-gravity/horizon-covariance",
@@ -27211,6 +27319,26 @@
   },
   {
    "from": "question:development:zero-action-gravity/cone-metric-share#5",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/cone-nonminimal-width#1",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/cone-nonminimal-width#2",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/cone-nonminimal-width#3",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/cone-nonminimal-width#4",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
   },
