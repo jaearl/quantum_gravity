@@ -18,6 +18,7 @@ Not covered in the repository. The two papers above are the standard references;
 
 ## Partial results
 - [departure-from-newtonian-rate](partial/departure-from-newtonian-rate.md): reduction; for approaches with the usual low-energy limit the departure from the Newtonian rate is 2e-37 (classical) and 9e-63 (quantum) in the Bose et al. setup.
+- [who-predicts-what](partial/who-predicts-what.md): literature with computed sizes; entanglement is stated for loop quantum gravity and string theory by their authors, six surveyed approaches have no statement; models without a quantised mediator predict none, and instead a loss of each mass's own coherence (10% over the run in the classical-channel model) in the Bose et al. setup.
 
 ## How to contribute
 Write the library entry (`project/constraint-entry.md`); open the two papers and the published criticism of them; one approach's prediction.
