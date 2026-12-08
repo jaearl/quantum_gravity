@@ -28,7 +28,7 @@ assert abs((2 / 3 + 1 / 3) - 1) < 1e-15 and abs((4 / 3 - 1 / 3) - 1) < 1e-15    
 ```
 
 ## Does it get past the published stopping point
-Partly. `synthesis/gr-limit.md`: G is said plainly to be an input; every long-range field besides the metric is listed (none; φ and χ have ranges below 10⁻²⁸ m); γ has a value. Not done: showing from the dynamics that a classical four-dimensional space-time dominates (assumed); deriving universal coupling (put in); β and wave emission from the rule (argued by decoupling).
+Partly. `synthesis/gr-limit.md`: G is said plainly to be an input; every long-range field besides the metric is listed (none; φ and χ have ranges below 10⁻²⁸ m); γ has a value. Not done: showing from the dynamics that a classical four-dimensional space-time dominates (the projected classical equations are published perturbatively in κ, with no solution: `sources/notes/1809.05037.md`); deriving universal coupling (put in); β and wave emission from the rule (argued by decoupling).
 
 The repository adds the γ formula with the framework's masses, nothing else.
 

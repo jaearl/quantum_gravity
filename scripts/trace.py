@@ -22,7 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 # a link X -rel-> Y means X depends on Y for these relations
-DEPENDS = {"cites", "uses", "refers", "on", "of", "attacks", "notes"}
+DEPENDS = {"cites", "mentions", "uses", "refers", "on", "of", "attacks", "notes"}
 
 
 def resolve(q: str, nodes: dict) -> list[str]:

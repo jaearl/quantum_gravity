@@ -3,7 +3,7 @@
 - verdict: partial
 
 ## Basis
-The area law with its coefficient ¼ is derived by counting states for special black holes: a class of extremal five-dimensional ones [1], and quarter-BPS four-dimensional dyons, where [2] also compares subleading terms. The count relies on supersymmetry to carry it from weak to strong coupling [1]. For near-extremal holes the agreement is shown with a stated strong-coupling caveat [3]. For neutral holes such as Schwarzschild, [4] gets the right dependence on mass but not the coefficient. The entry calls results for special black holes, or without the coefficient, partial.
+The area law with its coefficient ¼ is derived by counting states for special black holes: a class of extremal five-dimensional ones [1], and quarter-BPS four-dimensional dyons, where [2] also compares the first subleading term. On the gravity side it includes only the Gauss–Bonnet correction, and it says it cannot prove that the other four-derivative terms do not contribute [2, Sec. 1]. The count relies on supersymmetry to carry it from weak to strong coupling [1]. For near-extremal holes the agreement is shown with a stated strong-coupling caveat [3]. For neutral holes such as Schwarzschild, [4] gets the right dependence on mass but not the coefficient. The entry calls results for special black holes, or without the coefficient, partial.
 
 ## Sources
 1. Strominger & Vafa 1996, "Microscopic Origin of the Bekenstein–Hawking Entropy", arXiv:hep-th/9601029v2, abstract, Secs. 1, 4. **Opened** in part.

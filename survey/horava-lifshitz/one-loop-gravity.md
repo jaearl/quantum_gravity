@@ -24,7 +24,7 @@
 5. Pospelov & Shang 2010, arXiv:1010.5249v3, abstract, closing comments. **Opened** in part.
 6. Colombo, Gümrükçüoğlu & Sotiriou 2014, arXiv:1410.6360. Abstract opened.
 7. Coates, Melby-Thompson & Mukohyama 2018, arXiv:1805.10299. Abstract opened.
-8. Benedetti & Guarnieri 2013, arXiv:1311.6253. Abstract opened.
+8. Benedetti & Guarnieri 2013, arXiv:1311.6253. **Opened**: abstract, Secs. 6.2 and 7 checked in the TeX (task 3492).
 9. Blas et al. 2025, arXiv:2512.14864. Introduction **Opened** in part.
 
 Searched on 1 December 2026: INSPIRE titles; the text of 52 papers; the reviewer found [4] and [9]. Not exhaustive.
@@ -35,4 +35,4 @@ Searched on 1 December 2026: INSPIRE titles; the text of 52 papers; the reviewer
 
 ## Disputes
 - [5]'s extra terms against [7]'s finding that the minimal theory has the problem in both versions. [4] evaluates loops at low momenta and cautions that the highest energies are not probed.
-- [8], a 2+1 toy model, finds the ultraviolet limit singular at one loop and suspects the same in the full theory.
+- [8], the conformal reduction of projectable z = 2 gravity in 2+1 dimensions, finds Newton's constant asymptotically free but λ → 1/2 just as fast, so the effective coupling "remains constant along the renormalization group flow" [8, Sec. 6.2]: a singular ultraviolet limit. It expects the approach to λ = 1/2 "even in higher dimensions", with "no argument" that the coupling stays finite [8, Sec. 7].
