@@ -16,6 +16,10 @@ For a black hole in four-dimensional asymptotically flat space, with no auxiliar
 - `survey/*/bh-unitarity.md`: per approach; `map/gaps.md` lists `bh-unitarity` among tests no approach reproduces, with every framework in `proposals/` not-addressed.
 
 ## Partial results
+- [page-2013-target-curve](partial/page-2013-target-curve.md): step; the curve a derivation must reproduce (Page 2013): turn-over at 53.81% of the lifetime and 59.75% of the initial entropy for photon and graviton emission; assumed, not derived.
+- [islands-paper-beta-two](partial/islands-paper-beta-two.md): special case; the four-dimensional island calculation of Hashimoto, Iizuka & Matsuo corresponds to β = 2 (one-dimensional emission), giving a Page time of 0.456 of the lifetime when integrated, 0.43 as printed, against Page's 0.538.
+- [target-curve-by-emitted-species](partial/target-curve-by-emitted-species.md): step; Page's β and γ recomputed from the barrier transmission (agreeing with his printed values), and the target for other contents: Page time 0.519 of the lifetime with one massless neutrino, 0.510 with all Standard Model states, 0.476–0.565 for any mix of spins 0 to 2.
+- [s-wave-with-barrier](partial/s-wave-with-barrier.md): special case; the island paper's emission constant is 12 times a scalar's s-wave emission once the barrier is included and 22 times a large hole's photon and graviton emission; with the barrier the s-wave gives β = 1.895 and a Page time of 0.470; photons and gravitons have no s-wave.
 - `partial/schwarzschild-islands-eternal.md` (literature, speculative): Hashimoto, Iizuka & Matsuo 2020 compute the island entropy for four-dimensional flat-space Schwarzschild with no bath, but for an eternal hole (the curve saturates at 2 S_BH); the evaporating curve is a substitution of r_h(t), the s-wave formula is assumed, and Geng et al. 2021 dispute islands with massless gravitons. Page time over lifetime 0.43 reproduced.
 
 ## How to contribute

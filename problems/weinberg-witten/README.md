@@ -16,7 +16,9 @@ For one named approach, a derivation identifies which hypothesis of the theorem 
 
 ## Partial results
 - `proposals/ww-asymptotic-safety/`.
-- `partial/`: none yet.
+- `partial/xu-horava-lattice.md` (special case: the Xu–Hořava lattice graviton has z = 2, 3, so Poincaré invariance fails, and the lattice symmetries forbid the z = 1 term).
+- `partial/carlip-routes.md` (reduction, speculative): Carlip's 2012 review gives general relativity's own way around the theorem and four short-distance routes; each is matched to one hypothesis of the entry, and for the approaches marked not-addressed it poses a conditional question: where an effectively flat region with a helicity-two excitation exists, which hypothesis fails? If general relativity is recovered there, the gauge transformation and its action on stress-tensor matrix elements must be derived; if not, Lorentz violation and nonlocality remain candidates. No route is shown for any approach.
+- `partial/polarisation-gauge-shift.md` (step, speculative): the gauge term that accompanies a boost of a helicity-two polarisation, k ξ + ξ k with ξ given in closed form and checked numerically; the linearised curvature has none. A test for any approach claiming general relativity's route; no stress-tensor matrix element is computed.
 
 ## How to contribute
 The same question for any approach marked not-addressed; an attack on the asymptotic-safety answer.
