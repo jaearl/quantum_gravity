@@ -3514,6 +3514,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:1712.03338": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:1712.03928": {
    "label": "",
    "kind": "paper",
@@ -22676,6 +22681,11 @@
    "from": "file:project/development.md",
    "rel": "refers",
    "to": "file:project/attack.md"
+  },
+  {
+   "from": "file:project/improvement-log.md",
+   "rel": "mentions",
+   "to": "paper:1712.03338"
   },
   {
    "from": "file:project/improvement-log.md",
