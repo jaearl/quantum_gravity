@@ -18,7 +18,8 @@ For one named approach, a count of microstates of a non-extremal four-dimensiona
 
 ## Partial results
 - `proposals/log-neutral-spectrum/` (dead end), `proposals/fakeon-entropy-constant/`.
-- `partial/`: none yet.
+- [sen-coefficient-by-size](partial/sen-coefficient-by-size.md): literature; Sen's coefficient by field content (212/45 pure gravity; 16/5 or 37/12 for the Standard Model taken massless) and, by Sen's rule for massive fields, by hole size (199/45 for an astrophysical hole); Solodukhin disputes the rule.
+- [lqg-values-two-ensembles](partial/lqg-values-two-ensembles.md): literature with a computed check; loop quantum gravity's −½ ln A and −3/2 ln A count states with one and with three constraints (Sen's fixed-J₃ and singlet ensembles), so they agree with each other, and both miss the Euclidean value by (C_local − 1) ln a = 167/90 ln A for pure gravity on Sen's conversion to states per unit mass (C_local ln a without it); a fixed-level SU(2) count gives no logarithm (Mitra).
 
 ## How to contribute
 Open Sen 2012 and extract the Schwarzschild coefficient for pure gravity and for the Standard Model content, with a check block (the first partial result this problem needs); reconcile the loop quantum gravity values; the same question in another approach.

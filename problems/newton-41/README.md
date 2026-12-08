@@ -21,10 +21,10 @@ For one named non-perturbative approach, a calculation from that approach's own 
 
 ## Partial results
 - `proposals/frg-newton-41/` (route in asymptotic safety; attacked).
-- `proposals/frg-crossed-cut-control/` (a matching test for the same route).
 - `proposals/cdt-newton-binding/`, `proposals/cdt-spherical-force/` (a lattice route).
 - `proposals/zero-action-gravity/` (its static-potential gaps; `python scripts/trace.py --open test:newton-quantum-correction`).
-- `partial/`: none yet.
+- [target-with-massless-matter](partial/target-with-massless-matter.md): step; the coefficient to reproduce is 41/(10π) + (9N₀/4 + 3N_½ + 12N₁)/(45π) when massless scalars, Weyl fermions or vectors are in the loop; one scalar adds 1.2%.
+- [causal-set-tree-level-term](partial/causal-set-tree-level-term.md): step; a scalar obeying the averaged four-dimensional causal-set d'Alembertian has a tree-level 1/r³ term, (√6/π) ℓ²/r² with ℓ the nonlocality length, 0.60 of the 41/(10π) term at ℓ = ℓ_P; a causal-set route must separate it.
 
 ## How to contribute
 Any step of a route in one approach; a proof that a route is blocked; a source check on a paper that claims the coefficient. `python scripts/trace.py --open test:newton-quantum-correction` lists the open gaps.

@@ -5,7 +5,7 @@
 ## Basis
 **Kerr and Kerr–Newman are inside.** Any solution of four-dimensional Einstein–Maxwell theory remains one in N ≥ 2 supergravity, with constant scalars and other fields zero [1]. [1] also derives the quadratic fluctuations of all supergravity fields around such backgrounds and finds they decouple into N = 2 multiplets (used for entropy, not quasinormal modes).
 
-**A rotating spectrum for the embedded sector.** [2] solves the coupled gravito-electromagnetic perturbations of Kerr–Newman in Einstein–Maxwell theory, over all charge and spin up to 99.999% of extremality, finds no unstable modes, and finds that the family connected to the gravitational l = m = 2 Schwarzschild mode dominates the spectrum everywhere. At zero charge it is Kerr's 220 mode. Through [1] this is the spectrum of N = 2 supergravity's graviton and graviphoton there (inference).
+**A rotating spectrum for the embedded sector.** [2] solves the coupled gravito-electromagnetic perturbations of Kerr–Newman in Einstein–Maxwell theory, over all charge and spin up to 99.999% of extremality, finds no unstable modes, and finds that the family connected to the gravitational l = m = 2 Schwarzschild mode dominates the spectrum; the authors' 2021 follow-up narrows this to most of the parameter space, a near-horizon family decaying more slowly at large charge [7]. At zero charge it is Kerr's 220 mode. Through [1] this is the spectrum of N = 2 supergravity's graviton and graviphoton there (inference).
 
 **Scope against the entry.** The entry passes a theory whose 220 shifts lie within the 90% intervals (GW250114: δf = 0.02 ± 0.02) and whose merger horizons grow in area. For a neutral remnant [2]'s mode is Kerr's, so δf = δτ = 0. For a charged one the shift depends on Q, which supergravity leaves free; no source I read compares the Kerr–Newman shifts with the observed intervals or bounds Q this way. No source I read checks area growth in mergers. I found no mode computation for the other fields (gravitini, extra vectors, scalars) on Kerr–Newman. Consistent for the embedded sector; nothing beyond it is derived.
 
@@ -21,6 +21,7 @@
 4. Pacilio & Brito 2018, "Quasinormal modes of weakly charged Einstein-Maxwell-dilaton black holes", arXiv:1807.09081. Abstract opened.
 5. Hirschmann, Lehner, Liebling & Palenzuela 2017, "Black Hole Dynamics in Einstein-Maxwell-Dilaton Theory", arXiv:1706.09875. Abstract opened.
 6. Onozawa, Mishima, Okamura & Ishihara 1996, "Quasinormal modes of maximally charged black holes", arXiv:gr-qc/9603021. Abstract opened.
+7. Dias, Godazgar, Santos, Carullo, Del Pozzo & Laghi 2021, arXiv:2109.13949. **Opened** in part.
 
 Searched on 1 December 2026: INSPIRE titles with "supergravity" and "quasinormal": none; "N=8" and "ringdown": none. A reviewer pointed to [2].
 

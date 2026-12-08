@@ -18,7 +18,8 @@ For two named approaches (or frameworks in `proposals/`), each gives a number fo
 
 ## Partial results
 - The three proposals above.
-- `partial/`: none yet.
+- [horava-against-gr-limit](partial/horava-against-gr-limit.md): dead end; each low-energy difference between Hořava gravity and the general-relativity limit has an allowed range reaching zero; the largest left is G_C/G_N − 1 down to −12.5%.
+- [log-coefficient-no-experiment](partial/log-coefficient-no-experiment.md): dead end; the Schwarzschild entropy logarithm differs by 167/45 between the Euclidean number and Sen's reading of loop quantum gravity, but the loop quantum gravity number is disputed inside that approach and the effect is 1% only at 3.8 Planck masses.
 
 ## How to contribute
 Compute one approach's number for a quantity another approach has already computed; attack an existing separator; or show that a candidate quantity cannot separate them (a dead end).

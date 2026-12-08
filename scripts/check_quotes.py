@@ -151,6 +151,7 @@ def index(t: str):
         kept = words(re.sub(r"\\[a-zA-Z@]+\*?", " ", re.sub(r"(?m)(?<!\\)%.*$", " ", text)))
         return set().union(*(grams(w, n) for w in (tex_to_words(text), kept) for n in (2, N)))
     body = t.split("\\begin{document}", 1)[-1]
+    body = re.sub(r"(?m)(?<!\\)%.*$", " ", body)     # a commented-out \section must not shift the numbering
     cuts = list(SECTION.finditer(body))
     secs, num, appendix = [("front matter", runs(body[:cuts[0].start()] if cuts else body))], [0, 0, 0], False
     for i, m in enumerate(cuts):
