@@ -24383,6 +24383,11 @@
   {
    "from": "file:project/agent-performance.md",
    "rel": "refers",
+   "to": "note:2312.13935"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
    "to": "proposal:entire-form-factor-gravity"
   },
   {
