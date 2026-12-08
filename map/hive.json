@@ -24373,6 +24373,11 @@
   {
    "from": "file:project/agent-performance.md",
    "rel": "refers",
+   "to": "development:zero-action-gravity/horizon-covariance-regulators"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
    "to": "development:zero-action-gravity/horizon-energy-width"
   },
   {
