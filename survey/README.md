@@ -34,7 +34,7 @@ The table, totals and links below are rebuilt from the cell files by `scripts/bu
 
 144 cells. Totals: reproduces 0, partial 50, consistent 42, contested 17, in-tension 1, not-addressed 34.
 
-Tests that other cells lean on most (number of cells that refer to them): `gr-limit` (21), `graviton-spin2` (14), `lorentz-violation-photons` (11), `bh-entropy` (10), `two-loop-divergence` (7).
+Tests that other cells lean on most (number of cells that refer to them): `gr-limit` (21), `graviton-spin2` (14), `lorentz-violation-photons` (11), `bh-entropy` (9), `two-loop-divergence` (7).
 
 The same verdicts as data: [verdicts.csv](verdicts.csv). Each test across the approaches: [by-test.md](by-test.md). Each approach has its own index in its folder.
 <!-- /generated:scorecard -->

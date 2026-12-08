@@ -90,7 +90,7 @@ assert exp(-1 / lchi) == 0.0                            # the tree-level Yukawa 
 
 ## Review note (coordinator, 6 December 2026)
 
-The recommendation is not taken. `project/framework-cell.md` asks reviewers to "Reject `reproduces` or `partial` resting on an argument rather than a derivation", and Steps 2 and 4 are arguments: the one-loop amplitude is not computed. `newton-quantum-correction` stays **consistent**, now with this file as its reference; it moves to partial when the mixed diagrams' expansion or the amplitude itself is computed.
+The recommendation is not taken. `project/framework-cell.md` asks reviewers to "Reject `reproduces` or `partial` resting on an argument rather than a derivation", and Steps 2 and 4 are arguments: the one-loop amplitude is not computed. `newton-quantum-correction` stays **consistent**, now with this file as its reference; it moves to partial when the mixed diagrams' expansion or the amplitude itself is computed. That expansion is now `development/mixed-diagrams.md` (task 3445), and the cell is partial. It also narrows Result 5: the factor 1 + 12/(mr)² applies to the massless-matter loops only.
 
 ## Sources
 

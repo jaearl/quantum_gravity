@@ -1,10 +1,10 @@
 # quadratic-gravity-fakeon x weinberg-witten
 
-- verdict: consistent
+- verdict: partial
 - framework: quadratic-gravity-fakeon, revision 1
 
 ## Basis
-`proposals/quadratic-gravity-fakeon/proposal.md` (rule 1) makes the metric a fundamental field with diffeomorphism invariance. That is the test's escape (b), "fundamental gauge invariance, under which T_μν is not invariant, as in general relativity": the graviton is not built from other fields whose covariant stress tensor it would have to carry. The tensor obtained by varying the whole action with respect to the metric vanishes by the field equations, for this action as for Einstein's, and the graviton's own energy and momentum sit in a quantity that is not gauge invariant. The framework has a massless helicity-2 state in its spectrum (`scorecard/graviton-spin2.md`). Not shown in the repository: that the gauge symmetry survives quantisation with the purely-virtual rule. The source asserts renormalisability and locality of counterterms [1, abstract]; that these presuppose the gauge symmetry surviving is my judgment, since the abstract does not mention Ward identities. No matrix element ⟨p′|T_μν|p⟩ is computed. **Consistent.**
+`proposals/quadratic-gravity-fakeon/proposal.md` (rule 1) makes the metric a fundamental field with diffeomorphism invariance. That is the test's escape (b), "fundamental gauge invariance, under which T_μν is not invariant, as in general relativity": the graviton is not built from other fields whose covariant stress tensor it would have to carry. The tensor obtained by varying the whole action with respect to the metric vanishes by the field equations, for this action as for Einstein's, and the graviton's own energy and momentum sit in a quantity that is not gauge invariant. The framework has a massless helicity-2 state in its spectrum (`scorecard/graviton-spin2.md`). That the gauge symmetry survives quantisation with the purely-virtual rule is now checked at one loop in one quantity (`development/ward-identities.md`, task 3452): the absorptive part of the graviton self-energy under the prescription, with arbitrary gauge parameter, is a covariant functional and gauge independent up to a term vanishing on the field equations (Anselmi & Piva, arXiv:1803.07777, Eqs. 4.7 to 4.10, opened there); the master equation (Γ, Γ) = 0 collecting the identities is set up for this action [ibid., Eqs. 2.3, 2.4]. All orders is claimed with an argument, not proved. No matrix element ⟨p′|T_μν|p⟩ is computed. **Partial**: the escape's gauge symmetry is shown to survive quantisation in one one-loop quantity.
 
 ## What the test asks
 `constraints/weinberg-witten.md`: name which of the escapes (a) to (d) holds for the massless spin-2 state, and show that T_μν behaves that way.
@@ -25,10 +25,11 @@ On the first two needs of `synthesis/weinberg-witten.md`: the escape is named an
 The repository adds nothing to published work here.
 
 ## What would change the verdict
-- **To partial:** the Ward identities of diffeomorphism invariance checked at one loop with the purely-virtual rule, from a source or a development file.
+- **To reproduces:** the real part of a one-loop identity with a χ line (`development/ward-identities.md`, Step 3), or the three-graviton identity, under the rule.
 - **To in-tension:** attack 3410 finding that the prescription breaks them.
 
 ## Sources
 - `proposals/quadratic-gravity-fakeon/proposal.md` (revision 1); `proposals/quadratic-gravity-fakeon/scorecard/graviton-spin2.md`; `constraints/weinberg-witten.md`; `synthesis/weinberg-witten.md`; `project/framework-cell.md`.
 1. Anselmi 2017, arXiv:1704.07728. **Opened** in part (ar5iv): abstract, introduction, Eqs. 6.1, 6.2.
-- Disclosure: I wrote the proposal and the cell cited. The project checker was not run.
+- `proposals/quadratic-gravity-fakeon/development/ward-identities.md` (task 3452), which opened arXiv:1803.07777.
+- Disclosure: I wrote the proposal and the cell cited; the coordinator moved the verdict to partial after task 3452. The project checker was not run.

@@ -15,7 +15,7 @@ The approach gives the sign but not the size. Two reviews say that it predicts a
 
 ## Special cases and limits
 - **Tuning:** the bare constant is tuned to its critical value [1]; in practice simulations run at fixed four-volume [2]. So Λ in a run is set by the chosen volume and couplings rather than predicted (my reading).
-- **Size:** for a universe of about 20 Planck lengths, Λ is of order 3/R² ~ 10⁻² in Planck units (computed estimate, R = 10–20), about 120 orders above the measured value. This is a small lattice, not a claim about our universe.
+- **Size:** the "17-28 Planck lengths" of [3] is the four-sphere's antipodal distance πR. With [3]'s ℓ_P ≈ 0.47a and its volume relation, R ≈ 5.4–9.0 ℓ_P, so Λ = 3/R² ≈ 0.04–0.10 in Planck units (computed, [3, Sec. 3]; task 3553), about 120 orders above the measured value. This is a small lattice, not a claim about our universe.
 - **Infrared:** [4] describes the dimensionless coupling built from G and Λ flowing to zero as the volume grows, the Gaussian infrared fixed point. A large universe with small ΛG is thus allowed. It is not selected.
 - **Matter:** vacuum energy of matter fields, the entry's puzzle, is not included in these results.
 

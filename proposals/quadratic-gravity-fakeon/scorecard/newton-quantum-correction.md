@@ -1,10 +1,10 @@
 # quadratic-gravity-fakeon x newton-quantum-correction
 
-- verdict: consistent
+- verdict: partial
 - framework: quadratic-gravity-fakeon, revision 1
 
 ## Basis
-`proposals/quadratic-gravity-fakeon/proposal.md` (rule 3; requirement row 4) says that below m_φ and m_χ the action is Einstein's with the Standard Model, the two extra poles giving Yukawa terms, and that the only massless state gravity adds is the graviton. So the ingredients of the test's universality argument are present, and more firmly than in the survey: the low-energy limit is read off the action instead of being hoped for. But the q² ln(−q²) term is not computed from this theory's rules, in the repository or in a source I opened; that the purely-virtual pole leaves the graviton loop's logarithm at 41/(10π) is an argument by decoupling. `development/newton-correction.md` (task 3439) derives that the massless sector's vertices are general relativity's and argues the rest; partial needs the amplitude computed. **Consistent**, not partial.
+`proposals/quadratic-gravity-fakeon/proposal.md` (rule 3; requirement row 4) says that below m_φ and m_χ the action is Einstein's with the Standard Model, the two extra poles giving Yukawa terms. Two development files now derive the long-distance coefficient at one loop. `development/newton-correction.md` (task 3439) shows from the action in separated variables [Anselmi, arXiv:1809.05037, Eqs. 1.2, 1.3] that diagrams with only massless lines are general relativity's vertex for vertex, and that the static potential needs only spacelike q², where the purely-virtual rule does not act. `development/mixed-diagrams.md` (task 3445) lists every one-loop diagram with a χ or φ line and expands it. None corrects the graviton-loop term. The massless-matter loops are multiplied by (1 + **q**²/m²)⁻², and diagrams with a heavy line inside the loop are analytic in q². So the coefficient is 41/(10π) at one loop, with corrections 12/(mr)² on the matter loops only. **Partial**: derived at one loop; the propagator decomposition is quoted as standard, not from an opened source.
 
 ## What the test asks
 `constraints/newton-quantum-correction.md`: the q² ln(−q²) term in the scattering of two heavy scalars, "41/(10π) from gravitons, plus computed terms for any other massless particles".
@@ -29,15 +29,15 @@ assert m_r > 1e13 and exp(-min(m_r, 700)) < 1e-300
 ```
 
 ## Does it get past the published stopping point
-On point 2 of `synthesis/newton-quantum-correction.md` only: the extra fields are decoupled by a stated mass, m_φ = 2.9 × 10¹³ GeV and m_χ above 7.2 × 10¹² GeV, not by assumption, and the massless fields that couple are listed. Not on point 1: the coefficient is not computed from the theory's own dynamics. The number 1.50 is general relativity's with the Standard Model, so the test cannot tell this framework from Einstein's theory.
+On point 2 of `synthesis/newton-quantum-correction.md` only: the extra fields are decoupled by a stated mass, m_φ = 2.9 × 10¹³ GeV and m_χ above 7.2 × 10¹² GeV, not by assumption, and the massless fields that couple are listed. On point 1 at one loop: the coefficient follows from the theory's own vertices (the two development files). The number 1.50 is general relativity's with the Standard Model, so the test cannot tell this framework from Einstein's theory.
 
 The repository adds the per-species term in closed form and the count at 1 fm.
 
 ## What would change the verdict
-- **To partial:** the one-loop scattering of two heavy scalars with the propagator of this action and the purely-virtual rule for χ, showing the logarithm's coefficient is 41/(10π) up to terms of order q²/m_χ².
+- **To reproduces:** the propagator decomposition from an opened source, and the two-loop case, where a χ line can sit beside a massless cut.
 - **To in-tension:** that calculation giving another coefficient; attack 3410 showing χ contributes a non-analytic term at low energy.
 
 ## Sources
-- `proposals/quadratic-gravity-fakeon/proposal.md` (revision 1); `proposals/zero-action-gravity/development/static-potential.md` (Result, Conventions); `constraints/newton-quantum-correction.md`; `synthesis/newton-quantum-correction.md`; `project/framework-cell.md`.
-- No paper opened for this cell. The Yukawa form of the heavy poles' contribution is from the proposal, which has it from its sources "not recomputed".
+- `proposals/quadratic-gravity-fakeon/proposal.md` (revision 1); `proposals/zero-action-gravity/development/static-potential.md` (Result, Conventions); `proposals/quadratic-gravity-fakeon/development/newton-correction.md`, `development/mixed-diagrams.md`; `constraints/newton-quantum-correction.md`; `synthesis/newton-quantum-correction.md`; `project/framework-cell.md`.
+- No paper opened for this cell beyond those the development files record. The Yukawa form of the heavy poles' contribution is from the proposal, which has it from its sources "not recomputed".
 - Disclosure: I wrote the proposal and `static-potential.md`. The project checker was not run.

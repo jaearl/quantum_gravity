@@ -58,7 +58,7 @@ assert abs(9.4 / (2 * pi) - 1.5) < 0.01         # Higgs field at horizon exit, i
 ## What it has been checked against
 - The framework's own conditions: sign of G, no spin-2 zero, D₀ > 1 (step 4).
 - [1]'s value ξ_h ≃ 49000√λ_h = 1.8 × 10⁴ at λ_h = 0.13 agrees with the first row to 12 per cent ([1] and [2] use slightly different normalisations).
-- Not checked: anything during inflation itself, the running of λ_h and ξ_h, reheating, the electroweak vacuum's stability.
+- Not checked: anything during inflation itself, the running of λ_h and ξ_h, reheating, the electroweak vacuum's stability. On the running, [1, Sec. 3] finds ξ(M_P) ≈ 2ξ(M_W) but a change of only δξ/ξ ≈ 0.2 across the inflationary region. [1, Sec. 3] also writes the induced one-loop term as ξ²R²/64π², with no logarithm, and calls it negligible for Higgs inflation. Step 2's leading-log coefficient is larger by a factor of order L, and where the two meet is not checked (jt's source check, task 4030).
 
 ## Requirements it meets
 Only requirement 9 is claimed, and conditionally: the observed content suffices **if** assumption 3 holds. Requirement 1 gains a relation (ℓ in terms of M_P and ξ_h). Requirement 5's "origin of inflation" is named, not derived. The other rows are those of `proposals/zero-action-gravity/requirements.md`, unchanged.
@@ -72,13 +72,13 @@ Higgs inflation [1] and its R² completion [2] put M_P and ξ_s in by hand. That
 - A broad spin-0 resonance between 3 × 10¹³ and 5 × 10¹⁴ GeV (width over mass about π/L = 0.2), and a cutoff of 6 × 10¹⁶ to 2 × 10¹⁷ GeV, a hundred times below the Planck mass.
 
 ## What would kill it
-1. **Field values at the cutoff.** At horizon exit the Higgs field is 9.4M_P/√ξ_h [1], which is 1.5/ℓ, so the W and top masses are near half the cutoff. Every kernel used here is for massless fields on flat space. If the induced action at those field values has no plateau, the mechanism fails. This is the main gap.
+1. **Field values at the cutoff.** When the COBE scale exits the horizon (N ≃ 62) the Higgs field is 9.4M_P/√ξ_h [1, Sec. 2], which is 1.5/ℓ, so the W and top masses are near half the cutoff. Every kernel used here is for massless fields on flat space. If the induced action at those field values has no plateau, the mechanism fails. This is the main gap.
 2. A measured tensor-to-scalar ratio above 0.01, or a spectral index excluding 0.96 to 0.97.
 3. A demonstration that the resonance of step 2, which is broad here, does not restore unitarity as [2] and [3] find for the scalaron.
 4. Any kill condition of `zero-action-gravity` itself.
 
 ## Sources
-1. Bezrukov & Shaposhnikov 2008, "The Standard Model Higgs boson as the inflaton", arXiv:0710.3755. **Opened** (ar5iv): Eq. 1 and its footnote, Eq. 13 and the text after it.
+1. Bezrukov & Shaposhnikov 2008, "The Standard Model Higgs boson as the inflaton", arXiv:0710.3755. **Opened** (ar5iv): Eq. 1 and its footnote; Sec. 2, the paragraph containing Eq. 13 and the text after it. Whole TeX read for task 4030 (Sec. 3 on running and the induced R² term).
 2. Ema 2017, "Higgs scalaron mixed inflation", arXiv:1701.07665. **Opened** in part (ar5iv): abstract, Eqs. 1, 34, 46, 47, 49.
 3. Ema 2019, "Dynamical emergence of scalaron in Higgs inflation", arXiv:1907.00993; Ema, Mukaida & van de Vis 2020, arXiv:2002.11739. **Not opened**: abstracts as returned by one web search.
 4. `proposals/zero-action-gravity/proposal.md`, `development/kernel-poles-g16.md` (kernels and thresholds), `development/de-sitter-scalar.md`, `development/unitarity.md` (title only). Disclosure: I wrote the proposal and both files named with results. The project checker was not run; the block runs in my own script. Prior work: one search of the repository for "Higgs inflation" (two unrelated hits) and one web search, which found [3]; I found no statement tying the inflationary ξ to an induced-gravity content condition, on that one search.

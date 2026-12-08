@@ -13,10 +13,10 @@
 No. `synthesis/equivalence-principle.md`, point 2: "Universal coupling to the metric is put in, not derived", and a new theory "must derive universal coupling at long distance without putting minimal coupling into the action". Here it is put in, and the proposal says so. The synthesis also asks for a list of every light field coupled to ordinary matter and a demonstration that loops do not generate species-dependent couplings. The framework's list is not empty (my judgment, from the files cited):
 
 - **Hidden species.** Prediction 1 needs 67 to 110 hidden minimal scalars beyond the Standard Model with right-handed neutrinos, or 70 at g = 16 (`attacks/codinhood-5.md`, Sec. 3). They are "light", meaning below 1/ℓ, and some may be massless. Under assumption 6 none can be exchanged singly: the sign flip of each field is a symmetry of the whole rule (`development/hidden-scalar-couplings.md`, Steps 1–2). They are exchanged in pairs through the metric, which sees a body's mass alone, so η = 0 from this source at this order (Steps 3–4). A direct coupling to Standard Model fields, which assumption 6 excludes, is what this test would catch.
-- **Curvature couplings.** Each scalar has its own ξ (rule 1), and the no-new-field option needs a Higgs ξ below −2.06 to −3.4. A ξRφ² term is a non-minimal coupling. Its effect on free fall of laboratory bodies is not estimated in the repository.
+- **Curvature couplings.** Each scalar has its own ξ (rule 1), and the no-new-field option needs a Higgs ξ below −2.06 to −3.4. A ξRφ² term is a non-minimal coupling. Its effect on free fall: zero for a body in vacuum, at most η ≈ 10⁻³⁴ (`development/higgs-xi-free-fall.md`).
 
 ## What would change the verdict
-- **Up to partial or reproduces:** the size of any effect on η from the Higgs ξ, and universal coupling of ordinary matter derived, not assumed (assumption 5). The hidden scalars' share is done.
+- **Up to partial or reproduces:** universal coupling of ordinary matter derived, not assumed (assumption 5). The hidden scalars' share and the Higgs ξ's effect are done.
 - **Down to in-tension:** a calculation showing that a hidden massless scalar acquires a coupling to nucleons or electrons that gives η(Ti, Pt) above 3 × 10⁻¹⁵.
 
 ## Sources

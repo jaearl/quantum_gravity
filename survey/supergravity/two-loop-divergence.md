@@ -3,7 +3,7 @@
 - verdict: contested
 
 ## Basis
-**Two loops.** Supersymmetry forbids the entry's R³ counterterm. [1], from 1977, finds pure supergravity renormalisable at one and two loops, failing at three, while extended models may avoid the three-loop problem.
+**Two loops.** Supersymmetry forbids the entry's R³ counterterm. [1], from 1977, finds pure supergravity renormalisable at one and two loops, with a counterterm allowed at three. It suggested extended models would avoid it; by 1981 supersymmetric R⁴ counterterms were known for extended supergravity too [9, introduction]. N = 8 turned out finite at three loops for reasons found later [2].
 
 **N = 8 in four dimensions.**
 - Three loops: finite, with cancellations not predicted by superspace power counting [2].
@@ -26,7 +26,7 @@
 6. Bern, Davies & Dennen 2014, arXiv:1409.3089. Abstract opened.
 7. Kallosh 2011, arXiv:1104.5480. Abstract opened.
 8. Beisert et al. 2010, arXiv:1009.1643. Abstract opened.
-9. Bossard, Howe, Stelle & Vanhove 2011, arXiv:1105.6087. Abstract opened.
+9. Bossard, Howe, Stelle & Vanhove 2011, arXiv:1105.6087. Abstract and introduction opened.
 10. Green, Ooguri & Schwarz 2007, arXiv:0704.0777. Abstract opened.
 11. Kallosh 2023, arXiv:2304.13926. Abstract opened.
 
