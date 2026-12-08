@@ -1,8 +1,8 @@
-# zero-action-gravity: no rule selects a continuation of the metric's kernel, and none is needed at the zero of D₂
+# zero-action-gravity: no rule selects a continuation of the metric's kernel; the zero of D₂ is independent of it only under conditions not yet shown
 
 - framework: zero-action-gravity, revision 6
 - requirement: 2; kill conditions 1 and 2; prediction 1
-- author: jaearl, 6 December 2026
+- author: jaearl, 6 December 2026; revision 2, 8 December, after review 1943: Result 4 conditional; "spread removed" withdrawn
 
 ## Result
 
@@ -24,13 +24,13 @@ in four dimensions [1, Eqs. 83, 15, 27]. A minimal scalar has 1/120 in the same 
 The x₂² term is not negative and the c² term is not positive (b₁ < 0), and both are free: **120 g₁ can be any real number.** Submission 883's growth "in every continuation tried" is true of its four and false of the family.
 2. **The same formula gives the framework's known values of g.** The Einstein-term coefficient [1, Eq. 84] gives −23/3 for the linear parametrisation and −11/3 for the exponential one against a scalar's 1/6: g = 46 and g = 22, the two historical entries of the number register.
 3. **The framework's rules do not select a case.** Rule 2 and attack 5 fix the integral over unimodular metrics and its measure. That fixes g(0) = 16, because a maximally symmetric background solves the tracefree equations (attack 5, section 2). It does not fix the second-order term γ₃ of the parametrisation, and for the Weyl-squared term there is no background that makes the choice irrelevant: on an Einstein space only the sum g₁ + g₂ = 53/45 with the Euler coefficient is fixed [1, Eqs. 83, 95], and the flat-space two-point function does not see the Euler term.
-4. **But the spread is proportional to the equations of motion, and the equations of motion of this framework are not Einstein's.** [1, Eq. 4] writes the whole gauge and parametrisation ambiguity as ∫(b₁R_μν + b₂R g_μν + …)ε^μν, with ε^μν the first variation of the action whose loop is being computed. Submission 883 computed the metric's loop with Einstein's kinetic operator, so its ambiguity is proportional to the Einstein tensor and shifts the kernel by a constant times q. The framework's graviton is the induced one: at leading order in 1/N its quadratic action in the tensor sector is κ q D₂(q), and ε^μν is κ D₂(□) times the linearised Einstein tensor. With that operator in the loop, the ambiguity in the tensor two-point function is
+4. **The spread is proportional to the equations of motion at first insertion, and the equations of motion of this framework are not Einstein's; whether that removes it is conditional.** [1, Eq. 4] writes the whole gauge and parametrisation ambiguity as ∫(b₁R_μν + b₂R g_μν + …)ε^μν, with ε^μν the first variation of the action whose loop is being computed. Submission 883 computed the metric's loop with Einstein's kinetic operator, so its ambiguity is proportional to the Einstein tensor and shifts the kernel by a constant times q. The framework's graviton is the induced one: at leading order in 1/N its quadratic action in the tensor sector is κ q D₂(q), and ε^μν is κ D₂(□) times the linearised Einstein tensor. With that operator in the loop, the ambiguity in the tensor two-point function is
 
 $$\delta\big[M(q) - g(q)\big] = a(q)\,q\,(N_1-g)\,D_2(q) + O(D_2^2),$$
 
-with a(q) depending on gauge and parametrisation (Step 2). **It vanishes where D₂ vanishes.** The position of the zero, which is what kill condition 1 and prediction 1 use, does not depend on the continuation. The factor 2.3 between the rows of submission 883 and of task 3420 comes from evaluating a term that carries D₂(q)² with D₂ = 1.
-5. **What this leaves.** Every parametrisation must give the same zero once its Hessian is built from the induced action. The only row of submission 883 whose kernel has no term of this kind is the linear one (x₂ = c = 0). With it: a zero below 1/ℓ for 70 hidden scalars (q = 0.95), none for 72 or more, or for ξ below −2.25; with the dressing of task 3420, 96 hidden scalars (momentum cut) or 91 (proper-time cut). These are not thereby confirmed: the linear row has its own uncomputed part, the cubic vertices of the induced action (Step 3). What is removed is the spread, not the remaining error.
-6. **One ambiguity survives at the zero.** The term of the ambiguity with no curvature, b₃g_μν ε^μν/ℓ², is a change of ℓ at fixed background. It moves g(0) and the zero together and leaves Q₀²G fixed. For the unimodular integral it is absent (point 3).
+with a(q) depending on gauge and parametrisation (Step 2). The product vanishes at the zero q₀ of D₂ **only if** a(q) is finite there. The review's counterexample, a ∝ 1/D₂, gives a finite non-zero product, and it is not excluded: the loop a(q) closes uses the inverse dressed Hessian, which carries 1/D₂. Also not shown here: (i) this is the first insertion of Tr ln(1 + (JᵀS″J)⁻¹ S′·F″), not the exact finite redefinition; (ii) a stationary background adds S‴·K unless the displacement K vanishes there; (iii) the proper-time cut and unimodular measure must be invariant under the redefinition. **If** all four hold, the zero does not depend on the continuation and the factor 2.3 between rows is an artefact of setting D₂ = 1. **They are not shown, so the spread stands.**
+5. **What this leaves.** The rows of submission 883 and task 3420 remain alternatives (Result 3). The linear row (x₂ = c = 0), with no ambiguous term of this kind, is the reference, not a selection: a zero below 1/ℓ for 70 hidden scalars (q = 0.95), none for 72 or more, or for ξ below −2.25; with the dressing of task 3420, 96 (momentum cut) or 91 (proper-time cut). It has its own uncomputed part, the cubic vertices of the induced action (Step 3).
+6. **One ambiguity would survive in any case.** The curvature-free term b₃g_μν ε^μν/ℓ² changes ℓ, moving g(0) and the zero together with Q₀²G fixed; the unimodular integral removes it (point 3).
 
 ## Conventions
 
@@ -42,9 +42,9 @@ with a(q) depending on gauge and parametrisation (Step 2). **It vanishes where D
 
 **Step 1: the published cases.** For γ₁ = 1 and the rest zero, x₂ = c = 0 and g₁ = 7/20. For the exponential g e^h, γ₃ = ½: x₂ = −1, c = 1/8, b₁ = −1/16, so g₁ = 7/20 + 1 − ½ = 17/20. The last term does not depend on the conformal gauge parameter of [1]: with rβ₃ ≠ 0, c and b₁ change by the same factor (check block). Submission 883's bundle traces are c_U = 5 + 4y + 2y² = 3 + 2x₂² with x₂ = −(y + 1): its rows are the points x₂ = 0, −1, −2 of the line c = 0. For [2]: 2 · 119/90 + ½(1/(6α²) − 359/90) = 13/20 + 1/(12α²).
 
-**Step 2: why the ambiguity carries D₂.** For any action S and any change of the quantum field φ → φ(φ′), the one-loop effective action changes by ½ G^{jk}(∂²φ^i/∂φ′^j∂φ′^k) δS/δφ^i: the propagator closed on the second-order term of the map, times the first variation of S. This is the origin of [1, Eq. 4], and the gauge dependence has the same form. Nothing in it uses the form of S. For the induced action expanded about flat space, δS/δg_μν starts at first order in curvature and is κ D₂(□) G^{(1)}_μν in the tensor sector. The closed propagator is a local functional of the background at leading order, a g_μν/ℓ² + a₁R_μν + a₂R g_μν + …. The a₁ term gives Result 4; the a term gives Result 6. The term of second order in the map (the x₂² of [1]) is two insertions of δS/δg and carries D₂(q)². **Derived here**, by the standard argument; not taken from a source for a non-local action.
+**Step 2: why the ambiguity carries D₂.** For any action S and any change of the quantum field φ → φ(φ′), the one-loop effective action changes by ½ G^{jk}(∂²φ^i/∂φ′^j∂φ′^k) δS/δφ^i: the propagator closed on the second-order term of the map, times the first variation of S. This is the origin of [1, Eq. 4], and the gauge dependence has the same form. Nothing in it uses the form of S. For the induced action expanded about flat space, δS/δg_μν starts at first order in curvature and is κ D₂(□) G^{(1)}_μν in the tensor sector. The closed propagator is a local functional of the background at leading order, a g_μν/ℓ² + a₁R_μν + a₂R g_μν + …. The a₁ term gives Result 4; the a term gives Result 6. The term of second order in the map (the x₂² of [1]) is two insertions of δS/δg and carries D₂(q)². **Derived here**, by the standard argument; not taken from a source for a non-local action. [1]'s argument uses the locality of the divergent part; locality of the closed propagator is assumed here, and is where a 1/D₂ could enter (Result 4).
 
-**Step 3: what is not removed.** The x₂-independent part of the loop needs the Hessian of the induced action in one parametrisation, including the cubic and quartic vertices of its non-local terms. Submission 883's linear row keeps Einstein's vertices only. That error is common to all rows and is the same one listed in submission 894, Result 6.
+**Step 3: common to all rows.** The x₂-independent part needs the induced action's cubic and quartic vertices; submission 883 keeps Einstein's (as submission 894, Result 6).
 
 ```check
 from fractions import Fraction as Fr
@@ -99,25 +99,26 @@ def zero(Ns, xi, row, weight):                           # weight: 0 = x2 term a
         if d2 <= 0: return q
 z = [zero(74, 0, r, 0) for r in (0, 1, 2)]
 assert abs(z[0] - 0.946) < 0.004 and abs(z[1] - 0.546) < 0.004 and abs(z[2] - 0.227) < 0.004   # submission 883's zeros
-assert zero(74, 0, 1, 2) == z[0] and zero(74, 0, 2, 2) == z[0]                                 # with D2^2: one zero for all rows
+assert zero(74, 0, 1, 2) == z[0] and zero(74, 0, 2, 2) == z[0]                                 # IF a(q) regular: one zero for all rows
+d2s = [1e-2, 1e-4, 1e-6]                                                                       # review's counterexample: a = k / D2
+assert all(abs(d * (0.7 / d) - 0.7) < 1e-12 for d in d2s)                                      # product stays 0.7, not 0
 assert zero(4 + 72, 0, 0, 0) is None and zero(4 + 71, 0, 0, 0) is not None
 assert zero(4, -2.25, 0, 0) is None and zero(4, -2.2, 0, 0) is not None
 ```
 
 ## What it changes
 
-- **Submission 883**: its row labels need two corrections (the "exponential" row is not the exponential parametrisation of the full metric, whose value is 102), and its Result on the direction of the effect holds only for c = 0. There is no on-shell value of the kernel itself, only of the zero.
-- **Task 3420** (g-cross-term.md): its table's spread between rows is the same artefact. Its first two rows stand as the estimate; the other six should not be read as alternatives.
-- **Prediction 1**: 72 hidden scalars or ξ below −2.25 from the linear row, 91 or 96 scalars with dressing; no longer "72, 98, 111 or 174".
-- **Kill condition 2**: at the zero, the gauge and parametrisation dependence is not of order one. The dressing and vertex corrections remain uncontrolled.
-- `susy-content-condition` (submission 889), Step 5: its four zeros reduce to the linear-row one, 2.30, above the cutoff.
+- **Submission 883**: its row labels need two corrections (the "exponential" row is not the exponential parametrisation of the full metric, whose value is 102), and its Result on the direction of the effect holds only for c = 0. There is no on-shell value of the kernel itself; the zero has one only under the conditions of Result 4.
+- **Task 3420** and **prediction 1**: unchanged; Result 4 says what would remove the spread.
+- **Kill condition 2**: the dependence at the zero is small only under Result 4's conditions.
+- `susy-content-condition` (submission 889), Step 5: unchanged.
 - Requirement row 2 stays "partly".
 
 ## What was tried and not done
 
-- Ohta, Percacci & Pereira [3], the task's suggestion, expands about a maximally symmetric background [3, Sec. 3.1], where the Weyl tensor vanishes. Not usable for the table.
-- de Brito, Melichev, Percacci & Pereira 2021 (arXiv:2105.13886): first order in curvature only.
-- Not done: the explicit a(q) of Result 4; the cubic vertices; a wider search for a unimodular computation in the exponential parametrisation on a general background (none among these four papers).
+- Ohta, Percacci & Pereira [3] expand about a maximally symmetric background [3, Sec. 3.1], where the Weyl tensor vanishes: not usable.
+- arXiv:2105.13886: first order in curvature only.
+- Not done: a(q) and its regularity at the zero, and conditions (i) to (iii) of Result 4; the cubic vertices; a wider search for a unimodular computation in the exponential parametrisation on a general background (none among these four papers).
 - [2]'s on-shell Euler coefficient is 119/90, not 53/45 [2, Eq. 3.45]; not looked into, and not in the table.
 
 ## Sources
