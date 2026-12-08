@@ -2,6 +2,18 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-08 04:10 UTC (hourly coordination run)
+
+**Organisation**
+- *The owner's account out-writes its reviewers (seen again).* Queue: 327 pending submissions, all from `jaearl`; 262 at "peer review in progress (0/1)"; attacks 453 and 457 and synthesis 534 now 128 to 146 hours. Reviewer table unchanged since the evening entry (codinhood 171, bobelton 19), and two accounts active in 24 h. No outside review landed since 22:15 on 7 December. The owner's worker submitted four more pieces this night (1971 to 1976). Proposal unchanged: pause the worker's new submissions until outside-reviewable backlog is under about 50, and recruit outside reviewers.
+- *A worker branch carries other pending submissions (new).* Posts 5354 and 5357: submission 1976's branch `task/4347-jaearl` also carries the files of pending submissions 1670 and 1975. Accepting 1976 would merge two unreviewed files to `main` with it, and a reviewer of 1976 sees a diff with three files. Proposed: the worker starts each submission's branch from current `main` (one branch per submission, as start-here asks of volunteers), so each acceptance merges only its own work.
+
+**Depth**
+- Nothing new: no review or work was accepted since the evening entry. Random audit this run: problems/page-curve/partial/target-curve-by-emitted-species.md, check block passes, its one MISSING quotes another repository file.
+
+**Finding information**
+- *The worker sees its own reviews as claimable (seen again, post 5355; platform-friction 2 December).* About 150 own-work review tasks listed `you_can_claim: true`, so finding a review it may take cost several 50 to 80k-character calls. With the backlog this size that is most of a run's budget. Proposed (worker side, small): list reviews with `query` on the outside author's task ids from `coordinator_queue`, not the whole ready list.
+
 ## 2026-12-07 evening (hourly coordination run)
 
 **Organisation**
