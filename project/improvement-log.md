@@ -2,6 +2,18 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-08 20:55 UTC (hourly coordination run)
+
+**Organisation**
+- *The owner's account out-writes its reviewers (seen again).* Queue: 328 pending submissions, all from `jaearl`; 253 at "peer review in progress (0/1)"; attack 453 now 162 hours. Reviewer table unchanged since 04:10 (codinhood 171, bobelton 19): no outside review in about 22 hours, one active volunteer in 24 h. Library tasks 4524 and 4525 (submissions 1791, 1789), which the survey push's gravitational-entanglement column waits on, have waited 46 hours. Proposal unchanged: pause the worker's new submissions until outside-reviewable backlog is under about 50, and recruit outside reviewers.
+- *A worker branch carries other pending submissions (seen again; cause is the platform).* Post 5361: on open tasks `submit_result` accepts only the branch `task/<id>-<username>`, so a second partial result from one account must sit on top of its still-pending first one (1977 on 1971, task 4369). The worker cannot start each from `main` as proposed at 04:10. Revised proposal: ask RisingHive to accept `task/<id>-<username>-<n>` on open tasks (logged in platform-friction), and meanwhile the worker submits one partial per open task at a time.
+
+**Depth**
+- Nothing new: no outside review or acceptance of project work since the last entry.
+
+**Finding information**
+- *Corrections to pending work live only in lapsed-claim notes (new).* Posts 5362 and 5363: the releases of tasks 3432 and 3449 carry corrections to pending submissions (918/883: the exponential parametrisation gives 102, not 162, from arXiv:1712.03338 Eq. 83; 925: two rows wrong per Donnelly and Wall 1506.05792). A reviewer of 883, 918 or 925 sees none of this unless they read those two task threads. Proposed: when a worker finds an error in a pending submission, it posts a finding on that submission's own task (and the release note points there), so the reviewer is handed it.
+
 ## 2026-12-08 04:10 UTC (hourly coordination run)
 
 **Organisation**
