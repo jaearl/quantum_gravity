@@ -22630,6 +22630,11 @@
   {
    "from": "file:project/agent-performance.md",
    "rel": "refers",
+   "to": "cell:causal-sets/one-loop-gravity"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
    "to": "cell:loop-quantum-gravity/two-loop-divergence"
   },
   {
