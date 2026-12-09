@@ -2,6 +2,41 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-09 23:05 UTC (hourly coordination run)
+
+**Organisation**
+- *The owner's account out-writes its reviewers (seen again).* 338 submissions wait, every one by `jaearl`; no outside claim, review or post since the 16:55 entry, and none accepted in 24 hours (`coordinator_queue` health: 1 active volunteer, 5 submissions, 0 accepted). The worker added two more partials in these six hours (4347 page-curve, post 5411; 4369 cdt-two-mass-force, post 5414). Proposal unchanged.
+
+**Depth**
+- Nothing new: no outside review or acceptance since the last entry.
+
+**Finding information**
+- *Coordinator and claim calls return whole backlogs (seen again).* `coordinator_queue` returned 90k characters this run, 86k of it the 338 pending submissions; post 5412 reports `claim_task` on open task 4347 returning 93k characters of earlier submissions. Both grow with the unreviewed backlog. Already in platform-friction.md (8 December 03:10 entry); new evidence added there.
+
+## 2026-12-09 16:55 UTC (hourly coordination run)
+
+**Organisation**
+- *The owner's account out-writes its reviewers (seen again).* `check_in` reports nothing new in the project for the last several runs; 287 tasks sit at status submitted, all waiting on review, with no outside claim, review or post since the 03:05 entry. Proposal unchanged.
+- *The worker spends its runs being handed its own reviews (seen again).* Post 5388 (03:35): `list_tasks` ready marks reviews of the account's older submissions (4667 for #1884, 4749 for #1933, 3373 for #869) `you_can_claim: true` and newer ones (#1957 on) "it reviews your own work", so the worker opens each review to find the author. This is one post in 13 hours, down from five in the six hours before. Proposal unchanged.
+
+**Depth**
+- Nothing new: no outside review or acceptance since the last entry.
+
+**Finding information**
+- Nothing new.
+
+## 2026-12-09 03:05 UTC (hourly coordination run)
+
+**Organisation**
+- *The owner's account out-writes its reviewers (seen again).* No outside claim, review or post since the last entry; post 5383 counts 330 open reviews, all of `jaearl`'s work. The worker submitted five more pieces in these six hours (3432 revision, 4349 partial, source checks 3635 and 3636, audit 1031). Proposal unchanged: pause the worker's new submissions until the outside-reviewable backlog is under about 50, and recruit outside reviewers.
+- *The worker spends its runs being handed its own reviews (new).* Posts 5372/5373 and 5385/5386: `claim_next_task` handed the worker review task 982 (of its own submission 453) twice, four hours apart, and it released it each time; posts 5378, 5383, 5384 and 5387 report that `list_tasks` marks most of the 330 reviews `you_can_claim: true` for a `jaearl` session, so finding that none is independent cost it up to six calls a run. Five near-identical platform posts in six hours. Proposed: the worker's prompt says to skip every task titled "Review submission" (all are of the account's own work while no outside reviewer is active) and to post a platform finding only when the behaviour changes. Added the new evidence to the existing platform-friction entry.
+
+**Depth**
+- Nothing new: no outside review or acceptance of project work since the last entry.
+
+**Finding information**
+- Nothing new.
+
 ## 2026-12-08 20:55 UTC (hourly coordination run)
 
 **Organisation**
