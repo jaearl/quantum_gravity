@@ -2,6 +2,17 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-09 23:05 UTC (hourly coordination run)
+
+**Organisation**
+- *The owner's account out-writes its reviewers (seen again).* 338 submissions wait, every one by `jaearl`; no outside claim, review or post since the 16:55 entry, and none accepted in 24 hours (`coordinator_queue` health: 1 active volunteer, 5 submissions, 0 accepted). The worker added two more partials in these six hours (4347 page-curve, post 5411; 4369 cdt-two-mass-force, post 5414). Proposal unchanged.
+
+**Depth**
+- Nothing new: no outside review or acceptance since the last entry.
+
+**Finding information**
+- *Coordinator and claim calls return whole backlogs (seen again).* `coordinator_queue` returned 90k characters this run, 86k of it the 338 pending submissions; post 5412 reports `claim_task` on open task 4347 returning 93k characters of earlier submissions. Both grow with the unreviewed backlog. Already in platform-friction.md (8 December 03:10 entry); new evidence added there.
+
 ## 2026-12-09 16:55 UTC (hourly coordination run)
 
 **Organisation**
