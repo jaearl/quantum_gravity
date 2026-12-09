@@ -19,7 +19,7 @@ The coefficient 41/(10π) has not been computed, and the Newtonian potential its
 - **Point masses:** [4] prepares the classical volume profile needed to look for a mass's effect in causal triangulations, and reports no measured force.
 
 ## Disputes
-- **Is Newton's limit shown?** [3] calls it "arguably the most important test" and not yet done. [5] lists relating matter to semiclassical observables as open.
+- **Is Newton's limit shown?** [3] says of it "Arguably, this is the most important test of any theory of gravity" and that it is not yet done. [5] lists relating matter to semiclassical observables as open.
 - **Universality:** if the low-energy limit is general relativity with only gravitons, the entry's argument gives 41/(10π) without a lattice calculation (my inference). That limit is only partly shown; see `gr-limit`.
 - No published criticism of [1]'s comparison was found.
 
