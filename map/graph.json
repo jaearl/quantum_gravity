@@ -22625,6 +22625,11 @@
   {
    "from": "file:project/agent-performance.md",
    "rel": "refers",
+   "to": "cell:causal-dynamical-triangulations/newton-quantum-correction"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
    "to": "cell:causal-sets/graviton-spin2"
   },
   {
@@ -22641,6 +22646,11 @@
    "from": "file:project/agent-performance.md",
    "rel": "refers",
    "to": "cell:non-commutative-geometry/gw-speed"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "cell:supergravity/graviton-spin2"
   },
   {
    "from": "file:project/agent-performance.md",
