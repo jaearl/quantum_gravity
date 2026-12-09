@@ -3514,6 +3514,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:1712.03338": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:1712.03928": {
    "label": "",
    "kind": "paper",
@@ -22620,7 +22625,17 @@
   {
    "from": "file:project/agent-performance.md",
    "rel": "refers",
+   "to": "cell:causal-dynamical-triangulations/newton-quantum-correction"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
    "to": "cell:causal-sets/graviton-spin2"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "cell:causal-sets/one-loop-gravity"
   },
   {
    "from": "file:project/agent-performance.md",
@@ -22635,12 +22650,27 @@
   {
    "from": "file:project/agent-performance.md",
    "rel": "refers",
+   "to": "cell:supergravity/graviton-spin2"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
    "to": "development:fixed-point-standard-model/static-potential-fr-flow"
   },
   {
    "from": "file:project/agent-performance.md",
    "rel": "refers",
+   "to": "development:zero-action-gravity/horizon-covariance-regulators"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
    "to": "development:zero-action-gravity/horizon-energy-width"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "note:0904.0453"
   },
   {
    "from": "file:project/agent-performance.md",
@@ -22671,6 +22701,11 @@
    "from": "file:project/development.md",
    "rel": "refers",
    "to": "file:project/attack.md"
+  },
+  {
+   "from": "file:project/improvement-log.md",
+   "rel": "mentions",
+   "to": "paper:1712.03338"
   },
   {
    "from": "file:project/improvement-log.md",

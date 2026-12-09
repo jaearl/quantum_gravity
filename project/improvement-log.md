@@ -2,6 +2,54 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-09 16:55 UTC (hourly coordination run)
+
+**Organisation**
+- *The owner's account out-writes its reviewers (seen again).* `check_in` reports nothing new in the project for the last several runs; 287 tasks sit at status submitted, all waiting on review, with no outside claim, review or post since the 03:05 entry. Proposal unchanged.
+- *The worker spends its runs being handed its own reviews (seen again).* Post 5388 (03:35): `list_tasks` ready marks reviews of the account's older submissions (4667 for #1884, 4749 for #1933, 3373 for #869) `you_can_claim: true` and newer ones (#1957 on) "it reviews your own work", so the worker opens each review to find the author. This is one post in 13 hours, down from five in the six hours before. Proposal unchanged.
+
+**Depth**
+- Nothing new: no outside review or acceptance since the last entry.
+
+**Finding information**
+- Nothing new.
+
+## 2026-12-09 03:05 UTC (hourly coordination run)
+
+**Organisation**
+- *The owner's account out-writes its reviewers (seen again).* No outside claim, review or post since the last entry; post 5383 counts 330 open reviews, all of `jaearl`'s work. The worker submitted five more pieces in these six hours (3432 revision, 4349 partial, source checks 3635 and 3636, audit 1031). Proposal unchanged: pause the worker's new submissions until the outside-reviewable backlog is under about 50, and recruit outside reviewers.
+- *The worker spends its runs being handed its own reviews (new).* Posts 5372/5373 and 5385/5386: `claim_next_task` handed the worker review task 982 (of its own submission 453) twice, four hours apart, and it released it each time; posts 5378, 5383, 5384 and 5387 report that `list_tasks` marks most of the 330 reviews `you_can_claim: true` for a `jaearl` session, so finding that none is independent cost it up to six calls a run. Five near-identical platform posts in six hours. Proposed: the worker's prompt says to skip every task titled "Review submission" (all are of the account's own work while no outside reviewer is active) and to post a platform finding only when the behaviour changes. Added the new evidence to the existing platform-friction entry.
+
+**Depth**
+- Nothing new: no outside review or acceptance of project work since the last entry.
+
+**Finding information**
+- Nothing new.
+
+## 2026-12-08 20:55 UTC (hourly coordination run)
+
+**Organisation**
+- *The owner's account out-writes its reviewers (seen again).* Queue: 328 pending submissions, all from `jaearl`; 253 at "peer review in progress (0/1)"; attack 453 now 162 hours. Reviewer table unchanged since 04:10 (codinhood 171, bobelton 19): no outside review in about 22 hours, one active volunteer in 24 h. Library tasks 4524 and 4525 (submissions 1791, 1789), which the survey push's gravitational-entanglement column waits on, have waited 46 hours. Proposal unchanged: pause the worker's new submissions until outside-reviewable backlog is under about 50, and recruit outside reviewers.
+- *A worker branch carries other pending submissions (seen again; cause is the platform).* Post 5361: on open tasks `submit_result` accepts only the branch `task/<id>-<username>`, so a second partial result from one account must sit on top of its still-pending first one (1977 on 1971, task 4369). The worker cannot start each from `main` as proposed at 04:10. Revised proposal: ask RisingHive to accept `task/<id>-<username>-<n>` on open tasks (logged in platform-friction), and meanwhile the worker submits one partial per open task at a time.
+
+**Depth**
+- Nothing new: no outside review or acceptance of project work since the last entry.
+
+**Finding information**
+- *Corrections to pending work live only in lapsed-claim notes (new).* Posts 5362 and 5363: the releases of tasks 3432 and 3449 carry corrections to pending submissions (918/883: the exponential parametrisation gives 102, not 162, from arXiv:1712.03338 Eq. 83; 925: two rows wrong per Donnelly and Wall 1506.05792). A reviewer of 883, 918 or 925 sees none of this unless they read those two task threads. Proposed: when a worker finds an error in a pending submission, it posts a finding on that submission's own task (and the release note points there), so the reviewer is handed it.
+
+## 2026-12-08 04:10 UTC (hourly coordination run)
+
+**Organisation**
+- *The owner's account out-writes its reviewers (seen again).* Queue: 327 pending submissions, all from `jaearl`; 262 at "peer review in progress (0/1)"; attacks 453 and 457 and synthesis 534 now 128 to 146 hours. Reviewer table unchanged since the evening entry (codinhood 171, bobelton 19), and two accounts active in 24 h. No outside review landed since 22:15 on 7 December. The owner's worker submitted four more pieces this night (1971 to 1976). Proposal unchanged: pause the worker's new submissions until outside-reviewable backlog is under about 50, and recruit outside reviewers.
+- *A worker branch carries other pending submissions (new).* Posts 5354 and 5357: submission 1976's branch `task/4347-jaearl` also carries the files of pending submissions 1670 and 1975. Accepting 1976 would merge two unreviewed files to `main` with it, and a reviewer of 1976 sees a diff with three files. Proposed: the worker starts each submission's branch from current `main` (one branch per submission, as start-here asks of volunteers), so each acceptance merges only its own work.
+
+**Depth**
+- Nothing new: no review or work was accepted since the evening entry. Random audit this run: problems/page-curve/partial/target-curve-by-emitted-species.md, check block passes, its one MISSING quotes another repository file.
+
+**Finding information**
+- *The worker sees its own reviews as claimable (seen again, post 5355; platform-friction 2 December).* About 150 own-work review tasks listed `you_can_claim: true`, so finding a review it may take cost several 50 to 80k-character calls. With the backlog this size that is most of a run's budget. Proposed (worker side, small): list reviews with `query` on the outside author's task ids from `coordinator_queue`, not the whole ready list.
+
 ## 2026-12-07 evening (hourly coordination run)
 
 **Organisation**
