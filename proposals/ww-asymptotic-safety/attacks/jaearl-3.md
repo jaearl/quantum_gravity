@@ -30,7 +30,9 @@ So a trajectory failing [1]'s condition does not conflict with the theorem. In t
 Split symmetry gives Γ^(2;1) = Γ^(3) and Γ^(1;1) = Γ^(2) = G⁻¹, and the terms cancel (symbolic). Two consequences:
 
 - The condition is needed to third order in fields with one leg off shell. "What would make it rigorous", item 1, asks for it "between physical states, at least to second order in h": not enough.
-- The gauge-fixing action [1, Eq. 2.3] is quadratic in h, so it is in Γ^(2) but not in Γ^(1;1) at h = 0. The leftover is Γ_gf^(2;1) + Γ^(3) G Γ_gf^(2). The first vanishes when both polarisations obey the gauge condition, since each term carries a factor F[h]. The second puts a pure-gauge mode on the off-shell leg and vanishes by the Ward identity of the invariant part. So assumption 5 holds at tree level. Loops are not covered; [1, footnote 13] says Γ^gf + Γ^gh "never becomes split-symmetric".
+- The gauge-fixing action [1, Eq. 2.3] is quadratic in h, so it is in Γ^(2) but not in Γ^(1;1) at h = 0. The leftover is Γ_gf^(2;1) + Γ^(3) G Γ_gf^(2). The first vanishes when both polarisations obey the gauge condition, since each term carries a factor F[h]. The second puts a pure-gauge mode on the off-shell leg and vanishes by the Ward identity of the invariant part. So the gauge-fixing half of assumption 5 holds at tree level.
+- The boundary half. T^{μν}(x) is a derivative at an interior point, so δḡ can be supported near x, away from any boundary. A term ∫∂_μV^μ then changes by ∮δV^μ dS_μ = 0, and a term living on the boundary (Gibbons–Hawking–York) has no derivative at x. Neither enters ⟨p′|T(x)|p⟩, so the cancellation holds for the local matrix element at tree level and k = 0. Boundary terms do set the charge ∫T_{0μ} d³x, a surface integral at infinity as in general relativity: that is assumption 4 failing, not 5. Which fall-off conditions [1] assumes I did not check.
+- Not covered: loops; [1, footnote 13] says Γ^gf + Γ^gh "never becomes split-symmetric".
 
 ## 3. The Sec. 5.3 sentence, and smaller points
 - The proposal reads [1] correctly; attack jaearl-2 was wrong that generic trajectories run to (3π/5, −2/5). Linearising [1, Eq. 5.1a] about g• = −2/B₁ gives ∂_t δg = (2 + 2B₁g•) δg = −2 δg, so δg grows as k⁻² towards k = 0. [1, Sec. 5.4.3 (C)] calls the attractor "IR repulsive in all directions". Item (C) of Sec. 5.3 conflicts with the paper's own equations.
@@ -44,8 +46,8 @@ Needs a stated change. The escape argument stands, but it is general relativity'
 3. Replace the field-equation sentence by the cancellation above.
 
 ## What I tried that did not work
-- Rederived the proposal's 1/G^B(k) and Λ^B from [1, Eqs. 5.2a, 5.26]: correct, except that "g^B = 3π/5 at every k" holds only in the far infrared ([1, Eq. 5.4]: 8.18 in the ultraviolet).
-- Tried to make the gauge-fixing term spoil step 4 at tree level: it drops out.
+- Rederived the proposal's 1/G^B(k) and Λ^B from [1, Eqs. 5.2a, 5.26]: correct, except that the proposal's g^B = 3π/5 at every k holds only in the far infrared ([1, Eq. 5.4]: 8.18 in the ultraviolet).
+- Tried to make the gauge-fixing term or a boundary term spoil step 4 at tree level: both drop out of the local matrix element.
 - [2] read in abstract only; point 2 is a pointer.
 
 ## Sources
