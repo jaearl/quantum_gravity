@@ -3339,6 +3339,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1612.05625": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:1612.08978": {
    "label": "Kallosh 2017, \"Cancellation of Conformal and Chiral Anomalies in N ≥ 5 supergravities\", Phys. Rev. D 95, 041701",
    "kind": "paper",
@@ -3543,6 +3548,11 @@
    "label": "Doboszewski & Linnemann 2017, \"How not to establish the non-renormalizability of gravity\"",
    "kind": "paper",
    "opened": true
+  },
+  "paper:1712.09966": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
   },
   "paper:1801.00915": {
    "label": "Anselmi 2018, \"Fakeons and Lee-Wick models\"",
@@ -22625,6 +22635,11 @@
   {
    "from": "file:project/agent-performance.md",
    "rel": "refers",
+   "to": "attack:birefringence-separator/jaearl-3"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
    "to": "cell:causal-dynamical-triangulations/newton-quantum-correction"
   },
   {
@@ -24646,6 +24661,16 @@
    "from": "proposal:kerr-surface-return",
    "rel": "cites",
    "to": "paper:2603.19021"
+  },
+  {
+   "from": "proposal:kerr-surface-return",
+   "rel": "mentions",
+   "to": "paper:1612.05625"
+  },
+  {
+   "from": "proposal:kerr-surface-return",
+   "rel": "mentions",
+   "to": "paper:1712.09966"
   },
   {
    "from": "proposal:log-neutral-spectrum",
