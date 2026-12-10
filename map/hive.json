@@ -3951,6 +3951,12 @@
    "opened": true
   },
   {
+   "id": "paper:1612.05625",
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:1612.08978",
    "label": "Kallosh 2017, \"Cancellation of Conformal and Chiral Anomalies in N ≥ 5 supergravities\", Phys. Rev. D 95, 041701",
    "kind": "paper",
@@ -4195,6 +4201,12 @@
    "label": "Doboszewski & Linnemann 2017, \"How not to establish the non-renormalizability of gravity\"",
    "kind": "paper",
    "opened": true
+  },
+  {
+   "id": "paper:1712.09966",
+   "label": "",
+   "kind": "paper",
+   "opened": false
   },
   {
    "id": "paper:1801.00915",
@@ -26385,6 +26397,16 @@
    "from": "proposal:kerr-surface-return",
    "rel": "cites",
    "to": "paper:2603.19021"
+  },
+  {
+   "from": "proposal:kerr-surface-return",
+   "rel": "mentions",
+   "to": "paper:1612.05625"
+  },
+  {
+   "from": "proposal:kerr-surface-return",
+   "rel": "mentions",
+   "to": "paper:1712.09966"
   },
   {
    "from": "proposal:log-neutral-spectrum",
