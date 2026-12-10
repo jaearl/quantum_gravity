@@ -10,9 +10,9 @@
 **Spectral action (Connes' strand).** No published photon dispersion relation found.
 
 ## Sources
-1. Amelino-Camelia & Majid 1999, "Waves on noncommutative spacetime and gamma-ray bursts", arXiv:hep-th/9907110, Eq. 17. Opened in part (first half).
+1. Amelino-Camelia & Majid 1999, "Waves on noncommutative spacetime and gamma-ray bursts", arXiv:hep-th/9907110, Eq. 17. **Opened** in part (first half).
 2. Borowiec, Gupta, Meljanac & Pachoł 2009, "Constraints on the quantum gravity scale from κ-Minkowski spacetime", arXiv:0912.3299, Sec. IV. Opened.
-3. Mercati & Sergola 2018, "Light Cone in a Quantum Spacetime", arXiv:1810.08134, abstract and introduction. Opened in part.
+3. Mercati & Sergola 2018, "Light Cone in a Quantum Spacetime", arXiv:1810.08134, abstract and introduction. **Opened** in part.
 4. Guralnik, Jackiw, Pi & Polychronakos 2001, "Testing Non-commutative QED, Constructing Non-commutative MHD", arXiv:hep-th/0106044, Eqs. 22–23. Opened.
 5. Carroll, Harvey, Kostelecký, Lane & Okamoto 2001, "Noncommutative Field Theory and Lorentz Violation", arXiv:hep-th/0105082, abstract, Eq. 5. Opened.
 6. Chaichian, Kulish, Nishijima & Tureanu 2004, "On a Lorentz-Invariant Interpretation of Noncommutative Space-Time and Its Implications on Noncommutative QFT", arXiv:hep-th/0408069, abstract, conclusions. Opened.

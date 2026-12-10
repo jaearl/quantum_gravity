@@ -3,7 +3,7 @@
 - verdict: consistent
 
 ## Basis
-**By symmetry.** Supergravity about flat space keeps Poincaré invariance, and supersymmetry contains the Poincaré algebra. A photon then has E = pc at every energy in vacuum, with no preferred frame. [1] builds the consistent massless theories from Poincaré invariance and includes those with spin-3/2 states. The entry says that theories with exact Lorentz invariance pass automatically.
+**By symmetry.** Supergravity about flat space keeps Poincaré invariance, and supersymmetry contains the Poincaré algebra. A photon then has E = pc at every energy in vacuum, with no preferred frame. [1] builds the consistent massless theories from three-point amplitudes fixed by Poincaré invariance, with locality, unitarity and constructibility, and includes those with spin-3/2 states. The entry says that theories with exact Lorentz invariance pass automatically.
 
 **Not derived.** I found no paper that computes a photon delay law in supergravity or compares it with gamma-ray bursts, so the pass rests on the symmetry rather than on a calculation.
 

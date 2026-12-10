@@ -18,6 +18,26 @@
 
 Computed with Λ = 3Ω_Λ H₀²/c², ρ_Λ = Ω_Λ · 3H₀²/(8πG) and ρ_Planck = c⁵/(ħG²), from H₀ = 67.36 [1] and 68.17 km/s/Mpc [2]. The DESI error uses its Ω_m–H₀ correlation, −0.975.
 
+```check
+# Recomputes the table above from H0 and Omega_Lambda (CODATA constants).
+import math
+c, G, hbar, eV = 2.99792458e8, 6.67430e-11, 1.054571817e-34, 1.602176634e-19
+Mpc = 3.0856775814913673e22
+lP2 = hbar * G / c**3                               # Planck length squared, m^2
+rho_Pl = c**5 / (hbar * G**2)                       # Planck energy density / c^2, kg/m^3
+for H0_kms, OL, Lam, LamPl, u, quart, ratio in [
+        (67.36, 0.6847, 1.09e-52, 2.846e-122, 5.2e-10, 2.24, 1.13e-123),    # Planck 2018 [1]
+        (68.17, 0.6973, 1.136e-52, 2.97e-122, 5.5e-10, 2.26, 1.18e-123)]:   # DESI DR2 + CMB [2]
+    H0 = H0_kms * 1e3 / Mpc
+    L = 3 * OL * H0**2 / c**2
+    rho = OL * 3 * H0**2 / (8 * math.pi * G)
+    near(L, Lam, rel=0.01)
+    near(L * lP2, LamPl, rel=0.01)
+    near(rho * c**2, u, rel=0.02)
+    near((rho * c**2 * (hbar * c)**3) ** 0.25 / eV * 1e3, quart, rel=0.01)   # meV
+    near(rho / rho_Pl, ratio, rel=0.02)
+```
+
 **Puzzle, not measured:** naive quantum estimates of vacuum energy exceed this, by an amount that depends on the estimate (see Caveats).
 
 ## Why it constrains quantum gravity

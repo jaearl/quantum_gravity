@@ -3,7 +3,7 @@
 - verdict: partial
 
 ## Basis
-**The tensor modes are there.** Linearising about flat space, Hořava finds a transverse-traceless tensor with two propagating physical polarisations [1, linearised analysis]. In the infrared the healthy extension has a spin-2 mode with ω² proportional to k², so massless [2, 3].
+**The tensor modes are there.** Linearising about flat space, Hořava finds a transverse-traceless tensor with two propagating physical polarisations [1, linearised analysis]. In the infrared the healthy extension's helicity-2 modes propagate at speed 1 (with ξ = 1), so they are massless [2, after Eq. 19; 3].
 
 **So is a scalar.** Outside special λ (1 and 1/3) the scalar does not decouple in the original model [1]. Sotiriou's review calls it a ghost for part of the parameter range and discusses its instability and strong coupling [4]. The extension gives it a healthy quadratic action [2].
 
@@ -14,11 +14,11 @@
 **Against the entry.** The spectrum half is found (two massless tensor modes, plus an extra mode). The coupling half isn't. The entry says a helicity-2 mode "with couplings not computed" is not enough, hence partial.
 
 ## Sources
-1. Hořava 2009, arXiv:0901.3775, linearised analysis. Opened in part.
-2. Blas, Pujolàs & Sibiryakov 2009, arXiv:0909.3525. Abstract opened.
-3. Blas, Pujolàs & Sibiryakov 2010, arXiv:1007.3503, Secs. 5.1, 5.4. Opened in part.
-4. Sotiriou 2010, arXiv:1010.3218, Secs. on linearisation and conclusions. Opened in part.
-5. Gümrükçüoğlu, Saravani & Sotiriou 2017, arXiv:1711.08845. Opened in part.
+1. Hořava 2009, arXiv:0901.3775, linearised analysis. **Opened** in part.
+2. Blas, Pujolàs & Sibiryakov 2009, arXiv:0909.3525. **Opened** in full (task 3552).
+3. Blas, Pujolàs & Sibiryakov 2010, arXiv:1007.3503, Secs. 5.1, 5.4. **Opened** in part.
+4. Sotiriou 2010, arXiv:1010.3218, Secs. on linearisation and conclusions. **Opened** in part.
+5. Gümrükçüoğlu, Saravani & Sotiriou 2017, arXiv:1711.08845. **Opened** in part.
 6. Bellorín, Bórquez & Droguett 2022, arXiv:2212.14079. Abstract opened.
 
 Searched on 1 December 2026: titles on INSPIRE for Hořava or Lifshitz gravity, 25 terms; none names a soft theorem. Not a full-text search.
@@ -29,4 +29,4 @@ Searched on 1 December 2026: titles on INSPIRE for Hořava or Lifshitz gravity, 
 - A U(1)-extended version removes the scalar in some treatments; [4] says its dynamics had not been adequately studied. I read no later paper on it.
 
 ## Disputes
-- Whether the scalar mode makes the original theory inconsistent: critics say so (see `gr-limit`), while the extension's authors say their version is cured [2].
+- Whether the scalar mode makes the original theory inconsistent: critics say so (see `gr-limit`), while the extension's authors say their version is "free from the pathologies" at quadratic order and conjecture that it is weakly coupled at all energies [2]; later work disputes the second point (see `gr-limit`).

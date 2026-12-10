@@ -29,6 +29,17 @@ From [1], Sec. 4.1, for Eq. 1:
 
 Computed check: D/c = 2.68 × 10¹⁵ s, so 1.74 s gives +6.5 × 10⁻¹⁶ and (1.74 − 10) s gives −3.1 × 10⁻¹⁵, matching Eq. 1 after rounding.
 
+```check
+# Eq. 1 of [1] from its assumptions, and the widened window under Caveats.
+Mpc, c = 3.0856775814913673e22, 2.99792458e8
+T = 26 * Mpc / c                       # light travel time over 26 Mpc, s
+near(T, 2.68e15, rel=0.01)
+near(1.74 / T, 6.5e-16, rel=0.02)          # upper limit
+near((1.74 - 10) / T, -3.1e-15, rel=0.02)  # lower limit
+near((1.74 - 1000) / T, -3.7e-13, rel=0.02)
+near((1.74 + 100) / T, 3.8e-14, rel=0.02)
+```
+
 The result is an average over one line of sight, from a nearby source (judgment). It does not cover other frequencies, or speeds that vary with distance, time or direction, without further modelling (judgment). [2] and [3] time arrival between detectors and need no emission model for photons.
 
 ## How a theory is tested against it

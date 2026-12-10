@@ -14,7 +14,7 @@ One special case is derived. Rideout and Zohren define the maximal entropy of a 
 6. Machet & Wang 2020, "On the horizon entropy of a causal set", arXiv:2012.06212v2. **Abstract opened.**
 
 ## Special cases and limits
-- **Evidence in [1]:** analytic for balls in flat space, numerical for hyperbolic spherically symmetric surfaces. Its authors call the class "clearly" very restricted and say curved space-times are future work. [2] still lists the extension as open in 2019.
+- **Evidence in [1]:** analytic for balls in flat space, numerical for hyperbolic spherically symmetric surfaces, whose largest size [1, Sec. 4.2] calls "still very small", of order 10⁻³³ m, a few Planck lengths. Its authors call the class "clearly" very restricted and say curved space-times are future work. [2] still lists the extension as open in 2019.
 - **Prediction:** the 1.57 Planck lengths is offered as a value for the discreteness scale. [1] says it depends on dimension, but not on the region chosen in a given dimension.
 - **Towards Bousso's bound:** [1] hopes that a formulation in terms of order alone may explain it. Not done.
 - **What is counted:** [1] calls the elements potential degrees of freedom. Nothing shows that the actual number of quantum states is the exponential of the count (my reading).

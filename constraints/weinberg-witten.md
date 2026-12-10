@@ -30,6 +30,23 @@ A proposal in which the graviton is a bound state or collective mode of a Lorent
 
 **Proof idea** [1]: in the frame where p' = −p in space, rotating by θ about p gives the states a phase e^{±2isθ}, but T_{μν} has only components with |m| ≤ 2. For s > 1, 2s > 2, so every matrix element vanishes (computed check).
 
+```check
+# About the momentum axis, the two transverse circular components carry
+# opposite weights. The time and longitudinal components are invariant.
+vector_weights = (-1, 0, 0, 1)
+tensor_weights = {a + b for a in vector_weights for b in vector_weights}
+max_weight = max(abs(m) for m in tensor_weights)
+near(max_weight, 2, rel=0)
+
+# Eq. (13): opposite momenta give opposite rotation weights.
+# Eq. (14): a nonzero matrix element needs their difference in tensor_weights.
+weight_gap_per_unit_spin = abs(1 - (-1))
+near(max_weight / weight_gap_per_unit_spin, 1, rel=0)
+for helicity in (-2, 2):
+    assert helicity - (-helicity) not in tensor_weights
+assert 1 - (-1) in tensor_weights  # The selection rule permits the boundary.
+```
+
 ## How a theory is tested against it
 Ask which of these holds, after [2]'s list:
 

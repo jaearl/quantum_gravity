@@ -14,7 +14,7 @@
 ## Sources
 1. Ferrara, Kallosh, Linde & Porrati 2013, arXiv:1307.7696. Abstract opened.
 2. Kallosh, Linde & Roest 2013, arXiv:1311.0472. Abstract opened.
-3. Kallosh & Linde 2021, arXiv:2110.10902, abstract, Secs. 2, 4. Opened in part.
+3. Kallosh & Linde 2021, arXiv:2110.10902, abstract, Secs. 2, 4. **Opened** in part.
 4. Kallosh, Linde, Prokushkin & Shmakova 2001, arXiv:hep-th/0110089. Abstract opened.
 5. Cribiori & Farakos 2023, arXiv:2304.12806. Abstract opened.
 

@@ -3,13 +3,13 @@
 - verdict: partial
 
 ## Basis
-Propagation passes: in flat space the graviton is a massless state whose amplitudes [1] builds from Poincaré invariance, so E² = p²c². The entry also wants general-relativity-like generation, and that is shown only in sectors. Any Einstein–Maxwell solution embeds in N ≥ 2 [2], so neutral holes that source no other field have Einstein's metrics. For charged holes, Einstein–Maxwell–dilaton mergers are hard to tell from general relativity at the relatively small charges simulated [3], which doesn't cover arbitrary binaries. In N = 8 scattering the energy radiated at order G³ differs from general relativity's: the leading high-energy coefficient is 8 against 35/8 [4]. So partial.
+Propagation passes: in flat space the graviton is a massless state whose three-point amplitudes [1] fixes by Poincaré invariance (the rest follow from locality, unitarity and constructibility; masslessness is assumed), so E² = p²c². The entry also wants general-relativity-like generation, and that is shown only in sectors. Any Einstein–Maxwell solution embeds in N ≥ 2 [2], so neutral holes that source no other field have Einstein's metrics. For charged holes, Einstein–Maxwell–dilaton mergers are hard to tell from general relativity at the relatively small charges simulated [3], which doesn't cover arbitrary binaries. In N = 8 scattering the energy radiated at order G³ differs from general relativity's: the leading high-energy coefficient is 8 against 35/8 [4]. So partial.
 
 ## Sources
 1. McGady & Rodina 2014, arXiv:1311.2938v2. Abstract opened.
-2. Charles & Larsen 2015, arXiv:1505.01156, abstract, Sec. 2. Opened in part.
-3. Hirschmann, Lehner, Liebling & Palenzuela 2017, "Black Hole Dynamics in Einstein-Maxwell-Dilaton Theory", arXiv:1706.09875, abstract, Sec. V. Opened in part.
-4. Herrmann, Parra-Martinez, Ruf & Zeng 2021, "Radiative Classical Gravitational Observables at O(G³) from Scattering Amplitudes", arXiv:2104.03957, Sec. 7, Eqs. 7.51–7.52. Opened in part.
+2. Charles & Larsen 2015, arXiv:1505.01156, abstract, Sec. 2. **Opened** in part.
+3. Hirschmann, Lehner, Liebling & Palenzuela 2017, "Black Hole Dynamics in Einstein-Maxwell-Dilaton Theory", arXiv:1706.09875, abstract, Sec. V. **Opened** in part.
+4. Herrmann, Parra-Martinez, Ruf & Zeng 2021, "Radiative Classical Gravitational Observables at O(G³) from Scattering Amplitudes", arXiv:2104.03957, Sec. 7, Eqs. 7.51–7.52. **Opened** in part.
 5. Green, Ooguri & Schwarz 2007, "Decoupling Supergravity from the Superstring", arXiv:0704.0777. Abstract and opening opened.
 6. Bozzola & Paschalidis 2020, "General relativistic simulations of the quasi-circular inspiral and merger of charged black holes", arXiv:2006.15764v2. Abstract opened.
 7. Gregoire, Schwartz & Shadmi 2004, "Massive Supergravity and Deconstruction", arXiv:hep-th/0403224. Abstract opened.

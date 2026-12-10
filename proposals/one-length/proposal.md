@@ -41,7 +41,7 @@ Causal set theory builds space-time from discrete elements with a spacing ℓ. C
 
 **Closing the gap** needs μ/√v of about 1/160 for molecules. From v alone V would be 26,000 times the light cone's volume.
 
-If Λ also varies in space, the microwave background limits α further: below 10⁻⁵ [6] or 10⁻⁶–10⁻⁷ [7] (normalisations unchecked).
+If Λ also varies in space, the microwave background limits α further: below 10⁻⁵ [6], or 10⁻⁶ to 10⁻⁷ under two assumed closures, against the 10⁻² the same paper says acceleration needs [7, Sec. V] (normalisations unchecked).
 
 ## What it has been checked against
 - `bh-entropy`: the ¼ is an input (3). Partial, as in the survey cell.
@@ -50,7 +50,7 @@ If Λ also varies in space, the microwave background limits α further: below 10
 - All others: not yet checked.
 
 ## How it differs from existing approaches
-- [11], Sorkin 2005, uses one fundamental length for horizon entropy and the Λ fluctuation, and requires two horizon counts to agree. It is order-of-magnitude, with no σ, α or 1/8 and no fit. So assumption 2 and the idea of fixing Λ's size by horizon counting are **his**.
+- [11], Sorkin 2005, uses one fundamental length for horizon entropy and the Λ fluctuation, and shows that the four- and higher-dimensional horizon counts agree under Kaluza–Klein reduction, a check his Eq. 5 passes (codinhood's source check, task 3899). It is order-of-magnitude, with no σ, α or 1/8 and no fit. So assumption 2 and the idea of fixing Λ's size by horizon counting are **his**.
 - [1] reads α as a ratio of scales "with a grain of salt". [3] and [4] each fix ℓ and don't compare with Λ.
 - What I claim as new is the exact relation and the number 160. My searches and the attacks' found no earlier statement; weak evidence.
 
@@ -59,7 +59,7 @@ If Λ also varies in space, the microwave background limits α further: below 10
 2. Given molecule entropy and μ = v = 1, dark energy today would fluctuate by 160 times what Model 1 fits, so that combination is excluded. Equivalently, **μ/√v ≈ 1/160** is what a calculation of the per-element action must give.
 
 ## What would kill it
-1. A calculation of μ, for instance from the variance of the causal set action, which [9] has begun. μ near 1/160 would turn the mismatch into agreement; another value would kill the model or the count.
+1. A calculation of μ, for instance from the variance of the causal set action: [9] reduces that variance to "a core set of integrals that need to be computed" but evaluates none, leaving Minkowski and FRW to future work [9, Conclusions and Outlook]. μ near 1/160 would turn the mismatch into agreement; another value would kill the model or the count.
 2. A reason for horizons and volumes to see different lengths. The nonlocality scale doesn't do it: the attack estimates α at 10⁻⁴¹ or less, where 5–13 times ℓ is needed.
 3. Λ and V not conjugate, which [1] says isn't proved, or the uncertainty unsaturated; a larger α worsens the mismatch. Or Λ's mean is not zero.
 4. A different entropy count. [10] says other molecule definitions change the area coefficient by a factor of order one; that isn't 160.
@@ -76,6 +76,6 @@ Derived: ασ = μ/(8√v), the arithmetic. From sources: σ, ℓ, α, Sorkin's 
 6. Barrow 2006, arXiv:gr-qc/0612128. **Opened** in part.
 7. Zuntz 2007, arXiv:0711.2904. **Opened** in part.
 8. Sorkin 2007, arXiv:0710.1675. **Opened** in part; quotation from attack jaearl-1.
-9. Moradi, Yazdi & Zilhão 2024, arXiv:2407.03395. **Abstract opened.**
+9. Moradi, Yazdi & Zilhão 2024, arXiv:2407.03395v2. **Opened**: Secs. 1, 4, 5.4, 6 (task 3917).
 10. Barton et al. 2019, arXiv:1909.08620. **Opened** in part.
 11. Sorkin 2005, arXiv:gr-qc/0503057. **Opened** in part.

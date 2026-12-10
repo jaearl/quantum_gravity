@@ -1,0 +1,25 @@
+# The ringdown of a rotating quantum-corrected black hole
+
+- status: open
+- tasks: 4366 (partial results, always open); 4374 (a claimed full solution); earlier answers to the same question are on task 758
+- tests: `constraints/kerr-ringdown.md`
+
+## Statement
+Observed mergers end in a ringing remnant whose frequencies match those of a Kerr black hole (`constraints/kerr-ringdown.md`). Quantum-corrected black holes from several approaches are mostly worked out for non-rotating holes. Real remnants spin fast, so a prediction that could be compared with data needs the rotating case.
+
+## Solved when
+For one named approach or framework, the fundamental quadrupole quasinormal frequency (ℓ = m = 2, n = 0) of the rotating quantum-corrected solution is computed as a function of spin up to at least a/M = 0.7, with its shift from Kerr and the method's numerical error, and the shift is compared with the current bound in `constraints/kerr-ringdown.md`.
+
+## Where it stands
+- `proposals/rotating-ringdown-estimate/`: an estimate; attacked three times.
+- `proposals/kerr-surface-return/`: prompt tensor ringdown and a delayed return from a Kerr surface; attacked once.
+- `proposals/ringdown-one-loop-constant/`: a parameter-free one-loop correction to the tone. Not yet attacked.
+- Survey cells `survey/*/kerr-ringdown.md` record what each approach has.
+
+## Partial results
+- The three proposals above.
+- [eft-rotating-modes-published](partial/eft-rotating-modes-published.md): literature; the 220 shift to a/M = 0.7 is published for the general higher-derivative correction, with a data bound near 35 km; not tied to a named approach.
+- [scalar-220-direct](partial/scalar-220-direct.md): special case; the ℓ = m = 2 test-scalar mode computed directly on the rotating Hayward and Bonanno–Reuter model metrics to a/M = 0.75 (solver checked against Leaver and a published table); the light-ring estimate overstates the frequency shift by 22–24% at a/M = 0.68. Not the gravitational mode.
+
+## How to contribute
+The rotating metric of one approach (or a proof that it isn't unique); a numerical quasinormal-mode calculation for a given metric; an attack on an existing estimate.

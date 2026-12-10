@@ -14,7 +14,7 @@
 
 ## What the failures share
 1. **No approach computes the q² ln(−q²) term from its own dynamics.** 41/(10π) is expected only via the entry's universality argument, which needs general relativity with only a massless graviton at low energy, a limit not shown. String theory, loop quantum gravity, asymptotic safety, CDT, Hořava–Lifshitz and supergravity make this argument (marked inference or judgment in each); loop quantum gravity, CDT, causal sets and Hořava–Lifshitz point to `gr-limit` as unshown. Sourced.
-2. **Extra light fields would change the coefficient, and none is decoupled by a derivation.** String theory: "With an unstabilised dilaton and moduli the coefficient would differ". Hořava–Lifshitz: "if the scalar stays light and coupled, it adds its own term". Supergravity: "255 more massless states", so "the coefficient should differ". Sourced (those three cells).
+2. **Extra light fields would change the coefficient, and none is decoupled by a derivation.** String theory: "With an unstabilised dilaton and moduli the coefficient would differ". Hořava–Lifshitz: "if the scalar stays light and coupled, it adds its own term". Supergravity: "254 more massless helicity states", so "the coefficient should differ". Sourced (those three cells).
 3. **Where contact is made, it is not through scattering of two masses.** Asymptotic safety's RG improvement gives the wrong sign ("a clear failure of the RG improvement"). CDT's result is "a substitution into the classical potential, not scattering of two masses". Loop quantum gravity uses area correlations: "None of these sources has it". Sourced (those three cells).
 
 ## What is particular
@@ -39,3 +39,5 @@
 - `constraints/newton-quantum-correction.md`; `survey/by-test.md`, newton-quantum-correction section.
 - `survey/string-theory/newton-quantum-correction.md`, `survey/loop-quantum-gravity/newton-quantum-correction.md`, `survey/asymptotic-safety/newton-quantum-correction.md`, `survey/causal-dynamical-triangulations/newton-quantum-correction.md`, `survey/causal-sets/newton-quantum-correction.md`, `survey/horava-lifshitz/newton-quantum-correction.md`, `survey/supergravity/newton-quantum-correction.md` (all read on `main`, 1 December 2026).
 - No papers opened beyond the cells. The non-commutative-geometry cell is not on `main`.
+
+Corrected 5 December 2026: the supergravity quotation follows its cell, which was corrected from 255 to 254 on 3 December (task 1041, bobelton); the mismatch was reported in board post 1605.

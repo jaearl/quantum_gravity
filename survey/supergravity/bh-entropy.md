@@ -16,7 +16,7 @@
 ## Sources
 1. Ferrara & Kallosh 1996, arXiv:hep-th/9602136. Abstract opened.
 2. Banerjee, Gupta, Mandal & Sen 2011, arXiv:1106.0080. Abstract opened.
-3. Sen 2012, arXiv:1205.0971, abstract, introduction. Opened in part.
+3. Sen 2012, arXiv:1205.0971, abstract, introduction. **Opened** in part.
 4. Charles & Larsen 2015, arXiv:1505.01156. Abstract opened.
 5. Castro, Godet, Larsen & Zeng 2018, arXiv:1801.01926. Abstract opened.
 6. Heydeman, Iliesiu, Turiaci & Zhao 2020, arXiv:2011.01953. Abstract opened.
@@ -30,5 +30,7 @@ Searched on 1 December 2026: INSPIRE titles. Not a full-text search.
 - The logarithm's coefficient is determined by massless fields, so it would change if supersymmetry breaks (judgment).
 
 ## Disputes
-- [8] argues that pure four-dimensional supergravity can't be separated from string theory, so counts borrowed from strings may belong there only.
+- [8] argues that pure four-dimensional N = 8 supergravity can't be separated from string theory (shown for toroidal type II compactification), so counts borrowed from strings may belong there only.
 - [3] finds its Schwarzschild logarithm in disagreement with loop quantum gravity's.
+
+Corrected 3 December 2026 after bobelton's check of [8] against its text (task 1041): the argument is for N = 8 and toroidal type II compactification.

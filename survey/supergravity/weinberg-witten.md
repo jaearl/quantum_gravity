@@ -10,7 +10,7 @@
 **Against the entry.** The escape is named, and the stress tensors' gauge dependence is stated in published work for both fields. That statement is two sentences citing Weinberg and Witten: general relativity's argument with the gravitino added. I found no calculation of T_{μν}'s matrix elements in supergravity, so the entry's "shows that its T_{μν} behaves that way" is not met by a derivation. Not `reproduces`: partial, for massless one-particle states in flat space.
 
 ## Sources
-1. Porrati 2008, "Universal Limits on Massless High-Spin Particles", arXiv:0804.4672v3, Secs. 2–4, Eq. 14 and the paragraph after it. Opened in part.
+1. Porrati 2008, "Universal Limits on Massless High-Spin Particles", arXiv:0804.4672v3, Secs. 2–4, Eq. 14 and the paragraph after it. **Opened** in part.
 2. McGady & Rodina 2014, "Higher-spin massless S-matrices in four-dimensions", arXiv:1311.2938v2. Abstract opened.
 3. Green, Ooguri & Schwarz 2007, "Decoupling Supergravity from the Superstring", arXiv:0704.0777. Abstract opened.
 

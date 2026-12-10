@@ -13,14 +13,14 @@
 **Against the entry.** Weak pass: some theories admit Λ > 0 by choice ([4], [5]). In the known N = 8 cases the vacuum isn't a stable minimum. No strong pass.
 
 ## Sources
-1. Sen 2012, arXiv:1205.0971, footnote 6. Opened in part.
+1. Sen 2012, arXiv:1205.0971, footnote 6. **Opened** in part.
 2. Kallosh, Linde, Prokushkin & Shmakova 2001, arXiv:hep-th/0110089. Abstract opened.
 3. Kallosh, Linde, Prokushkin & Shmakova 2002, arXiv:hep-th/0208156. Abstract opened.
-4. Fré, Trigiante & Van Proeyen 2002, arXiv:hep-th/0205119, abstract, introduction. Opened in part.
+4. Fré, Trigiante & Van Proeyen 2002, arXiv:hep-th/0205119, abstract, introduction. **Opened** in part.
 5. Ellis and others 2019, arXiv:1907.09123. Abstract opened; author list not checked.
 6. Maldacena & Núñez 2000, arXiv:hep-th/0007018. Abstract opened.
 7. Obied, Ooguri, Spodyneiko & Vafa 2018, arXiv:1806.08362. Abstract opened.
-8. Cribiori & Farakos 2023, arXiv:2304.12806, abstract, Sec. 3.2. Opened in part.
+8. Cribiori & Farakos 2023, arXiv:2304.12806, abstract, Sec. 3.2. **Opened** in part.
 
 Searched on 1 December 2026: INSPIRE titles and the texts above. Not a full-text search.
 

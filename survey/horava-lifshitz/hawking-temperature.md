@@ -20,6 +20,7 @@ Black holes here have a Killing horizon and, inside it, a universal horizon that
 4. Michel & Parentani 2015, arXiv:1505.00332. Abstract and introduction opened.
 5. Del Porro, Herrero-Valea, Liberati & Schneider 2023, arXiv:2310.01472. Abstract opened.
 6. Xu & Ong 2020, arXiv:2005.02086. Abstract opened.
+7. Blas & Sibiryakov 2011, arXiv:1110.2195v2. **Opened** in part: abstract, Sec. 1, Discussion (task 3505).
 
 Searched on 1 December 2026: INSPIRE titles for Hořava or Lifshitz gravity (Hawking radiation, horizon). Not a full-text search.
 
@@ -32,4 +33,4 @@ Searched on 1 December 2026: INSPIRE titles for Hořava or Lifshitz gravity (Haw
 
 ## Disputes
 - [4] against [1] and [3]; [5] offers a resolution. I found no reply to [5].
-- Blas & Sibiryakov argue that the universal horizon is unstable (arXiv:1110.2195, abstract), which would undermine results that depend on its being regular.
+- [7] argues that the universal horizon is unstable at non-linear level and becomes a singular core, which would undermine results that depend on its being regular. It suggests the core may change the Hawking spectrum: in the extreme case "Hawking radiation gets completely suppressed" and the holes behave as "dark stars" [7, Discussion].

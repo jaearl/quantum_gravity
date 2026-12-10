@@ -1,0 +1,34 @@
+name: citations
+
+# Checks every arXiv citation against arXiv: the paper exists, a quoted title matches,
+# and the first author named is one of its authors. On a pull request only the files it
+# changes are checked; on main, every file. Paper details are cached in
+# sources/arxiv-metadata.json, so only new ids are looked up.
+
+on:
+  pull_request:
+    paths: ["constraints/**", "survey/**", "proposals/**", "synthesis/**", "replications/**"]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  citations:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check the citations in the files this pull request changes
+        if: github.event_name == 'pull_request'
+        run: |
+          files=$(git diff --name-only --diff-filter=AM origin/${{ github.base_ref }}...HEAD -- '*.md')
+          python scripts/check_citations.py --files $files
+      - name: Check every citation
+        if: github.event_name == 'push'
+        run: python scripts/check_citations.py

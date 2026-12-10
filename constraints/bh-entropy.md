@@ -45,3 +45,16 @@ Logarithmic corrections to the area term are further tests, with no agreed value
 - **Meaning is debated:** [1] discusses whether the states are at the horizon, in the thermal atmosphere, or elsewhere. With a Planck-scale cutoff, entanglement entropy scales as area, but its coefficient depends on the cutoff.
 - **Ensemble:** [1] notes that the canonical ensemble is inconsistent here, since a Schwarzschild black hole's heat capacity is negative.
 - **Status:** the formula is solid as semiclassical thermodynamics. Its reading as a number of states is widely held, not proved.
+
+```check
+# Statement: entropy of a one-solar-mass Schwarzschild black hole, in units of k_B.
+# Inputs are not from [1] (it works in G = c = hbar = k_B = 1): CODATA 2018 G and hbar,
+# c exact, and the IAU 2015 nominal solar GM = 1.3271244e20 m^3/s^2.
+import math
+G, hbar, c = 6.67430e-11, 1.054571817e-34, 2.99792458e8
+M = 1.3271244e20 / G                       # kg, about 1.988e30
+A = 16 * math.pi * G**2 * M**2 / c**4      # horizon area, m^2
+S = c**3 * A / (4 * G * hbar)              # S / k_B from the area formula
+near(S, 1.05e77, rel=0.01)
+near(4 * math.pi * G * M**2 / (hbar * c), S, rel=1e-12)   # the closed form in the text is the same thing
+```

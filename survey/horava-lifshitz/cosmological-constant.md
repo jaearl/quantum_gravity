@@ -16,8 +16,8 @@
 **Against the entry.** The restriction to detailed balance is optional, so the theory doesn't force the bad value: consistent. Nothing predicts the observed number.
 
 ## Sources
-1. Sotiriou 2010, arXiv:1010.3218v2, section on the general action. Opened in part.
-2. Vernieri & Sotiriou 2011, arXiv:1112.3385v2, Secs. II and conclusions. Opened in part.
+1. Sotiriou 2010, arXiv:1010.3218v2, section on the general action. **Opened** in part.
+2. Vernieri & Sotiriou 2011, arXiv:1112.3385v2, Secs. II and conclusions. **Opened** in part.
 3. Appignani, Casadio & Shankaranarayanan 2009, arXiv:0907.3121. Abstract opened.
 4. Garattini 2009, arXiv:0912.0136. Abstract opened.
 5. Contillo, Rechenberger & Saueressig 2013, arXiv:1309.7273. Abstract opened.

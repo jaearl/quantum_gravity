@@ -15,15 +15,15 @@
 **So:** laws exist, their scale is chosen, and nothing predicted is contradicted. Consistent.
 
 ## Sources
-1. Mukohyama, Nakayama, Takahashi & Yokoyama 2009, "Phenomenological Aspects of Horava-Lifshitz Cosmology", arXiv:0905.0055v2, Sec. III, Eqs. 4, 15–17. Opened in part.
-2. Mukohyama 2010 (review), arXiv:1007.5199, footnote 1. Opened in part.
+1. Mukohyama, Nakayama, Takahashi & Yokoyama 2009, "Phenomenological Aspects of Horava-Lifshitz Cosmology", arXiv:0905.0055v2, Sec. III, Eqs. 4, 15–17. **Opened** in part.
+2. Mukohyama 2010 (review), arXiv:1007.5199, footnote 1. **Opened** in part.
 3. Chen & Huang 2009, arXiv:0904.4565. Abstract opened.
 4. Zhang, Shu, Tang & Du 2020, arXiv:2011.00816. Abstract opened.
 5. de Farias et al. 2020, arXiv:2004.07661. Abstract opened.
 6. Passos et al. 2016, arXiv:1603.01558. Abstract opened.
-7. Pospelov & Shang 2010, arXiv:1010.5249v3. Opened in part.
-8. Liberati, Maccione & Sotiriou 2012, arXiv:1207.0670v2. Opened in part.
-9. Gümrükçüoğlu, Saravani & Sotiriou 2017, arXiv:1711.08845v2, Sec. III. Opened in part.
+7. Pospelov & Shang 2010, arXiv:1010.5249v3. **Opened** in part.
+8. Liberati, Maccione & Sotiriou 2012, arXiv:1207.0670v2. **Opened** in part.
+9. Gümrükçüoğlu, Saravani & Sotiriou 2017, arXiv:1711.08845v2, Sec. III. **Opened** in part.
 10. Coates, Melby-Thompson & Mukohyama 2018, arXiv:1805.10299. Abstract opened.
 11. Kimpton & Padilla 2013, arXiv:1301.6950v2. Abstract opened.
 

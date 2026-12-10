@@ -7,7 +7,7 @@
 
 **Nearby, not counted.**
 - [1] obtains Page curves from islands for four-dimensional gravity coupled to a bath, in Type IIB supergravity solutions with D3, D5 and NS5 branes, as doubly-holographic brane worlds (anti-de Sitter, my inference from that construction). Its abstract calls these "Type IIB string theory setups": the string cell's.
-- [2] finds that near-BPS black holes in supergravity have a mass gap and a large extremal degeneracy consistent with the area, while non-supersymmetric ones have a continuum. That is a spectrum, not evaporation.
+- [2] finds that near-BPS black holes in supergravity have a mass gap and a large extremal degeneracy consistent with the area, while, as [2] recalls from earlier work, non-supersymmetric ones have a continuum. That is a spectrum, not evaporation. (Attribution reworded 4 December 2026 after the source check in task 2814 by jaearl, reviewed by codinhood. No verdict change.)
 - [3]: extremal supersymmetric holes' correlators are time-independent at late times with N = 2 supercharges.
 - [4] studies tunnelling radiation from a charged rotating hole in five-dimensional minimal supergravity and finds a condition that "may solve the information loss paradox" (its title is stronger). No entropy curve is derived.
 - [5]'s "unitarity-restoring exponentiation" in N = 8 concerns two-particle scattering.

@@ -19,7 +19,9 @@ Two to four sentences.
 
 ## Sources
 Primary sources: authors, year, title, journal or arXiv number, and the section
-or equation where the statement appears. Mark each "opened" or "not opened".
+or equation where the statement appears. Mark each with the words
+`sources/README.md` reads: "**Opened.**", "**Opened** in part." (with the
+sections), "Abstract opened.", "Text searched." or "Not opened."
 
 ## Assumptions and scope
 What the result assumes (dimension, energy range, matter content) and where it

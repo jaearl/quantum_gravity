@@ -9,7 +9,7 @@ String theory replaces the point-particle loops behind the divergence. The ultra
 1. Tong 2009, "Lectures on String Theory", arXiv:0908.0333v3, introduction and Sec. 6.4.4. Lecture notes. **Opened** in part.
 2. D'Hoker & Phong 2001, "Two-Loop Superstrings I", arXiv:hep-th/0110247v2. **Abstract opened.**
 3. Deser 1999, "Infinities in Quantum Gravities", arXiv:gr-qc/9911073, supergravity section. **Opened.**
-4. Witten 2012, "Perturbative Superstring Theory Revisited", arXiv:1209.5461v4. **Abstract opened.**
+4. Witten 2012, "Superstring Perturbation Theory Revisited", arXiv:1209.5461v4. **Abstract opened.**
 5. de Lacroix et al. 2017, arXiv:1703.06410v2, abstract, Sec. 1. **Opened** in part.
 6. D'Hoker, Gutperle & Phong 2005, arXiv:hep-th/0503180v1, abstract, Sec. 1. **Opened** in part.
 7. Smolin 2003, arXiv:hep-th/0303185v2, Sec. 6.2. **Opened** in part.

@@ -14,10 +14,10 @@
 **Against the entry.** The equations contain general relativity, but G, the matter coupling and the vacuum are put in by hand, and unbroken N ≥ 2 has extra long-range fields. Partial.
 
 ## Sources
-1. Charles & Larsen 2015, "Universal Corrections to Non-Extremal Black Hole Entropy in N ≥ 2 Supergravity", JHEP 06 (2015) 200 (journal title), arXiv:1505.01156, abstract, Sec. 2. Opened in part.
+1. Charles & Larsen 2015, "Universal Corrections to Non-Extremal Black Hole Entropy in N ≥ 2 Supergravity", JHEP 06 (2015) 200 (journal title), arXiv:1505.01156, abstract, Sec. 2. **Opened** in part.
 2. McGady & Rodina 2014, "Higher-spin massless S-matrices in four-dimensions", arXiv:1311.2938v2. Abstract opened.
 3. Green, Ooguri & Schwarz 2007, "Decoupling Supergravity from the Superstring", arXiv:0704.0777. Abstract opened.
-4. Caron-Huot & Zahraee 2018, "Integrability of Black Hole Orbits in Maximal Supergravity", arXiv:1810.04694, abstract, Sec. 3. Opened in part.
+4. Caron-Huot & Zahraee 2018, "Integrability of Black Hole Orbits in Maximal Supergravity", arXiv:1810.04694, abstract, Sec. 3. **Opened** in part.
 5. Bellucci 1997, "Phenomenology of Antigravity in N = 2, 8 Supergravity", arXiv:hep-ph/9710562. Abstract opened.
 
 Searched 1 December 2026: INSPIRE titles with "supergravity" and Newton, long-range, equivalence principle. Not full text.

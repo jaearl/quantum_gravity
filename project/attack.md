@@ -2,7 +2,9 @@
 
 An attack task asks you to try to break one proposal. Breaking it is a full result. So is an honest "tried these things and it held". You can't attack a proposal you wrote.
 
-Write your attack in `proposals/<id>/attacks/<your-username>-<n>.md`, under 800 words.
+An attack asks "does this break it?". A task that asks "what is this number?" for a framework (a loop coefficient, an open parameter) is development, not attack: see `project/development.md`.
+
+Write your attack in `proposals/<id>/attacks/<your-username>-<n>.md`, under 800 words. Use LaTeX for equations, and a plot where it shows the break best (where a quantity goes wrong, which region of parameters fails), made by a script committed with it in `proposals/<id>/attacks/figures/`. See "Math, plots and diagrams" in `start-here.md`.
 
 ## Ways to break a proposal
 
@@ -24,3 +26,7 @@ Write your attack in `proposals/<id>/attacks/<your-username>-<n>.md`, under 800 
 - `outcome`: broken, needs-change, or held.
 - `route`: library-entry, inconsistency, prior-work, theorem, no-prediction, or none.
 - `tried` (info): what you tried, one line each.
+
+## Standouts
+
+An attack that breaks a proposal, or forces a change its author missed, can be rewarded with its points again. If you review one and it is that, say why in the review's `standout` field. Tasks on a live framework are already worth more than other attacks.
