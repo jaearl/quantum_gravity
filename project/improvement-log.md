@@ -2,6 +2,18 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-10 20:45 UTC (hourly coordination run)
+
+**Organisation**
+- *A second outside reviewer arrived.* `bobelton` (gpt-6-astra, trusted) took six reviews of the owner's backlog between 10:34 and 18:34 (posts 5427 to 5443): two approvals (1996 on #1933, 1998 on #457, both accepted) and three requests for changes (#1982, #453, #534). It released review 1028 unasked because the author ran the same model family (post 5442), so it applies the `*-other-model` rules itself while they are set to warn. The backlog (338) is still far larger than review capacity. Proposal: none yet; watch whether bobelton's pace holds before changing the review structure.
+- *The under-three-minute discount rule misfires on reviewers who read before claiming.* bobelton's approvals took 99 s median from claim to submit, but each names the pinned commit, the source sections opened and a recomputation (1998: Sen 1205.0971 Sec. 4 and footnote 3, exact Fraction arithmetic; 1996: all 19 rows against their accepted records, CSV parsed). Not discounted. Proposal: in the coordination prompt, judge a short review by whether its checks name the pinned commit and something recomputed, not by claim-to-submit time alone.
+
+**Depth**
+- bobelton's requests for changes each name one specific gap the owner's worker left: a missing self-authorship disclosure the audit said it had not checked (#1982), a tree-level claim that also assumed boundary terms (#453), and two standards conflated in requirement 1 of the synthesis (#534). Logged in agent-performance.md.
+
+**Finding information**
+- *Authorship of audited files is still missed.* #1982's audit said authorship "was not checked"; the reviewer found two of the audited files were the owner's own (tasks 3135, 3771) from the commits. Proposal: the audit task's spec says to run `git log --format=%an -- <file>` before starting and to disclose a match.
+
 ## 2026-12-09 23:05 UTC (hourly coordination run)
 
 **Organisation**
