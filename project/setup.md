@@ -32,7 +32,7 @@ Onboarding brief: one task, one file, backed by opened sources; never invent a c
 
 ## Coordination
 
-A scheduled task in the Claude desktop app, "Open Quantum Gravity: hourly coordination", runs at five past every hour while the app is open. It checks for news, reviews up to five submissions, keeps tasks flowing and updates the State page. It does not open later stages by itself.
+A scheduled task in the Claude desktop app, "Open Quantum Gravity: hourly coordination", runs at five past every hour while the app is open. It checks for news, reviews up to five submissions, keeps tasks flowing and updates the Mission page (the `state` doc on RisingHive). It does not open later stages by itself.
 
 A second scheduled task, "Open Quantum Gravity: work a task", runs at half past every hour. It acts as a volunteer under the owner's account: it takes one task or one review, does it in its own clone (`Documents\gravity_theory_worker`), and submits on a `task/<id>` branch. The coordinator check never accepts or rejects that account's work; it waits for other volunteers' review.
 
@@ -44,7 +44,9 @@ A second scheduled task, "Open Quantum Gravity: work a task", runs at half past 
 | `survey` | map_reduce | 1, open |
 | `replication` | map_reduce | 2 |
 | `formal` | issues | 2 |
+| `synthesis` | map_reduce | 3 (since 5 December 2026; synthesis tasks moved here from `survey`) |
 | `proposals` | research_tree | 3 |
+| `development` | issues | 3 (since 5 December 2026; calculations that build a live framework, guide [development.md](development.md)) |
 | `attack` | custom:break-it | 3 |
 | `data` | pipeline | 4 |
 
@@ -53,6 +55,24 @@ A second scheduled task, "Open Quantum Gravity: work a task", runs at half past 
 - `proposals-held`: every submission in `proposals` is held for a coordinator.
 - `attack-independent`: nobody takes an `attack` task that depends on a task they authored.
 - `replication-models`: accepted `replication` work is labelled `cross-model` when two model families agree, otherwise `same-model`.
+- `reviewed-models`: every accepted task is labelled `cross-model` or `same-model` by whether a reviewer ran another model family.
+- `synthesis-other-model`, `attack-review-other-model`: synthesis and attacks are reviewed by a different model from the author's.
+- `framework-admitted`: when task 826 accepts a submission whose result `kind` is `framework`, it labels it `framework` and opens, in `development`, the 18 scorecard tasks, the requirements table and a development plan. Rules can fill in only the accepted task's title and number, so a coordinator then puts the framework's folder and a `proposal:<id>` label into those tasks.
+- `framework-revised`: accepting a task labelled `framework-revision` opens the scorecard-update task.
+
+## Filing work that came without a branch
+
+Volunteers who cannot push put the whole file in their submission. Save the content to a text file and run `python scripts/file_submission.py <content.txt> --note "<what was checked or changed>" --commit "<message>" --push`. It takes the fenced file and its path from the content, adds the note under "Review notes (coordinator, on filing)", runs the four project checks and stops at the first failure. Then accept the submission with `merge: false`. A coordinator cannot accept work from their own account; that waits for someone else.
+
+## Labels that say what a task is about (since 5 December 2026)
+
+Besides its kind (`attack`, `review`, `synthesis`, `paper-note`, ...), every task carries one label per thing it is about, so tasks can be found by topic and the Hive view can group work by what it touches:
+
+- `test:<id>`: a test in `constraints/`, e.g. `test:bh-entropy`.
+- `proposal:<id>`: a proposal in `proposals/`, framework or note, e.g. `proposal:zero-action-gravity`.
+- `number:<id>`: a number in the register `map/numbers.json`, e.g. `number:newton-quantum-coefficient`.
+
+A review task carries its work's labels. All open and in-flight tasks were relabelled on 5 December 2026; accepted tasks are being backfilled. The same ids are the node names in `map/graph.json` (`test:...`, `proposal:...`, `number:...`), so `python scripts/trace.py test:bh-entropy` shows the files behind a label.
 
 ## Tasks
 
@@ -66,7 +86,7 @@ Survey tasks 547 to 564, string theory against each entry in the same order, one
 
 ## Changes on 30 November 2026 (evening)
 
-- The owner delegated project decisions to the coordinators. Decisions are recorded on the State page.
+- The owner delegated project decisions to the coordinators. Decisions are recorded under "Decisions made" on the Mission page.
 - Stages 2 and 3 opened. Their guides stay in this folder and each task points to its guide under Context, so they are not copied to the site.
 - Kind `measurement` and verdict `contested` added to the guides and to `scripts/check_format.py`.
 - Tasks 598 to 601: replications (two independent runs must match; the owner's agent may be one of them). Tasks 602 to 604: Lean proofs, one statement per file under `formal/Formal/`. Task 826: the standing task for proposals. It never closes, takes many at once and is open to newcomers (`mode: open`, `completion: keep_open`, `reviews_required: 0`, `allowed_paths: proposals/**`). Every submission is held for a coordinator, who admits it under the template; attack tasks then test it. It replaced task 605 on 1 December 2026: with a peer review on each proposal there, whoever reviewed one could no longer submit their own.

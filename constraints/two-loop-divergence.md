@@ -41,3 +41,16 @@ Compare the ln μ² coefficient rather than 209; see Caveats.
 - **The robust quantity:** the identical-helicity two-loop amplitude depends on ln μ² as −K (N_b − N_f)/8, with N_b and N_f the bosonic and fermionic four-dimensional states and K the kinematic factor of [1, Eq. 9]. [1] computed N_f = 0 and argued the rest from supersymmetry. For pure gravity N_b = 2, giving −1/4, as in [1]'s Table I. [1] says this coefficient is the better test of nonrenormalisability.
 - **Independence:** [1] says its identical-helicity four-graviton amplitude reproduces the Goroff–Sagnotti coefficient, which came from a three-point computation. With [4], that makes three calculations.
 - **Extra loops:** nothing here says what happens at three loops or beyond.
+
+```check
+# The two numbers the entry works out; the rest are quoted from [1] and [2].
+from fractions import Fraction as F
+# Assumptions: [3] and [4] use eps' = 4 - D, the entry eps = (4 - D)/2, so the
+# coefficient of the pole differs by eps'/eps.
+D = F(7, 2)                                  # any D other than 4 gives the same ratio
+assert (4 - D) / ((4 - D) / 2) == 2          # "a factor of two"
+# Caveats: ln mu^2 coefficient -K (N_b - N_f)/8 for pure gravity, in units of K.
+N_b, N_f = 2, 0                              # two graviton helicities, no fermions
+assert -F(N_b - N_f, 8) == F(-1, 4)          # "giving -1/4"
+near(float(-F(N_b - N_f, 8)), -0.25, rel=1e-12)
+```

@@ -15,7 +15,7 @@ This approach answers the matter problem directly. Benedetti, Machado and Sauere
 7. Draper et al. 2020, arXiv:2007.04396v1, Sec. 5.1. **Opened** in part.
 
 ## Special cases and limits
-- **Predictivity:** at a fixed point with finitely many relevant directions, the remaining coefficients, including those of perturbative counterterms, would be calculable [5]. That is the entry's second way to pass; [1] did not determine the full set.
+- **Predictivity:** at a fixed point with finitely many relevant directions, the remaining coefficients, including those of perturbative counterterms, would be calculable [5]. That is the entry's second way to pass; [1] did not determine the full set. In its truncation the UV critical surface is three-dimensional, so one direction in the counterterm couplings is fixed and nothing is said beyond the truncation (codinhood's source check, task 4085).
 - **Logarithms:** [5] says the flow reproduces loop results if expanded, and that its one-loop terms are easily found. [7] lists the universal one-loop form factors for pure gravity and with scalars. The entry's non-analytic terms then follow at low energy, if the flow reaches that regime (see `gr-limit`).
 - **Matter limits:** [2] finds that too many scalars and fermions, for a given number of gauge fields, destroy the fixed point. It disfavours supersymmetry and constrains grand unification.
 - **Signature:** [4] says most recent results begin to cover Lorentzian signature.

@@ -1,0 +1,124 @@
+{
+ "about": "The register of numbers: every quantity the project relies on in more than one file, with its value, its source and the patterns that find it in prose. scripts/build_map.py finds every file that states each number and fails if one states a value not listed under values or historical. Kept by coordinators; add an entry when a number is used in two or more files. Values are what the source file says; 'historical' lists values that are legitimately cited as superseded or as another paper's, each with why.",
+ "numbers": [
+  {
+   "id": "graviton-mass-bound",
+   "name": "Upper bound on the graviton mass from gravitational-wave dispersion",
+   "values": [1.92e-23],
+   "unit": "eV/c^2",
+   "status": "measurement, 90% credible",
+   "source": "constraints/graviton-mass.md",
+   "patterns": ["m_g\\s*(?:≤|<|≲)\\s*(?P<v>NUM)\\s*eV"],
+   "historical": {"1.27e-23": "GWTC-3 (2021), superseded by the 2026 bound"}
+  },
+  {
+   "id": "short-range-lambda",
+   "name": "Largest range of a gravitational-strength Yukawa force allowed (|alpha| = 1)",
+   "values": [38.6],
+   "unit": "µm",
+   "status": "measurement, 95% confidence",
+   "source": "constraints/inverse-square-short-range.md",
+   "patterns": ["λ\\s*(?:<|≤)\\s*(?P<v>NUM)\\s*[µμ]m"]
+  },
+  {
+   "id": "tensor-to-scalar-bound",
+   "name": "Upper bound on the tensor-to-scalar ratio r at 0.05/Mpc",
+   "values": [0.036, 0.032, 0.034],
+   "unit": "",
+   "status": "measurement, 95% confidence (BICEP/Keck 2021; with Planck PR4 and BAO 2022; with SPT and ACT 2025)",
+   "source": "constraints/tensor-modes.md",
+   "patterns": ["\\br(?:₀\\.₀₅|_\\{?0\\.05\\}?|0\\.05)?\\s*<\\s*(?P<v>0\\.\\d+)"],
+   "historical": {"0.042": "BICEP/Keck alone with cosmology freed (tensor-modes.md, Caveats)", "0.07": "the BICEP2/Keck 2015-era bound an older paper used (survey/causal-dynamical-triangulations/tensor-modes.md)", "0.005": "not a bound: the r below which zero-action-gravity's light window exists (proposals/zero-action-gravity/development/isocurvature.md)",
+   "0.001": "not a bound: CMB-S4's forecast 95% upper limit in the absence of a detection (proposals/tensor-ratio-separator/proposal.md)"}
+  },
+  {
+   "id": "gw-speed-window",
+   "name": "Allowed fractional difference between the speeds of gravity and light, GW170817",
+   "values": [3e-15, 7e-16],
+   "unit": "",
+   "status": "measurement",
+   "source": "constraints/gw-speed.md",
+   "patterns": ["(?P<v>NUM)\\s*≤\\s*Δv", "Δv/v\\S*\\s*≤\\s*\\+?(?P<v>NUM)"]
+  },
+  {
+   "id": "newton-quantum-coefficient",
+   "name": "Coefficient of the one-loop quantum correction to Newton's potential, in units of G hbar/(c^3 r^2)",
+   "values": [41],
+   "unit": "/(10π)",
+   "status": "established calculation",
+   "source": "constraints/newton-quantum-correction.md",
+   "qg": "qg/newton.py",
+   "patterns": ["(?<![\\d.])(?P<v>\\d+)/\\(?10\\s*π"],
+   "historical": {"121": "an earlier published value, corrected by its own authors (newton-quantum-correction.md, Caveats)", "127": "an earlier published value", "-127": "an earlier published value"}
+  },
+  {
+   "id": "two-loop-coefficient",
+   "name": "Two-loop counterterm coefficient of pure gravity (Goroff-Sagnotti, van de Ven)",
+   "values": [209],
+   "unit": "/1440 or /2880, by normalisation",
+   "status": "established calculation",
+   "source": "constraints/two-loop-divergence.md",
+   "patterns": ["(?<![\\d.])(?P<v>\\d+)/(?:1440|2880)"]
+  },
+  {
+   "id": "one-loop-scalar-coefficient",
+   "name": "One-loop R^2 counterterm coefficient for gravity with a minimally coupled scalar ('t Hooft-Veltman)",
+   "values": [203],
+   "unit": "/80",
+   "status": "established calculation",
+   "source": "constraints/one-loop-gravity.md",
+   "patterns": ["(?<![\\d.])(?P<v>\\d+)/80\\)?\\s*R"]
+  },
+  {
+   "id": "double-pulsar-ratio",
+   "name": "Double pulsar orbital decay, observed over predicted",
+   "values": [0.999963],
+   "unit": "",
+   "status": "measurement",
+   "source": "constraints/gr-limit.md",
+   "patterns": ["(?P<v>0\\.9999\\d+)\\s*±"]
+  },
+  {
+   "id": "planck-length",
+   "name": "Planck length",
+   "values": [1.616255e-35],
+   "rel": 0.005,
+   "unit": "m",
+   "status": "CODATA 2018",
+   "source": "qg/constants.py",
+   "qg": "qg/constants.py",
+   "patterns": ["(?P<v>1\\.6\\d*\\s*×\\s*10⁻³⁵)\\s*m\\b"]
+  },
+  {
+   "id": "sm-weyl-weight",
+   "name": "Weyl-squared weight N2 = Ns + 3 Nw + 12 Nv of the Standard Model (283) and with three right-handed neutrinos (292)",
+   "values": [283, 292],
+   "unit": "",
+   "status": "computed (qg.fields.n2, tested)",
+   "source": "qg/fields.py",
+   "qg": "qg/fields.py",
+   "patterns": ["N_?2\\s*=\\s*(?P<v>\\d{3})\\b", "12\\s*N_?[Vv]\\b[^.\\n]{0,12}?(?P<v>\\d{3}) for the Standard Model"]
+  },
+  {
+   "id": "zag-metric-loop-g",
+   "name": "The metric's own loop g in zero-action-gravity's 1/G = (N1 - g)/(12 pi l^2): published benchmarks only, not computed for the proposal's rule",
+   "values": [0, 14, 16, 20, 22, 46],
+   "unit": "",
+   "status": "speculative: benchmarks from other theories (unimodular 14 or 20, ordinary gravity 22 or 46; 16 from attack 1050)",
+   "source": "proposals/zero-action-gravity/proposal.md",
+   "files": "proposals/zero-action-gravity/",
+   "patterns": ["(?<![−+-] )(?<![−+-])\\bg\\s*=\\s*(?P<v>\\d+)\\b"]
+  },
+  {
+   "id": "zag-hidden-scalars",
+   "name": "Hidden minimal scalars zero-action-gravity needs beyond the Standard Model (range over g benchmarks)",
+   "values": [67, 110],
+   "unit": "scalars",
+   "status": "speculative: computed in kernel_poles.py for revision 3",
+   "source": "proposals/zero-action-gravity/proposal.md",
+   "files": "proposals/zero-action-gravity/",
+   "patterns": ["(?P<v>\\d+) to (?P<w>\\d+) hidden"],
+   "historical": {"51": "development/smooth-cutoff.md: lower end of the range with ℓ defined through G and the smooth weight", "70": "development/smooth-cutoff.md: upper end of that range, and the 70-scalar content of hidden-scalars.md", "72": "development/metric-form-factor.md: lower end with the metric's own Weyl kernel, over four off-shell continuations", "174": "development/metric-form-factor.md: upper end of that range"}
+  }
+ ]
+}

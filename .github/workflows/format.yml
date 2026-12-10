@@ -16,5 +16,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install the libraries check blocks may use
+        run: pip install -r requirements-checks.txt
       - name: Check library entries and survey cells
         run: python scripts/check_format.py
+      - name: Every figure is a committed file with the script that makes it
+        run: python scripts/check_figures.py
+      - name: Re-run every calculation shown in a check block
+        run: python scripts/run_checks.py
+      - name: Test the shared functions in qg/ against published values
+        run: python -m unittest discover -s qg/tests -t .
+      - name: No file contradicts the register of numbers (map/numbers.json)
+        run: python scripts/build_map.py --contradictions

@@ -10,10 +10,21 @@ The Eötvös parameter compares two bodies' free-fall accelerations, η = 2(a₁
 | Setting | Pair | η | Year |
 |---|---|---|---|
 | Space, MICROSCOPE [1, Eq. 5] | Ti–Pt alloys | **[−1.5 ± 2.3 (stat) ± 1.5 (syst)] × 10⁻¹⁵** | 2022 |
-| Laboratory, torsion balance [2, Table 3] | Be–Ti | (0.3 ± 1.8) × 10⁻¹³ | 2012 |
+| Laboratory, torsion balance [2, Table 3] | Be–Ti | (0.3 ± 1.8) × 10⁻¹³ | 2008 [3] (reviewed 2012) |
 | Laboratory, torsion balance [2, Table 3] | Be–Al | (−0.7 ± 1.3) × 10⁻¹³ | 2012 |
 
 All statistical errors are 1σ. [2] adds statistical and systematic errors in quadrature; [1] quotes them apart. Computed: combined in quadrature, [1]'s error is 2.7 × 10⁻¹⁵.
+
+```check
+# [1]'s combined error, its rounding under "Pass", and how much weaker [4] is.
+stat, syst = 2.3e-15, 1.5e-15               # [1, Eq. 5]
+comb = math.hypot(stat, syst)               # added in quadrature
+near(comb, 2.7e-15, rel=0.02)
+near(comb, 3e-15, rel=0.1)                  # "about ±3 × 10⁻¹⁵ at 1σ"
+ratio = 4.6e-7 / comb                       # [4]'s quoted error over [1]'s
+assert round(math.log10(ratio)) == 8        # "about 10⁸ times weaker"; ratio is 1.7e8
+assert round(math.log10(4.6e-7 / stat)) == 8    # the same with [1]'s statistical error alone
+```
 
 ## Why it constrains quantum gravity
 A theory may add light spin-0 or spin-1 fields whose couplings depend on composition; [1] says such fields lead to small apparent violations. The measurement limits those couplings at long range, whatever the theory does at the Planck scale (judgment).

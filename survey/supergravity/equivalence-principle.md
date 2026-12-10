@@ -13,9 +13,9 @@
 
 ## Sources
 1. McGady & Rodina 2014, arXiv:1311.2938v2. Abstract opened.
-2. Bellucci & Faraoni 1996, arXiv:hep-ph/9605443, Eqs. 1–9. Opened in part.
-3. Bellucci 1997, arXiv:hep-ph/9710562, text on ranges, footnote 3. Opened in part.
-4. Bellucci & Faraoni 1995, arXiv:hep-ph/9508281. Abstract opened.
+2. Bellucci & Faraoni 1996, arXiv:hep-ph/9605443, Eqs. 1–9. **Opened** in part.
+3. Bellucci 1997, arXiv:hep-ph/9710562, text on ranges, footnote 3. **Opened** in part.
+4. Bellucci & Faraoni 1995, arXiv:hep-ph/9508281. Opened in full by the source check of task 3938. The earlier, weaker version of [2] (|δγ/γ| < 10⁻¹¹, R_l ≤ 34η⁻¹ m); not cited in the text.
 
 Searched on 1 December 2026: INSPIRE titles with "supergravity" and "equivalence principle": none; with "antigravity": four. Not a full-text search.
 

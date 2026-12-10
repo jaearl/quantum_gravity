@@ -27,7 +27,11 @@ Two to six sentences on why the verdict holds.
 
 ## Sources
 As in library entries: authors, year, title, arXiv or journal, section or
-equation, and "opened" or "not opened".
+equation, and how far you opened it, in the words `sources/README.md` reads:
+"**Opened.**" (read in full), "**Opened** in part." (sections read; list them),
+"Abstract opened.", "Text searched." or "Not opened." Keep the bold: the ledger
+script counts a plain "Opened in part" as unmarked, or as abstract-only when
+the line also says "abstract".
 
 ## Special cases and limits
 Where the result holds and where it doesn't.

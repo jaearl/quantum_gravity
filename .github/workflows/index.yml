@@ -25,6 +25,10 @@ jobs:
           python-version: "3.12"
       - name: Rebuild the indexes
         run: python scripts/build_index.py
+      - name: Rebuild the map (map/graph.json, map/README.md)
+        run: python scripts/build_map.py
+      - name: Add new arXiv papers to the citation cache
+        run: python scripts/check_citations.py --update-cache --warn-only
       - name: Commit them if they changed
         run: |
           if [ -z "$(git status --porcelain)" ]; then

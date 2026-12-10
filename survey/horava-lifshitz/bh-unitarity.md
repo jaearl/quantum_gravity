@@ -17,7 +17,7 @@ I found no derivation of the radiation's entropy S_R(t), or of the final state o
 **Unitarity of the theory itself** has been proved for the Hořava theory, given a solution for the lapse function [4, abstract]. That concerns the quantum theory in general, not black holes.
 
 ## Sources
-1. Hořava 2009, arXiv:0901.3775, conclusions. Opened in part.
+1. Hořava 2009, arXiv:0901.3775, conclusions. **Opened** in part.
 2. Blas & Sibiryakov 2011, arXiv:1110.2195v2. Abstract and introduction opened.
 3. Xu & Ong 2020, arXiv:2005.02086. Abstract and the remnant passage opened.
 4. Bellorín, Bórquez & Droguett 2022, arXiv:2212.14079v2. Abstract opened.

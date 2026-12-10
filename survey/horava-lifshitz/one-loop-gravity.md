@@ -8,7 +8,7 @@
 **With a scalar.** The closest counterpart to the entry's scalar case is [4]: one-loop corrections to the propagator of a relativistic scalar minimally coupled at tree level to the non-projectable theory, in dimensional regularisation. It finds large corrections to the light cone at low energy, because the scalar graviton couples strongly to matter, and "evidence that higher order time derivatives may be generated, which is worrying if this is to be taken seriously as a UV complete theory". Such a term lies outside the action, so this bears directly on the entry's pass condition.
 
 **Other matter results.**
-- [1]'s introduction says that earlier work on matter counterterms suggests that renormalisability survives adding matter.
+- [1]'s introduction cites one-loop counterterms induced by a scalar with Lifshitz scaling as suggesting that renormalisability survives adding matter; its conclusions argue this for "any Lifshitz matter with only global internal symmetries". This does not cover the relativistic scalar of [4].
 - [5] couples the Standard Model to Lifshitz gravity. A large scale separation controls the induced Lorentz violation, but an instantaneous mode leaves some diagrams quadratically divergent; extra terms remove them. [4] says that those appear in its scheme as large momentum-dependent corrections.
 - [6] adds mixed time and space derivatives for this purpose. [7] confirms that power-law divergences spoil the mechanism in the projectable theory too, for all D ≥ 3, with fine tuning growing with D.
 
@@ -17,15 +17,15 @@
 **Against the entry.** Pure gravity alone "does not count". Work with matter finds extra divergences and possible higher time derivatives, with proposed cures. Partial.
 
 ## Sources
-1. Barvinsky et al. 2015, "Renormalization of Hořava gravity", arXiv:1512.02250v2, abstract, introduction. Opened in part.
+1. Barvinsky et al. 2015, "Renormalization of Hořava gravity", arXiv:1512.02250v2, abstract, introduction, Sec. 7. **Opened** in part.
 2. Barvinsky, Kurov & Sibiryakov 2021, arXiv:2110.14688. Abstract opened.
 3. Barvinsky, Herrero-Valea & Sibiryakov 2019, arXiv:1905.03798. Abstract opened.
-4. Kimpton & Padilla 2013, "Matter in Horava-Lifshitz gravity", arXiv:1301.6950v2, abstract, text on loop results. Opened in part.
-5. Pospelov & Shang 2010, arXiv:1010.5249v3, abstract, closing comments. Opened in part.
+4. Kimpton & Padilla 2013, "Matter in Horava-Lifshitz gravity", arXiv:1301.6950v2, abstract, text on loop results. **Opened** in part.
+5. Pospelov & Shang 2010, arXiv:1010.5249v3, abstract, closing comments. **Opened** in part.
 6. Colombo, Gümrükçüoğlu & Sotiriou 2014, arXiv:1410.6360. Abstract opened.
 7. Coates, Melby-Thompson & Mukohyama 2018, arXiv:1805.10299. Abstract opened.
-8. Benedetti & Guarnieri 2013, arXiv:1311.6253. Abstract opened.
-9. Blas et al. 2025, arXiv:2512.14864. Introduction opened in part.
+8. Benedetti & Guarnieri 2013, arXiv:1311.6253. **Opened**: abstract, Secs. 6.2 and 7 checked in the TeX (task 3492).
+9. Blas et al. 2025, arXiv:2512.14864. Introduction **Opened** in part.
 
 Searched on 1 December 2026: INSPIRE titles; the text of 52 papers; the reviewer found [4] and [9]. Not exhaustive.
 
@@ -35,4 +35,4 @@ Searched on 1 December 2026: INSPIRE titles; the text of 52 papers; the reviewer
 
 ## Disputes
 - [5]'s extra terms against [7]'s finding that the minimal theory has the problem in both versions. [4] evaluates loops at low momenta and cautions that the highest energies are not probed.
-- [8], a 2+1 toy model, finds the ultraviolet limit singular at one loop and suspects the same in the full theory.
+- [8], the conformal reduction of projectable z = 2 gravity in 2+1 dimensions, finds Newton's constant asymptotically free but λ → 1/2 just as fast, so the effective coupling "remains constant along the renormalization group flow" [8, Sec. 6.2]: a singular ultraviolet limit. It expects the approach to λ = 1/2 "even in higher dimensions", with "no argument" that the coupling stays finite [8, Sec. 7].
