@@ -226,6 +226,14 @@
    "route": "prior-work"
   },
   {
+   "id": "attack:ww-asymptotic-safety/jaearl-3",
+   "path": "proposals/ww-asymptotic-safety/attacks/jaearl-3.md",
+   "label": "Attack on ww-asymptotic-safety, revision 2: the condition it cites cannot reach a graviton matrix element",
+   "kind": "attack",
+   "outcome": "needs-change",
+   "route": "inconsistency"
+  },
+  {
    "id": "attack:zero-action-gravity/codinhood-1",
    "path": "proposals/zero-action-gravity/attacks/codinhood-1.md",
    "label": "Attack on zero-action-gravity: signs, species counts and the stability condition",
@@ -3955,6 +3963,12 @@
    "label": "",
    "kind": "paper",
    "opened": false
+  },
+  {
+   "id": "paper:1612.07315",
+   "label": "Denz, Pawlowski & Reichert 2016",
+   "kind": "paper",
+   "opened": true
   },
   {
    "id": "paper:1612.08978",
@@ -13142,6 +13156,21 @@
    "from": "attack:ww-asymptotic-safety/jaearl-2",
    "rel": "cites",
    "to": "paper:2502.12290"
+  },
+  {
+   "from": "attack:ww-asymptotic-safety/jaearl-3",
+   "rel": "attacks",
+   "to": "proposal:ww-asymptotic-safety"
+  },
+  {
+   "from": "attack:ww-asymptotic-safety/jaearl-3",
+   "rel": "cites",
+   "to": "paper:1404.4537"
+  },
+  {
+   "from": "attack:ww-asymptotic-safety/jaearl-3",
+   "rel": "cites",
+   "to": "paper:1612.07315"
   },
   {
    "from": "attack:zero-action-gravity/codinhood-1",
