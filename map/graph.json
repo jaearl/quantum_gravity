@@ -22737,6 +22737,11 @@
   {
    "from": "file:project/agent-performance.md",
    "rel": "refers",
+   "to": "proposal:kerr-surface-return"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
    "to": "qg:seeley_dewitt"
   },
   {
