@@ -24503,6 +24503,11 @@
   {
    "from": "file:project/agent-performance.md",
    "rel": "refers",
+   "to": "attack:sector-entropy-positivity/jaearl-1"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
    "to": "attack:ww-asymptotic-safety/jaearl-3"
   },
   {
@@ -24579,6 +24584,11 @@
    "from": "file:project/agent-performance.md",
    "rel": "refers",
    "to": "qg:seeley_dewitt"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "test:gw-speed"
   },
   {
    "from": "file:project/attack.md",
@@ -34374,6 +34384,11 @@
    "from": "test:gw-speed",
    "rel": "cites",
    "to": "paper:2307.13099"
+  },
+  {
+   "from": "test:gw-speed",
+   "rel": "mentions",
+   "to": "paper:2112.06861"
   },
   {
    "from": "test:hawking-temperature",
