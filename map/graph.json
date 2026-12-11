@@ -118,6 +118,13 @@
    "outcome": "needs-change",
    "route": "prior-work"
   },
+  "attack:kerr-surface-return/jaearl-1": {
+   "path": "proposals/kerr-surface-return/attacks/jaearl-1.md",
+   "label": "Attack on kerr-surface-return, revision 2: has it been done, and does it say anything about quantum gravity?",
+   "kind": "attack",
+   "outcome": "held",
+   "route": "none"
+  },
   "attack:kerr-surface-return/jaearl-2": {
    "path": "proposals/kerr-surface-return/attacks/jaearl-2.md",
    "label": "Attack 2 on `kerr-surface-return` (revision 2): the numbers hold; one convention is misattributed, and the stability restriction costs almost nothing",
@@ -11160,6 +11167,26 @@
    "from": "attack:frg-two-loop-log/jaearl-3",
    "rel": "uses",
    "to": "number:two-loop-coefficient"
+  },
+  {
+   "from": "attack:kerr-surface-return/jaearl-1",
+   "rel": "attacks",
+   "to": "proposal:kerr-surface-return"
+  },
+  {
+   "from": "attack:kerr-surface-return/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1612.00266"
+  },
+  {
+   "from": "attack:kerr-surface-return/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1904.05363"
+  },
+  {
+   "from": "attack:kerr-surface-return/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1907.03091"
   },
   {
    "from": "attack:kerr-surface-return/jaearl-2",
