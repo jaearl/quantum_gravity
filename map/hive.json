@@ -1700,6 +1700,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/newton-41/partial/four-momentum-estimator.md",
+   "path": "problems/newton-41/partial/four-momentum-estimator.md",
+   "label": "A four-momentum estimator for the one-loop Newton coefficient in a prospective CDT scattering calculation",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/newton-41/partial/target-with-massless-matter.md",
    "path": "problems/newton-41/partial/target-with-massless-matter.md",
    "label": "The number to reproduce depends on the massless fields in the loop",
@@ -24139,6 +24145,11 @@
   },
   {
    "from": "file:problems/newton-41/partial/causal-set-tree-level-term.md",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
+  },
+  {
+   "from": "file:problems/newton-41/partial/four-momentum-estimator.md",
    "rel": "uses",
    "to": "number:newton-quantum-coefficient"
   },
