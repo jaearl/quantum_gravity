@@ -3961,6 +3961,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:2004.12326": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:2005.00883": {
    "label": "Han, Li & Liu 2020, \"Manifestly Gauge-Invariant Cosmological Perturbation Theory from Full Loop Quantum Gravity\"",
    "kind": "paper",
@@ -22668,6 +22673,11 @@
    "from": "file:problems/weinberg-witten/partial/xu-horava-lattice.md",
    "rel": "refers",
    "to": "test:weinberg-witten"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "mentions",
+   "to": "paper:2004.12326"
   },
   {
    "from": "file:project/agent-performance.md",
