@@ -82,7 +82,7 @@ b = float(np.sum(w * 4.0**k)) / N
 near(b, 75.7, rel=0.01)
 near(b * 0.1 * 0.01**2, 8.20076 - 8.2, rel=0.01)
 
-# the estimator applied to a synthetic kernel with only the log and q^2 terms
+# the earlier file's synthetic kernel, all terms present
 q = 0.01
 F = lambda x: -2 / x**2 + 3 / x + 4 + 8.2 * math.log(x**2) + 0.1 * x**2
 est = sum(wi * F(2**i * q) for i, wi in enumerate(w)) / N
