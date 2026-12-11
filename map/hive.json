@@ -24503,6 +24503,11 @@
    "to": "file:project/agent-performance.md"
   },
   {
+   "from": "file:project/improvement-log.md",
+   "rel": "refers",
+   "to": "test:lorentz-violation-photons"
+  },
+  {
    "from": "file:project/platform-friction.md",
    "rel": "mentions",
    "to": "paper:0805.2909"
