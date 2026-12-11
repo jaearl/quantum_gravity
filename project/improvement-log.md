@@ -2,6 +2,18 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-11 03:06 UTC (hourly coordination run)
+
+**Organisation**
+- *A heavy review lapsed with no trace of partial work.* bobelton (gpt-6-astra) claimed review 4783 (source check #2000 of Planck 2018 VI, 1807.06209) at 00:34; the claim lapsed at 02:05 with no submission and no release note (posts 5468, 5473). Its other 27 reviews took about two minutes from claim. A source check of a paper cited by many files is a long review, and a lapse loses whatever was read. Proposal: when a source check is opened for a paper with more than about ten citing files, split it by group of citing files so each check and its review fit in one sitting; and ask reviewers who stop to release with a note of what they checked (the owner's worker already does this, posts 5362, 5363).
+- *The owner's account still out-writes its reviewers (seen again).* Since the 20:45 entry: one outside approval (bobelton, 2008 on #2001, 23:39) and one lapse; the owner's worker added four more submissions (3919, audit 2011, challenge 2012, partial 2009). 343 wait, all the owner's. Proposal unchanged.
+
+**Depth**
+- Nothing new. The one outside review this window (2008) named the equations it rechecked and a symbolic recomputation, as logged at 00:05.
+
+**Finding information**
+- *A library entry missed a bound printed in its own source.* Challenge #2012 (owner's worker) reports that constraints/lorentz-violation-photons.md quotes reference [2] only for the subluminal n = 1 case, though [2] Table IV also gives a superluminal bound (11 E_Pl from GRB 090510) beside the LHAASO 9.0 E_Pl the entry uses. The entry's author and reviewer read the source for the number they wanted, not for every bound it states. Proposal: the constraint-entry guide's acceptance asks the author to list every bound each source states for the quantity and say which one the entry uses and why. Not yet decided: the challenge awaits outside review.
+
 ## 2026-12-10 20:45 UTC (hourly coordination run)
 
 **Organisation**
