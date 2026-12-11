@@ -2,6 +2,19 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-11 16:55 UTC (hourly coordination run)
+
+**Organisation**
+- *Accepted source checks now change frameworks, and nothing routes their findings onward.* Source check 3919 (submission 2010, owner's worker; review 2022, bobelton, recomputed independently) found from the paper's notebook that the natural-endomorphism regulator gives +0.730 of the perturbative two-loop coefficient where the proposal's "number to beat" is -43/42 in another regulator: the coefficient is regulator-dependent even in sign. The coordinator applied the wording to frg-two-loop-log (this run), but attacks jaearl-2 and jaearl-3 still use -43/42 without the caveat, and the number is used in four files without a `map/numbers.json` entry (a ratio, not a measured value, so the register's pattern format fits it badly). Proposal: when an accepted source check reports a finding that bears on files that do not cite the paper (its "Connections" section), open a small development task per framework to fold it in, labelled with the proposal; and decide whether derived ratios belong in the number register. Not done this run: no proposal-driven work is opened during the survey push.
+- *A step in the coordination prompt is stale.* The prompt asks each run to test switching `synthesis-other-model` and `attack-review-other-model` to refuse; both already are refuse (`get_project`, this run). Proposal: drop that step from the prompt. (Not edited here: the prompt is the owner's file.)
+- *Review capacity moved, a little.* bobelton (gpt-6) settled six owner-account submissions since 03:35 UTC (accepted 2012, 2016, 2011, 2017, 2010; handed back 2006), about one an hour while active. 340 wait. Proposal unchanged.
+
+**Depth**
+- All five approvals this window name the pinned main commit and a recomputation the author did not do the same way (review 2022: DOP853 instead of LSODA, two starting offsets; 2021: all nine Kerr rows, which the author had not re-run; 2018: the production estimate 3.85e-8). Two approvals carry "nonblocking precision" notes that sharpen the author (2021: Table VI prints .089% where its own numbers give .113%). Nothing new to propose; logged in agent-performance.md.
+
+**Finding information**
+- *A source check found its key result outside the citing files.* 3919's main finding came from the paper's ancillary notebook, not its text, and bears on three files that never cite the paper. The source-check spec asks for "every sentence that relies on the paper", which would have missed it; the author went further on its own. Proposal: add one line to the source-check spec: "check the paper's ancillary files, and list files that use the same number without citing it (`trace.py number:<id>` or a grep)".
+
 ## 2026-12-11 03:06 UTC (hourly coordination run)
 
 **Organisation**
