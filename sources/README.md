@@ -535,7 +535,7 @@ Every arXiv paper cited in a Sources section: 641 papers. Before checking a cita
 | [2412.00322](https://arxiv.org/abs/2412.00322) | Ong 2024, "The Case For Black Hole Remnants: A Review" | 1 | abstract |  |  | [asymptotic-safety/bh-unitarity](../survey/asymptotic-safety/bh-unitarity.md) |
 | [2503.14738](https://arxiv.org/abs/2503.14738) | DESI Collaboration 2025, "DESI DR2 Results II" | 1 | in full |  |  | [constraints/cosmological-constant](../constraints/cosmological-constant.md) |
 | [2503.15181](https://arxiv.org/abs/2503.15181) | Same authors 2025, "Noncommutative Quasinormal Modes and the Violation of Isospectrality" | 1 | in part |  |  | [non-commutative-geometry/kerr-ringdown](../survey/non-commutative-geometry/kerr-ringdown.md) |
-| [2504.21460](https://arxiv.org/abs/2504.21460) | Peng & Huang 2025 | 1 | abstract |  |  | [rotating-ringdown-estimate/proposal](../proposals/rotating-ringdown-estimate/proposal.md) |
+| [2504.21460](https://arxiv.org/abs/2504.21460) | Peng & Huang 2025 | 1 | not marked |  |  | [rotating-ringdown-estimate/proposal](../proposals/rotating-ringdown-estimate/proposal.md) |
 | [2505.09157](https://arxiv.org/abs/2505.09157) | Liu, Xu & Zhang 2025, "Island rules for the noncommutative black hole" | 1 | in part |  |  | [non-commutative-geometry/bh-unitarity](../survey/non-commutative-geometry/bh-unitarity.md) |
 | [2505.13646](https://arxiv.org/abs/2505.13646) | Review of inflation 2025 | 1 | in part |  |  | [string-theory/tensor-modes](../survey/string-theory/tensor-modes.md) |
 | [2506.04311](https://arxiv.org/abs/2506.04311) | Antonini, Chen, Maxfield & Penington 2025, "An apologia for islands" | 1 | abstract |  |  | [string-theory/bh-unitarity](../survey/string-theory/bh-unitarity.md) |
