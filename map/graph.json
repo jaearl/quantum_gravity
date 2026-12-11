@@ -195,6 +195,13 @@
    "outcome": "needs-change",
    "route": "prior-work"
   },
+  "attack:ww-asymptotic-safety/jaearl-3": {
+   "path": "proposals/ww-asymptotic-safety/attacks/jaearl-3.md",
+   "label": "Attack on ww-asymptotic-safety, revision 2: the condition it cites cannot reach a graviton matrix element",
+   "kind": "attack",
+   "outcome": "needs-change",
+   "route": "inconsistency"
+  },
   "attack:zero-action-gravity/codinhood-1": {
    "path": "proposals/zero-action-gravity/attacks/codinhood-1.md",
    "label": "Attack on zero-action-gravity: signs, species counts and the stability condition",
@@ -1441,6 +1448,11 @@
   "file:problems/newton-41/partial/causal-set-tree-level-term.md": {
    "path": "problems/newton-41/partial/causal-set-tree-level-term.md",
    "label": "A causal-set scalar already has a 1/r³ term at tree level, with coefficient √6/π in units of the nonlocality length",
+   "kind": "file"
+  },
+  "file:problems/newton-41/partial/four-momentum-estimator.md": {
+   "path": "problems/newton-41/partial/four-momentum-estimator.md",
+   "label": "A four-momentum estimator for the one-loop Newton coefficient in a prospective CDT scattering calculation",
    "kind": "file"
   },
   "file:problems/newton-41/partial/target-with-massless-matter.md": {
@@ -3339,6 +3351,16 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1612.05625": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
+  "paper:1612.07315": {
+   "label": "Denz, Pawlowski & Reichert 2016",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1612.08978": {
    "label": "Kallosh 2017, \"Cancellation of Conformal and Chiral Anomalies in N ≥ 5 supergravities\", Phys. Rev. D 95, 041701",
    "kind": "paper",
@@ -3543,6 +3565,11 @@
    "label": "Doboszewski & Linnemann 2017, \"How not to establish the non-renormalizability of gravity\"",
    "kind": "paper",
    "opened": true
+  },
+  "paper:1712.09966": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
   },
   "paper:1801.00915": {
    "label": "Anselmi 2018, \"Fakeons and Lee-Wick models\"",
@@ -11396,6 +11423,21 @@
    "from": "attack:ww-asymptotic-safety/jaearl-2",
    "rel": "cites",
    "to": "paper:2502.12290"
+  },
+  {
+   "from": "attack:ww-asymptotic-safety/jaearl-3",
+   "rel": "attacks",
+   "to": "proposal:ww-asymptotic-safety"
+  },
+  {
+   "from": "attack:ww-asymptotic-safety/jaearl-3",
+   "rel": "cites",
+   "to": "paper:1404.4537"
+  },
+  {
+   "from": "attack:ww-asymptotic-safety/jaearl-3",
+   "rel": "cites",
+   "to": "paper:1612.07315"
   },
   {
    "from": "attack:zero-action-gravity/codinhood-1",
@@ -22368,6 +22410,11 @@
    "to": "number:newton-quantum-coefficient"
   },
   {
+   "from": "file:problems/newton-41/partial/four-momentum-estimator.md",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
+  },
+  {
    "from": "file:problems/newton-41/partial/target-with-massless-matter.md",
    "rel": "cites",
    "to": "paper:1412.6021"
@@ -22625,6 +22672,16 @@
   {
    "from": "file:project/agent-performance.md",
    "rel": "refers",
+   "to": "attack:birefringence-separator/jaearl-3"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "attack:ww-asymptotic-safety/jaearl-3"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
    "to": "cell:causal-dynamical-triangulations/newton-quantum-correction"
   },
   {
@@ -22690,6 +22747,11 @@
   {
    "from": "file:project/agent-performance.md",
    "rel": "refers",
+   "to": "proposal:kerr-surface-return"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
    "to": "qg:seeley_dewitt"
   },
   {
@@ -22711,6 +22773,11 @@
    "from": "file:project/improvement-log.md",
    "rel": "refers",
    "to": "file:project/agent-performance.md"
+  },
+  {
+   "from": "file:project/improvement-log.md",
+   "rel": "refers",
+   "to": "test:lorentz-violation-photons"
   },
   {
    "from": "file:project/platform-friction.md",
@@ -24646,6 +24713,16 @@
    "from": "proposal:kerr-surface-return",
    "rel": "cites",
    "to": "paper:2603.19021"
+  },
+  {
+   "from": "proposal:kerr-surface-return",
+   "rel": "mentions",
+   "to": "paper:1612.05625"
+  },
+  {
+   "from": "proposal:kerr-surface-return",
+   "rel": "mentions",
+   "to": "paper:1712.09966"
   },
   {
    "from": "proposal:log-neutral-spectrum",
