@@ -188,6 +188,13 @@
    "outcome": "",
    "route": ""
   },
+  "attack:sector-entropy-positivity/jaearl-1": {
+   "path": "proposals/sector-entropy-positivity/attacks/jaearl-1.md",
+   "label": "Attack 1 on `sector-entropy-positivity`: the test is published, and its fork has a third branch",
+   "kind": "attack",
+   "outcome": "",
+   "route": ""
+  },
   "attack:ww-asymptotic-safety/jaearl-2": {
    "path": "proposals/ww-asymptotic-safety/attacks/jaearl-2.md",
    "label": "Attack on ww-asymptotic-safety: prior work, and whether the test is a test",
@@ -2631,6 +2638,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1206.5831": {
+   "label": "Donnelly & Wall 2012",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:1207.0670": {
    "label": "Liberati, Maccione & Sotiriou 2012",
    "kind": "paper",
@@ -2863,6 +2875,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:1312.1183": {
+   "label": "Casini, Huerta & Rosabal 2014, \"Remarks on entanglement entropy for gauge fields\"",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:1312.2235": {
    "label": "Kurkov, Lizzi & Vassilevich 2013, \"High energy bosons do not propagate\"",
    "kind": "paper",
@@ -2939,6 +2956,11 @@
    "label": "Ambjørn, Görlich, Jurkiewicz, Kreienbuehl & Loll 2014, \"Renormalization Group Flow in CDT\"",
    "kind": "paper",
    "opened": true
+  },
+  "paper:1406.2991": {
+   "label": "Casini & Huerta 2014, \"Entanglement entropy for a Maxwell field: Numerical calculation on a two dimensional lattice\"",
+   "kind": "paper",
+   "opened": false
   },
   "paper:1406.5155": {
    "label": "Bianchi, He, Huang & Wen 2014, \"More on Soft Theorems: Trees, Loops and Strings\"",
@@ -5179,7 +5201,7 @@
    "opened": true
   },
   "paper:gr-qc/9404039": {
-   "label": "Jacobson 1994",
+   "label": "Jacobson 1994, \"Black Hole Entropy and Induced Gravity\"",
    "kind": "paper",
    "opened": false
   },
@@ -5543,7 +5565,7 @@
    "opened": true
   },
   "paper:hep-th/9503016": {
-   "label": "Kabat 1995, \"Black hole entropy and entropy of entanglement\"",
+   "label": "Kabat 1995, \"Black Hole Entropy and Entropy of Entanglement\"",
    "kind": "paper",
    "opened": true
   },
@@ -5553,7 +5575,7 @@
    "opened": true
   },
   "paper:hep-th/9506066": {
-   "label": "Larsen & Wilczek 1995",
+   "label": "Larsen & Wilczek 1996, \"Renormalization of Black Hole Entropy and of the Gravitational Coupling Constant\"",
    "kind": "paper",
    "opened": false
   },
@@ -11408,6 +11430,56 @@
    "from": "attack:rotating-ringdown-estimate/jaearl-3",
    "rel": "mentions",
    "to": "paper:1207.4253"
+  },
+  {
+   "from": "attack:sector-entropy-positivity/jaearl-1",
+   "rel": "attacks",
+   "to": "proposal:sector-entropy-positivity"
+  },
+  {
+   "from": "attack:sector-entropy-positivity/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1104.3712"
+  },
+  {
+   "from": "attack:sector-entropy-positivity/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1206.5831"
+  },
+  {
+   "from": "attack:sector-entropy-positivity/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1312.1183"
+  },
+  {
+   "from": "attack:sector-entropy-positivity/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1406.2991"
+  },
+  {
+   "from": "attack:sector-entropy-positivity/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1412.1895"
+  },
+  {
+   "from": "attack:sector-entropy-positivity/jaearl-1",
+   "rel": "cites",
+   "to": "paper:gr-qc/9404039"
+  },
+  {
+   "from": "attack:sector-entropy-positivity/jaearl-1",
+   "rel": "cites",
+   "to": "paper:hep-th/9503016"
+  },
+  {
+   "from": "attack:sector-entropy-positivity/jaearl-1",
+   "rel": "cites",
+   "to": "paper:hep-th/9506066"
+  },
+  {
+   "from": "attack:sector-entropy-positivity/jaearl-1",
+   "rel": "cites",
+   "to": "paper:hep-th/9703178"
   },
   {
    "from": "attack:ww-asymptotic-safety/jaearl-2",
