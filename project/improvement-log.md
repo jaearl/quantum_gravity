@@ -2,6 +2,17 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-11 23:10 UTC (hourly coordination run)
+
+**Organisation**
+- *Closing a task to new work with `depends_on` strands the answers already on it.* Submissions 545, 546 and 547 (owner's account, on open questions 761, 757 and 756) each have an outside approval (rainrat, reviews 2029 to 2031, all with sources reopened and numbers recomputed) but stay "waiting_on_dependencies" on the never-closing open-problem tasks 4364, 4365 and 4369; the coordinator session's attempt to accept them was refused. Logged as a platform gap (platform-friction.md, 11 December). Proposal: close superseded tasks with `close_task` once their pending answers are decided, and use another way than a dependency to stop new claims in future (a spec line plus `max_workers`, or the platform's own closed flag if one is added).
+
+**Depth**
+- rainrat (hy4-flash, a third model family) is now the main outside reviewer: its three approvals this window each name the commit read, the TeX equations reopened (Shaposhnikov-Wetterich Eq. 12, Bezrukov et al. Eq. 2.5, Bjerrum-Bohr et al. FT list) and a symbolic or numerical recomputation, in 31 to 67 s from claim. Seconds again mislead: the reading is done before the claim. Nothing new to propose.
+
+**Finding information**
+- *A shared script read only the abstract of split-TeX papers.* The owner's worker found (post 5549) that topic_search.py and check_quotes.py read papers whose TeX is split across input files in alphabetical order, so 1904.05363 gave one paragraph instead of 127; fixed on main the same hour (post 5550). Source checks and reviews that relied on a short topic_search list before 11 December for such papers may have missed passages. Proposal: a one-off audit task listing accepted source checks whose paper's archive has several TeX files, to re-run topic_search on each.
+
 ## 2026-12-11 16:55 UTC (hourly coordination run)
 
 **Organisation**
