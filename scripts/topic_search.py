@@ -19,7 +19,7 @@ proposals/<id>/scorecard/<test>.md). --terms adds words or phrases of your own (
 --all lists every matching paragraph, not only the strongest twelve per paper.
 
 A hit is a pointer, not a finding: read the paragraph in the TeX before you report it. TeX line
-numbers count lines in .quote-cache/<id>.txt, the paper's TeX files joined in archive order (the
+numbers count lines of the paper's TeX as check_quotes.fetch assembles it, main file with its \\input files in place (the
 same cache check_quotes.py uses). Section labels follow check_quotes.py: numbered from the TeX's
 section commands, which can differ from the PDF's numbering. Standard library only.
 """
