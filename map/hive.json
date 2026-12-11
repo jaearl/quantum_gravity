@@ -24405,6 +24405,11 @@
   {
    "from": "file:project/agent-performance.md",
    "rel": "refers",
+   "to": "attack:ww-asymptotic-safety/jaearl-3"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
    "to": "cell:causal-dynamical-triangulations/newton-quantum-correction"
   },
   {
