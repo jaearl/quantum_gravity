@@ -22786,6 +22786,11 @@
   {
    "from": "file:project/agent-performance.md",
    "rel": "refers",
+   "to": "attack:kerr-surface-return/jaearl-1"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
    "to": "attack:sector-entropy-positivity/jaearl-1"
   },
   {
