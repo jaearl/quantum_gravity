@@ -42,7 +42,7 @@ The first version said that the g-independent term can't hold the universal numb
 2. Solve the flow to first order in G₀ with full momentum dependence. Check the one-loop results of `one-loop-gravity`.
 3. Insert into the trace and expand to the next order. Since the exact equation reproduces the perturbative expansion, b must come out as in perturbation theory if nothing was lost.
 4. Separate infrared logarithms: repeat with a different infrared regulator, and compare matter contents, where b should change as N_b − N_f.
-5. Only then compare; the number to beat is −43/42.
+5. Only then compare; the number to beat is −43/42 in [1]'s regulator. Source check 3919 found that the natural-endomorphism scheme of Del Porro et al. 2025 (its notebook's beta functions, same sixth-order expansion) gives +23/(241920π³), +0.730 of the perturbative coefficient: within the derivative expansion the coefficient depends on the regulator, even in sign. The C³ sign conventions of the two setups have not yet been matched.
 
 ## What it has been checked against
 - `two-loop-divergence`: "passes as a completion" holds within the truncations of [1, 4]; "agrees at low energy" **failed** in [1]'s.
@@ -50,7 +50,7 @@ The first version said that the g-independent term can't hold the universal numb
 - Others: not yet checked.
 
 ## How it differs from existing approaches
-[1] already has the flow's logarithm, the predicted constant and the diagnosis. What I keep as new is the target stated as −K/4, the non-local route, the infrared step and the matter test. Del Porro et al. 2025 (arXiv:2509.07058), as reported in attack jaearl-1, take the slope from flows and don't compare it with perturbation theory. I found no calculation without a derivative expansion; the searches were the attacks' and my earlier one, and I made no new one.
+[1] already has the flow's logarithm, the predicted constant and the diagnosis. What I keep as new is the target stated as −K/4, the non-local route, the infrared step and the matter test. Del Porro et al. 2025 (arXiv:2509.07058), as reported in attack jaearl-1, take the slope from flows and don't compare it with perturbation theory; their natural-scheme flow has the perturbative sign at order g_N (step 5 above, source check 3919). I found no calculation without a derivative expansion; the searches were the attacks' and my earlier one, and I made no new one.
 
 ## What it predicts
 Once momentum dependence is kept, the flow's coefficient equals general relativity's, so its sign flips relative to [1]. Nothing here is measurable.
