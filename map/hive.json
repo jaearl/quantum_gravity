@@ -2100,6 +2100,12 @@
    "kind": "note"
   },
   {
+   "id": "note:2102.04492",
+   "path": "sources/notes/2102.04492.md",
+   "label": "Newtonian Binding from Lattice Quantum Gravity",
+   "kind": "note"
+  },
+  {
    "id": "note:2206.06762",
    "path": "sources/notes/2206.06762.md",
    "label": "Quantum Gravity in 30 Questions",
@@ -5037,7 +5043,8 @@
    "id": "paper:2102.04492",
    "label": "Dai, Laiho, Schiffer & Unmuth-Yockey 2021, \"Newtonian Binding from Lattice Quantum Gravity\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/2102.04492.md"
   },
   {
    "id": "paper:2103.00929",
@@ -26018,6 +26025,41 @@
    "from": "note:2004.06810",
    "rel": "refers",
    "to": "proposal:ww-asymptotic-safety"
+  },
+  {
+   "from": "note:2102.04492",
+   "rel": "cites",
+   "to": "paper:2102.04492"
+  },
+  {
+   "from": "note:2102.04492",
+   "rel": "notes",
+   "to": "paper:2102.04492"
+  },
+  {
+   "from": "note:2102.04492",
+   "rel": "refers",
+   "to": "cell:causal-dynamical-triangulations/equivalence-principle"
+  },
+  {
+   "from": "note:2102.04492",
+   "rel": "refers",
+   "to": "cell:causal-dynamical-triangulations/inverse-square-short-range"
+  },
+  {
+   "from": "note:2102.04492",
+   "rel": "refers",
+   "to": "cell:causal-dynamical-triangulations/newton-quantum-correction"
+  },
+  {
+   "from": "note:2102.04492",
+   "rel": "refers",
+   "to": "proposal:cdt-newton-binding"
+  },
+  {
+   "from": "note:2102.04492",
+   "rel": "refers",
+   "to": "proposal:cdt-spherical-force"
   },
   {
    "from": "note:2206.06762",
