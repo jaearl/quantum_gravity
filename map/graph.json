@@ -1754,6 +1754,11 @@
    "label": "Nonlocal Scalar Quantum Field Theory from Causal Sets",
    "kind": "note"
   },
+  "note:1505.01156": {
+   "path": "sources/notes/1505.01156.md",
+   "label": "Universal Corrections to Non-Extremal Black Hole Entropy in N ≥ 2 Supergravity",
+   "kind": "note"
+  },
   "note:1809.05037": {
    "path": "sources/notes/1809.05037.md",
    "label": "Fakeons, Microcausality and the Classical Limit of Quantum Gravity",
@@ -3231,7 +3236,8 @@
   "paper:1505.01156": {
    "label": "Charles & Larsen 2015, \"Universal Corrections to Non-Extremal Black Hole Entropy in N ≥ 2 Supergravity\", JHEP 06 (2015) 200 (journal title)",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1505.01156.md"
   },
   "paper:1505.01995": {
    "label": "Álvarez, González-Martín, Herrero-Valea & Martín 2015, \"Quantum Corrections to Unimodular Gravity\"",
@@ -24068,6 +24074,41 @@
    "from": "note:1411.6513",
    "rel": "notes",
    "to": "paper:1411.6513"
+  },
+  {
+   "from": "note:1505.01156",
+   "rel": "cites",
+   "to": "paper:1505.01156"
+  },
+  {
+   "from": "note:1505.01156",
+   "rel": "notes",
+   "to": "paper:1505.01156"
+  },
+  {
+   "from": "note:1505.01156",
+   "rel": "refers",
+   "to": "cell:supergravity/bh-entropy"
+  },
+  {
+   "from": "note:1505.01156",
+   "rel": "refers",
+   "to": "cell:supergravity/gr-limit"
+  },
+  {
+   "from": "note:1505.01156",
+   "rel": "refers",
+   "to": "cell:supergravity/graviton-mass"
+  },
+  {
+   "from": "note:1505.01156",
+   "rel": "refers",
+   "to": "cell:supergravity/hawking-temperature"
+  },
+  {
+   "from": "note:1505.01156",
+   "rel": "refers",
+   "to": "cell:supergravity/kerr-ringdown"
   },
   {
    "from": "note:1809.05037",
