@@ -1998,6 +1998,12 @@
    "kind": "note"
   },
   {
+   "id": "note:1010.3218",
+   "path": "sources/notes/1010.3218.md",
+   "label": "Hořava–Lifshitz gravity: a status report",
+   "kind": "note"
+  },
+  {
    "id": "note:1012.4707",
    "path": "sources/notes/1012.4707.md",
    "label": "Loop quantum gravity: the first twenty five years",
@@ -2883,9 +2889,10 @@
   },
   {
    "id": "paper:1010.3218",
-   "label": "Sotiriou 2010",
+   "label": "Sotiriou 2010, \"Hořava–Lifshitz gravity: a status report\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1010.3218.md"
   },
   {
    "id": "paper:1010.5249",
@@ -25465,6 +25472,41 @@
    "from": "note:1007.5199",
    "rel": "notes",
    "to": "paper:1007.5199"
+  },
+  {
+   "from": "note:1010.3218",
+   "rel": "cites",
+   "to": "paper:1010.3218"
+  },
+  {
+   "from": "note:1010.3218",
+   "rel": "notes",
+   "to": "paper:1010.3218"
+  },
+  {
+   "from": "note:1010.3218",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/cosmological-constant"
+  },
+  {
+   "from": "note:1010.3218",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/equivalence-principle"
+  },
+  {
+   "from": "note:1010.3218",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/graviton-spin2"
+  },
+  {
+   "from": "note:1010.3218",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/newton-quantum-correction"
+  },
+  {
+   "from": "note:1010.3218",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/weinberg-witten"
   },
   {
    "from": "note:1012.4707",
