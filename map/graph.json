@@ -118,6 +118,13 @@
    "outcome": "needs-change",
    "route": "prior-work"
   },
+  "attack:kerr-surface-return/jaearl-1": {
+   "path": "proposals/kerr-surface-return/attacks/jaearl-1.md",
+   "label": "Attack on kerr-surface-return, revision 2: has it been done, and does it say anything about quantum gravity?",
+   "kind": "attack",
+   "outcome": "held",
+   "route": "none"
+  },
   "attack:kerr-surface-return/jaearl-2": {
    "path": "proposals/kerr-surface-return/attacks/jaearl-2.md",
    "label": "Attack 2 on `kerr-surface-return` (revision 2): the numbers hold; one convention is misattributed, and the stability restriction costs almost nothing",
@@ -188,12 +195,26 @@
    "outcome": "",
    "route": ""
   },
+  "attack:sector-entropy-positivity/jaearl-1": {
+   "path": "proposals/sector-entropy-positivity/attacks/jaearl-1.md",
+   "label": "Attack 1 on `sector-entropy-positivity`: the test is published, and its fork has a third branch",
+   "kind": "attack",
+   "outcome": "",
+   "route": ""
+  },
   "attack:ww-asymptotic-safety/jaearl-2": {
    "path": "proposals/ww-asymptotic-safety/attacks/jaearl-2.md",
    "label": "Attack on ww-asymptotic-safety: prior work, and whether the test is a test",
    "kind": "attack",
    "outcome": "needs-change",
    "route": "prior-work"
+  },
+  "attack:ww-asymptotic-safety/jaearl-3": {
+   "path": "proposals/ww-asymptotic-safety/attacks/jaearl-3.md",
+   "label": "Attack on ww-asymptotic-safety, revision 2: the condition it cites cannot reach a graviton matrix element",
+   "kind": "attack",
+   "outcome": "needs-change",
+   "route": "inconsistency"
   },
   "attack:zero-action-gravity/codinhood-1": {
    "path": "proposals/zero-action-gravity/attacks/codinhood-1.md",
@@ -1118,6 +1139,11 @@
    "label": "Temperature and first law for a hole with GmM ≫ 1 in the effective-source metric, for entire-form-factor-gravity",
    "kind": "development"
   },
+  "development:fixed-point-standard-model/static-potential-fr-flow": {
+   "path": "proposals/fixed-point-standard-model/development/static-potential-fr-flow.md",
+   "label": "The static potential from the f(R) flow with Standard Model matter: the weak-coupling branch from the fixed point ends at a pole in this truncation, and the scalar's mass is not an input there",
+   "kind": "development"
+  },
   "development:quadratic-gravity-fakeon/euler-counterterm": {
    "path": "proposals/quadratic-gravity-fakeon/development/euler-counterterm.md",
    "label": "The Euler counterterm under the purely-virtual rule, and matter's coefficients from an opened source, for quadratic-gravity-fakeon",
@@ -1203,6 +1229,11 @@
    "label": "zero-action-gravity: the metric's share of the horizon entropy on the cone is −16, argued from gauge independence",
    "kind": "development"
   },
+  "development:zero-action-gravity/cone-nonminimal-width": {
+   "path": "proposals/zero-action-gravity/development/cone-nonminimal-width.md",
+   "label": "zero-action-gravity: the cone does not fix the energy width of a non-minimally coupled scalar; the Higgs option's value is 1.92, 3.22 or 8.4 by prescription",
+   "kind": "development"
+  },
   "development:zero-action-gravity/de-sitter-scalar": {
    "path": "proposals/zero-action-gravity/development/de-sitter-scalar.md",
    "label": "zero-action-gravity: de Sitter is stable against spin-0 perturbations below the cutoff",
@@ -1216,6 +1247,11 @@
   "development:zero-action-gravity/decoupling": {
    "path": "proposals/zero-action-gravity/development/decoupling.md",
    "label": "zero-action-gravity: which fields count at a given distance",
+   "kind": "development"
+  },
+  "development:zero-action-gravity/edge-sector-long-paper": {
+   "path": "proposals/zero-action-gravity/development/edge-sector-long-paper.md",
+   "label": "zero-action-gravity: in Donnelly and Wall's long paper the vector's contact term does not depend on the boost period; the constant-flux sector beside it does",
    "kind": "development"
   },
   "development:zero-action-gravity/evaporation-rate": {
@@ -1243,6 +1279,26 @@
    "label": "zero-action-gravity: what the Higgs curvature coupling ξ = −2.15 does to free fall",
    "kind": "development"
   },
+  "development:zero-action-gravity/higgs-xi-option": {
+   "path": "proposals/zero-action-gravity/development/higgs-xi-option.md",
+   "label": "Is a Higgs curvature coupling ξ ≤ −2.15 allowed by data, for zero-action-gravity",
+   "kind": "development"
+  },
+  "development:zero-action-gravity/horizon-covariance": {
+   "path": "proposals/zero-action-gravity/development/horizon-covariance.md",
+   "label": "zero-action-gravity: with the proper-time cut the second moments of the horizon energy and charge are not those of any state (Cauchy-Schwarz fails by 4.3)",
+   "kind": "development"
+  },
+  "development:zero-action-gravity/horizon-covariance-regulators": {
+   "path": "proposals/zero-action-gravity/development/horizon-covariance-regulators.md",
+   "label": "zero-action-gravity: a necessary covariance test on horizon moments: the proper-time and Pauli-Villars cuts fail it; in a two-scale model the summed test needs a/ε ≥ 11.2 and the test on every retained mode a/ε ≥ 20.1",
+   "kind": "development"
+  },
+  "development:zero-action-gravity/horizon-energy-width": {
+   "path": "proposals/zero-action-gravity/development/horizon-energy-width.md",
+   "label": "zero-action-gravity: the width of the horizon-energy distribution, sector by sector, if the sectors are independent",
+   "kind": "development"
+  },
   "development:zero-action-gravity/horizon-lattice": {
    "path": "proposals/zero-action-gravity/development/horizon-lattice.md",
    "label": "zero-action-gravity: the horizon moments on a lattice: every cutoff ratio is a state, Var(H) = S fails by a constant per mode, and the two contents' widths are 4 to 7 and 10 to 24",
@@ -1256,6 +1312,11 @@
   "development:zero-action-gravity/horizon-lattice-matched": {
    "path": "proposals/zero-action-gravity/development/horizon-lattice-matched.md",
    "label": "zero-action-gravity: equal entropy per component on the horizon lattice needs a fermion spacing 2.5 to 3.9 times the scalar's; the widths barely move",
+   "kind": "development"
+  },
+  "development:zero-action-gravity/horizon-width-bound": {
+   "path": "proposals/zero-action-gravity/development/horizon-width-bound.md",
+   "label": "zero-action-gravity: a state's horizon-energy variance is at least S²/S_R; for the Higgs option that is 21 times T_H² A/4G, against 2.5 for hidden scalars",
    "kind": "development"
   },
   "development:zero-action-gravity/induced-r3": {
@@ -1363,6 +1424,21 @@
    "label": "zero-action-gravity: β, the other post-Newtonian parameters and orbital decay at leading order",
    "kind": "development"
   },
+  "file:problems/cdt-two-mass-force/partial/binding-method-tests-an-exponent.md": {
+   "path": "problems/cdt-two-mass-force/partial/binding-method-tests-an-exponent.md",
+   "label": "The binding-energy method tests the 1/r law only through a mass exponent: what the 1996 table shows and what the 2021 exponent constrains",
+   "kind": "file"
+  },
+  "file:problems/cdt-two-mass-force/partial/exact-curve-for-the-binding-ratio.md": {
+   "path": "problems/cdt-two-mass-force/partial/exact-curve-for-the-binding-ratio.md",
+   "label": "The curve the binding ratio follows for exact Newtonian attraction: what the three-parameter fit returns on a short lattice, and a short-distance form that measures G and the power of 1/r",
+   "kind": "file"
+  },
+  "file:problems/cdt-two-mass-force/partial/free-particle-controls.md": {
+   "path": "problems/cdt-two-mass-force/partial/free-particle-controls.md",
+   "label": "Free particles give a positive \"binding energy\": the estimator on regular lattices and on two-dimensional causal triangulations",
+   "kind": "file"
+  },
   "file:problems/gravitational-entanglement/partial/departure-from-newtonian-rate.md": {
    "path": "problems/gravitational-entanglement/partial/departure-from-newtonian-rate.md",
    "label": "How far a quantised-gravity prediction can depart from the Newtonian rate in the two-mass experiment",
@@ -1383,9 +1459,24 @@
    "label": "Sen's coefficient for pure gravity and for the Standard Model, by the size of the hole",
    "kind": "file"
   },
+  "file:problems/n8-finiteness/partial/n4-four-loop-divergence.md": {
+   "path": "problems/n8-finiteness/partial/n4-four-loop-divergence.md",
+   "label": "The N = 4 four-loop divergence, opened: the coefficient, the matter dependence, and why the authors tie it to the anomaly",
+   "kind": "file"
+  },
   "file:problems/n8-finiteness/partial/seven-loop-counterterm-dispute.md": {
    "path": "problems/n8-finiteness/partial/seven-loop-counterterm-dispute.md",
    "label": "The seven-loop counterterm of N = 8 supergravity: the two 2011 arguments contradict each other, and neither has been withdrawn",
+   "kind": "file"
+  },
+  "file:problems/newton-41/partial/causal-set-tree-level-term.md": {
+   "path": "problems/newton-41/partial/causal-set-tree-level-term.md",
+   "label": "A causal-set scalar already has a 1/r³ term at tree level, with coefficient √6/π in units of the nonlocality length",
+   "kind": "file"
+  },
+  "file:problems/newton-41/partial/four-momentum-estimator.md": {
+   "path": "problems/newton-41/partial/four-momentum-estimator.md",
+   "label": "A four-momentum estimator for the one-loop Newton coefficient in a prospective CDT scattering calculation",
    "kind": "file"
   },
   "file:problems/newton-41/partial/target-with-massless-matter.md": {
@@ -1403,9 +1494,24 @@
    "label": "The curve a flat-space derivation has to reproduce: Page's 2013 numbers and what they assume",
    "kind": "file"
   },
+  "file:problems/page-curve/partial/s-wave-with-barrier.md": {
+   "path": "problems/page-curve/partial/s-wave-with-barrier.md",
+   "label": "The island paper's s-wave emission against the same channel with the barrier: 12 times the power, and photons and gravitons have no s-wave",
+   "kind": "file"
+  },
+  "file:problems/page-curve/partial/target-curve-by-emitted-species.md": {
+   "path": "problems/page-curve/partial/target-curve-by-emitted-species.md",
+   "label": "Page's β and γ recomputed from the barrier transmission, and the target curve for other emitted species",
+   "kind": "file"
+  },
   "file:problems/rotating-ringdown/partial/eft-rotating-modes-published.md": {
    "path": "problems/rotating-ringdown/partial/eft-rotating-modes-published.md",
    "label": "The rotating 220 mode is already computed for the general higher-derivative correction",
+   "kind": "file"
+  },
+  "file:problems/rotating-ringdown/partial/scalar-220-direct.md": {
+   "path": "problems/rotating-ringdown/partial/scalar-220-direct.md",
+   "label": "The ℓ = m = 2 scalar mode of two rotating quantum-corrected model metrics, computed directly: the light-ring estimate is 22–24% high at a/M = 0.68",
    "kind": "file"
   },
   "file:problems/separating-observable/partial/horava-against-gr-limit.md": {
@@ -1418,9 +1524,54 @@
    "label": "The entropy logarithm of a Schwarzschild black hole: two computed numbers that differ, one of them disputed inside its own approach, and no experiment",
    "kind": "file"
   },
+  "file:problems/two-loop-divergence/partial/log-coefficient-by-field-content.md": {
+   "path": "problems/two-loop-divergence/partial/log-coefficient-by-field-content.md",
+   "label": "The ln μ² coefficient by field content: −1/4 for pure gravity, zero with supersymmetry, about +8 with the Standard Model's states",
+   "kind": "file"
+  },
+  "file:problems/two-loop-divergence/partial/spectral-action-a6.md": {
+   "path": "problems/two-loop-divergence/partial/spectral-action-a6.md",
+   "label": "The spectral action's R³ coefficient on a Ricci-flat background: 1/3780 per Dirac fermion, times one free moment of the cutoff function",
+   "kind": "file"
+  },
   "file:problems/two-loop-divergence/partial/string-tree-level-r3.md": {
    "path": "problems/two-loop-divergence/partial/string-tree-level-r3.md",
    "label": "In string theory the R³ coefficient is fixed at tree level: zero with supersymmetry, α′²/48 in the bosonic string",
+   "kind": "file"
+  },
+  "file:problems/weinberg-witten/partial/carlip-routes.md": {
+   "path": "problems/weinberg-witten/partial/carlip-routes.md",
+   "label": "A reduction: Carlip's five ways around the theorem, matched to the entry's four hypotheses and to the approaches still marked not-addressed",
+   "kind": "file"
+  },
+  "file:problems/weinberg-witten/partial/causal-set-nonlocality.md": {
+   "path": "problems/weinberg-witten/partial/causal-set-nonlocality.md",
+   "label": "Causal sets: the nonlocality the discreteness forces is not, by itself, an escape from the theorem",
+   "kind": "file"
+  },
+  "file:problems/weinberg-witten/partial/horava-boost-lapse.md": {
+   "path": "problems/weinberg-witten/partial/horava-boost-lapse.md",
+   "label": "A step for Hořava gravity: the gauge transformation general relativity uses to cover a boost of a graviton is exactly the one Hořava's symmetry group lacks",
+   "kind": "file"
+  },
+  "file:problems/weinberg-witten/partial/landau-lifshitz-matrix-element.md": {
+   "path": "problems/weinberg-witten/partial/landau-lifshitz-matrix-element.md",
+   "label": "A step: the Landau–Lifshitz pseudotensor between two helicity-two gravitons gives the same escape as −G⁽²⁾",
+   "kind": "file"
+  },
+  "file:problems/weinberg-witten/partial/polarisation-gauge-shift.md": {
+   "path": "problems/weinberg-witten/partial/polarisation-gauge-shift.md",
+   "label": "A step: the gauge transformation that goes with a Lorentz transformation of a helicity-two state, written out and checked",
+   "kind": "file"
+  },
+  "file:problems/weinberg-witten/partial/pseudotensor-matrix-element.md": {
+   "path": "problems/weinberg-witten/partial/pseudotensor-matrix-element.md",
+   "label": "A step: general relativity's quadratic stress pseudotensor between two helicity-two gravitons, computed in two gauges",
+   "kind": "file"
+  },
+  "file:problems/weinberg-witten/partial/xu-horava-lattice.md": {
+   "path": "problems/weinberg-witten/partial/xu-horava-lattice.md",
+   "label": "A special case: the emergent graviton of the Xu–Hořava lattice model drops Poincaré invariance, and its own symmetries keep it that way",
    "kind": "file"
   },
   "file:project/agent-performance.md": {
@@ -1553,6 +1704,11 @@
    "label": "Loop quantum gravity: the first twenty five years",
    "kind": "note"
   },
+  "note:1110.2195": {
+   "path": "sources/notes/1110.2195.md",
+   "label": "Horava gravity vs. thermodynamics: the black hole case",
+   "kind": "note"
+  },
   "note:1205.0971": {
    "path": "sources/notes/1205.0971.md",
    "label": "Logarithmic Corrections to Schwarzschild and Other Non-extremal Black Hole Entropy in Different Dimensions",
@@ -1613,6 +1769,16 @@
    "label": "Quantum Gravity in 30 Questions",
    "kind": "note"
   },
+  "note:2304.03819": {
+   "path": "sources/notes/2304.03819.md",
+   "label": "Aspects of Everpresent $\\Lambda$ (I): A Fluctuating Cosmological Constant from Spacetime Discreteness",
+   "kind": "note"
+  },
+  "note:2312.13935": {
+   "path": "sources/notes/2312.13935.md",
+   "label": "Area-metric gravity revisited",
+   "kind": "note"
+  },
   "note:2604.05641": {
    "path": "sources/notes/2604.05641.md",
    "label": "Causal Dynamical Triangulations: New Lattice Theory of Quantum Gravity",
@@ -1623,9 +1789,29 @@
    "label": "Asymptotically safe quantum gravity and its phenomenology -- a review",
    "kind": "note"
   },
+  "note:gr-qc_0601121": {
+   "path": "sources/notes/gr-qc_0601121.md",
+   "label": "The causal set approach to quantum gravity",
+   "kind": "note"
+  },
   "note:gr-qc_0605006": {
    "path": "sources/notes/gr-qc_0605006.md",
    "label": "Discreteness without symmetry breaking: a theorem",
+   "kind": "note"
+  },
+  "note:gr-qc_0703099": {
+   "path": "sources/notes/gr-qc_0703099.md",
+   "label": "Does Locality Fail at Intermediate Length-Scales",
+   "kind": "note"
+  },
+  "note:hep-ph_0008116": {
+   "path": "sources/notes/hep-ph_0008116.md",
+   "label": "Couplings of a Light Dilaton and Violations of the Equivalence Principle",
+   "kind": "note"
+  },
+  "note:hep-th_0108061": {
+   "path": "sources/notes/hep-th_0108061.md",
+   "label": "Loop quantum gravity and light propagation",
    "kind": "note"
   },
   "note:hep-th_0211072": {
@@ -1949,7 +2135,7 @@
    "opened": false
   },
   "paper:0901.3775": {
-   "label": "Hořava 2009, \"Quantum gravity at a Lifshitz point\"",
+   "label": "Hořava 2009, \"Quantum Gravity at a Lifshitz Point\", Phys. Rev. D 79, 084008",
    "kind": "paper",
    "opened": true
   },
@@ -2153,7 +2339,7 @@
   "paper:1001.2725": {
    "label": "Benincasa & Dowker 2010, \"The Scalar Curvature of a Causal Set\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:1001.4545": {
    "label": "Contaldi, Dowker & Philpott 2010",
@@ -2172,7 +2358,7 @@
    "note": "sources/notes/1002.4618.md"
   },
   "paper:1003.0009": {
-   "label": "Xu & Hořava 2010",
+   "label": "Xu & Hořava 2010, \"Emergent Gravity at a Lifshitz Point from a Bose Liquid on the Lattice\"",
    "kind": "paper",
    "opened": true
   },
@@ -2326,7 +2512,7 @@
   "paper:1104.4438": {
    "label": "Shao & Ma 2011",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:1104.5199": {
    "label": "van Suijlekom 2011, \"Renormalization of the asymptotically expanded Yang-Mills spectral action\"",
@@ -2419,9 +2605,10 @@
    "opened": false
   },
   "paper:1110.2195": {
-   "label": "Blas & Sibiryakov 2011",
+   "label": "Blas & Sibiryakov 2011, \"Horava gravity vs. thermodynamics: the black hole case\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1110.2195.md"
   },
   "paper:1110.2720": {
    "label": "Mirshekari, Yunes & Will 2012, \"Constraining Lorentz-violating, Modified Dispersion Relations with Gravitational Waves\", Phys. Rev. D 85, 024041",
@@ -2504,6 +2691,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1206.5831": {
+   "label": "Donnelly & Wall 2012",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:1207.0670": {
    "label": "Liberati, Maccione & Sotiriou 2012",
    "kind": "paper",
@@ -2511,6 +2703,11 @@
   },
   "paper:1207.2442": {
    "label": "Wagner, Schlamminger, Gundlach & Adelberger 2012, Class. Quantum Grav. 29, 184002",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1207.2504": {
+   "label": "Carlip 2012 (published 2014), \"Challenges for Emergent Gravity\"",
    "kind": "paper",
    "opened": true
   },
@@ -2555,9 +2752,9 @@
    "opened": false
   },
   "paper:1211.0281": {
-   "label": "",
+   "label": "Atkins & Calmet 2013",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:1212.1821": {
    "label": "Falls & Litim 2014, \"Black hole thermodynamics under the microscope\", Phys. Rev. D 89, 084002",
@@ -2585,7 +2782,7 @@
    "opened": true
   },
   "paper:1301.4995": {
-   "label": "Page 2013, \"Time Dependence of Hawking Radiation Entropy\"",
+   "label": "Page 2013, \"Time Dependence of Hawking Radiation Entropy\", JCAP 09 (2013) 028",
    "kind": "paper",
    "opened": true
   },
@@ -2671,9 +2868,9 @@
    "opened": true
   },
   "paper:1309.2498": {
-   "label": "Bern et al. 2013",
+   "label": "Bern, Davies, Dennen, Smirnov & Smirnov 2013, \"The Ultraviolet Properties of N = 4 Supergravity at Four Loops\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:1309.4563": {
    "label": "Ghosh, Noui & Perez 2013, \"Statistics, holography, and black hole entropy in loop quantum gravity\"",
@@ -2728,6 +2925,11 @@
   },
   "paper:1312.0405": {
    "label": "Cropp, Liberati, Mohd & Visser 2013",
+   "kind": "paper",
+   "opened": false
+  },
+  "paper:1312.1183": {
+   "label": "Casini, Huerta & Rosabal 2014, \"Remarks on entanglement entropy for gauge fields\"",
    "kind": "paper",
    "opened": false
   },
@@ -2808,6 +3010,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1406.2991": {
+   "label": "Casini & Huerta 2014, \"Entanglement entropy for a Maxwell field: Numerical calculation on a two dimensional lattice\"",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:1406.5155": {
    "label": "Bianchi, He, Huang & Wen 2014, \"More on Soft Theorems: Trees, Loops and Strings\"",
    "kind": "paper",
@@ -2819,9 +3026,9 @@
    "opened": false
   },
   "paper:1407.3141": {
-   "label": "",
+   "label": "Herranen, Markkanen, Nurmi & Rajantie 2014",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:1407.3331": {
    "label": "Biswas & Okada 2015, \"Towards LHC Physics with Non-local Standard Model\"",
@@ -3014,6 +3221,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:1505.04825": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:1506.02669": {
    "label": "Bousso, Fisher, Leichenauer & Wall 2016, \"A Quantum Focussing Conjecture\", Phys. Rev. D 93, 064044",
    "kind": "paper",
@@ -3025,12 +3237,17 @@
    "opened": true
   },
   "paper:1506.04065": {
-   "label": "",
+   "label": "Herranen, Markkanen, Nurmi & Rajantie 2015",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:1506.04589": {
    "label": "Donà, Giaccari, Modesto, Rachwał & Zhu 2015, \"Scattering amplitudes in super-renormalizable gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1506.05792": {
+   "label": "Donnelly & Wall 2016, \"Geometric entropy and edge modes of the electromagnetic field\"",
    "kind": "paper",
    "opened": true
   },
@@ -3214,13 +3431,23 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1612.05625": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
+  "paper:1612.07315": {
+   "label": "Denz, Pawlowski & Reichert 2016",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1612.08978": {
    "label": "Kallosh 2017, \"Cancellation of Conformal and Chiral Anomalies in N ≥ 5 supergravities\", Phys. Rev. D 95, 041701",
    "kind": "paper",
    "opened": false
   },
   "paper:1701.02422": {
-   "label": "Bern, Chi, Dixon & Edison 2017, \"Two-Loop Renormalization of Quantum Gravity Simplified\"",
+   "label": "Bern, Chi, Dixon & Edison 2017, \"Two-Loop Renormalization of Quantum Gravity Simplified\", Phys. Rev. D 95, 046013",
    "kind": "paper",
    "opened": true
   },
@@ -3299,6 +3526,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1706.00792": {
+   "label": "Joti, Katsis, Loupas, Salvio, Strumia, Tetradis & Urbano 2017",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1706.01486": {
    "label": "Bern, Edison, Kosower & Parra-Martinez 2017, \"Curvature-Squared Multiplets, Evanescent Effects and the U(1) Anomaly in N = 4 Supergravity\"",
    "kind": "paper",
@@ -3336,6 +3568,11 @@
   },
   "paper:1709.00064": {
    "label": "Loomis & Carlip 2017",
+   "kind": "paper",
+   "opened": false
+  },
+  "paper:1709.00398": {
+   "label": "Figueroa, Rajantie & Torrenti 2018",
    "kind": "paper",
    "opened": false
   },
@@ -3389,6 +3626,16 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:1712.03338": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
+  "paper:1712.03928": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:1712.04227": {
    "label": "Belenchia, Benincasa, Letizia & Liberati 2017, \"On the Entanglement Entropy of Quantum Fields in Causal Sets\"",
    "kind": "paper",
@@ -3409,6 +3656,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1712.09966": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:1801.00915": {
    "label": "Anselmi 2018, \"Fakeons and Lee-Wick models\"",
    "kind": "paper",
@@ -3426,6 +3678,11 @@
   },
   "paper:1802.00399": {
    "label": "Buoninfante, Koshelev, Lambiase & Mazumdar 2018, \"Classical properties of non-local, ghost- and singularity-free gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1802.00498": {
+   "label": "Alkofer & Saueressig 2018, \"Asymptotically safe f(R)-gravity coupled to matter I: the polynomial case\"",
    "kind": "paper",
    "opened": true
   },
@@ -3574,6 +3831,11 @@
    "kind": "paper",
    "opened": true,
    "note": "sources/notes/1809.05037.md"
+  },
+  "paper:1809.06923": {
+   "label": "Markkanen, Rajantie & Stopyra 2018",
+   "kind": "paper",
+   "opened": true
   },
   "paper:1810.04694": {
    "label": "Caron-Huot & Zahraee 2018, \"Integrability of Black Hole Orbits in Maximal Supergravity\"",
@@ -3779,7 +4041,7 @@
    "opened": true
   },
   "paper:2004.05863": {
-   "label": "Hashimoto, Iizuka & Matsuo 2020, \"Islands in Schwarzschild black holes\"",
+   "label": "Hashimoto, Iizuka & Matsuo 2020, \"Islands in Schwarzschild black holes\", JHEP 06 (2020) 085",
    "kind": "paper",
    "opened": true
   },
@@ -3791,6 +4053,11 @@
   },
   "paper:2004.07661": {
    "label": "de Farias et al. 2020",
+   "kind": "paper",
+   "opened": false
+  },
+  "paper:2004.12326": {
+   "label": "",
    "kind": "paper",
    "opened": false
   },
@@ -3899,6 +4166,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:2011.03763": {
+   "label": "Mantziris, Markkanen & Rajantie 2021",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:2011.06010": {
    "label": "[C] Ng, Vitale, Hannuksela & Li 2021, \"Constraints on ultralight scalar bosons within black hole spin measurements from LIGO-Virgo's GWTC-2\"",
    "kind": "paper",
@@ -3923,6 +4195,11 @@
    "label": "Herrero-Valea, Liberati & Santos-García 2020",
    "kind": "paper",
    "opened": false
+  },
+  "paper:2101.01028": {
+   "label": "Smit 2021, \"Three models of non-perturbative quantum-gravitational binding\"",
+   "kind": "paper",
+   "opened": true
   },
   "paper:2102.02217": {
    "label": "Bonanno, Denz, Pawlowski & Reichert 2021, \"Reconstructing the graviton\"",
@@ -3991,6 +4268,11 @@
   },
   "paper:2109.13949": {
    "label": "Dias, Godazgar, Santos, Carullo, Del Pozzo & Laghi 2021",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:2109.15070": {
+   "label": "McPeak 2020, \"Holography, Supergravity, and the Weak Gravity Conjecture\" (PhD thesis, University of Michigan)",
    "kind": "paper",
    "opened": true
   },
@@ -4216,9 +4498,10 @@
    "opened": true
   },
   "paper:2304.03819": {
-   "label": "Das, Nasiri & Yazdi 2023, \"Aspects of Everpresent Λ (I)\"",
+   "label": "Das et al. 2023, \"Aspects of Everpresent $\\Lambda$ (I): A Fluctuating Cosmological Constant from Spacetime Discreteness\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/2304.03819.md"
   },
   "paper:2304.12806": {
    "label": "Cribiori & Farakos 2023",
@@ -4233,7 +4516,7 @@
   "paper:2305.07595": {
    "label": "de Brito, Eichhorn & Fausten 2023, \"Towards a bound on the Higgs mass in causal set quantum gravity\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:2305.18192": {
    "label": "Garcia-Chung et al. 2023, \"Constraining the quantum gravity polymer scale using LIGO data\"",
@@ -4338,7 +4621,8 @@
   "paper:2312.13935": {
    "label": "Borissova, Dittrich & Krasnov 2023 (revised 2024), \"Area-metric gravity revisited\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/2312.13935.md"
   },
   "paper:2401.05524": {
    "label": "",
@@ -4480,6 +4764,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:2503.01648": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:2503.14738": {
    "label": "DESI Collaboration 2025, \"DESI DR2 Results II\"",
    "kind": "paper",
@@ -4501,9 +4790,9 @@
    "opened": true
   },
   "paper:2504.21460": {
-   "label": "Peng & Huang 2025",
+   "label": "Peng & Huang 2025, \"Scalar quasinormal modes, Lyapunov exponents and radii of null geodesics of rotating regular black holes\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:2505.09157": {
    "label": "Liu, Xu & Zhang 2025, \"Island rules for the noncommutative black hole\"",
@@ -4579,6 +4868,11 @@
    "label": "Chen, Guo & Wu 2025 (revised 2026)",
    "kind": "paper",
    "opened": true
+  },
+  "paper:2511.00497": {
+   "label": "Baka et al. 2026, Phys. Rev. D 113, 064064",
+   "kind": "paper",
+   "opened": false
   },
   "paper:2511.05909": {
    "label": "Chamseddine (2025), *Hearing the Shape of the Universe: A Personal Journey in Noncommutative Geometry*",
@@ -4925,7 +5219,8 @@
   "paper:gr-qc/0601121": {
    "label": "Henson 2006, \"The causal set approach to quantum gravity\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/gr-qc_0601121.md"
   },
   "paper:gr-qc/0602037": {
    "label": "Horowitz & Polchinski 2006, \"Gauge/gravity duality\"",
@@ -4966,7 +5261,8 @@
   "paper:gr-qc/0703099": {
    "label": "Sorkin 2007, \"Does Locality Fail at Intermediate Length-Scales\" (chapter)",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/gr-qc_0703099.md"
   },
   "paper:gr-qc/9305007": {
    "label": "Page 1993, Phys. Rev. Lett. 71, 1291",
@@ -4989,7 +5285,7 @@
    "opened": true
   },
   "paper:gr-qc/9404039": {
-   "label": "Jacobson 1994",
+   "label": "Jacobson 1994, \"Black Hole Entropy and Induced Gravity\"",
    "kind": "paper",
    "opened": false
   },
@@ -5028,6 +5324,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:gr-qc/9907027": {
+   "label": "Babak & Grishchuk 1999, \"The energy-momentum tensor for the gravitational field\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:gr-qc/9909058": {
    "label": "Kokkotas & Schmidt 1999, \"Quasi-normal modes of stars and black holes\"",
    "kind": "paper",
@@ -5043,10 +5344,16 @@
    "kind": "paper",
    "opened": true
   },
-  "paper:hep-ph/0008116": {
-   "label": "Kaplan & Wise 2000",
+  "paper:hep-lat/9604023": {
+   "label": "de Bakker & Smit 1996, \"Gravitational binding in 4D dynamical triangulation\", Nucl. Phys. B 484, 476 (1997)",
    "kind": "paper",
    "opened": true
+  },
+  "paper:hep-ph/0008116": {
+   "label": "Kaplan & Wise 2000, \"Couplings of a Light Dilaton and Violations of the Equivalence Principle\"",
+   "kind": "paper",
+   "opened": true,
+   "note": "sources/notes/hep-ph_0008116.md"
   },
   "paper:hep-ph/0210388": {
    "label": "Gorbar & Shapiro 2003, \"Renormalization group and decoupling in curved space\"",
@@ -5156,7 +5463,8 @@
   "paper:hep-th/0108061": {
    "label": "Alfaro, Morales-Técotl & Urrutia 2002, \"Loop quantum gravity and light propagation\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/hep-th_0108061.md"
   },
   "paper:hep-th/0110089": {
    "label": "Kallosh, Linde, Prokushkin & Shmakova 2001",
@@ -5347,12 +5655,17 @@
    "opened": true
   },
   "paper:hep-th/9503016": {
-   "label": "Kabat 1995, \"Black hole entropy and entropy of entanglement\"",
+   "label": "Kabat 1995, \"Black Hole Entropy and Entropy of Entanglement\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:hep-th/9504022": {
+   "label": "Solodukhin 1995, \"One-loop renormalization of black hole entropy due to non-minimally coupled matter\"",
    "kind": "paper",
    "opened": true
   },
   "paper:hep-th/9506066": {
-   "label": "Larsen & Wilczek 1995",
+   "label": "Larsen & Wilczek 1996, \"Renormalization of Black Hole Entropy and of the Gravitational Coupling Constant\"",
    "kind": "paper",
    "opened": false
   },
@@ -5885,6 +6198,62 @@
    "path": "proposals/entire-form-factor-gravity/development/temperature-first-law.md",
    "section": "What was tried and not done",
    "text": "The remnant's stability and the inner horizon are not examined; the power-law form factor is not treated."
+  },
+  "question:development:fixed-point-standard-model/static-potential-fr-flow#1": {
+   "label": "Tried: integrating through D = 0 with a fixed step. It gives g₂(k) = 0.0060 + ln(k/M̄_P)/16π², a sign change of g₂ at k = 0.39 M̄_P and m₀ = 0.44 M̄_P at 52...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/fixed-point-standard-model/development/static-potential-fr-flow.md",
+   "section": "What was tried and not done",
+   "text": "Tried: integrating through D = 0 with a fixed step. It gives g₂(k) = 0.0060 + ln(k/M̄_P)/16π², a sign change of g₂ at k = 0.39 M̄_P and m₀ = 0.44 M̄_P at 52 µm. I do not report this as a result: the trajectory crosses a pole."
+  },
+  "question:development:fixed-point-standard-model/static-potential-fr-flow#2": {
+   "label": "Not done: N ≥ 3. D = φ″(0) + φ′(0)/3 is the same combination at any order and [1]'s fixed-point values keep D > 0 up to N = 14, but the higher couplings chan...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/fixed-point-standard-model/development/static-potential-fr-flow.md",
+   "section": "What was tried and not done",
+   "text": "Not done: N ≥ 3. D = φ″(0) + φ′(0)/3 is the same combination at any order and [1]'s fixed-point values keep D > 0 up to N = 14, but the higher couplings change the equations near the line."
+  },
+  "question:development:fixed-point-standard-model/static-potential-fr-flow#3": {
+   "label": "Not done: Type II coarse graining, other regulators, the linear parametrisation (the proposal's [4]), or any truncation with R_μνR^μν, which would add the sp...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/fixed-point-standard-model/development/static-potential-fr-flow.md",
+   "section": "What was tried and not done",
+   "text": "Not done: Type II coarse graining, other regulators, the linear parametrisation (the proposal's [4]), or any truncation with R_μνR^μν, which would add the spin-2 mode."
+  },
+  "question:development:fixed-point-standard-model/static-potential-fr-flow#4": {
+   "label": "Not done: the fixed function beyond a polynomial, or the other branch from the fixed point (towards strong coupling; numerically unstable). Result 3 is there...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/fixed-point-standard-model/development/static-potential-fr-flow.md",
+   "section": "What was tried and not done",
+   "text": "Not done: the fixed function beyond a polynomial, or the other branch from the fixed point (towards strong coupling; numerically unstable). Result 3 is therefore a statement about one branch only."
+  },
+  "question:development:fixed-point-standard-model/static-potential-fr-flow#5": {
+   "label": "Not done: the trajectory without matter. Only the pure-gravity fixed point and its exponents are in the check block.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/fixed-point-standard-model/development/static-potential-fr-flow.md",
+   "section": "What was tried and not done",
+   "text": "Not done: the trajectory without matter. Only the pure-gravity fixed point and its exponents are in the check block."
+  },
+  "question:development:fixed-point-standard-model/static-potential-fr-flow#6": {
+   "label": "The potential at separations below 1/k_tr, where the couplings run with k, is not derived; identifying k with 1/r is not a derivation.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/fixed-point-standard-model/development/static-potential-fr-flow.md",
+   "section": "What was tried and not done",
+   "text": "The potential at separations below 1/k_tr, where the couplings run with k, is not derived; identifying k with 1/r is not a derivation."
+  },
+  "question:development:fixed-point-standard-model/static-potential-fr-flow#7": {
+   "label": "[2]'s curve for α > 0 and α < 0 separately (its Supplemental Material) was not opened.",
+   "kind": "question",
+   "type": "caveat",
+   "path": "proposals/fixed-point-standard-model/development/static-potential-fr-flow.md",
+   "section": "What was tried and not done",
+   "text": "[2]'s curve for α > 0 and α < 0 separately (its Supplemental Material) was not opened."
   },
   "question:development:quadratic-gravity-fakeon/euler-counterterm#1": {
    "label": "Not computed: the gravitational coefficients 133/20 and −196/45 themselves (taken from [4] as the note quotes them, not reread); any two-loop term (Step 3);...",
@@ -6510,6 +6879,38 @@
    "section": "What was tried and not done",
    "text": "The project checker was not run; the block runs in my own script."
   },
+  "question:development:zero-action-gravity/cone-nonminimal-width#1": {
+   "label": "Assumed: the conical angle is the variable conjugate to the energy, β = 2πα in units of β_H/2π; a flat cone times a flat surface stands for the neighbourhood...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/cone-nonminimal-width.md",
+   "section": "What was assumed, and not done",
+   "text": "Assumed: the conical angle is the variable conjugate to the energy, β = 2πα in units of β_H/2π; a flat cone times a flat surface stands for the neighbourhood of a horizon; the Higgs option's four components are free fields with one ξ."
+  },
+  "question:development:zero-action-gravity/cone-nonminimal-width#2": {
+   "label": "Mine, not from a source: point 4 (the 1/α at the tip and the ln 2 term) and the table's third row. A smoothed cone would give other numbers; that is the sour...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/cone-nonminimal-width.md",
+   "section": "What was assumed, and not done",
+   "text": "Mine, not from a source: point 4 (the 1/α at the tip and the ln 2 term) and the table's third row. A smoothed cone would give other numbers; that is the sources' point."
+  },
+  "question:development:zero-action-gravity/cone-nonminimal-width#3": {
+   "label": "Equation numbers of [1] were counted from the TeX source and may be off by one or two; the labels are K expansion (68), a-singular (71), heat kernel with del...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/cone-nonminimal-width.md",
+   "section": "What was assumed, and not done",
+   "text": "Equation numbers of [1] were counted from the TeX source and may be off by one or two; the labels are K expansion (68), a-singular (71), heat kernel with delta term (144), entropy with non-min coupling (145). Those of [2] are the paper's own labels."
+  },
+  "question:development:zero-action-gravity/cone-nonminimal-width#4": {
+   "label": "Not done: a regularised cone (Fursaev and Solodukhin's method, cited in [2]); the Lorentzian fluctuation of the boost energy with the improved stress tensor,...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/cone-nonminimal-width.md",
+   "section": "What was assumed, and not done",
+   "text": "Not done: a regularised cone (Fursaev and Solodukhin's method, cited in [2]); the Lorentzian fluctuation of the boost energy with the improved stress tensor, which would give a definite answer and is the natural next calculation."
+  },
   "question:development:zero-action-gravity/de-sitter-scalar#1": {
    "label": "Not shown: Hℓ of order one; stability beyond linear order; the metric's own loop (its regulator is not defined by rule 2).",
    "kind": "question",
@@ -6605,6 +7006,30 @@
    "path": "proposals/zero-action-gravity/development/decoupling.md",
    "section": "What was tried and not done",
    "text": "The project checker was not run; the block runs in my own script. The numerical comparison of Step 2 with the complex formulas is in my script, not in the block (it needs complex logarithms)."
+  },
+  "question:development:zero-action-gravity/edge-sector-long-paper#1": {
+   "label": "Assumed: the conical angle β of [1] and the inverse temperature of [2] are the same variable up to β_H/2π; a product geometry's result carries over to a blac...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/edge-sector-long-paper.md",
+   "section": "What was assumed, and not done",
+   "text": "Assumed: the conical angle β of [1] and the inverse temperature of [2] are the same variable up to β_H/2π; a product geometry's result carries over to a black hole's horizon ([1] isolates the contact term only for products); the sectors are independent, as in the width file."
+  },
+  "question:development:zero-action-gravity/edge-sector-long-paper#2": {
+   "label": "Equation numbers of [1] were counted from the TeX source; they may be off by one or two. Labels: conical (1), zeta (15), the unlabelled anomaly formula after...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/edge-sector-long-paper.md",
+   "section": "What was assumed, and not done",
+   "text": "Equation numbers of [1] were counted from the TeX source; they may be off by one or two. Labels: conical (1), zeta (15), the unlabelled anomaly formula after it (16), ZE (36), fullcontact (38), ZDN (52), goal (58), action (72), measure (80), Zedge-unscaled (81), finaledge (82), Sthermal (86), heatkernel (99)."
+  },
+  "question:development:zero-action-gravity/edge-sector-long-paper#3": {
+   "label": "Not done: the size of Z_E's variance for a horizon; the metric's sector; the non-abelian edge term; which reading of the Higgs charge holds.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/edge-sector-long-paper.md",
+   "section": "What was assumed, and not done",
+   "text": "Not done: the size of Z_E's variance for a horizon; the metric's sector; the non-abelian edge term; which reading of the Higgs charge holds."
   },
   "question:development:zero-action-gravity/evaporation-rate#1": {
    "label": "Not done: the photon spectrum and the revised gamma-ray limits (Step 5 is an outline); the muon and pion contributions at 9.5 MeV (taken as zero); spinning o...",
@@ -6789,6 +7214,102 @@
    "path": "proposals/zero-action-gravity/development/higgs-xi-free-fall.md",
    "section": "What was tried and not done",
    "text": "The project checker was not run; the block runs in my own script."
+  },
+  "question:development:zero-action-gravity/higgs-xi-option#1": {
+   "label": "Caveat: −2.147 uses the frozen g = 16. Pending files (g-dressing.md, metric-form-factor.md) find ξ(1/ℓ) below −2.6 to −2.8, or −2.2 to −5.4; run to the barri...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/higgs-xi-option.md",
+   "section": "What was tried and not done",
+   "text": "Caveat: −2.147 uses the frozen g = 16. Pending files (g-dressing.md, metric-form-factor.md) find ξ(1/ℓ) below −2.6 to −2.8, or −2.2 to −5.4; run to the barrier, −2.8 gives H < 1.55 × 10⁸ GeV and −5.4 gives 1.1 × 10⁸ GeV."
+  },
+  "question:development:zero-action-gravity/higgs-xi-option#2": {
+   "label": "Not done: the tree-unitarity scale ~M_P/|ξ| (near 1/ℓ here); reheating with ξ < 0 at low H; Espinosa et al.'s bound (arXiv:1505.04825, not opened; see Step 4...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/higgs-xi-option.md",
+   "section": "What was tried and not done",
+   "text": "Not done: the tree-unitarity scale ~M_P/|ξ| (near 1/ℓ here); reheating with ξ < 0 at low H; Espinosa et al.'s bound (arXiv:1505.04825, not opened; see Step 4); two-loop running; the top-mass dependence of h_cr, larger than the running's effect."
+  },
+  "question:development:zero-action-gravity/higgs-xi-option#3": {
+   "label": "scripts/run_checks.py passes on this file.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/higgs-xi-option.md",
+   "section": "What was tried and not done",
+   "text": "scripts/run_checks.py passes on this file."
+  },
+  "question:development:zero-action-gravity/horizon-covariance#1": {
+   "label": "Assumed: flat cone times flat surface; free field; the temperature dependence of the horizon value of ⟨φ²⟩ is the cone's (a point-split or lattice definition...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/horizon-covariance.md",
+   "section": "What was assumed, and not done",
+   "text": "Assumed: flat cone times flat surface; free field; the temperature dependence of the horizon value of ⟨φ²⟩ is the cone's (a point-split or lattice definition can scale differently; then point 5's first case applies, with the covariance reduced)."
+  },
+  "question:development:zero-action-gravity/horizon-covariance#2": {
+   "label": "Scope of the failure. The proper-time cut regulates each heat kernel separately; it was never claimed to be a state. The finding is that requirement 7 asks f...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/horizon-covariance.md",
+   "section": "What was assumed, and not done",
+   "text": "Scope of the failure. The proper-time cut regulates each heat kernel separately; it was never claimed to be a state. The finding is that requirement 7 asks for one, and at second order no state matches."
+  },
+  "question:development:zero-action-gravity/horizon-covariance#3": {
+   "label": "Not done: the same test with Pauli-Villars regulators (the regulator of [1]); a lattice or brick-wall computation of the three entries; the analogous test fo...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/horizon-covariance.md",
+   "section": "What was assumed, and not done",
+   "text": "Not done: the same test with Pauli-Villars regulators (the regulator of [1]); a lattice or brick-wall computation of the three entries; the analogous test for a vector (H and the edge sector) and for the metric."
+  },
+  "question:development:zero-action-gravity/horizon-covariance-regulators#1": {
+   "label": "Assumed: flat cone times flat surface; free field; Gaussian state; the 2D relations S_k = Var(H)_k = L_k/12 carry over to the two-scale cut (they are the sta...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/horizon-covariance-regulators.md",
+   "section": "What was assumed, and not done",
+   "text": "Assumed: flat cone times flat surface; free field; Gaussian state; the 2D relations S_k = Var(H)_k = L_k/12 carry over to the two-scale cut (they are the standard half-line entropy (1/6) ln(correlation length/ε) of a massive field in two dimensions; not re-derived here)."
+  },
+  "question:development:zero-action-gravity/horizon-covariance-regulators#2": {
+   "label": "Not done: an actual lattice or brick-wall evaluation of the three moments; the additive constant in L for a given radial cut; the same test for a vector's ed...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/horizon-covariance-regulators.md",
+   "section": "What was assumed, and not done",
+   "text": "Not done: an actual lattice or brick-wall evaluation of the three moments; the additive constant in L for a given radial cut; the same test for a vector's edge sector and for the metric; whether a two-scale horizon cut is compatible with the covariant bulk loop that fixes G."
+  },
+  "question:development:zero-action-gravity/horizon-energy-width#1": {
+   "label": "Not done: the edge sector's partition function from [2]'s longer companion paper; the metric's sector; rotation; the dependence of N′ on the regulator beyond...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/horizon-energy-width.md",
+   "section": "What was tried and not done",
+   "text": "Not done: the edge sector's partition function from [2]'s longer companion paper; the metric's sector; rotation; the dependence of N′ on the regulator beyond the two cases; any covariance between sectors."
+  },
+  "question:development:zero-action-gravity/horizon-energy-width#2": {
+   "label": "Not checked: whether [1]'s factor is corrected in the published version (Nucl. Phys. B); only the arXiv source was read.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/horizon-energy-width.md",
+   "section": "What was tried and not done",
+   "text": "Not checked: whether [1]'s factor is corrected in the published version (Nucl. Phys. B); only the arXiv source was read."
+  },
+  "question:development:zero-action-gravity/horizon-width-bound#1": {
+   "label": "A lattice evaluation, which would give the scaling exponent p and the actual value above the bound.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/horizon-width-bound.md",
+   "section": "Not done",
+   "text": "A lattice evaluation, which would give the scaling exponent p and the actual value above the bound."
+  },
+  "question:development:zero-action-gravity/horizon-width-bound#2": {
+   "label": "Interactions: the Higgs field's self-coupling and gauge couplings are ignored.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/horizon-width-bound.md",
+   "section": "Not done",
+   "text": "Interactions: the Higgs field's self-coupling and gauge couplings are ignored."
   },
   "question:development:zero-action-gravity/induced-r3#1": {
    "label": "Not done: the parity-odd part of the Weyl-fermion trace (it cancels for Dirac pairs; the Standard Model is chiral); the non-local term for massless fields; a...",
@@ -10779,6 +11300,26 @@
    "to": "number:two-loop-coefficient"
   },
   {
+   "from": "attack:kerr-surface-return/jaearl-1",
+   "rel": "attacks",
+   "to": "proposal:kerr-surface-return"
+  },
+  {
+   "from": "attack:kerr-surface-return/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1612.00266"
+  },
+  {
+   "from": "attack:kerr-surface-return/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1904.05363"
+  },
+  {
+   "from": "attack:kerr-surface-return/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1907.03091"
+  },
+  {
    "from": "attack:kerr-surface-return/jaearl-2",
    "rel": "attacks",
    "to": "proposal:kerr-surface-return"
@@ -11049,6 +11590,56 @@
    "to": "paper:1207.4253"
   },
   {
+   "from": "attack:sector-entropy-positivity/jaearl-1",
+   "rel": "attacks",
+   "to": "proposal:sector-entropy-positivity"
+  },
+  {
+   "from": "attack:sector-entropy-positivity/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1104.3712"
+  },
+  {
+   "from": "attack:sector-entropy-positivity/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1206.5831"
+  },
+  {
+   "from": "attack:sector-entropy-positivity/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1312.1183"
+  },
+  {
+   "from": "attack:sector-entropy-positivity/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1406.2991"
+  },
+  {
+   "from": "attack:sector-entropy-positivity/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1412.1895"
+  },
+  {
+   "from": "attack:sector-entropy-positivity/jaearl-1",
+   "rel": "cites",
+   "to": "paper:gr-qc/9404039"
+  },
+  {
+   "from": "attack:sector-entropy-positivity/jaearl-1",
+   "rel": "cites",
+   "to": "paper:hep-th/9503016"
+  },
+  {
+   "from": "attack:sector-entropy-positivity/jaearl-1",
+   "rel": "cites",
+   "to": "paper:hep-th/9506066"
+  },
+  {
+   "from": "attack:sector-entropy-positivity/jaearl-1",
+   "rel": "cites",
+   "to": "paper:hep-th/9703178"
+  },
+  {
    "from": "attack:ww-asymptotic-safety/jaearl-2",
    "rel": "attacks",
    "to": "proposal:ww-asymptotic-safety"
@@ -11067,6 +11658,21 @@
    "from": "attack:ww-asymptotic-safety/jaearl-2",
    "rel": "cites",
    "to": "paper:2502.12290"
+  },
+  {
+   "from": "attack:ww-asymptotic-safety/jaearl-3",
+   "rel": "attacks",
+   "to": "proposal:ww-asymptotic-safety"
+  },
+  {
+   "from": "attack:ww-asymptotic-safety/jaearl-3",
+   "rel": "cites",
+   "to": "paper:1404.4537"
+  },
+  {
+   "from": "attack:ww-asymptotic-safety/jaearl-3",
+   "rel": "cites",
+   "to": "paper:1612.07315"
   },
   {
    "from": "attack:zero-action-gravity/codinhood-1",
@@ -17914,6 +18520,81 @@
    "to": "proposal:form-factor-horizon-entropy"
   },
   {
+   "from": "development:fixed-point-standard-model/static-potential-fr-flow",
+   "rel": "bears-on",
+   "to": "requirement:4"
+  },
+  {
+   "from": "development:fixed-point-standard-model/static-potential-fr-flow",
+   "rel": "bears-on",
+   "to": "scorecard:fixed-point-standard-model/inverse-square-short-range"
+  },
+  {
+   "from": "development:fixed-point-standard-model/static-potential-fr-flow",
+   "rel": "bears-on",
+   "to": "test:inverse-square-short-range"
+  },
+  {
+   "from": "development:fixed-point-standard-model/static-potential-fr-flow",
+   "rel": "cites",
+   "to": "paper:1802.00498"
+  },
+  {
+   "from": "development:fixed-point-standard-model/static-potential-fr-flow",
+   "rel": "cites",
+   "to": "paper:2002.11761"
+  },
+  {
+   "from": "development:fixed-point-standard-model/static-potential-fr-flow",
+   "rel": "of",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "development:fixed-point-standard-model/static-potential-fr-flow",
+   "rel": "raises",
+   "to": "question:development:fixed-point-standard-model/static-potential-fr-flow#1"
+  },
+  {
+   "from": "development:fixed-point-standard-model/static-potential-fr-flow",
+   "rel": "raises",
+   "to": "question:development:fixed-point-standard-model/static-potential-fr-flow#2"
+  },
+  {
+   "from": "development:fixed-point-standard-model/static-potential-fr-flow",
+   "rel": "raises",
+   "to": "question:development:fixed-point-standard-model/static-potential-fr-flow#3"
+  },
+  {
+   "from": "development:fixed-point-standard-model/static-potential-fr-flow",
+   "rel": "raises",
+   "to": "question:development:fixed-point-standard-model/static-potential-fr-flow#4"
+  },
+  {
+   "from": "development:fixed-point-standard-model/static-potential-fr-flow",
+   "rel": "raises",
+   "to": "question:development:fixed-point-standard-model/static-potential-fr-flow#5"
+  },
+  {
+   "from": "development:fixed-point-standard-model/static-potential-fr-flow",
+   "rel": "raises",
+   "to": "question:development:fixed-point-standard-model/static-potential-fr-flow#6"
+  },
+  {
+   "from": "development:fixed-point-standard-model/static-potential-fr-flow",
+   "rel": "raises",
+   "to": "question:development:fixed-point-standard-model/static-potential-fr-flow#7"
+  },
+  {
+   "from": "development:fixed-point-standard-model/static-potential-fr-flow",
+   "rel": "refers",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "development:fixed-point-standard-model/static-potential-fr-flow",
+   "rel": "refers",
+   "to": "test:inverse-square-short-range"
+  },
+  {
    "from": "development:quadratic-gravity-fakeon/euler-counterterm",
    "rel": "bears-on",
    "to": "proposal:fakeon-entropy-constant"
@@ -19319,6 +20000,66 @@
    "to": "test:bh-entropy"
   },
   {
+   "from": "development:zero-action-gravity/cone-nonminimal-width",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/edge-sector-long-paper"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-nonminimal-width",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/horizon-energy-width"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-nonminimal-width",
+   "rel": "bears-on",
+   "to": "requirement:7"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-nonminimal-width",
+   "rel": "cites",
+   "to": "paper:1104.3712"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-nonminimal-width",
+   "rel": "cites",
+   "to": "paper:hep-th/9504022"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-nonminimal-width",
+   "rel": "cites",
+   "to": "paper:hep-th/9703178"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-nonminimal-width",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-nonminimal-width",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/cone-nonminimal-width#1"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-nonminimal-width",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/cone-nonminimal-width#2"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-nonminimal-width",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/cone-nonminimal-width#3"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-nonminimal-width",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/cone-nonminimal-width#4"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-nonminimal-width",
+   "rel": "refers",
+   "to": "test:bh-entropy"
+  },
+  {
    "from": "development:zero-action-gravity/de-sitter-scalar",
    "rel": "bears-on",
    "to": "development:zero-action-gravity/de-sitter-tensors"
@@ -19597,6 +20338,71 @@
    "from": "development:zero-action-gravity/decoupling",
    "rel": "refers",
    "to": "test:newton-quantum-correction"
+  },
+  {
+   "from": "development:zero-action-gravity/edge-sector-long-paper",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/horizon-energy-width"
+  },
+  {
+   "from": "development:zero-action-gravity/edge-sector-long-paper",
+   "rel": "bears-on",
+   "to": "requirement:1"
+  },
+  {
+   "from": "development:zero-action-gravity/edge-sector-long-paper",
+   "rel": "bears-on",
+   "to": "requirement:3"
+  },
+  {
+   "from": "development:zero-action-gravity/edge-sector-long-paper",
+   "rel": "bears-on",
+   "to": "requirement:7"
+  },
+  {
+   "from": "development:zero-action-gravity/edge-sector-long-paper",
+   "rel": "cites",
+   "to": "paper:1506.05792"
+  },
+  {
+   "from": "development:zero-action-gravity/edge-sector-long-paper",
+   "rel": "cites",
+   "to": "paper:hep-th/9703178"
+  },
+  {
+   "from": "development:zero-action-gravity/edge-sector-long-paper",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/edge-sector-long-paper",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/edge-sector-long-paper#1"
+  },
+  {
+   "from": "development:zero-action-gravity/edge-sector-long-paper",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/edge-sector-long-paper#2"
+  },
+  {
+   "from": "development:zero-action-gravity/edge-sector-long-paper",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/edge-sector-long-paper#3"
+  },
+  {
+   "from": "development:zero-action-gravity/edge-sector-long-paper",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/cone-metric-share"
+  },
+  {
+   "from": "development:zero-action-gravity/edge-sector-long-paper",
+   "rel": "refers",
+   "to": "proposal:horizon-states-induced"
+  },
+  {
+   "from": "development:zero-action-gravity/edge-sector-long-paper",
+   "rel": "refers",
+   "to": "test:bh-entropy"
   },
   {
    "from": "development:zero-action-gravity/evaporation-rate",
@@ -19949,6 +20755,296 @@
    "to": "test:equivalence-principle"
   },
   {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/higgs-xi-free-fall"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "file:proposals/zero-action-gravity/requirements.md"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "requirement:9"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "scorecard:zero-action-gravity/equivalence-principle"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "scorecard:zero-action-gravity/one-loop-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "scorecard:zero-action-gravity/tensor-modes"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "test:bh-entropy"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "test:cosmological-constant"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "test:entropy-bounds"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "test:equivalence-principle"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "test:newton-quantum-correction"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "test:one-loop-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "test:tensor-modes"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "test:two-loop-divergence"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "cites",
+   "to": "paper:0710.3755"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "cites",
+   "to": "paper:1211.0281"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "cites",
+   "to": "paper:1407.3141"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "cites",
+   "to": "paper:1506.04065"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "cites",
+   "to": "paper:1706.00792"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "cites",
+   "to": "paper:1709.00398"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "cites",
+   "to": "paper:1809.06923"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "cites",
+   "to": "paper:2011.03763"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "mentions",
+   "to": "paper:1505.04825"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/higgs-xi-option#1"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/higgs-xi-option#2"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/higgs-xi-option#3"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "uses",
+   "to": "number:zag-metric-loop-g"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-covariance",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/cone-nonminimal-width"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-covariance",
+   "rel": "bears-on",
+   "to": "requirement:7"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-covariance",
+   "rel": "cites",
+   "to": "paper:1104.3712"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-covariance",
+   "rel": "cites",
+   "to": "paper:hep-th/9703178"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-covariance",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-covariance",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/horizon-covariance#1"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-covariance",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/horizon-covariance#2"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-covariance",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/horizon-covariance#3"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-covariance",
+   "rel": "refers",
+   "to": "test:bh-entropy"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-covariance-regulators",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/horizon-covariance"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-covariance-regulators",
+   "rel": "bears-on",
+   "to": "requirement:7"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-covariance-regulators",
+   "rel": "cites",
+   "to": "paper:1506.05792"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-covariance-regulators",
+   "rel": "cites",
+   "to": "paper:hep-th/9703178"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-covariance-regulators",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-covariance-regulators",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/horizon-covariance-regulators#1"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-covariance-regulators",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/horizon-covariance-regulators#2"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-covariance-regulators",
+   "rel": "refers",
+   "to": "test:bh-entropy"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-energy-width",
+   "rel": "bears-on",
+   "to": "requirement:7"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-energy-width",
+   "rel": "bears-on",
+   "to": "test:bh-entropy"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-energy-width",
+   "rel": "cites",
+   "to": "paper:1412.1895"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-energy-width",
+   "rel": "cites",
+   "to": "paper:hep-th/9703178"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-energy-width",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-energy-width",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/horizon-energy-width#1"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-energy-width",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/horizon-energy-width#2"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-energy-width",
+   "rel": "refers",
+   "to": "proposal:horizon-states-induced"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-energy-width",
+   "rel": "refers",
+   "to": "test:bh-entropy"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-lattice",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/edge-sector-long-paper"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-lattice",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/horizon-covariance-regulators"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-lattice",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/horizon-energy-width"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-lattice",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/horizon-width-bound"
+  },
+  {
    "from": "development:zero-action-gravity/horizon-lattice",
    "rel": "bears-on",
    "to": "requirement:7"
@@ -20010,6 +21106,56 @@
   },
   {
    "from": "development:zero-action-gravity/horizon-lattice-matched",
+   "rel": "refers",
+   "to": "test:bh-entropy"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-width-bound",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/horizon-covariance"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-width-bound",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/horizon-covariance-regulators"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-width-bound",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/log-coefficient"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-width-bound",
+   "rel": "bears-on",
+   "to": "requirement:7"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-width-bound",
+   "rel": "cites",
+   "to": "paper:hep-th/9703178"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-width-bound",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-width-bound",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/horizon-width-bound#1"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-width-bound",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/horizon-width-bound#2"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-width-bound",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/log-coefficient"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-width-bound",
    "rel": "refers",
    "to": "test:bh-entropy"
   },
@@ -21085,6 +22231,11 @@
   },
   {
    "from": "development:zero-action-gravity/superradiance",
+   "rel": "mentions",
+   "to": "paper:2004.12326"
+  },
+  {
+   "from": "development:zero-action-gravity/superradiance",
    "rel": "of",
    "to": "proposal:zero-action-gravity"
   },
@@ -21459,6 +22610,51 @@
    "to": "number:double-pulsar-ratio"
   },
   {
+   "from": "file:problems/cdt-two-mass-force/partial/binding-method-tests-an-exponent.md",
+   "rel": "cites",
+   "to": "paper:2101.01028"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/binding-method-tests-an-exponent.md",
+   "rel": "cites",
+   "to": "paper:2102.04492"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/binding-method-tests-an-exponent.md",
+   "rel": "cites",
+   "to": "paper:hep-lat/9604023"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/exact-curve-for-the-binding-ratio.md",
+   "rel": "cites",
+   "to": "paper:2102.04492"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/exact-curve-for-the-binding-ratio.md",
+   "rel": "cites",
+   "to": "paper:hep-lat/9604023"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/exact-curve-for-the-binding-ratio.md",
+   "rel": "refers",
+   "to": "proposal:cdt-newton-binding"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/free-particle-controls.md",
+   "rel": "cites",
+   "to": "paper:2102.04492"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/free-particle-controls.md",
+   "rel": "cites",
+   "to": "paper:hep-lat/9604023"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/free-particle-controls.md",
+   "rel": "refers",
+   "to": "proposal:cdt-newton-binding"
+  },
+  {
    "from": "file:problems/gravitational-entanglement/partial/departure-from-newtonian-rate.md",
    "rel": "cites",
    "to": "paper:1907.01568"
@@ -21574,6 +22770,31 @@
    "to": "note:1205.0971"
   },
   {
+   "from": "file:problems/n8-finiteness/partial/n4-four-loop-divergence.md",
+   "rel": "cites",
+   "to": "paper:1309.2498"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/n4-four-loop-divergence.md",
+   "rel": "mentions",
+   "to": "paper:0704.0777"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/n4-four-loop-divergence.md",
+   "rel": "mentions",
+   "to": "paper:1712.03928"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/n4-four-loop-divergence.md",
+   "rel": "mentions",
+   "to": "paper:2503.01648"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/n4-four-loop-divergence.md",
+   "rel": "refers",
+   "to": "cell:supergravity/two-loop-divergence"
+  },
+  {
    "from": "file:problems/n8-finiteness/partial/seven-loop-counterterm-dispute.md",
    "rel": "cites",
    "to": "paper:1009.1643"
@@ -21614,6 +22835,41 @@
    "to": "paper:2405.20275"
   },
   {
+   "from": "file:problems/newton-41/partial/causal-set-tree-level-term.md",
+   "rel": "cites",
+   "to": "paper:1403.1622"
+  },
+  {
+   "from": "file:problems/newton-41/partial/causal-set-tree-level-term.md",
+   "rel": "cites",
+   "to": "paper:1411.6513"
+  },
+  {
+   "from": "file:problems/newton-41/partial/causal-set-tree-level-term.md",
+   "rel": "cites",
+   "to": "paper:gr-qc/0703099"
+  },
+  {
+   "from": "file:problems/newton-41/partial/causal-set-tree-level-term.md",
+   "rel": "refers",
+   "to": "cell:causal-sets/graviton-spin2"
+  },
+  {
+   "from": "file:problems/newton-41/partial/causal-set-tree-level-term.md",
+   "rel": "refers",
+   "to": "cell:causal-sets/inverse-square-short-range"
+  },
+  {
+   "from": "file:problems/newton-41/partial/causal-set-tree-level-term.md",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
+  },
+  {
+   "from": "file:problems/newton-41/partial/four-momentum-estimator.md",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
+  },
+  {
    "from": "file:problems/newton-41/partial/target-with-massless-matter.md",
    "rel": "cites",
    "to": "paper:1412.6021"
@@ -21640,6 +22896,21 @@
   },
   {
    "from": "file:problems/page-curve/partial/page-2013-target-curve.md",
+   "rel": "cites",
+   "to": "paper:1301.4995"
+  },
+  {
+   "from": "file:problems/page-curve/partial/s-wave-with-barrier.md",
+   "rel": "cites",
+   "to": "paper:1301.4995"
+  },
+  {
+   "from": "file:problems/page-curve/partial/s-wave-with-barrier.md",
+   "rel": "cites",
+   "to": "paper:2004.05863"
+  },
+  {
+   "from": "file:problems/page-curve/partial/target-curve-by-emitted-species.md",
    "rel": "cites",
    "to": "paper:1301.4995"
   },
@@ -21677,6 +22948,11 @@
    "from": "file:problems/rotating-ringdown/partial/eft-rotating-modes-published.md",
    "rel": "refers",
    "to": "test:kerr-ringdown"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/scalar-220-direct.md",
+   "rel": "cites",
+   "to": "paper:2504.21460"
   },
   {
    "from": "file:problems/separating-observable/partial/horava-against-gr-limit.md",
@@ -21724,6 +23000,61 @@
    "to": "cell:loop-quantum-gravity/bh-entropy"
   },
   {
+   "from": "file:problems/two-loop-divergence/partial/log-coefficient-by-field-content.md",
+   "rel": "cites",
+   "to": "paper:1507.06118"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/log-coefficient-by-field-content.md",
+   "rel": "cites",
+   "to": "paper:1701.02422"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/log-coefficient-by-field-content.md",
+   "rel": "refers",
+   "to": "cell:non-commutative-geometry/tensor-modes"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/spectral-action-a6.md",
+   "rel": "cites",
+   "to": "paper:2109.15070"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/spectral-action-a6.md",
+   "rel": "cites",
+   "to": "paper:hep-th/0306138"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/spectral-action-a6.md",
+   "rel": "cites",
+   "to": "paper:hep-th/9606001"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/spectral-action-a6.md",
+   "rel": "refers",
+   "to": "cell:supergravity/two-loop-divergence"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/spectral-action-a6.md",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/induced-r3"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/spectral-action-a6.md",
+   "rel": "refers",
+   "to": "test:two-loop-divergence"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/spectral-action-a6.md",
+   "rel": "uses",
+   "to": "number:two-loop-coefficient"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/spectral-action-a6.md",
+   "rel": "uses",
+   "to": "qg:seeley_dewitt"
+  },
+  {
    "from": "file:problems/two-loop-divergence/partial/string-tree-level-r3.md",
    "rel": "cites",
    "to": "paper:1208.0876"
@@ -21754,9 +23085,189 @@
    "to": "number:two-loop-coefficient"
   },
   {
+   "from": "file:problems/weinberg-witten/partial/carlip-routes.md",
+   "rel": "cites",
+   "to": "paper:1207.2504"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/carlip-routes.md",
+   "rel": "refers",
+   "to": "test:weinberg-witten"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/causal-set-nonlocality.md",
+   "rel": "cites",
+   "to": "paper:0804.4672"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/causal-set-nonlocality.md",
+   "rel": "cites",
+   "to": "paper:1001.2725"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/causal-set-nonlocality.md",
+   "rel": "cites",
+   "to": "paper:1207.2504"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/causal-set-nonlocality.md",
+   "rel": "cites",
+   "to": "paper:1409.2509"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/causal-set-nonlocality.md",
+   "rel": "cites",
+   "to": "paper:1411.6513"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/causal-set-nonlocality.md",
+   "rel": "cites",
+   "to": "paper:gr-qc/0605006"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/causal-set-nonlocality.md",
+   "rel": "cites",
+   "to": "paper:gr-qc/0703099"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/causal-set-nonlocality.md",
+   "rel": "refers",
+   "to": "cell:causal-sets/graviton-spin2"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/causal-set-nonlocality.md",
+   "rel": "refers",
+   "to": "cell:causal-sets/weinberg-witten"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/causal-set-nonlocality.md",
+   "rel": "refers",
+   "to": "test:weinberg-witten"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/horava-boost-lapse.md",
+   "rel": "cites",
+   "to": "paper:0901.3775"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/horava-boost-lapse.md",
+   "rel": "cites",
+   "to": "paper:0904.0453"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/horava-boost-lapse.md",
+   "rel": "cites",
+   "to": "paper:1711.08845"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/horava-boost-lapse.md",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/weinberg-witten"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/horava-boost-lapse.md",
+   "rel": "refers",
+   "to": "test:weinberg-witten"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/landau-lifshitz-matrix-element.md",
+   "rel": "cites",
+   "to": "paper:0804.4672"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/landau-lifshitz-matrix-element.md",
+   "rel": "cites",
+   "to": "paper:gr-qc/9907027"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/landau-lifshitz-matrix-element.md",
+   "rel": "refers",
+   "to": "test:weinberg-witten"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/polarisation-gauge-shift.md",
+   "rel": "cites",
+   "to": "paper:0804.4672"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/polarisation-gauge-shift.md",
+   "rel": "refers",
+   "to": "proposal:ww-asymptotic-safety"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/polarisation-gauge-shift.md",
+   "rel": "refers",
+   "to": "test:weinberg-witten"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/pseudotensor-matrix-element.md",
+   "rel": "cites",
+   "to": "paper:0804.4672"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/pseudotensor-matrix-element.md",
+   "rel": "refers",
+   "to": "test:weinberg-witten"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/xu-horava-lattice.md",
+   "rel": "cites",
+   "to": "paper:1003.0009"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/xu-horava-lattice.md",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/weinberg-witten"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/xu-horava-lattice.md",
+   "rel": "refers",
+   "to": "test:weinberg-witten"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "mentions",
+   "to": "paper:2004.12326"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "attack:birefringence-separator/jaearl-3"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "attack:kerr-surface-return/jaearl-1"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "attack:sector-entropy-positivity/jaearl-1"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "attack:ww-asymptotic-safety/jaearl-3"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "cell:causal-dynamical-triangulations/newton-quantum-correction"
+  },
+  {
    "from": "file:project/agent-performance.md",
    "rel": "refers",
    "to": "cell:causal-sets/graviton-spin2"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "cell:causal-sets/one-loop-gravity"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "cell:loop-quantum-gravity/two-loop-divergence"
   },
   {
    "from": "file:project/agent-performance.md",
@@ -21766,7 +23277,72 @@
   {
    "from": "file:project/agent-performance.md",
    "rel": "refers",
+   "to": "cell:supergravity/graviton-spin2"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "development:fixed-point-standard-model/static-potential-fr-flow"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/horizon-covariance-regulators"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/horizon-energy-width"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "note:0904.0453"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "note:1012.4707"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "note:1110.2195"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "note:2312.13935"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "note:hep-th_0108061"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
    "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "proposal:kerr-surface-return"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "qg:seeley_dewitt"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "test:graviton-mass"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "test:gw-speed"
   },
   {
    "from": "file:project/attack.md",
@@ -21780,8 +23356,23 @@
   },
   {
    "from": "file:project/improvement-log.md",
+   "rel": "mentions",
+   "to": "paper:1712.03338"
+  },
+  {
+   "from": "file:project/improvement-log.md",
+   "rel": "refers",
+   "to": "attack:kerr-surface-return/jaearl-1"
+  },
+  {
+   "from": "file:project/improvement-log.md",
    "rel": "refers",
    "to": "file:project/agent-performance.md"
+  },
+  {
+   "from": "file:project/improvement-log.md",
+   "rel": "refers",
+   "to": "test:lorentz-violation-photons"
   },
   {
    "from": "file:project/platform-friction.md",
@@ -22124,6 +23715,31 @@
    "to": "cell:loop-quantum-gravity/bh-entropy"
   },
   {
+   "from": "note:1110.2195",
+   "rel": "cites",
+   "to": "paper:1110.2195"
+  },
+  {
+   "from": "note:1110.2195",
+   "rel": "notes",
+   "to": "paper:1110.2195"
+  },
+  {
+   "from": "note:1110.2195",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/bh-entropy"
+  },
+  {
+   "from": "note:1110.2195",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/bh-unitarity"
+  },
+  {
+   "from": "note:1110.2195",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/hawking-temperature"
+  },
+  {
    "from": "note:1205.0971",
    "rel": "cites",
    "to": "paper:1205.0971"
@@ -22399,6 +24015,66 @@
    "to": "cell:causal-dynamical-triangulations/bh-unitarity"
   },
   {
+   "from": "note:2304.03819",
+   "rel": "cites",
+   "to": "paper:0711.2904"
+  },
+  {
+   "from": "note:2304.03819",
+   "rel": "cites",
+   "to": "paper:2304.03819"
+  },
+  {
+   "from": "note:2304.03819",
+   "rel": "mentions",
+   "to": "paper:2307.13743"
+  },
+  {
+   "from": "note:2304.03819",
+   "rel": "notes",
+   "to": "paper:2304.03819"
+  },
+  {
+   "from": "note:2304.03819",
+   "rel": "refers",
+   "to": "attack:one-length/jaearl-3"
+  },
+  {
+   "from": "note:2304.03819",
+   "rel": "refers",
+   "to": "cell:causal-sets/cosmological-constant"
+  },
+  {
+   "from": "note:2304.03819",
+   "rel": "refers",
+   "to": "proposal:one-length"
+  },
+  {
+   "from": "note:2312.13935",
+   "rel": "cites",
+   "to": "paper:2312.13935"
+  },
+  {
+   "from": "note:2312.13935",
+   "rel": "notes",
+   "to": "paper:2312.13935"
+  },
+  {
+   "from": "note:2312.13935",
+   "rel": "refers",
+   "to": "cell:loop-quantum-gravity/graviton-mass"
+  },
+  {
+   "from": "note:2312.13935",
+   "rel": "refers",
+   "to": "cell:loop-quantum-gravity/inverse-square-short-range"
+  },
+  {
+   "from": "note:2312.13935",
+   "rel": "uses",
+   "to": "number:planck-length"
+  },
+  {
    "from": "note:2604.05641",
    "rel": "cites",
    "to": "paper:2604.05641"
@@ -22424,6 +24100,41 @@
    "to": "paper:2606.21522"
   },
   {
+   "from": "note:gr-qc_0601121",
+   "rel": "cites",
+   "to": "paper:gr-qc/0601121"
+  },
+  {
+   "from": "note:gr-qc_0601121",
+   "rel": "notes",
+   "to": "paper:gr-qc/0601121"
+  },
+  {
+   "from": "note:gr-qc_0601121",
+   "rel": "refers",
+   "to": "cell:causal-sets/bh-unitarity"
+  },
+  {
+   "from": "note:gr-qc_0601121",
+   "rel": "refers",
+   "to": "cell:causal-sets/equivalence-principle"
+  },
+  {
+   "from": "note:gr-qc_0601121",
+   "rel": "refers",
+   "to": "cell:causal-sets/graviton-spin2"
+  },
+  {
+   "from": "note:gr-qc_0601121",
+   "rel": "refers",
+   "to": "cell:causal-sets/newton-quantum-correction"
+  },
+  {
+   "from": "note:gr-qc_0601121",
+   "rel": "refers",
+   "to": "cell:causal-sets/weinberg-witten"
+  },
+  {
    "from": "note:gr-qc_0605006",
    "rel": "cites",
    "to": "paper:gr-qc/0605006"
@@ -22435,6 +24146,91 @@
   },
   {
    "from": "note:gr-qc_0605006",
+   "rel": "refers",
+   "to": "proposal:birefringence-separator"
+  },
+  {
+   "from": "note:gr-qc_0703099",
+   "rel": "cites",
+   "to": "paper:gr-qc/0703099"
+  },
+  {
+   "from": "note:gr-qc_0703099",
+   "rel": "notes",
+   "to": "paper:gr-qc/0703099"
+  },
+  {
+   "from": "note:gr-qc_0703099",
+   "rel": "refers",
+   "to": "cell:causal-sets/gw-speed"
+  },
+  {
+   "from": "note:gr-qc_0703099",
+   "rel": "refers",
+   "to": "cell:causal-sets/inverse-square-short-range"
+  },
+  {
+   "from": "note:gr-qc_0703099",
+   "rel": "refers",
+   "to": "cell:causal-sets/lorentz-violation-photons"
+  },
+  {
+   "from": "note:gr-qc_0703099",
+   "rel": "refers",
+   "to": "cell:causal-sets/newton-quantum-correction"
+  },
+  {
+   "from": "note:gr-qc_0703099",
+   "rel": "refers",
+   "to": "cell:causal-sets/two-loop-divergence"
+  },
+  {
+   "from": "note:hep-ph_0008116",
+   "rel": "cites",
+   "to": "paper:hep-ph/0008116"
+  },
+  {
+   "from": "note:hep-ph_0008116",
+   "rel": "notes",
+   "to": "paper:hep-ph/0008116"
+  },
+  {
+   "from": "note:hep-ph_0008116",
+   "rel": "refers",
+   "to": "cell:string-theory/equivalence-principle"
+  },
+  {
+   "from": "note:hep-ph_0008116",
+   "rel": "refers",
+   "to": "cell:string-theory/inverse-square-short-range"
+  },
+  {
+   "from": "note:hep-th_0108061",
+   "rel": "cites",
+   "to": "paper:gr-qc/0310014"
+  },
+  {
+   "from": "note:hep-th_0108061",
+   "rel": "cites",
+   "to": "paper:hep-th/0108061"
+  },
+  {
+   "from": "note:hep-th_0108061",
+   "rel": "notes",
+   "to": "paper:hep-th/0108061"
+  },
+  {
+   "from": "note:hep-th_0108061",
+   "rel": "refers",
+   "to": "attack:birefringence-separator/jaearl-1"
+  },
+  {
+   "from": "note:hep-th_0108061",
+   "rel": "refers",
+   "to": "cell:loop-quantum-gravity/lorentz-violation-photons"
+  },
+  {
+   "from": "note:hep-th_0108061",
    "rel": "refers",
    "to": "proposal:birefringence-separator"
   },
@@ -23604,6 +25400,16 @@
    "to": "paper:2603.19021"
   },
   {
+   "from": "proposal:kerr-surface-return",
+   "rel": "mentions",
+   "to": "paper:1612.05625"
+  },
+  {
+   "from": "proposal:kerr-surface-return",
+   "rel": "mentions",
+   "to": "paper:1712.09966"
+  },
+  {
    "from": "proposal:log-neutral-spectrum",
    "rel": "cites",
    "to": "paper:1106.0080"
@@ -24689,6 +26495,41 @@
    "to": "proposal:entire-form-factor-gravity"
   },
   {
+   "from": "question:development:fixed-point-standard-model/static-potential-fr-flow#1",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:development:fixed-point-standard-model/static-potential-fr-flow#2",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:development:fixed-point-standard-model/static-potential-fr-flow#3",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:development:fixed-point-standard-model/static-potential-fr-flow#4",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:development:fixed-point-standard-model/static-potential-fr-flow#5",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:development:fixed-point-standard-model/static-potential-fr-flow#6",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:development:fixed-point-standard-model/static-potential-fr-flow#7",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
    "from": "question:development:quadratic-gravity-fakeon/euler-counterterm#1",
    "rel": "on",
    "to": "proposal:quadratic-gravity-fakeon"
@@ -25119,6 +26960,26 @@
    "to": "proposal:zero-action-gravity"
   },
   {
+   "from": "question:development:zero-action-gravity/cone-nonminimal-width#1",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/cone-nonminimal-width#2",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/cone-nonminimal-width#3",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/cone-nonminimal-width#4",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
    "from": "question:development:zero-action-gravity/de-sitter-scalar#1",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
@@ -25185,6 +27046,21 @@
   },
   {
    "from": "question:development:zero-action-gravity/decoupling#5",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/edge-sector-long-paper#1",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/edge-sector-long-paper#2",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/edge-sector-long-paper#3",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
   },
@@ -25310,6 +27186,71 @@
   },
   {
    "from": "question:development:zero-action-gravity/higgs-xi-free-fall#5",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/higgs-xi-option#1",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/higgs-xi-option#2",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/higgs-xi-option#3",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/horizon-covariance#1",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/horizon-covariance#2",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/horizon-covariance#2",
+   "rel": "on",
+   "to": "requirement:7"
+  },
+  {
+   "from": "question:development:zero-action-gravity/horizon-covariance#3",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/horizon-covariance-regulators#1",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/horizon-covariance-regulators#2",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/horizon-energy-width#1",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/horizon-energy-width#2",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/horizon-width-bound#1",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/horizon-width-bound#2",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
   },
@@ -30974,11 +32915,6 @@
    "to": "number:one-loop-scalar-coefficient"
   },
   {
-   "from": "synthesis:requirements",
-   "rel": "refers",
-   "to": "test:gw-speed"
-  },
-  {
    "from": "synthesis:tensor-modes",
    "rel": "on",
    "to": "test:tensor-modes"
@@ -31271,6 +33207,11 @@
   {
    "from": "test:graviton-mass",
    "rel": "cites",
+   "to": "paper:2511.00497"
+  },
+  {
+   "from": "test:graviton-mass",
+   "rel": "cites",
    "to": "paper:2603.19020"
   },
   {
@@ -31322,6 +33263,11 @@
    "from": "test:gw-speed",
    "rel": "cites",
    "to": "paper:2307.13099"
+  },
+  {
+   "from": "test:gw-speed",
+   "rel": "mentions",
+   "to": "paper:2112.06861"
   },
   {
    "from": "test:hawking-temperature",

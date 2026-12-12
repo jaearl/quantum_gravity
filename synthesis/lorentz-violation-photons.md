@@ -8,7 +8,7 @@
 - **Loop quantum gravity** (contested): weave-state calculations give a helicity-dependent speed, but "no opened source derives the dispersion relation from the full dynamics".
 - **Asymptotic safety** (consistent): modified dispersion is "not expected to occur", but "Lorentz symmetry is imposed, not derived".
 - **Causal dynamical triangulations** (contested): one paper reads a quadratic superluminal effect off the spectral dimension, another argues the speed is energy independent; "I found no paper comparing them".
-- **Causal sets** (partial): a theorem and a scalar model give no modified dispersion, but this is "for a fixed sprinkling and a scalar model, not for Maxwell's field or from the full dynamics".
+- **Causal sets** (partial): a theorem and a scalar model give no modified dispersion, but this is "for a typical fixed sprinkling ... and a scalar model, not for Maxwell's field or from the full dynamics".
 - **Hořava–Lifshitz** (consistent): "laws exist, their scale is chosen"; "M and κ are free, so the limit can be met".
 - **Supergravity** (consistent): "the pass rests on the symmetry rather than on a calculation".
 

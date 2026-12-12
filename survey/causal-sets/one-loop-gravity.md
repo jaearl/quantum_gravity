@@ -10,7 +10,7 @@ I found no published one-loop calculation of gravity in causal set theory, with 
 2. Dowker & Glaser 2013, "Causal set d'Alembertians for various dimensions", arXiv:1305.2588v2. **Abstract opened.**
 3. Aslanbeigi, Saravani & Sorkin 2014, "Generalized Causal Set d'Alembertians", arXiv:1403.1622v1. **Abstract opened.**
 4. Belenchia, Benincasa & Liberati 2014, "Nonlocal Scalar Quantum Field Theory from Causal Sets", arXiv:1411.6513v2, abstract, Sec. 5.3. **Opened** in part.
-5. de Brito, Eichhorn & Fausten 2023, arXiv:2305.07595. **Abstract opened.**
+5. de Brito, Eichhorn & Fausten 2023, arXiv:2305.07595, abstract, Sec. 6.3. **Opened** in part.
 6. Boguñá & Krioukov 2025, "Local d'Alembertian for causal sets", arXiv:2506.18745. **Abstract opened.**
 7. Belenchia, Benincasa, Letizia & Liberati 2017, "On the Entanglement Entropy of Quantum Fields in Causal Sets", arXiv:1712.04227. **Abstract opened.**
 
@@ -19,7 +19,7 @@ I found no published one-loop calculation of gravity in causal set theory, with 
 ## Special cases and limits
 - **Scalars, wave operator:** [2] gives discrete operators for each dimension, and from them a curvature estimator and an action. [3] generalises them and finds that they are proportional to p² at small momentum.
 - **Scalars, quantum theory:** [4] quantises the free field in two and four dimensions. [7] computes entanglement entropy with two classes of scalar field, in two, three and four dimensions.
-- **Interactions:** [4] says a regularised propagator makes loop integrals finite; [5] studies a quartic self-coupling in a continuum theory with a causal-set-inspired propagator. Neither includes gravity loops.
+- **Interactions:** [4] says a regularised propagator makes loop integrals finite and includes no gravity loops. [5] studies a quartic self-coupling in a continuum theory with a causal-set-inspired propagator; its calculation has no gravity loops either. Its outlook (Sec. 6.3) adds, without a formula, that if graviton fluctuations matter where the nonlocal d'Alembertian does, gravitons propagate with that d'Alembertian, and they couple minimally, their contribution to the quartic beta function is "linear in the scalar quartic coupling and is positive at all scales", so "graviton fluctuations cannot prevent the onset of a Landau pole at the nonlocality scale" [5, Sec. 6.3]. That is a statement about matter running, not a one-loop counterterm of gravity.
 - **Spin ½ and 1:** not covered by the sources I opened.
 
 ## Disputes

@@ -24,6 +24,8 @@ For one named non-perturbative approach, a calculation from that approach's own 
 - `proposals/cdt-newton-binding/`, `proposals/cdt-spherical-force/` (a lattice route).
 - `proposals/zero-action-gravity/` (its static-potential gaps; `python scripts/trace.py --open test:newton-quantum-correction`).
 - [target-with-massless-matter](partial/target-with-massless-matter.md): step; the coefficient to reproduce is 41/(10π) + (9N₀/4 + 3N_½ + 12N₁)/(45π) when massless scalars, Weyl fermions or vectors are in the loop; one scalar adds 1.2%.
+- [causal-set-tree-level-term](partial/causal-set-tree-level-term.md): step; a scalar obeying the averaged four-dimensional causal-set d'Alembertian has a tree-level 1/r³ term, (√6/π) ℓ²/r² with ℓ the nonlocality length, 0.60 of the 41/(10π) term at ℓ = ℓ_P; a causal-set route must separate it.
+- [four-momentum-estimator](partial/four-momentum-estimator.md): step; weights (−1/8, 7/8, −7/4, 1) on the matched scattering kernel at q, 2q, 4q, 8q cancel the 1/q², 1/q and constant terms and return the log coefficient, whose Einstein value is D/(G²m₁m₂) = 8.2; a design for a CDT scattering calculation, nothing measured.
 
 ## How to contribute
 Any step of a route in one approach; a proof that a route is blocked; a source check on a paper that claims the coefficient. `python scripts/trace.py --open test:newton-quantum-correction` lists the open gaps.
