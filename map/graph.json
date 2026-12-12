@@ -1509,6 +1509,11 @@
    "label": "Page's β and γ recomputed from the barrier transmission, and the target curve for other emitted species",
    "kind": "file"
   },
+  "file:problems/rotating-ringdown/partial/axial-220-no-spin.md": {
+   "path": "problems/rotating-ringdown/partial/axial-220-no-spin.md",
+   "label": "The axial gravitational 220 tone on the two model metrics without spin: 11–13% larger shifts than the scalar, and the light ring 15% low",
+   "kind": "file"
+  },
   "file:problems/rotating-ringdown/partial/eft-rotating-modes-published.md": {
    "path": "problems/rotating-ringdown/partial/eft-rotating-modes-published.md",
    "label": "The rotating 220 mode is already computed for the general higher-derivative correction",
@@ -4889,6 +4894,16 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:2508.19178": {
+   "label": "A companion derivation of the same axial equation",
+   "kind": "paper",
+   "opened": false
+  },
+  "paper:2508.19989": {
+   "label": "Bolokhov & Skvortsova 2025, \"Gravitational quasinormal modes of the Hayward spacetime\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:2509.07058": {
    "label": "Del Porro, Ferrarin & Platania 2025",
    "kind": "paper",
@@ -5037,7 +5052,7 @@
    "opened": true
   },
   "paper:2607.10199": {
-   "label": "",
+   "label": "Batic, Dutykh & Scardigli 2026",
    "kind": "paper",
    "opened": false
   },
@@ -23055,6 +23070,26 @@
    "from": "file:problems/page-curve/partial/target-curve-by-emitted-species.md",
    "rel": "cites",
    "to": "paper:1301.4995"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/axial-220-no-spin.md",
+   "rel": "cites",
+   "to": "paper:2508.19178"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/axial-220-no-spin.md",
+   "rel": "cites",
+   "to": "paper:2508.19989"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/axial-220-no-spin.md",
+   "rel": "cites",
+   "to": "paper:2607.10199"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/axial-220-no-spin.md",
+   "rel": "refers",
+   "to": "test:kerr-ringdown"
   },
   {
    "from": "file:problems/rotating-ringdown/partial/eft-rotating-modes-published.md",
