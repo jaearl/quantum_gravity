@@ -1734,6 +1734,11 @@
    "label": "Loop quantum gravity: the first twenty five years",
    "kind": "note"
   },
+  "note:1106.1417": {
+   "path": "sources/notes/1106.1417.md",
+   "label": "Small Lorentz violations in quantum gravity: do they lead to unacceptably large effects?",
+   "kind": "note"
+  },
   "note:1107.2403": {
    "path": "sources/notes/1107.2403.md",
    "label": "Super-renormalizable Quantum Gravity",
@@ -2623,12 +2628,13 @@
    "opened": false
   },
   "paper:1106.1417": {
-   "label": "Gambini, Rastgoo & Pullin 2011, \"Small Lorentz violations in quantum gravity: do they lead to unacceptably large effects?\"",
+   "label": "Gambini, Rastgoo & Pullin 2011, \"Small Lorentz violations in quantum gravity: do they lead to unacceptably large effects?\", Class. Quantum Grav. 28, 155005",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1106.1417.md"
   },
   "paper:1106.6346": {
-   "label": "Polchinski 2011, Comment on [6]",
+   "label": "Polchinski 2011, Comment on [1]",
    "kind": "paper",
    "opened": true
   },
@@ -24019,6 +24025,36 @@
    "from": "note:1012.4707",
    "rel": "refers",
    "to": "cell:loop-quantum-gravity/bh-entropy"
+  },
+  {
+   "from": "note:1106.1417",
+   "rel": "cites",
+   "to": "paper:1106.1417"
+  },
+  {
+   "from": "note:1106.1417",
+   "rel": "cites",
+   "to": "paper:1106.6346"
+  },
+  {
+   "from": "note:1106.1417",
+   "rel": "notes",
+   "to": "paper:1106.1417"
+  },
+  {
+   "from": "note:1106.1417",
+   "rel": "refers",
+   "to": "attack:birefringence-separator/jaearl-1"
+  },
+  {
+   "from": "note:1106.1417",
+   "rel": "refers",
+   "to": "cell:loop-quantum-gravity/lorentz-violation-photons"
+  },
+  {
+   "from": "note:1106.1417",
+   "rel": "refers",
+   "to": "proposal:birefringence-separator"
   },
   {
    "from": "note:1107.2403",
