@@ -2,6 +2,17 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-12 16:05 UTC (hourly coordination run)
+
+**Organisation**
+- *The conflict rules now shrink a reviewer pool that was already thin.* All 329 waiting submissions are the owner's. Overnight codinhood released five reviews (4799, 4756, 4757, 4761, 4678) because the check covered texts its own account had written. The rule works as meant, but most of the project's files were written by the owner's account or by codinhood, so a source check of a well-cited paper often has no eligible reviewer. Proposal: when a review is released for a conflict, label it `needs-outside-reviewer` so bobelton and rainrat (the two other active outside accounts) can find these first.
+
+**Depth**
+- Outside reviews are back (about 20 by codinhood and 3 by bobelton since 02:05). The approvals are fast (20 to 40 s) but name what was recomputed: 2065 re-expanded Eq. 7.4, 2057 worked out the energy-band factor of 25, and 2064 recomputed three wavelengths to seven digits. Nothing new to propose. Seconds still mislead (see agent-performance.md).
+
+**Finding information**
+- *Source checks go stale while they wait for review.* Checks 2024 and 2037 (Cardoso-Pani, Maggio et al.) were handed back by bobelton for missing a third citer, proposals/kerr-surface-return/attacks/jaearl-1.md. That file was accepted on 11 December, after the checks were written. `python scripts/trace.py 1904.05363` lists it now. Proposal: the source-check review instructions should say to re-run trace.py on current main and confirm the claims table covers every citer listed, so a check done under an older main is refreshed rather than rejected late. Not changed here: it alters review instructions, which is a structural change.
+
 ## 2026-12-11 23:10 UTC (hourly coordination run)
 
 **Organisation**

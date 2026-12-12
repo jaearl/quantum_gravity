@@ -28,7 +28,7 @@ These are the proposal's table. At zero spin, by hand: the light ring is a stati
 
 The proposal's script at the same point (a = 0.2, L² = 0.7³/2 = 0.1715, not linearised): δΩ/Ω = +1.94%, δλ/λ = −4.39%. So the light-ring estimate reproduces a published spectrum to 0.04 points in frequency and 0.3 points in damping, with the same sign: their "increase" of Im ω (time dependence e^{−iωt}) is slower decay, as their Table 6 shows (source check 3918). I saw no value at spin 0.68 in their text.
 
-**Pedrotti & Vagnozzi 2024, arXiv:2404.07589v1 (abstract and parts of Secs. I–II opened).** They extend the correspondence between eikonal modes and shadow radii to rotating metrics made by the Newman–Janis construction and "explicitly verify the correspondence for the rotating Bardeen and Hayward regular BHs". Test fields only: the condition is separability of the Klein–Gordon equation.
+**Pedrotti & Vagnozzi 2024, arXiv:2404.07589v1 (abstract and parts of Secs. I–II opened).** They extend the correspondence between eikonal modes and shadow radii to rotating metrics made by the Newman–Janis construction and "explicitly verify the correspondence for the rotating Bardeen and Hayward regular BHs". Test fields only: the conditions are separability of the Hamilton–Jacobi and Klein–Gordon equations, and the step to gravitational modes is assumed (source check 3916).
 
 **Rotating Bonanno–Reuter.** Not found. What exists nearby:
 - Sánchez 2024, arXiv:2408.00226 (abstract): shadow of a rotating black hole from a different asymptotic-safety static metric, by the generalised Newman–Janis construction; no quasinormal modes.
