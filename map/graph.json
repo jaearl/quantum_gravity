@@ -1684,6 +1684,11 @@
    "label": "zero-action-gravity against the 11 requirements",
    "kind": "file"
   },
+  "note:0901.3775": {
+   "path": "sources/notes/0901.3775.md",
+   "label": "Quantum Gravity at a Lifshitz Point",
+   "kind": "note"
+  },
   "note:0904.0453": {
    "path": "sources/notes/0904.0453.md",
    "label": "Constraints on emergent gravity",
@@ -2152,7 +2157,8 @@
   "paper:0901.3775": {
    "label": "Hořava 2009, \"Quantum Gravity at a Lifshitz Point\", Phys. Rev. D 79, 084008",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/0901.3775.md"
   },
   "paper:0902.1487": {
    "label": "",
@@ -23767,6 +23773,46 @@
    "from": "file:proposals/zero-action-gravity/requirements.md",
    "rel": "uses",
    "to": "number:zag-metric-loop-g"
+  },
+  {
+   "from": "note:0901.3775",
+   "rel": "cites",
+   "to": "paper:0901.3775"
+  },
+  {
+   "from": "note:0901.3775",
+   "rel": "notes",
+   "to": "paper:0901.3775"
+  },
+  {
+   "from": "note:0901.3775",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/bh-unitarity"
+  },
+  {
+   "from": "note:0901.3775",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/entropy-bounds"
+  },
+  {
+   "from": "note:0901.3775",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/gr-limit"
+  },
+  {
+   "from": "note:0901.3775",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/graviton-spin2"
+  },
+  {
+   "from": "note:0901.3775",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/two-loop-divergence"
+  },
+  {
+   "from": "note:0901.3775",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/weinberg-witten"
   },
   {
    "from": "note:0904.0453",
