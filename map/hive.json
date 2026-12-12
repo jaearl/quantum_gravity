@@ -1440,6 +1440,12 @@
    "kind": "development"
   },
   {
+   "id": "development:zero-action-gravity/continuation-ambiguity",
+   "path": "proposals/zero-action-gravity/development/continuation-ambiguity.md",
+   "label": "zero-action-gravity: no rule selects a continuation of the metric's kernel; the zero of D₂ is independent of it only under conditions not yet shown",
+   "kind": "development"
+  },
+  {
    "id": "development:zero-action-gravity/de-sitter-scalar",
    "path": "proposals/zero-action-gravity/development/de-sitter-scalar.md",
    "label": "zero-action-gravity: de Sitter is stable against spin-0 perturbations below the cutoff",
@@ -3809,6 +3815,12 @@
    "opened": true
   },
   {
+   "id": "paper:1505.01995",
+   "label": "Álvarez, González-Martín, Herrero-Valea & Martín 2015, \"Quantum Corrections to Unimodular Gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1505.03119",
    "label": "Codello, Percacci, Rachwał & Tonero 2015",
    "kind": "paper",
@@ -4021,6 +4033,12 @@
   {
    "id": "paper:1604.03127",
    "label": "Koshelev, Modesto, Rachwał & Starobinsky 2016, \"Occurrence of exact R² inflation in non-local UV-complete gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:1605.00454",
+   "label": "Ohta, Percacci & Pereira 2016",
    "kind": "paper",
    "opened": true
   },
@@ -4308,9 +4326,9 @@
   },
   {
    "id": "paper:1712.03338",
-   "label": "",
+   "label": "Gonçalves, de Paula Netto & Shapiro 2018, \"Gauge and parametrization ambiguity in quantum gravity\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:1712.03928",
@@ -5034,6 +5052,12 @@
   {
    "id": "paper:2105.10086",
    "label": "Ambjørn et al. 2021, \"Scalar fields in Causal Dynamical Triangulations\"",
+   "kind": "paper",
+   "opened": false
+  },
+  {
+   "id": "paper:2105.13886",
+   "label": "",
    "kind": "paper",
    "opened": false
   },
@@ -8147,6 +8171,42 @@
    "path": "proposals/zero-action-gravity/development/cone-nonminimal-width.md",
    "section": "What was assumed, and not done",
    "text": "Not done: a regularised cone (Fursaev and Solodukhin's method, cited in [2]); the Lorentzian fluctuation of the boost energy with the improved stress tensor, which would give a definite answer and is the natural next calculation."
+  },
+  {
+   "id": "question:development:zero-action-gravity/continuation-ambiguity#1",
+   "label": "Ohta, Percacci & Pereira [3] expand about a maximally symmetric background [3, Sec. 3.1], where the Weyl tensor vanishes: not usable.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/continuation-ambiguity.md",
+   "section": "What was tried and not done",
+   "text": "Ohta, Percacci & Pereira [3] expand about a maximally symmetric background [3, Sec. 3.1], where the Weyl tensor vanishes: not usable."
+  },
+  {
+   "id": "question:development:zero-action-gravity/continuation-ambiguity#2",
+   "label": "arXiv:2105.13886: first order in curvature only.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/continuation-ambiguity.md",
+   "section": "What was tried and not done",
+   "text": "arXiv:2105.13886: first order in curvature only."
+  },
+  {
+   "id": "question:development:zero-action-gravity/continuation-ambiguity#3",
+   "label": "Not done: a(q) and whether D₂a → 0 at the zero, whether new zeros appear, and conditions (i) to (iii) of Result 4; the cubic vertices; a unimodular computati...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/continuation-ambiguity.md",
+   "section": "What was tried and not done",
+   "text": "Not done: a(q) and whether D₂a → 0 at the zero, whether new zeros appear, and conditions (i) to (iii) of Result 4; the cubic vertices; a unimodular computation in the exponential parametrisation on a general background (none in these four papers)."
+  },
+  {
+   "id": "question:development:zero-action-gravity/continuation-ambiguity#4",
+   "label": "[2]'s on-shell Euler coefficient is 119/90, not 53/45 [2, Eq. 3.45]; not looked into, and not in the table.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/continuation-ambiguity.md",
+   "section": "What was tried and not done",
+   "text": "[2]'s on-shell Euler coefficient is 119/90, not 53/45 [2, Eq. 3.45]; not looked into, and not in the table."
   },
   {
    "id": "question:development:zero-action-gravity/de-sitter-scalar#1",
@@ -21841,6 +21901,61 @@
    "to": "test:bh-entropy"
   },
   {
+   "from": "development:zero-action-gravity/continuation-ambiguity",
+   "rel": "bears-on",
+   "to": "requirement:2"
+  },
+  {
+   "from": "development:zero-action-gravity/continuation-ambiguity",
+   "rel": "cites",
+   "to": "paper:1505.01995"
+  },
+  {
+   "from": "development:zero-action-gravity/continuation-ambiguity",
+   "rel": "cites",
+   "to": "paper:1605.00454"
+  },
+  {
+   "from": "development:zero-action-gravity/continuation-ambiguity",
+   "rel": "cites",
+   "to": "paper:1712.03338"
+  },
+  {
+   "from": "development:zero-action-gravity/continuation-ambiguity",
+   "rel": "mentions",
+   "to": "paper:2105.13886"
+  },
+  {
+   "from": "development:zero-action-gravity/continuation-ambiguity",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/continuation-ambiguity",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/continuation-ambiguity#1"
+  },
+  {
+   "from": "development:zero-action-gravity/continuation-ambiguity",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/continuation-ambiguity#2"
+  },
+  {
+   "from": "development:zero-action-gravity/continuation-ambiguity",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/continuation-ambiguity#3"
+  },
+  {
+   "from": "development:zero-action-gravity/continuation-ambiguity",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/continuation-ambiguity#4"
+  },
+  {
+   "from": "development:zero-action-gravity/continuation-ambiguity",
+   "rel": "uses",
+   "to": "number:zag-metric-loop-g"
+  },
+  {
    "from": "development:zero-action-gravity/de-sitter-scalar",
    "rel": "bears-on",
    "to": "development:zero-action-gravity/de-sitter-tensors"
@@ -28832,6 +28947,26 @@
   },
   {
    "from": "question:development:zero-action-gravity/cone-nonminimal-width#4",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/continuation-ambiguity#1",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/continuation-ambiguity#2",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/continuation-ambiguity#3",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/continuation-ambiguity#4",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
   },
