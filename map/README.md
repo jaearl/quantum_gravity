@@ -13,7 +13,7 @@ python scripts/trace.py proposals/zero-action-gravity/proposal.md
 python scripts/trace.py number:zag-metric-loop-g
 ```
 
-Counts: 8 approach, 32 attack, 144 cell, 58 development, 47 file, 28 note, 12 number, 750 paper, 31 proposal, 7 qg, 526 question, 11 requirement, 64 scorecard, 19 synthesis, 18 test; 4423 links.
+Counts: 8 approach, 32 attack, 144 cell, 58 development, 51 file, 28 note, 12 number, 751 paper, 31 proposal, 7 qg, 526 question, 11 requirement, 64 scorecard, 19 synthesis, 18 test; 4443 links.
 
 ## Numbers
 
@@ -49,19 +49,19 @@ Papers by the number of files that cite them. A challenge to one of these reache
 | arXiv:0704.0777, Green, Ooguri & Schwarz 2007, "Decoupling Supergravity from the Superstring" | 13 | - |
 | arXiv:1704.07728, Anselmi 2017, "On the quantum field theory of the gravitational interactions" | 13 | - |
 | arXiv:2604.05641, Ambjørn & Loll 2026, "Causal Dynamical Triangulations: New Lattice Theory of Quantum Gravity" | 13 | `sources/notes/2604.05641.md` |
+| arXiv:0904.0453, Jenkins 2009, "Constraints on emergent gravity" | 12 | `sources/notes/0904.0453.md` |
 | arXiv:2606.21522, Eichhorn 2026, "Asymptotically safe quantum gravity and its phenomenology -- a review" | 12 | `sources/notes/2606.21522.md` |
-| arXiv:0904.0453, Jenkins 2009, "Constraints on emergent gravity" | 11 | `sources/notes/0904.0453.md` |
 | arXiv:1911.02967, Donoghue 2020, "A Critique of the Asymptotic Safety Program", Frontiers in Physics 8, 56 | 11 | `sources/notes/1911.02967.md` |
 | arXiv:hep-th/0303185, Smolin 2003, "How far are we from the quantum theory of gravity?" | 11 | `sources/notes/hep-th_0303185.md` |
+| arXiv:0804.4672, Porrati 2008, "Universal Limits on Massless High-Spin Particles" | 10 | - |
 | arXiv:1311.2938, McGady & Rodina 2014, "Higher-spin massless S-matrices in four-dimensions" | 10 | `sources/notes/1311.2938.md` |
 | arXiv:1403.1622, Aslanbeigi, Saravani & Sorkin 2014, "Generalized Causal Set d'Alembertians" | 10 | `sources/notes/1403.1622.md` |
+| arXiv:1411.6513, Belenchia, Benincasa & Liberati 2014, "Nonlocal Scalar Quantum Field Theory from Causal Sets" | 10 | `sources/notes/1411.6513.md` |
 | arXiv:1809.05037, Anselmi 2018, "Fakeons, microcausality and the classical limit of quantum gravity" | 10 | `sources/notes/1809.05037.md` |
 | arXiv:2102.04492, Dai, Laiho, Schiffer & Unmuth-Yockey 2021, "Newtonian Binding from Lattice Quantum Gravity" | 10 | - |
 | arXiv:1012.4707, Rovelli 2010, "Loop quantum gravity: the first twenty five years" | 9 | `sources/notes/1012.4707.md` |
-| arXiv:1411.6513, Belenchia, Benincasa & Liberati 2014, "Nonlocal Scalar Quantum Field Theory from Causal Sets" | 9 | `sources/notes/1411.6513.md` |
+| arXiv:1711.08845, Emir Gümrükçüoğlu, Saravani & Sotiriou 2018, "Hořava Gravity after GW170817", Phys. Rev. D 97, 024032 | 9 | - |
 | arXiv:2005.10293, Anselmi, Bianchi & Piva 2020, "Predictions of quantum gravity in inflationary cosmology: effects of the Weyl-squared term" | 9 | - |
-| arXiv:1002.4618, Khavkine, Loll & Reska 2010, "Coupling a Point-Like Mass to Quantum Gravity with Causal Dynamical Triangulations" | 8 | `sources/notes/1002.4618.md` |
-| arXiv:1203.2034, `proposals/zero-action-gravity/proposal.md` (revision 4; its source [14], Codello & Zanusso 2012 | 8 | - |
 
 ## Frameworks
 

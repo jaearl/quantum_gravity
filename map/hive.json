@@ -1806,9 +1806,33 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/weinberg-witten/partial/causal-set-nonlocality.md",
+   "path": "problems/weinberg-witten/partial/causal-set-nonlocality.md",
+   "label": "Causal sets: the nonlocality the discreteness forces is not, by itself, an escape from the theorem",
+   "kind": "file"
+  },
+  {
+   "id": "file:problems/weinberg-witten/partial/horava-boost-lapse.md",
+   "path": "problems/weinberg-witten/partial/horava-boost-lapse.md",
+   "label": "A step for Hořava gravity: the gauge transformation general relativity uses to cover a boost of a graviton is exactly the one Hořava's symmetry group lacks",
+   "kind": "file"
+  },
+  {
+   "id": "file:problems/weinberg-witten/partial/landau-lifshitz-matrix-element.md",
+   "path": "problems/weinberg-witten/partial/landau-lifshitz-matrix-element.md",
+   "label": "A step: the Landau–Lifshitz pseudotensor between two helicity-two gravitons gives the same escape as −G⁽²⁾",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/weinberg-witten/partial/polarisation-gauge-shift.md",
    "path": "problems/weinberg-witten/partial/polarisation-gauge-shift.md",
    "label": "A step: the gauge transformation that goes with a Lorentz transformation of a helicity-two state, written out and checked",
+   "kind": "file"
+  },
+  {
+   "id": "file:problems/weinberg-witten/partial/pseudotensor-matrix-element.md",
+   "path": "problems/weinberg-witten/partial/pseudotensor-matrix-element.md",
+   "label": "A step: general relativity's quadratic stress pseudotensor between two helicity-two gravitons, computed in two gauges",
    "kind": "file"
   },
   {
@@ -2465,7 +2489,7 @@
   },
   {
    "id": "paper:0901.3775",
-   "label": "Hořava 2009, \"Quantum gravity at a Lifshitz point\"",
+   "label": "Hořava 2009, \"Quantum Gravity at a Lifshitz Point\", Phys. Rev. D 79, 084008",
    "kind": "paper",
    "opened": true
   },
@@ -2709,7 +2733,7 @@
    "id": "paper:1001.2725",
    "label": "Benincasa & Dowker 2010, \"The Scalar Curvature of a Causal Set\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:1001.4545",
@@ -6275,6 +6299,12 @@
   {
    "id": "paper:gr-qc/9809038",
    "label": "Gambini & Pullin 1999, \"Nonstandard optics from quantum spacetime\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:gr-qc/9907027",
+   "label": "Babak & Grishchuk 1999, \"The energy-momentum tensor for the gravitational field\"",
    "kind": "paper",
    "opened": true
   },
@@ -24704,6 +24734,96 @@
    "to": "test:weinberg-witten"
   },
   {
+   "from": "file:problems/weinberg-witten/partial/causal-set-nonlocality.md",
+   "rel": "cites",
+   "to": "paper:0804.4672"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/causal-set-nonlocality.md",
+   "rel": "cites",
+   "to": "paper:1001.2725"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/causal-set-nonlocality.md",
+   "rel": "cites",
+   "to": "paper:1207.2504"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/causal-set-nonlocality.md",
+   "rel": "cites",
+   "to": "paper:1409.2509"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/causal-set-nonlocality.md",
+   "rel": "cites",
+   "to": "paper:1411.6513"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/causal-set-nonlocality.md",
+   "rel": "cites",
+   "to": "paper:gr-qc/0605006"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/causal-set-nonlocality.md",
+   "rel": "cites",
+   "to": "paper:gr-qc/0703099"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/causal-set-nonlocality.md",
+   "rel": "refers",
+   "to": "cell:causal-sets/graviton-spin2"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/causal-set-nonlocality.md",
+   "rel": "refers",
+   "to": "cell:causal-sets/weinberg-witten"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/causal-set-nonlocality.md",
+   "rel": "refers",
+   "to": "test:weinberg-witten"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/horava-boost-lapse.md",
+   "rel": "cites",
+   "to": "paper:0901.3775"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/horava-boost-lapse.md",
+   "rel": "cites",
+   "to": "paper:0904.0453"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/horava-boost-lapse.md",
+   "rel": "cites",
+   "to": "paper:1711.08845"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/horava-boost-lapse.md",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/weinberg-witten"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/horava-boost-lapse.md",
+   "rel": "refers",
+   "to": "test:weinberg-witten"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/landau-lifshitz-matrix-element.md",
+   "rel": "cites",
+   "to": "paper:0804.4672"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/landau-lifshitz-matrix-element.md",
+   "rel": "cites",
+   "to": "paper:gr-qc/9907027"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/landau-lifshitz-matrix-element.md",
+   "rel": "refers",
+   "to": "test:weinberg-witten"
+  },
+  {
    "from": "file:problems/weinberg-witten/partial/polarisation-gauge-shift.md",
    "rel": "cites",
    "to": "paper:0804.4672"
@@ -24715,6 +24835,16 @@
   },
   {
    "from": "file:problems/weinberg-witten/partial/polarisation-gauge-shift.md",
+   "rel": "refers",
+   "to": "test:weinberg-witten"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/pseudotensor-matrix-element.md",
+   "rel": "cites",
+   "to": "paper:0804.4672"
+  },
+  {
+   "from": "file:problems/weinberg-witten/partial/pseudotensor-matrix-element.md",
    "rel": "refers",
    "to": "test:weinberg-witten"
   },
