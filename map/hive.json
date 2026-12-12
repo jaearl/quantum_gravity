@@ -1704,6 +1704,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/log-correction/partial/extremal-kerr-and-kerr-cft.md",
+   "path": "problems/log-correction/partial/extremal-kerr-and-kerr-cft.md",
+   "label": "Kerr at extremality: Sen's Euclidean logarithm (16/45 ln A for pure gravity) and its disputed constant, and Kerr/CFT's only match, for a five-dimensional near-extremal hole",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/log-correction/partial/lqg-values-two-ensembles.md",
    "path": "problems/log-correction/partial/lqg-values-two-ensembles.md",
    "label": "Loop quantum gravity's −½ ln A and −3/2 ln A are one count in two ensembles; both miss the Euclidean value by the same 167/90 ln A",
@@ -3134,6 +3140,12 @@
    "opened": false
   },
   {
+   "id": "paper:1109.3706",
+   "label": "Sen 2011, \"Logarithmic Corrections to Rotating Extremal Black Hole Entropy in Four and Five Dimensions\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1109.4239",
    "label": "Barrau et al. 2011",
    "kind": "paper",
@@ -4154,6 +4166,12 @@
   {
    "id": "paper:1612.00266",
    "label": "[A] Abedi, Dykaar & Afshordi 2016",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:1612.04833",
+   "label": "Pathak, Porfyriadis, Strominger & Varela 2017, \"Logarithmic corrections to black hole entropy from Kerr/CFT\", JHEP 04 (2017) 090",
    "kind": "paper",
    "opened": true
   },
@@ -5546,6 +5564,12 @@
    "opened": false
   },
   {
+   "id": "paper:2310.00848",
+   "label": "Kapec, Sheta, Strominger & Toldo 2023, \"Logarithmic Corrections to Kerr Thermodynamics\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:2310.01472",
    "label": "Del Porro, Herrero-Valea, Liberati & Schneider 2023",
    "kind": "paper",
@@ -5623,6 +5647,12 @@
    "label": "LHAASO Collaboration 2024, Phys. Rev. Lett. 133, 071501",
    "kind": "paper",
    "opened": true
+  },
+  {
+   "id": "paper:2403.11823",
+   "label": "Found by the web search, **not opened**:",
+   "kind": "paper",
+   "opened": false
   },
   {
    "id": "paper:2403.11864",
@@ -24699,6 +24729,26 @@
    "from": "file:problems/gravitational-entanglement/partial/who-predicts-what.md",
    "rel": "cites",
    "to": "paper:2203.01982"
+  },
+  {
+   "from": "file:problems/log-correction/partial/extremal-kerr-and-kerr-cft.md",
+   "rel": "cites",
+   "to": "paper:1109.3706"
+  },
+  {
+   "from": "file:problems/log-correction/partial/extremal-kerr-and-kerr-cft.md",
+   "rel": "cites",
+   "to": "paper:1612.04833"
+  },
+  {
+   "from": "file:problems/log-correction/partial/extremal-kerr-and-kerr-cft.md",
+   "rel": "cites",
+   "to": "paper:2310.00848"
+  },
+  {
+   "from": "file:problems/log-correction/partial/extremal-kerr-and-kerr-cft.md",
+   "rel": "cites",
+   "to": "paper:2403.11823"
   },
   {
    "from": "file:problems/log-correction/partial/lqg-values-two-ensembles.md",
