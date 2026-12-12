@@ -1274,6 +1274,11 @@
    "label": "zero-action-gravity: what the Higgs curvature coupling ξ = −2.15 does to free fall",
    "kind": "development"
   },
+  "development:zero-action-gravity/higgs-xi-option": {
+   "path": "proposals/zero-action-gravity/development/higgs-xi-option.md",
+   "label": "Is a Higgs curvature coupling ξ ≤ −2.15 allowed by data, for zero-action-gravity",
+   "kind": "development"
+  },
   "development:zero-action-gravity/horizon-covariance": {
    "path": "proposals/zero-action-gravity/development/horizon-covariance.md",
    "label": "zero-action-gravity: with the proper-time cut the second moments of the horizon energy and charge are not those of any state (Cauchy-Schwarz fails by 4.3)",
@@ -2711,9 +2716,9 @@
    "opened": false
   },
   "paper:1211.0281": {
-   "label": "",
+   "label": "Atkins & Calmet 2013",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:1212.1821": {
    "label": "Falls & Litim 2014, \"Black hole thermodynamics under the microscope\", Phys. Rev. D 89, 084002",
@@ -2985,9 +2990,9 @@
    "opened": false
   },
   "paper:1407.3141": {
-   "label": "",
+   "label": "Herranen, Markkanen, Nurmi & Rajantie 2014",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:1407.3331": {
    "label": "Biswas & Okada 2015, \"Towards LHC Physics with Non-local Standard Model\"",
@@ -3180,6 +3185,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:1505.04825": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:1506.02669": {
    "label": "Bousso, Fisher, Leichenauer & Wall 2016, \"A Quantum Focussing Conjecture\", Phys. Rev. D 93, 064044",
    "kind": "paper",
@@ -3191,9 +3201,9 @@
    "opened": true
   },
   "paper:1506.04065": {
-   "label": "",
+   "label": "Herranen, Markkanen, Nurmi & Rajantie 2015",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:1506.04589": {
    "label": "Donà, Giaccari, Modesto, Rachwał & Zhu 2015, \"Scattering amplitudes in super-renormalizable gravity\"",
@@ -3480,6 +3490,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1706.00792": {
+   "label": "Joti, Katsis, Loupas, Salvio, Strumia, Tetradis & Urbano 2017",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1706.01486": {
    "label": "Bern, Edison, Kosower & Parra-Martinez 2017, \"Curvature-Squared Multiplets, Evanescent Effects and the U(1) Anomaly in N = 4 Supergravity\"",
    "kind": "paper",
@@ -3517,6 +3532,11 @@
   },
   "paper:1709.00064": {
    "label": "Loomis & Carlip 2017",
+   "kind": "paper",
+   "opened": false
+  },
+  "paper:1709.00398": {
+   "label": "Figueroa, Rajantie & Torrenti 2018",
    "kind": "paper",
    "opened": false
   },
@@ -3775,6 +3795,11 @@
    "kind": "paper",
    "opened": true,
    "note": "sources/notes/1809.05037.md"
+  },
+  "paper:1809.06923": {
+   "label": "Markkanen, Rajantie & Stopyra 2018",
+   "kind": "paper",
+   "opened": true
   },
   "paper:1810.04694": {
    "label": "Caron-Huot & Zahraee 2018, \"Integrability of Black Hole Orbits in Maximal Supergravity\"",
@@ -4102,6 +4127,11 @@
   },
   "paper:2011.01953": {
    "label": "Heydeman, Iliesiu, Turiaci & Zhao 2020, \"The statistical mechanics of near-BPS black holes\"",
+   "kind": "paper",
+   "opened": false
+  },
+  "paper:2011.03763": {
+   "label": "Mantziris, Markkanen & Rajantie 2021",
    "kind": "paper",
    "opened": false
   },
@@ -7113,6 +7143,30 @@
    "path": "proposals/zero-action-gravity/development/higgs-xi-free-fall.md",
    "section": "What was tried and not done",
    "text": "The project checker was not run; the block runs in my own script."
+  },
+  "question:development:zero-action-gravity/higgs-xi-option#1": {
+   "label": "Caveat: −2.147 uses the frozen g = 16. Pending files (g-dressing.md, metric-form-factor.md) find ξ(1/ℓ) below −2.6 to −2.8, or −2.2 to −5.4; run to the barri...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/higgs-xi-option.md",
+   "section": "What was tried and not done",
+   "text": "Caveat: −2.147 uses the frozen g = 16. Pending files (g-dressing.md, metric-form-factor.md) find ξ(1/ℓ) below −2.6 to −2.8, or −2.2 to −5.4; run to the barrier, −2.8 gives H < 1.55 × 10⁸ GeV and −5.4 gives 1.1 × 10⁸ GeV."
+  },
+  "question:development:zero-action-gravity/higgs-xi-option#2": {
+   "label": "Not done: the tree-unitarity scale ~M_P/|ξ| (near 1/ℓ here); reheating with ξ < 0 at low H; Espinosa et al.'s bound (arXiv:1505.04825, not opened; see Step 4...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/higgs-xi-option.md",
+   "section": "What was tried and not done",
+   "text": "Not done: the tree-unitarity scale ~M_P/|ξ| (near 1/ℓ here); reheating with ξ < 0 at low H; Espinosa et al.'s bound (arXiv:1505.04825, not opened; see Step 4); two-loop running; the top-mass dependence of h_cr, larger than the running's effect."
+  },
+  "question:development:zero-action-gravity/higgs-xi-option#3": {
+   "label": "scripts/run_checks.py passes on this file.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/higgs-xi-option.md",
+   "section": "What was tried and not done",
+   "text": "scripts/run_checks.py passes on this file."
   },
   "question:development:zero-action-gravity/horizon-covariance#1": {
    "label": "Assumed: flat cone times flat surface; free field; the temperature dependence of the horizon value of ⟨φ²⟩ is the cone's (a point-split or lattice definition...",
@@ -20560,6 +20614,146 @@
    "to": "test:equivalence-principle"
   },
   {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/higgs-xi-free-fall"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "file:proposals/zero-action-gravity/requirements.md"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "requirement:9"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "scorecard:zero-action-gravity/equivalence-principle"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "scorecard:zero-action-gravity/one-loop-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "scorecard:zero-action-gravity/tensor-modes"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "test:bh-entropy"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "test:cosmological-constant"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "test:entropy-bounds"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "test:equivalence-principle"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "test:newton-quantum-correction"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "test:one-loop-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "test:tensor-modes"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "test:two-loop-divergence"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "cites",
+   "to": "paper:0710.3755"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "cites",
+   "to": "paper:1211.0281"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "cites",
+   "to": "paper:1407.3141"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "cites",
+   "to": "paper:1506.04065"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "cites",
+   "to": "paper:1706.00792"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "cites",
+   "to": "paper:1709.00398"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "cites",
+   "to": "paper:1809.06923"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "cites",
+   "to": "paper:2011.03763"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "mentions",
+   "to": "paper:1505.04825"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/higgs-xi-option#1"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/higgs-xi-option#2"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/higgs-xi-option#3"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "uses",
+   "to": "number:zag-metric-loop-g"
+  },
+  {
    "from": "development:zero-action-gravity/horizon-covariance",
    "rel": "bears-on",
    "to": "development:zero-action-gravity/cone-nonminimal-width"
@@ -26656,6 +26850,21 @@
   },
   {
    "from": "question:development:zero-action-gravity/higgs-xi-free-fall#5",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/higgs-xi-option#1",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/higgs-xi-option#2",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/higgs-xi-option#3",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
   },
