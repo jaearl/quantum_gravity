@@ -6,7 +6,7 @@
 
 ## Claim
 
-`partial/pseudotensor-matrix-element.md` (submission 1993, under review when this was written) computes one pseudotensor, −G⁽²⁾_{μν}/(8πG), between two free helicity-two gravitons. It leaves open whether the Landau–Lifshitz pseudotensor behaves the same way, and says the brick-wall zero "is not guaranteed" for it. This note does that calculation. The Landau–Lifshitz tensor is fixed here by the identity 8πG(−g)t_LL^{μν} = ½ ∂_α∂_β H^{μανβ} − (−g)G^{μν}, with H^{μανβ} = 𝔤^{μν}𝔤^{αβ} − 𝔤^{αν}𝔤^{μβ} and 𝔤^{μν} = √−g g^{μν}. Its vacuum form is the one [1, Sec. V] writes. The check block confirms that the right-hand side has no second derivatives, off shell. Between on-shell plane waves the two tensors then differ by the superpotential term −½∂∂H alone. Five results, all computed. (1) The Landau–Lifshitz element is conserved for any two momenta, and its forward value is the same −½p_μp_ν. (2) In the brick-wall frame its helicity +2 → +2 element is exactly zero, as for any tensor covariant under rotations about **q**. Its helicity-flip element differs from the −G⁽²⁾ one (largest component 0.5 against 2). (3) For the laboratory family of the earlier note, two gravitons of equal energy rotated apart by δ, the superpotential term vanishes identically. The Landau–Lifshitz values there are the −G⁽²⁾ values, tending to the forward value in proportion to δ. When the energies differ, the term is of order q² (largest component → 0.5|q²|) and still goes to zero. (4) The same states in the brick-wall frame's gauge give zero in the laboratory too. (5) A gauge shift of one polarisation leaves the forward element alone and changes an off-forward element by 0.295 (against 0.096 for −G⁽²⁾). So the choice between these two pseudotensors does not change how general relativity's graviton escapes the theorem. Hypothesis 3 fails in the same way and by the same amount near q = 0. What changes is the off-forward detail at order q².
+`partial/pseudotensor-matrix-element.md` (submission 1993, under review when this was written) computes one pseudotensor, −G⁽²⁾_{μν}/(8πG), between two free helicity-two gravitons. It leaves open whether the Landau–Lifshitz pseudotensor behaves the same way, and says the brick-wall zero "is not guaranteed" for it. This note does that calculation. The Landau–Lifshitz tensor is fixed here by the identity 8πG(−g)t_LL^{μν} = ½ ∂_α∂_β H^{μανβ} − (−g)G^{μν}, with H^{μανβ} = 𝔤^{μν}𝔤^{αβ} − 𝔤^{αν}𝔤^{μβ} and 𝔤^{μν} = √−g g^{μν}. Its vacuum form is the one [1, Sec. V] writes. The check block confirms that the right-hand side has no second derivatives, off shell. Between on-shell plane waves the two tensors then differ by the superpotential term −½∂∂H alone. Five results, all computed. (1) The Landau–Lifshitz element is conserved for any two momenta, and its forward value is the same −½p_μp_ν. (2) In the brick-wall frame its helicity +2 → +2 element is exactly zero, as for any tensor covariant under rotations about **q**. Its helicity-flip element differs from the −G⁽²⁾ one (largest component 0.5 against 2). (3) For the laboratory family of the earlier note, two gravitons of equal energy rotated apart by δ, the superpotential term vanishes identically. The Landau–Lifshitz values there are the −G⁽²⁾ values, tending to the forward value in proportion to δ. When the energies differ, the term is quadratic in the components of q in a fixed frame, since it is ½q_αq_β H^{μανβ}; it goes to zero as q → 0. It is not controlled by the invariant q²: on the sampled path its largest component tends to 0.5|q²|, but for collinear momenta of different energy q² = 0 while the term is 0.5(q⁰)². (4) The same states in the brick-wall frame's gauge give zero in the laboratory too. (5) A gauge shift of one polarisation leaves the forward element alone and changes an off-forward element by 0.295 (against 0.096 for −G⁽²⁾). So the choice between these two pseudotensors does not change how general relativity's graviton escapes the theorem. Hypothesis 3 fails in the same way and by the same amount near q = 0. What changes is the off-forward detail, quadratic in the components of q.
 
 ## The work
 
@@ -20,7 +20,8 @@
    - Forward: M^LL = −½p_μp_ν to 10⁻¹⁵. Generic pair (energies 1 and 1.3): conserved to 10⁻¹⁶; largest component 0.617 (−G⁽²⁾: 0.657).
    - Brick-wall frame, p along ±z, equal energies: +2 → +2, every component zero to 10⁻³²; +2 → −2, largest component 0.5 (−G⁽²⁾: 2.0).
    - Laboratory, p′ rotated from p by δ at equal energy: superpotential term below 10⁻¹⁶ at δ = 0.5, 0.1, 0.02 and 0.004. So the distance from −½pp is the earlier note's 0.023 at δ = 0.004, falling as δ.
-   - Laboratory with |p′| = (1 + δ)|p|: superpotential term 0.0199, 0.00080, 0.000032 at δ = 0.1, 0.02, 0.004, that is 0.45, 0.49, 0.498 times |q²|. The distance from −½pp is 0.0244 for Landau–Lifshitz and 0.0244 for −G⁽²⁾ at δ = 0.004.
+   - Laboratory with |p′| = (1 + δ)|p|: superpotential term 0.0199, 0.00080, 0.000032 at δ = 0.1, 0.02, 0.004, that is 0.45, 0.49, 0.498 times |q²| on this path (a property of the path, not a general bound). The distance from −½pp is 0.0244 for Landau–Lifshitz and 0.0244 for −G⁽²⁾ at δ = 0.004.
+   - Collinear, |p′| = (1 + δ)|p| along the same direction: q² = 0 to 10⁻¹⁷, yet the superpotential term is 0.02, 0.0008, 0.000032 at δ = 0.1, 0.02, 0.004, that is 0.5(q⁰)². So the general estimate is in the components of q (reviewer's example in review 2054, reproduced here).
    - The brick-wall frame's polarisations carried back to the laboratory as tensors give M^LL zero, relative to the size of the polarisations squared, to 10⁻¹⁵. So M^LL is a covariant functional of h, like −G⁽²⁾.
    - A shift ε → ε + pξ + ξp with p·ξ = 0 (ξ random, seed 1): the forward element is unchanged to 10⁻¹⁵. The element with p′ of energy 2 along (0.5, 0.2, 0.8) changes by 0.295 in its largest component.
 
@@ -188,6 +189,12 @@ dLL = abs(MLL(p, pol(p[1:], 1), pp, pol(pp[1:], 1)) + 0.5 * np.outer(pl, pl)).ma
 dG2 = abs(M(p, pol(p[1:], 1), pp, pol(pp[1:], 1)) + 0.5 * np.outer(pl, pl)).max()
 near(dLL, 0.0244, rel=0.01)
 near(dG2, 0.0244, rel=0.01)
+for delta in (0.1, 0.02, 0.004):
+    pp = null(2.0 * (1 + delta), p[1:])                      # collinear, unequal energies
+    q = p - pp
+    sp = abs(SPt(p, pol(p[1:], 1), pp, pol(pp[1:], 1))).max()
+    assert abs(q @ eta @ q) < 1e-15
+    near(sp / q[0] ** 2, 0.5, rel=1e-9)
 
 # 5. a gauge shift of one polarisation
 rng = np.random.default_rng(1)
@@ -204,7 +211,7 @@ near(abs(M(p, es, pp, pol(pp[1:], 1)) - M(p, e, pp, pol(pp[1:], 1))).max(), 0.09
 
 - The earlier note's conclusion does not hang on its choice of pseudotensor. For Landau–Lifshitz too, hypotheses 1, 2 and 4 of `constraints/weinberg-witten.md` hold. The selection rule holds in the brick-wall frame's gauge, and hypothesis 3 fails, through the gauge term that comes with the boost. Near the forward limit the two tensors agree up to terms that vanish there.
 - The note's open worry, that the brick-wall zero "is not guaranteed" for other pseudotensors, is answered for this one: the zero holds. The reason is general (argued): the superpotential term is built covariantly from h and Q, so it is rotation-covariant about **q**, and the theorem's phase argument [2, Eq. 14] applies to it as to any such tensor.
-- For an approach claiming general relativity's route, the test sketched in the earlier note does not depend on which classical pseudotensor its stress tensor is compared with. The helicity-flip element and off-forward values at order q² do depend on it, so those are not a test.
+- For an approach claiming general relativity's route, the test sketched in the earlier note does not depend on which classical pseudotensor its stress tensor is compared with. The helicity-flip element and off-forward values, quadratic in the components of q, do depend on it, so those are not a test.
 
 ## What it assumes
 
