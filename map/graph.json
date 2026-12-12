@@ -1744,6 +1744,11 @@
    "label": "Logarithmic Corrections to Schwarzschild and Other Non-extremal Black Hole Entropy in Different Dimensions",
    "kind": "note"
   },
+  "note:1212.1821": {
+   "path": "sources/notes/1212.1821.md",
+   "label": "Black hole thermodynamics under the microscope",
+   "kind": "note"
+  },
   "note:1302.2336": {
    "path": "sources/notes/1302.2336.md",
    "label": "Constraints on NonCommutative Spectral Action from Gravity Probe B and Torsion Balance Experiments",
@@ -2805,9 +2810,10 @@
    "opened": true
   },
   "paper:1212.1821": {
-   "label": "Falls & Litim 2014, \"Black hole thermodynamics under the microscope\", Phys. Rev. D 89, 084002",
+   "label": "Falls & Litim 2012, \"Black hole thermodynamics under the microscope\", Phys. Rev. D 89, 084002 (2014)",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1212.1821.md"
   },
   "paper:1212.4060": {
    "label": "Frodden, Geiller, Noui & Perez 2014, \"Black Hole Entropy from complex Ashtekar variables\"",
@@ -24086,6 +24092,31 @@
    "from": "note:1205.0971",
    "rel": "refers",
    "to": "proposal:log-neutral-spectrum"
+  },
+  {
+   "from": "note:1212.1821",
+   "rel": "cites",
+   "to": "paper:1212.1821"
+  },
+  {
+   "from": "note:1212.1821",
+   "rel": "notes",
+   "to": "paper:1212.1821"
+  },
+  {
+   "from": "note:1212.1821",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/bh-entropy"
+  },
+  {
+   "from": "note:1212.1821",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/entropy-bounds"
+  },
+  {
+   "from": "note:1212.1821",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/hawking-temperature"
   },
   {
    "from": "note:1302.2336",
