@@ -2004,6 +2004,12 @@
    "kind": "note"
   },
   {
+   "id": "note:1110.2195",
+   "path": "sources/notes/1110.2195.md",
+   "label": "Horava gravity vs. thermodynamics: the black hole case",
+   "kind": "note"
+  },
+  {
    "id": "note:1205.0971",
    "path": "sources/notes/1205.0971.md",
    "label": "Logarithmic Corrections to Schwarzschild and Other Non-extremal Black Hole Entropy in Different Dimensions",
@@ -3058,9 +3064,10 @@
   },
   {
    "id": "paper:1110.2195",
-   "label": "Blas & Sibiryakov 2011",
+   "label": "Blas & Sibiryakov 2011, \"Horava gravity vs. thermodynamics: the black hole case\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1110.2195.md"
   },
   {
    "id": "paper:1110.2720",
@@ -25461,6 +25468,31 @@
    "from": "note:1012.4707",
    "rel": "refers",
    "to": "cell:loop-quantum-gravity/bh-entropy"
+  },
+  {
+   "from": "note:1110.2195",
+   "rel": "cites",
+   "to": "paper:1110.2195"
+  },
+  {
+   "from": "note:1110.2195",
+   "rel": "notes",
+   "to": "paper:1110.2195"
+  },
+  {
+   "from": "note:1110.2195",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/bh-entropy"
+  },
+  {
+   "from": "note:1110.2195",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/bh-unitarity"
+  },
+  {
+   "from": "note:1110.2195",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/hawking-temperature"
   },
   {
    "from": "note:1205.0971",
