@@ -1769,6 +1769,11 @@
    "label": "Couplings of a Light Dilaton and Violations of the Equivalence Principle",
    "kind": "note"
   },
+  "note:hep-th_0108061": {
+   "path": "sources/notes/hep-th_0108061.md",
+   "label": "Loop quantum gravity and light propagation",
+   "kind": "note"
+  },
   "note:hep-th_0211072": {
    "path": "sources/notes/hep-th_0211072.md",
    "label": "Quantum Gravitational Corrections to the Nonrelativistic Scattering Potential of Two Masses",
@@ -5381,7 +5386,8 @@
   "paper:hep-th/0108061": {
    "label": "Alfaro, Morales-Técotl & Urrutia 2002, \"Loop quantum gravity and light propagation\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/hep-th_0108061.md"
   },
   "paper:hep-th/0110089": {
    "label": "Kallosh, Linde, Prokushkin & Shmakova 2001",
@@ -23682,6 +23688,36 @@
    "from": "note:hep-ph_0008116",
    "rel": "refers",
    "to": "cell:string-theory/inverse-square-short-range"
+  },
+  {
+   "from": "note:hep-th_0108061",
+   "rel": "cites",
+   "to": "paper:gr-qc/0310014"
+  },
+  {
+   "from": "note:hep-th_0108061",
+   "rel": "cites",
+   "to": "paper:hep-th/0108061"
+  },
+  {
+   "from": "note:hep-th_0108061",
+   "rel": "notes",
+   "to": "paper:hep-th/0108061"
+  },
+  {
+   "from": "note:hep-th_0108061",
+   "rel": "refers",
+   "to": "attack:birefringence-separator/jaearl-1"
+  },
+  {
+   "from": "note:hep-th_0108061",
+   "rel": "refers",
+   "to": "cell:loop-quantum-gravity/lorentz-violation-photons"
+  },
+  {
+   "from": "note:hep-th_0108061",
+   "rel": "refers",
+   "to": "proposal:birefringence-separator"
   },
   {
    "from": "note:hep-th_0211072",
