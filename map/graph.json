@@ -1769,6 +1769,11 @@
    "label": "En route to Background Independence: Broken split-symmetry, and how to restore it with bi-metric average actions",
    "kind": "note"
   },
+  "note:1407.5848": {
+   "path": "sources/notes/1407.5848.md",
+   "label": "Propagating gravitons vs. dark matter in asymptotically safe quantum gravity",
+   "kind": "note"
+  },
   "note:1411.6513": {
    "path": "sources/notes/1411.6513.md",
    "label": "Nonlocal Scalar Quantum Field Theory from Causal Sets",
@@ -3095,9 +3100,10 @@
    "opened": true
   },
   "paper:1407.5848": {
-   "label": "Becker & Reuter 2014, \"Propagating gravitons vs. 'dark matter'\"",
+   "label": "Becker & Reuter 2014, \"Propagating gravitons vs. dark matter in asymptotically safe quantum gravity\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1407.5848.md"
   },
   "paper:1409.2509": {
    "label": "Marolf 2014, \"Emergent Gravity requires (kinematic) non-locality\"",
@@ -24172,6 +24178,31 @@
    "from": "note:1404.4537",
    "rel": "refers",
    "to": "proposal:ww-asymptotic-safety"
+  },
+  {
+   "from": "note:1407.5848",
+   "rel": "cites",
+   "to": "paper:1407.5848"
+  },
+  {
+   "from": "note:1407.5848",
+   "rel": "notes",
+   "to": "paper:1407.5848"
+  },
+  {
+   "from": "note:1407.5848",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/gr-limit"
+  },
+  {
+   "from": "note:1407.5848",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/graviton-spin2"
+  },
+  {
+   "from": "note:1407.5848",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/gw-speed"
   },
   {
    "from": "note:1411.6513",
