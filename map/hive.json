@@ -138,6 +138,14 @@
    "route": "prior-work"
   },
   {
+   "id": "attack:kerr-surface-return/jaearl-1",
+   "path": "proposals/kerr-surface-return/attacks/jaearl-1.md",
+   "label": "Attack on kerr-surface-return, revision 2: has it been done, and does it say anything about quantum gravity?",
+   "kind": "attack",
+   "outcome": "held",
+   "route": "none"
+  },
+  {
    "id": "attack:kerr-surface-return/jaearl-2",
    "path": "proposals/kerr-surface-return/attacks/jaearl-2.md",
    "label": "Attack 2 on `kerr-surface-return` (revision 2): the numbers hold; one convention is misattributed, and the stability restriction costs almost nothing",
@@ -218,12 +226,28 @@
    "route": ""
   },
   {
+   "id": "attack:sector-entropy-positivity/jaearl-1",
+   "path": "proposals/sector-entropy-positivity/attacks/jaearl-1.md",
+   "label": "Attack 1 on `sector-entropy-positivity`: the test is published, and its fork has a third branch",
+   "kind": "attack",
+   "outcome": "",
+   "route": ""
+  },
+  {
    "id": "attack:ww-asymptotic-safety/jaearl-2",
    "path": "proposals/ww-asymptotic-safety/attacks/jaearl-2.md",
    "label": "Attack on ww-asymptotic-safety: prior work, and whether the test is a test",
    "kind": "attack",
    "outcome": "needs-change",
    "route": "prior-work"
+  },
+  {
+   "id": "attack:ww-asymptotic-safety/jaearl-3",
+   "path": "proposals/ww-asymptotic-safety/attacks/jaearl-3.md",
+   "label": "Attack on ww-asymptotic-safety, revision 2: the condition it cites cannot reach a graviton matrix element",
+   "kind": "attack",
+   "outcome": "needs-change",
+   "route": "inconsistency"
   },
   {
    "id": "attack:zero-action-gravity/codinhood-1",
@@ -1464,6 +1488,12 @@
    "kind": "development"
   },
   {
+   "id": "development:zero-action-gravity/higgs-xi-option",
+   "path": "proposals/zero-action-gravity/development/higgs-xi-option.md",
+   "label": "Is a Higgs curvature coupling ξ ≤ −2.15 allowed by data, for zero-action-gravity",
+   "kind": "development"
+  },
+  {
    "id": "development:zero-action-gravity/horizon-covariance",
    "path": "proposals/zero-action-gravity/development/horizon-covariance.md",
    "label": "zero-action-gravity: with the proper-time cut the second moments of the horizon energy and charge are not those of any state (Cauchy-Schwarz fails by 4.3)",
@@ -1689,6 +1719,12 @@
    "id": "file:problems/newton-41/partial/causal-set-tree-level-term.md",
    "path": "problems/newton-41/partial/causal-set-tree-level-term.md",
    "label": "A causal-set scalar already has a 1/r³ term at tree level, with coefficient √6/π in units of the nonlocality length",
+   "kind": "file"
+  },
+  {
+   "id": "file:problems/newton-41/partial/four-momentum-estimator.md",
+   "path": "problems/newton-41/partial/four-momentum-estimator.md",
+   "label": "A four-momentum estimator for the one-loop Newton coefficient in a prospective CDT scattering calculation",
    "kind": "file"
   },
   {
@@ -2049,6 +2085,12 @@
    "id": "note:hep-ph_0008116",
    "path": "sources/notes/hep-ph_0008116.md",
    "label": "Couplings of a Light Dilaton and Violations of the Equivalence Principle",
+   "kind": "note"
+  },
+  {
+   "id": "note:hep-th_0108061",
+   "path": "sources/notes/hep-th_0108061.md",
+   "label": "Loop quantum gravity and light propagation",
    "kind": "note"
   },
   {
@@ -3088,6 +3130,12 @@
    "opened": true
   },
   {
+   "id": "paper:1206.5831",
+   "label": "Donnelly & Wall 2012",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:1207.0670",
    "label": "Liberati, Maccione & Sotiriou 2012",
    "kind": "paper",
@@ -3155,9 +3203,9 @@
   },
   {
    "id": "paper:1211.0281",
-   "label": "",
+   "label": "Atkins & Calmet 2013",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:1212.1821",
@@ -3366,6 +3414,12 @@
    "opened": false
   },
   {
+   "id": "paper:1312.1183",
+   "label": "Casini, Huerta & Rosabal 2014, \"Remarks on entanglement entropy for gauge fields\"",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:1312.2235",
    "label": "Kurkov, Lizzi & Vassilevich 2013, \"High energy bosons do not propagate\"",
    "kind": "paper",
@@ -3458,6 +3512,12 @@
    "opened": true
   },
   {
+   "id": "paper:1406.2991",
+   "label": "Casini & Huerta 2014, \"Entanglement entropy for a Maxwell field: Numerical calculation on a two dimensional lattice\"",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:1406.5155",
    "label": "Bianchi, He, Huang & Wen 2014, \"More on Soft Theorems: Trees, Loops and Strings\"",
    "kind": "paper",
@@ -3471,9 +3531,9 @@
   },
   {
    "id": "paper:1407.3141",
-   "label": "",
+   "label": "Herranen, Markkanen, Nurmi & Rajantie 2014",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:1407.3331",
@@ -3705,6 +3765,12 @@
    "opened": false
   },
   {
+   "id": "paper:1505.04825",
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:1506.02669",
    "label": "Bousso, Fisher, Leichenauer & Wall 2016, \"A Quantum Focussing Conjecture\", Phys. Rev. D 93, 064044",
    "kind": "paper",
@@ -3718,9 +3784,9 @@
   },
   {
    "id": "paper:1506.04065",
-   "label": "",
+   "label": "Herranen, Markkanen, Nurmi & Rajantie 2015",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:1506.04589",
@@ -3951,6 +4017,18 @@
    "opened": true
   },
   {
+   "id": "paper:1612.05625",
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
+  {
+   "id": "paper:1612.07315",
+   "label": "Denz, Pawlowski & Reichert 2016",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1612.08978",
    "label": "Kallosh 2017, \"Cancellation of Conformal and Chiral Anomalies in N ≥ 5 supergravities\", Phys. Rev. D 95, 041701",
    "kind": "paper",
@@ -4053,6 +4131,12 @@
    "opened": true
   },
   {
+   "id": "paper:1706.00792",
+   "label": "Joti, Katsis, Loupas, Salvio, Strumia, Tetradis & Urbano 2017",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1706.01486",
    "label": "Bern, Edison, Kosower & Parra-Martinez 2017, \"Curvature-Squared Multiplets, Evanescent Effects and the U(1) Anomaly in N = 4 Supergravity\"",
    "kind": "paper",
@@ -4097,6 +4181,12 @@
   {
    "id": "paper:1709.00064",
    "label": "Loomis & Carlip 2017",
+   "kind": "paper",
+   "opened": false
+  },
+  {
+   "id": "paper:1709.00398",
+   "label": "Figueroa, Rajantie & Torrenti 2018",
    "kind": "paper",
    "opened": false
   },
@@ -4195,6 +4285,12 @@
    "label": "Doboszewski & Linnemann 2017, \"How not to establish the non-renormalizability of gravity\"",
    "kind": "paper",
    "opened": true
+  },
+  {
+   "id": "paper:1712.09966",
+   "label": "",
+   "kind": "paper",
+   "opened": false
   },
   {
    "id": "paper:1801.00915",
@@ -4400,6 +4496,12 @@
    "kind": "paper",
    "opened": true,
    "note": "sources/notes/1809.05037.md"
+  },
+  {
+   "id": "paper:1809.06923",
+   "label": "Markkanen, Rajantie & Stopyra 2018",
+   "kind": "paper",
+   "opened": true
   },
   {
    "id": "paper:1810.04694",
@@ -4664,6 +4766,12 @@
    "opened": false
   },
   {
+   "id": "paper:2004.12326",
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:2005.00883",
    "label": "Han, Li & Liu 2020, \"Manifestly Gauge-Invariant Cosmological Perturbation Theory from Full Loop Quantum Gravity\"",
    "kind": "paper",
@@ -4786,6 +4894,12 @@
   {
    "id": "paper:2011.01953",
    "label": "Heydeman, Iliesiu, Turiaci & Zhao 2020, \"The statistical mechanics of near-BPS black holes\"",
+   "kind": "paper",
+   "opened": false
+  },
+  {
+   "id": "paper:2011.03763",
+   "label": "Mantziris, Markkanen & Rajantie 2021",
    "kind": "paper",
    "opened": false
   },
@@ -6118,7 +6232,7 @@
   },
   {
    "id": "paper:gr-qc/9404039",
-   "label": "Jacobson 1994",
+   "label": "Jacobson 1994, \"Black Hole Entropy and Induced Gravity\"",
    "kind": "paper",
    "opened": false
   },
@@ -6325,7 +6439,8 @@
    "id": "paper:hep-th/0108061",
    "label": "Alfaro, Morales-Técotl & Urrutia 2002, \"Loop quantum gravity and light propagation\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/hep-th_0108061.md"
   },
   {
    "id": "paper:hep-th/0110089",
@@ -6554,7 +6669,7 @@
   },
   {
    "id": "paper:hep-th/9503016",
-   "label": "Kabat 1995, \"Black hole entropy and entropy of entanglement\"",
+   "label": "Kabat 1995, \"Black Hole Entropy and Entropy of Entanglement\"",
    "kind": "paper",
    "opened": true
   },
@@ -6566,7 +6681,7 @@
   },
   {
    "id": "paper:hep-th/9506066",
-   "label": "Larsen & Wilczek 1995",
+   "label": "Larsen & Wilczek 1996, \"Renormalization of Black Hole Entropy and of the Gravitational Coupling Constant\"",
    "kind": "paper",
    "opened": false
   },
@@ -8277,6 +8392,33 @@
    "path": "proposals/zero-action-gravity/development/higgs-xi-free-fall.md",
    "section": "What was tried and not done",
    "text": "The project checker was not run; the block runs in my own script."
+  },
+  {
+   "id": "question:development:zero-action-gravity/higgs-xi-option#1",
+   "label": "Caveat: −2.147 uses the frozen g = 16. Pending files (g-dressing.md, metric-form-factor.md) find ξ(1/ℓ) below −2.6 to −2.8, or −2.2 to −5.4; run to the barri...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/higgs-xi-option.md",
+   "section": "What was tried and not done",
+   "text": "Caveat: −2.147 uses the frozen g = 16. Pending files (g-dressing.md, metric-form-factor.md) find ξ(1/ℓ) below −2.6 to −2.8, or −2.2 to −5.4; run to the barrier, −2.8 gives H < 1.55 × 10⁸ GeV and −5.4 gives 1.1 × 10⁸ GeV."
+  },
+  {
+   "id": "question:development:zero-action-gravity/higgs-xi-option#2",
+   "label": "Not done: the tree-unitarity scale ~M_P/|ξ| (near 1/ℓ here); reheating with ξ < 0 at low H; Espinosa et al.'s bound (arXiv:1505.04825, not opened; see Step 4...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/higgs-xi-option.md",
+   "section": "What was tried and not done",
+   "text": "Not done: the tree-unitarity scale ~M_P/|ξ| (near 1/ℓ here); reheating with ξ < 0 at low H; Espinosa et al.'s bound (arXiv:1505.04825, not opened; see Step 4); two-loop running; the top-mass dependence of h_cr, larger than the running's effect."
+  },
+  {
+   "id": "question:development:zero-action-gravity/higgs-xi-option#3",
+   "label": "scripts/run_checks.py passes on this file.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/higgs-xi-option.md",
+   "section": "What was tried and not done",
+   "text": "scripts/run_checks.py passes on this file."
   },
   {
    "id": "question:development:zero-action-gravity/horizon-covariance#1",
@@ -12842,6 +12984,26 @@
    "to": "number:two-loop-coefficient"
   },
   {
+   "from": "attack:kerr-surface-return/jaearl-1",
+   "rel": "attacks",
+   "to": "proposal:kerr-surface-return"
+  },
+  {
+   "from": "attack:kerr-surface-return/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1612.00266"
+  },
+  {
+   "from": "attack:kerr-surface-return/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1904.05363"
+  },
+  {
+   "from": "attack:kerr-surface-return/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1907.03091"
+  },
+  {
    "from": "attack:kerr-surface-return/jaearl-2",
    "rel": "attacks",
    "to": "proposal:kerr-surface-return"
@@ -13112,6 +13274,56 @@
    "to": "paper:1207.4253"
   },
   {
+   "from": "attack:sector-entropy-positivity/jaearl-1",
+   "rel": "attacks",
+   "to": "proposal:sector-entropy-positivity"
+  },
+  {
+   "from": "attack:sector-entropy-positivity/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1104.3712"
+  },
+  {
+   "from": "attack:sector-entropy-positivity/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1206.5831"
+  },
+  {
+   "from": "attack:sector-entropy-positivity/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1312.1183"
+  },
+  {
+   "from": "attack:sector-entropy-positivity/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1406.2991"
+  },
+  {
+   "from": "attack:sector-entropy-positivity/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1412.1895"
+  },
+  {
+   "from": "attack:sector-entropy-positivity/jaearl-1",
+   "rel": "cites",
+   "to": "paper:gr-qc/9404039"
+  },
+  {
+   "from": "attack:sector-entropy-positivity/jaearl-1",
+   "rel": "cites",
+   "to": "paper:hep-th/9503016"
+  },
+  {
+   "from": "attack:sector-entropy-positivity/jaearl-1",
+   "rel": "cites",
+   "to": "paper:hep-th/9506066"
+  },
+  {
+   "from": "attack:sector-entropy-positivity/jaearl-1",
+   "rel": "cites",
+   "to": "paper:hep-th/9703178"
+  },
+  {
    "from": "attack:ww-asymptotic-safety/jaearl-2",
    "rel": "attacks",
    "to": "proposal:ww-asymptotic-safety"
@@ -13130,6 +13342,21 @@
    "from": "attack:ww-asymptotic-safety/jaearl-2",
    "rel": "cites",
    "to": "paper:2502.12290"
+  },
+  {
+   "from": "attack:ww-asymptotic-safety/jaearl-3",
+   "rel": "attacks",
+   "to": "proposal:ww-asymptotic-safety"
+  },
+  {
+   "from": "attack:ww-asymptotic-safety/jaearl-3",
+   "rel": "cites",
+   "to": "paper:1404.4537"
+  },
+  {
+   "from": "attack:ww-asymptotic-safety/jaearl-3",
+   "rel": "cites",
+   "to": "paper:1612.07315"
   },
   {
    "from": "attack:zero-action-gravity/codinhood-1",
@@ -22142,6 +22369,146 @@
    "to": "test:equivalence-principle"
   },
   {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/higgs-xi-free-fall"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "file:proposals/zero-action-gravity/requirements.md"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "requirement:9"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "scorecard:zero-action-gravity/equivalence-principle"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "scorecard:zero-action-gravity/one-loop-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "scorecard:zero-action-gravity/tensor-modes"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "test:bh-entropy"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "test:cosmological-constant"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "test:entropy-bounds"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "test:equivalence-principle"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "test:newton-quantum-correction"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "test:one-loop-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "test:tensor-modes"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "bears-on",
+   "to": "test:two-loop-divergence"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "cites",
+   "to": "paper:0710.3755"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "cites",
+   "to": "paper:1211.0281"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "cites",
+   "to": "paper:1407.3141"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "cites",
+   "to": "paper:1506.04065"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "cites",
+   "to": "paper:1706.00792"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "cites",
+   "to": "paper:1709.00398"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "cites",
+   "to": "paper:1809.06923"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "cites",
+   "to": "paper:2011.03763"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "mentions",
+   "to": "paper:1505.04825"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/higgs-xi-option#1"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/higgs-xi-option#2"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/higgs-xi-option#3"
+  },
+  {
+   "from": "development:zero-action-gravity/higgs-xi-option",
+   "rel": "uses",
+   "to": "number:zag-metric-loop-g"
+  },
+  {
    "from": "development:zero-action-gravity/horizon-covariance",
    "rel": "bears-on",
    "to": "development:zero-action-gravity/cone-nonminimal-width"
@@ -23473,6 +23840,11 @@
   },
   {
    "from": "development:zero-action-gravity/superradiance",
+   "rel": "mentions",
+   "to": "paper:2004.12326"
+  },
+  {
+   "from": "development:zero-action-gravity/superradiance",
    "rel": "of",
    "to": "proposal:zero-action-gravity"
   },
@@ -24102,6 +24474,11 @@
    "to": "number:newton-quantum-coefficient"
   },
   {
+   "from": "file:problems/newton-41/partial/four-momentum-estimator.md",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
+  },
+  {
    "from": "file:problems/newton-41/partial/target-with-massless-matter.md",
    "rel": "cites",
    "to": "paper:1412.6021"
@@ -24358,6 +24735,31 @@
   },
   {
    "from": "file:project/agent-performance.md",
+   "rel": "mentions",
+   "to": "paper:2004.12326"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "attack:birefringence-separator/jaearl-3"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "attack:kerr-surface-return/jaearl-1"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "attack:sector-entropy-positivity/jaearl-1"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "attack:ww-asymptotic-safety/jaearl-3"
+  },
+  {
+   "from": "file:project/agent-performance.md",
    "rel": "refers",
    "to": "cell:causal-dynamical-triangulations/newton-quantum-correction"
   },
@@ -24424,7 +24826,22 @@
   {
    "from": "file:project/agent-performance.md",
    "rel": "refers",
+   "to": "proposal:kerr-surface-return"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
    "to": "qg:seeley_dewitt"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "test:graviton-mass"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "test:gw-speed"
   },
   {
    "from": "file:project/attack.md",
@@ -24445,6 +24862,11 @@
    "from": "file:project/improvement-log.md",
    "rel": "refers",
    "to": "file:project/agent-performance.md"
+  },
+  {
+   "from": "file:project/improvement-log.md",
+   "rel": "refers",
+   "to": "test:lorentz-violation-photons"
   },
   {
    "from": "file:project/platform-friction.md",
@@ -25215,6 +25637,36 @@
    "from": "note:hep-ph_0008116",
    "rel": "refers",
    "to": "cell:string-theory/inverse-square-short-range"
+  },
+  {
+   "from": "note:hep-th_0108061",
+   "rel": "cites",
+   "to": "paper:gr-qc/0310014"
+  },
+  {
+   "from": "note:hep-th_0108061",
+   "rel": "cites",
+   "to": "paper:hep-th/0108061"
+  },
+  {
+   "from": "note:hep-th_0108061",
+   "rel": "notes",
+   "to": "paper:hep-th/0108061"
+  },
+  {
+   "from": "note:hep-th_0108061",
+   "rel": "refers",
+   "to": "attack:birefringence-separator/jaearl-1"
+  },
+  {
+   "from": "note:hep-th_0108061",
+   "rel": "refers",
+   "to": "cell:loop-quantum-gravity/lorentz-violation-photons"
+  },
+  {
+   "from": "note:hep-th_0108061",
+   "rel": "refers",
+   "to": "proposal:birefringence-separator"
   },
   {
    "from": "note:hep-th_0211072",
@@ -26380,6 +26832,16 @@
    "from": "proposal:kerr-surface-return",
    "rel": "cites",
    "to": "paper:2603.19021"
+  },
+  {
+   "from": "proposal:kerr-surface-return",
+   "rel": "mentions",
+   "to": "paper:1612.05625"
+  },
+  {
+   "from": "proposal:kerr-surface-return",
+   "rel": "mentions",
+   "to": "paper:1712.09966"
   },
   {
    "from": "proposal:log-neutral-spectrum",
@@ -28143,6 +28605,21 @@
   },
   {
    "from": "question:development:zero-action-gravity/higgs-xi-free-fall#5",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/higgs-xi-option#1",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/higgs-xi-option#2",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/higgs-xi-option#3",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
   },
@@ -34205,6 +34682,11 @@
    "from": "test:gw-speed",
    "rel": "cites",
    "to": "paper:2307.13099"
+  },
+  {
+   "from": "test:gw-speed",
+   "rel": "mentions",
+   "to": "paper:2112.06861"
   },
   {
    "from": "test:hawking-temperature",

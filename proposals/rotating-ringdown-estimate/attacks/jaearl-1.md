@@ -26,7 +26,7 @@ These are the proposal's table. At zero spin, by hand: the light ring is a stati
 
 **Peng & Huang 2025, arXiv:2504.21460v1 (HTML text: Secs. 2 and 4, conclusions).** Massless scalar quasinormal modes, by a matrix method and third-order WKB, and equatorial Lyapunov exponents, for the rotating Hayward metric with mass function M r³/(r³ + g³) (their Eqs. 1–2). That is the proposal's metric with 2ML² = g³. They report for a = 0.2, ℓ = m = 1, g = 0.7: "the real part … has about 1.9% increase, and the imaginary part has about 4.1% increase", and call the effect of g "percent-level".
 
-The proposal's script at the same point (a = 0.2, L² = 0.7³/2 = 0.1715, not linearised): δΩ/Ω = +1.94%, δλ/λ = −4.39%. So the light-ring estimate reproduces a published spectrum to 0.04 points in frequency and 0.3 points in damping, with the same sign, if their "increase" of the negative imaginary part means slower decay. I saw no value at spin 0.68 in their text.
+The proposal's script at the same point (a = 0.2, L² = 0.7³/2 = 0.1715, not linearised): δΩ/Ω = +1.94%, δλ/λ = −4.39%. So the light-ring estimate reproduces a published spectrum to 0.04 points in frequency and 0.3 points in damping, with the same sign: their "increase" of Im ω (time dependence e^{−iωt}) is slower decay, as their Table 6 shows (source check 3918). I saw no value at spin 0.68 in their text.
 
 **Pedrotti & Vagnozzi 2024, arXiv:2404.07589v1 (abstract and parts of Secs. I–II opened).** They extend the correspondence between eikonal modes and shadow radii to rotating metrics made by the Newman–Janis construction and "explicitly verify the correspondence for the rotating Bardeen and Hayward regular BHs". Test fields only: the condition is separability of the Klein–Gordon equation.
 

@@ -41,6 +41,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / ".quote-cache"
+CACHE_MARK = "%% assembled-v2\n"
 ARXIV = re.compile(r"arXiv:\s*([a-z-]+(?:\.[A-Z]{2})?/\d{7}|\d{4}\.\d{4,5})", re.IGNORECASE)
 QMARK = re.compile(r"[\"“”]")
 REPO = re.compile(r"`[^`]+\.(md|py|lean|json)`[^\"“”\[]{0,60}$")
@@ -83,7 +84,8 @@ def fetch(ident: str) -> str | None:
     f = CACHE / (ident.replace("/", "_") + ".txt")
     if f.exists():
         t = f.read_text(encoding="utf-8")
-        return t or None
+        if t.startswith(CACHE_MARK):                                     # older caches joined files unordered
+            return t[len(CACHE_MARK):] or None
     req = urllib.request.Request(f"https://arxiv.org/e-print/{ident}", headers={"User-Agent": "quote-check/1.0"})
     try:
         with urllib.request.urlopen(req, timeout=60) as r:
@@ -102,13 +104,37 @@ def fetch(ident: str) -> str | None:
         with tarfile.open(fileobj=io.BytesIO(data)) as tar:              # read members, never extract
             for m in tar.getmembers():
                 if m.isfile() and m.name.lower().endswith((".tex", ".ltx")) and m.size < 5_000_000:
-                    texts.append(tar.extractfile(m).read().decode("latin-1"))
+                    texts.append((m.name, tar.extractfile(m).read().decode("latin-1")))
     except tarfile.TarError:
         if data[:4] != b"%PDF":
-            texts.append(data.decode("latin-1"))
-    t = "\n".join(texts)
-    f.write_text(t, encoding="utf-8")
+            texts.append(("main.tex", data.decode("latin-1")))
+    t = assemble(texts)
+    f.write_text(CACHE_MARK + t, encoding="utf-8")
     return t or None
+
+
+def assemble(files: list[tuple[str, str]]) -> str:
+    """one TeX text in reading order: the main file with its \\input and \\include files put in place
+    (archive order alone puts a split paper's sections before its preamble or after its bibliography)"""
+    by_name = {}
+    for name, text in files:
+        stem = name.rsplit(".", 1)[0]
+        by_name[stem] = by_name[stem.split("/")[-1]] = text
+    main = next((n for n, t in files if "\\begin{document}" in t), None)
+    if main is None:
+        return "\n".join(t for _, t in files)
+    used = set()
+
+    def inline(text: str, depth: int) -> str:
+        def put(m):
+            key = m.group(2).strip().removesuffix(".tex").removeprefix("./")
+            if depth > 5 or key in used or key not in by_name:
+                return m.group(0)
+            used.add(key)
+            return "\n" + inline(by_name[key], depth + 1) + "\n"
+        return re.sub(r"(?<!%)\\(input|include)\s*\{([^}]*)\}", put, text)
+
+    return inline(dict(files)[main], 0)
 
 
 def sources(lines: list[str]) -> dict[int, str]:
