@@ -1789,6 +1789,11 @@
    "label": "Asymptotically safe quantum gravity and its phenomenology -- a review",
    "kind": "note"
   },
+  "note:gr-qc_0601121": {
+   "path": "sources/notes/gr-qc_0601121.md",
+   "label": "The causal set approach to quantum gravity",
+   "kind": "note"
+  },
   "note:gr-qc_0605006": {
    "path": "sources/notes/gr-qc_0605006.md",
    "label": "Discreteness without symmetry breaking: a theorem",
@@ -5214,7 +5219,8 @@
   "paper:gr-qc/0601121": {
    "label": "Henson 2006, \"The causal set approach to quantum gravity\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/gr-qc_0601121.md"
   },
   "paper:gr-qc/0602037": {
    "label": "Horowitz & Polchinski 2006, \"Gauge/gravity duality\"",
@@ -24092,6 +24098,41 @@
    "from": "note:2606.21522",
    "rel": "notes",
    "to": "paper:2606.21522"
+  },
+  {
+   "from": "note:gr-qc_0601121",
+   "rel": "cites",
+   "to": "paper:gr-qc/0601121"
+  },
+  {
+   "from": "note:gr-qc_0601121",
+   "rel": "notes",
+   "to": "paper:gr-qc/0601121"
+  },
+  {
+   "from": "note:gr-qc_0601121",
+   "rel": "refers",
+   "to": "cell:causal-sets/bh-unitarity"
+  },
+  {
+   "from": "note:gr-qc_0601121",
+   "rel": "refers",
+   "to": "cell:causal-sets/equivalence-principle"
+  },
+  {
+   "from": "note:gr-qc_0601121",
+   "rel": "refers",
+   "to": "cell:causal-sets/graviton-spin2"
+  },
+  {
+   "from": "note:gr-qc_0601121",
+   "rel": "refers",
+   "to": "cell:causal-sets/newton-quantum-correction"
+  },
+  {
+   "from": "note:gr-qc_0601121",
+   "rel": "refers",
+   "to": "cell:causal-sets/weinberg-witten"
   },
   {
    "from": "note:gr-qc_0605006",
