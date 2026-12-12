@@ -1794,6 +1794,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/separating-observable/partial/rho-beyond-leading-order.md",
+   "path": "problems/separating-observable/partial/rho-beyond-leading-order.md",
+   "label": "The tensor-ratio separator beyond leading order in 1/N: R² inflation sits at ρ = 0.96, not 1, with a spread of 0.007 over N = 50–60",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/two-loop-divergence/partial/log-coefficient-by-field-content.md",
    "path": "problems/two-loop-divergence/partial/log-coefficient-by-field-content.md",
    "label": "The ln μ² coefficient by field content: −1/4 for pure gravity, zero with supersymmetry, about +8 with the Standard Model's states",
@@ -24915,6 +24921,11 @@
    "from": "file:problems/separating-observable/partial/log-coefficient-no-experiment.md",
    "rel": "refers",
    "to": "cell:loop-quantum-gravity/bh-entropy"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/rho-beyond-leading-order.md",
+   "rel": "refers",
+   "to": "proposal:tensor-ratio-separator"
   },
   {
    "from": "file:problems/two-loop-divergence/partial/log-coefficient-by-field-content.md",
