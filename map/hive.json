@@ -1992,6 +1992,12 @@
    "kind": "file"
   },
   {
+   "id": "note:0710.1675",
+   "path": "sources/notes/0710.1675.md",
+   "label": "Is the cosmological \"constant\" a nonlocal quantum residue of discreteness of the causal set type?",
+   "kind": "note"
+  },
+  {
    "id": "note:0901.3775",
    "path": "sources/notes/0901.3775.md",
    "label": "Quantum Gravity at a Lifshitz Point",
@@ -2405,9 +2411,10 @@
   },
   {
    "id": "paper:0710.1675",
-   "label": "Sorkin 2007",
+   "label": "Sorkin 2007, \"Is the cosmological 'constant' a nonlocal quantum residue of discreteness of the causal set type?\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/0710.1675.md"
   },
   {
    "id": "paper:0710.3755",
@@ -25614,6 +25621,31 @@
    "from": "file:proposals/zero-action-gravity/requirements.md",
    "rel": "uses",
    "to": "number:zag-metric-loop-g"
+  },
+  {
+   "from": "note:0710.1675",
+   "rel": "cites",
+   "to": "paper:0710.1675"
+  },
+  {
+   "from": "note:0710.1675",
+   "rel": "notes",
+   "to": "paper:0710.1675"
+  },
+  {
+   "from": "note:0710.1675",
+   "rel": "refers",
+   "to": "attack:one-length/jaearl-3"
+  },
+  {
+   "from": "note:0710.1675",
+   "rel": "refers",
+   "to": "cell:causal-sets/cosmological-constant"
+  },
+  {
+   "from": "note:0710.1675",
+   "rel": "refers",
+   "to": "proposal:one-length"
   },
   {
    "from": "note:0901.3775",
