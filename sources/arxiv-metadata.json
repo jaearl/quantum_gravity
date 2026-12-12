@@ -1083,6 +1083,14 @@
   ],
   "published": "2012-05-15"
  },
+ "1206.5831": {
+  "title": "Do gauge fields really contribute negatively to black hole entropy?",
+  "authors": [
+   "William Donnelly",
+   "Aron C. Wall"
+  ],
+  "published": "2012-06-25"
+ },
  "1207.0670": {
   "title": "Scale hierarchy in Horava-Lifshitz gravity: a strong constraint from synchrotron radiation in the Crab nebula",
   "authors": [
@@ -1447,6 +1455,15 @@
   ],
   "published": "2013-12-02"
  },
+ "1312.1183": {
+  "title": "Remarks on entanglement entropy for gauge fields",
+  "authors": [
+   "Horacio Casini",
+   "Marina Huerta",
+   "Jose Alejandro Rosabal"
+  ],
+  "published": "2013-12-04"
+ },
  "1312.2235": {
   "title": "High energy bosons do not propagate",
   "authors": [
@@ -1550,6 +1567,14 @@
    "R. Loll"
   ],
   "published": "2014-05-19"
+ },
+ "1406.2991": {
+  "title": "Entanglement entropy for a Maxwell field: Numerical calculation on a two dimensional lattice",
+  "authors": [
+   "Horacio Casini",
+   "Marina Huerta"
+  ],
+  "published": "2014-06-11"
  },
  "1406.5155": {
   "title": "More on Soft Theorems: Trees, Loops and Strings",
@@ -2177,6 +2202,15 @@
    "Niayesh Afshordi"
   ],
   "published": "2016-12-01"
+ },
+ "1612.07315": {
+  "title": "Towards apparent convergence in asymptotically safe quantum gravity",
+  "authors": [
+   "Tobias Denz",
+   "Jan M. Pawlowski",
+   "Manuel Reichert"
+  ],
+  "published": "2016-12-21"
  },
  "1612.08978": {
   "title": "Cancellation of Conformal and Chiral Anomalies in $N \\geq 5$ supergravities",

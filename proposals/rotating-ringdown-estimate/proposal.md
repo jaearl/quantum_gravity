@@ -32,7 +32,7 @@ Equatorial plane: g_tt = −(1 − 2m/r), g_tφ = −2am/r, g_φφ = r² + a² +
 
 **How good is the light ring?** Against the exact Kerr 220 mode at a = 0.68 (attack jaearl-2) it is off by 5.6% in frequency and 7.8% in damping rate; its spin derivatives are good to 1% and 16%.
 
-**Against published test-field modes.** This script matches the scalar modes of the same rotating Hayward metric [6] at a = 0.2 to 0.04 points in frequency and 0.3 in damping (attack jaearl-1). [7] verifies the eikonal link for rotating Hayward holes.
+**Against published test-field modes.** This script matches the fundamental ℓ = m = 1 scalar mode of the same rotating Hayward metric [6, Sec. 4.1] at a = 0.2, g = 0.7 to 0.04 points in frequency and 0.3 in damping rate (attack jaearl-1); [6]'s own eikonal table (Sec. 5, Table 6) gives the damping shift directly. [7] verifies the eikonal link for rotating Hayward holes.
 
 ## Size at 65 solar masses
 M = 5.9 × 10³⁹ Planck masses, 1/M² = 2.8 × 10⁻⁸⁰.
@@ -89,7 +89,7 @@ A rotating solution (for loop quantum gravity [2] says a consistent effective on
 `kerr-ringdown` only: passes vacuously at the Planck scale (estimated, not computed for tensors).
 
 ## How it differs from existing approaches
-The Hayward estimate reproduces [6]; [9] is the derived, non-rotating counterpart. Mine are the coefficients at a = 0.68, the BR rows and the size table. Searches: attack jaearl-1's, and those made for `zero-action-gravity`'s `ringdown-220.md`.
+The Hayward estimate reproduces [6]'s ℓ = 1 percentages at a = 0.2 and its Lyapunov exponent shift (Table 1); [9] is the derived, non-rotating counterpart. Mine are the coefficients at a = 0.68, the BR rows and the size table. Searches: attack jaearl-1's, and those made for `zero-action-gravity`'s `ringdown-220.md`.
 
 ## What it predicts
 A higher frequency and longer damping time in both models, growing with spin; the sign is model-dependent. Within its own approximation, **nothing a 220 ringdown alone can separate from Kerr**.
@@ -105,7 +105,7 @@ A higher frequency and longer damping time in both models, growing with spin; th
 3. Eichhorn & Held 2022, arXiv:2212.09495. **Opened** in part.
 4. Bambi & Modesto 2013, arXiv:1302.6075. **Abstract opened.**
 5. Hansen & Yunes 2013, arXiv:1308.6631. **Abstract opened.**
-6. Peng & Huang 2025, arXiv:2504.21460. **Abstract opened.**
+6. Peng & Huang 2025, arXiv:2504.21460. **Opened (TeX):** Sec. 4.1, Tables 1, 5, 6 (via attack jaearl-1 and source check 3918).
 7. Pedrotti & Vagnozzi 2024, arXiv:2404.07589. **Abstract opened.**
 8. Calmet & El-Menoufi 2017, "Quantum corrections to Schwarzschild black hole", arXiv:1704.00261. **Opened** (ar5iv): Secs. 3, 5, 6; Eqs. 4–6, 12, 33.
 9. Cardoso, Kimura, Maselli & Senatore 2018, "Black holes in an effective field theory extension of general relativity", arXiv:1808.08962. **Opened** (ar5iv): Eqs. 1, 3, 18–20.

@@ -31,7 +31,7 @@ Units GM/c² = 1, s = √(1 − χ²), p = 1 + s, m = 1 − s.
 
 [M, Eq. 36] has the late signal scale as |ℛ ℛ_BH|^{t/(2|x₀|)}, so for |ℛ| = 1 the growth time is τ = 2Δt/ln(1 + Z), with Z = |ℛ_BH|² − 1 and Δt the round trip. The low-frequency amplification factor [S, Eqs. 4.103, 4.104] (the same as [M, Eq. 21]) for s = l = m = 2 at χ = 0.68 peaks at Z = 8.0 × 10⁻⁵, at ω = 0.79 mΩ_H. Then τ ≈ 7.0 × 10³ s, or 2 × 10⁷ M, at 65 solar masses in (a).
 
-**Caveat:** [S] states the formula for ωM ≪ 1; the peak is at ωM = 0.31. This is an estimate, not a computed growth rate.
+**Caveat:** [S] states the formula for ωM ≪ 1; the peak is at ωM = 0.31. [S, Sec. 4.7.5] says Eqs. 4.103–4.105 break down as ωM ~ 1 and near the superradiant threshold, and that 4.105 generally overestimates the amplification; its published numerical tables would fix Z at χ = 0.68 (source check, task 3625). This is an estimate, not a computed growth rate.
 
 If the estimate is of the right order:
 
