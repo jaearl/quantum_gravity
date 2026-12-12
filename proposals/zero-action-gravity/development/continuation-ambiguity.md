@@ -2,7 +2,7 @@
 
 - framework: zero-action-gravity, revision 6
 - requirement: 2; kill conditions 1 and 2; prediction 1
-- author: jaearl, 6 December 2026; revision 2, 8 December, after review 1943: Result 4 conditional; "spread removed" withdrawn
+- author: jaearl, 6 December 2026; revision 3, 12 December, after reviews 1943 and 2073: Result 4 conditional
 
 ## Result
 
@@ -28,7 +28,7 @@ The x₂² term is not negative and the c² term is not positive (b₁ < 0), and
 
 $$\delta\big[M(q) - g(q)\big] = a(q)\,q\,(N_1-g)\,D_2(q) + O(D_2^2),$$
 
-with a(q) depending on gauge and parametrisation (Step 2). The product vanishes at the zero q₀ of D₂ **only if** a(q) is finite there. The review's counterexample, a ∝ 1/D₂, gives a finite non-zero product, and it is not excluded: the loop a(q) closes uses the inverse dressed Hessian, which carries 1/D₂. Also not shown here: (i) this is the first insertion of Tr ln(1 + (JᵀS″J)⁻¹ S′·F″), not the exact finite redefinition; (ii) a stationary background adds S‴·K unless the displacement K vanishes there; (iii) the proper-time cut and unimodular measure must be invariant under the redefinition. **If** all four hold, the zero does not depend on the continuation and the factor 2.3 between rows is an artefact of setting D₂ = 1. **They are not shown, so the spread stands.**
+with a(q) depending on gauge and parametrisation (Step 2). What is needed is D₂(q)a(q) → 0 as q → q₀. A finite a(q) suffices but is not necessary (a ∝ log|D₂| diverges, yet the product vanishes). A compensating pole, a ∝ 1/D₂, gives a finite non-zero product and is not excluded: the loop a(q) closes uses the inverse dressed Hessian, which carries 1/D₂. The limit would keep the original zero; it would not show that the redefined kernel has no new zeros. Also unshown: (i) this is the first insertion of Tr ln(1 + (JᵀS″J)⁻¹ S′·F″), not the exact finite redefinition; (ii) a stationary background adds S‴·K unless the displacement K vanishes there; (iii) the proper-time cut and unimodular measure must be invariant under the redefinition. **If** all four hold, the zero is continuation-independent and the factor 2.3 between rows comes from setting D₂ = 1. **Unshown, so the spread stands.**
 5. **What this leaves.** The rows of submission 883 and task 3420 remain alternatives (Result 3). The linear row (x₂ = c = 0), with no ambiguous term of this kind, is the reference, not a selection: a zero below 1/ℓ for 70 hidden scalars (q = 0.95), none for 72 or more, or for ξ below −2.25; with the dressing of task 3420, 96 (momentum cut) or 91 (proper-time cut). It has its own uncomputed part, the cubic vertices of the induced action (Step 3).
 6. **One ambiguity would survive in any case.** The curvature-free term b₃g_μν ε^μν/ℓ² changes ℓ, moving g(0) and the zero together with Q₀²G fixed; the unimodular integral removes it (point 3).
 
@@ -99,16 +99,17 @@ def zero(Ns, xi, row, weight):                           # weight: 0 = x2 term a
         if d2 <= 0: return q
 z = [zero(74, 0, r, 0) for r in (0, 1, 2)]
 assert abs(z[0] - 0.946) < 0.004 and abs(z[1] - 0.546) < 0.004 and abs(z[2] - 0.227) < 0.004   # submission 883's zeros
-assert zero(74, 0, 1, 2) == z[0] and zero(74, 0, 2, 2) == z[0]                                 # IF a(q) regular: one zero for all rows
+assert zero(74, 0, 1, 2) == z[0] and zero(74, 0, 2, 2) == z[0]                                 # IF D2*a -> 0 (e.g. a regular): original zero kept
 d2s = [1e-2, 1e-4, 1e-6]                                                                       # review's counterexample: a = k / D2
 assert all(abs(d * (0.7 / d) - 0.7) < 1e-12 for d in d2s)                                      # product stays 0.7, not 0
+import math; assert abs(d2s[-1] * math.log(d2s[-1])) < 1e-4                                # a = log|D2| diverges, product -> 0
 assert zero(4 + 72, 0, 0, 0) is None and zero(4 + 71, 0, 0, 0) is not None
 assert zero(4, -2.25, 0, 0) is None and zero(4, -2.2, 0, 0) is not None
 ```
 
 ## What it changes
 
-- **Submission 883**: its row labels need two corrections (the "exponential" row is not the exponential parametrisation of the full metric, whose value is 102), and its Result on the direction of the effect holds only for c = 0. There is no on-shell value of the kernel itself; the zero has one only under the conditions of Result 4.
+- **Submission 883**: two row labels need correcting (the exponential parametrisation of the full metric gives 102), and its direction of the effect holds only for c = 0. The kernel has no on-shell value; the zero has one only under Result 4's conditions.
 - **Task 3420** and **prediction 1**: unchanged; Result 4 says what would remove the spread.
 - **Kill condition 2**: the dependence at the zero is small only under Result 4's conditions.
 - `susy-content-condition` (submission 889), Step 5: unchanged.
@@ -118,7 +119,7 @@ assert zero(4, -2.25, 0, 0) is None and zero(4, -2.2, 0, 0) is not None
 
 - Ohta, Percacci & Pereira [3] expand about a maximally symmetric background [3, Sec. 3.1], where the Weyl tensor vanishes: not usable.
 - arXiv:2105.13886: first order in curvature only.
-- Not done: a(q) and its regularity at the zero, and conditions (i) to (iii) of Result 4; the cubic vertices; a wider search for a unimodular computation in the exponential parametrisation on a general background (none among these four papers).
+- Not done: a(q) and whether D₂a → 0 at the zero, whether new zeros appear, and conditions (i) to (iii) of Result 4; the cubic vertices; a unimodular computation in the exponential parametrisation on a general background (none in these four papers).
 - [2]'s on-shell Euler coefficient is 119/90, not 53/45 [2, Eq. 3.45]; not looked into, and not in the table.
 
 ## Sources
