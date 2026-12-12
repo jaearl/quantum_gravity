@@ -1692,6 +1692,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/gravitational-entanglement/partial/allowed-departure-and-runs.md",
+   "path": "problems/gravitational-entanglement/partial/allowed-departure-and-runs.md",
+   "label": "How large a departure from the Newtonian phase is still allowed in the two-mass experiment, what Casimir–Polder adds, and how many runs it would take to see either",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/gravitational-entanglement/partial/departure-from-newtonian-rate.md",
    "path": "problems/gravitational-entanglement/partial/departure-from-newtonian-rate.md",
    "label": "How far a quantised-gravity prediction can depart from the Newtonian rate in the two-mass experiment",
@@ -4321,9 +4327,9 @@
   },
   {
    "id": "paper:1707.06050",
-   "label": "",
+   "label": "Bose, Mazumdar, Morley, Ulbricht, Toroš, Paternostro, Geraci, Barker, Kim & Milburn 2017, \"A Spin Entanglement Witness for Quantum Gravity\", Phys. Rev. Lett. 11",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:1707.08851",
@@ -5516,6 +5522,12 @@
    "opened": true
   },
   {
+   "id": "paper:2307.07536",
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:2307.13099",
    "label": "Ray et al. 2024, Phys. Rev. D 110, 122001",
    "kind": "paper",
@@ -6021,6 +6033,12 @@
    "kind": "paper",
    "opened": true,
    "note": "sources/notes/2604.05641.md"
+  },
+  {
+   "id": "paper:2604.22593",
+   "label": "",
+   "kind": "paper",
+   "opened": false
   },
   {
    "id": "paper:2604.25918",
@@ -24659,6 +24677,31 @@
    "from": "file:problems/cdt-two-mass-force/partial/free-particle-controls.md",
    "rel": "refers",
    "to": "proposal:cdt-newton-binding"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/allowed-departure-and-runs.md",
+   "rel": "cites",
+   "to": "paper:1707.06050"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/allowed-departure-and-runs.md",
+   "rel": "cites",
+   "to": "paper:2002.11761"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/allowed-departure-and-runs.md",
+   "rel": "mentions",
+   "to": "paper:2307.07536"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/allowed-departure-and-runs.md",
+   "rel": "mentions",
+   "to": "paper:2604.22593"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/allowed-departure-and-runs.md",
+   "rel": "refers",
+   "to": "test:inverse-square-short-range"
   },
   {
    "from": "file:problems/gravitational-entanglement/partial/departure-from-newtonian-rate.md",
