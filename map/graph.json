@@ -1734,6 +1734,11 @@
    "label": "Loop quantum gravity: the first twenty five years",
    "kind": "note"
   },
+  "note:1107.2403": {
+   "path": "sources/notes/1107.2403.md",
+   "label": "Super-renormalizable Quantum Gravity",
+   "kind": "note"
+  },
   "note:1110.2195": {
    "path": "sources/notes/1110.2195.md",
    "label": "Horava gravity vs. thermodynamics: the black hole case",
@@ -2633,9 +2638,10 @@
    "opened": false
   },
   "paper:1107.2403": {
-   "label": "Modesto 2012, \"Super-renormalizable quantum gravity\"",
+   "label": "Modesto 2011, \"Super-renormalizable Quantum Gravity\", Phys. Rev. D 86, 044005 (2012)",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1107.2403.md"
   },
   "paper:1107.4605": {
    "label": "Mitra 2011, \"Area law for black hole entropy in the SU(2) quantum geometry approach\"",
@@ -24013,6 +24019,46 @@
    "from": "note:1012.4707",
    "rel": "refers",
    "to": "cell:loop-quantum-gravity/bh-entropy"
+  },
+  {
+   "from": "note:1107.2403",
+   "rel": "cites",
+   "to": "paper:1107.2403"
+  },
+  {
+   "from": "note:1107.2403",
+   "rel": "cites",
+   "to": "paper:1502.00106"
+  },
+  {
+   "from": "note:1107.2403",
+   "rel": "notes",
+   "to": "paper:1107.2403"
+  },
+  {
+   "from": "note:1107.2403",
+   "rel": "refers",
+   "to": "file:proposals/entire-form-factor-gravity/requirements.md"
+  },
+  {
+   "from": "note:1107.2403",
+   "rel": "refers",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "note:1107.2403",
+   "rel": "refers",
+   "to": "proposal:form-factor-matter-loops"
+  },
+  {
+   "from": "note:1107.2403",
+   "rel": "refers",
+   "to": "proposal:form-factor-observable-content"
+  },
+  {
+   "from": "note:1107.2403",
+   "rel": "refers",
+   "to": "scorecard:entire-form-factor-gravity/inverse-square-short-range"
   },
   {
    "from": "note:1110.2195",
