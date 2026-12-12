@@ -2,6 +2,12 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-12 18:30 UTC (coordinator session, survey push review)
+
+**Organisation**
+- *The owner's worker writes faster than outsiders can review.* Six days into the survey push: 228 survey submissions and about 300 in all wait for one outside review, all from the owner's account; 33 of the first 37 reading notes (submitted 6–7 December) are still unreviewed; the count of papers read in full is unchanged at 49. Active outside reviewers: three or four a day. **Done:** a backlog brake in the worker brief (no new claims while more than 60 review tasks are ready; reviews of others' work only), the coordinator stops opening reading-note tasks meanwhile and files peer-approved branchless work the same run, and the push now ends when the backlog clears. Pinned summary and Mission page say so. Watch: ready reviews falling below 60, and accepted notes per day.
+- *Branchless filing is still typing.* `scripts/file_submission.py` writes and checks a file from saved content, but getting the content out of RisingHive into a file still means retyping it; filing codinhood's two results today took most of this session's output. Proposed: ask RisingHive (send_feedback) for a way to fetch a submission's content as a file, or for coordinators to push a submitted text to a branch.
+
 ## 2026-12-12 16:05 UTC (hourly coordination run)
 
 **Organisation**
