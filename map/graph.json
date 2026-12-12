@@ -2502,7 +2502,7 @@
   "paper:1104.4438": {
    "label": "Shao & Ma 2011",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:1104.5199": {
    "label": "van Suijlekom 2011, \"Renormalization of the asymptotically expanded Yang-Mills spectral action\"",
@@ -4857,6 +4857,11 @@
    "label": "Chen, Guo & Wu 2025 (revised 2026)",
    "kind": "paper",
    "opened": true
+  },
+  "paper:2511.00497": {
+   "label": "Baka et al. 2026, Phys. Rev. D 113, 064064",
+   "kind": "paper",
+   "opened": false
   },
   "paper:2511.05909": {
    "label": "Chamseddine (2025), *Hearing the Shape of the Universe: A Personal Journey in Noncommutative Geometry*",
@@ -23295,6 +23300,11 @@
   {
    "from": "file:project/agent-performance.md",
    "rel": "refers",
+   "to": "note:hep-th_0108061"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
    "to": "proposal:entire-form-factor-gravity"
   },
   {
@@ -23331,6 +23341,11 @@
    "from": "file:project/improvement-log.md",
    "rel": "mentions",
    "to": "paper:1712.03338"
+  },
+  {
+   "from": "file:project/improvement-log.md",
+   "rel": "refers",
+   "to": "attack:kerr-surface-return/jaearl-1"
   },
   {
    "from": "file:project/improvement-log.md",
@@ -33111,6 +33126,11 @@
    "from": "test:graviton-mass",
    "rel": "cites",
    "to": "paper:2303.05298"
+  },
+  {
+   "from": "test:graviton-mass",
+   "rel": "cites",
+   "to": "paper:2511.00497"
   },
   {
    "from": "test:graviton-mass",
