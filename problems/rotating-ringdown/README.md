@@ -20,6 +20,7 @@ For one named approach or framework, the fundamental quadrupole quasinormal freq
 - The three proposals above.
 - [eft-rotating-modes-published](partial/eft-rotating-modes-published.md): literature; the 220 shift to a/M = 0.7 is published for the general higher-derivative correction, with a data bound near 35 km; not tied to a named approach.
 - [scalar-220-direct](partial/scalar-220-direct.md): special case; the ℓ = m = 2 test-scalar mode computed directly on the rotating Hayward and Bonanno–Reuter model metrics to a/M = 0.75 (solver checked against Leaver and a published table); the light-ring estimate overstates the frequency shift by 22–24% at a/M = 0.68. Not the gravitational mode.
+- [axial-220-no-spin](partial/axial-220-no-spin.md): special case; the axial gravitational ℓ = 2 tone on the Hayward and Bonanno–Reuter metrics without spin (solver checked against Bolokhov & Skvortsova 2025 to 10⁻⁵): its frequency shift is 1.13 and 1.11 times the scalar one at every deformation, and the light ring is 15% low. The rotating gravitational mode is still open.
 
 ## How to contribute
 The rotating metric of one approach (or a proof that it isn't unique); a numerical quasinormal-mode calculation for a given metric; an attack on an existing estimate.
