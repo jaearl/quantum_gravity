@@ -32704,11 +32704,6 @@
    "to": "number:one-loop-scalar-coefficient"
   },
   {
-   "from": "synthesis:requirements",
-   "rel": "refers",
-   "to": "test:gw-speed"
-  },
-  {
    "from": "synthesis:tensor-modes",
    "rel": "on",
    "to": "test:tensor-modes"
