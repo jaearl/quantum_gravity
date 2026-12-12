@@ -1458,6 +1458,12 @@
    "kind": "development"
   },
   {
+   "id": "development:zero-action-gravity/edge-sector-long-paper",
+   "path": "proposals/zero-action-gravity/development/edge-sector-long-paper.md",
+   "label": "zero-action-gravity: in Donnelly and Wall's long paper the vector's contact term does not depend on the boost period; the constant-flux sector beside it does",
+   "kind": "development"
+  },
+  {
    "id": "development:zero-action-gravity/evaporation-rate",
    "path": "proposals/zero-action-gravity/development/evaporation-rate.md",
    "label": "zero-action-gravity: how fast a black hole evaporates with the framework's light content",
@@ -3820,7 +3826,7 @@
   },
   {
    "id": "paper:1506.05792",
-   "label": "Donnelly & Wall 2016",
+   "label": "Donnelly & Wall 2016, \"Geometric entropy and edge modes of the electromagnetic field\"",
    "kind": "paper",
    "opened": true
   },
@@ -8215,6 +8221,33 @@
    "path": "proposals/zero-action-gravity/development/decoupling.md",
    "section": "What was tried and not done",
    "text": "The project checker was not run; the block runs in my own script. The numerical comparison of Step 2 with the complex formulas is in my script, not in the block (it needs complex logarithms)."
+  },
+  {
+   "id": "question:development:zero-action-gravity/edge-sector-long-paper#1",
+   "label": "Assumed: the conical angle β of [1] and the inverse temperature of [2] are the same variable up to β_H/2π; a product geometry's result carries over to a blac...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/edge-sector-long-paper.md",
+   "section": "What was assumed, and not done",
+   "text": "Assumed: the conical angle β of [1] and the inverse temperature of [2] are the same variable up to β_H/2π; a product geometry's result carries over to a black hole's horizon ([1] isolates the contact term only for products); the sectors are independent, as in the width file."
+  },
+  {
+   "id": "question:development:zero-action-gravity/edge-sector-long-paper#2",
+   "label": "Equation numbers of [1] were counted from the TeX source; they may be off by one or two. Labels: conical (1), zeta (15), the unlabelled anomaly formula after...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/edge-sector-long-paper.md",
+   "section": "What was assumed, and not done",
+   "text": "Equation numbers of [1] were counted from the TeX source; they may be off by one or two. Labels: conical (1), zeta (15), the unlabelled anomaly formula after it (16), ZE (36), fullcontact (38), ZDN (52), goal (58), action (72), measure (80), Zedge-unscaled (81), finaledge (82), Sthermal (86), heatkernel (99)."
+  },
+  {
+   "id": "question:development:zero-action-gravity/edge-sector-long-paper#3",
+   "label": "Not done: the size of Z_E's variance for a horizon; the metric's sector; the non-abelian edge term; which reading of the Higgs charge holds.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/edge-sector-long-paper.md",
+   "section": "What was assumed, and not done",
+   "text": "Not done: the size of Z_E's variance for a horizon; the metric's sector; the non-abelian edge term; which reading of the Higgs charge holds."
   },
   {
    "id": "question:development:zero-action-gravity/evaporation-rate#1",
@@ -21716,6 +21749,11 @@
   {
    "from": "development:zero-action-gravity/cone-nonminimal-width",
    "rel": "bears-on",
+   "to": "development:zero-action-gravity/edge-sector-long-paper"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-nonminimal-width",
+   "rel": "bears-on",
    "to": "development:zero-action-gravity/horizon-energy-width"
   },
   {
@@ -22047,6 +22085,71 @@
    "from": "development:zero-action-gravity/decoupling",
    "rel": "refers",
    "to": "test:newton-quantum-correction"
+  },
+  {
+   "from": "development:zero-action-gravity/edge-sector-long-paper",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/horizon-energy-width"
+  },
+  {
+   "from": "development:zero-action-gravity/edge-sector-long-paper",
+   "rel": "bears-on",
+   "to": "requirement:1"
+  },
+  {
+   "from": "development:zero-action-gravity/edge-sector-long-paper",
+   "rel": "bears-on",
+   "to": "requirement:3"
+  },
+  {
+   "from": "development:zero-action-gravity/edge-sector-long-paper",
+   "rel": "bears-on",
+   "to": "requirement:7"
+  },
+  {
+   "from": "development:zero-action-gravity/edge-sector-long-paper",
+   "rel": "cites",
+   "to": "paper:1506.05792"
+  },
+  {
+   "from": "development:zero-action-gravity/edge-sector-long-paper",
+   "rel": "cites",
+   "to": "paper:hep-th/9703178"
+  },
+  {
+   "from": "development:zero-action-gravity/edge-sector-long-paper",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/edge-sector-long-paper",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/edge-sector-long-paper#1"
+  },
+  {
+   "from": "development:zero-action-gravity/edge-sector-long-paper",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/edge-sector-long-paper#2"
+  },
+  {
+   "from": "development:zero-action-gravity/edge-sector-long-paper",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/edge-sector-long-paper#3"
+  },
+  {
+   "from": "development:zero-action-gravity/edge-sector-long-paper",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/cone-metric-share"
+  },
+  {
+   "from": "development:zero-action-gravity/edge-sector-long-paper",
+   "rel": "refers",
+   "to": "proposal:horizon-states-induced"
+  },
+  {
+   "from": "development:zero-action-gravity/edge-sector-long-paper",
+   "rel": "refers",
+   "to": "test:bh-entropy"
   },
   {
    "from": "development:zero-action-gravity/evaporation-rate",
@@ -22667,6 +22770,11 @@
    "from": "development:zero-action-gravity/horizon-energy-width",
    "rel": "refers",
    "to": "test:bh-entropy"
+  },
+  {
+   "from": "development:zero-action-gravity/horizon-lattice",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/edge-sector-long-paper"
   },
   {
    "from": "development:zero-action-gravity/horizon-lattice",
@@ -28610,6 +28718,21 @@
   },
   {
    "from": "question:development:zero-action-gravity/decoupling#5",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/edge-sector-long-paper#1",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/edge-sector-long-paper#2",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/edge-sector-long-paper#3",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
   },
