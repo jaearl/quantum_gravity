@@ -18,7 +18,8 @@
    "unit": "µm",
    "status": "measurement, 95% confidence",
    "source": "constraints/inverse-square-short-range.md",
-   "patterns": ["λ\\s*(?:<|≤)\\s*(?P<v>NUM)\\s*[µμ]m"]
+   "patterns": ["λ\\s*(?:<|≤)\\s*(?P<v>NUM)\\s*[µμ]m"],
+   "historical": {"48": "Tan et al. 2020 (HUST), PRL 124, 051301: the independent group's bound at |alpha| = 1, cited beside 38.6 after challenge 2023"}
   },
   {
    "id": "tensor-to-scalar-bound",
@@ -119,6 +120,15 @@
    "files": "proposals/zero-action-gravity/",
    "patterns": ["(?P<v>\\d+) to (?P<w>\\d+) hidden"],
    "historical": {"51": "development/smooth-cutoff.md: lower end of the range with ℓ defined through G and the smooth weight", "70": "development/smooth-cutoff.md: upper end of that range, and the 70-scalar content of hidden-scalars.md", "72": "development/metric-form-factor.md: lower end with the metric's own Weyl kernel, over four off-shell continuations", "174": "development/metric-form-factor.md: upper end of that range"}
+  },
+  {
+   "id": "sen-c-local-pure-gravity",
+   "name": "Sen's local coefficient C_local for pure gravity in four dimensions (212/45); the Schwarzschild entropy's ln a coefficient is C_local - k by ensemble",
+   "values": [212],
+   "unit": "/45",
+   "status": "reviewed (Sen 2012, arXiv:1205.0971, Eq. 1.2)",
+   "source": "sources/notes/1205.0971.md",
+   "patterns": ["(?<![\\d.])(?P<v>212)\\s*/\\s*45\\b"]
   }
  ]
 }
