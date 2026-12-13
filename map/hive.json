@@ -1824,6 +1824,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/separating-observable/partial/fakeon-window-lower-edge.md",
+   "path": "problems/separating-observable/partial/fakeon-window-lower-edge.md",
+   "label": "The tensor-ratio separator's lower edge at next order: ρ = 0.109, and 0.160 under the source's stricter bound m_χ ≥ 0.312 m_φ",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/separating-observable/partial/horava-against-gr-limit.md",
    "path": "problems/separating-observable/partial/horava-against-gr-limit.md",
    "label": "Hořava gravity against approaches with the general-relativity limit: every low-energy difference has an allowed range that reaches zero",
@@ -5708,6 +5714,12 @@
    "opened": true
   },
   {
+   "id": "paper:2309.01835",
+   "label": "De Felice, Kawaguchi, Mizui & Tsujikawa 2023, \"Starobinsky inflation with a quadratic Weyl tensor\"",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:2309.05535",
    "label": "Li & Wu 2023 (revised 2024), \"Gravitational waves with generalized holonomy corrections\"",
    "kind": "paper",
@@ -6012,6 +6024,12 @@
   {
    "id": "paper:2506.04311",
    "label": "Antonini, Chen, Maxfield & Penington 2025, \"An apologia for islands\"",
+   "kind": "paper",
+   "opened": false
+  },
+  {
+   "id": "paper:2506.10081",
+   "label": "Bianchi & Gamonal 2025, \"Precision predictions of Starobinsky inflation with self-consistent Weyl-squared corrections\"",
    "kind": "paper",
    "opened": false
   },
@@ -25407,6 +25425,36 @@
    "from": "file:problems/rotating-ringdown/partial/scalar-220-direct.md",
    "rel": "cites",
    "to": "paper:2504.21460"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/fakeon-window-lower-edge.md",
+   "rel": "cites",
+   "to": "paper:2005.10293"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/fakeon-window-lower-edge.md",
+   "rel": "cites",
+   "to": "paper:2309.01835"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/fakeon-window-lower-edge.md",
+   "rel": "cites",
+   "to": "paper:2506.10081"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/fakeon-window-lower-edge.md",
+   "rel": "refers",
+   "to": "development:quadratic-gravity-fakeon/inflation-spectra"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/fakeon-window-lower-edge.md",
+   "rel": "refers",
+   "to": "proposal:tensor-ratio-separator"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/fakeon-window-lower-edge.md",
+   "rel": "uses",
+   "to": "number:tensor-to-scalar-bound"
   },
   {
    "from": "file:problems/separating-observable/partial/horava-against-gr-limit.md",
