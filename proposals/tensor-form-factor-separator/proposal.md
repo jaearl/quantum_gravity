@@ -16,7 +16,7 @@ Planned experiments reach none of the three cleanly; the note says what would.
 
 ## Assumptions
 1. Inflation by the R² scalar in both frameworks, n_s − 1 = −2/N. For the form-factor framework this adds the one scalar zero that [3, Eqs. 34, 35] allows; its rule a = c is given up. **Assumed.**
-2. Rule 2 of `entire-form-factor-gravity` stated on the background, so that the tensor operator is (□ − R̄/6)·e^{H(□/M²)} (board post 2760, D3). **Assumed**; [1, Eq. 5.15] makes another choice, e^{H₂(□ − 2R̄/3)}, which moves M by √3.
+2. Rule 2 of `entire-form-factor-gravity` stated on the background, so that the tensor operator is (□ − R̄/6)·e^{H(□/M²)} (board post 2760, D3). **Assumed**; [1, Eq. 5.15] prints e^{H₂(□ − 2R̄/3)}, but its Eqs. 5.12 and 5.14 give 𝒫(□̄) = e^{H₂(□̄ − R̄/3)}; with the framework's even H this samples the same |argument| at the pole as this assumption and leaves M unchanged, while the printed form would move M by √3 (source check, task 4174, submission 2124).
 3. The power-law form factor, H(z) = ½Ein(z⁸) [`form-factor-matter-loops`, Step 5]. **From the framework.**
 4. Tilt 0.9649 ± 0.0042, amplitude 2.099 × 10⁻⁹ (Planck).
 
@@ -89,7 +89,7 @@ assert abs((0.003 / 5) / (rS / 9) - 1.46) < 0.01                         # CMB-S
 - Not checked: the scalar spectrum with the form factor ([1] finds it unchanged); assumption 2's alternative; F3's coefficient against [2].
 
 ## How it differs from existing work
-[1, 2] give r with a free function ω and say any r below the bound is possible. Fixing ω to the framework's form factor, the table, the comparison with the fakeon window and the reading of a B-mode detection as a floor on M are this note's.
+[1, 2] give r with a function ω; [1] says the factor can be smaller or greater than 1 and that ω is fixed by other conditions once the form factors are chosen [1, text after Eq. 6.1]. Fixing ω to the framework's form factor, the table, the comparison with the fakeon window and the reading of a B-mode detection as a floor on M are this note's.
 
 ## What it predicts
 1. Form factor: ρ ≤ 1; ρ between 0.9 and 0.01 only for 3.6 < M/m < 6.8.
