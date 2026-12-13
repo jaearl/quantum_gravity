@@ -1449,6 +1449,11 @@
    "label": "How large a departure from the Newtonian phase is still allowed in the two-mass experiment, what Casimir–Polder adds, and how many runs it would take to see either",
    "kind": "file"
   },
+  "file:problems/gravitational-entanglement/partial/classical-models-that-entangle.md": {
+   "path": "problems/gravitational-entanglement/partial/classical-models-that-entangle.md",
+   "label": "Diósi–Penrose dynamics entangles two masses; whether that is classical gravity entangling is disputed. In the Bose et al. setup it needs σ > 0.52 mm and gives at most 1/690 of the linearised-gravity signal in 2.5 s",
+   "kind": "file"
+  },
   "file:problems/gravitational-entanglement/partial/departure-from-newtonian-rate.md": {
    "path": "problems/gravitational-entanglement/partial/departure-from-newtonian-rate.md",
    "label": "How far a quantised-gravity prediction can depart from the Newtonian rate in the two-mass experiment",
@@ -4951,6 +4956,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:2411.02287": {
+   "label": "Trillo & Navascués 2025, \"The Diósi-Penrose model of classical gravity predicts gravitationally induced entanglement\", Phys. Rev. D 111, L121101",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:2411.02330": {
    "label": "Ambjørn, Gizbert-Studnicki, Görlich & Németh 2024, \"IR and UV limits of CDT and their relations to FRG\"",
    "kind": "paper",
@@ -4993,6 +5003,11 @@
   },
   "paper:2503.15181": {
    "label": "Same authors 2025, \"Noncommutative Quasinormal Modes and the Violation of Isospectrality\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:2503.19774": {
+   "label": "Feng, Vedral & Marletto 2025, \"Collapse-based models for gravity do not violate the entanglement-based witness of non-classicality\"",
    "kind": "paper",
    "opened": true
   },
@@ -5086,6 +5101,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:2510.20991": {
+   "label": "Struyve 2025, \"Absence of gravitationally induced entanglement in certain semi-classical theories of gravity\"",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:2510.23808": {
    "label": "Assant, Eichhorn & Knorr 2025 (revised 2026), \"Towards theory constraints on ultralight dark matter from quantum gravity\"",
    "kind": "paper",
@@ -5101,8 +5121,23 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:2511.00852": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
+  "paper:2511.02683": {
+   "label": "Di Biagio 2025, \"Gravity-induced entanglement is not a theory-independent witness of nonclassicality of the gravitational field\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:2511.05909": {
    "label": "Chamseddine (2025), *Hearing the Shape of the Universe: A Personal Journey in Noncommutative Geometry*",
+   "kind": "paper",
+   "opened": false
+  },
+  "paper:2511.07348": {
+   "label": "",
    "kind": "paper",
    "opened": false
   },
@@ -5113,6 +5148,11 @@
   },
   "paper:2512.10613": {
    "label": "Balkenhol et al. 2025, Open Journal of Astrophysics",
+   "kind": "paper",
+   "opened": false
+  },
+  "paper:2512.13675": {
+   "label": "",
    "kind": "paper",
    "opened": false
   },
@@ -5172,6 +5212,11 @@
    "opened": true,
    "note": "sources/notes/2604.05641.md"
   },
+  "paper:2604.16276": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:2604.22593": {
    "label": "",
    "kind": "paper",
@@ -5213,6 +5258,11 @@
    "label": "Koch, Laporte & Saueressig 2026",
    "kind": "paper",
    "opened": true
+  },
+  "paper:2607.03429": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
   },
   "paper:2607.10199": {
    "label": "Batic, Dutykh & Scardigli 2026",
@@ -23001,6 +23051,56 @@
    "to": "test:inverse-square-short-range"
   },
   {
+   "from": "file:problems/gravitational-entanglement/partial/classical-models-that-entangle.md",
+   "rel": "cites",
+   "to": "paper:1803.09124"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/classical-models-that-entangle.md",
+   "rel": "cites",
+   "to": "paper:2411.02287"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/classical-models-that-entangle.md",
+   "rel": "cites",
+   "to": "paper:2503.19774"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/classical-models-that-entangle.md",
+   "rel": "cites",
+   "to": "paper:2510.20991"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/classical-models-that-entangle.md",
+   "rel": "cites",
+   "to": "paper:2511.02683"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/classical-models-that-entangle.md",
+   "rel": "mentions",
+   "to": "paper:2511.00852"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/classical-models-that-entangle.md",
+   "rel": "mentions",
+   "to": "paper:2511.07348"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/classical-models-that-entangle.md",
+   "rel": "mentions",
+   "to": "paper:2512.13675"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/classical-models-that-entangle.md",
+   "rel": "mentions",
+   "to": "paper:2604.16276"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/classical-models-that-entangle.md",
+   "rel": "mentions",
+   "to": "paper:2607.03429"
+  },
+  {
    "from": "file:problems/gravitational-entanglement/partial/departure-from-newtonian-rate.md",
    "rel": "cites",
    "to": "paper:1907.01568"
@@ -23069,6 +23169,36 @@
    "from": "file:problems/gravitational-entanglement/partial/who-predicts-what.md",
    "rel": "cites",
    "to": "paper:2203.01982"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/who-predicts-what.md",
+   "rel": "mentions",
+   "to": "paper:2411.02287"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/who-predicts-what.md",
+   "rel": "mentions",
+   "to": "paper:2503.19774"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/who-predicts-what.md",
+   "rel": "mentions",
+   "to": "paper:2510.20991"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/who-predicts-what.md",
+   "rel": "mentions",
+   "to": "paper:2511.00852"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/who-predicts-what.md",
+   "rel": "mentions",
+   "to": "paper:2511.02683"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/who-predicts-what.md",
+   "rel": "mentions",
+   "to": "paper:2511.07348"
   },
   {
    "from": "file:problems/log-correction/partial/extremal-kerr-and-kerr-cft.md",
