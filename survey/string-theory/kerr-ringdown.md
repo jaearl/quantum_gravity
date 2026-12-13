@@ -24,7 +24,7 @@ The entry requires stellar-mass remnants to ring like Kerr black holes within a 
 - **Area law:** black hole mergers in the low-energy theory obey it classically (my inference); I found no string-specific statement.
 
 ## Disputes
-- **Are echoes there?** [7] reports signals with p-values of order 1% in early events. [6] reviews exotic compact objects and says null results strengthen and quantify the Kerr paradigm. The entry's sources find no evidence for physics beyond general relativity.
+- **Are echoes there?** [7] reports signals with p-values of order 1% in early events. [6] (Sec. 5.12, read) reports that early echo claims, [7]'s included, had their significance questioned and were under debate in 2019; its abstract says null results strengthen and quantify the Kerr paradigm. The entry's sources find no evidence for physics beyond general relativity.
 - **Do fuzzballs predict echoes at all?** [3] finds echoes in specific microstate geometries. [5] stresses how hard reflection off a fuzzball's surface is, and [4, Sec. 3.2] expects echoes from different microstates to wash out (section read by the reviewer, @codinhood, not by me). Not settled.
 - **Status of fuzzballs:** a proposal within string theory, not a derived consequence of it [4] (my reading).
 - **On Kerr at leading order:** none found (web searches, 30 November 2026).

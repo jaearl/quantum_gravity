@@ -10,7 +10,7 @@ Hold the exterior and merger excitation fixed and change only an inner boundary.
 
 ## Assumptions
 
-Use a vacuum Kerr exterior, dimensionless spin 0.68, negligible cosmological redshift, mass 60–70 solar masses. Truncate it at a stationary surface of constant Boyer–Lindquist radius one Planck length from the would-be horizon. "One Planck length" is read in two ways, and both are carried: (a) proper length along an equatorial constant-time radial slice, the convention of [M, Eqs. 3, 4]; (b) one Planck time of proper time before the horizon for equatorial infall from rest at infinity with zero angular momentum. The placement, any reflectivity and the absence of independently excited surface radiation are model assumptions. No rotating quantum-gravity solution or material stress tensor is derived. Compare retarded responses to the same disturbance near the exterior potential barrier.
+Use a vacuum Kerr exterior, dimensionless spin 0.68, negligible cosmological redshift, mass 60–70 solar masses. Truncate it at a stationary surface of constant Boyer–Lindquist radius one Planck length from the would-be horizon. "One Planck length" is read in two ways, and both are carried: (a) proper length along an equatorial constant-time radial slice (our choice; [M, Eqs. 3, 4] and [A] use the rotation axis, which gives a gap smaller by (1+s)/2); (b) one Planck time of proper time before the horizon for equatorial infall from rest at infinity with zero angular momentum. The placement, any reflectivity and the absence of independently excited surface radiation are model assumptions. No rotating quantum-gravity solution or material stress tensor is derived. Compare retarded responses to the same disturbance near the exterior potential barrier.
 
 ## Mathematical structure
 
@@ -52,7 +52,7 @@ assert abs(1e5*G - 32.0) < 0.1 and abs(2*G*(p/s)*log(4) - 0.00210) < 1e-5
 
 The two readings differ by a factor 2.02, far more than any other input changes the answer. At 65 solar masses the cavity spacing is 3.55 Hz (a) or 7.17 Hz (b) if reflection phases vary slowly; this is a spacing between resonances, not a shift of the prompt 220. Before a reflected disturbance returns, the two retarded waveforms agree for identical exterior data in their common domain of dependence. The full spectrum needs the zeros of the transfer-function denominator. Delay alone fixes neither a complex 220 pole nor an echo amplitude.
 
-All of this is published. [A] prints 0.29559 s for 67.8 solar masses and spin 0.68 [A, Eq. D7] and 0.2925 s [A, Eq. 6]; its own Eqs. 2–5 give 0.2917 s. Reading (a) gives 0.2936 s, within the spread of [A]'s values; the D7 value is about 1.3 % above [A]'s formula for all three of its events, which has not been traced (source check, task 3631). [A] reported tentative evidence (2.5σ) for echoes at these delays; reanalyses found it consistent with noise (Ashton et al. 2016, arXiv:1612.05625; Westerweck et al. 2018, arXiv:1712.09966). The logarithmic dependence is in [A, Sec. II] and [C, Eq. 37]; the gap formula is [M, Eq. 4] on the equator; that the prompt ringdown is that of the black hole while late times see other poles is in [C, Sec. 4.2] and [M, Sec. III].
+All of this is published. [A] prints 0.29559 s for 67.8 solar masses and spin 0.68 [A, Eq. D7] and 0.2925 s [A, Eq. 6]; its own Eqs. 2–5 give 0.2917 s. Reading (a) gives 0.2936 s, within the spread of [A]'s values; the D7 value is about 1.3 % above [A]'s formula for all three of its events, which has not been traced (source check, task 3631). [A] reported tentative evidence (2.5σ) for echoes at these delays; reanalyses found it consistent with noise (Ashton et al. 2016, arXiv:1612.05625; Westerweck et al. 2018, arXiv:1712.09966). The logarithmic dependence is in [A, Sec. II] and [C, Eq. 37]; the gap formula is [M, Eq. 4] (on the axis), adapted to the equator; that the prompt ringdown is that of the black hole while late times see other poles is in [C, Sec. 4.2] and [M, Sec. III].
 
 ## What it has been checked against
 
@@ -62,7 +62,7 @@ All of this is published. [A] prints 0.29559 s for 67.8 solar masses and spin 0.
 - Direct Simpson integration of the tortoise integrand in z = ln(r−p), 2048 panels, agrees with the closed form to 0.6 ns. Forming r = p + d in floating point would lose the surface.
 - GWTC-4.0 [G] reports no evidence for post-merger echoes. That null result gives no bound on the gap without an excitation and reflection model; an arbitrarily weak reflection evades any search.
 
-**Stability.** The corotating frequency is ω − mΩ_H. The m = 2 superradiant threshold mΩ_H/2π is 195 Hz at 65 solar masses. The 220 mode lies 34 % above it at this spin for every mass (ringdown fit, coefficients from memory, source not opened), so the prompt mode is outside the band. The cavity is not: in (a) about 54 m = 2 resonances lie below the threshold. For |ℛ| ≈ 1 these grow, since growth needs |ℛ ℛ_BH| > 1 [M, Sec. III.3, Eqs. 37, 38]; [M] quotes a growth time of order 10⁵ M or longer at χ = 0.5, which is 32 s here. So a perfectly reflecting surface at this spin is not a stationary endpoint, and the model is restricted to |ℛ ℛ_BH| < 1 in the band. The growth time at χ = 0.68 was not computed.
+**Stability.** The corotating frequency is ω − mΩ_H. The m = 2 superradiant threshold mΩ_H/2π is 195 Hz at 65 solar masses. The 220 mode lies 34 % above it at this spin for every mass (ringdown fit, coefficients from memory, source not opened), so the prompt mode is outside the band. The cavity is not: in (a) about 54 m = 2 resonances lie below the threshold. For |ℛ| ≈ 1 these grow, since growth needs |ℛ ℛ_BH| > 1 [M, Sec. III.3, Eqs. 37, 38]; [M] quotes a growth time of order 10⁵ M or longer at χ = 0.5, which is 32 s here. So a perfectly reflecting surface at this spin is not a stationary endpoint, and the model is restricted to |ℛ ℛ_BH| < 1 in the band. [M, Sec. V] adds that |ℛ| = 1 objects are also excluded by the absence of the stochastic background their instability would produce (LIGO O1; Barausse et al. 2018, not opened here). The growth time at χ = 0.68 was not computed here; [C, Sec. 4.4.1, Eq. 77] gives an estimate at χ = 0.7, about 2 × 10³ to 1 × 10⁴ s at 65 solar masses for gaps in its stated range.
 
 ## How it differs from existing approaches
 
@@ -79,6 +79,6 @@ Author's corrections (the two attacks filed from this account were withdrawn as 
 ## Sources
 
 - [A] Abedi, Dykaar & Afshordi 2016, arXiv:1612.00266, abstract, Sec. II, Eqs. 6, D7. **Opened** in part.
-- [C] Cardoso & Pani 2019, arXiv:1904.05363, Sec. 4.2, Eqs. 30, 37. **Opened** in part.
+- [C] Cardoso & Pani 2019, arXiv:1904.05363, Secs. 4.1, 4.2, 4.3.2, 4.4.1, Eqs. 30, 37, 74, 77. **Opened** in part.
 - [M] Maggio, Testa, Bhagwat & Pani 2019, arXiv:1907.03091, Secs. II–III, Eqs. 3, 4, 7, 8, 18, 37, 38. **Opened** in part.
 - [G] LIGO–Virgo–KAGRA, GWTC-4.0 tests of general relativity, arXiv:2603.19021. Cited by revision 1; not re-opened for this revision.

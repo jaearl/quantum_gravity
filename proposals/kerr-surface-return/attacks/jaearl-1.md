@@ -18,7 +18,7 @@
 - **The logarithm.** [A, Sec. I, before Eq. 1]: the time "is only logarithmically dependent on its distance from the event horizon", so "an order of magnitude change in this distance only affects the time of the echoes at 2−3% level". The note's formula gives 2.5 % for a tenfold change of the proper gap (block). [C, Eq. 37]: "τ_echo ∼ 4M |log ε|". (The note cites [A, Sec. II]; the sentence is in Sec. I.)
 - **The cavity spacing.** [C, Eq. 30].
 - **The prompt ringdown.** [C, Sec. 4.2.2]: "The late-time signal is dominated by the dominant ECO poles, whereas the prompt ringdown is governed by the by the dominant QNMs of the corresponding BH spacetime." [M, Sec. III] says the same of its "first type of poles".
-- **A Planck-length gap.** [A, Eq. 4] and [M, Eq. 3] both fix the surface by proper length from the horizon; [A] sets it to the Planck length, and [M] expects δ "of the order of the Planck length".
+- **A Planck-length gap.** [A, Eq. 4] and [M, Eq. 3] both fix the surface by proper length from the horizon; [A] sets it to the Planck length, and [M, Sec. III.A] expects realistic δ to be "of the order of the Planck length".
 
 ## 2. Two statements about the sources are wrong
 
