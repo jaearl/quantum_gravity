@@ -2268,6 +2268,12 @@
    "kind": "note"
   },
   {
+   "id": "note:hep-th_9401069",
+   "path": "sources/notes/hep-th_9401069.md",
+   "label": "The String Dilaton and a Least Coupling Principle",
+   "kind": "note"
+  },
+  {
    "id": "number:double-pulsar-ratio",
    "label": "Double pulsar orbital decay, observed over predicted",
    "kind": "number",
@@ -5446,7 +5452,7 @@
   },
   {
    "id": "paper:2209.15487",
-   "label": "Touboul et al. (MICROSCOPE) 2022, Phys. Rev. Lett. 129, 121102",
+   "label": "Touboul et al. 2022, \"MICROSCOPE mission: final results of the test of the Equivalence Principle\"",
    "kind": "paper",
    "opened": true
   },
@@ -6943,7 +6949,8 @@
    "id": "paper:hep-th/9401069",
    "label": "Damour & Polyakov 1994, \"The String Dilaton and a Least Coupling Principle\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/hep-th_9401069.md"
   },
   {
    "id": "paper:hep-th/9404187",
@@ -26894,6 +26901,36 @@
    "from": "note:hep-th_0501114",
    "rel": "notes",
    "to": "paper:hep-th/0501114"
+  },
+  {
+   "from": "note:hep-th_9401069",
+   "rel": "cites",
+   "to": "paper:2209.15487"
+  },
+  {
+   "from": "note:hep-th_9401069",
+   "rel": "cites",
+   "to": "paper:hep-th/9401069"
+  },
+  {
+   "from": "note:hep-th_9401069",
+   "rel": "notes",
+   "to": "paper:hep-th/9401069"
+  },
+  {
+   "from": "note:hep-th_9401069",
+   "rel": "refers",
+   "to": "cell:string-theory/equivalence-principle"
+  },
+  {
+   "from": "note:hep-th_9401069",
+   "rel": "refers",
+   "to": "cell:string-theory/gr-limit"
+  },
+  {
+   "from": "note:hep-th_9401069",
+   "rel": "refers",
+   "to": "cell:string-theory/inverse-square-short-range"
   },
   {
    "from": "number:double-pulsar-ratio",
