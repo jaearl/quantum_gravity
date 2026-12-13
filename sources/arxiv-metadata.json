@@ -2030,6 +2030,14 @@
   ],
   "published": "2015-12-08"
  },
+ "1512.06182": {
+  "title": "Entanglement entropy of a Maxwell field on the sphere",
+  "authors": [
+   "Horacio Casini",
+   "Marina Huerta"
+  ],
+  "published": "2015-12-19"
+ },
  "1512.07600": {
   "title": "Superrenormalizable quantum gravity with complex ghosts",
   "authors": [
@@ -3365,6 +3373,16 @@
    "Gwylim Taylor"
   ],
   "published": "2019-09-18"
+ },
+ "1911.00529": {
+  "title": "On the logarithmic coefficient of the entanglement entropy of a Maxwell field",
+  "authors": [
+   "Horacio Casini",
+   "Marina Huerta",
+   "Javier M. Magan",
+   "Diego Pontello"
+  ],
+  "published": "2019-11-01"
  },
  "1911.02967": {
   "title": "A Critique of the Asymptotic Safety Program",

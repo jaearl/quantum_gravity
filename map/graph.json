@@ -1809,6 +1809,11 @@
    "label": "Nonlocal Scalar Quantum Field Theory from Causal Sets",
    "kind": "note"
   },
+  "note:1412.1895": {
+   "path": "sources/notes/1412.1895.md",
+   "label": "Entanglement entropy of electromagnetic edge modes",
+   "kind": "note"
+  },
   "note:1503.00261": {
    "path": "sources/notes/1503.00261.md",
    "label": "Universally Finite Gravitational & Gauge Theories",
@@ -3214,9 +3219,10 @@
    "opened": true
   },
   "paper:1412.1895": {
-   "label": "Donnelly & Wall 2015, \"Entanglement entropy of electromagnetic edge modes\"",
+   "label": "Donnelly & Wall 2014, \"Entanglement entropy of electromagnetic edge modes\", Phys. Rev. Lett. 114, 111603 (2015)",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1412.1895.md"
   },
   "paper:1412.6021": {
    "label": "Burns & Pilaftsis 2015, \"Matter Quantum Corrections to the Graviton Self-Energy and the Newtonian Potential\"",
@@ -3432,6 +3438,11 @@
   },
   "paper:1512.02657": {
    "label": "Avery & Schwab 2015, \"Residual Local Supersymmetry and the Soft Gravitino\"",
+   "kind": "paper",
+   "opened": false
+  },
+  "paper:1512.06182": {
+   "label": "Casini & Huerta 2015, \"Entanglement entropy of a Maxwell field on the sphere\", Phys. Rev. D 93, 105031",
    "kind": "paper",
    "opened": false
   },
@@ -4117,6 +4128,11 @@
    "label": "Barton et al. 2019, \"Horizon Molecules in Causal Set Theory\"",
    "kind": "paper",
    "opened": true
+  },
+  "paper:1911.00529": {
+   "label": "Casini, Huerta, Magán & Pontello 2019, \"On the logarithmic coefficient of the entanglement entropy of a Maxwell field\", Phys. Rev. D 101, 065020",
+   "kind": "paper",
+   "opened": false
   },
   "paper:1911.02967": {
    "label": "Donoghue 2020, \"A Critique of the Asymptotic Safety Program\", Frontiers in Physics 8, 56",
@@ -24471,6 +24487,46 @@
    "from": "note:1411.6513",
    "rel": "notes",
    "to": "paper:1411.6513"
+  },
+  {
+   "from": "note:1412.1895",
+   "rel": "cites",
+   "to": "paper:1412.1895"
+  },
+  {
+   "from": "note:1412.1895",
+   "rel": "cites",
+   "to": "paper:1512.06182"
+  },
+  {
+   "from": "note:1412.1895",
+   "rel": "cites",
+   "to": "paper:1911.00529"
+  },
+  {
+   "from": "note:1412.1895",
+   "rel": "mentions",
+   "to": "paper:1506.05792"
+  },
+  {
+   "from": "note:1412.1895",
+   "rel": "notes",
+   "to": "paper:1412.1895"
+  },
+  {
+   "from": "note:1412.1895",
+   "rel": "refers",
+   "to": "proposal:horizon-states-induced"
+  },
+  {
+   "from": "note:1412.1895",
+   "rel": "refers",
+   "to": "proposal:sector-entropy-positivity"
+  },
+  {
+   "from": "note:1412.1895",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
   },
   {
    "from": "note:1503.00261",
