@@ -1769,6 +1769,11 @@
    "label": "Horava gravity vs. thermodynamics: the black hole case",
    "kind": "note"
   },
+  "note:1110.5249": {
+   "path": "sources/notes/1110.5249.md",
+   "label": "Towards singularity and ghost free theories of gravity",
+   "kind": "note"
+  },
   "note:1205.0971": {
    "path": "sources/notes/1205.0971.md",
    "label": "Logarithmic Corrections to Schwarzschild and Other Non-extremal Black Hole Entropy in Different Dimensions",
@@ -2726,9 +2731,10 @@
    "opened": true
   },
   "paper:1110.5249": {
-   "label": "Biswas, Gerwick, Koivisto & Mazumdar 2012",
+   "label": "T. Biswas, E. Gerwick, T. Koivisto, A. Mazumdar, \"Towards singularity and ghost free theories of gravity\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1110.5249.md"
   },
   "paper:1110.6244": {
    "label": "Surya 2011",
@@ -24313,6 +24319,36 @@
    "from": "note:1110.2195",
    "rel": "refers",
    "to": "cell:horava-lifshitz/hawking-temperature"
+  },
+  {
+   "from": "note:1110.5249",
+   "rel": "cites",
+   "to": "paper:1110.5249"
+  },
+  {
+   "from": "note:1110.5249",
+   "rel": "notes",
+   "to": "paper:1110.5249"
+  },
+  {
+   "from": "note:1110.5249",
+   "rel": "refers",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "note:1110.5249",
+   "rel": "refers",
+   "to": "proposal:form-factor-horizon-entropy"
+  },
+  {
+   "from": "note:1110.5249",
+   "rel": "refers",
+   "to": "proposal:form-factor-matter-loops"
+  },
+  {
+   "from": "note:1110.5249",
+   "rel": "refers",
+   "to": "proposal:form-factor-observable-content"
   },
   {
    "from": "note:1205.0971",
