@@ -18,6 +18,7 @@ For two named approaches (or frameworks in `proposals/`), each gives a number fo
 
 ## Partial results
 - The three proposals above.
+- [fakeon-window-lower-edge](partial/fakeon-window-lower-edge.md): step; the tensor-ratio separator's lower edge at next order: Anselmi–Bianchi–Piva's Eq. 5.29 gives the fakeon factor ρ₀[1 + (3/2)(1 − ρ₀)/N] relative to R² at the same N, so the edge is ρ = 0.109 (N = 50–60), not 1/9; under the source's stricter bound m_χ ≥ 0.312 m_φ (its Eq. 4.15, not adopted there) it is 0.160, and a CMB-S4 null would leave m_χ = 0.312–0.437 m_φ instead of 0.25–0.437.
 - [horava-against-gr-limit](partial/horava-against-gr-limit.md): dead end; each low-energy difference between Hořava gravity and the general-relativity limit has an allowed range reaching zero; the largest left is G_C/G_N − 1 down to −12.5%.
 - [log-coefficient-no-experiment](partial/log-coefficient-no-experiment.md): dead end; the Schwarzschild entropy logarithm differs by 167/45 between the Euclidean number and Sen's reading of loop quantum gravity, but the loop quantum gravity number is disputed inside that approach and the effect is 1% only at 3.8 Planck masses.
 - [rho-beyond-leading-order](partial/rho-beyond-leading-order.md): step; the tensor-ratio separator's kill condition 2 computed: exact mode equations put R² inflation at ρ = 0.957–0.963 for N = 50–60 (not 1), a 4% offset with a 0.007 spread, far below the error on ρ, so the test survives; at the measured tilt the R² ratio is 3.55 × 10⁻³.
