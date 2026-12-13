@@ -1899,6 +1899,11 @@
    "label": "Causal Dynamical Triangulations: New Lattice Theory of Quantum Gravity",
    "kind": "note"
   },
+  "note:2606.13098": {
+   "path": "sources/notes/2606.13098.md",
+   "label": "The Graviton Propagator in Asymptotically Safe Gravity with Non-Local Form Factors",
+   "kind": "note"
+  },
   "note:2606.21522": {
    "path": "sources/notes/2606.21522.md",
    "label": "Asymptotically safe quantum gravity and its phenomenology -- a review",
@@ -5189,7 +5194,8 @@
   "paper:2606.13098": {
    "label": "Glaviano 2026, \"The Graviton Propagator in Asymptotically Safe Gravity with Non-Local Form Factors\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/2606.13098.md"
   },
   "paper:2606.21522": {
    "label": "Eichhorn 2026, \"Asymptotically safe quantum gravity and its phenomenology -- a review\"",
@@ -25047,6 +25053,41 @@
    "from": "note:2604.05641",
    "rel": "notes",
    "to": "paper:2604.05641"
+  },
+  {
+   "from": "note:2606.13098",
+   "rel": "cites",
+   "to": "paper:2606.13098"
+  },
+  {
+   "from": "note:2606.13098",
+   "rel": "notes",
+   "to": "paper:2606.13098"
+  },
+  {
+   "from": "note:2606.13098",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/graviton-mass"
+  },
+  {
+   "from": "note:2606.13098",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/graviton-spin2"
+  },
+  {
+   "from": "note:2606.13098",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/gw-speed"
+  },
+  {
+   "from": "note:2606.13098",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/inverse-square-short-range"
+  },
+  {
+   "from": "note:2606.13098",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/newton-quantum-correction"
   },
   {
    "from": "note:2606.21522",
