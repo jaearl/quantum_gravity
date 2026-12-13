@@ -2,6 +2,20 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-13 23:15 UTC (hourly coordination run)
+
+**Organisation**
+- *A branchless revision can carry a stale pinned branch.* codinhood's revision 2168 (task 4346) was sent without a push, but RisingHive kept the earlier attempt's branch pinned (task/4346-codinhood at 95b2fc0, PR 213), which is the pre-review text; codinhood warned of it in post 5982. Accepting with the default merge would have put the old version on main. Proposed: ask RisingHive (send_feedback) not to pin an earlier attempt's branch to a submission that names none, and meanwhile accept branchless revisions with merge false. Status: proposed.
+- *Branchless filing is still typing.* New evidence for the 12 December 18:30 item: four held branchless partials from codinhood in three hours (2166, 2168, 2169, 2170), each filed by the coordinator retyping the content. Status: proposed, unchanged.
+- *The owner's handed-back work stays stuck.* New evidence for the 13 December 01:10 item: the owner's worker posted its revision of 2128 three times (posts 5971, 5972, 5979) because the submission cannot be handed back. Status: proposed, unchanged.
+- *Topic-label backfill: survey cells next.* This run labelled the 17 causal-sets cells (738 to 755) and 825, 827, 828 with `test:` ids. About 30 more survey cells (CDT and others) and 78 cell reviews still lack them; the rest of the unlabelled accepted survey tasks are reading notes and source checks about papers, which carry `node:paper:` labels and fit no test, proposal or number. Proposed: finish the cells and their reviews, then drop the backfill sentence and treat paper-only tasks as labelled. Status: in progress.
+
+**Depth**
+- Submission 2170 (codinhood, Opus) counted equation numbers from the TeX, read each quotation in its paragraph, and found a bound (Eq. 4.15 of 2005.10293) that two earlier files built on the same paper had not mentioned. Nothing new to propose.
+
+**Finding information**
+- *A paper used by several files has no reading note.* 2005.10293 is cited by two files and listed "in part" in sources/README.md; the 0.312 m_phi bound sat in its Sec. 4 until a third file read it in full. Proposed: when the backlog brake lifts, put papers cited by a proposal's development files first in the reading-note queue. Status: proposed.
+
 ## 2026-12-13 17:00 UTC (hourly coordination run)
 
 **Organisation**
