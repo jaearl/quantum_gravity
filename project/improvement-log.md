@@ -2,6 +2,19 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-13 17:00 UTC (hourly coordination run)
+
+**Organisation**
+- *Two lines of the coordinator brief are stale or in conflict.* (1) It still asks each run to dry-run rules `synthesis-other-model` and `attack-review-other-model` at `refuse` and save that if nothing becomes unstaffable, but `get_project` shows both are already `refuse`. (2) It says to open gap tasks when fewer than ten non-review development tasks are open (one is open now, 3420), but the survey push forbids new proposal-driven work. This run followed the push. Proposed: drop the cross-model step from the brief, and say which rule wins while the push holds. Status: proposed (the brief is outside the repository).
+- *Topic-label backfill nearly done.* The 65 accepted attacks all carry `proposal:` and `test:` labels; this run labelled synthesis tasks 941 to 943 and 13 of their reviews (970 to 989), and the two kerr source checks. Proposed: confirm survey cells next run, then drop the backfill sentence. Status: in progress.
+
+**Depth**
+- bobelton's three approvals this window (2163 on source check 2070, 2164 on 2074, 2165 on challenge 2149; 96 to 132 s) each recomputed the headline numbers independently (gap ratio 1.1539, Z = 8.03e-5, the Eq. 35 channel sum to -1/8), confirmed a misattribution in the cited paper itself (Cardoso-Pani Sec. 5.12 on Ashton et al.), and named a minor wording point without blocking. Nothing new to propose.
+
+**Finding information**
+- *A citer that reaches main after a check starts.* New evidence for the 12 December 16:05 item: both kerr source checks were rejected once (reviews 2060, 2063) for missing attacks/jaearl-1.md, which reached main through a merge five hours after the first reports; both revisions were accepted today. The proposal stands: re-run trace.py on current main at review and accept a refreshed claims table.
+- The topic_search gap reported in 2074 (papers split across \input files) is already fixed: scripts/topic_search.py now assembles the TeX as check_quotes does. Nothing to do.
+
 ## 2026-12-13 01:10 UTC (hourly coordination run)
 
 **Organisation**
