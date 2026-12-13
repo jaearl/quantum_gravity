@@ -1769,6 +1769,11 @@
    "label": "Loop quantum gravity: the first twenty five years",
    "kind": "note"
   },
+  "note:1103.6272": {
+   "path": "sources/notes/1103.6272.md",
+   "label": "Directions in Causal Set Quantum Gravity",
+   "kind": "note"
+  },
   "note:1106.1417": {
    "path": "sources/notes/1106.1417.md",
    "label": "Small Lorentz violations in quantum gravity: do they lead to unacceptably large effects?",
@@ -2623,7 +2628,8 @@
   "paper:1103.6272": {
    "label": "Surya 2011, \"Directions in Causal Set Quantum Gravity\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1103.6272.md"
   },
   "paper:1104.1384": {
    "label": "Miković & Vojinović 2011, \"Effective action and semiclassical limit of spin foam models\", Class. Quant. Grav. 28, 225004",
@@ -24343,6 +24349,31 @@
    "from": "note:1012.4707",
    "rel": "refers",
    "to": "cell:loop-quantum-gravity/bh-entropy"
+  },
+  {
+   "from": "note:1103.6272",
+   "rel": "cites",
+   "to": "paper:1103.6272"
+  },
+  {
+   "from": "note:1103.6272",
+   "rel": "notes",
+   "to": "paper:1103.6272"
+  },
+  {
+   "from": "note:1103.6272",
+   "rel": "refers",
+   "to": "cell:causal-sets/bh-unitarity"
+  },
+  {
+   "from": "note:1103.6272",
+   "rel": "refers",
+   "to": "cell:causal-sets/hawking-temperature"
+  },
+  {
+   "from": "note:1103.6272",
+   "rel": "refers",
+   "to": "cell:causal-sets/two-loop-divergence"
   },
   {
    "from": "note:1106.1417",
