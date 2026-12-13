@@ -1728,6 +1728,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/log-correction/partial/rg-improved-logarithm-sign.md",
+   "path": "problems/log-correction/partial/rg-improved-logarithm-sign.md",
+   "label": "Asymptotic safety's RG-improved logarithm: Clausius' rule gives π times the matching constant (sign set by the one-loop potential used), and the same papers' Euclidean entropy has no logarithm",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/log-correction/partial/sen-coefficient-by-size.md",
    "path": "problems/log-correction/partial/sen-coefficient-by-size.md",
    "label": "Sen's coefficient for pure gravity and for the Standard Model, by the size of the hole",
@@ -6866,7 +6872,7 @@
   },
   {
    "id": "paper:hep-th/0211072",
-   "label": "Bjerrum-Bohr, Donoghue & Holstein 2003, \"Quantum Gravitational Corrections to the Nonrelativistic Scattering Potential of Two Masses\"",
+   "label": "Bjerrum-Bohr, Donoghue & Holstein 2003, \"Quantum Gravitational Corrections to the Nonrelativistic Scattering Potential of Two Masses\", Phys. Rev. D 67, 084033",
    "kind": "paper",
    "opened": true,
    "note": "sources/notes/hep-th_0211072.md"
@@ -25063,6 +25069,41 @@
    "from": "file:problems/log-correction/partial/lqg-values-two-ensembles.md",
    "rel": "cites",
    "to": "paper:gr-qc/0407052"
+  },
+  {
+   "from": "file:problems/log-correction/partial/rg-improved-logarithm-sign.md",
+   "rel": "cites",
+   "to": "paper:1205.0971"
+  },
+  {
+   "from": "file:problems/log-correction/partial/rg-improved-logarithm-sign.md",
+   "rel": "cites",
+   "to": "paper:1212.1821"
+  },
+  {
+   "from": "file:problems/log-correction/partial/rg-improved-logarithm-sign.md",
+   "rel": "cites",
+   "to": "paper:hep-th/0002196"
+  },
+  {
+   "from": "file:problems/log-correction/partial/rg-improved-logarithm-sign.md",
+   "rel": "cites",
+   "to": "paper:hep-th/0211072"
+  },
+  {
+   "from": "file:problems/log-correction/partial/rg-improved-logarithm-sign.md",
+   "rel": "refers",
+   "to": "note:1212.1821"
+  },
+  {
+   "from": "file:problems/log-correction/partial/rg-improved-logarithm-sign.md",
+   "rel": "refers",
+   "to": "test:newton-quantum-correction"
+  },
+  {
+   "from": "file:problems/log-correction/partial/rg-improved-logarithm-sign.md",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
   },
   {
    "from": "file:problems/log-correction/partial/sen-coefficient-by-size.md",
