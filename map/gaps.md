@@ -522,26 +522,26 @@ Weight: files that rest on the raising file, plus three for each test, file, req
 | 469 | 1 | kill | The commutator terms and the cubic form factors cancelling for Ricci-flat backgrounds: κ = 0, and the first correction is the (l_P/GM)⁴ one with a free coeff... | `proposals/ringdown-one-loop-constant/proposal.md` (What would kill it) | - |
 | 470 | 1 | kill | The retarded kernel on a hole formed by collapse keeping a memory of the collapse that does not decay: then assumption 2 is never met. | `proposals/ringdown-one-loop-constant/proposal.md` (What would kill it) | - |
 | 471 | 1 | kill | An error in step 2: a perturbation with δR_μν = 0 that the local terms nevertheless shift. | `proposals/ringdown-one-loop-constant/proposal.md` (What would kill it) | - |
-| 472 | 0 | kill | A static solution above 16 g missed by [1]'s numerics, or the second branch extending above its quoted mass bound. | `proposals/fakeon-black-hole/proposal.md` (What would kill it) | - |
-| 473 | 0 | kill | B4 failing: a construction of the projection in which the second branch survives. Then holes below 16 g are not unique. | `proposals/fakeon-black-hole/proposal.md` (What would kill it) | - |
-| 474 | 0 | kill | Rotation: no analogue of [1] for Kerr is used here. | `proposals/fakeon-black-hole/proposal.md` (What would kill it) | - |
-| 475 | 0 | kill | A black hole formed by collapse keeping a massive spin-2 field outside for a long time; [2]'s averages make it decay within about 1/m_χ of the matter, but th... | `proposals/fakeon-black-hole/proposal.md` (What would kill it) | - |
-| 476 | 0 | kill | n_s measured above 0.970 or below 0.955 with errors of 0.002. | `proposals/fakeon-reheating/proposal.md` (What would kill it) | - |
-| 477 | 0 | kill | Dark matter detected non-gravitationally (kills prediction 2 only). | `proposals/fakeon-reheating/proposal.md` (What would kill it) | - |
-| 478 | 0 | kill | χ shown to be producible, or to change φ's width by a factor of order one. | `proposals/fakeon-reheating/proposal.md` (What would kill it) | - |
-| 479 | 0 | kill | Preheating of the Higgs through ξ ≫ 1 dominating over R1. | `proposals/fakeon-reheating/proposal.md` (What would kill it) | - |
-| 480 | 0 | kill | A demonstration that black-hole states are localised, countable states (for instance a microstate count by horizon fields that the framework's variables cann... | `proposals/fakeon-state-count/proposal.md` (What would kill it) | - |
-| 481 | 0 | kill | Hawking radiation carrying less entropy than A/4G in this framework. | `proposals/fakeon-state-count/proposal.md` (What would kill it) | - |
-| 482 | 0 | kill | The static potential under the purely-virtual rule differing from assumption 4. | `proposals/fakeon-state-count/proposal.md` (What would kill it) | - |
-| 483 | 0 | kill | A non-linear solution with a horizon well below N4's threshold. | `proposals/fakeon-state-count/proposal.md` (What would kill it) | - |
-| 484 | 0 | kill | The symmetry of the fluctuations. Cutting each line breaks the Ward identities of the quantum field beyond one loop in gauge theories generally (from memory)... | `proposals/proper-time-all-orders/proposal.md` (What would kill it) | - |
-| 485 | 0 | kill | Unitarity. The sharp cut gives the kernels a zero just above the cutoff (development/kernel-poles-g16.md); a smooth cut moves it (smooth-cutoff.md) at the pr... | `proposals/proper-time-all-orders/proposal.md` (What would kill it) | - |
-| 486 | 0 | kill | Dependence on the split into background and fluctuation, or on the choice of Δ, at two loops. | `proposals/proper-time-all-orders/proposal.md` (What would kill it) | - |
-| 487 | 0 | kill | An expansion parameter of 0.65 that does not converge for the hidden-scalar content. | `proposals/proper-time-all-orders/proposal.md` (What would kill it) | - |
-| 488 | 0 | kill | The inflaton is put in; with another potential both rows move (r = 16ε e^{−H} for the form factor). | `proposals/tensor-form-factor-separator/proposal.md` (What would kill it as a test) | - |
-| 489 | 0 | kill | Assumption 2: a different statement of rule 2 on the background changes z by a constant factor, and the table's M column with it. | `proposals/tensor-form-factor-separator/proposal.md` (What would kill it as a test) | - |
-| 490 | 0 | kill | The exponential form factor in place of assumption 3: the factor is e^{+z}, an enhancement, and r < 0.036 then forces M > 4 m (z < 2.3). | `proposals/tensor-form-factor-separator/proposal.md` (What would kill it as a test) | - |
-| 491 | 0 | kill | F3's coefficient. | `proposals/tensor-form-factor-separator/proposal.md` (What would kill it as a test) | - |
+| 472 | 1 | kill | The inflaton is put in; with another potential both rows move (r = 16ε e^{−H} for the form factor). | `proposals/tensor-form-factor-separator/proposal.md` (What would kill it as a test) | - |
+| 473 | 1 | kill | Assumption 2: a different statement of rule 2 on the background changes z by a constant factor, and the table's M column with it. | `proposals/tensor-form-factor-separator/proposal.md` (What would kill it as a test) | - |
+| 474 | 1 | kill | The exponential form factor in place of assumption 3: the factor is e^{+z}, an enhancement, and r < 0.036 then forces M > 4 m (z < 2.3). | `proposals/tensor-form-factor-separator/proposal.md` (What would kill it as a test) | - |
+| 475 | 1 | kill | F3's coefficient. | `proposals/tensor-form-factor-separator/proposal.md` (What would kill it as a test) | - |
+| 476 | 0 | kill | A static solution above 16 g missed by [1]'s numerics, or the second branch extending above its quoted mass bound. | `proposals/fakeon-black-hole/proposal.md` (What would kill it) | - |
+| 477 | 0 | kill | B4 failing: a construction of the projection in which the second branch survives. Then holes below 16 g are not unique. | `proposals/fakeon-black-hole/proposal.md` (What would kill it) | - |
+| 478 | 0 | kill | Rotation: no analogue of [1] for Kerr is used here. | `proposals/fakeon-black-hole/proposal.md` (What would kill it) | - |
+| 479 | 0 | kill | A black hole formed by collapse keeping a massive spin-2 field outside for a long time; [2]'s averages make it decay within about 1/m_χ of the matter, but th... | `proposals/fakeon-black-hole/proposal.md` (What would kill it) | - |
+| 480 | 0 | kill | n_s measured above 0.970 or below 0.955 with errors of 0.002. | `proposals/fakeon-reheating/proposal.md` (What would kill it) | - |
+| 481 | 0 | kill | Dark matter detected non-gravitationally (kills prediction 2 only). | `proposals/fakeon-reheating/proposal.md` (What would kill it) | - |
+| 482 | 0 | kill | χ shown to be producible, or to change φ's width by a factor of order one. | `proposals/fakeon-reheating/proposal.md` (What would kill it) | - |
+| 483 | 0 | kill | Preheating of the Higgs through ξ ≫ 1 dominating over R1. | `proposals/fakeon-reheating/proposal.md` (What would kill it) | - |
+| 484 | 0 | kill | A demonstration that black-hole states are localised, countable states (for instance a microstate count by horizon fields that the framework's variables cann... | `proposals/fakeon-state-count/proposal.md` (What would kill it) | - |
+| 485 | 0 | kill | Hawking radiation carrying less entropy than A/4G in this framework. | `proposals/fakeon-state-count/proposal.md` (What would kill it) | - |
+| 486 | 0 | kill | The static potential under the purely-virtual rule differing from assumption 4. | `proposals/fakeon-state-count/proposal.md` (What would kill it) | - |
+| 487 | 0 | kill | A non-linear solution with a horizon well below N4's threshold. | `proposals/fakeon-state-count/proposal.md` (What would kill it) | - |
+| 488 | 0 | kill | The symmetry of the fluctuations. Cutting each line breaks the Ward identities of the quantum field beyond one loop in gauge theories generally (from memory)... | `proposals/proper-time-all-orders/proposal.md` (What would kill it) | - |
+| 489 | 0 | kill | Unitarity. The sharp cut gives the kernels a zero just above the cutoff (development/kernel-poles-g16.md); a smooth cut moves it (smooth-cutoff.md) at the pr... | `proposals/proper-time-all-orders/proposal.md` (What would kill it) | - |
+| 490 | 0 | kill | Dependence on the split into background and fluctuation, or on the choice of Δ, at two loops. | `proposals/proper-time-all-orders/proposal.md` (What would kill it) | - |
+| 491 | 0 | kill | An expansion parameter of 0.65 that does not converge for the hidden-scalar content. | `proposals/proper-time-all-orders/proposal.md` (What would kill it) | - |
 
 ## Parked: below observable reach
 

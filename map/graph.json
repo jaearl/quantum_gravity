@@ -1549,6 +1549,11 @@
    "label": "The tensor-ratio separator beyond leading order in 1/N: R² inflation sits at ρ = 0.96, not 1, with a spread of 0.007 over N = 50–60",
    "kind": "file"
   },
+  "file:problems/separating-observable/partial/tensor-tilt-coefficient.md": {
+   "path": "problems/separating-observable/partial/tensor-tilt-coefficient.md",
+   "label": "The form-factor tensor tilt is 4/N, not 16/N: the tensor-form-factor separator's kill condition 4 settled",
+   "kind": "file"
+  },
   "file:problems/two-loop-divergence/partial/log-coefficient-by-field-content.md": {
    "path": "problems/two-loop-divergence/partial/log-coefficient-by-field-content.md",
    "label": "The ln μ² coefficient by field content: −1/4 for pure gravity, zero with supersymmetry, about +8 with the Standard Model's states",
@@ -4138,6 +4143,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:2003.00629": {
+   "label": "Koshelev, Kumar, Mazumdar & Starobinsky 2020, \"Non-Gaussianities and tensor-to-scalar ratio in non-local R²-like inflation\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:2004.00479": {
    "label": "Odintsov & Oikonomou 2020",
    "kind": "paper",
@@ -4533,6 +4543,11 @@
   },
   "paper:2209.00327": {
    "label": "Loomis & Carlip 2017",
+   "kind": "paper",
+   "opened": false
+  },
+  "paper:2209.02515": {
+   "label": "",
    "kind": "paper",
    "opened": false
   },
@@ -23295,6 +23310,26 @@
    "from": "file:problems/separating-observable/partial/rho-beyond-leading-order.md",
    "rel": "refers",
    "to": "proposal:tensor-ratio-separator"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/tensor-tilt-coefficient.md",
+   "rel": "cites",
+   "to": "paper:1711.08864"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/tensor-tilt-coefficient.md",
+   "rel": "cites",
+   "to": "paper:2003.00629"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/tensor-tilt-coefficient.md",
+   "rel": "mentions",
+   "to": "paper:2209.02515"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/tensor-tilt-coefficient.md",
+   "rel": "refers",
+   "to": "proposal:tensor-form-factor-separator"
   },
   {
    "from": "file:problems/two-loop-divergence/partial/log-coefficient-by-field-content.md",
