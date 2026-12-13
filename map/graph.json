@@ -1749,6 +1749,11 @@
    "label": "Hořava–Lifshitz gravity: a status report",
    "kind": "note"
   },
+  "note:1010.5249": {
+   "path": "sources/notes/1010.5249.md",
+   "label": "On Lorentz violation in Hořava-Lifshitz type theories",
+   "kind": "note"
+  },
   "note:1012.4707": {
    "path": "sources/notes/1012.4707.md",
    "label": "Loop quantum gravity: the first twenty five years",
@@ -2562,9 +2567,10 @@
    "note": "sources/notes/1010.3218.md"
   },
   "paper:1010.5249": {
-   "label": "Pospelov & Shang 2010",
+   "label": "M. Pospelov, Y. Shang, \"On Lorentz violation in Hořava-Lifshitz type theories\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1010.5249.md"
   },
   "paper:1012.1739": {
    "label": "Rovelli & Speziale 2011, \"Lorentz covariance of loop quantum gravity\"",
@@ -24209,6 +24215,36 @@
    "from": "note:1010.3218",
    "rel": "refers",
    "to": "cell:horava-lifshitz/weinberg-witten"
+  },
+  {
+   "from": "note:1010.5249",
+   "rel": "cites",
+   "to": "paper:1010.5249"
+  },
+  {
+   "from": "note:1010.5249",
+   "rel": "notes",
+   "to": "paper:1010.5249"
+  },
+  {
+   "from": "note:1010.5249",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/equivalence-principle"
+  },
+  {
+   "from": "note:1010.5249",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/inverse-square-short-range"
+  },
+  {
+   "from": "note:1010.5249",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/lorentz-violation-photons"
+  },
+  {
+   "from": "note:1010.5249",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/one-loop-gravity"
   },
   {
    "from": "note:1012.4707",
