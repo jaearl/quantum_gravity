@@ -2130,6 +2130,12 @@
    "kind": "note"
   },
   {
+   "id": "note:1503.00261",
+   "path": "sources/notes/1503.00261.md",
+   "label": "Universally Finite Gravitational & Gauge Theories",
+   "kind": "note"
+  },
+  {
    "id": "note:1505.01156",
    "path": "sources/notes/1505.01156.md",
    "label": "Universal Corrections to Non-Extremal Black Hole Entropy in N ≥ 2 Supergravity",
@@ -3712,6 +3718,12 @@
    "note": "sources/notes/1407.5848.md"
   },
   {
+   "id": "paper:1407.8036",
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:1409.2509",
    "label": "Marolf 2014, \"Emergent Gravity requires (kinematic) non-locality\"",
    "kind": "paper",
@@ -3860,7 +3872,8 @@
    "id": "paper:1503.00261",
    "label": "Modesto & Rachwał 2015, \"Universally Finite Gravitational & Gauge Theories\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1503.00261.md"
   },
   {
    "id": "paper:1503.05568",
@@ -26262,6 +26275,46 @@
    "from": "note:1411.6513",
    "rel": "notes",
    "to": "paper:1411.6513"
+  },
+  {
+   "from": "note:1503.00261",
+   "rel": "cites",
+   "to": "paper:1503.00261"
+  },
+  {
+   "from": "note:1503.00261",
+   "rel": "mentions",
+   "to": "paper:1407.8036"
+  },
+  {
+   "from": "note:1503.00261",
+   "rel": "mentions",
+   "to": "paper:1502.00106"
+  },
+  {
+   "from": "note:1503.00261",
+   "rel": "notes",
+   "to": "paper:1503.00261"
+  },
+  {
+   "from": "note:1503.00261",
+   "rel": "refers",
+   "to": "file:proposals/entire-form-factor-gravity/requirements.md"
+  },
+  {
+   "from": "note:1503.00261",
+   "rel": "refers",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "note:1503.00261",
+   "rel": "refers",
+   "to": "proposal:fakeon-entropy-constant"
+  },
+  {
+   "from": "note:1503.00261",
+   "rel": "refers",
+   "to": "proposal:form-factor-matter-loops"
   },
   {
    "from": "note:1505.01156",
