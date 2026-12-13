@@ -2389,6 +2389,17 @@
    "path": "qg/constants.py"
   },
   {
+   "id": "number:sen-c-local-pure-gravity",
+   "label": "Sen's local coefficient C_local for pure gravity in four dimensions (212/45); the Schwarzschild entropy's ln a coefficient is C_local - k by ensemble",
+   "kind": "number",
+   "values": [
+    212
+   ],
+   "unit": "/45",
+   "status": "reviewed (Sen 2012, arXiv:1205.0971, Eq. 1.2)",
+   "path": "sources/notes/1205.0971.md"
+  },
+  {
    "id": "number:short-range-lambda",
    "label": "Largest range of a gravitational-strength Yukawa force allowed (|alpha| = 1)",
    "kind": "number",
@@ -13274,6 +13285,11 @@
    "from": "attack:birefringence-separator/jaearl-3",
    "rel": "refers",
    "to": "cell:string-theory/bh-entropy"
+  },
+  {
+   "from": "attack:birefringence-separator/jaearl-3",
+   "rel": "uses",
+   "to": "number:sen-c-local-pure-gravity"
   },
   {
    "from": "attack:cdt-newton-binding/jaearl-1",
@@ -25071,6 +25087,11 @@
    "to": "paper:gr-qc/0407052"
   },
   {
+   "from": "file:problems/log-correction/partial/lqg-values-two-ensembles.md",
+   "rel": "uses",
+   "to": "number:sen-c-local-pure-gravity"
+  },
+  {
    "from": "file:problems/log-correction/partial/rg-improved-logarithm-sign.md",
    "rel": "cites",
    "to": "paper:1205.0971"
@@ -25129,6 +25150,11 @@
    "from": "file:problems/log-correction/partial/sen-coefficient-by-size.md",
    "rel": "refers",
    "to": "note:1205.0971"
+  },
+  {
+   "from": "file:problems/log-correction/partial/sen-coefficient-by-size.md",
+   "rel": "uses",
+   "to": "number:sen-c-local-pure-gravity"
   },
   {
    "from": "file:problems/n8-finiteness/partial/n4-four-loop-divergence.md",
@@ -25399,6 +25425,11 @@
    "from": "file:problems/separating-observable/partial/log-coefficient-no-experiment.md",
    "rel": "refers",
    "to": "cell:loop-quantum-gravity/bh-entropy"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/log-coefficient-no-experiment.md",
+   "rel": "uses",
+   "to": "number:sen-c-local-pure-gravity"
   },
   {
    "from": "file:problems/separating-observable/partial/rho-beyond-leading-order.md",
@@ -27379,6 +27410,11 @@
    "from": "number:planck-length",
    "rel": "source",
    "to": "qg:constants"
+  },
+  {
+   "from": "number:sen-c-local-pure-gravity",
+   "rel": "source",
+   "to": "note:1205.0971"
   },
   {
    "from": "number:short-range-lambda",
