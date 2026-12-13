@@ -1494,6 +1494,11 @@
    "label": "A four-momentum estimator for the one-loop Newton coefficient in a prospective CDT scattering calculation",
    "kind": "file"
   },
+  "file:problems/newton-41/partial/invariant-observable-coefficient.md": {
+   "path": "problems/newton-41/partial/invariant-observable-coefficient.md",
+   "label": "Without an S-matrix: an invariant metric observable gives 41/(10π) from graviton loops, and 31/(60π) in total around a quantum point source",
+   "kind": "file"
+  },
   "file:problems/newton-41/partial/target-with-massless-matter.md": {
    "path": "problems/newton-41/partial/target-with-massless-matter.md",
    "label": "The number to reproduce depends on the massless fields in the loop",
@@ -4384,6 +4389,11 @@
    "label": "Li & Ma 2021",
    "kind": "paper",
    "opened": false
+  },
+  "paper:2109.09753": {
+   "label": "Fröb, Rein & Verch 2021, \"Graviton corrections to the Newtonian potential using invariant observables\"",
+   "kind": "paper",
+   "opened": true
   },
   "paper:2109.13949": {
    "label": "Dias, Godazgar, Santos, Carullo, Del Pozzo & Laghi 2021",
@@ -23153,6 +23163,26 @@
   },
   {
    "from": "file:problems/newton-41/partial/four-momentum-estimator.md",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
+  },
+  {
+   "from": "file:problems/newton-41/partial/invariant-observable-coefficient.md",
+   "rel": "cites",
+   "to": "paper:2109.09753"
+  },
+  {
+   "from": "file:problems/newton-41/partial/invariant-observable-coefficient.md",
+   "rel": "cites",
+   "to": "paper:hep-th/0211072"
+  },
+  {
+   "from": "file:problems/newton-41/partial/invariant-observable-coefficient.md",
+   "rel": "refers",
+   "to": "test:newton-quantum-correction"
+  },
+  {
+   "from": "file:problems/newton-41/partial/invariant-observable-coefficient.md",
    "rel": "uses",
    "to": "number:newton-quantum-coefficient"
   },
