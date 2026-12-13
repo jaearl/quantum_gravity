@@ -1539,6 +1539,11 @@
    "label": "The axial gravitational 220 tone on the two model metrics without spin: 11–13% larger shifts than the scalar, and the light ring 15% low",
    "kind": "file"
   },
+  "file:problems/rotating-ringdown/partial/cutoff-choice-not-unique.md": {
+   "path": "problems/rotating-ringdown/partial/cutoff-choice-not-unique.md",
+   "label": "The rotating Bonanno–Reuter metric is not unique: the cutoff choices its authors allow move the light-ring shift coefficient by a factor of 19 at a/M = 0.68",
+   "kind": "file"
+  },
   "file:problems/rotating-ringdown/partial/eft-rotating-modes-published.md": {
    "path": "problems/rotating-ringdown/partial/eft-rotating-modes-published.md",
    "label": "The rotating 220 mode is already computed for the general higher-derivative correction",
@@ -2601,6 +2606,11 @@
    "kind": "paper",
    "opened": true,
    "note": "sources/notes/1009.3058.md"
+  },
+  "paper:1009.3528": {
+   "label": "Reuter & Tuiran 2010, \"Quantum gravity Effects in the Kerr Spacetime\"",
+   "kind": "paper",
+   "opened": true
   },
   "paper:1010.3218": {
    "label": "Sotiriou 2010, \"Hořava–Lifshitz gravity: a status report\"",
@@ -23514,6 +23524,21 @@
    "from": "file:problems/rotating-ringdown/partial/axial-220-no-spin.md",
    "rel": "refers",
    "to": "test:kerr-ringdown"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/cutoff-choice-not-unique.md",
+   "rel": "cites",
+   "to": "paper:1009.3528"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/cutoff-choice-not-unique.md",
+   "rel": "cites",
+   "to": "paper:hep-th/0002196"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/cutoff-choice-not-unique.md",
+   "rel": "refers",
+   "to": "proposal:rotating-ringdown-estimate"
   },
   {
    "from": "file:problems/rotating-ringdown/partial/eft-rotating-modes-published.md",
