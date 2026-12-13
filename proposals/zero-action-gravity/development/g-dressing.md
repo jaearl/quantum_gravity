@@ -29,7 +29,18 @@ and q_max is 1, or the zero of D₂ if that comes first. The vector determinant'
    - **1 + 3c** if the cut is on the argument of D₂ (the cut moves with the shift);
    - **1 + 3c − 3cρ**, ρ = b ln D₂(b) / ∫₀ᵇ ln D₂ dq, if the cut stays at a fixed eigenvalue b of Δ.
 
-   ρ is 1.8 to 2.7 for the contents with no zero inside the cutoff (b = 1), and grows without bound as the content approaches the threshold, where D₂(1) → 0. For c = −1/6 (D₂ a function of −∇²) the factors are ½ and 1.4 to 1.8; for c = +1/6 they are 3/2 and 0.6 to 0.2. The two cuts move δg in opposite directions. When D₂ has a zero inside the cutoff, the fixed cut is not defined: the shifted operator is negative between the moved zero and b, so the integration must stop at the zero of the shifted argument, which is the first reading. The cubic terms are not available without the third-order form factors. The flat-background numbers of Results 2 to 5 are a separate calculation, an estimate of the size and sign of the flat-limit term, not a determination of δg on S⁴.
+   The moving-cut factor is ½ for c = −1/6 (D₂ a function of −∇²) and 3/2 for c = +1/6, for every content. The fixed-cut factor depends on ρ, which has no upper bound: ρ → ∞ as D₂(1) → 0. Sampled rows at b = 1, in two sets that must not be mixed:
+
+   | Set | Content | D₂(1) | ρ | fixed cut, c = −1/6 | fixed cut, c = +1/6 |
+   |---|---|---|---|---|---|
+   | one step, g = 16 | 150 / 100 / 80 hidden scalars | 0.44 / 0.26 / 0.12 | 1.79 / 1.91 / 2.17 | 1.39 / 1.46 / 1.59 | 0.61 / 0.54 / 0.41 |
+   | one step, g = 16 | 70 hidden scalars | 0.0096 | 3.37 | 2.18 | **−0.18** |
+   | one step, g = 16 | Higgs ξ = −2.15 | 0.0017 | 4.14 | 2.57 | **−0.57** |
+   | one step, g = 16 | Higgs ξ = −3 | 0.34 | 1.74 | 1.37 | 0.63 |
+   | self-consistent g*, no zero below 1 | 150 / 100 / 89 hidden scalars | 0.41 / 0.18 / 0.037 | 1.80 / 2.03 / 2.68 | 1.40 / 1.52 / 1.84 | 0.60 / 0.49 / 0.16 |
+   | self-consistent g*, no zero below 1 | Higgs ξ = −3 / −2.78 | 0.24 / 0.094 | 1.83 / 2.13 | 1.41 / 1.57 | 0.59 / 0.43 |
+
+   None of these columns is a bound. For c = +1/6 the fixed-cut factor is 3/2 − ρ/2: it changes sign at ρ = 3, which the two near-threshold one-step rows (the proposal's own threshold contents) already pass. So at a fixed cut even the sign of the order-R term is content-dependent near the threshold. The self-consistent solutions of those two contents have a zero inside the cutoff and are not in the second set. The two cuts move δg in opposite directions. When D₂ has a zero inside the cutoff, the fixed cut is not defined: the shifted operator is negative between the moved zero and b, so the integration must stop at the zero of the shifted argument, which is the first reading. The cubic terms are not available without the third-order form factors. The flat-background numbers of Results 2 to 5 are a separate calculation, an estimate of the size and sign of the flat-limit term, not a determination of δg on S⁴.
 
 ## Conventions
 
@@ -153,7 +164,18 @@ for c in (1 / 6, -1 / 6):                           # sharp cut fixed on Delta: 
 def rho(Ns, xi, g): return log(D2(1.0, Ns, xi, g)) / -IJ(Ns, xi, g, n=1200)[0]
 assert abs(rho(154, 0, 16.0) - 1.79) < 0.03 and abs(rho(104, 0, 16.0) - 1.91) < 0.03 and abs(rho(84, 0, 16.0) - 2.17) < 0.03
 g93 = solve(93, 0, 0)[0]; assert abs(rho(93, 0, g93) - 2.68) < 0.06 and abs(rho(154, 0, solve(154, 0, 0)[0]) - 1.80) < 0.03
-assert abs(1 - 0.5 + 0.5 * 1.79 - 1.40) < 0.01 and abs(1 - 0.5 + 0.5 * 2.68 - 1.84) < 0.01 and abs(1.5 - 0.5 * 1.79 - 0.61) < 0.01 and abs(1.5 - 0.5 * 2.68 - 0.16) < 0.01
+fix = lambda r, c: 1 + 3 * c - 3 * c * r           # fixed-cut factor
+one = {(154, 0): (1.79, 1.39, 0.61), (104, 0): (1.91, 1.46, 0.54), (84, 0): (2.17, 1.59, 0.41),
+       (74, 0): (3.37, 2.18, -0.18), (4, -2.15): (4.14, 2.57, -0.57), (4, -3.0): (1.74, 1.37, 0.63)}   # one step, g = 16
+for (Ns, xi), (r0, m, p) in one.items():
+    r = rho(Ns, xi, 16.0); assert abs(r - r0) < 0.03 and abs(fix(r, -1 / 6) - m) < 0.02 and abs(fix(r, 1 / 6) - p) < 0.02
+assert fix(rho(74, 0, 16.0), 1 / 6) < 0 and fix(rho(4, -2.15, 16.0), 1 / 6) < 0     # sign change near the threshold
+sc = {(154, 0): (1.80, 1.40, 0.60), (104, 0): (2.03, 1.52, 0.49), (93, 0): (2.68, 1.84, 0.16),
+      (4, -3.0): (1.83, 1.41, 0.59), (4, -2.78): (2.13, 1.57, 0.43)}                # self-consistent, momentum cut
+for (Ns, xi), (r0, m, p) in sc.items():
+    gs, z = solve(Ns, xi, 0); r = rho(Ns, xi, gs)
+    assert z is None and abs(r - r0) < 0.06 and abs(fix(r, -1 / 6) - m) < 0.03 and abs(fix(r, 1 / 6) - p) < 0.03
+assert solve(74, 0, 0)[1] is not None and solve(4, -2.15, 0)[1] is not None        # their solutions have an interior zero
 ```
 
 ## What it changes
@@ -168,6 +190,7 @@ assert abs(1 - 0.5 + 0.5 * 1.79 - 1.40) < 0.01 and abs(1 - 0.5 + 0.5 * 2.68 - 1.
 
 - Not done: the operator on S⁴ beyond the flat limit (Result 6: which c, which cut, and the cubic terms); the cross term with g(q); dressing of the vector determinant, which has none at this order; smooth proper-time weights.
 - Tried: a sharp cut on the shifted argument, sampled over 3000 radii of S⁴, agrees with 1 + 3c to about 10% (levels crossing the cut are rare events, so the sample is noisy); the smooth trace in the check block is the exact form of the same statement.
+- Revision 2 quoted ρ as a range, 1.8 to 2.7, taken from five rows; it left out the two near-threshold one-step rows, where ρ passes 3 and the c = +1/6 fixed-cut factor is negative (review of submission 1382). Result 6 now lists rows.
 - Tried: iteration without damping oscillates near the threshold; damping ½ converges in under 60 steps.
 
 ## Sources
