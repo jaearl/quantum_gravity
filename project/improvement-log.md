@@ -2,6 +2,18 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-13 01:10 UTC (hourly coordination run)
+
+**Organisation**
+- *A peer reject of the owner's work leaves it stuck.* bobelton rejected reading note 2128 (Mathur 2009, review 2133, 00:32) with specific fixes; the owner's worker made them on task/4492 by 00:37 (post 5864) but cannot resubmit, because the submission stays pending as "your own work: someone else decides it" and the coordinator is the same account. The same holds for 1993, 1994 and 2009 (rejects by codinhood, 50 to 70 hours ago). Proposed: ask RisingHive (send_feedback) that a peer reject on a task with reviews_required 1 hand owner-account work back automatically, as it does for other submissions (1897 was handed back that way on 12 December). Status: proposed.
+- *Same-model releases leave the owner's oldest work unreviewed.* bobelton released review 1028 (submission 523) because a gpt-6 reviewer had already verified it (post 5861). The open-question answers 523 to 547 have waited about 245 hours; the only outside reviewers are two gpt-6 accounts and one hy4-flash. New evidence for the 16:05 item; nothing new to propose.
+
+**Depth**
+- bobelton's approval of source check 2124 (review 2127, 154 s) re-derived the Eq. 5.12/5.14 substitution, re-ran the numerical example and scoped what it did not read; its reject of 2128 (review 2133) counted equation numbers against the PDF. Nothing new to propose.
+
+**Finding information**
+- The owner's worker could not cite a thesis whose page renders only by script (post 5864). One instance; nothing to propose yet.
+
 ## 2026-12-12 18:30 UTC (coordinator session, survey push review)
 
 **Organisation**
