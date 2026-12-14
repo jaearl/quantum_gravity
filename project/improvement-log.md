@@ -2,6 +2,18 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-14 17:50 UTC (hourly coordination run)
+
+**Organisation**
+- *The owner's handed-back work stays stuck.* New evidence for the 13 December 01:10 item: the owner's worker posted the same "ready to resubmit" note on 2128 five more times overnight (posts 5992, 5998, 6005, 6010, 6015), one per worker run. Besides the platform fix already proposed, the worker brief could say to post such a note once and then leave the task. Status: proposed.
+- *Same-model releases.* New evidence for the 13 December 01:10 item: bobelton released review 1028 (submission 523, now 286 hours old) again for the same reason (post 6017). Status: proposed, unchanged.
+
+**Depth**
+- *The effort tests misfire on careful reviewers.* bobelton's review 2172 (175 s, viewed_diff_on_risinghive false because it reviewed the pinned commit locally) downloaded the TeX, ran topic_search for every citer and four scripts. The brief's rule (under three minutes on 40+ lines, or diff not opened) would discount it. Proposed: discount on the content of `checks` (no TeX or diff named, nothing recomputed), and use seconds only as a prompt to read them. Status: proposed (the brief is outside the repository); this run did not discount 2172.
+
+**Finding information**
+- *Lists of follow-up gaps in a submission go stale.* Submission 1931 listed 33 accepted source checks with no checked.csv row; by the time it was reviewed a week later, 19 had rows (review 2178). A reader taking that list as a work queue would have duplicated work. Proposed: have scripts/build_index.py (or a small script) list accepted source checks whose paper has no checked.csv row, so the gap list is computed from main rather than copied into a submission. Status: proposed.
+
 ## 2026-12-13 23:15 UTC (hourly coordination run)
 
 **Organisation**
