@@ -1734,6 +1734,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/log-correction/partial/horizon-cft-cardy-prefactor.md",
+   "path": "problems/log-correction/partial/horizon-cft-cardy-prefactor.md",
+   "label": "The horizon-CFT Cardy count gives no logarithm per unit mass, whatever the central charge does",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/log-correction/partial/lqg-values-two-ensembles.md",
    "path": "problems/log-correction/partial/lqg-values-two-ensembles.md",
    "label": "Loop quantum gravity's −½ ln A and −3/2 ln A are one count in two ensembles; both miss the Euclidean value by the same 167/90 ln A",
@@ -6530,6 +6536,12 @@
    "opened": false
   },
   {
+   "id": "paper:gr-qc/0005017",
+   "label": "Carlip 2000, \"Logarithmic Corrections to Black Hole Entropy from the Cardy Formula\", Class. Quant. Grav. 17, 4175",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:gr-qc/0005125",
    "label": "Ferrari, Pauri & Piazza 2000, \"Quasi-normal modes of charged, dilaton black holes\"",
    "kind": "paper",
@@ -6823,6 +6835,12 @@
   {
    "id": "paper:gr-qc/9809038",
    "label": "Gambini & Pullin 1999, \"Nonstandard optics from quantum spacetime\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:gr-qc/9906126",
+   "label": "Carlip 1999, \"Entropy from Conformal Field Theory at Killing Horizons\", Class. Quant. Grav. 16, 3327",
    "kind": "paper",
    "opened": true
   },
@@ -7347,6 +7365,12 @@
    "label": "Flanagan, Marolf & Wald 2000, \"Proof of Classical Versions of the Bousso Entropy Bound and of the Generalized Second Law\"",
    "kind": "paper",
    "opened": true
+  },
+  {
+   "id": "paper:hep-th/9910158",
+   "label": "Park & Ho 1999, \"Comments on 'Black Hole Entropy from Conformal Field Theory in Any Dimension'\"",
+   "kind": "paper",
+   "opened": false
   },
   {
    "id": "proposal:birefringence-separator",
@@ -25277,6 +25301,31 @@
    "from": "file:problems/log-correction/partial/extremal-kerr-and-kerr-cft.md",
    "rel": "cites",
    "to": "paper:2403.11823"
+  },
+  {
+   "from": "file:problems/log-correction/partial/horizon-cft-cardy-prefactor.md",
+   "rel": "cites",
+   "to": "paper:1205.0971"
+  },
+  {
+   "from": "file:problems/log-correction/partial/horizon-cft-cardy-prefactor.md",
+   "rel": "cites",
+   "to": "paper:gr-qc/0005017"
+  },
+  {
+   "from": "file:problems/log-correction/partial/horizon-cft-cardy-prefactor.md",
+   "rel": "cites",
+   "to": "paper:gr-qc/9906126"
+  },
+  {
+   "from": "file:problems/log-correction/partial/horizon-cft-cardy-prefactor.md",
+   "rel": "cites",
+   "to": "paper:hep-th/9910158"
+  },
+  {
+   "from": "file:problems/log-correction/partial/horizon-cft-cardy-prefactor.md",
+   "rel": "uses",
+   "to": "number:sen-c-local-pure-gravity"
   },
   {
    "from": "file:problems/log-correction/partial/lqg-values-two-ensembles.md",
