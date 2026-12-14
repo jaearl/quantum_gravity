@@ -5,6 +5,8 @@
 
 *Revision of 1 December 2026, after attacks jaearl-1 and jaearl-2. Changed: the power of G, the account of local truncations, the novelty claim, and an infrared step.*
 
+*Step 0 under check (14 December 2026): `problems/two-loop-divergence/partial/perturbative-slope-sign.md` (codinhood, submission 2173) finds that μ-independence makes the perturbative running minus [2, Eq. 14] as printed, so the ratio below would be +43/84, not −43/42. Task 4849 checks it independently; the numbers here stand until then.*
+
 ## The idea
 Perturbative gravity needs a new counterterm at two loops. Low-energy physics fixes the coefficient of the accompanying logarithm, so any approach that yields general relativity must reproduce it. In asymptotic safety the logarithm has been computed in one truncation and doesn't match: it is −43/42 of the perturbative value [1]. The authors of [1] blame the derivative expansion. I propose a route that avoids that expansion and say what would count as success.
 
