@@ -1866,6 +1866,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/two-loop-divergence/partial/perturbative-slope-sign.md",
+   "path": "problems/two-loop-divergence/partial/perturbative-slope-sign.md",
+   "label": "The perturbative R³ slope in asymptotic-safety units: −G/(3840π³), so the flow's −43/(322560π³) has the right sign and 43/84 of the size",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/two-loop-divergence/partial/spectral-action-a6.md",
    "path": "problems/two-loop-divergence/partial/spectral-action-a6.md",
    "label": "The spectral action's R³ coefficient on a Ricci-flat background: 1/3780 per Dirac fermion, times one free moment of the cutoff function",
@@ -5800,7 +5806,7 @@
   },
   {
    "id": "paper:2312.03831",
-   "label": "Baldazzi, Falls, Kluth & Knorr 2023",
+   "label": "Baldazzi, Falls, Kluth & Knorr 2023, \"Robustness of the derivative expansion in Asymptotic Safety\"",
    "kind": "paper",
    "opened": true
   },
@@ -5953,6 +5959,12 @@
   {
    "id": "paper:2409.18656",
    "label": "Nicolai 2024, \"N=8 Supergravity, and beyond\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:2411.00938",
+   "label": "Falls & Ferrero, \"Asymptotic Safety within on-shell perturbation theory\"",
    "kind": "paper",
    "opened": true
   },
@@ -25596,6 +25608,36 @@
    "from": "file:problems/two-loop-divergence/partial/log-coefficient-by-field-content.md",
    "rel": "refers",
    "to": "cell:non-commutative-geometry/tensor-modes"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/perturbative-slope-sign.md",
+   "rel": "cites",
+   "to": "paper:1701.02422"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/perturbative-slope-sign.md",
+   "rel": "cites",
+   "to": "paper:2312.03831"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/perturbative-slope-sign.md",
+   "rel": "cites",
+   "to": "paper:2411.00938"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/perturbative-slope-sign.md",
+   "rel": "cites",
+   "to": "paper:2509.07058"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/perturbative-slope-sign.md",
+   "rel": "refers",
+   "to": "proposal:frg-two-loop-log"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/perturbative-slope-sign.md",
+   "rel": "uses",
+   "to": "number:two-loop-coefficient"
   },
   {
    "from": "file:problems/two-loop-divergence/partial/spectral-action-a6.md",
