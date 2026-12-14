@@ -1788,6 +1788,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/page-curve/partial/matter-only-algebra-curve.md",
+   "path": "problems/page-curve/partial/matter-only-algebra-curve.md",
+   "label": "The matter-only algebra at null infinity: the size of its Page curve",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/page-curve/partial/page-2013-target-curve.md",
    "path": "problems/page-curve/partial/page-2013-target-curve.md",
    "label": "The curve a flat-space derivation has to reproduce: Page's 2013 numbers and what they assume",
@@ -6068,7 +6074,7 @@
    "id": "paper:2506.04311",
    "label": "Antonini, Chen, Maxfield & Penington 2025, \"An apologia for islands\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:2506.10081",
@@ -6236,7 +6242,7 @@
    "id": "paper:2602.06543",
    "label": "Geng et al. 2026",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:2602.11828",
@@ -25393,6 +25399,21 @@
    "from": "file:problems/page-curve/partial/islands-paper-beta-two.md",
    "rel": "cites",
    "to": "paper:2004.05863"
+  },
+  {
+   "from": "file:problems/page-curve/partial/matter-only-algebra-curve.md",
+   "rel": "cites",
+   "to": "paper:1301.4995"
+  },
+  {
+   "from": "file:problems/page-curve/partial/matter-only-algebra-curve.md",
+   "rel": "cites",
+   "to": "paper:2506.04311"
+  },
+  {
+   "from": "file:problems/page-curve/partial/matter-only-algebra-curve.md",
+   "rel": "cites",
+   "to": "paper:2602.06543"
   },
   {
    "from": "file:problems/page-curve/partial/page-2013-target-curve.md",

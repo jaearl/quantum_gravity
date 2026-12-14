@@ -1524,6 +1524,11 @@
    "label": "The four-dimensional island calculation has the one-dimensional emission in it: its Page time corresponds to β = 2, not Page's 1.4847",
    "kind": "file"
   },
+  "file:problems/page-curve/partial/matter-only-algebra-curve.md": {
+   "path": "problems/page-curve/partial/matter-only-algebra-curve.md",
+   "label": "The matter-only algebra at null infinity: the size of its Page curve",
+   "kind": "file"
+  },
   "file:problems/page-curve/partial/page-2013-target-curve.md": {
    "path": "problems/page-curve/partial/page-2013-target-curve.md",
    "label": "The curve a flat-space derivation has to reproduce: Page's 2013 numbers and what they assume",
@@ -5110,7 +5115,7 @@
   "paper:2506.04311": {
    "label": "Antonini, Chen, Maxfield & Penington 2025, \"An apologia for islands\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:2506.10081": {
    "label": "Bianchi & Gamonal 2025, \"Precision predictions of Starobinsky inflation with self-consistent Weyl-squared corrections\"",
@@ -5250,7 +5255,7 @@
   "paper:2602.06543": {
    "label": "Geng et al. 2026",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:2602.11828": {
    "label": "Belfaqih, Bojowald, Brahma & Duque 2025",
@@ -23555,6 +23560,21 @@
    "from": "file:problems/page-curve/partial/islands-paper-beta-two.md",
    "rel": "cites",
    "to": "paper:2004.05863"
+  },
+  {
+   "from": "file:problems/page-curve/partial/matter-only-algebra-curve.md",
+   "rel": "cites",
+   "to": "paper:1301.4995"
+  },
+  {
+   "from": "file:problems/page-curve/partial/matter-only-algebra-curve.md",
+   "rel": "cites",
+   "to": "paper:2506.04311"
+  },
+  {
+   "from": "file:problems/page-curve/partial/matter-only-algebra-curve.md",
+   "rel": "cites",
+   "to": "paper:2602.06543"
   },
   {
    "from": "file:problems/page-curve/partial/page-2013-target-curve.md",
