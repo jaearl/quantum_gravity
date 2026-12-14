@@ -1489,6 +1489,11 @@
    "label": "Sen's coefficient for pure gravity and for the Standard Model, by the size of the hole",
    "kind": "file"
   },
+  "file:problems/n8-finiteness/partial/evanescent-ambiguity-at-seven-loops.md": {
+   "path": "problems/n8-finiteness/partial/evanescent-ambiguity-at-seven-loops.md",
+   "label": "The seven-loop N = 8 pole is free of the evanescent ambiguity that makes pure gravity's 209 scheme-dependent; the N = 4 four-loop precedent is not",
+   "kind": "file"
+  },
   "file:problems/n8-finiteness/partial/n4-four-loop-divergence.md": {
    "path": "problems/n8-finiteness/partial/n4-four-loop-divergence.md",
    "label": "The N = 4 four-loop divergence, opened: the coefficient, the matter dependence, and why the authors tie it to the anomaly",
@@ -3762,9 +3767,9 @@
    "opened": true
   },
   "paper:1706.01486": {
-   "label": "Bern, Edison, Kosower & Parra-Martinez 2017, \"Curvature-Squared Multiplets, Evanescent Effects and the U(1) Anomaly in N = 4 Supergravity\"",
+   "label": "Bern, Edison, Kosower & Parra-Martinez 2017, \"Curvature-Squared Multiplets, Evanescent Effects and the U(1) Anomaly in N = 4 Supergravity\", Phys. Rev. D 96, 066",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:1706.09875": {
    "label": "Hirschmann, Lehner, Liebling & Palenzuela 2017, \"Black Hole Dynamics in Einstein-Maxwell-Dilaton Theory\"",
@@ -3867,9 +3872,9 @@
    "opened": true
   },
   "paper:1712.03928": {
-   "label": "",
+   "label": "Bern, Parra-Martinez & Roiban 2018, \"Cancelling the U(1) Anomaly in the S-matrix of N=4 Supergravity\", Phys. Rev. Lett. 121, 101604",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:1712.04227": {
    "label": "Belenchia, Benincasa, Letizia & Liberati 2017, \"On the Entanglement Entropy of Quantum Fields in Causal Sets\"",
@@ -3962,7 +3967,7 @@
    "opened": false
   },
   "paper:1804.09311": {
-   "label": "Bern et al. 2018",
+   "label": "Bern et al. 2018, the five-loop N = 8 calculation",
    "kind": "paper",
    "opened": true
   },
@@ -5068,9 +5073,9 @@
    "opened": true
   },
   "paper:2503.01648": {
-   "label": "",
+   "label": "Bossard & Stelle 2025, \"The Ultraviolet Problem in Supergravity\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:2503.14738": {
    "label": "DESI Collaboration 2025, \"DESI DR2 Results II\"",
@@ -23415,6 +23420,46 @@
    "from": "file:problems/log-correction/partial/sen-coefficient-by-size.md",
    "rel": "uses",
    "to": "number:sen-c-local-pure-gravity"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/evanescent-ambiguity-at-seven-loops.md",
+   "rel": "cites",
+   "to": "paper:1701.02422"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/evanescent-ambiguity-at-seven-loops.md",
+   "rel": "cites",
+   "to": "paper:1706.01486"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/evanescent-ambiguity-at-seven-loops.md",
+   "rel": "cites",
+   "to": "paper:1712.03928"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/evanescent-ambiguity-at-seven-loops.md",
+   "rel": "cites",
+   "to": "paper:1804.09311"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/evanescent-ambiguity-at-seven-loops.md",
+   "rel": "cites",
+   "to": "paper:2503.01648"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/evanescent-ambiguity-at-seven-loops.md",
+   "rel": "mentions",
+   "to": "paper:1507.06118"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/evanescent-ambiguity-at-seven-loops.md",
+   "rel": "refers",
+   "to": "cell:supergravity/two-loop-divergence"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/evanescent-ambiguity-at-seven-loops.md",
+   "rel": "uses",
+   "to": "number:two-loop-coefficient"
   },
   {
    "from": "file:problems/n8-finiteness/partial/n4-four-loop-divergence.md",
