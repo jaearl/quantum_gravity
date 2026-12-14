@@ -1519,6 +1519,11 @@
    "label": "Without an S-matrix: an invariant metric observable gives 41/(10π) from graviton loops, and 31/(60π) in total around a quantum point source",
    "kind": "file"
   },
+  "file:problems/newton-41/partial/lqg-effective-metrics-far-field.md": {
+   "path": "problems/newton-41/partial/lqg-effective-metrics-far-field.md",
+   "label": "Loop-quantum-gravity effective black-hole metrics have no one-loop 1/r³ term",
+   "kind": "file"
+  },
   "file:problems/newton-41/partial/target-with-massless-matter.md": {
    "path": "problems/newton-41/partial/target-with-massless-matter.md",
    "label": "The number to reproduce depends on the massless fields in the loop",
@@ -1592,6 +1597,11 @@
   "file:problems/separating-observable/partial/tensor-tilt-coefficient.md": {
    "path": "problems/separating-observable/partial/tensor-tilt-coefficient.md",
    "label": "The form-factor tensor tilt is 4/N, not 16/N: the tensor-form-factor separator's kill condition 4 settled",
+   "kind": "file"
+  },
+  "file:problems/two-loop-divergence/partial/horava-marginal-r3-piece.md": {
+   "path": "problems/two-loop-divergence/partial/horava-marginal-r3-piece.md",
+   "label": "Hořava gravity: only the time-symmetric piece of the Goroff–Sagnotti density, ν₃ tr(Ric³), is a marginal coupling",
    "kind": "file"
   },
   "file:problems/two-loop-divergence/partial/log-coefficient-by-field-content.md": {
@@ -3996,6 +4006,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:1806.02406": {
+   "label": "Ashtekar, Olmedo & Singh 2018, \"Quantum Extension of the Kruskal Space-time\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1806.03605": {
    "label": "Anselmi & Piva 2018, \"Quantum Gravity, Fakeons And Microcausality\"",
    "kind": "paper",
@@ -4117,8 +4132,13 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:1902.04032": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:1902.07874": {
-   "label": "Bouhmadi-López et al. 2019",
+   "label": "Bouhmadi-López, Brahma, Chen, Chen & Yeom 2019, Comment on \"Quantum Transfiguration of Kruskal Black Holes\"",
    "kind": "paper",
    "opened": false
   },
@@ -4326,6 +4346,11 @@
    "label": "Xu & Ong 2020",
    "kind": "paper",
    "opened": false
+  },
+  "paper:2005.02309": {
+   "label": "Ashtekar & Olmedo 2020, \"Properties of a recent quantum extension of the Kruskal geometry\"",
+   "kind": "paper",
+   "opened": true
   },
   "paper:2005.03121": {
    "label": "Liu et al. 2020",
@@ -4713,6 +4738,11 @@
    "label": "Borissova & Platania 2022 (revised 2023)",
    "kind": "paper",
    "opened": false
+  },
+  "paper:2210.02253": {
+   "label": "Lewandowski, Ma, Yang & Zhang 2023, \"Quantum Oppenheimer-Snyder and Swiss Cheese models\"",
+   "kind": "paper",
+   "opened": true
   },
   "paper:2212.00933": {
    "label": "Zhang, Liu & Han 2022",
@@ -5859,6 +5889,11 @@
    "label": "Kallosh, Linde, Prokushkin & Shmakova 2002",
    "kind": "paper",
    "opened": false
+  },
+  "paper:hep-th/0211071": {
+   "label": "Bjerrum-Bohr, Donoghue & Holstein 2003, \"Quantum Corrections to the Schwarzschild and Kerr Metrics\"",
+   "kind": "paper",
+   "opened": true
   },
   "paper:hep-th/0211072": {
    "label": "Bjerrum-Bohr, Donoghue & Holstein 2003, \"Quantum Gravitational Corrections to the Nonrelativistic Scattering Potential of Two Masses\", Phys. Rev. D 67, 084033",
@@ -23582,6 +23617,46 @@
    "to": "number:newton-quantum-coefficient"
   },
   {
+   "from": "file:problems/newton-41/partial/lqg-effective-metrics-far-field.md",
+   "rel": "cites",
+   "to": "paper:1806.02406"
+  },
+  {
+   "from": "file:problems/newton-41/partial/lqg-effective-metrics-far-field.md",
+   "rel": "cites",
+   "to": "paper:1902.07874"
+  },
+  {
+   "from": "file:problems/newton-41/partial/lqg-effective-metrics-far-field.md",
+   "rel": "cites",
+   "to": "paper:2005.02309"
+  },
+  {
+   "from": "file:problems/newton-41/partial/lqg-effective-metrics-far-field.md",
+   "rel": "cites",
+   "to": "paper:2210.02253"
+  },
+  {
+   "from": "file:problems/newton-41/partial/lqg-effective-metrics-far-field.md",
+   "rel": "cites",
+   "to": "paper:hep-th/0211071"
+  },
+  {
+   "from": "file:problems/newton-41/partial/lqg-effective-metrics-far-field.md",
+   "rel": "mentions",
+   "to": "paper:1902.04032"
+  },
+  {
+   "from": "file:problems/newton-41/partial/lqg-effective-metrics-far-field.md",
+   "rel": "refers",
+   "to": "cell:loop-quantum-gravity/newton-quantum-correction"
+  },
+  {
+   "from": "file:problems/newton-41/partial/lqg-effective-metrics-far-field.md",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
+  },
+  {
    "from": "file:problems/newton-41/partial/target-with-massless-matter.md",
    "rel": "cites",
    "to": "paper:1412.6021"
@@ -23820,6 +23895,36 @@
    "from": "file:problems/separating-observable/partial/tensor-tilt-coefficient.md",
    "rel": "refers",
    "to": "proposal:tensor-form-factor-separator"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/horava-marginal-r3-piece.md",
+   "rel": "cites",
+   "to": "paper:1701.02422"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/horava-marginal-r3-piece.md",
+   "rel": "cites",
+   "to": "paper:2110.14688"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/horava-marginal-r3-piece.md",
+   "rel": "cites",
+   "to": "paper:2310.07841"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/horava-marginal-r3-piece.md",
+   "rel": "cites",
+   "to": "paper:2411.13574"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/horava-marginal-r3-piece.md",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/gr-limit"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/horava-marginal-r3-piece.md",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/two-loop-divergence"
   },
   {
    "from": "file:problems/two-loop-divergence/partial/log-coefficient-by-field-content.md",
