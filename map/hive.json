@@ -1692,6 +1692,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/cdt-two-mass-force/partial/regge-wilson-line-potential.md",
+   "path": "problems/cdt-two-mass-force/partial/regge-wilson-line-potential.md",
+   "label": "The Regge-calculus Wilson-line potential, and why it does not carry over to a causal triangulation as written",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/gravitational-entanglement/partial/allowed-departure-and-runs.md",
    "path": "problems/gravitational-entanglement/partial/allowed-departure-and-runs.md",
    "label": "How large a departure from the Newtonian phase is still allowed in the two-mass experiment, what Casimir–Polder adds, and how many runs it would take to see either",
@@ -2547,6 +2553,12 @@
    "opened": false
   },
   {
+   "id": "paper:0706.2342",
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:0707.4026",
    "label": "Jacobson 2007, \"Renormalization and black hole entropy in Loop Quantum Gravity\"",
    "kind": "paper",
@@ -2993,6 +3005,12 @@
    "label": "Contaldi, Dowker & Philpott 2010",
    "kind": "paper",
    "opened": false
+  },
+  {
+   "id": "paper:1002.3298",
+   "label": "Ambjørn, Görlich, Jordan, Jurkiewicz & Loll 2010",
+   "kind": "paper",
+   "opened": true
   },
   {
    "id": "paper:1002.3966",
@@ -3592,6 +3610,12 @@
    "opened": true
   },
   {
+   "id": "paper:1305.4582",
+   "label": "Jordan & Loll 2013",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1305.4876",
    "label": "Bern, Davies & Dennen 2013, \"The Ultraviolet Structure of Half-Maximal Supergravity with Matter Multiplets at Two and Three Loops\"",
    "kind": "paper",
@@ -3619,7 +3643,7 @@
    "id": "paper:1307.5469",
    "label": "Jordan & Loll 2013",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:1307.7696",
@@ -7201,6 +7225,12 @@
   {
    "id": "paper:hep-th/9404187",
    "label": "Barvinsky, Gusev, Vilkovisky & Zhytnikov 1994, \"The one-loop effective action and trace anomaly in four dimensions\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:hep-th/9406163",
+   "label": "Hamber & Williams 1994, \"Newtonian Potential in Quantum Regge Gravity\", Nucl. Phys. B 435 (1995) 361",
    "kind": "paper",
    "opened": true
   },
@@ -24997,6 +25027,41 @@
    "from": "file:problems/cdt-two-mass-force/partial/free-particle-controls.md",
    "rel": "refers",
    "to": "proposal:cdt-newton-binding"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/regge-wilson-line-potential.md",
+   "rel": "cites",
+   "to": "paper:1002.3298"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/regge-wilson-line-potential.md",
+   "rel": "cites",
+   "to": "paper:1002.4618"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/regge-wilson-line-potential.md",
+   "rel": "cites",
+   "to": "paper:1305.4582"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/regge-wilson-line-potential.md",
+   "rel": "cites",
+   "to": "paper:1307.5469"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/regge-wilson-line-potential.md",
+   "rel": "cites",
+   "to": "paper:hep-lat/9604023"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/regge-wilson-line-potential.md",
+   "rel": "cites",
+   "to": "paper:hep-th/9406163"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/regge-wilson-line-potential.md",
+   "rel": "mentions",
+   "to": "paper:0706.2342"
   },
   {
    "from": "file:problems/gravitational-entanglement/partial/allowed-departure-and-runs.md",
