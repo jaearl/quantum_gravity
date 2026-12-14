@@ -1459,6 +1459,11 @@
    "label": "How far a quantised-gravity prediction can depart from the Newtonian rate in the two-mass experiment",
    "kind": "file"
   },
+  "file:problems/gravitational-entanglement/partial/what-entanglement-would-show.md": {
+   "path": "problems/gravitational-entanglement/partial/what-entanglement-would-show.md",
+   "label": "What an observed two-mass entanglement would show: the constraint reading and the locality reading",
+   "kind": "file"
+  },
   "file:problems/gravitational-entanglement/partial/who-predicts-what.md": {
    "path": "problems/gravitational-entanglement/partial/who-predicts-what.md",
    "label": "Who predicts what in the two-mass experiment, and what the \"no entanglement\" theories predict instead",
@@ -3761,6 +3766,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:1707.06036": {
+   "label": "Marletto & Vedral 2017, \"Gravitationally-induced entanglement between two massive particles is sufficient evidence of quantum effects in gravity\", Phys. Rev. Le",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1707.06050": {
    "label": "Bose, Mazumdar, Morley, Ulbricht, Toroš, Paternostro, Geraci, Barker, Kim & Milburn 2017, \"A Spin Entanglement Witness for Quantum Gravity\", Phys. Rev. Lett. 11",
    "kind": "paper",
@@ -3938,6 +3948,11 @@
   },
   "paper:1804.09311": {
    "label": "Bern et al. 2018",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1804.11315": {
+   "label": "Anastopoulos & Hu 2018, comment on [1] and [2]",
    "kind": "paper",
    "opened": true
   },
@@ -4650,6 +4665,11 @@
   },
   "paper:2207.12401": {
    "label": "Anselmi 2022, \"Purely virtual extension of quantum field theory for gauge invariant fields: quantum gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:2208.09489": {
+   "label": "Martín-Martínez & Perche 2023, \"What gravity mediated entanglement can really tell us about quantum gravity\"",
    "kind": "paper",
    "opened": true
   },
@@ -23194,6 +23214,26 @@
    "from": "file:problems/gravitational-entanglement/partial/departure-from-newtonian-rate.md",
    "rel": "uses",
    "to": "number:newton-quantum-coefficient"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/what-entanglement-would-show.md",
+   "rel": "cites",
+   "to": "paper:1707.06036"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/what-entanglement-would-show.md",
+   "rel": "cites",
+   "to": "paper:1707.06050"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/what-entanglement-would-show.md",
+   "rel": "cites",
+   "to": "paper:1804.11315"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/what-entanglement-would-show.md",
+   "rel": "cites",
+   "to": "paper:2208.09489"
   },
   {
    "from": "file:problems/gravitational-entanglement/partial/who-predicts-what.md",
