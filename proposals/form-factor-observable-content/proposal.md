@@ -16,7 +16,7 @@ So the count of inputs differs by sector, and for the exponential H "every order
 
 ## Assumptions
 1. Rules 1 to 3 of `proposals/entire-form-factor-gravity/proposal.md`; matter local and minimally coupled (its assumption 3). **Assumed.**
-2. One-graviton exchange between conserved sources is the general-relativity expression times 1/a(k²) = e^{−H(k²/M²)}. **From the proposal** (its propagator, [3, Eq. 21]).
+2. One-graviton exchange between conserved sources is the general-relativity expression times 1/a(k²) = e^{−H(k²/M²)}. **From the proposal** (its propagator, [3, Eq. 13]; the exchange integral with 1/a is [3, Eq. 20], and Eq. 21 is the erf potential of the exponential form factor).
 3. Partial-wave unitarity, |Re a_J| ≤ ½, as the test of the tree level. **Assumed**; standard.
 
 ## Mathematical structure
