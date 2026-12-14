@@ -13,7 +13,7 @@ python scripts/trace.py proposals/zero-action-gravity/proposal.md
 python scripts/trace.py number:zag-metric-loop-g
 ```
 
-Counts: 8 approach, 32 attack, 144 cell, 60 development, 62 file, 49 note, 13 number, 784 paper, 31 proposal, 7 qg, 533 question, 11 requirement, 64 scorecard, 19 synthesis, 18 test; 4683 links.
+Counts: 8 approach, 32 attack, 144 cell, 60 development, 62 file, 50 note, 13 number, 784 paper, 31 proposal, 7 qg, 533 question, 11 requirement, 64 scorecard, 19 synthesis, 18 test; 4690 links.
 
 ## Numbers
 
@@ -61,8 +61,8 @@ Papers by the number of files that cite them. A challenge to one of these reache
 | arXiv:1411.6513, Belenchia, Benincasa & Liberati 2014, "Nonlocal Scalar Quantum Field Theory from Causal Sets" | 10 | `sources/notes/1411.6513.md` |
 | arXiv:1809.05037, Anselmi 2018, "Fakeons, microcausality and the classical limit of quantum gravity" | 10 | `sources/notes/1809.05037.md` |
 | arXiv:2005.10293, Anselmi, Bianchi & Piva 2020, "Predictions of quantum gravity in inflationary cosmology: effects of the Weyl-squared term" | 10 | - |
+| arXiv:2404.11670, Homšak & Veroni 2024, "Boltzmannian state counting for black hole entropy in Causal Set Theory" | 10 | `sources/notes/2404.11670.md` |
 | arXiv:hep-th/0211072, Bjerrum-Bohr, Donoghue & Holstein 2003, "Quantum Gravitational Corrections to the Nonrelativistic Scattering Potential of Two Masses", Phys. Rev. D 67, 084033 | 10 | `sources/notes/hep-th_0211072.md` |
-| arXiv:1012.4707, Rovelli 2010, "Loop quantum gravity: the first twenty five years" | 9 | `sources/notes/1012.4707.md` |
 
 ## Frameworks
 

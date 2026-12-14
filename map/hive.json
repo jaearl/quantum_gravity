@@ -2226,6 +2226,12 @@
    "kind": "note"
   },
   {
+   "id": "note:1909.08620",
+   "path": "sources/notes/1909.08620.md",
+   "label": "Horizon Molecules in Causal Set Theory",
+   "kind": "note"
+  },
+  {
    "id": "note:1911.02967",
    "path": "sources/notes/1911.02967.md",
    "label": "A Critique of the Asymptotic Safety Program",
@@ -4996,9 +5002,10 @@
   },
   {
    "id": "paper:1909.08620",
-   "label": "Barton et al. 2019, \"Horizon Molecules in Causal Set Theory\"",
+   "label": "Barton, Counsell, Dowker, Gould, Jubb & Taylor 2019, \"Horizon Molecules in Causal Set Theory\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1909.08620.md"
   },
   {
    "id": "paper:1911.00529",
@@ -27029,6 +27036,41 @@
    "from": "note:1905.08669",
    "rel": "refers",
    "to": "proposal:cdt-newton-binding"
+  },
+  {
+   "from": "note:1909.08620",
+   "rel": "cites",
+   "to": "paper:1909.08620"
+  },
+  {
+   "from": "note:1909.08620",
+   "rel": "mentions",
+   "to": "paper:2012.06212"
+  },
+  {
+   "from": "note:1909.08620",
+   "rel": "mentions",
+   "to": "paper:2404.11670"
+  },
+  {
+   "from": "note:1909.08620",
+   "rel": "notes",
+   "to": "paper:1909.08620"
+  },
+  {
+   "from": "note:1909.08620",
+   "rel": "refers",
+   "to": "cell:causal-sets/bh-entropy"
+  },
+  {
+   "from": "note:1909.08620",
+   "rel": "refers",
+   "to": "cell:causal-sets/entropy-bounds"
+  },
+  {
+   "from": "note:1909.08620",
+   "rel": "refers",
+   "to": "proposal:one-length"
   },
   {
    "from": "note:1911.02967",
