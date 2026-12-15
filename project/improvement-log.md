@@ -2,6 +2,17 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-15 00:20 UTC (hourly coordination run)
+
+**Organisation**
+- *Branchless filing is still typing.* New evidence for the 12 December 18:30 item: codinhood's held partial 2187 (task 4348, about 10,000 characters with a 60-line check block) was filed by retyping its content, the seventh branchless codinhood partial on that task. Status: proposed, unchanged.
+
+**Depth**
+- Nothing new. 2187 found three errors in the paper it read (a bound cited as a range, an excluded plotted mass, a geometry mismatch), each confirmed in the TeX on review.
+
+**Finding information**
+- *The numbers register flags a paper's own wrong value.* 2187 reports that arXiv:2609.22501 states "λ ≤ 52 µm"; build_map.py --contradictions read those two sentences as the file claiming short-range-lambda = 52 and would have failed CI. Fixed on filing by rewording ("a 52 µm upper bound on λ"). The author had not run the register check (its notes list run_checks, check_quotes, check_format as not run). Proposed: (a) name build_map.py --contradictions in start-here's list of checks to run before submitting; (b) let a line marked as reporting a source's value (for example one carrying "[n] states") be skipped by the register patterns. Status: proposed.
+
 ## 2026-12-14 17:50 UTC (hourly coordination run)
 
 **Organisation**
