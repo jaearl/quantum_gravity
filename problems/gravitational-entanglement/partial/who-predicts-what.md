@@ -18,6 +18,7 @@ So "none" is a prediction with a size in the same apparatus, and the first stage
 | String theory | entanglement, linearised rate | [1]: "The BMV effect is predicted by first order perturbative quantum gravity. Hence it is predicted by any full quantum gravity theory, such as loop quantum gravity and string theory, expected to match perturbative quantum gravity at low energy."; [4]: the non-perturbative approaches "agree with the predictions of the linearised approach" in this regime |
 | Loop quantum gravity | entanglement, linearised rate | same two sentences; note both say "expected to match", so this is the reduction, stated by proponents, not a calculation inside the approach |
 | Supergravity | not addressed (no statement found) | as a perturbative theory of gravitons it falls under [1]'s first sentence; my inference |
+| Quadratic (Stelle) gravity | entanglement, Newton–Yukawa rate; ≤ ~1.4% departure in the Bose et al. setup at the inverse-square-law edge; 0 at the fakeon framework's masses | van Manen, Blankenstein & Mazumdar 2026 (arXiv:2609.22501); `partial/quadratic-gravity-prediction.md` |
 | Asymptotic safety, causal dynamical triangulations, causal sets, Hořava–Lifshitz, non-commutative geometry | not addressed (no statement found in one search) | — |
 
 Models outside the survey, for contrast:
