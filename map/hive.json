@@ -1722,6 +1722,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/gravitational-entanglement/partial/post-newtonian-entangling-terms.md",
+   "path": "problems/gravitational-entanglement/partial/post-newtonian-entangling-terms.md",
+   "label": "Post-Newtonian terms in the entangling phase: at most 2 × 10⁻²³ from the branch motion in the Bose et al. setup, and a dip that needs 34–170 GHz traps",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/gravitational-entanglement/partial/quadratic-gravity-prediction.md",
    "path": "problems/gravitational-entanglement/partial/quadratic-gravity-prediction.md",
    "label": "Quadratic gravity's entangling phase: at most 1.3% from Newton's in the Bose et al. setup, zero at the fakeon framework's masses",
@@ -6066,9 +6072,9 @@
   },
   {
    "id": "paper:2405.04661",
-   "label": "",
+   "label": "M. Toroš, M. Schut, P. Andriolo, S. Bose & A. Mazumdar, \"Relativistic Dips in Entangling Power of Gravity\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:2405.04708",
@@ -6552,6 +6558,12 @@
    "label": "Koch, Laporte & Saueressig 2026",
    "kind": "paper",
    "opened": true
+  },
+  {
+   "id": "paper:2606.31678",
+   "label": "",
+   "kind": "paper",
+   "opened": false
   },
   {
    "id": "paper:2607.03429",
@@ -25381,6 +25393,26 @@
    "from": "file:problems/gravitational-entanglement/partial/finite-size-correction-is-newtonian.md",
    "rel": "mentions",
    "to": "paper:2405.04661"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/post-newtonian-entangling-terms.md",
+   "rel": "cites",
+   "to": "paper:1707.06050"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/post-newtonian-entangling-terms.md",
+   "rel": "cites",
+   "to": "paper:2205.01967"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/post-newtonian-entangling-terms.md",
+   "rel": "cites",
+   "to": "paper:2405.04661"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/post-newtonian-entangling-terms.md",
+   "rel": "cites",
+   "to": "paper:2606.31678"
   },
   {
    "from": "file:problems/gravitational-entanglement/partial/quadratic-gravity-prediction.md",
