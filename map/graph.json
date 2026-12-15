@@ -1584,6 +1584,11 @@
    "label": "The rotating Bonanno–Reuter metric is not unique: the cutoff choices its authors allow move the light-ring shift coefficient by a factor of 19 at a/M = 0.68",
    "kind": "file"
   },
+  "file:problems/rotating-ringdown/partial/dcs-gravitational-220-published.md": {
+   "path": "problems/rotating-ringdown/partial/dcs-gravitational-220-published.md",
+   "label": "The rotating gravitational 220 mode is published for dynamical Chern–Simons gravity, the axion part of the string effective action; against the neutron-star bound the shift is at most 3 × 10⁻⁴ of Kerr",
+   "kind": "file"
+  },
   "file:problems/rotating-ringdown/partial/eft-rotating-modes-published.md": {
    "path": "problems/rotating-ringdown/partial/eft-rotating-modes-published.md",
    "label": "The rotating 220 mode is already computed for the general higher-derivative correction",
@@ -4356,6 +4361,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:2004.01253": {
+   "label": "Silva, Holgado, Cárdenas-Avendaño & Yunes 2021, \"Astrophysical and theoretical physics implications from multimessenger neutron star observations\", Phys. Rev. L",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:2004.05863": {
    "label": "Hashimoto, Iizuka & Matsuo 2020, \"Islands in Schwarzschild black holes\", JHEP 06 (2020) 085",
    "kind": "paper",
@@ -4535,6 +4545,11 @@
   },
   "paper:2103.00929": {
    "label": "Franchini, Herrero-Valea & Barausse 2021, \"The relation between general relativity and a class of Hořava gravity theories\", Phys. Rev. D 103, 084012",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:2103.09913": {
+   "label": "Wagle, Yunes & Silva 2022, \"Quasinormal modes of slowly-rotating black holes in dynamical Chern-Simons gravity\", Phys. Rev. D 105, 124003",
    "kind": "paper",
    "opened": true
   },
@@ -5159,6 +5174,11 @@
   },
   "paper:2503.01648": {
    "label": "Bossard & Stelle 2025, \"The Ultraviolet Problem in Supergravity\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:2503.11759": {
+   "label": "Chung, Lam & Yunes 2025, \"Quasinormal mode frequencies and gravitational perturbations of spinning black holes in modified gravity through METRICS: The dynamica",
    "kind": "paper",
    "opened": true
   },
@@ -23950,6 +23970,36 @@
    "from": "file:problems/rotating-ringdown/partial/cutoff-choice-not-unique.md",
    "rel": "refers",
    "to": "proposal:rotating-ringdown-estimate"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/dcs-gravitational-220-published.md",
+   "rel": "cites",
+   "to": "paper:2004.01253"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/dcs-gravitational-220-published.md",
+   "rel": "cites",
+   "to": "paper:2103.09913"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/dcs-gravitational-220-published.md",
+   "rel": "cites",
+   "to": "paper:2111.04750"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/dcs-gravitational-220-published.md",
+   "rel": "cites",
+   "to": "paper:2503.11759"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/dcs-gravitational-220-published.md",
+   "rel": "cites",
+   "to": "paper:2610.16054"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/dcs-gravitational-220-published.md",
+   "rel": "refers",
+   "to": "test:kerr-ringdown"
   },
   {
    "from": "file:problems/rotating-ringdown/partial/eft-rotating-modes-published.md",
