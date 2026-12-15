@@ -1914,6 +1914,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/separating-observable/partial/tensor-power-sign.md",
+   "path": "problems/separating-observable/partial/tensor-power-sign.md",
+   "label": "The form-factor tensor power is divided by the operator at the pole: the tensor-form-factor separator's F1 sign settled",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/separating-observable/partial/tensor-tilt-coefficient.md",
    "path": "problems/separating-observable/partial/tensor-tilt-coefficient.md",
    "label": "The form-factor tensor tilt is 4/N, not 16/N: the tensor-form-factor separator's kill condition 4 settled",
@@ -26081,6 +26087,36 @@
    "from": "file:problems/separating-observable/partial/rho-beyond-leading-order.md",
    "rel": "refers",
    "to": "proposal:tensor-ratio-separator"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/tensor-power-sign.md",
+   "rel": "cites",
+   "to": "paper:1604.03127"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/tensor-power-sign.md",
+   "rel": "cites",
+   "to": "paper:1711.08864"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/tensor-power-sign.md",
+   "rel": "cites",
+   "to": "paper:2003.00629"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/tensor-power-sign.md",
+   "rel": "cites",
+   "to": "paper:2209.02515"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/tensor-power-sign.md",
+   "rel": "refers",
+   "to": "proposal:tensor-form-factor-separator"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/tensor-power-sign.md",
+   "rel": "uses",
+   "to": "number:tensor-to-scalar-bound"
   },
   {
    "from": "file:problems/separating-observable/partial/tensor-tilt-coefficient.md",
