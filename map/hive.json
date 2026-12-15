@@ -1872,6 +1872,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/rotating-ringdown/partial/heterotic-220-combined.md",
+   "path": "problems/rotating-ringdown/partial/heterotic-220-combined.md",
+   "label": "In the four-dimensional heterotic action the dilaton and axion couplings are equal, so the two published 220 shifts add to one string prediction: δf/f = −1.75ζ (polar) at a = 0.68, at most 1 × 10⁻⁵ of Kerr",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/rotating-ringdown/partial/scalar-220-direct.md",
    "path": "problems/rotating-ringdown/partial/scalar-220-direct.md",
    "label": "The ℓ = m = 2 scalar mode of two rotating quantum-corrected model metrics, computed directly: the light-ring estimate is 22–24% high at a/M = 0.68",
@@ -5528,7 +5534,7 @@
   },
   {
    "id": "paper:2111.04750",
-   "label": "Cano & Ruipérez 2021, \"String gravity in D = 4\"",
+   "label": "Cano & Ruipérez 2021, \"String gravity in D = 4\", Phys. Rev. D 105, 044022",
    "kind": "paper",
    "opened": true
   },
@@ -6071,6 +6077,12 @@
    "opened": false
   },
   {
+   "id": "paper:2407.20760",
+   "label": "Blázquez-Salcedo, Khoo, Kleihaus & Kunz 2024",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:2408.00226",
    "label": "",
    "kind": "paper",
@@ -6133,6 +6145,12 @@
   {
    "id": "paper:2412.00322",
    "label": "Ong 2024, \"The Case For Black Hole Remnants: A Review\"",
+   "kind": "paper",
+   "opened": false
+  },
+  {
+   "id": "paper:2412.17073",
+   "label": "Blázquez-Salcedo, Khoo, Kleihaus & Kunz 2024",
    "kind": "paper",
    "opened": false
   },
@@ -25901,6 +25919,46 @@
   },
   {
    "from": "file:problems/rotating-ringdown/partial/eft-rotating-modes-published.md",
+   "rel": "refers",
+   "to": "test:kerr-ringdown"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/heterotic-220-combined.md",
+   "rel": "cites",
+   "to": "paper:2004.01253"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/heterotic-220-combined.md",
+   "rel": "cites",
+   "to": "paper:2104.11189"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/heterotic-220-combined.md",
+   "rel": "cites",
+   "to": "paper:2111.04750"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/heterotic-220-combined.md",
+   "rel": "cites",
+   "to": "paper:2406.11986"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/heterotic-220-combined.md",
+   "rel": "cites",
+   "to": "paper:2407.20760"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/heterotic-220-combined.md",
+   "rel": "cites",
+   "to": "paper:2412.17073"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/heterotic-220-combined.md",
+   "rel": "cites",
+   "to": "paper:2503.11759"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/heterotic-220-combined.md",
    "rel": "refers",
    "to": "test:kerr-ringdown"
   },
