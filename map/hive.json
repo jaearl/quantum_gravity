@@ -1878,6 +1878,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/rotating-ringdown/partial/dcs-zero-spin-sign.md",
+   "path": "problems/rotating-ringdown/partial/dcs-zero-spin-sign.md",
+   "label": "The dCS zero-spin axial shift has Chung–Lam–Yunes's sign: a direct solve of the coupled Schwarzschild system gives −0.24614 − 0.12560i per ζ, and Wagle et al.'s zero-spin table is the same system with the coupling product reversed",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/rotating-ringdown/partial/eft-rotating-modes-published.md",
    "path": "problems/rotating-ringdown/partial/eft-rotating-modes-published.md",
    "label": "The rotating 220 mode is already computed for the general higher-derivative correction",
@@ -2947,6 +2953,12 @@
    "opened": true
   },
   {
+   "id": "paper:0907.5008",
+   "label": "Cardoso & Gualtieri, \"Perturbations of Schwarzschild black holes in Dynamical Chern-Simons modified gravity\", PRD 80, 064008 (2009)",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:0908.0333",
    "label": "Tong 2009, \"Lectures on String Theory\"",
    "kind": "paper",
@@ -3100,6 +3112,12 @@
   {
    "id": "paper:1004.3558",
    "label": "[E] Arvanitaki & Dubovsky 2011, \"Exploring the String Axiverse with Precision Black Hole Physics\"",
+   "kind": "paper",
+   "opened": false
+  },
+  {
+   "id": "paper:1004.4007",
+   "label": "Molina, Pani, Cardoso & Gualtieri, \"Gravitational signature of Schwarzschild black holes in dynamical Chern-Simons gravity\", PRD 81, 124021 (2010)",
    "kind": "paper",
    "opened": false
   },
@@ -5467,6 +5485,12 @@
    "opened": false
   },
   {
+   "id": "paper:2106.06209",
+   "label": "Srivastava, Chen & Shankaranarayanan",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:2107.03390",
    "label": "Geng, Karch, Perez-Pardavila, Raju, Randall, Riojas & Shashi 2021, \"Inconsistency of Islands in Theories with Long-Range Gravity\"",
    "kind": "paper",
@@ -6207,6 +6231,12 @@
    "label": "Same authors 2025, \"Noncommutative Quasinormal Modes and the Violation of Isospectrality\"",
    "kind": "paper",
    "opened": true
+  },
+  {
+   "id": "paper:2503.15606",
+   "label": "Li, Wagle, Chen & Yunes, \"Perturbations of spinning black holes in dynamical Chern-Simons gravity: Slow rotation quasinormal modes\"",
+   "kind": "paper",
+   "opened": false
   },
   {
    "id": "paper:2503.19774",
@@ -25961,6 +25991,41 @@
    "from": "file:problems/rotating-ringdown/partial/dcs-gravitational-220-published.md",
    "rel": "refers",
    "to": "test:kerr-ringdown"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/dcs-zero-spin-sign.md",
+   "rel": "cites",
+   "to": "paper:0907.5008"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/dcs-zero-spin-sign.md",
+   "rel": "cites",
+   "to": "paper:1004.4007"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/dcs-zero-spin-sign.md",
+   "rel": "cites",
+   "to": "paper:2103.09913"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/dcs-zero-spin-sign.md",
+   "rel": "cites",
+   "to": "paper:2106.06209"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/dcs-zero-spin-sign.md",
+   "rel": "cites",
+   "to": "paper:2503.11759"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/dcs-zero-spin-sign.md",
+   "rel": "cites",
+   "to": "paper:2503.15606"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/dcs-zero-spin-sign.md",
+   "rel": "cites",
+   "to": "paper:2610.16054"
   },
   {
    "from": "file:problems/rotating-ringdown/partial/eft-rotating-modes-published.md",
