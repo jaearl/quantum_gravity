@@ -1509,6 +1509,11 @@
    "label": "Sen's coefficient for pure gravity and for the Standard Model, by the size of the hole",
    "kind": "file"
   },
+  "file:problems/log-correction/partial/string-correspondence-logarithm.md": {
+   "path": "problems/log-correction/partial/string-correspondence-logarithm.md",
+   "label": "String theory's one Schwarzschild logarithm match is a matching condition, not a count",
+   "kind": "file"
+  },
   "file:problems/n8-finiteness/partial/evanescent-ambiguity-at-seven-loops.md": {
    "path": "problems/n8-finiteness/partial/evanescent-ambiguity-at-seven-loops.md",
    "label": "The seven-loop N = 8 pole is free of the evanescent ambiguity that makes pure gravity's 209 scheme-dependent; the N = 4 four-loop precedent is not",
@@ -6235,7 +6240,12 @@
    "opened": true
   },
   "paper:hep-th/9612146": {
-   "label": "Horowitz & Polchinski 1997, \"A Correspondence Principle for Black Holes and Strings\"",
+   "label": "Horowitz & Polchinski 1997, \"A Correspondence Principle for Black Holes and Strings\", Phys. Rev. D 55, 6189",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:hep-th/9701106": {
+   "label": "Solodukhin 1997, \"Entropy of Schwarzschild black hole and string-black hole correspondence\", Phys. Rev. D 57, 2410 (1998)",
    "kind": "paper",
    "opened": true
   },
@@ -23698,6 +23708,31 @@
   },
   {
    "from": "file:problems/log-correction/partial/sen-coefficient-by-size.md",
+   "rel": "uses",
+   "to": "number:sen-c-local-pure-gravity"
+  },
+  {
+   "from": "file:problems/log-correction/partial/string-correspondence-logarithm.md",
+   "rel": "cites",
+   "to": "paper:1205.0971"
+  },
+  {
+   "from": "file:problems/log-correction/partial/string-correspondence-logarithm.md",
+   "rel": "cites",
+   "to": "paper:hep-th/9612146"
+  },
+  {
+   "from": "file:problems/log-correction/partial/string-correspondence-logarithm.md",
+   "rel": "cites",
+   "to": "paper:hep-th/9701106"
+  },
+  {
+   "from": "file:problems/log-correction/partial/string-correspondence-logarithm.md",
+   "rel": "refers",
+   "to": "cell:string-theory/bh-entropy"
+  },
+  {
+   "from": "file:problems/log-correction/partial/string-correspondence-logarithm.md",
    "rel": "uses",
    "to": "number:sen-c-local-pure-gravity"
   },
