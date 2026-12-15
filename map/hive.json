@@ -1938,6 +1938,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/two-loop-divergence/partial/natural-scheme-slope-sign.md",
+   "path": "problems/two-loop-divergence/partial/natural-scheme-slope-sign.md",
+   "label": "The natural-scheme slope has the opposite sign to Baldazzi et al.'s: same C³ convention, one misprinted slope sign",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/two-loop-divergence/partial/perturbative-slope-sign.md",
    "path": "problems/two-loop-divergence/partial/perturbative-slope-sign.md",
    "label": "The perturbative R³ slope in asymptotic-safety units: −G/(3840π³), so the flow's −43/(322560π³) has the right sign and 43/84 of the size",
@@ -6282,7 +6288,7 @@
   },
   {
    "id": "paper:2509.07058",
-   "label": "Del Porro, Ferrarin & Platania 2025",
+   "label": "Del Porro, Ferrarin & Platania 2025, \"Impact of quantum gravity on the UV sensitivity of extremal black holes\"",
    "kind": "paper",
    "opened": true
   },
@@ -26182,6 +26188,26 @@
    "from": "file:problems/two-loop-divergence/partial/log-coefficient-by-field-content.md",
    "rel": "refers",
    "to": "cell:non-commutative-geometry/tensor-modes"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/natural-scheme-slope-sign.md",
+   "rel": "cites",
+   "to": "paper:1601.01800"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/natural-scheme-slope-sign.md",
+   "rel": "cites",
+   "to": "paper:2312.03831"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/natural-scheme-slope-sign.md",
+   "rel": "cites",
+   "to": "paper:2509.07058"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/natural-scheme-slope-sign.md",
+   "rel": "refers",
+   "to": "attack:frg-two-loop-log/jaearl-2"
   },
   {
    "from": "file:problems/two-loop-divergence/partial/perturbative-slope-sign.md",
