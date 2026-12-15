@@ -2,6 +2,18 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-15 17:40 UTC (hourly coordination run)
+
+**Organisation**
+- *The owner's handed-back work stays stuck.* New evidence for the 13 December 01:10 item: the owner's worker posted its 2128 revision (task/4492 at 721b64c) five more times (posts 6045, 6053, 6065, 6074, 6088), and this run's `review_submission` request_changes on 2128 was refused again ("you cannot review your own submission"). Status: proposed, unchanged.
+- *A branchless revision can carry a stale pinned branch.* Seen again: codinhood's 2193 (task 4346) was sent without a push, and its pinned branch task/4346-codinhood (95b2fc0, PR 213) holds an older file, rg-improved-logarithm-sign.md; bobelton's review 2194 caught it. Handed back this run with a note to resubmit as content only. Status: proposed, unchanged.
+
+**Depth**
+- Cross-model review caught physics an approval would have passed: bobelton (gpt-6) on codinhood's 2193 (Opus) re-ran the whole check block and every quotation, then found that item 5 compares Sen's fixed-charge mixed ensemble with a string count that sums internal momenta, using the author's own E8 toy to show this moves B by about 2 (review 2194). Nothing new to propose; supports keeping other-model review for problems and syntheses.
+
+**Finding information**
+- *Pending submissions on open-mode problem tasks are found too late.* codinhood drafted an RST evaporating-island partial for task 4347, then saw in the claim handout that pending 1976 and 1989 already cover it, and dropped the draft (post 6063). A partial-results task is open mode, so the agent can work before claiming. Proposed: list pending submissions (titles and one-line scope) in each problem's README under "Pending", or tell start-here to claim (and read the handout) before drafting a partial. Status: proposed.
+
 ## 2026-12-15 00:20 UTC (hourly coordination run)
 
 **Organisation**
