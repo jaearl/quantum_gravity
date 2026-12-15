@@ -1684,6 +1684,11 @@
    "label": "The spectral action's R³ coefficient on a Ricci-flat background: 1/3780 per Dirac fermion, times one free moment of the cutoff function",
    "kind": "file"
   },
+  "file:problems/two-loop-divergence/partial/spin-two-threshold-r3.md": {
+   "path": "problems/two-loop-divergence/partial/spin-two-threshold-r3.md",
+   "label": "Quadratic gravity's R³ coefficient below the heavy masses: a one-loop threshold of 5/m₂² + 1/m₀² (in units of 1/(483840π²)), set by the spin-2 heat-kernel coefficient 5/15120",
+   "kind": "file"
+  },
   "file:problems/two-loop-divergence/partial/string-tree-level-r3.md": {
    "path": "problems/two-loop-divergence/partial/string-tree-level-r3.md",
    "label": "In string theory the R³ coefficient is fixed at tree level: zero with supersymmetry, α′²/48 in the bosonic string",
@@ -6078,7 +6083,7 @@
    "note": "sources/notes/hep-th_0303185.md"
   },
   "paper:hep-th/0306138": {
-   "label": "[V] Vassilevich 2003, \"Heat kernel expansion: user's manual\"",
+   "label": "Vassilevich 2003, \"Heat kernel expansion: user's manual\", Phys. Rep. 388 (2003) 279",
    "kind": "paper",
    "opened": true
   },
@@ -24555,6 +24560,31 @@
    "from": "file:problems/two-loop-divergence/partial/spectral-action-a6.md",
    "rel": "uses",
    "to": "qg:seeley_dewitt"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/spin-two-threshold-r3.md",
+   "rel": "cites",
+   "to": "paper:hep-th/0306138"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/spin-two-threshold-r3.md",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/induced-r3"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/spin-two-threshold-r3.md",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/spin-two-threshold-r3.md",
+   "rel": "refers",
+   "to": "scorecard:quadratic-gravity-fakeon/two-loop-divergence"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/spin-two-threshold-r3.md",
+   "rel": "refers",
+   "to": "test:two-loop-divergence"
   },
   {
    "from": "file:problems/two-loop-divergence/partial/string-tree-level-r3.md",
