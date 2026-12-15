@@ -24568,6 +24568,11 @@
   },
   {
    "from": "file:project/improvement-log.md",
+   "rel": "mentions",
+   "to": "paper:2609.22501"
+  },
+  {
+   "from": "file:project/improvement-log.md",
    "rel": "refers",
    "to": "attack:kerr-surface-return/jaearl-1"
   },
