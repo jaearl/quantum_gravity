@@ -1794,6 +1794,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/newton-41/partial/as-propagator-yukawa-tail.md",
+   "path": "problems/newton-41/partial/as-propagator-yukawa-tail.md",
+   "label": "The asymptotic-safety spin-2 propagator of Bosma, Knorr & Saueressig has no 1/r³ term",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/newton-41/partial/causal-set-tree-level-term.md",
    "path": "problems/newton-41/partial/causal-set-tree-level-term.md",
    "label": "A causal-set scalar already has a 1/r³ term at tree level, with coefficient √6/π in units of the nonlocality length",
@@ -25715,6 +25721,26 @@
    "from": "file:problems/n8-finiteness/partial/seven-loop-counterterm-dispute.md",
    "rel": "mentions",
    "to": "paper:2405.20275"
+  },
+  {
+   "from": "file:problems/newton-41/partial/as-propagator-yukawa-tail.md",
+   "rel": "cites",
+   "to": "paper:1904.04845"
+  },
+  {
+   "from": "file:problems/newton-41/partial/as-propagator-yukawa-tail.md",
+   "rel": "mentions",
+   "to": "paper:2606.13098"
+  },
+  {
+   "from": "file:problems/newton-41/partial/as-propagator-yukawa-tail.md",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/newton-quantum-correction"
+  },
+  {
+   "from": "file:problems/newton-41/partial/as-propagator-yukawa-tail.md",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
   },
   {
    "from": "file:problems/newton-41/partial/causal-set-tree-level-term.md",
