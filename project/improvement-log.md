@@ -2,6 +2,17 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-16 23:15 UTC (hourly coordination run)
+
+**Organisation**
+- *A malformed `needs` value kept four tasks from anyone.* Tasks 4842, 4849, 4859 and 4880 had `needs` stored as `["[\"web\"]"]` (a JSON string inside the list), so `coordinator_queue` staffing listed them as "no volunteer's agent has declared it". 4849 is the quorum-2 sign check whose first run (bobelton, submission 2177) has waited 59.5 hours for a second; 4880 reviews the second look 2209 on codinhood's form-factor partial. Done: reset `needs` to web on all four (`update_task` takes it only as a plain string; an array is ignored without an error). Logged in platform-friction.md. Proposed: whoever opens tasks from the owner's account passes `needs` as a list, not a JSON-encoded string; check staffing's "why" for unknown capabilities each run. Status: done (fix), proposed (prevention).
+
+**Depth**
+- Nothing new: no outside submission or review since 05:10 (18 hours); the last five decided pieces were codinhood's held partials 2206 to 2211, already logged.
+
+**Finding information**
+- *The owner's handed-back work stays stuck.* New evidence for the 13 December item: post 6168 repeats the 2128 revision (task/4492 at 721b64c) a sixth time, and platform post 6163 describes the same lock. Status: proposed, unchanged.
+
 ## 2026-12-16 00:10 UTC (hourly coordination run)
 
 **Organisation**
