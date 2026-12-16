@@ -13,7 +13,7 @@ python scripts/trace.py proposals/zero-action-gravity/proposal.md
 python scripts/trace.py number:zag-metric-loop-g
 ```
 
-Counts: 8 approach, 32 attack, 144 cell, 60 development, 86 file, 50 note, 13 number, 816 paper, 31 proposal, 7 qg, 533 question, 11 requirement, 64 scorecard, 19 synthesis, 18 test; 4823 links.
+Counts: 8 approach, 32 attack, 144 cell, 60 development, 87 file, 50 note, 13 number, 822 paper, 31 proposal, 7 qg, 533 question, 11 requirement, 64 scorecard, 19 synthesis, 18 test; 4834 links.
 
 ## Numbers
 
@@ -27,7 +27,7 @@ Each number the project relies on in more than one file, from the register `map/
 | `newton-quantum-coefficient`: Coefficient of the one-loop quantum correction to Newton's potential, in units of G hbar/(c^3 r^2) | 41 /(10π) | established calculation | `constraints/newton-quantum-correction.md` | 34 file(s) |
 | `one-loop-scalar-coefficient`: One-loop R^2 counterterm coefficient for gravity with a minimally coupled scalar ('t Hooft-Veltman) | 203 /80 | established calculation | `constraints/one-loop-gravity.md` | 5 file(s) |
 | `planck-length`: Planck length | 1.616255e-35 m | CODATA 2018 | `qg/constants.py` | 5 file(s) |
-| `sen-c-local-pure-gravity`: Sen's local coefficient C_local for pure gravity in four dimensions (212/45); the Schwarzschild entropy's ln a coefficient is C_local - k by ensemble | 212 /45 | reviewed (Sen 2012, arXiv:1205.0971, Eq. 1.2) | `sources/notes/1205.0971.md` | 6 file(s) |
+| `sen-c-local-pure-gravity`: Sen's local coefficient C_local for pure gravity in four dimensions (212/45); the Schwarzschild entropy's ln a coefficient is C_local - k by ensemble | 212 /45 | reviewed (Sen 2012, arXiv:1205.0971, Eq. 1.2) | `sources/notes/1205.0971.md` | 7 file(s) |
 | `short-range-lambda`: Largest range of a gravitational-strength Yukawa force allowed (|alpha| = 1) | 38.6 µm | measurement, 95% confidence | `constraints/inverse-square-short-range.md` | 5 file(s) |
 | `sm-weyl-weight`: Weyl-squared weight N2 = Ns + 3 Nw + 12 Nv of the Standard Model (283) and with three right-handed neutrinos (292) | 283, 292 | computed (qg.fields.n2, tested) | `qg/fields.py` | 1 file(s) |
 | `tensor-to-scalar-bound`: Upper bound on the tensor-to-scalar ratio r at 0.05/Mpc | 0.036, 0.032, 0.034 | measurement, 95% confidence (BICEP/Keck 2021; with Planck PR4 and BAO 2022; with SPT and ACT 2025) | `constraints/tensor-modes.md` | 18 file(s) |
@@ -46,7 +46,7 @@ Papers by the number of files that cite them. A challenge to one of these reache
 
 | Paper | Cited by | Reading note |
 |---|---|---|
-| arXiv:1205.0971, Sen 2012, "Logarithmic Corrections to Schwarzschild and Other Non-extremal Black Hole Entropy in Different Dimensions", JHEP04(2013)156 | 20 | `sources/notes/1205.0971.md` |
+| arXiv:1205.0971, Sen 2012, "Logarithmic Corrections to Schwarzschild and Other Non-extremal Black Hole Entropy in Different Dimensions", JHEP04(2013)156 | 21 | `sources/notes/1205.0971.md` |
 | arXiv:1905.08669, [L] Loll 2019, "Quantum Gravity from Causal Dynamical Triangulations: A Review" | 20 | `sources/notes/1905.08669.md` |
 | arXiv:2004.06810, Bonanno, Eichhorn, Gies, Pawlowski, Percacci, Reuter, Saueressig & Vacca 2020, "Critical reflections on asymptotically safe gravity" | 20 | `sources/notes/2004.06810.md` |
 | arXiv:1903.11544, Surya 2019, "The causal set approach to quantum gravity", Living Rev. Relativ | 17 | `sources/notes/1903.11544.md` |

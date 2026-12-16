@@ -1758,6 +1758,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/log-correction/partial/horava-logarithm-is-a-mass-choice.md",
+   "path": "problems/log-correction/partial/horava-logarithm-is-a-mass-choice.md",
+   "label": "Hořava–Lifshitz gravity: the Kehagias–Sfetsos logarithm is classical and depends on which mass enters the first law",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/log-correction/partial/horizon-cft-cardy-prefactor.md",
    "path": "problems/log-correction/partial/horizon-cft-cardy-prefactor.md",
    "label": "The horizon-CFT Cardy count gives no logarithm per unit mass, whatever the central charge does",
@@ -2916,8 +2922,20 @@
    "opened": true
   },
   {
+   "id": "paper:0905.0477",
+   "label": "Kehagias & Sfetsos 2009, \"The black hole and FRW geometries of non-relativistic gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:0905.0751",
    "label": "Cai, Cao & Ohta 2009",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:0905.0957",
+   "label": "Myung 2009, \"Thermodynamics of black holes in the deformed Hořava-Lifshitz gravity\"",
    "kind": "paper",
    "opened": true
   },
@@ -3013,6 +3031,12 @@
    "opened": true
   },
   {
+   "id": "paper:0908.4132",
+   "label": "Myung 2009/2010, \"Entropy of black holes in the deformed Hořava-Lifshitz gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:0908.4476",
    "label": "Christensen, Khavkine, Livine & Speziale 2009, \"Sub-leading asymptotic behaviour of area correlations in the Barrett-Crane model\"",
    "kind": "paper",
@@ -3097,8 +3121,20 @@
    "opened": false
   },
   {
+   "id": "paper:0912.3305",
+   "label": "Myung 2010, \"ADM mass and quasilocal energy of black hole in the deformed Hořava-Lifshitz gravity\"",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:0912.3839",
    "label": "Scargle & Simić 2009, \"Photon dispersion in causal sets\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:0912.4832",
+   "label": "Wang, Jing, Ding & Chen 2010, \"First laws of thermodynamics in IR Modified Hǒrava-Lifshitz gravity\"",
    "kind": "paper",
    "opened": true
   },
@@ -3429,6 +3465,12 @@
    "label": "Mitra 2011, \"Area law for black hole entropy in the SU(2) quantum geometry approach\"",
    "kind": "paper",
    "opened": true
+  },
+  {
+   "id": "paper:1107.5878",
+   "label": "Liu & Lu 2011, \"Logarithmic Entropy of Kehagias-Sfetsos black hole with Self-gravitation in Asymptotically Flat IR Modified Horava Gravity\"",
+   "kind": "paper",
+   "opened": false
   },
   {
    "id": "paper:1108.4686",
@@ -4443,7 +4485,7 @@
    "id": "paper:1605.01186",
    "label": "Pradhan 2016",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:1606.01250",
@@ -25632,6 +25674,61 @@
    "from": "file:problems/log-correction/partial/extremal-kerr-and-kerr-cft.md",
    "rel": "cites",
    "to": "paper:2403.11823"
+  },
+  {
+   "from": "file:problems/log-correction/partial/horava-logarithm-is-a-mass-choice.md",
+   "rel": "cites",
+   "to": "paper:0905.0477"
+  },
+  {
+   "from": "file:problems/log-correction/partial/horava-logarithm-is-a-mass-choice.md",
+   "rel": "cites",
+   "to": "paper:0905.0957"
+  },
+  {
+   "from": "file:problems/log-correction/partial/horava-logarithm-is-a-mass-choice.md",
+   "rel": "cites",
+   "to": "paper:0908.4132"
+  },
+  {
+   "from": "file:problems/log-correction/partial/horava-logarithm-is-a-mass-choice.md",
+   "rel": "cites",
+   "to": "paper:0912.3305"
+  },
+  {
+   "from": "file:problems/log-correction/partial/horava-logarithm-is-a-mass-choice.md",
+   "rel": "cites",
+   "to": "paper:0912.4832"
+  },
+  {
+   "from": "file:problems/log-correction/partial/horava-logarithm-is-a-mass-choice.md",
+   "rel": "cites",
+   "to": "paper:1107.5878"
+  },
+  {
+   "from": "file:problems/log-correction/partial/horava-logarithm-is-a-mass-choice.md",
+   "rel": "cites",
+   "to": "paper:1205.0971"
+  },
+  {
+   "from": "file:problems/log-correction/partial/horava-logarithm-is-a-mass-choice.md",
+   "rel": "cites",
+   "to": "paper:1605.01186"
+  },
+  {
+   "from": "file:problems/log-correction/partial/horava-logarithm-is-a-mass-choice.md",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/bh-entropy"
+  },
+  {
+   "from": "file:problems/log-correction/partial/horava-logarithm-is-a-mass-choice.md",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/gr-limit"
+  },
+  {
+   "from": "file:problems/log-correction/partial/horava-logarithm-is-a-mass-choice.md",
+   "rel": "uses",
+   "to": "number:sen-c-local-pure-gravity"
   },
   {
    "from": "file:problems/log-correction/partial/horizon-cft-cardy-prefactor.md",
