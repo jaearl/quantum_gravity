@@ -19,7 +19,8 @@ So "none" is a prediction with a size in the same apparatus, and the first stage
 | Loop quantum gravity | entanglement, linearised rate | same two sentences; note both say "expected to match", so this is the reduction, stated by proponents, not a calculation inside the approach |
 | Supergravity | not addressed (no statement found) | as a perturbative theory of gravitons it falls under [1]'s first sentence; my inference |
 | Quadratic (Stelle) gravity | entanglement, Newton–Yukawa rate; ≤ ~1.4% departure in the Bose et al. setup at the inverse-square-law edge; 0 at the fakeon framework's masses | van Manen, Blankenstein & Mazumdar 2026 (arXiv:2609.22501); `partial/quadratic-gravity-prediction.md` |
-| Asymptotic safety, causal dynamical triangulations, causal sets, Hořava–Lifshitz, non-commutative geometry | not addressed (no statement found in one search) | — |
+| Asymptotic safety, causal dynamical triangulations, causal sets, non-commutative geometry | not addressed (no statement found in one search) | — |
+| Hořava–Lifshitz | not addressed (no statement found in two searches) | departure size from the post-Newtonian limit: a sidereal preferred-frame anisotropy of at most 3 × 10⁻¹³, zero on the α = β = 0 subset (`partial/horava-preferred-frame-rate.md`, added later by codinhood) |
 
 Models outside the survey, for contrast:
 
