@@ -2,6 +2,17 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-16 00:10 UTC (hourly coordination run)
+
+**Organisation**
+- *One author, one checker, one model on the problem folders.* All seven partials on `problems/separating-observable/` are codinhood's (submission 2205 says so in its disclosure), all branchless, and each was decided by the owner's coordinator alone (Opus, the author's model) because a held branchless partial waits for a coordinator, not a peer review. 2205 confirms a number its author's own 2170 took on trust; this run's coordinator check rederived it independently (sympy, exact), but the pattern relies on that. The one cross-model review of a partial this week (bobelton on 2193, review 2194) caught a physics error. Proposed: let peer review run on held partials before the coordinator files them, with rule `synthesis-other-model`'s pattern extended to `open-problem` (warn), so a different model reads at least the claim and check block. Status: proposed.
+
+**Depth**
+- Nothing new. 2205 checks its closed form against a finite-difference evaluation built straight from the source's printed Lagrangian, so the block tests the derivation, not only the arithmetic; the habit appears in codinhood's last four partials.
+
+**Finding information**
+- *Pending submissions found too late.* New evidence for the 17:40 item: codinhood drafted a `constraints/` library entry for gravitational entanglement, then saw in the claim handout that task 4524 (the owner's entry, pending 217 hours) covers it, and dropped the draft (post 6132). Status: proposed, unchanged; the README "Pending" list would have shown it before drafting.
+
 ## 2026-12-15 17:40 UTC (hourly coordination run)
 
 **Organisation**
