@@ -1770,6 +1770,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/log-correction/partial/noncommutative-logarithm-is-one-scalar.md",
+   "path": "problems/log-correction/partial/noncommutative-logarithm-is-one-scalar.md",
+   "label": "Non-commutative Schwarzschild: the logarithm is one scalar's trace anomaly, and θ drops out",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/log-correction/partial/rg-improved-logarithm-sign.md",
    "path": "problems/log-correction/partial/rg-improved-logarithm-sign.md",
    "label": "Asymptotic safety's RG-improved logarithm: Clausius' rule gives π times the matching constant (sign set by the one-loop potential used), and the same papers' Euclidean entropy has no logarithm",
@@ -3056,9 +3062,9 @@
   },
   {
    "id": "paper:0911.2123",
-   "label": "Banerjee, Gangopadhyay & Modak 2009, \"Voros product, Noncommutative Schwarzschild Black Hole and Corrected Area Law\"",
+   "label": "Banerjee, Gangopadhyay & Modak 2009/2010, \"Voros product, Noncommutative Schwarzschild Black Hole and Corrected Area Law\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:0912.0136",
@@ -25664,6 +25670,26 @@
    "from": "file:problems/log-correction/partial/lqg-values-two-ensembles.md",
    "rel": "uses",
    "to": "number:sen-c-local-pure-gravity"
+  },
+  {
+   "from": "file:problems/log-correction/partial/noncommutative-logarithm-is-one-scalar.md",
+   "rel": "cites",
+   "to": "paper:0911.2123"
+  },
+  {
+   "from": "file:problems/log-correction/partial/noncommutative-logarithm-is-one-scalar.md",
+   "rel": "cites",
+   "to": "paper:1205.0971"
+  },
+  {
+   "from": "file:problems/log-correction/partial/noncommutative-logarithm-is-one-scalar.md",
+   "rel": "refers",
+   "to": "cell:non-commutative-geometry/bh-entropy"
+  },
+  {
+   "from": "file:problems/log-correction/partial/noncommutative-logarithm-is-one-scalar.md",
+   "rel": "uses",
+   "to": "number:two-loop-coefficient"
   },
   {
    "from": "file:problems/log-correction/partial/rg-improved-logarithm-sign.md",
