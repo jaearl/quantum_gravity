@@ -1812,6 +1812,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/newton-41/partial/form-factor-static-combination.md",
+   "path": "problems/newton-41/partial/form-factor-static-combination.md",
+   "label": "The 1/r³ term from curvature-squared form factors: Glaviano's cancellation does not survive the standard spin-0 sector",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/newton-41/partial/four-momentum-estimator.md",
    "path": "problems/newton-41/partial/four-momentum-estimator.md",
    "label": "A four-momentum estimator for the one-loop Newton coefficient in a prospective CDT scattering calculation",
@@ -3171,7 +3177,7 @@
   },
   {
    "id": "paper:1006.3808",
-   "label": "A. Satz, A. Codello, F. D. Mazzitelli, \"Low energy Quantum Gravity from the Effective Average Action\"",
+   "label": "A. Satz, A. Codello & F. D. Mazzitelli 2010, \"Low energy Quantum Gravity from the Effective Average Action\"",
    "kind": "paper",
    "opened": true,
    "note": "sources/notes/1006.3808.md"
@@ -6559,7 +6565,7 @@
   },
   {
    "id": "paper:2606.13098",
-   "label": "Glaviano 2026, \"The Graviton Propagator in Asymptotically Safe Gravity with Non-Local Form Factors\"",
+   "label": "E. M. Glaviano 2026, \"The Graviton Propagator in Asymptotically Safe Gravity with Non-Local Form Factors\"",
    "kind": "paper",
    "opened": true,
    "note": "sources/notes/2606.13098.md"
@@ -25849,6 +25855,36 @@
   },
   {
    "from": "file:problems/newton-41/partial/causal-set-tree-level-term.md",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
+  },
+  {
+   "from": "file:problems/newton-41/partial/form-factor-static-combination.md",
+   "rel": "cites",
+   "to": "paper:1006.3808"
+  },
+  {
+   "from": "file:problems/newton-41/partial/form-factor-static-combination.md",
+   "rel": "cites",
+   "to": "paper:2606.13098"
+  },
+  {
+   "from": "file:problems/newton-41/partial/form-factor-static-combination.md",
+   "rel": "refers",
+   "to": "note:1006.3808"
+  },
+  {
+   "from": "file:problems/newton-41/partial/form-factor-static-combination.md",
+   "rel": "refers",
+   "to": "note:2606.13098"
+  },
+  {
+   "from": "file:problems/newton-41/partial/form-factor-static-combination.md",
+   "rel": "refers",
+   "to": "scorecard:quadratic-gravity-fakeon/inverse-square-short-range"
+  },
+  {
+   "from": "file:problems/newton-41/partial/form-factor-static-combination.md",
    "rel": "uses",
    "to": "number:newton-quantum-coefficient"
   },
