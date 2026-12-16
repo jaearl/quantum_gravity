@@ -1854,6 +1854,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/page-curve/partial/anti-page-needs-short-life.md",
+   "path": "problems/page-curve/partial/anti-page-needs-short-life.md",
+   "label": "The 4D \"anti-Page\" island growth begins where the adiabatic eternal formula stops applying",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/page-curve/partial/islands-paper-beta-two.md",
    "path": "problems/page-curve/partial/islands-paper-beta-two.md",
    "label": "The four-dimensional island calculation has the one-dimensional emission in it: its Page time corresponds to β = 2, not Page's 1.4847",
@@ -5591,6 +5597,12 @@
    "label": "BICEP/Keck Collaboration 2021, \"BICEP/Keck XIII\", Phys. Rev. Lett. (4 October 2021)",
    "kind": "paper",
    "opened": true
+  },
+  {
+   "id": "paper:2110.04233",
+   "label": "[1] I. Ya. Aref'eva and I. V. Volovich, \"A Note on Islands in Schwarzschild Black Holes\"",
+   "kind": "paper",
+   "opened": false
   },
   {
    "id": "paper:2110.06258",
@@ -26045,6 +26057,16 @@
    "from": "file:problems/newton-41/partial/target-with-massless-matter.md",
    "rel": "uses",
    "to": "number:newton-quantum-coefficient"
+  },
+  {
+   "from": "file:problems/page-curve/partial/anti-page-needs-short-life.md",
+   "rel": "cites",
+   "to": "paper:2004.05863"
+  },
+  {
+   "from": "file:problems/page-curve/partial/anti-page-needs-short-life.md",
+   "rel": "cites",
+   "to": "paper:2110.04233"
   },
   {
    "from": "file:problems/page-curve/partial/islands-paper-beta-two.md",
