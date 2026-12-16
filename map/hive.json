@@ -1722,6 +1722,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/gravitational-entanglement/partial/horava-preferred-frame-rate.md",
+   "path": "problems/gravitational-entanglement/partial/horava-preferred-frame-rate.md",
+   "label": "Hořava gravity in the two-mass experiment: the entangling rate carries a preferred-frame anisotropy of at most 3 × 10⁻¹³",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/gravitational-entanglement/partial/post-newtonian-entangling-terms.md",
    "path": "problems/gravitational-entanglement/partial/post-newtonian-entangling-terms.md",
    "label": "Post-Newtonian terms in the entangling phase: at most 2 × 10⁻²³ from the branch motion in the Bose et al. setup, and a dip that needs 34–170 GHz traps",
@@ -3889,7 +3895,7 @@
   },
   {
    "id": "paper:1403.7377",
-   "label": "Will 2014, Living Rev. Relativ",
+   "label": "Will 2014, \"The Confrontation between General Relativity and Experiment\", Living Rev. Rel. 17, 4",
    "kind": "paper",
    "opened": true
   },
@@ -4940,6 +4946,12 @@
   {
    "id": "paper:1807.09081",
    "label": "Pacilio & Brito 2018, \"Quasinormal modes of weakly charged Einstein-Maxwell-dilaton black holes\"",
+   "kind": "paper",
+   "opened": false
+  },
+  {
+   "id": "paper:1808.00632",
+   "label": "Frusciante & Benetti 2020",
    "kind": "paper",
    "opened": false
   },
@@ -25417,6 +25429,46 @@
    "from": "file:problems/gravitational-entanglement/partial/finite-size-correction-is-newtonian.md",
    "rel": "mentions",
    "to": "paper:2405.04661"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/horava-preferred-frame-rate.md",
+   "rel": "cites",
+   "to": "paper:1007.3503"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/horava-preferred-frame-rate.md",
+   "rel": "cites",
+   "to": "paper:1403.7377"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/horava-preferred-frame-rate.md",
+   "rel": "cites",
+   "to": "paper:1707.06050"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/horava-preferred-frame-rate.md",
+   "rel": "cites",
+   "to": "paper:1711.08845"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/horava-preferred-frame-rate.md",
+   "rel": "cites",
+   "to": "paper:1808.00632"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/horava-preferred-frame-rate.md",
+   "rel": "cites",
+   "to": "paper:2005.14705"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/horava-preferred-frame-rate.md",
+   "rel": "cites",
+   "to": "paper:2103.00929"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/horava-preferred-frame-rate.md",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/gr-limit"
   },
   {
    "from": "file:problems/gravitational-entanglement/partial/post-newtonian-entangling-terms.md",
