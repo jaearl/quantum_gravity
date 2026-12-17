@@ -1692,6 +1692,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/cdt-two-mass-force/partial/matter-backreaction-in-4d-cdt.md",
+   "path": "problems/cdt-two-mass-force/partial/matter-backreaction-in-4d-cdt.md",
+   "label": "Four-dimensional CDT with matter: the one geometry-changing source is global, and its minisuperspace threshold does not depend on T while the data do",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/cdt-two-mass-force/partial/regge-wilson-line-potential.md",
    "path": "problems/cdt-two-mass-force/partial/regge-wilson-line-potential.md",
    "label": "The Regge-calculus Wilson-line potential, and why it does not carry over to a causal triangulation as written",
@@ -5675,6 +5681,12 @@
    "note": "sources/notes/2102.04492.md"
   },
   {
+   "id": "paper:2103.00198",
+   "label": "J. Ambjørn et al",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:2103.00929",
    "label": "Franchini, Herrero-Valea & Barausse 2021, \"The relation between general relativity and a class of Hořava gravity theories\", Phys. Rev. D 103, 084012",
    "kind": "paper",
@@ -5712,9 +5724,9 @@
   },
   {
    "id": "paper:2105.10086",
-   "label": "Ambjørn et al. 2021, \"Scalar fields in Causal Dynamical Triangulations\"",
+   "label": "J. Ambjørn, Z. Drogosz, J. Gizbert-Studnicki, A. Görlich, J. Jurkiewicz, D. Németh, \"Scalar fields in Causal Dynamical Triangulations\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:2105.13886",
@@ -5841,6 +5853,12 @@
    "label": "Fehre, Litim, Pawlowski & Reichert 2021 (published 2023), \"Lorentzian quantum gravity and the graviton spectral function\"",
    "kind": "paper",
    "opened": true
+  },
+  {
+   "id": "paper:2112.02156",
+   "label": "New topological observables in a model of Causal Dynamical Triangulations on a torus",
+   "kind": "paper",
+   "opened": false
   },
   {
    "id": "paper:2112.06795",
@@ -25523,6 +25541,31 @@
    "from": "file:problems/cdt-two-mass-force/partial/free-particle-controls.md",
    "rel": "refers",
    "to": "proposal:cdt-newton-binding"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/matter-backreaction-in-4d-cdt.md",
+   "rel": "cites",
+   "to": "paper:1002.4618"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/matter-backreaction-in-4d-cdt.md",
+   "rel": "cites",
+   "to": "paper:2103.00198"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/matter-backreaction-in-4d-cdt.md",
+   "rel": "cites",
+   "to": "paper:2105.10086"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/matter-backreaction-in-4d-cdt.md",
+   "rel": "cites",
+   "to": "paper:2112.02156"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/matter-backreaction-in-4d-cdt.md",
+   "rel": "refers",
+   "to": "cell:causal-dynamical-triangulations/one-loop-gravity"
   },
   {
    "from": "file:problems/cdt-two-mass-force/partial/regge-wilson-line-potential.md",
