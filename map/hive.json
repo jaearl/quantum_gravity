@@ -26119,11 +26119,6 @@
    "to": "cell:non-commutative-geometry/bh-entropy"
   },
   {
-   "from": "file:problems/log-correction/partial/noncommutative-logarithm-is-one-scalar.md",
-   "rel": "uses",
-   "to": "number:two-loop-coefficient"
-  },
-  {
    "from": "file:problems/log-correction/partial/rg-improved-logarithm-sign.md",
    "rel": "cites",
    "to": "paper:1205.0971"
