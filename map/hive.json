@@ -2076,6 +2076,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/separating-observable/partial/tilt-measured-higher.md",
+   "path": "problems/separating-observable/partial/tilt-measured-higher.md",
+   "label": "The tensor-ratio separator's tilt condition: a ± 0.002 tilt is forecast (Simons Observatory), but the 2025 tilts sit higher, which lowers the R² ratio and LiteBIRD's reach to 1.5–2.3σ",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/two-loop-divergence/partial/horava-marginal-r3-piece.md",
    "path": "problems/two-loop-divergence/partial/horava-marginal-r3-piece.md",
    "label": "Hořava gravity: only the time-symmetric piece of the Goroff–Sagnotti density, ν₃ tr(Ric³), is a marginal coupling",
@@ -5158,6 +5164,12 @@
    "opened": true
   },
   {
+   "id": "paper:1808.07445",
+   "label": "Ade et al. (Simons Observatory Collaboration) 2019, \"The Simons Observatory: Science goals and forecasts\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1808.08962",
    "label": "Cardoso, Kimura, Maselli & Senatore 2018, \"Black holes in an effective field theory extension of general relativity\"",
    "kind": "paper",
@@ -6502,6 +6514,18 @@
    "opened": true
   },
   {
+   "id": "paper:2503.14452",
+   "label": "Louis et al. (ACT Collaboration) 2025, \"The Atacama Cosmology Telescope: DR6 Power Spectra, Likelihoods and ΛCDM Parameters\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:2503.14454",
+   "label": "Calabrese et al. (ACT Collaboration) 2025, \"The Atacama Cosmology Telescope: DR6 Constraints on Extended Cosmological Models\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:2503.14738",
    "label": "DESI Collaboration 2025, \"DESI DR2 Results II\"",
    "kind": "paper",
@@ -6570,6 +6594,18 @@
   {
    "id": "paper:2506.18745",
    "label": "Boguñá & Krioukov 2025, \"Local d'Alembertian for causal sets\"",
+   "kind": "paper",
+   "opened": false
+  },
+  {
+   "id": "paper:2506.20707",
+   "label": "Camphuis et al. (SPT-3G Collaboration) 2025, \"SPT-3G D1: CMB temperature and polarization power spectra and cosmology from 2019 and 2020 observations of the SPT",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:2507.12459",
+   "label": "\"The BAO-CMB Tension and Implications for Inflation\"",
    "kind": "paper",
    "opened": false
   },
@@ -27191,6 +27227,41 @@
    "from": "file:problems/separating-observable/partial/tensor-tilt-coefficient.md",
    "rel": "refers",
    "to": "proposal:tensor-form-factor-separator"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/tilt-measured-higher.md",
+   "rel": "cites",
+   "to": "paper:1808.07445"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/tilt-measured-higher.md",
+   "rel": "cites",
+   "to": "paper:2503.14452"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/tilt-measured-higher.md",
+   "rel": "cites",
+   "to": "paper:2503.14454"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/tilt-measured-higher.md",
+   "rel": "cites",
+   "to": "paper:2506.20707"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/tilt-measured-higher.md",
+   "rel": "cites",
+   "to": "paper:2507.12459"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/tilt-measured-higher.md",
+   "rel": "refers",
+   "to": "proposal:tensor-ratio-separator"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/tilt-measured-higher.md",
+   "rel": "uses",
+   "to": "number:tensor-to-scalar-bound"
   },
   {
    "from": "file:problems/two-loop-divergence/partial/horava-marginal-r3-piece.md",
