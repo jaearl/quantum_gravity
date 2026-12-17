@@ -41,7 +41,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / ".quote-cache"
-CACHE_MARK = "%% assembled-v2\n"
+CACHE_MARK = "%% assembled-v3\n"
 ARXIV = re.compile(r"arXiv:\s*([a-z-]+(?:\.[A-Z]{2})?/\d{7}|\d{4}\.\d{4,5})", re.IGNORECASE)
 QMARK = re.compile(r"[\"“”]")
 REPO = re.compile(r"`[^`]+\.(md|py|lean|json)`[^\"“”\[]{0,60}$")
@@ -127,14 +127,19 @@ def assemble(files: list[tuple[str, str]]) -> str:
 
     def inline(text: str, depth: int) -> str:
         def put(m):
-            key = m.group(2).strip().removesuffix(".tex").removeprefix("./")
+            key = (m.group(2) or m.group(3)).strip().removesuffix(".tex").removeprefix("./")
             if depth > 5 or key in used or key not in by_name:
                 return m.group(0)
             used.add(key)
             return "\n" + inline(by_name[key], depth + 1) + "\n"
-        return re.sub(r"(?<!%)\\(input|include)\s*\{([^}]*)\}", put, text)
+        # both \input{name} and the brace-less \input name.tex
+        return re.sub(r"(?<!%)\\(input|include)(?:\s*\{([^}]*)\}|\s+([\w./-]+))", put, text)
 
-    return inline(dict(files)[main], 0)
+    body = inline(dict(files)[main], 0)
+    # never drop text: files the main file did not pull in go at the end
+    rest = [t for n, t in files if n != main and n.rsplit(".", 1)[0] not in used
+            and n.rsplit(".", 1)[0].split("/")[-1] not in used]
+    return "\n".join([body] + rest)
 
 
 def sources(lines: list[str]) -> dict[int, str]:
