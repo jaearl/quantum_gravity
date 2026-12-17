@@ -1782,6 +1782,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/gravitational-entanglement/partial/lqg-entangling-departure.md",
+   "path": "problems/gravitational-entanglement/partial/lqg-entangling-departure.md",
+   "label": "Loop quantum gravity: the qOS effective metric changes the Bose et al. entangling phase by −3 × 10⁻¹⁰⁰; the AOS metric does not apply to the masses",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/gravitational-entanglement/partial/ncg-entangling-departure.md",
    "path": "problems/gravitational-entanglement/partial/ncg-entangling-departure.md",
    "label": "Non-commutative geometry's row in the two-mass experiment: zero departure at the approach's own scales, about 1.3% or 4 × 10⁻⁵ only at the edge of the short-range bounds",
@@ -5419,6 +5425,12 @@
    "opened": true
   },
   {
+   "id": "paper:1906.04650",
+   "label": "Bojowald 2019, a comment on the AOS papers",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:1906.09583",
    "label": "Devastato, Kurkov & Lizzi 2019, \"Spectral Noncommutative Geometry, Standard Model and all that\"",
    "kind": "paper",
@@ -6420,6 +6432,12 @@
    "label": "LHAASO Collaboration 2024, Phys. Rev. Lett. 133, 071501",
    "kind": "paper",
    "opened": true
+  },
+  {
+   "id": "paper:2403.01910",
+   "label": "Cafaro & Lewandowski 2024, \"Status of Birkhoff's theorem in polymerized semiclassical regime of Loop Quantum Gravity\"",
+   "kind": "paper",
+   "opened": false
   },
   {
    "id": "paper:2403.11823",
@@ -26465,6 +26483,36 @@
    "from": "file:problems/gravitational-entanglement/partial/horava-preferred-frame-rate.md",
    "rel": "refers",
    "to": "cell:horava-lifshitz/gr-limit"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/lqg-entangling-departure.md",
+   "rel": "cites",
+   "to": "paper:1806.02406"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/lqg-entangling-departure.md",
+   "rel": "cites",
+   "to": "paper:1906.04650"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/lqg-entangling-departure.md",
+   "rel": "cites",
+   "to": "paper:2005.02309"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/lqg-entangling-departure.md",
+   "rel": "cites",
+   "to": "paper:2210.02253"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/lqg-entangling-departure.md",
+   "rel": "cites",
+   "to": "paper:2403.01910"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/lqg-entangling-departure.md",
+   "rel": "mentions",
+   "to": "paper:1902.07874"
   },
   {
    "from": "file:problems/gravitational-entanglement/partial/ncg-entangling-departure.md",
