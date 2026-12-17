@@ -1812,6 +1812,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/log-correction/partial/gft-condensate-count-logarithm.md",
+   "path": "problems/log-correction/partial/gft-condensate-count-logarithm.md",
+   "label": "Group field theory's condensate horizon count: its logarithm is +ln A in one paper and −3/2 ln A in the next, and the second should read −9/2 ln A",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/log-correction/partial/horava-logarithm-is-a-mass-choice.md",
    "path": "problems/log-correction/partial/horava-logarithm-is-a-mass-choice.md",
    "label": "Hořava–Lifshitz gravity: the Kehagias–Sfetsos logarithm is classical and depends on which mass enters the first law",
@@ -4539,6 +4545,12 @@
    "opened": false
   },
   {
+   "id": "paper:1510.06991",
+   "label": "D. Oriti, D. Pranzetti & L. Sindoni, \"Horizon Entropy from Quantum Gravity Condensates\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1510.08766",
    "label": "Bolliet, Barrau, Grain & Schander 2015, \"Observational Exclusion of a Consistent Quantum Cosmology Scenario\"",
    "kind": "paper",
@@ -5010,6 +5022,12 @@
   {
    "id": "paper:1801.00915",
    "label": "Anselmi 2018, \"Fakeons and Lee-Wick models\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:1801.01479",
+   "label": "D. Oriti, D. Pranzetti & L. Sindoni, \"Black Holes as Quantum Gravity Condensates\"",
    "kind": "paper",
    "opened": true
   },
@@ -6179,6 +6197,12 @@
    "label": "Garcia-Chung et al. 2023, \"Constraining the quantum gravity polymer scale using LIGO data\"",
    "kind": "paper",
    "opened": true
+  },
+  {
+   "id": "paper:2305.18902",
+   "label": "D. Oriti & Y.-L. Wang",
+   "kind": "paper",
+   "opened": false
   },
   {
    "id": "paper:2306.04687",
@@ -26430,6 +26454,31 @@
    "from": "file:problems/log-correction/partial/extremal-kerr-and-kerr-cft.md",
    "rel": "cites",
    "to": "paper:2403.11823"
+  },
+  {
+   "from": "file:problems/log-correction/partial/gft-condensate-count-logarithm.md",
+   "rel": "cites",
+   "to": "paper:1205.0971"
+  },
+  {
+   "from": "file:problems/log-correction/partial/gft-condensate-count-logarithm.md",
+   "rel": "cites",
+   "to": "paper:1510.06991"
+  },
+  {
+   "from": "file:problems/log-correction/partial/gft-condensate-count-logarithm.md",
+   "rel": "cites",
+   "to": "paper:1801.01479"
+  },
+  {
+   "from": "file:problems/log-correction/partial/gft-condensate-count-logarithm.md",
+   "rel": "cites",
+   "to": "paper:2305.18902"
+  },
+  {
+   "from": "file:problems/log-correction/partial/gft-condensate-count-logarithm.md",
+   "rel": "uses",
+   "to": "number:sen-c-local-pure-gravity"
   },
   {
    "from": "file:problems/log-correction/partial/horava-logarithm-is-a-mass-choice.md",
