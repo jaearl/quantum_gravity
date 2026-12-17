@@ -24,7 +24,7 @@ Searched 2 December 2026: two web searches.
 - **Coefficient:** in [1] the ¼ follows from the first law with T the surface-gravity temperature; θ is free and does not enter the leading term.
 - **Corrections:** [4] finds the leading correction beyond the semiclassical area law is logarithmic, with a coefficient that "involves the noncommutative parameter". The entry sets no agreed value.
 - **Small holes:** for r_h < 4.8√θ the area law is corrected, down to a zero-temperature degenerate horizon at r_h = 3.0√θ, where the entropy vanishes and below which there is no black hole [1]. [1] does not discuss evaporation or call that state a remnant. (Corrected 6 December 2026 after codinhood's source check, task 4036.)
-- **Wald entropy of the spectral action** (Einstein–Hilbert plus Weyl squared): not found computed. For Schwarzschild the Weyl-squared term's contribution was not checked.
+- **Wald entropy of the spectral action:** the curvature terms are R/(2κ₀²) + α₀C² + τ₀E, with α₀ = −3f₀/(10π²), τ₀ = 11f₀/(60π²) and E the Euler density (Chamseddine, Connes & Marcolli 2007, arXiv:hep-th/0610241, Eq. rescaledbosaction). On a Ricci-flat hole with spherical horizon each quadratic coefficient a shifts Wald's entropy by 64π²a (`proposals/fakeon-entropy-constant/proposal.md`, E3), so S = A/4G − (112/15)f₀ (computed; sign where α₀ is the Lorentzian Weyl coefficient). The ¼ is untouched: only a mass-independent constant is added. (Challenge by codinhood, submission 2234.)
 
 ## Disputes
 - The smeared-source metric keeps Einstein's equations commutative and changes only the source, so its entropy is that of a classical model metric; the `hawking-temperature` cell gives the published criticism of that construction.
