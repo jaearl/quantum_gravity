@@ -2004,6 +2004,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/rotating-ringdown/partial/qos-scalar-220-fixed-alpha.md",
+   "path": "problems/rotating-ringdown/partial/qos-scalar-220-fixed-alpha.md",
+   "label": "Loop quantum gravity's rotating quantum Oppenheimer–Snyder hole: the ℓ = m = 2 scalar tone to a/M = 0.75, and its size with α fixed by the theory (about 10⁻⁸¹)",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/rotating-ringdown/partial/scalar-220-direct.md",
    "path": "problems/rotating-ringdown/partial/scalar-220-direct.md",
    "label": "The ℓ = m = 2 scalar mode of two rotating quantum-corrected model metrics, computed directly: the light-ring estimate is 22–24% high at a/M = 0.68",
@@ -5989,7 +5995,7 @@
   },
   {
    "id": "paper:2210.02253",
-   "label": "Lewandowski, Ma, Yang & Zhang 2023, \"Quantum Oppenheimer-Snyder and Swiss Cheese models\"",
+   "label": "J. Lewandowski, Y. Ma, J. Yang & C. Zhang, \"Quantum Oppenheimer-Snyder and Swiss Cheese models\", Phys. Rev. Lett. 130, 101501 (2023)",
    "kind": "paper",
    "opened": true
   },
@@ -6221,6 +6227,12 @@
    "label": "Yazdi 2023, \"Everything You Always Wanted to Know About How Causal Set Theory Can Help with Open Questions in Cosmology\"",
    "kind": "paper",
    "opened": true
+  },
+  {
+   "id": "paper:2312.02032",
+   "label": "F. Fazzini, V. Husain & E. Wilson-Ewing, \"Shell-crossings and shock formation during gravitational collapse in effective loop quantum gravity\"",
+   "kind": "paper",
+   "opened": false
   },
   {
    "id": "paper:2312.03831",
@@ -6623,7 +6635,7 @@
   },
   {
    "id": "paper:2510.27320",
-   "label": "Chen, Guo & Wu 2025 (revised 2026)",
+   "label": "J.-N. Chen, Z.-K. Guo & L.-B. Wu, \"The quasinormal modes of the rotating quantum corrected black holes\"",
    "kind": "paper",
    "opened": true
   },
@@ -26903,6 +26915,26 @@
   },
   {
    "from": "file:problems/rotating-ringdown/partial/horava-eta-is-light-cone.md",
+   "rel": "refers",
+   "to": "test:kerr-ringdown"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/qos-scalar-220-fixed-alpha.md",
+   "rel": "cites",
+   "to": "paper:2210.02253"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/qos-scalar-220-fixed-alpha.md",
+   "rel": "cites",
+   "to": "paper:2312.02032"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/qos-scalar-220-fixed-alpha.md",
+   "rel": "cites",
+   "to": "paper:2510.27320"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/qos-scalar-220-fixed-alpha.md",
    "rel": "refers",
    "to": "test:kerr-ringdown"
   },
