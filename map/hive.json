@@ -1446,6 +1446,12 @@
    "kind": "development"
   },
   {
+   "id": "development:zero-action-gravity/de-sitter-photon",
+   "path": "proposals/zero-action-gravity/development/de-sitter-photon.md",
+   "label": "zero-action-gravity: on de Sitter the photon stays on the light cone with matter loops, as the tensor modes do; away from de Sitter the two differ by about 5 × 10⁻⁸² today, which is ordinary QED",
+   "kind": "development"
+  },
+  {
    "id": "development:zero-action-gravity/de-sitter-scalar",
    "path": "proposals/zero-action-gravity/development/de-sitter-scalar.md",
    "label": "zero-action-gravity: de Sitter is stable against spin-0 perturbations below the cutoff",
@@ -7282,6 +7288,12 @@
    "opened": false
   },
   {
+   "id": "paper:gr-qc/9504041",
+   "label": "Shore 1995, \"'Faster than light' photons in gravitational fields: causality, anomalies and horizons\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:gr-qc/9512024",
    "label": "",
    "kind": "paper",
@@ -9226,6 +9238,42 @@
    "path": "proposals/zero-action-gravity/development/continuation-ambiguity.md",
    "section": "What was tried and not done",
    "text": "[2]'s on-shell Euler coefficient is 119/90, not 53/45 [2, Eq. 3.45]; not looked into, and not in the table."
+  },
+  {
+   "id": "question:development:zero-action-gravity/de-sitter-photon#1",
+   "label": "Not done: loops of the metric in the photon's self-energy, which are of the same order in 1/N as the matter loops in the metric's (the cell's stopping point...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/de-sitter-photon.md",
+   "section": "What was tried and not done",
+   "text": "Not done: loops of the metric in the photon's self-energy, which are of the same order in 1/N as the matter loops in the metric's (the cell's stopping point 2); these need not respect de Sitter invariance in the infrared."
+  },
+  {
+   "id": "question:development:zero-action-gravity/de-sitter-photon#2",
+   "label": "Not done: other charged particles (suppressed by (m_e/m)²); the Weyl-tensor terms in an inhomogeneous universe; radiation in ρ + p.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/de-sitter-photon.md",
+   "section": "What was tried and not done",
+   "text": "Not done: other charged particles (suppressed by (m_e/m)²); the Weyl-tensor terms in an inhomogeneous universe; radiation in ρ + p."
+  },
+  {
+   "id": "question:development:zero-action-gravity/de-sitter-photon#3",
+   "label": "Not checked: the identity □F = 4H²F numerically; the sign of the photon's shift; Step 4 beyond first order in γ, and with the negative γ_eff the second mode...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/de-sitter-photon.md",
+   "section": "What was tried and not done",
+   "text": "Not checked: the identity □F = 4H²F numerically; the sign of the photon's shift; Step 4 beyond first order in γ, and with the negative γ_eff the second mode is the one already recorded in de-sitter-tensors.md."
+  },
+  {
+   "id": "question:development:zero-action-gravity/de-sitter-photon#4",
+   "label": "Drummond and Hathrell's paper is not on arXiv and was not opened; its action and results are taken from [1].",
+   "kind": "question",
+   "type": "caveat",
+   "path": "proposals/zero-action-gravity/development/de-sitter-photon.md",
+   "section": "What was tried and not done",
+   "text": "Drummond and Hathrell's paper is not on arXiv and was not opened; its action and results are taken from [1]."
   },
   {
    "id": "question:development:zero-action-gravity/de-sitter-scalar#1",
@@ -23030,6 +23078,61 @@
    "to": "number:zag-metric-loop-g"
   },
   {
+   "from": "development:zero-action-gravity/de-sitter-photon",
+   "rel": "bears-on",
+   "to": "scorecard:zero-action-gravity/gw-speed"
+  },
+  {
+   "from": "development:zero-action-gravity/de-sitter-photon",
+   "rel": "bears-on",
+   "to": "test:gw-speed"
+  },
+  {
+   "from": "development:zero-action-gravity/de-sitter-photon",
+   "rel": "cites",
+   "to": "paper:1012.5202"
+  },
+  {
+   "from": "development:zero-action-gravity/de-sitter-photon",
+   "rel": "cites",
+   "to": "paper:gr-qc/9504041"
+  },
+  {
+   "from": "development:zero-action-gravity/de-sitter-photon",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/de-sitter-photon",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/de-sitter-photon#1"
+  },
+  {
+   "from": "development:zero-action-gravity/de-sitter-photon",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/de-sitter-photon#2"
+  },
+  {
+   "from": "development:zero-action-gravity/de-sitter-photon",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/de-sitter-photon#3"
+  },
+  {
+   "from": "development:zero-action-gravity/de-sitter-photon",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/de-sitter-photon#4"
+  },
+  {
+   "from": "development:zero-action-gravity/de-sitter-photon",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/de-sitter-tensors"
+  },
+  {
+   "from": "development:zero-action-gravity/de-sitter-photon",
+   "rel": "refers",
+   "to": "test:gw-speed"
+  },
+  {
    "from": "development:zero-action-gravity/de-sitter-scalar",
    "rel": "bears-on",
    "to": "development:zero-action-gravity/de-sitter-tensors"
@@ -32371,6 +32474,31 @@
   },
   {
    "from": "question:development:zero-action-gravity/continuation-ambiguity#4",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/de-sitter-photon#1",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/de-sitter-photon#2",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/de-sitter-photon#3",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/de-sitter-photon#3",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/de-sitter-tensors"
+  },
+  {
+   "from": "question:development:zero-action-gravity/de-sitter-photon#4",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
   },
