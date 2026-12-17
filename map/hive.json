@@ -1716,6 +1716,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/gravitational-entanglement/partial/cdt-entangling-departure.md",
+   "path": "problems/gravitational-entanglement/partial/cdt-entangling-departure.md",
+   "label": "Causal dynamical triangulations: the entangling-phase departure from the spectral-dimension rescaling",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/gravitational-entanglement/partial/classical-models-that-entangle.md",
    "path": "problems/gravitational-entanglement/partial/classical-models-that-entangle.md",
    "label": "Diósi–Penrose dynamics entangles two masses; whether that is classical gravity entangling is disputed. In the Bose et al. setup it needs σ > 0.52 mm and gives at most 1/690 of the linearised-gravity signal in 2.5 s",
@@ -2777,9 +2783,9 @@
   },
   {
    "id": "paper:0712.2485",
-   "label": "Ambjørn, Görlich, Jurkiewicz & Loll 2007 (revised 2009), \"Planckian Birth of the Quantum de Sitter Universe\"",
+   "label": "Ambjørn, Görlich, Jurkiewicz & Loll 2007 (revised 2009), \"Planckian Birth of the Quantum de Sitter Universe\" (journal reference Phys. Rev. Lett. 100, 091304 fro",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:0801.0322",
@@ -4399,7 +4405,7 @@
   },
   {
    "id": "paper:1512.02519",
-   "label": "Coumbe 2015 (text dated 2018), \"Quantum gravity without vacuum dispersion\"",
+   "label": "Coumbe 2015 (text dated 2017), \"Quantum gravity without vacuum dispersion\"",
    "kind": "paper",
    "opened": true
   },
@@ -7434,6 +7440,12 @@
   {
    "id": "paper:hep-th/0504183",
    "label": "Aschieri, Blohmann, Dimitrijević, Meyer, Schupp & Wess 2005, \"A Gravity Theory on Noncommutative Spaces\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:hep-th/0505113",
+   "label": "Ambjørn, Jurkiewicz & Loll 2005, \"Spectral Dimension of the Universe\" (title in the e-print; journal title and reference Phys. Rev. Lett. 95, 171301 are from me",
    "kind": "paper",
    "opened": true
   },
@@ -25477,6 +25489,36 @@
    "from": "file:problems/gravitational-entanglement/partial/causal-set-entangling-departure.md",
    "rel": "uses",
    "to": "number:planck-length"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/cdt-entangling-departure.md",
+   "rel": "cites",
+   "to": "paper:0712.2485"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/cdt-entangling-departure.md",
+   "rel": "cites",
+   "to": "paper:1512.02519"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/cdt-entangling-departure.md",
+   "rel": "cites",
+   "to": "paper:1707.06050"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/cdt-entangling-departure.md",
+   "rel": "cites",
+   "to": "paper:hep-ph/0611223"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/cdt-entangling-departure.md",
+   "rel": "cites",
+   "to": "paper:hep-th/0505113"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/cdt-entangling-departure.md",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
   },
   {
    "from": "file:problems/gravitational-entanglement/partial/classical-models-that-entangle.md",
