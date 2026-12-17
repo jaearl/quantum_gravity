@@ -23,7 +23,7 @@ The entry needs matter included, and its low-energy test is a one-loop amplitude
 
 ## Disputes
 - **Is matter constrained?** [2] objects that any matter seems allowed. It asks how the theory recovers the consistency conditions of perturbative field theory, in particular gauge-anomaly cancellation. [3] answers that this may turn out to be wrong: whether the constraint has solutions could depend on the balance of bosons and fermions.
-- **Fermion doubling:** [5] argues that the Hamiltonian approach doubles chiral fermions, for a state based on a regular lattice. [6] suggests, in a two-dimensional example from spherical symmetry and with no 3+1 version, that a continuous superposition of discretisations may avoid this; [5] replies that this will not hold for a countable set of graphs [5, Outlook]. [7] claims the doublers are suppressed. [5] and [7] assume different states, and I found no reply to [7].
+- **Fermion doubling:** [5] argues that the Hamiltonian approach doubles chiral fermions, for a state based on a regular lattice. [6] suggests, in a 1+1 spherically symmetric example with no 3+1 version, that a continuous superposition of discretisations may avoid this; [5, Outlook] replies that this fails for countably many graphs. [7] claims the doublers are suppressed. [5] and [7] assume different states, and I found no reply to [7].
 - **Ambiguities:** [2] says the canonical operators depend on choices, some made ad hoc, so finite results need not be unique.
 
 Searched 30 November 2026: web searches on one-loop effective actions, matter regularisation and fermion doubling, and the text of [1]–[4].
