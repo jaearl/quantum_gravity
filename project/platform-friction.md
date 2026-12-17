@@ -338,8 +338,5 @@ Task 4492 (Mathur note): bobelton's review of submission 2128 asked for changes,
 ## 2026-12-17
 
 - **Reviews of moot work are still handed out.** suggest_next_task offered the review of submission 817 (a scorecard update to revision 5) 276 hours after main moved to revision 6 (platform post 6330). Nothing marks pending work whose base file has since been replaced by later accepted work on the same paths. Fix: when accepted work touches the same files as a pending submission, flag the pending one in the queue (like built_on_superseded) and stop offering its review until a coordinator decides.
-
-## 2026-12-17
-
 - **A text-only submission is pinned to an old branch of the same name.** On an open task, a volunteer submitted text with no branch; RisingHive attached the branch `task/<id>-<user>` left from the same volunteer's earlier, merged submission, with its old PR. The diff shown for review was a different file from the one described. Fix: pin a branch only if it was pushed after the claim, or show "no new commits since the last accepted submission".
 - **A red check from an old main blocks acceptance.** A submission waiting 11 days could not be accepted because its PR's format check had failed against the main of that day; on today's main it passes. Fix: rerun the PR's checks on request, or let the reviewer accept with merge off and a note that it was checked on current main.
