@@ -1734,6 +1734,11 @@
    "label": "Hořava gravity against approaches with the general-relativity limit: every low-energy difference has an allowed range that reaches zero",
    "kind": "file"
   },
+  "file:problems/separating-observable/partial/litebird-reach-after-cmb-s4.md": {
+   "path": "problems/separating-observable/partial/litebird-reach-after-cmb-s4.md",
+   "label": "The tensor-ratio separator without CMB-S4: LiteBIRD's opened r errors put the fakeon window's lower edge 2.4σ from R² inflation",
+   "kind": "file"
+  },
   "file:problems/separating-observable/partial/log-coefficient-no-experiment.md": {
    "path": "problems/separating-observable/partial/log-coefficient-no-experiment.md",
    "label": "The entropy logarithm of a Schwarzschild black hole: two computed numbers that differ, one of them disputed inside its own approach, and no experiment",
@@ -4709,7 +4714,7 @@
   "paper:2008.12619": {
    "label": "CMB-S4 Collaboration 2020, \"CMB-S4: Forecasting Constraints on Primordial Gravitational Waves\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:2009.01051": {
    "label": "Aschieri, Borowiec & Pachoł 2020, \"Dispersion Relations in κ-Noncommutative Cosmology\"",
@@ -4940,7 +4945,7 @@
   "paper:2202.02773": {
    "label": "LiteBIRD Collaboration 2022, \"Probing Cosmic Inflation with the LiteBIRD Cosmic Microwave Background Polarization Survey\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:2203.00424": {
    "label": "Pourhassan 2022, \"Resolving the information loss paradox from the five-dimensional minimal supergravity black hole\"",
@@ -25106,6 +25111,26 @@
    "from": "file:problems/separating-observable/partial/horava-against-gr-limit.md",
    "rel": "refers",
    "to": "cell:horava-lifshitz/gr-limit"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/litebird-reach-after-cmb-s4.md",
+   "rel": "cites",
+   "to": "paper:2008.12619"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/litebird-reach-after-cmb-s4.md",
+   "rel": "cites",
+   "to": "paper:2202.02773"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/litebird-reach-after-cmb-s4.md",
+   "rel": "refers",
+   "to": "proposal:tensor-ratio-separator"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/litebird-reach-after-cmb-s4.md",
+   "rel": "uses",
+   "to": "number:tensor-to-scalar-bound"
   },
   {
    "from": "file:problems/separating-observable/partial/log-coefficient-no-experiment.md",
