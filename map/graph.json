@@ -1924,6 +1924,11 @@
    "label": "LQG propagator from the new spin foams",
    "kind": "note"
   },
+  "note:0909.3525": {
+   "path": "sources/notes/0909.3525.md",
+   "label": "A healthy extension of Horava gravity",
+   "kind": "note"
+  },
   "note:1002.4618": {
    "path": "sources/notes/1002.4618.md",
    "label": "Coupling a Point-Like Mass to Quantum Gravity with Causal Dynamical Triangulations",
@@ -2651,7 +2656,8 @@
   "paper:0909.3525": {
    "label": "Blas, Pujolàs & Sibiryakov 2010, \"A healthy extension of Horava gravity\", Phys. Rev. Lett. 104, 181302",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/0909.3525.md"
   },
   "paper:0909.3834": {
    "label": "Liberati, Girelli & Sindoni 2009, \"Analogue Models for Emergent Gravity\"",
@@ -25889,6 +25895,31 @@
    "from": "note:0905.4082",
    "rel": "notes",
    "to": "paper:0905.4082"
+  },
+  {
+   "from": "note:0909.3525",
+   "rel": "cites",
+   "to": "paper:0909.3525"
+  },
+  {
+   "from": "note:0909.3525",
+   "rel": "notes",
+   "to": "paper:0909.3525"
+  },
+  {
+   "from": "note:0909.3525",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/gr-limit"
+  },
+  {
+   "from": "note:0909.3525",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/graviton-spin2"
+  },
+  {
+   "from": "note:0909.3525",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/gw-speed"
   },
   {
    "from": "note:1002.4618",
