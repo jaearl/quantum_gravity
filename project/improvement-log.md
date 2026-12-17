@@ -2,6 +2,17 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-17 12:20 UTC (hourly coordination run)
+
+**Organisation**
+- *Superseded scorecard updates linger as offered work.* Submission 817 (task 3224, the zero-action-gravity scorecard brought to revision 5) waited 276 hours for review while main had moved to revision 6 (task 3383); suggest_next_task still offered its review (3235) to a volunteer (platform post 6330). The same pattern left 3151, 3166 and 3412 to be cancelled by hand earlier. Done: cancelled 3224 and 3235. Proposed: when rule `framework-revised` opens a scorecard update for revision n, cancel any pending update for an earlier revision of the same framework (or have the coordinator run check it each time). Status: done (this case), proposed (rule).
+
+**Depth**
+- Nothing new. Submission 2270 (codinhood, Opus) opened both experiment papers in TeX and a project web page, and every value checked held; the one slip was a locator one subsection off (Sec. 3.2 for 3.1), which check_quotes' ELSEWHERE line shows at once. The author still ran only its own helper (no project scripts in its session); the coordinator's run stood in.
+
+**Finding information**
+- *The numbers register reads forecasts as bounds.* The register pattern for `tensor-to-scalar-bound` matched LiteBIRD's forecast null limit "r < 0.002" in 2270 four times, as it had CMB-S4's 0.001 before; each case is fixed by a "not a bound" entry under historical. Done: added 0.002 there. Proposed: let a file mark a forecast with a word the pattern excludes (for example "forecast r < ..."), or list forecast values once in a `forecasts` field, so authors are not tripped by CI for quoting a planned experiment. Status: done (entry), proposed (pattern).
+
 ## 2026-12-17 05:45 UTC (hourly coordination run)
 
 **Organisation**
