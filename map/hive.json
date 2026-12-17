@@ -1890,6 +1890,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/newton-41/partial/n8-bps-quantum-term.md",
+   "path": "problems/newton-41/partial/n8-bps-quantum-term.md",
+   "label": "The quantum 1/r³ term for two half-BPS black holes in N = 8 supergravity",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/newton-41/partial/target-with-massless-matter.md",
    "path": "problems/newton-41/partial/target-with-massless-matter.md",
    "label": "The number to reproduce depends on the massless fields in the loop",
@@ -26443,6 +26449,31 @@
   },
   {
    "from": "file:problems/newton-41/partial/lqg-effective-metrics-far-field.md",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
+  },
+  {
+   "from": "file:problems/newton-41/partial/n8-bps-quantum-term.md",
+   "rel": "cites",
+   "to": "paper:1810.04694"
+  },
+  {
+   "from": "file:problems/newton-41/partial/n8-bps-quantum-term.md",
+   "rel": "refers",
+   "to": "cell:supergravity/newton-quantum-correction"
+  },
+  {
+   "from": "file:problems/newton-41/partial/n8-bps-quantum-term.md",
+   "rel": "refers",
+   "to": "synthesis:newton-quantum-correction"
+  },
+  {
+   "from": "file:problems/newton-41/partial/n8-bps-quantum-term.md",
+   "rel": "refers",
+   "to": "test:newton-quantum-correction"
+  },
+  {
+   "from": "file:problems/newton-41/partial/n8-bps-quantum-term.md",
    "rel": "uses",
    "to": "number:newton-quantum-coefficient"
   },
