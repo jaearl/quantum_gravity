@@ -2089,6 +2089,11 @@
    "label": "Boltzmannian state counting for black hole entropy in Causal Set Theory",
    "kind": "note"
   },
+  "note:2411.13574": {
+   "path": "sources/notes/2411.13574.md",
+   "label": "Renormalization group flow of projectable Hořava gravity in (3+1) dimensions",
+   "kind": "note"
+  },
   "note:2604.05641": {
    "path": "sources/notes/2604.05641.md",
    "label": "Causal Dynamical Triangulations: New Lattice Theory of Quantum Gravity",
@@ -2122,6 +2127,11 @@
   "note:hep-ph_0008116": {
    "path": "sources/notes/hep-ph_0008116.md",
    "label": "Couplings of a Light Dilaton and Violations of the Equivalence Principle",
+   "kind": "note"
+  },
+  "note:hep-th_0008089": {
+   "path": "sources/notes/hep-th_0008089.md",
+   "label": "Perturbative Noncommutative Quantum Gravity",
    "kind": "note"
   },
   "note:hep-th_0108061": {
@@ -5330,7 +5340,8 @@
   "paper:2411.13574": {
    "label": "Barvinsky, Kurov & Sibiryakov 2024, \"Renormalization group flow of projectable Hořava gravity in (3+1) dimensions\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/2411.13574.md"
   },
   "paper:2411.17893": {
    "label": "Maenaut, Carullo, Cano, Liu, Cardoso, Hertog & Li 2024, \"Ringdown Analysis of Rotating Black Holes in Effective Field Theory Extensions of General Relativity\"",
@@ -6127,7 +6138,8 @@
   "paper:hep-th/0008089": {
    "label": "Moffat 2000, \"Perturbative Noncommutative Quantum Gravity\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/hep-th_0008089.md"
   },
   "paper:hep-th/0105082": {
    "label": "Carroll, Harvey, Kostelecký, Lane & Okamoto 2001, \"Noncommutative Field Theory and Lorentz Violation\"",
@@ -26757,6 +26769,41 @@
    "to": "proposal:one-length"
   },
   {
+   "from": "note:2411.13574",
+   "rel": "cites",
+   "to": "paper:2310.07841"
+  },
+  {
+   "from": "note:2411.13574",
+   "rel": "cites",
+   "to": "paper:2411.13574"
+  },
+  {
+   "from": "note:2411.13574",
+   "rel": "notes",
+   "to": "paper:2411.13574"
+  },
+  {
+   "from": "note:2411.13574",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/gr-limit"
+  },
+  {
+   "from": "note:2411.13574",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/newton-quantum-correction"
+  },
+  {
+   "from": "note:2411.13574",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/two-loop-divergence"
+  },
+  {
+   "from": "note:2411.13574",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
+  },
+  {
    "from": "note:2604.05641",
    "rel": "cites",
    "to": "paper:2604.05641"
@@ -26920,6 +26967,31 @@
    "from": "note:hep-ph_0008116",
    "rel": "refers",
    "to": "cell:string-theory/inverse-square-short-range"
+  },
+  {
+   "from": "note:hep-th_0008089",
+   "rel": "cites",
+   "to": "paper:hep-th/0008089"
+  },
+  {
+   "from": "note:hep-th_0008089",
+   "rel": "notes",
+   "to": "paper:hep-th/0008089"
+  },
+  {
+   "from": "note:hep-th_0008089",
+   "rel": "refers",
+   "to": "cell:non-commutative-geometry/newton-quantum-correction"
+  },
+  {
+   "from": "note:hep-th_0008089",
+   "rel": "refers",
+   "to": "cell:non-commutative-geometry/one-loop-gravity"
+  },
+  {
+   "from": "note:hep-th_0008089",
+   "rel": "refers",
+   "to": "cell:non-commutative-geometry/two-loop-divergence"
   },
   {
    "from": "note:hep-th_0108061",
