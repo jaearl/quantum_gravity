@@ -1269,6 +1269,11 @@
    "label": "zero-action-gravity: how fast a black hole evaporates with the framework's light content",
    "kind": "development"
   },
+  "development:zero-action-gravity/hawking-spectrum": {
+   "path": "proposals/zero-action-gravity/development/hawking-spectrum.md",
+   "label": "zero-action-gravity: with the cutoff, the near-horizon state defined on the Euclidean section is exactly thermal at κ/2π and its spectral density is unchanged up to e^{−R²/ℓ²}; a hot hole radiates 2.15 times the Standard Model's power",
+   "kind": "development"
+  },
   "development:zero-action-gravity/hawking-temperature": {
    "path": "proposals/zero-action-gravity/development/hawking-temperature.md",
    "label": "Hawking flux and temperature with the proper-time cutoff in place, for zero-action-gravity",
@@ -8087,6 +8092,38 @@
    "path": "proposals/zero-action-gravity/development/evaporation-rate.md",
    "section": "What was tried and not done",
    "text": "The project checker was not run; the block runs in my own script."
+  },
+  "question:development:zero-action-gravity/hawking-spectrum#1": {
+   "label": "Not done: Bogoliubov coefficients on a collapse geometry; a Lorentzian form of rule 2; spins ½, 1 and 2 in Steps 1 to 4; curvature corrections to the Rindler...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/hawking-spectrum.md",
+   "section": "What was tried and not done",
+   "text": "Not done: Bogoliubov coefficients on a collapse geometry; a Lorentzian form of rule 2; spins ½, 1 and 2 in Steps 1 to 4; curvature corrections to the Rindler form; the region within a few ℓ of the horizon; greybody factors computed in the framework (published ones are used)."
+  },
+  "question:development:zero-action-gravity/hawking-spectrum#2": {
+   "label": "Not shown: uniqueness of the continuation in n (Carlson's condition is assumed).",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/hawking-spectrum.md",
+   "section": "What was tried and not done",
+   "text": "Not shown: uniqueness of the continuation in n (Carlson's condition is assumed)."
+  },
+  "question:development:zero-action-gravity/hawking-spectrum#3": {
+   "label": "Tried: reading the Fourier coefficients' first-order shift as a change in the spectrum. It is not one (Result 3).",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/hawking-spectrum.md",
+   "section": "What was tried and not done",
+   "text": "Tried: reading the Fourier coefficients' first-order shift as a change in the spectrum. It is not one (Result 3)."
+  },
+  "question:development:zero-action-gravity/hawking-spectrum#4": {
+   "label": "The coefficients of [1] come from MacGibbon's work, which was not opened. The KMS statement of Step 3 and the Bessel identities are standard results quoted f...",
+   "kind": "question",
+   "type": "caveat",
+   "path": "proposals/zero-action-gravity/development/hawking-spectrum.md",
+   "section": "What was tried and not done",
+   "text": "The coefficients of [1] come from MacGibbon's work, which was not opened. The KMS statement of Step 3 and the Bessel identities are standard results quoted from memory; the identities are verified numerically in the check block."
   },
   "question:development:zero-action-gravity/hawking-temperature#1": {
    "label": "The Lorentzian question. If the cutoff is applied to the Lorentzian kernel, the local expansion of step 1 is not available [4, Sec. 2.3], and the outgoing mo...",
@@ -21645,6 +21682,61 @@
    "to": "test:hawking-temperature"
   },
   {
+   "from": "development:zero-action-gravity/hawking-spectrum",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/evaporation-rate"
+  },
+  {
+   "from": "development:zero-action-gravity/hawking-spectrum",
+   "rel": "bears-on",
+   "to": "scorecard:zero-action-gravity/hawking-temperature"
+  },
+  {
+   "from": "development:zero-action-gravity/hawking-spectrum",
+   "rel": "bears-on",
+   "to": "test:hawking-temperature"
+  },
+  {
+   "from": "development:zero-action-gravity/hawking-spectrum",
+   "rel": "cites",
+   "to": "paper:0912.5297"
+  },
+  {
+   "from": "development:zero-action-gravity/hawking-spectrum",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/hawking-spectrum",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/hawking-spectrum#1"
+  },
+  {
+   "from": "development:zero-action-gravity/hawking-spectrum",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/hawking-spectrum#2"
+  },
+  {
+   "from": "development:zero-action-gravity/hawking-spectrum",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/hawking-spectrum#3"
+  },
+  {
+   "from": "development:zero-action-gravity/hawking-spectrum",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/hawking-spectrum#4"
+  },
+  {
+   "from": "development:zero-action-gravity/hawking-spectrum",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/hawking-temperature"
+  },
+  {
+   "from": "development:zero-action-gravity/hawking-spectrum",
+   "rel": "refers",
+   "to": "test:hawking-temperature"
+  },
+  {
    "from": "development:zero-action-gravity/hawking-temperature",
    "rel": "bears-on",
    "to": "test:hawking-temperature"
@@ -30836,6 +30928,26 @@
   },
   {
    "from": "question:development:zero-action-gravity/evaporation-rate#4",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/hawking-spectrum#1",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/hawking-spectrum#2",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/hawking-spectrum#3",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/hawking-spectrum#4",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
   },
