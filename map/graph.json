@@ -1594,6 +1594,11 @@
    "label": "The seven-loop counterterm of N = 8 supergravity: the two 2011 arguments contradict each other, and neither has been withdrawn",
    "kind": "file"
   },
+  "file:problems/n8-finiteness/partial/superspace-counting-track-record.md": {
+   "path": "problems/n8-finiteness/partial/superspace-counting-track-record.md",
+   "label": "Off-shell superspace counting alone has missed every N = 8 onset it was tested on; the seven-loop expectation comes from adding duality",
+   "kind": "file"
+  },
   "file:problems/n8-finiteness/partial/three-and-four-loop-poles.md": {
    "path": "problems/n8-finiteness/partial/three-and-four-loop-poles.md",
    "label": "The three- and four-loop N = 8 papers opened: the bound is saturated with a nonzero pole at two, three and four loops, at N = 4 super-Yang–Mills' critical dimension",
@@ -2571,6 +2576,11 @@
    "opened": true,
    "note": "sources/notes/0901.3775.md"
   },
+  "paper:0901.4661": {
+   "label": "G. Bossard, P. S. Howe & K. S. Stelle 2009, \"The ultra-violet question in maximally supersymmetric field theories\", Gen. Rel. Grav. 41, 919",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:0902.1487": {
    "label": "",
    "kind": "paper",
@@ -2628,7 +2638,7 @@
    "opened": true
   },
   "paper:0905.2326": {
-   "label": "Z. Bern, J. J. Carrasco, L. J. Dixon, H. Johansson and R. Roiban, \"The Ultraviolet Behavior of N = 8 Supergravity at Four Loops\"",
+   "label": "Z. Bern, J. J. M. Carrasco, L. J. Dixon, H. Johansson & R. Roiban 2009, \"The Ultraviolet Behavior of N = 8 Supergravity at Four Loops\"",
    "kind": "paper",
    "opened": true
   },
@@ -4276,7 +4286,7 @@
    "opened": false
   },
   "paper:1804.09311": {
-   "label": "Bern et al. 2018, the five-loop N = 8 calculation",
+   "label": "Z. Bern et al. 2018, \"Ultraviolet Properties of N = 8 Supergravity at Five Loops\", Phys. Rev. D 98, 086021",
    "kind": "paper",
    "opened": true
   },
@@ -5498,7 +5508,7 @@
    "opened": true
   },
   "paper:2503.01648": {
-   "label": "Bossard & Stelle 2025, \"The Ultraviolet Problem in Supergravity\"",
+   "label": "G. Bossard & K. S. Stelle 2025, \"The Ultraviolet Problem in Supergravity\"",
    "kind": "paper",
    "opened": true
   },
@@ -6366,6 +6376,11 @@
    "kind": "paper",
    "opened": true,
    "note": "sources/notes/hep-th_0211072.md"
+  },
+  "paper:hep-th/0211279": {
+   "label": "P. S. Howe & K. S. Stelle 2002, \"Supersymmetry counterterms revisited\"",
+   "kind": "paper",
+   "opened": true
   },
   "paper:hep-th/0301240": {
    "label": "Kachru, Kallosh, Linde & Trivedi 2003",
@@ -24753,6 +24768,31 @@
    "from": "file:problems/n8-finiteness/partial/seven-loop-counterterm-dispute.md",
    "rel": "mentions",
    "to": "paper:2405.20275"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/superspace-counting-track-record.md",
+   "rel": "cites",
+   "to": "paper:0901.4661"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/superspace-counting-track-record.md",
+   "rel": "cites",
+   "to": "paper:0905.2326"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/superspace-counting-track-record.md",
+   "rel": "cites",
+   "to": "paper:1804.09311"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/superspace-counting-track-record.md",
+   "rel": "cites",
+   "to": "paper:2503.01648"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/superspace-counting-track-record.md",
+   "rel": "cites",
+   "to": "paper:hep-th/0211279"
   },
   {
    "from": "file:problems/n8-finiteness/partial/three-and-four-loop-poles.md",
