@@ -2039,6 +2039,11 @@
    "label": "Universal Corrections to Non-Extremal Black Hole Entropy in N ≥ 2 Supergravity",
    "kind": "note"
   },
+  "note:1711.08845": {
+   "path": "sources/notes/1711.08845.md",
+   "label": "Hořava Gravity after GW170817",
+   "kind": "note"
+  },
   "note:1809.05037": {
    "path": "sources/notes/1809.05037.md",
    "label": "Fakeons, Microcausality and the Classical Limit of Quantum Gravity",
@@ -4065,7 +4070,8 @@
   "paper:1711.08845": {
    "label": "Emir Gümrükçüoğlu, Saravani & Sotiriou 2018, \"Hořava Gravity after GW170817\", Phys. Rev. D 97, 024032",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1711.08845.md"
   },
   "paper:1711.08864": {
    "label": "Koshelev, Kumar & Starobinsky 2017, \"R² inflation to probe non-perturbative quantum gravity\"",
@@ -26483,6 +26489,51 @@
    "from": "note:1505.01156",
    "rel": "refers",
    "to": "cell:supergravity/kerr-ringdown"
+  },
+  {
+   "from": "note:1711.08845",
+   "rel": "cites",
+   "to": "paper:1711.08845"
+  },
+  {
+   "from": "note:1711.08845",
+   "rel": "notes",
+   "to": "paper:1711.08845"
+  },
+  {
+   "from": "note:1711.08845",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/equivalence-principle"
+  },
+  {
+   "from": "note:1711.08845",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/gr-limit"
+  },
+  {
+   "from": "note:1711.08845",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/graviton-mass"
+  },
+  {
+   "from": "note:1711.08845",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/graviton-spin2"
+  },
+  {
+   "from": "note:1711.08845",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/gw-speed"
+  },
+  {
+   "from": "note:1711.08845",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/inverse-square-short-range"
+  },
+  {
+   "from": "note:1711.08845",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/lorentz-violation-photons"
   },
   {
    "from": "note:1809.05037",
