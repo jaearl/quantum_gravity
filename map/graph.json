@@ -1699,6 +1699,11 @@
    "label": "In the four-dimensional heterotic action the dilaton and axion couplings are equal, so the two published 220 shifts add to one string prediction: δf/f = −1.75ζ (polar) at a = 0.68, at most 1 × 10⁻⁵ of Kerr",
    "kind": "file"
   },
+  "file:problems/rotating-ringdown/partial/horava-eta-is-light-cone.md": {
+   "path": "problems/rotating-ringdown/partial/horava-eta-is-light-cone.md",
+   "label": "The rotating Hořava black hole's deformation η = √(κξ) − 1 is the light-cone normalisation: with matter on the gravitons' cone the metric is exactly Kerr, and with matter on the metric's own cone GW170817 caps |η| near 3 × 10⁻¹⁵",
+   "kind": "file"
+  },
   "file:problems/rotating-ringdown/partial/scalar-220-direct.md": {
    "path": "problems/rotating-ringdown/partial/scalar-220-direct.md",
    "label": "The ℓ = m = 2 scalar mode of two rotating quantum-corrected model metrics, computed directly: the light-ring estimate is 22–24% high at a/M = 0.68",
@@ -5266,7 +5271,7 @@
    "opened": false
   },
   "paper:2402.02253": {
-   "label": "Devecioğlu & Park 2024, \"Rotating Black Holes in a Viable Lorentz-Violating Gravity\"",
+   "label": "Devecioğlu & Park, \"Rotating Black Holes in a Viable Lorentz-Violating Gravity: Finding Exact Solutions Without Tears\", Eur. Phys. J. C (2024)",
    "kind": "paper",
    "opened": true
   },
@@ -24934,6 +24939,41 @@
   },
   {
    "from": "file:problems/rotating-ringdown/partial/heterotic-220-combined.md",
+   "rel": "refers",
+   "to": "test:kerr-ringdown"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/horava-eta-is-light-cone.md",
+   "rel": "cites",
+   "to": "paper:2103.00929"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/horava-eta-is-light-cone.md",
+   "rel": "cites",
+   "to": "paper:2402.02253"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/horava-eta-is-light-cone.md",
+   "rel": "cites",
+   "to": "paper:2509.08099"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/horava-eta-is-light-cone.md",
+   "rel": "cites",
+   "to": "paper:2610.38428"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/horava-eta-is-light-cone.md",
+   "rel": "cites",
+   "to": "paper:2611.30337"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/horava-eta-is-light-cone.md",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/kerr-ringdown"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/horava-eta-is-light-cone.md",
    "rel": "refers",
    "to": "test:kerr-ringdown"
   },
