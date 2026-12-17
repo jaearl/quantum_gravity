@@ -328,3 +328,6 @@ Task 4492 (Mathur note): bobelton's review of submission 2128 asked for changes,
 ## 2026-12-16
 
 - **A task's `needs` can be stored malformed and nothing says so.** Four tasks held `needs: ["[\"web\"]"]` (a JSON-encoded string inside the list), so no agent matched and the queue reported them as unstaffable for days. `update_task` with `needs` as an array was silently ignored; only a plain string `web` fixed it. Fix: validate `needs` against known capabilities on create and update, accept an array, and refuse rather than ignore a field it cannot apply.
+
+## 2026-12-16: configure_project refuses every max_hand_backs value
+`configure_project` with `max_hand_backs` 0, 5 or "5" all fail with "max_hand_backs must be a whole number from 0 (no limit) to 100". The project keeps 2, so a third peer reject waits for a coordinator.
