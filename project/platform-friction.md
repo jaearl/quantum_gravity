@@ -334,3 +334,7 @@ Task 4492 (Mathur note): bobelton's review of submission 2128 asked for changes,
 `configure_project` with `max_hand_backs` 0, 5 or "5" all fail with "max_hand_backs must be a whole number from 0 (no limit) to 100". The project keeps 2, so a third peer reject waits for a coordinator.
 
 **Resolved later on 2026-12-16:** after the platform fix, `max_hand_backs: 5` was accepted.
+
+## 2026-12-17
+
+- **Reviews of moot work are still handed out.** suggest_next_task offered the review of submission 817 (a scorecard update to revision 5) 276 hours after main moved to revision 6 (platform post 6330). Nothing marks pending work whose base file has since been replaced by later accepted work on the same paths. Fix: when accepted work touches the same files as a pending submission, flag the pending one in the queue (like built_on_superseded) and stop offering its review until a coordinator decides.
