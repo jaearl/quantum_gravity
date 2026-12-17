@@ -13,7 +13,7 @@ python scripts/trace.py proposals/zero-action-gravity/proposal.md
 python scripts/trace.py number:zag-metric-loop-g
 ```
 
-Counts: 8 approach, 32 attack, 144 cell, 60 development, 95 file, 56 note, 13 number, 829 paper, 31 proposal, 7 qg, 533 question, 11 requirement, 64 scorecard, 19 synthesis, 18 test; 4920 links.
+Counts: 8 approach, 32 attack, 144 cell, 60 development, 96 file, 56 note, 13 number, 829 paper, 31 proposal, 7 qg, 533 question, 11 requirement, 64 scorecard, 19 synthesis, 18 test; 4922 links.
 
 ## Numbers
 
@@ -63,9 +63,9 @@ Papers by the number of files that cite them. A challenge to one of these reache
 | arXiv:2404.11670, Homšak & Veroni 2024, "Boltzmannian state counting for black hole entropy in Causal Set Theory" | 11 | `sources/notes/2404.11670.md` |
 | arXiv:hep-th/0303185, Smolin 2003, "How far are we from the quantum theory of gravity?" | 11 | `sources/notes/hep-th_0303185.md` |
 | arXiv:0804.4672, Porrati 2008, "Universal Limits on Massless High-Spin Particles" | 10 | - |
+| arXiv:1002.4618, Khavkine, Loll & Reska 2010, "Coupling a Point-Like Mass to Quantum Gravity with Causal Dynamical Triangulations" | 10 | `sources/notes/1002.4618.md` |
 | arXiv:1311.2938, McGady & Rodina 2014, "Higher-spin massless S-matrices in four-dimensions" | 10 | `sources/notes/1311.2938.md` |
 | arXiv:1411.6513, Belenchia, Benincasa & Liberati 2014, "Nonlocal Scalar Quantum Field Theory from Causal Sets" | 10 | `sources/notes/1411.6513.md` |
-| arXiv:1809.05037, Anselmi 2018, "Fakeons, microcausality and the classical limit of quantum gravity" | 10 | `sources/notes/1809.05037.md` |
 
 ## Frameworks
 

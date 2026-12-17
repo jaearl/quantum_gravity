@@ -1698,6 +1698,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/cdt-two-mass-force/partial/wilson-line-without-a-force.md",
+   "path": "problems/cdt-two-mass-force/partial/wilson-line-without-a-force.md",
+   "label": "The Wilson-line potential without a force: heavy-particle loops on two-dimensional causal triangulations",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/gravitational-entanglement/partial/allowed-departure-and-runs.md",
    "path": "problems/gravitational-entanglement/partial/allowed-departure-and-runs.md",
    "label": "How large a departure from the Newtonian phase is still allowed in the two-mass experiment, what Casimir–Polder adds, and how many runs it would take to see either",
@@ -25486,6 +25492,16 @@
    "from": "file:problems/cdt-two-mass-force/partial/regge-wilson-line-potential.md",
    "rel": "mentions",
    "to": "paper:0706.2342"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/wilson-line-without-a-force.md",
+   "rel": "cites",
+   "to": "paper:1002.4618"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/wilson-line-without-a-force.md",
+   "rel": "cites",
+   "to": "paper:hep-th/9406163"
   },
   {
    "from": "file:problems/gravitational-entanglement/partial/allowed-departure-and-runs.md",
