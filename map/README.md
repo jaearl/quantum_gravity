@@ -13,7 +13,7 @@ python scripts/trace.py proposals/zero-action-gravity/proposal.md
 python scripts/trace.py number:zag-metric-loop-g
 ```
 
-Counts: 8 approach, 32 attack, 144 cell, 62 development, 103 file, 56 note, 13 number, 843 paper, 31 proposal, 7 qg, 542 question, 11 requirement, 64 scorecard, 19 synthesis, 18 test; 4995 links.
+Counts: 8 approach, 32 attack, 144 cell, 62 development, 104 file, 56 note, 13 number, 845 paper, 31 proposal, 7 qg, 542 question, 11 requirement, 64 scorecard, 19 synthesis, 18 test; 5005 links.
 
 ## Numbers
 
@@ -26,7 +26,7 @@ Each number the project relies on in more than one file, from the register `map/
 | `gw-speed-window`: Allowed fractional difference between the speeds of gravity and light, GW170817 | 3e-15, 7e-16 | measurement | `constraints/gw-speed.md` | 0 file(s) |
 | `newton-quantum-coefficient`: Coefficient of the one-loop quantum correction to Newton's potential, in units of G hbar/(c^3 r^2) | 41 /(10π) | established calculation | `constraints/newton-quantum-correction.md` | 40 file(s) |
 | `one-loop-scalar-coefficient`: One-loop R^2 counterterm coefficient for gravity with a minimally coupled scalar ('t Hooft-Veltman) | 203 /80 | established calculation | `constraints/one-loop-gravity.md` | 5 file(s) |
-| `planck-length`: Planck length | 1.616255e-35 m | CODATA 2018 | `qg/constants.py` | 6 file(s) |
+| `planck-length`: Planck length | 1.616255e-35 m | CODATA 2018 | `qg/constants.py` | 7 file(s) |
 | `sen-c-local-pure-gravity`: Sen's local coefficient C_local for pure gravity in four dimensions (212/45); the Schwarzschild entropy's ln a coefficient is C_local - k by ensemble | 212 /45 | reviewed (Sen 2012, arXiv:1205.0971, Eq. 1.2) | `sources/notes/1205.0971.md` | 8 file(s) |
 | `short-range-lambda`: Largest range of a gravitational-strength Yukawa force allowed (|alpha| = 1) | 38.6 µm | measurement, 95% confidence | `constraints/inverse-square-short-range.md` | 5 file(s) |
 | `sm-weyl-weight`: Weyl-squared weight N2 = Ns + 3 Nw + 12 Nv of the Standard Model (283) and with three right-handed neutrinos (292) | 283, 292 | computed (qg.fields.n2, tested) | `qg/fields.py` | 1 file(s) |
