@@ -1596,6 +1596,12 @@
    "kind": "development"
   },
   {
+   "id": "development:zero-action-gravity/metric-form-factor",
+   "path": "proposals/zero-action-gravity/development/metric-form-factor.md",
+   "label": "zero-action-gravity: the metric's own share g(q) is fixed only at q = 0; every continuation tried moves the spin-2 zero below the cutoff",
+   "kind": "development"
+  },
+  {
    "id": "development:zero-action-gravity/photon-dispersion",
    "path": "proposals/zero-action-gravity/development/photon-dispersion.md",
    "label": "zero-action-gravity: the photon's dispersion relation with the proper-time cutoff",
@@ -2981,9 +2987,9 @@
   },
   {
    "id": "paper:0805.2909",
-   "label": "",
+   "label": "Codello, Percacci & Rahmede 2008",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:0805.3511",
@@ -5015,9 +5021,9 @@
   },
   {
    "id": "paper:1712.09903",
-   "label": "",
+   "label": "Percacci 2017",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:1712.09959",
@@ -10000,6 +10006,24 @@
    "path": "proposals/zero-action-gravity/development/log-coefficient.md",
    "section": "What was tried and not done",
    "text": "Zero modes and the ensemble terms are taken from Sen, not rederived. Charged or extremal holes, and holes in a universe with Λ > 0 (where Sen finds no ln a from non-zero modes, Sec. 2.6 as recorded in the note), are not treated."
+  },
+  {
+   "id": "question:development:zero-action-gravity/metric-form-factor#1",
+   "label": "Not done: the on-shell self-energy of Result 6; the gauge sector off shell; non-minimal operators; the spin-0 kernel g₀(q) for D₀; smooth proper-time weights...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/metric-form-factor.md",
+   "section": "What was tried and not done",
+   "text": "Not done: the on-shell self-energy of Result 6; the gauge sector off shell; non-minimal operators; the spin-0 kernel g₀(q) for D₀; smooth proper-time weights (sharp cut only)."
+  },
+  {
+   "id": "question:development:zero-action-gravity/metric-form-factor#2",
+   "label": "Searched: the repository for a metric form factor (none). No literature search for unimodular graviton form factors beyond [1] and [3].",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/metric-form-factor.md",
+   "section": "What was tried and not done",
+   "text": "Searched: the repository for a metric form factor (none). No literature search for unimodular graviton form factors beyond [1] and [3]."
   },
   {
    "id": "question:development:zero-action-gravity/photon-dispersion#1",
@@ -24855,6 +24879,61 @@
    "to": "qg:seeley_dewitt"
   },
   {
+   "from": "development:zero-action-gravity/metric-form-factor",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/smooth-cutoff"
+  },
+  {
+   "from": "development:zero-action-gravity/metric-form-factor",
+   "rel": "bears-on",
+   "to": "requirement:2"
+  },
+  {
+   "from": "development:zero-action-gravity/metric-form-factor",
+   "rel": "cites",
+   "to": "paper:0805.2909"
+  },
+  {
+   "from": "development:zero-action-gravity/metric-form-factor",
+   "rel": "cites",
+   "to": "paper:1203.2034"
+  },
+  {
+   "from": "development:zero-action-gravity/metric-form-factor",
+   "rel": "cites",
+   "to": "paper:1403.4226"
+  },
+  {
+   "from": "development:zero-action-gravity/metric-form-factor",
+   "rel": "cites",
+   "to": "paper:1712.09903"
+  },
+  {
+   "from": "development:zero-action-gravity/metric-form-factor",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/metric-form-factor",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/metric-form-factor#1"
+  },
+  {
+   "from": "development:zero-action-gravity/metric-form-factor",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/metric-form-factor#2"
+  },
+  {
+   "from": "development:zero-action-gravity/metric-form-factor",
+   "rel": "uses",
+   "to": "number:zag-hidden-scalars"
+  },
+  {
+   "from": "development:zero-action-gravity/metric-form-factor",
+   "rel": "uses",
+   "to": "number:zag-metric-loop-g"
+  },
+  {
    "from": "development:zero-action-gravity/photon-dispersion",
    "rel": "bears-on",
    "to": "file:proposals/zero-action-gravity/requirements.md"
@@ -33095,6 +33174,11 @@
    "to": "proposal:zero-action-gravity"
   },
   {
+   "from": "question:development:zero-action-gravity/higgs-xi-option#1",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/metric-form-factor"
+  },
+  {
    "from": "question:development:zero-action-gravity/higgs-xi-option#2",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
@@ -33246,6 +33330,16 @@
   },
   {
    "from": "question:development:zero-action-gravity/log-coefficient#4",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/metric-form-factor#1",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/metric-form-factor#2",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
   },
