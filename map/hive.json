@@ -1944,6 +1944,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/page-curve/partial/rst-island-curve-exact.md",
+   "path": "problems/page-curve/partial/rst-island-curve-exact.md",
+   "label": "The RST island Page curve beyond leading order: the turn-over stays at one third of the lifetime up to c/(3M), and the curve stops at (N/6) ln(4/√3), not zero",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/page-curve/partial/s-wave-with-barrier.md",
    "path": "problems/page-curve/partial/s-wave-with-barrier.md",
    "label": "The island paper's s-wave emission against the same channel with the barrier: 12 times the power, and photons and gravitons have no s-wave",
@@ -5421,6 +5427,12 @@
    "opened": true
   },
   {
+   "id": "paper:2004.00598",
+   "label": "F. F. Gautason, L. Schneiderbauer, W. Sybesma and L. Thorlacius, \"Page Curve for an Evaporating Black Hole\"",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:2004.01253",
    "label": "Silva, Holgado, Cárdenas-Avendaño & Yunes 2021, \"Astrophysical and theoretical physics implications from multimessenger neutron star observations\", Phys. Rev. L",
    "kind": "paper",
@@ -5450,6 +5462,12 @@
    "label": "",
    "kind": "paper",
    "opened": false
+  },
+  {
+   "id": "paper:2004.13857",
+   "label": "T. Hartman, E. Shaghoulian and A. Strominger, \"Islands in Asymptotically Flat 2D Gravity\"",
+   "kind": "paper",
+   "opened": true
   },
   {
    "id": "paper:2005.00883",
@@ -26646,6 +26664,16 @@
    "from": "file:problems/page-curve/partial/page-2013-target-curve.md",
    "rel": "cites",
    "to": "paper:1301.4995"
+  },
+  {
+   "from": "file:problems/page-curve/partial/rst-island-curve-exact.md",
+   "rel": "cites",
+   "to": "paper:2004.00598"
+  },
+  {
+   "from": "file:problems/page-curve/partial/rst-island-curve-exact.md",
+   "rel": "cites",
+   "to": "paper:2004.13857"
   },
   {
    "from": "file:problems/page-curve/partial/s-wave-with-barrier.md",
