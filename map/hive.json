@@ -2052,6 +2052,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/separating-observable/partial/blue-tilt-out-of-reach.md",
+   "path": "problems/separating-observable/partial/blue-tilt-out-of-reach.md",
+   "label": "The form factor's blue tensor tilt is out of reach of the opened CMB forecasts: the tensor-form-factor separator's F5 tilt item checked",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/separating-observable/partial/fakeon-bound-reproduced.md",
    "path": "problems/separating-observable/partial/fakeon-bound-reproduced.md",
    "label": "The fakeon bound m_χ ≥ 0.312 m_φ reproduced from the printed de Sitter Lagrangian: 0.3116, failing first at k/(aH) ≈ 1.9 for under half an e-fold",
@@ -5201,7 +5207,7 @@
   },
   {
    "id": "paper:1808.07445",
-   "label": "Ade et al. (Simons Observatory Collaboration) 2019, \"The Simons Observatory: Science goals and forecasts\"",
+   "label": "The Simons Observatory Collaboration 2019, \"The Simons Observatory: Science goals and forecasts\", JCAP 02 (2019) 056",
    "kind": "paper",
    "opened": true
   },
@@ -6283,6 +6289,12 @@
    "opened": true
   },
   {
+   "id": "paper:2310.08158",
+   "label": "Jinno, Kohri, Moroi, Takahashi & Hazumi 2023, \"Testing multi-field inflation with LiteBIRD\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:2311.05380",
    "label": "Zinhailo 2023 (revised 2024), \"Quasinormal spectrum in the asymptotically safe gravity\"",
    "kind": "paper",
@@ -6800,6 +6812,12 @@
    "label": "Blas et al. 2025, \"Quantizing non-projectable Hořava gravity with Lagrangian path integral\"",
    "kind": "paper",
    "opened": true
+  },
+  {
+   "id": "paper:2512.15833",
+   "label": "",
+   "kind": "paper",
+   "opened": false
   },
   {
    "id": "paper:2512.21995",
@@ -27402,6 +27420,26 @@
    "from": "file:problems/rotating-ringdown/partial/smeared-kerr-scalar-220.md",
    "rel": "uses",
    "to": "number:planck-length"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/blue-tilt-out-of-reach.md",
+   "rel": "cites",
+   "to": "paper:1808.07445"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/blue-tilt-out-of-reach.md",
+   "rel": "cites",
+   "to": "paper:2310.08158"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/blue-tilt-out-of-reach.md",
+   "rel": "mentions",
+   "to": "paper:2512.15833"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/blue-tilt-out-of-reach.md",
+   "rel": "refers",
+   "to": "proposal:tensor-form-factor-separator"
   },
   {
    "from": "file:problems/separating-observable/partial/fakeon-bound-reproduced.md",
