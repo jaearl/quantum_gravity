@@ -1776,6 +1776,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/log-correction/partial/causal-set-molecule-logarithm.md",
+   "path": "problems/log-correction/partial/causal-set-molecule-logarithm.md",
+   "label": "Causal sets' horizon-molecule count has no published logarithm, and its first correction depends on the slice, not on the hole",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/log-correction/partial/extremal-kerr-and-kerr-cft.md",
    "path": "problems/log-correction/partial/extremal-kerr-and-kerr-cft.md",
    "label": "Kerr at extremality: Sen's Euclidean logarithm (16/45 ln A for pure gravity) and its disputed constant, and Kerr/CFT's only match, for a five-dimensional near-extremal hole",
@@ -5266,7 +5272,7 @@
   },
   {
    "id": "paper:1909.08620",
-   "label": "Barton, Counsell, Dowker, Gould, Jubb & Taylor 2019, \"Horizon Molecules in Causal Set Theory\"",
+   "label": "Barton, Counsell, Dowker, Gould, Jubb & Taylor 2019, \"Horizon molecules in causal set theory\"",
    "kind": "paper",
    "opened": true,
    "note": "sources/notes/1909.08620.md"
@@ -5517,7 +5523,7 @@
    "id": "paper:2012.06212",
    "label": "Machet & Wang 2020, \"On the horizon entropy of a causal set\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:2012.06254",
@@ -6004,7 +6010,7 @@
   },
   {
    "id": "paper:2307.04150",
-   "label": "Dou 2023, \"On Horizon Molecules and Entropy in Causal Sets\"",
+   "label": "Dou 2023, \"On horizon molecules and entropy in causal sets\"",
    "kind": "paper",
    "opened": true
   },
@@ -25849,6 +25855,36 @@
    "from": "file:problems/gravitational-entanglement/partial/who-predicts-what.md",
    "rel": "mentions",
    "to": "paper:2609.22501"
+  },
+  {
+   "from": "file:problems/log-correction/partial/causal-set-molecule-logarithm.md",
+   "rel": "cites",
+   "to": "paper:1205.0971"
+  },
+  {
+   "from": "file:problems/log-correction/partial/causal-set-molecule-logarithm.md",
+   "rel": "cites",
+   "to": "paper:1909.08620"
+  },
+  {
+   "from": "file:problems/log-correction/partial/causal-set-molecule-logarithm.md",
+   "rel": "cites",
+   "to": "paper:2012.06212"
+  },
+  {
+   "from": "file:problems/log-correction/partial/causal-set-molecule-logarithm.md",
+   "rel": "cites",
+   "to": "paper:2307.04150"
+  },
+  {
+   "from": "file:problems/log-correction/partial/causal-set-molecule-logarithm.md",
+   "rel": "cites",
+   "to": "paper:2404.11670"
+  },
+  {
+   "from": "file:problems/log-correction/partial/causal-set-molecule-logarithm.md",
+   "rel": "uses",
+   "to": "number:sen-c-local-pure-gravity"
   },
   {
    "from": "file:problems/log-correction/partial/extremal-kerr-and-kerr-cft.md",
