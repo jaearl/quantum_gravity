@@ -1454,6 +1454,11 @@
    "label": "How large a departure from the Newtonian phase is still allowed in the two-mass experiment, what Casimir–Polder adds, and how many runs it would take to see either",
    "kind": "file"
   },
+  "file:problems/gravitational-entanglement/partial/as-entangling-departure.md": {
+   "path": "problems/gravitational-entanglement/partial/as-entangling-departure.md",
+   "label": "Asymptotic safety in the two-mass experiment: entanglement by reduction, and a departure below 10⁻⁵⁷ for any cutoff set by the apparatus",
+   "kind": "file"
+  },
   "file:problems/gravitational-entanglement/partial/classical-models-that-entangle.md": {
    "path": "problems/gravitational-entanglement/partial/classical-models-that-entangle.md",
    "label": "Diósi–Penrose dynamics entangles two masses; whether that is classical gravity entangling is disputed. In the Bose et al. setup it needs σ > 0.52 mm and gives at most 1/690 of the linearised-gravity signal in 2.5 s",
@@ -23495,6 +23500,31 @@
    "from": "file:problems/gravitational-entanglement/partial/allowed-departure-and-runs.md",
    "rel": "refers",
    "to": "test:inverse-square-short-range"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/as-entangling-departure.md",
+   "rel": "cites",
+   "to": "paper:1006.3808"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/as-entangling-departure.md",
+   "rel": "cites",
+   "to": "paper:2004.06810"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/as-entangling-departure.md",
+   "rel": "cites",
+   "to": "paper:hep-th/0002196"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/as-entangling-departure.md",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/newton-quantum-correction"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/as-entangling-departure.md",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
   },
   {
    "from": "file:problems/gravitational-entanglement/partial/classical-models-that-entangle.md",
