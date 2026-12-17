@@ -6298,6 +6298,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:hep-th/0606019": {
+   "label": "Álvarez, Blas, Garriga & Verdaguer 2006, \"Transverse Fierz-Pauli symmetry\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:hep-th/0607115": {
    "label": "Harikumar & Rivelles 2006, \"Noncommutative Gravity\"",
    "kind": "paper",
@@ -8549,12 +8554,12 @@
    "text": "[E]'s Eq. 57 (the number of quanta to spin a hole down) was read only in a summary; the \"of order 10² e-foldings\" also follows the reviewer's reading."
   },
   "question:development:zero-action-gravity/two-metrics#1": {
-   "label": "Step 4's mass, sign and mode content; Step 5 beyond its leading term. Both are argued, not derived.",
+   "label": "Step 4's mass and sign (its mode content is settled by [3]: a ghost or a tachyon); Step 5 beyond its leading term. Both are argued, not derived.",
    "kind": "question",
    "type": "not-done",
    "path": "proposals/zero-action-gravity/development/two-metrics.md",
    "section": "What was tried and not done",
-   "text": "Step 4's mass, sign and mode content; Step 5 beyond its leading term. Both are argued, not derived."
+   "text": "Step 4's mass and sign (its mode content is settled by [3]: a ghost or a tachyon); Step 5 beyond its leading term. Both are argued, not derived."
   },
   "question:development:zero-action-gravity/two-metrics#2": {
    "label": "Sectors with different ω or different cutoffs: Step 1 does not use their equality.",
@@ -23135,6 +23140,11 @@
    "from": "development:zero-action-gravity/two-metrics",
    "rel": "cites",
    "to": "paper:hep-th/0007220"
+  },
+  {
+   "from": "development:zero-action-gravity/two-metrics",
+   "rel": "cites",
+   "to": "paper:hep-th/0606019"
   },
   {
    "from": "development:zero-action-gravity/two-metrics",
