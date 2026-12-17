@@ -2234,6 +2234,11 @@
    "label": "Asymptotically safe quantum gravity and its phenomenology -- a review",
    "kind": "note"
   },
+  "note:gr-qc_0506035": {
+   "path": "sources/notes/gr-qc_0506035.md",
+   "label": "Counting a black hole in Lorentzian product triangulations",
+   "kind": "note"
+  },
   "note:gr-qc_0601121": {
    "path": "sources/notes/gr-qc_0601121.md",
    "label": "The causal set approach to quantum gravity",
@@ -6143,7 +6148,8 @@
   "paper:gr-qc/0506035": {
    "label": "Dittrich & Loll 2005, \"Counting a black hole in Lorentzian product triangulations\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/gr-qc_0506035.md"
   },
   "paper:gr-qc/0508124": {
    "label": "Rovelli 2006, \"Graviton propagator from background-independent quantum gravity\"",
@@ -28103,6 +28109,36 @@
    "from": "note:2606.21522",
    "rel": "notes",
    "to": "paper:2606.21522"
+  },
+  {
+   "from": "note:gr-qc_0506035",
+   "rel": "cites",
+   "to": "paper:gr-qc/0506035"
+  },
+  {
+   "from": "note:gr-qc_0506035",
+   "rel": "notes",
+   "to": "paper:gr-qc/0506035"
+  },
+  {
+   "from": "note:gr-qc_0506035",
+   "rel": "refers",
+   "to": "cell:causal-dynamical-triangulations/bh-entropy"
+  },
+  {
+   "from": "note:gr-qc_0506035",
+   "rel": "refers",
+   "to": "cell:causal-dynamical-triangulations/bh-unitarity"
+  },
+  {
+   "from": "note:gr-qc_0506035",
+   "rel": "refers",
+   "to": "cell:causal-dynamical-triangulations/hawking-temperature"
+  },
+  {
+   "from": "note:gr-qc_0506035",
+   "rel": "refers",
+   "to": "cell:causal-dynamical-triangulations/kerr-ringdown"
   },
   {
    "from": "note:gr-qc_0601121",
