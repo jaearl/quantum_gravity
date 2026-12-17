@@ -10,7 +10,7 @@ partial 11, consistent 6, contested 1.
 | [graviton-spin2](graviton-spin2.md) | partial | The quantised closed string contains a massless spin-2 state in flat space [1]. |
 | [weinberg-witten](weinberg-witten.md) | consistent | The theorem limits theories that keep all its assumptions. |
 | [bh-entropy](bh-entropy.md) | partial | The area law with its coefficient ¼ is derived by counting states for special black holes: a class of extremal five-dimensional ones [1], and quarter-BPS four-dimensional dyons, where [2] also compares the first subleading term. |
-| [hawking-temperature](hawking-temperature.md) | partial | For near-extremal five-dimensional black holes made of D-branes, the emission calculated in string theory agrees with Hawking's: the temperature and rate [1], the low-energy emission rate of scalars [2], and the frequency-dependent… |
+| [hawking-temperature](hawking-temperature.md) | partial | For near-extremal black holes made of D-branes, in five dimensions with three charges and in four dimensions with four charges, the emission calculated in string theory agrees with Hawking's: the temperature and rate [1], the low-energy… |
 | [bh-unitarity](bh-unitarity.md) | partial | In anti-de Sitter space, AdS/CFT describes the black hole by an ordinary quantum field theory, which evolves unitarily; the conclusion rests on that conjectured duality. |
 | [entropy-bounds](entropy-bounds.md) | partial | The entry asks for a derivation of the area bound on entropy, or of an area's worth of states. |
 | [newton-quantum-correction](newton-quantum-correction.md) | consistent | The correction depends only on the massless particles and their low-energy couplings, so any theory with the same low-energy spectrum gives the same answer [1]. |

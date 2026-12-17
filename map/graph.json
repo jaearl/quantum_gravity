@@ -6448,6 +6448,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:hep-th/9609076": {
+   "label": "Gubser & Klebanov 1996, \"Four-dimensional greybody factors and the effective string\"",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:hep-th/9610035": {
    "label": "Figueroa, Gracia-Bondía, Lizzi & Várilly",
    "kind": "paper",
@@ -18069,6 +18074,11 @@
    "from": "cell:string-theory/hawking-temperature",
    "rel": "cites",
    "to": "paper:hep-th/9609026"
+  },
+  {
+   "from": "cell:string-theory/hawking-temperature",
+   "rel": "cites",
+   "to": "paper:hep-th/9609076"
   },
   {
    "from": "cell:string-theory/hawking-temperature",
