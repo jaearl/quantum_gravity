@@ -3,7 +3,7 @@
 - verdict: partial
 
 ## Basis
-For near-extremal five-dimensional black holes made of D-branes, the emission calculated in string theory agrees with Hawking's: the temperature and rate [1], the low-energy emission rate of scalars [2], and the frequency-dependent greybody factors [3]. The entry counts results for special black holes as partial. I found no string calculation of the radiation of a large Schwarzschild or Kerr black hole in four dimensions.
+For near-extremal black holes made of D-branes, in five dimensions with three charges and in four dimensions with four charges, the emission calculated in string theory agrees with Hawking's: the temperature and rate [1], the low-energy emission rate of scalars [2], and the frequency-dependent greybody factors [3; [9] for D = 4]. The entry counts results for special black holes as partial. I found no string calculation of the radiation of a large Schwarzschild or Kerr black hole in four dimensions.
 
 ## Sources
 1. Callan & Maldacena 1996, "D-Brane Approach to Black Hole Quantum Mechanics", arXiv:hep-th/9602043v2. **Abstract opened.**
@@ -14,6 +14,7 @@ For near-extremal five-dimensional black holes made of D-branes, the emission ca
 6. Mathur 2009, arXiv:0909.1038v2. **Abstract and opening read.**
 7. Unruh & Schützhold 2004, arXiv:gr-qc/0408009v2. **Abstract and introduction opened.**
 8. Smolin 2003, arXiv:hep-th/0303185v2, Sec. 6.5. **Opened** in part.
+9. Gubser & Klebanov 1996, "Four-dimensional greybody factors and the effective string", arXiv:hep-th/9609076v2 (Phys. Rev. Lett. 77, 4491). **Abstract opened** (added 17 December 2026 after a challenge by codinhood, submission 2238).
 
 ## Special cases and limits
 - **Temperature:** [1] finds perfect agreement with Hawking's results for nearly extremal Reissner–Nordström black holes in five dimensions. It says open-string strong coupling is a problem, and gives reasons to think the result qualitatively reliable.
