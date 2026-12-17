@@ -26,7 +26,7 @@ For the two `not-addressed` approaches nobody has done the work; their cells sho
 
 ## What a new theory would need
 - Must derive the non-relativistic potential between two masses at 10 µm–10 mm from its fundamental rule, without assuming Newton's law at those distances.
-- Must list every mode lighter than 5.1 meV (range above 38.6 µm) and give (α, λ) for each, or show there is none.
+- Must list every mode whose range reaches the tested separations (masses up to about 0.1 eV; the curve tests |α| ≈ 1 near 38.6 µm, |α| ~ 10³ near 10 µm and |α| ~ 10⁶ near 2.5 µm) and give (α, λ) for each, or show there is none; each point is compared with the full 95% curve, not only its |α| = 1 point. (Corrected 17 December 2026 on codinhood's challenge, submission 2229: the earlier cutoff, 5.1 meV, was the curve's |α| = 1 point only.)
 - Must give a value for each such mass or range, not fit it to the bound.
 - If a correction is not of Yukawa form (power law, tower, composition-dependent), must give its size at 52 µm for platinum test bodies.
 
