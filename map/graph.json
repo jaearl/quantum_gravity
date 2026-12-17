@@ -1554,6 +1554,11 @@
    "label": "Group field theory's condensate horizon count: its logarithm is +ln A in one paper and −3/2 ln A in the next, and the second should read −9/2 ln A",
    "kind": "file"
   },
+  "file:problems/log-correction/partial/gft-matter-frame-content.md": {
+   "path": "problems/log-correction/partial/gft-matter-frame-content.md",
+   "label": "Group field theory's horizon count with its matter frame: the content is stated, the 2018 logarithm is reused, and the gap to the Euclidean value stays",
+   "kind": "file"
+  },
   "file:problems/log-correction/partial/horava-logarithm-is-a-mass-choice.md": {
    "path": "problems/log-correction/partial/horava-logarithm-is-a-mass-choice.md",
    "label": "Hořava–Lifshitz gravity: the Kehagias–Sfetsos logarithm is classical and depends on which mass enters the first law",
@@ -4425,6 +4430,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:1808.10469": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:1809.02944": {
    "label": "Chamseddine, Connes & van Suijlekom 2018, \"Entropy and the spectral action\"",
    "kind": "paper",
@@ -5225,9 +5235,9 @@
    "opened": true
   },
   "paper:2305.18902": {
-   "label": "D. Oriti & Y.-L. Wang",
+   "label": "D. Oriti & Y.-L. Wang, \"Spherically-symmetric geometries in a matter reference frame as quantum gravity condensate microstates\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:2306.04687": {
    "label": "",
@@ -24625,6 +24635,31 @@
   },
   {
    "from": "file:problems/log-correction/partial/gft-condensate-count-logarithm.md",
+   "rel": "uses",
+   "to": "number:sen-c-local-pure-gravity"
+  },
+  {
+   "from": "file:problems/log-correction/partial/gft-matter-frame-content.md",
+   "rel": "cites",
+   "to": "paper:1205.0971"
+  },
+  {
+   "from": "file:problems/log-correction/partial/gft-matter-frame-content.md",
+   "rel": "cites",
+   "to": "paper:1801.01479"
+  },
+  {
+   "from": "file:problems/log-correction/partial/gft-matter-frame-content.md",
+   "rel": "cites",
+   "to": "paper:2305.18902"
+  },
+  {
+   "from": "file:problems/log-correction/partial/gft-matter-frame-content.md",
+   "rel": "mentions",
+   "to": "paper:1808.10469"
+  },
+  {
+   "from": "file:problems/log-correction/partial/gft-matter-frame-content.md",
    "rel": "uses",
    "to": "number:sen-c-local-pure-gravity"
   },
