@@ -1459,6 +1459,11 @@
    "label": "Asymptotic safety in the two-mass experiment: entanglement by reduction, and a departure below 10⁻⁵⁷ for any cutoff set by the apparatus",
    "kind": "file"
   },
+  "file:problems/gravitational-entanglement/partial/causal-set-entangling-departure.md": {
+   "path": "problems/gravitational-entanglement/partial/causal-set-entangling-departure.md",
+   "label": "Causal sets: the tree-level 1/r³ term would change the Bose et al. entangling phase by at most +0.69%, set by the torsion-balance power-law bound",
+   "kind": "file"
+  },
   "file:problems/gravitational-entanglement/partial/classical-models-that-entangle.md": {
    "path": "problems/gravitational-entanglement/partial/classical-models-that-entangle.md",
    "label": "Diósi–Penrose dynamics entangles two masses; whether that is classical gravity entangling is disputed. In the Bose et al. setup it needs σ > 0.52 mm and gives at most 1/690 of the linearised-gravity signal in 2.5 s",
@@ -3345,7 +3350,7 @@
    "opened": true
   },
   "paper:1403.1622": {
-   "label": "Aslanbeigi, Saravani & Sorkin 2014, \"Generalized Causal Set d'Alembertians\"",
+   "label": "Aslanbeigi, Saravani & Sorkin 2014, \"Generalized Causal Set d'Alembertians\", JHEP 06 (2014) 024",
    "kind": "paper",
    "opened": true,
    "note": "sources/notes/1403.1622.md"
@@ -6043,6 +6048,11 @@
    "label": "Kapner et al. 2007, Phys. Rev. Lett. 98, 021101",
    "kind": "paper",
    "opened": false
+  },
+  "paper:hep-ph/0611223": {
+   "label": "Adelberger, Heckel, Hoedl, Hoyle, Kapner & Upadhye 2007, \"Particle Physics Implications of a Recent Test of the Gravitational Inverse Square Law\"",
+   "kind": "paper",
+   "opened": true
   },
   "paper:hep-ph/9508281": {
    "label": "Bellucci & Faraoni 1995, \"Experimental limits on antigravity in extended supergravity\"",
@@ -23525,6 +23535,41 @@
    "from": "file:problems/gravitational-entanglement/partial/as-entangling-departure.md",
    "rel": "uses",
    "to": "number:newton-quantum-coefficient"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/causal-set-entangling-departure.md",
+   "rel": "cites",
+   "to": "paper:1403.1622"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/causal-set-entangling-departure.md",
+   "rel": "cites",
+   "to": "paper:1512.02083"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/causal-set-entangling-departure.md",
+   "rel": "cites",
+   "to": "paper:2506.18745"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/causal-set-entangling-departure.md",
+   "rel": "cites",
+   "to": "paper:hep-ph/0611223"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/causal-set-entangling-departure.md",
+   "rel": "refers",
+   "to": "cell:causal-sets/graviton-spin2"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/causal-set-entangling-departure.md",
+   "rel": "refers",
+   "to": "test:inverse-square-short-range"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/causal-set-entangling-departure.md",
+   "rel": "uses",
+   "to": "number:planck-length"
   },
   {
    "from": "file:problems/gravitational-entanglement/partial/classical-models-that-entangle.md",

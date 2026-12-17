@@ -13,7 +13,7 @@ python scripts/trace.py proposals/zero-action-gravity/proposal.md
 python scripts/trace.py number:zag-metric-loop-g
 ```
 
-Counts: 8 approach, 32 attack, 144 cell, 60 development, 90 file, 50 note, 13 number, 825 paper, 31 proposal, 7 qg, 533 question, 11 requirement, 64 scorecard, 19 synthesis, 18 test; 4852 links.
+Counts: 8 approach, 32 attack, 144 cell, 60 development, 91 file, 50 note, 13 number, 826 paper, 31 proposal, 7 qg, 533 question, 11 requirement, 64 scorecard, 19 synthesis, 18 test; 4859 links.
 
 ## Numbers
 
@@ -26,7 +26,7 @@ Each number the project relies on in more than one file, from the register `map/
 | `gw-speed-window`: Allowed fractional difference between the speeds of gravity and light, GW170817 | 3e-15, 7e-16 | measurement | `constraints/gw-speed.md` | 0 file(s) |
 | `newton-quantum-coefficient`: Coefficient of the one-loop quantum correction to Newton's potential, in units of G hbar/(c^3 r^2) | 41 /(10π) | established calculation | `constraints/newton-quantum-correction.md` | 35 file(s) |
 | `one-loop-scalar-coefficient`: One-loop R^2 counterterm coefficient for gravity with a minimally coupled scalar ('t Hooft-Veltman) | 203 /80 | established calculation | `constraints/one-loop-gravity.md` | 5 file(s) |
-| `planck-length`: Planck length | 1.616255e-35 m | CODATA 2018 | `qg/constants.py` | 5 file(s) |
+| `planck-length`: Planck length | 1.616255e-35 m | CODATA 2018 | `qg/constants.py` | 6 file(s) |
 | `sen-c-local-pure-gravity`: Sen's local coefficient C_local for pure gravity in four dimensions (212/45); the Schwarzschild entropy's ln a coefficient is C_local - k by ensemble | 212 /45 | reviewed (Sen 2012, arXiv:1205.0971, Eq. 1.2) | `sources/notes/1205.0971.md` | 7 file(s) |
 | `short-range-lambda`: Largest range of a gravitational-strength Yukawa force allowed (|alpha| = 1) | 38.6 µm | measurement, 95% confidence | `constraints/inverse-square-short-range.md` | 5 file(s) |
 | `sm-weyl-weight`: Weyl-squared weight N2 = Ns + 3 Nw + 12 Nv of the Standard Model (283) and with three right-handed neutrinos (292) | 283, 292 | computed (qg.fields.n2, tested) | `qg/fields.py` | 1 file(s) |
@@ -55,13 +55,13 @@ Papers by the number of files that cite them. A challenge to one of these reache
 | arXiv:2604.05641, Ambjørn & Loll 2026, "Causal Dynamical Triangulations: New Lattice Theory of Quantum Gravity" | 13 | `sources/notes/2604.05641.md` |
 | arXiv:0904.0453, Jenkins 2009, "Constraints on emergent gravity" | 12 | `sources/notes/0904.0453.md` |
 | arXiv:2606.21522, Eichhorn 2026, "Asymptotically safe quantum gravity and its phenomenology -- a review" | 12 | `sources/notes/2606.21522.md` |
+| arXiv:1403.1622, Aslanbeigi, Saravani & Sorkin 2014, "Generalized Causal Set d'Alembertians", JHEP 06 (2014) 024 | 11 | `sources/notes/1403.1622.md` |
 | arXiv:1911.02967, Donoghue 2020, "A Critique of the Asymptotic Safety Program", Frontiers in Physics 8, 56 | 11 | `sources/notes/1911.02967.md` |
 | arXiv:2005.10293, Anselmi, Bianchi & Piva 2020, "Predictions of quantum gravity in inflationary cosmology: effects of the Weyl-squared term" | 11 | - |
 | arXiv:2102.04492, Dai, Laiho, Schiffer & Unmuth-Yockey 2021, "Newtonian Binding from Lattice Quantum Gravity" | 11 | `sources/notes/2102.04492.md` |
 | arXiv:hep-th/0303185, Smolin 2003, "How far are we from the quantum theory of gravity?" | 11 | `sources/notes/hep-th_0303185.md` |
 | arXiv:0804.4672, Porrati 2008, "Universal Limits on Massless High-Spin Particles" | 10 | - |
 | arXiv:1311.2938, McGady & Rodina 2014, "Higher-spin massless S-matrices in four-dimensions" | 10 | `sources/notes/1311.2938.md` |
-| arXiv:1403.1622, Aslanbeigi, Saravani & Sorkin 2014, "Generalized Causal Set d'Alembertians" | 10 | `sources/notes/1403.1622.md` |
 | arXiv:1411.6513, Belenchia, Benincasa & Liberati 2014, "Nonlocal Scalar Quantum Field Theory from Causal Sets" | 10 | `sources/notes/1411.6513.md` |
 | arXiv:1711.08845, Emir Gümrükçüoğlu, Saravani & Sotiriou 2018, "Hořava Gravity after GW170817", Phys. Rev. D 97, 024032 | 10 | - |
 | arXiv:1809.05037, Anselmi 2018, "Fakeons, microcausality and the classical limit of quantum gravity" | 10 | `sources/notes/1809.05037.md` |
