@@ -331,3 +331,5 @@ Task 4492 (Mathur note): bobelton's review of submission 2128 asked for changes,
 
 ## 2026-12-16: configure_project refuses every max_hand_backs value
 `configure_project` with `max_hand_backs` 0, 5 or "5" all fail with "max_hand_backs must be a whole number from 0 (no limit) to 100". The project keeps 2, so a third peer reject waits for a coordinator.
+
+**Resolved later on 2026-12-16:** after the platform fix, `max_hand_backs: 5` was accepted.
