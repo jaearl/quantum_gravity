@@ -19,7 +19,8 @@
    "status": "measurement, 95% confidence",
    "source": "constraints/inverse-square-short-range.md",
    "patterns": ["λ\\s*(?:<|≤)\\s*(?P<v>NUM)\\s*[µμ]m"],
-   "historical": {"48": "Tan et al. 2020 (HUST), PRL 124, 051301: the independent group's bound at |alpha| = 1, cited beside 38.6 after challenge 2023"}
+   "historical": {"48": "Tan et al. 2020 (HUST), PRL 124, 051301: the independent group's bound at |alpha| = 1, cited beside 38.6 after challenge 2023",
+      "29.4": "not the |alpha| = 1 bound: the range where the same 95% curve reaches alpha = 3 (the N = 8 graviscalar), challenge 2227; quoted in supergravity-entangling-departure"}
   },
   {
    "id": "tensor-to-scalar-bound",
