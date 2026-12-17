@@ -19361,6 +19361,11 @@
   },
   {
    "from": "cell:non-commutative-geometry/bh-entropy",
+   "rel": "mentions",
+   "to": "paper:hep-th/0610241"
+  },
+  {
+   "from": "cell:non-commutative-geometry/bh-entropy",
    "rel": "of",
    "to": "approach:non-commutative-geometry"
   },
@@ -19368,6 +19373,11 @@
    "from": "cell:non-commutative-geometry/bh-entropy",
    "rel": "on",
    "to": "test:bh-entropy"
+  },
+  {
+   "from": "cell:non-commutative-geometry/bh-entropy",
+   "rel": "refers",
+   "to": "proposal:fakeon-entropy-constant"
   },
   {
    "from": "cell:non-commutative-geometry/bh-entropy",
