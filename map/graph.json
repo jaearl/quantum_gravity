@@ -10317,6 +10317,22 @@
    "section": "What would change the verdict",
    "text": "Pending attacks (tasks 3466, 3473, 3475): 3473 is on the matter-loop note, whose continuation is the same one; the others do not bear on this cell."
   },
+  "question:scorecard:entire-form-factor-gravity/one-loop-gravity#1": {
+   "label": "To partial or reproduces: a development file with a one-loop two-body amplitude from the framework's vertices, its logarithms equal to general relativity's a...",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/entire-form-factor-gravity/scorecard/one-loop-gravity.md",
+   "section": "What would change the verdict",
+   "text": "To partial or reproduces: a development file with a one-loop two-body amplitude from the framework's vertices, its logarithms equal to general relativity's and its divergences absorbed in the four couplings (partial if for one external state or one member of the class)."
+  },
+  "question:scorecard:entire-form-factor-gravity/one-loop-gravity#2": {
+   "label": "To in-tension: the dressed complex poles accepted as states (pending attacks), or a divergence that needs a counterterm outside the four.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/entire-form-factor-gravity/scorecard/one-loop-gravity.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: the dressed complex poles accepted as states (pending attacks), or a divergence that needs a counterterm outside the four."
+  },
   "question:scorecard:entire-form-factor-gravity/tensor-modes#1": {
    "label": "To consistent: a revision that names an inflaton and states rule 2 on a curved background, so that the factor above belongs to the framework.",
    "kind": "question",
@@ -11587,6 +11603,12 @@
   "scorecard:entire-form-factor-gravity/lorentz-violation-photons": {
    "path": "proposals/entire-form-factor-gravity/scorecard/lorentz-violation-photons.md",
    "label": "entire-form-factor-gravity x lorentz-violation-photons",
+   "kind": "scorecard",
+   "verdict": "consistent"
+  },
+  "scorecard:entire-form-factor-gravity/one-loop-gravity": {
+   "path": "proposals/entire-form-factor-gravity/scorecard/one-loop-gravity.md",
+   "label": "entire-form-factor-gravity x one-loop-gravity",
    "kind": "scorecard",
    "verdict": "consistent"
   },
@@ -31782,6 +31804,16 @@
    "to": "proposal:entire-form-factor-gravity"
   },
   {
+   "from": "question:scorecard:entire-form-factor-gravity/one-loop-gravity#1",
+   "rel": "on",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "question:scorecard:entire-form-factor-gravity/one-loop-gravity#2",
+   "rel": "on",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
    "from": "question:scorecard:entire-form-factor-gravity/tensor-modes#1",
    "rel": "on",
    "to": "proposal:entire-form-factor-gravity"
@@ -33100,6 +33132,61 @@
    "from": "scorecard:entire-form-factor-gravity/lorentz-violation-photons",
    "rel": "refers",
    "to": "test:lorentz-violation-photons"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/one-loop-gravity",
+   "rel": "cites",
+   "to": "paper:1107.2403"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/one-loop-gravity",
+   "rel": "cites",
+   "to": "paper:1503.00261"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/one-loop-gravity",
+   "rel": "of",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/one-loop-gravity",
+   "rel": "on",
+   "to": "test:one-loop-gravity"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/one-loop-gravity",
+   "rel": "raises",
+   "to": "question:scorecard:entire-form-factor-gravity/one-loop-gravity#1"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/one-loop-gravity",
+   "rel": "raises",
+   "to": "question:scorecard:entire-form-factor-gravity/one-loop-gravity#2"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/one-loop-gravity",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/one-loop-gravity",
+   "rel": "refers",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/one-loop-gravity",
+   "rel": "refers",
+   "to": "proposal:form-factor-matter-loops"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/one-loop-gravity",
+   "rel": "refers",
+   "to": "synthesis:one-loop-gravity"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/one-loop-gravity",
+   "rel": "refers",
+   "to": "test:one-loop-gravity"
   },
   {
    "from": "scorecard:entire-form-factor-gravity/tensor-modes",
