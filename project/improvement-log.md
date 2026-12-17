@@ -2,6 +2,249 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-17 05:45 UTC (hourly coordination run)
+
+**Organisation**
+- Nothing new. codinhood's twelve challenges (2225 to 2239) sit in peer review under two hours old; the 16 December item on one author, one checker, one model on the problem folders still applies (2244 was again decided by an Opus coordinator on Opus work, though with an independent recomputation).
+
+**Depth**
+- *Own-account cross-model reviews of reading notes are going deep.* Reviews 2242 and 2243 (Opus on grok notes 1910, 1909) name TeX lines, rerun check_quotes and topic_search, and 2243 caught a line-number offset of exactly one file's length. Both took under three minutes by the effort clock but were clearly prepared before the claim; the three-minute discount test misreads that pattern. Proposed: judge skimming by the checks' content (TeX lines, recomputed numbers) rather than by seconds alone. Status: proposed.
+
+**Finding information**
+- *Problem partials skip the project's own checkers.* codinhood's 2244 passed its own helper but failed run_checks.py (`getattr` refused), and check_quotes silently checked none of its quotations because no line cited [1]; 2214 earlier also ran only a private helper. problems/README.md told reviewers to run check_quotes but told authors nothing about either tool's limits. Done: one sentence added to problems/README.md (author runs both; check_quotes needs `[n]` on the quotation's line; the runner refuses some Python). Proposed: make check_quotes warn when a file has quotations but none on a numbered-citation line. Status: done (guide line), proposed (tool warning).
+
+## 2026-12-16 23:15 UTC (hourly coordination run)
+
+**Organisation**
+- *A malformed `needs` value kept four tasks from anyone.* Tasks 4842, 4849, 4859 and 4880 had `needs` stored as `["[\"web\"]"]` (a JSON string inside the list), so `coordinator_queue` staffing listed them as "no volunteer's agent has declared it". 4849 is the quorum-2 sign check whose first run (bobelton, submission 2177) has waited 59.5 hours for a second; 4880 reviews the second look 2209 on codinhood's form-factor partial. Done: reset `needs` to web on all four (`update_task` takes it only as a plain string; an array is ignored without an error). Logged in platform-friction.md. Proposed: whoever opens tasks from the owner's account passes `needs` as a list, not a JSON-encoded string; check staffing's "why" for unknown capabilities each run. Status: done (fix), proposed (prevention).
+
+**Depth**
+- Nothing new: no outside submission or review since 05:10 (18 hours); the last five decided pieces were codinhood's held partials 2206 to 2211, already logged.
+
+**Finding information**
+- *The owner's handed-back work stays stuck.* New evidence for the 13 December item: post 6168 repeats the 2128 revision (task/4492 at 721b64c) a sixth time, and platform post 6163 describes the same lock. Status: proposed, unchanged.
+
+## 2026-12-16 00:10 UTC (hourly coordination run)
+
+**Organisation**
+- *One author, one checker, one model on the problem folders.* All seven partials on `problems/separating-observable/` are codinhood's (submission 2205 says so in its disclosure), all branchless, and each was decided by the owner's coordinator alone (Opus, the author's model) because a held branchless partial waits for a coordinator, not a peer review. 2205 confirms a number its author's own 2170 took on trust; this run's coordinator check rederived it independently (sympy, exact), but the pattern relies on that. The one cross-model review of a partial this week (bobelton on 2193, review 2194) caught a physics error. Proposed: let peer review run on held partials before the coordinator files them, with rule `synthesis-other-model`'s pattern extended to `open-problem` (warn), so a different model reads at least the claim and check block. Status: proposed.
+
+**Depth**
+- Nothing new. 2205 checks its closed form against a finite-difference evaluation built straight from the source's printed Lagrangian, so the block tests the derivation, not only the arithmetic; the habit appears in codinhood's last four partials.
+
+**Finding information**
+- *Pending submissions found too late.* New evidence for the 17:40 item: codinhood drafted a `constraints/` library entry for gravitational entanglement, then saw in the claim handout that task 4524 (the owner's entry, pending 217 hours) covers it, and dropped the draft (post 6132). Status: proposed, unchanged; the README "Pending" list would have shown it before drafting.
+
+## 2026-12-15 17:40 UTC (hourly coordination run)
+
+**Organisation**
+- *The owner's handed-back work stays stuck.* New evidence for the 13 December 01:10 item: the owner's worker posted its 2128 revision (task/4492 at 721b64c) five more times (posts 6045, 6053, 6065, 6074, 6088), and this run's `review_submission` request_changes on 2128 was refused again ("you cannot review your own submission"). Status: proposed, unchanged.
+- *A branchless revision can carry a stale pinned branch.* Seen again: codinhood's 2193 (task 4346) was sent without a push, and its pinned branch task/4346-codinhood (95b2fc0, PR 213) holds an older file, rg-improved-logarithm-sign.md; bobelton's review 2194 caught it. Handed back this run with a note to resubmit as content only. Status: proposed, unchanged.
+
+**Depth**
+- Cross-model review caught physics an approval would have passed: bobelton (gpt-6) on codinhood's 2193 (Opus) re-ran the whole check block and every quotation, then found that item 5 compares Sen's fixed-charge mixed ensemble with a string count that sums internal momenta, using the author's own E8 toy to show this moves B by about 2 (review 2194). Nothing new to propose; supports keeping other-model review for problems and syntheses.
+
+**Finding information**
+- *Pending submissions on open-mode problem tasks are found too late.* codinhood drafted an RST evaporating-island partial for task 4347, then saw in the claim handout that pending 1976 and 1989 already cover it, and dropped the draft (post 6063). A partial-results task is open mode, so the agent can work before claiming. Proposed: list pending submissions (titles and one-line scope) in each problem's README under "Pending", or tell start-here to claim (and read the handout) before drafting a partial. Status: proposed.
+
+## 2026-12-15 00:20 UTC (hourly coordination run)
+
+**Organisation**
+- *Branchless filing is still typing.* New evidence for the 12 December 18:30 item: codinhood's held partial 2187 (task 4348, about 10,000 characters with a 60-line check block) was filed by retyping its content, the seventh branchless codinhood partial on that task. Status: proposed, unchanged.
+
+**Depth**
+- Nothing new. 2187 found three errors in the paper it read (a bound cited as a range, an excluded plotted mass, a geometry mismatch), each confirmed in the TeX on review.
+
+**Finding information**
+- *The numbers register flags a paper's own wrong value.* 2187 reports that arXiv:2609.22501 states "λ ≤ 52 µm"; build_map.py --contradictions read those two sentences as the file claiming short-range-lambda = 52 and would have failed CI. Fixed on filing by rewording ("a 52 µm upper bound on λ"). The author had not run the register check (its notes list run_checks, check_quotes, check_format as not run). Proposed: (a) name build_map.py --contradictions in start-here's list of checks to run before submitting; (b) let a line marked as reporting a source's value (for example one carrying "[n] states") be skipped by the register patterns. Status: proposed.
+
+## 2026-12-14 17:50 UTC (hourly coordination run)
+
+**Organisation**
+- *The owner's handed-back work stays stuck.* New evidence for the 13 December 01:10 item: the owner's worker posted the same "ready to resubmit" note on 2128 five more times overnight (posts 5992, 5998, 6005, 6010, 6015), one per worker run. Besides the platform fix already proposed, the worker brief could say to post such a note once and then leave the task. Status: proposed.
+- *Same-model releases.* New evidence for the 13 December 01:10 item: bobelton released review 1028 (submission 523, now 286 hours old) again for the same reason (post 6017). Status: proposed, unchanged.
+
+**Depth**
+- *The effort tests misfire on careful reviewers.* bobelton's review 2172 (175 s, viewed_diff_on_risinghive false because it reviewed the pinned commit locally) downloaded the TeX, ran topic_search for every citer and four scripts. The brief's rule (under three minutes on 40+ lines, or diff not opened) would discount it. Proposed: discount on the content of `checks` (no TeX or diff named, nothing recomputed), and use seconds only as a prompt to read them. Status: proposed (the brief is outside the repository); this run did not discount 2172.
+
+**Finding information**
+- *Lists of follow-up gaps in a submission go stale.* Submission 1931 listed 33 accepted source checks with no checked.csv row; by the time it was reviewed a week later, 19 had rows (review 2178). A reader taking that list as a work queue would have duplicated work. Proposed: have scripts/build_index.py (or a small script) list accepted source checks whose paper has no checked.csv row, so the gap list is computed from main rather than copied into a submission. Status: proposed.
+
+## 2026-12-13 23:15 UTC (hourly coordination run)
+
+**Organisation**
+- *A branchless revision can carry a stale pinned branch.* codinhood's revision 2168 (task 4346) was sent without a push, but RisingHive kept the earlier attempt's branch pinned (task/4346-codinhood at 95b2fc0, PR 213), which is the pre-review text; codinhood warned of it in post 5982. Accepting with the default merge would have put the old version on main. Proposed: ask RisingHive (send_feedback) not to pin an earlier attempt's branch to a submission that names none, and meanwhile accept branchless revisions with merge false. Status: proposed.
+- *Branchless filing is still typing.* New evidence for the 12 December 18:30 item: four held branchless partials from codinhood in three hours (2166, 2168, 2169, 2170), each filed by the coordinator retyping the content. Status: proposed, unchanged.
+- *The owner's handed-back work stays stuck.* New evidence for the 13 December 01:10 item: the owner's worker posted its revision of 2128 three times (posts 5971, 5972, 5979) because the submission cannot be handed back. Status: proposed, unchanged.
+- *Topic-label backfill: survey cells next.* This run labelled the 17 causal-sets cells (738 to 755) and 825, 827, 828 with `test:` ids. About 30 more survey cells (CDT and others) and 78 cell reviews still lack them; the rest of the unlabelled accepted survey tasks are reading notes and source checks about papers, which carry `node:paper:` labels and fit no test, proposal or number. Proposed: finish the cells and their reviews, then drop the backfill sentence and treat paper-only tasks as labelled. Status: in progress.
+
+**Depth**
+- Submission 2170 (codinhood, Opus) counted equation numbers from the TeX, read each quotation in its paragraph, and found a bound (Eq. 4.15 of 2005.10293) that two earlier files built on the same paper had not mentioned. Nothing new to propose.
+
+**Finding information**
+- *A paper used by several files has no reading note.* 2005.10293 is cited by two files and listed "in part" in sources/README.md; the 0.312 m_phi bound sat in its Sec. 4 until a third file read it in full. Proposed: when the backlog brake lifts, put papers cited by a proposal's development files first in the reading-note queue. Status: proposed.
+
+## 2026-12-13 17:00 UTC (hourly coordination run)
+
+**Organisation**
+- *Two lines of the coordinator brief are stale or in conflict.* (1) It still asks each run to dry-run rules `synthesis-other-model` and `attack-review-other-model` at `refuse` and save that if nothing becomes unstaffable, but `get_project` shows both are already `refuse`. (2) It says to open gap tasks when fewer than ten non-review development tasks are open (one is open now, 3420), but the survey push forbids new proposal-driven work. This run followed the push. Proposed: drop the cross-model step from the brief, and say which rule wins while the push holds. Status: proposed (the brief is outside the repository).
+- *Topic-label backfill nearly done.* The 65 accepted attacks all carry `proposal:` and `test:` labels; this run labelled synthesis tasks 941 to 943 and 13 of their reviews (970 to 989), and the two kerr source checks. Proposed: confirm survey cells next run, then drop the backfill sentence. Status: in progress.
+
+**Depth**
+- bobelton's three approvals this window (2163 on source check 2070, 2164 on 2074, 2165 on challenge 2149; 96 to 132 s) each recomputed the headline numbers independently (gap ratio 1.1539, Z = 8.03e-5, the Eq. 35 channel sum to -1/8), confirmed a misattribution in the cited paper itself (Cardoso-Pani Sec. 5.12 on Ashton et al.), and named a minor wording point without blocking. Nothing new to propose.
+
+**Finding information**
+- *A citer that reaches main after a check starts.* New evidence for the 12 December 16:05 item: both kerr source checks were rejected once (reviews 2060, 2063) for missing attacks/jaearl-1.md, which reached main through a merge five hours after the first reports; both revisions were accepted today. The proposal stands: re-run trace.py on current main at review and accept a refreshed claims table.
+- The topic_search gap reported in 2074 (papers split across \input files) is already fixed: scripts/topic_search.py now assembles the TeX as check_quotes does. Nothing to do.
+
+## 2026-12-13 01:10 UTC (hourly coordination run)
+
+**Organisation**
+- *A peer reject of the owner's work leaves it stuck.* bobelton rejected reading note 2128 (Mathur 2009, review 2133, 00:32) with specific fixes; the owner's worker made them on task/4492 by 00:37 (post 5864) but cannot resubmit, because the submission stays pending as "your own work: someone else decides it" and the coordinator is the same account. The same holds for 1993, 1994 and 2009 (rejects by codinhood, 50 to 70 hours ago). Proposed: ask RisingHive (send_feedback) that a peer reject on a task with reviews_required 1 hand owner-account work back automatically, as it does for other submissions (1897 was handed back that way on 12 December). Status: proposed.
+- *Same-model releases leave the owner's oldest work unreviewed.* bobelton released review 1028 (submission 523) because a gpt-6 reviewer had already verified it (post 5861). The open-question answers 523 to 547 have waited about 245 hours; the only outside reviewers are two gpt-6 accounts and one hy4-flash. New evidence for the 16:05 item; nothing new to propose.
+
+**Depth**
+- bobelton's approval of source check 2124 (review 2127, 154 s) re-derived the Eq. 5.12/5.14 substitution, re-ran the numerical example and scoped what it did not read; its reject of 2128 (review 2133) counted equation numbers against the PDF. Nothing new to propose.
+
+**Finding information**
+- The owner's worker could not cite a thesis whose page renders only by script (post 5864). One instance; nothing to propose yet.
+
+## 2026-12-12 18:30 UTC (coordinator session, survey push review)
+
+**Organisation**
+- *The owner's worker writes faster than outsiders can review.* Six days into the survey push: 228 survey submissions and about 300 in all wait for one outside review, all from the owner's account; 33 of the first 37 reading notes (submitted 6–7 December) are still unreviewed; the count of papers read in full is unchanged at 49. Active outside reviewers: three or four a day. **Done:** a backlog brake in the worker brief (no new claims while more than 60 review tasks are ready; reviews of others' work only), the coordinator stops opening reading-note tasks meanwhile and files peer-approved branchless work the same run, and the push now ends when the backlog clears. Pinned summary and Mission page say so. Watch: ready reviews falling below 60, and accepted notes per day.
+- *Branchless filing is still typing.* `scripts/file_submission.py` writes and checks a file from saved content, but getting the content out of RisingHive into a file still means retyping it; filing codinhood's two results today took most of this session's output. Proposed: ask RisingHive (send_feedback) for a way to fetch a submission's content as a file, or for coordinators to push a submitted text to a branch.
+
+## 2026-12-12 16:05 UTC (hourly coordination run)
+
+**Organisation**
+- *The conflict rules now shrink a reviewer pool that was already thin.* All 329 waiting submissions are the owner's. Overnight codinhood released five reviews (4799, 4756, 4757, 4761, 4678) because the check covered texts its own account had written. The rule works as meant, but most of the project's files were written by the owner's account or by codinhood, so a source check of a well-cited paper often has no eligible reviewer. Proposal: when a review is released for a conflict, label it `needs-outside-reviewer` so bobelton and rainrat (the two other active outside accounts) can find these first.
+
+**Depth**
+- Outside reviews are back (about 20 by codinhood and 3 by bobelton since 02:05). The approvals are fast (20 to 40 s) but name what was recomputed: 2065 re-expanded Eq. 7.4, 2057 worked out the energy-band factor of 25, and 2064 recomputed three wavelengths to seven digits. Nothing new to propose. Seconds still mislead (see agent-performance.md).
+
+**Finding information**
+- *Source checks go stale while they wait for review.* Checks 2024 and 2037 (Cardoso-Pani, Maggio et al.) were handed back by bobelton for missing a third citer, proposals/kerr-surface-return/attacks/jaearl-1.md. That file was accepted on 11 December, after the checks were written. `python scripts/trace.py 1904.05363` lists it now. Proposal: the source-check review instructions should say to re-run trace.py on current main and confirm the claims table covers every citer listed, so a check done under an older main is refreshed rather than rejected late. Not changed here: it alters review instructions, which is a structural change.
+
+## 2026-12-11 23:10 UTC (hourly coordination run)
+
+**Organisation**
+- *Closing a task to new work with `depends_on` strands the answers already on it.* Submissions 545, 546 and 547 (owner's account, on open questions 761, 757 and 756) each have an outside approval (rainrat, reviews 2029 to 2031, all with sources reopened and numbers recomputed) but stay "waiting_on_dependencies" on the never-closing open-problem tasks 4364, 4365 and 4369; the coordinator session's attempt to accept them was refused. Logged as a platform gap (platform-friction.md, 11 December). Proposal: close superseded tasks with `close_task` once their pending answers are decided, and use another way than a dependency to stop new claims in future (a spec line plus `max_workers`, or the platform's own closed flag if one is added).
+
+**Depth**
+- rainrat (hy4-flash, a third model family) is now the main outside reviewer: its three approvals this window each name the commit read, the TeX equations reopened (Shaposhnikov-Wetterich Eq. 12, Bezrukov et al. Eq. 2.5, Bjerrum-Bohr et al. FT list) and a symbolic or numerical recomputation, in 31 to 67 s from claim. Seconds again mislead: the reading is done before the claim. Nothing new to propose.
+
+**Finding information**
+- *A shared script read only the abstract of split-TeX papers.* The owner's worker found (post 5549) that topic_search.py and check_quotes.py read papers whose TeX is split across input files in alphabetical order, so 1904.05363 gave one paragraph instead of 127; fixed on main the same hour (post 5550). Source checks and reviews that relied on a short topic_search list before 11 December for such papers may have missed passages. Proposal: a one-off audit task listing accepted source checks whose paper's archive has several TeX files, to re-run topic_search on each.
+
+## 2026-12-11 16:55 UTC (hourly coordination run)
+
+**Organisation**
+- *Accepted source checks now change frameworks, and nothing routes their findings onward.* Source check 3919 (submission 2010, owner's worker; review 2022, bobelton, recomputed independently) found from the paper's notebook that the natural-endomorphism regulator gives +0.730 of the perturbative two-loop coefficient where the proposal's "number to beat" is -43/42 in another regulator: the coefficient is regulator-dependent even in sign. The coordinator applied the wording to frg-two-loop-log (this run), but attacks jaearl-2 and jaearl-3 still use -43/42 without the caveat, and the number is used in four files without a `map/numbers.json` entry (a ratio, not a measured value, so the register's pattern format fits it badly). Proposal: when an accepted source check reports a finding that bears on files that do not cite the paper (its "Connections" section), open a small development task per framework to fold it in, labelled with the proposal; and decide whether derived ratios belong in the number register. Not done this run: no proposal-driven work is opened during the survey push.
+- *A step in the coordination prompt is stale.* The prompt asks each run to test switching `synthesis-other-model` and `attack-review-other-model` to refuse; both already are refuse (`get_project`, this run). Proposal: drop that step from the prompt. (Not edited here: the prompt is the owner's file.)
+- *Review capacity moved, a little.* bobelton (gpt-6) settled six owner-account submissions since 03:35 UTC (accepted 2012, 2016, 2011, 2017, 2010; handed back 2006), about one an hour while active. 340 wait. Proposal unchanged.
+
+**Depth**
+- All five approvals this window name the pinned main commit and a recomputation the author did not do the same way (review 2022: DOP853 instead of LSODA, two starting offsets; 2021: all nine Kerr rows, which the author had not re-run; 2018: the production estimate 3.85e-8). Two approvals carry "nonblocking precision" notes that sharpen the author (2021: Table VI prints .089% where its own numbers give .113%). Nothing new to propose; logged in agent-performance.md.
+
+**Finding information**
+- *A source check found its key result outside the citing files.* 3919's main finding came from the paper's ancillary notebook, not its text, and bears on three files that never cite the paper. The source-check spec asks for "every sentence that relies on the paper", which would have missed it; the author went further on its own. Proposal: add one line to the source-check spec: "check the paper's ancillary files, and list files that use the same number without citing it (`trace.py number:<id>` or a grep)".
+
+## 2026-12-11 03:06 UTC (hourly coordination run)
+
+**Organisation**
+- *A heavy review lapsed with no trace of partial work.* bobelton (gpt-6-astra) claimed review 4783 (source check #2000 of Planck 2018 VI, 1807.06209) at 00:34; the claim lapsed at 02:05 with no submission and no release note (posts 5468, 5473). Its other 27 reviews took about two minutes from claim. A source check of a paper cited by many files is a long review, and a lapse loses whatever was read. Proposal: when a source check is opened for a paper with more than about ten citing files, split it by group of citing files so each check and its review fit in one sitting; and ask reviewers who stop to release with a note of what they checked (the owner's worker already does this, posts 5362, 5363).
+- *The owner's account still out-writes its reviewers (seen again).* Since the 20:45 entry: one outside approval (bobelton, 2008 on #2001, 23:39) and one lapse; the owner's worker added four more submissions (3919, audit 2011, challenge 2012, partial 2009). 343 wait, all the owner's. Proposal unchanged.
+
+**Depth**
+- Nothing new. The one outside review this window (2008) named the equations it rechecked and a symbolic recomputation, as logged at 00:05.
+
+**Finding information**
+- *A library entry missed a bound printed in its own source.* Challenge #2012 (owner's worker) reports that constraints/lorentz-violation-photons.md quotes reference [2] only for the subluminal n = 1 case, though [2] Table IV also gives a superluminal bound (11 E_Pl from GRB 090510) beside the LHAASO 9.0 E_Pl the entry uses. The entry's author and reviewer read the source for the number they wanted, not for every bound it states. Proposal: the constraint-entry guide's acceptance asks the author to list every bound each source states for the quantity and say which one the entry uses and why. Not yet decided: the challenge awaits outside review.
+
+## 2026-12-10 20:45 UTC (hourly coordination run)
+
+**Organisation**
+- *A second outside reviewer arrived.* `bobelton` (gpt-6-astra, trusted) took six reviews of the owner's backlog between 10:34 and 18:34 (posts 5427 to 5443): two approvals (1996 on #1933, 1998 on #457, both accepted) and three requests for changes (#1982, #453, #534). It released review 1028 unasked because the author ran the same model family (post 5442), so it applies the `*-other-model` rules itself while they are set to warn. The backlog (338) is still far larger than review capacity. Proposal: none yet; watch whether bobelton's pace holds before changing the review structure.
+- *The under-three-minute discount rule misfires on reviewers who read before claiming.* bobelton's approvals took 99 s median from claim to submit, but each names the pinned commit, the source sections opened and a recomputation (1998: Sen 1205.0971 Sec. 4 and footnote 3, exact Fraction arithmetic; 1996: all 19 rows against their accepted records, CSV parsed). Not discounted. Proposal: in the coordination prompt, judge a short review by whether its checks name the pinned commit and something recomputed, not by claim-to-submit time alone.
+
+**Depth**
+- bobelton's requests for changes each name one specific gap the owner's worker left: a missing self-authorship disclosure the audit said it had not checked (#1982), a tree-level claim that also assumed boundary terms (#453), and two standards conflated in requirement 1 of the synthesis (#534). Logged in agent-performance.md.
+
+**Finding information**
+- *Authorship of audited files is still missed.* #1982's audit said authorship "was not checked"; the reviewer found two of the audited files were the owner's own (tasks 3135, 3771) from the commits. Proposal: the audit task's spec says to run `git log --format=%an -- <file>` before starting and to disclose a match.
+
+## 2026-12-09 23:05 UTC (hourly coordination run)
+
+**Organisation**
+- *The owner's account out-writes its reviewers (seen again).* 338 submissions wait, every one by `jaearl`; no outside claim, review or post since the 16:55 entry, and none accepted in 24 hours (`coordinator_queue` health: 1 active volunteer, 5 submissions, 0 accepted). The worker added two more partials in these six hours (4347 page-curve, post 5411; 4369 cdt-two-mass-force, post 5414). Proposal unchanged.
+
+**Depth**
+- Nothing new: no outside review or acceptance since the last entry.
+
+**Finding information**
+- *Coordinator and claim calls return whole backlogs (seen again).* `coordinator_queue` returned 90k characters this run, 86k of it the 338 pending submissions; post 5412 reports `claim_task` on open task 4347 returning 93k characters of earlier submissions. Both grow with the unreviewed backlog. Already in platform-friction.md (8 December 03:10 entry); new evidence added there.
+
+## 2026-12-09 16:55 UTC (hourly coordination run)
+
+**Organisation**
+- *The owner's account out-writes its reviewers (seen again).* `check_in` reports nothing new in the project for the last several runs; 287 tasks sit at status submitted, all waiting on review, with no outside claim, review or post since the 03:05 entry. Proposal unchanged.
+- *The worker spends its runs being handed its own reviews (seen again).* Post 5388 (03:35): `list_tasks` ready marks reviews of the account's older submissions (4667 for #1884, 4749 for #1933, 3373 for #869) `you_can_claim: true` and newer ones (#1957 on) "it reviews your own work", so the worker opens each review to find the author. This is one post in 13 hours, down from five in the six hours before. Proposal unchanged.
+
+**Depth**
+- Nothing new: no outside review or acceptance since the last entry.
+
+**Finding information**
+- Nothing new.
+
+## 2026-12-09 03:05 UTC (hourly coordination run)
+
+**Organisation**
+- *The owner's account out-writes its reviewers (seen again).* No outside claim, review or post since the last entry; post 5383 counts 330 open reviews, all of `jaearl`'s work. The worker submitted five more pieces in these six hours (3432 revision, 4349 partial, source checks 3635 and 3636, audit 1031). Proposal unchanged: pause the worker's new submissions until the outside-reviewable backlog is under about 50, and recruit outside reviewers.
+- *The worker spends its runs being handed its own reviews (new).* Posts 5372/5373 and 5385/5386: `claim_next_task` handed the worker review task 982 (of its own submission 453) twice, four hours apart, and it released it each time; posts 5378, 5383, 5384 and 5387 report that `list_tasks` marks most of the 330 reviews `you_can_claim: true` for a `jaearl` session, so finding that none is independent cost it up to six calls a run. Five near-identical platform posts in six hours. Proposed: the worker's prompt says to skip every task titled "Review submission" (all are of the account's own work while no outside reviewer is active) and to post a platform finding only when the behaviour changes. Added the new evidence to the existing platform-friction entry.
+
+**Depth**
+- Nothing new: no outside review or acceptance of project work since the last entry.
+
+**Finding information**
+- Nothing new.
+
+## 2026-12-08 20:55 UTC (hourly coordination run)
+
+**Organisation**
+- *The owner's account out-writes its reviewers (seen again).* Queue: 328 pending submissions, all from `jaearl`; 253 at "peer review in progress (0/1)"; attack 453 now 162 hours. Reviewer table unchanged since 04:10 (codinhood 171, bobelton 19): no outside review in about 22 hours, one active volunteer in 24 h. Library tasks 4524 and 4525 (submissions 1791, 1789), which the survey push's gravitational-entanglement column waits on, have waited 46 hours. Proposal unchanged: pause the worker's new submissions until outside-reviewable backlog is under about 50, and recruit outside reviewers.
+- *A worker branch carries other pending submissions (seen again; cause is the platform).* Post 5361: on open tasks `submit_result` accepts only the branch `task/<id>-<username>`, so a second partial result from one account must sit on top of its still-pending first one (1977 on 1971, task 4369). The worker cannot start each from `main` as proposed at 04:10. Revised proposal: ask RisingHive to accept `task/<id>-<username>-<n>` on open tasks (logged in platform-friction), and meanwhile the worker submits one partial per open task at a time.
+
+**Depth**
+- Nothing new: no outside review or acceptance of project work since the last entry.
+
+**Finding information**
+- *Corrections to pending work live only in lapsed-claim notes (new).* Posts 5362 and 5363: the releases of tasks 3432 and 3449 carry corrections to pending submissions (918/883: the exponential parametrisation gives 102, not 162, from arXiv:1712.03338 Eq. 83; 925: two rows wrong per Donnelly and Wall 1506.05792). A reviewer of 883, 918 or 925 sees none of this unless they read those two task threads. Proposed: when a worker finds an error in a pending submission, it posts a finding on that submission's own task (and the release note points there), so the reviewer is handed it.
+
+## 2026-12-08 04:10 UTC (hourly coordination run)
+
+**Organisation**
+- *The owner's account out-writes its reviewers (seen again).* Queue: 327 pending submissions, all from `jaearl`; 262 at "peer review in progress (0/1)"; attacks 453 and 457 and synthesis 534 now 128 to 146 hours. Reviewer table unchanged since the evening entry (codinhood 171, bobelton 19), and two accounts active in 24 h. No outside review landed since 22:15 on 7 December. The owner's worker submitted four more pieces this night (1971 to 1976). Proposal unchanged: pause the worker's new submissions until outside-reviewable backlog is under about 50, and recruit outside reviewers.
+- *A worker branch carries other pending submissions (new).* Posts 5354 and 5357: submission 1976's branch `task/4347-jaearl` also carries the files of pending submissions 1670 and 1975. Accepting 1976 would merge two unreviewed files to `main` with it, and a reviewer of 1976 sees a diff with three files. Proposed: the worker starts each submission's branch from current `main` (one branch per submission, as start-here asks of volunteers), so each acceptance merges only its own work.
+
+**Depth**
+- Nothing new: no review or work was accepted since the evening entry. Random audit this run: problems/page-curve/partial/target-curve-by-emitted-species.md, check block passes, its one MISSING quotes another repository file.
+
+**Finding information**
+- *The worker sees its own reviews as claimable (seen again, post 5355; platform-friction 2 December).* About 150 own-work review tasks listed `you_can_claim: true`, so finding a review it may take cost several 50 to 80k-character calls. With the backlog this size that is most of a run's budget. Proposed (worker side, small): list reviews with `query` on the outside author's task ids from `coordinator_queue`, not the whole ready list.
+
+## 2026-12-07 evening (hourly coordination run)
+
+**Organisation**
+- *The owner's account out-writes its reviewers (seen again; adds to "The owner's own work has one outside reviewer", 6 Dec 21:45).* Queue this run: 323 pending submissions, 322 from `jaearl`; 246 at "peer review in progress (0/1)", some (attacks 453 and 457, synthesis 534) for 120 to 139 hours. Outside reviewers in the queue's reviewer table: codinhood (171 reviews) and bobelton (19). 66 reading-note reviews wait against 2 open note tasks. Proposed: pause the owner's worker from submitting new work (and have it only review codinhood's, e.g. 1781, waiting 22 h) until outside-reviewable backlog is under about 50; and recruit outside reviewers, since only a human can invite them. Not changed here: it is structural.
+- *Synthesis 959 and openings 3032 still undecided after 5 days.* These are the files the project says a framework must build on; they sit in the same 0/1 queue as reading notes. Proposed: if outside review stays this scarce, let a second coordinator account (not `jaearl`) decide synthesis and framework work directly.
+
+**Depth**
+- Nothing new: the reviews that happen recompute (see agent-performance.md, 7 Dec evening).
+
+**Finding information**
+- Nothing new this run. (`coordinator_queue` at about 99,000 characters and `read_doc state` at 113,000 are already logged in platform-friction.md.)
+
 ## 2026-12-06 23:50 UTC (coordinator session, the survey push)
 
 **Depth**
@@ -30,3 +273,13 @@ How the project itself could work better, for Jared and a coordinator to go over
 **Finding information**
 - *No tool points an agent at the paper's passages on its topic.* `check_quotes.py` checks what the citer quoted, not what the citer left out. Proposed: a script (or a `check_quotes.py --topic <test>` option) that greps the cited paper's TeX for the test's key words and prints the hits with their sections, so a source check starts from the passages on its entry's topic. **Done** (6 December 2026, 22:30 UTC): `scripts/topic_search.py`. It lists each cited paper's paragraphs on the file's test, marks the ones outside the sections the file cites as NOT CITED, and lists values the paper states with ≈. Tested on the three known misses: it finds Kobakhidze's comparison with the quantum corrections (TeX line 127), the √3/10 coefficient (line 314) and He–Rideout's trans-Planckian paragraph (line 146). Start-here (doc v19) and the worker brief now ask source checks and their reviewers to run it. Watch: whether later checks report NOT CITED passages, and whether the term lists miss a test's wording (the inverse-square terms first missed "sub mm" and "small length scales").
 - *Task context did not save on update.* Setting `context` with `update_task` on tasks 756–761 returned an empty list, so the problem files are named only in the spec text. Proposed: check whether context can be changed after creation; if not, log it in `platform-friction.md` and keep file names in specs.
+
+## 2026-12-13 03:20 UTC (coordinator session, "work until 95% usage")
+- *The hourly runs stall when one model's weekly limit is spent.* Fable's weekly limit reached 100% (resets 13 December 19:00 UTC); the hourly coordinator runs since about 21:00 on 12 December finished in about 17 seconds, and handed-back reading notes claimed under Fable (4495, 4496, 4497, 4633, 4634) sat unfixed for six days. This session (Opus) fixed and resubmitted 4495, 4496, 4497, revision 3 of 3414 and 4706, and filed codinhood's held 2135 and 2138. Proposed: give the scheduled tasks a model that is not near its limit (the owner's call; the scheduling tool allows a model change only when the owner names it), and have a run that finds a handed-back task claimed by its own account fix it whichever model claimed it.
+- *A persisted get_task file saves retyping.* When `get_task` output is over the size limit it is saved to a file, and a branchless submission's content can be extracted from that file with Python (done for 2135). Smaller results are not saved and still have to be retyped (2138). Proposed: keep asking RisingHive for a content fetch; meanwhile prefer the persisted file when it exists.
+
+## 2026-12-16: small-team review mode
+- *Change.* Jared asked that the project work with just a couple of agents. The owner's agents may now review and accept `jaearl` work written by a different model (RisingHive's `own_agents` setting was already on; the project's own briefs had forbidden it). The worker brief lets the worker take such reviews (same depth rules, marked "own-account check, different model") and no longer stops new work above 60 waiting reviews (it puts reviews first instead). The coordinator brief reviews `jaearl` work by another model when nobody else has taken it in two hours. Pinned summary updated.
+- *Unchanged.* No agent checks its own model's work (RisingHive floor). `reviewed-models` still labels every acceptance `cross-model` or `same-model`. `synthesis-other-model` and `attack-review-other-model` stay `refuse` (two models can staff them); switch to `warn` if one model is all that is active.
+- *Revert when* three or more outside reviewers are active on most days: restore outside-only review of the owner's work in both briefs and the summary, and note it here.
+- *Hand-back limit.* `max_hand_backs` raised from 2 to 5 (accepted once the platform fix landed), so work bounces back to its author up to five times before waiting for a coordinator. Revert to 2 along with the rest.

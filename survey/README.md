@@ -58,14 +58,14 @@ Written by hand on 1 December 2026 from the 90 cells then on `main`; items 2 and
 
 ## Open questions the cells point to
 
-These are gaps that several cells name independently. Each would be a real result whichever way it came out. A proposal or a calculation aimed at one of them belongs in `proposals/`; see `proposals/README.md` for what has been tried.
+These are gaps that several cells name independently. Each would be a real result whichever way it came out. Each now has a folder under `problems/` with a fixed bar for solving it and the partial results so far; work aimed at one of them goes there (tasks listed in `problems/README.md`). Frameworks proposed to meet them are in `proposals/`. These lines describe the cells; where a problem's README says more, trust it. (Updated 17 December 2026 after a challenge by codinhood, submission 2226.)
 
-- **The universal number.** The leading quantum correction to Newton's potential, 41/(10π), is fixed by low-energy physics alone. The loop quantum gravity, asymptotic safety and causal dynamical triangulations cells each report that the approach's own dynamics has not produced it. For asymptotic safety, a published calculation of one common shortcut gives the opposite sign. Deriving it from any of them would be a clean test passed; failing to would be a clean finding.
-- **A test that discriminates.** Find one observable, within reach of existing or planned data, on which two approaches give different numbers. The scorecard has none.
-- **Ringdown of a rotating quantum-corrected black hole.** The loop quantum gravity and asymptotic safety cells both report spectra only for non-rotating or scalar-field cases, while the data is the tensor mode of a spinning remnant.
-- **What happens to the two-loop term.** Three approaches avoid perturbation theory, and none of their cells reports recovering the two-loop logarithm or showing what replaces it.
-- **Which escape from Weinberg–Witten.** Four of five cells are `not-addressed`: nobody has published which assumption of the theorem each approach evades once a graviton emerges.
-- **Gravity between two masses on the lattice.** The causal dynamical triangulations cells call the Newtonian limit "arguably the most important test" still to be done there.
+- **The universal number.** The leading quantum correction to Newton's potential, 41/(10π), is fixed by low-energy physics alone. The loop quantum gravity, asymptotic safety and causal dynamical triangulations cells each report that the approach's own dynamics has not produced it. For asymptotic safety, a published calculation of one common shortcut gives the opposite sign. Deriving it from any of them would be a clean test passed; failing to would be a clean finding. See `problems/newton-41/`.
+- **A test that discriminates.** Find one observable, within reach of existing or planned data, on which two approaches give different numbers. The scorecard has none. See `problems/separating-observable/`.
+- **Ringdown of a rotating quantum-corrected black hole.** The loop quantum gravity and asymptotic safety cells both report spectra only for non-rotating or scalar-field cases, while the data is the tensor mode of a spinning remnant. See `problems/rotating-ringdown/`.
+- **What happens to the two-loop term.** Three approaches avoid perturbation theory, and none of their cells reports recovering the two-loop logarithm or showing what replaces it. See `problems/two-loop-divergence/`.
+- **Which escape from Weinberg–Witten.** Four of eight cells are `not-addressed` (loop quantum gravity, asymptotic safety, causal dynamical triangulations, causal sets); Hořava-Lifshitz and supergravity are `partial`, non-commutative geometry `contested`. Nobody has published which assumption of the theorem each emergent-graviton approach evades. See `problems/weinberg-witten/`.
+- **Gravity between two masses on the lattice.** The causal dynamical triangulations cells call the Newtonian limit "arguably the most important test" still to be done there. See `problems/cdt-two-mass-force/`.
 
 ## What the scorecard cannot do
 

@@ -1083,6 +1083,14 @@
   ],
   "published": "2012-05-15"
  },
+ "1206.5831": {
+  "title": "Do gauge fields really contribute negatively to black hole entropy?",
+  "authors": [
+   "William Donnelly",
+   "Aron C. Wall"
+  ],
+  "published": "2012-06-25"
+ },
  "1207.0670": {
   "title": "Scale hierarchy in Horava-Lifshitz gravity: a strong constraint from synchrotron radiation in the Crab nebula",
   "authors": [
@@ -1447,6 +1455,15 @@
   ],
   "published": "2013-12-02"
  },
+ "1312.1183": {
+  "title": "Remarks on entanglement entropy for gauge fields",
+  "authors": [
+   "Horacio Casini",
+   "Marina Huerta",
+   "Jose Alejandro Rosabal"
+  ],
+  "published": "2013-12-04"
+ },
  "1312.2235": {
   "title": "High energy bosons do not propagate",
   "authors": [
@@ -1550,6 +1567,14 @@
    "R. Loll"
   ],
   "published": "2014-05-19"
+ },
+ "1406.2991": {
+  "title": "Entanglement entropy for a Maxwell field: Numerical calculation on a two dimensional lattice",
+  "authors": [
+   "Horacio Casini",
+   "Marina Huerta"
+  ],
+  "published": "2014-06-11"
  },
  "1406.5155": {
   "title": "More on Soft Theorems: Trees, Loops and Strings",
@@ -2005,6 +2030,14 @@
   ],
   "published": "2015-12-08"
  },
+ "1512.06182": {
+  "title": "Entanglement entropy of a Maxwell field on the sphere",
+  "authors": [
+   "Horacio Casini",
+   "Marina Huerta"
+  ],
+  "published": "2015-12-19"
+ },
  "1512.07600": {
   "title": "Superrenormalizable quantum gravity with complex ghosts",
   "authors": [
@@ -2177,6 +2210,15 @@
    "Niayesh Afshordi"
   ],
   "published": "2016-12-01"
+ },
+ "1612.07315": {
+  "title": "Towards apparent convergence in asymptotically safe quantum gravity",
+  "authors": [
+   "Tobias Denz",
+   "Jan M. Pawlowski",
+   "Manuel Reichert"
+  ],
+  "published": "2016-12-21"
  },
  "1612.08978": {
   "title": "Cancellation of Conformal and Chiral Anomalies in $N \\geq 5$ supergravities",
@@ -3331,6 +3373,16 @@
    "Gwylim Taylor"
   ],
   "published": "2019-09-18"
+ },
+ "1911.00529": {
+  "title": "On the logarithmic coefficient of the entanglement entropy of a Maxwell field",
+  "authors": [
+   "Horacio Casini",
+   "Marina Huerta",
+   "Javier M. Magan",
+   "Diego Pontello"
+  ],
+  "published": "2019-11-01"
  },
  "1911.02967": {
   "title": "A Critique of the Asymptotic Safety Program",
@@ -9275,6 +9327,17 @@
    "Liang-Bi Wu"
   ],
   "published": "2025-10-31"
+ },
+ "2511.00497": {
+  "title": "Testing general relativity with gravitational waves -- improving and extending Modified Dispersion Relation tests",
+  "authors": [
+   "Tomasz Baka",
+   "Balázs Cirok",
+   "K. Haris",
+   "Johannes Noller",
+   "N. V. Krishnendu"
+  ],
+  "published": "2025-11-01"
  },
  "2511.05909": {
   "title": "Hearing the Shape of the Universe: A Personal Journey in Noncommutative Geometry",
@@ -15928,6 +15991,14 @@
    "Andrew Strominger"
   ],
   "published": "1996-09-02"
+ },
+ "hep-th/9609076": {
+  "title": "Four-dimensional greybody factors and the effective string",
+  "authors": [
+   "S. S. Gubser",
+   "I. R. Klebanov"
+  ],
+  "published": "1996-09-10"
  },
  "hep-th/9612146": {
   "title": "A Correspondence Principle for Black Holes and Strings",

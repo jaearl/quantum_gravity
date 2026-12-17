@@ -28,7 +28,7 @@ Third kill condition: "A published calculation that already does this, or shows 
 
 ## Tried, did not break it
 
-- Looked for a later paper recovering the coefficient: none found. [2] takes the logarithm's slope from the flow of [1] and Gies et al. (fitted, Eqs. 5, 10–12) and makes no comparison with perturbation theory.
+- Looked for a later paper recovering the coefficient: none found. [2] fits the logarithm's slope (Eqs. 5, 10–12) to flows built on [1]'s beta functions at Λ = 0, in [1]'s regulator and in a variant with natural endomorphisms in all regulators (beta functions from Knorr, in the paper's notebook). It makes no comparison with perturbation theory. (Wording corrected after source check 3919, Gies et al. being cited there only as earlier work.)
 - Looked for a published statement that the matching fails through infrared divergences: [3] reports unphysical infrared divergences that obstruct the vanishing-cutoff limit in flow-derived amplitudes, but for a scalar 2→2 process, not four gravitons. Not shown fatal; it bears on the route's step 4.
 - Did not check Eq. 44 against the library entry's −K/4. [1] cites only the two Bern et al. papers for it. Open.
 - Three web searches, 30 November 2026.

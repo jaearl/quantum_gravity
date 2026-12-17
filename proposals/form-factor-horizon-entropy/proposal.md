@@ -28,7 +28,7 @@ $$S_W=\frac{1}{4G}\oint\Big[1+\alpha\big\{2F_1R-F_2\,(g^{rr}R^{tt}+g^{tt}R^{rr})
 $$\frac{S_W}{A/4G}=1+\alpha\Big\{-4F_1(\Box)\,G^t{}_t+4F_3(\Box)\,\frac{f'}{r}\Big\}_{\rm horizon},\qquad G^t{}_t=\frac{rf'+f-1}{r^2}.$$
 
 - The F₃ term at lowest order, F₃ = f₃₀, on Schwarzschild: 4αf₃₀/r_H², a constant shift 4παf₃₀/G of the entropy, as a Gauss-Bonnet term gives. Higher orders act on 2Gm/r³ and do not vanish.
-- The propagator fixes a only: one relation among F₁, F₂, F₃. So F₃ is free at tree level and enters the entropy. The simplest choice F₃ = 0 [2] leaves the first term alone.
+- The propagator fixes a only: one relation among F₁, F₂, F₃. So F₃ is free at tree level and enters the entropy. The simplest choice, F₃ = 0, leaves the first term alone; it is this note's choice (as in `entire-form-factor-gravity`), not [2]'s: [2] keeps F₁…F₆ general (Eq. 27) and gives a, b, c, d, f in terms of F₁, F₂, F₃ (Eqs. 29–33) without setting F₃ to zero.
 
 **S2, the framework's solution.** Φ = Ψ = −(Gm/r) erf(Mr/2) in the Newtonian gauge. In the areal radius, g_tt g_rr = −1 fails by the fraction δ(y) = (2y/√π)e^{−y²}/erf(y) of the potential, y = Mr/2: 0.49 at y = 1, 4 × 10⁻⁴ at y = 3, 8 × 10⁻¹¹ at y = 5. With f = 1 + 2Φ, −2G^t_t r_H² = (4y/√π)e^{−y²} at the horizon, y = GmM. So assumption 3 and the area law hold together, to e^{−(GmM)²}, for holes with GmM ≫ 1. For the Sun's mass and M = 0.013 eV, GmM = 9.7 × 10⁷.
 

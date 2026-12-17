@@ -18,7 +18,7 @@ I found no published work that says what becomes of general relativity's two-loo
 
 ## Special cases and limits
 - **Nonlocality alone does not cure divergences:** [2] argues that the nonlocal operator makes the Green function more singular, so the discreteness itself must do it.
-- **A regulator for scalars:** [2] adds that the singular part is a delta function that could be removed by hand, leaving finite diagrams. [3] calls this a possible Lorentzian regulator, and [4] describes it and says loop integrals are then finite. This is for scalar fields, with an operator constructed in two dimensions; [2] presents both points as expectations.
+- **A regulator for scalars:** [2] adds that the singular part is a delta function that could be removed by hand, leaving finite diagrams. [3] calls this a possible Lorentzian regulator, and [4] describes it and says loop integrals are then finite. This is for scalar fields. [2] built its operator in two dimensions (and says the reasoning carries to four); [3] proposes the regulator for operators in any dimension, and [4] uses it in two and four. [2] and [3] present it as an expectation (audit 1992, jaearl).
 - **Discreteness is not a plain cutoff:** [7] says Lorentz-invariant discreteness is not synonymous with an ultraviolet cutoff [7, Sec. 5], and that whether it can tame the divergences of field theory is "an open question", with a Lorentz-invariant renormalisation procedure "a long way from" shown [7, Sec. 2].
 - **Curvature terms:** [6] builds discrete versions of R² − 2□R and higher analogues, aimed partly at contact with asymptotic safety. It isn't the R³ term of the entry.
 

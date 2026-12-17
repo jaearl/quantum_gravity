@@ -13,7 +13,7 @@ A theory may add dimensions, light scalars or vectors, or a second, heavy gravit
 ## Sources
 1. Lee, Adelberger, Cook, Fleischer & Heckel 2020, "New Test of the Gravitational 1/r² Law at Separations down to 52 µm", Phys. Rev. Lett. 124, 101101, arXiv:2002.11761v1. Unnumbered Yukawa formula, Figs. 4–5 and closing paragraphs. **Opened** (arXiv version; not its Supplemental Material).
 2. Kapner et al. 2007, Phys. Rev. Lett. 98, 021101, arXiv:hep-ph/0611184: |α| ≤ 1 holds down to λ = 56 µm (95%), separations 55 µm to 9.53 mm. Overlapping authors. **Abstract opened.**
-3. Tan et al. 2020, Phys. Rev. Lett. 124, 051301: the other leading torsion-balance group (HUST). **Not opened**; no number taken from it.
+3. Tan et al. 2020, Phys. Rev. Lett. 124, 051301: the other leading torsion-balance group (HUST). |α| ≤ 1 down to λ = 48 µm (95%); the paper claims the strongest bound of its time for 40-350 µm. **Abstract opened** (challenge 2023 by jaearl, peer-reviewed by bobelton).
 4. Murata, Fujiie & Suzuki 2026, arXiv:2605.18212v1, Eqs. 3–4, Figs. 1 and 4, experimental section. Review. **Opened** in part; a later version may differ.
 
 ## Assumptions and scope
@@ -26,7 +26,7 @@ A theory may add dimensions, light scalars or vectors, or a second, heavy gravit
 ## How a theory is tested against it
 Derive the non-relativistic potential between two masses at 10 µm–10 mm. Extract (α, λ) for each light mode.
 
-- **Pass:** every (α, λ) lies below the 95% curve in Fig. 5 of [1]; for |α| = 1, λ < 38.6 µm.
+- **Pass:** every (α, λ) lies below each applicable published 95% exclusion curve: [1] up to about 50 µm, and at larger λ the HUST [3] and earlier Eöt-Wash [2] curves, which [1] replots in Fig. 5. For |α| = 1, λ < 38.6 µm. This is a pointwise comparison with separate experiments, not a combined confidence region, and passing means only not excluded. (Reworded after challenge 2023.)
 - **Fail:** any point above it.
 - **Not comparable directly:** power laws, many modes or screening; recompute the torques.
 
@@ -46,7 +46,7 @@ near(rest_energy_meV, 5.11, abs=0.005, rel=0)
 ```
 
 ## Caveats
-- **One experiment:** 38.6 µm is not independently replicated as far as I found. [4] gives HUST's 2020 gap as 210 µm, so it probes larger separations.
+- **One experiment:** 38.6 µm comes from one experiment. An independent group with a different apparatus [3] finds λ < 48 µm at |α| = 1 (95%), with a larger minimum gap (210 µm per [4]). (Challenge 2023.)
 - **Systematics:** the 120ω signal needed a magnetic correction of roughly 1% [1]. An earlier version of the apparatus hinted at an unidentified systematic, and that result was not published [1].
 - **Model dependence:** the 30 µm radius assumes a toroidal extra dimension. [4] defines its size by circumference, so its numbers do not compare directly.
 - **Newer bounds:** [4] (May 2026) lists [1] as the latest Washington result. My searches on 30 November 2026 found nothing tighter at |α| = 1.

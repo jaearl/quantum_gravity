@@ -14,7 +14,7 @@
 Searched 2 December 2026 by web search; coverage is partial. Search listings (not opened) report a bound θ < 10⁻⁸ m² from [2] and from arXiv:1812.11025, taking Newton's law as verified to about 200 µm.
 
 ## Special cases and limits
-- **Against the entry's newer bound:** [1] uses Kapner et al. 2007 (56 µm for |α| ≤ 1) and older experiments, and states no confidence level. With the entry's 38.6 µm at |α| = 1, β > 1/(38.6 µm) = 2.6 × 10⁴ m⁻¹ (computed). The curve at |α| = 4/3 is slightly tighter; I did not read that point off.
+- **Against the entry's newer bound:** [1] uses Kapner et al. 2007 (56 µm for |α| ≤ 1) and older experiments, and states no confidence level. With α = −4/3 the entry's curve requires 1/β < 36 µm, i.e. β > 2.8 × 10⁴ m⁻¹ (mass above 5.5 meV), read from the entry's source (Lee et al. 2020, Fig. 5); the same point as `problems/gravitational-entanglement/partial/quadratic-gravity-prediction.md` (35.9 µm). At |α| = 1 it would be 38.6 µm. (Corrected 17 December 2026 after a challenge by codinhood, submission 2230.)
 - **What sets β:** [1] gives no value. If f₀ were of order one, the formula gives 1/β ≈ 10⁻³⁵ m, far below the bound (my estimate).
 - **Second potential:** Ψ is printed as (GM/r)[1 + (5/9)e^{−βr}] [1, Eq. 2.31]. That sign looks like a misprint: the paper's own Eqs. 2.15, 2.25 and 2.30 give 1 − (4/9)e^{−βr}, and its Eq. 3.5 (the 20/27 in the geodesic-precession bound) needs that form (my recomputation). Φ is unaffected; the entry tests Φ.
 - **Other bounds on β:** Gravity Probe B gives β ≳ 10⁻⁶ m⁻¹ [1]; see also the `gw-speed` cell.
