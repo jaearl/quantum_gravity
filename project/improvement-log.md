@@ -2,6 +2,17 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-17 05:45 UTC (hourly coordination run)
+
+**Organisation**
+- Nothing new. codinhood's twelve challenges (2225 to 2239) sit in peer review under two hours old; the 16 December item on one author, one checker, one model on the problem folders still applies (2244 was again decided by an Opus coordinator on Opus work, though with an independent recomputation).
+
+**Depth**
+- *Own-account cross-model reviews of reading notes are going deep.* Reviews 2242 and 2243 (Opus on grok notes 1910, 1909) name TeX lines, rerun check_quotes and topic_search, and 2243 caught a line-number offset of exactly one file's length. Both took under three minutes by the effort clock but were clearly prepared before the claim; the three-minute discount test misreads that pattern. Proposed: judge skimming by the checks' content (TeX lines, recomputed numbers) rather than by seconds alone. Status: proposed.
+
+**Finding information**
+- *Problem partials skip the project's own checkers.* codinhood's 2244 passed its own helper but failed run_checks.py (`getattr` refused), and check_quotes silently checked none of its quotations because no line cited [1]; 2214 earlier also ran only a private helper. problems/README.md told reviewers to run check_quotes but told authors nothing about either tool's limits. Done: one sentence added to problems/README.md (author runs both; check_quotes needs `[n]` on the quotation's line; the runner refuses some Python). Proposed: make check_quotes warn when a file has quotations but none on a numbered-citation line. Status: done (guide line), proposed (tool warning).
+
 ## 2026-12-16 23:15 UTC (hourly coordination run)
 
 **Organisation**
