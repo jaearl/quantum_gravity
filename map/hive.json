@@ -1800,6 +1800,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/gravitational-entanglement/partial/string-entangling-departure.md",
+   "path": "problems/gravitational-entanglement/partial/string-entangling-departure.md",
+   "label": "String theory's row: how large its published short-range forces can make the departure from the Newtonian entangling phase",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/gravitational-entanglement/partial/what-entanglement-would-show.md",
    "path": "problems/gravitational-entanglement/partial/what-entanglement-would-show.md",
    "label": "What an observed two-mass entanglement would show: the constraint reading and the locality reading",
@@ -3619,7 +3625,7 @@
   },
   {
    "id": "paper:1105.2107",
-   "label": "Cicoli, Burgess & Quevedo 2011",
+   "label": "M. Cicoli, C. P. Burgess & F. Quevedo 2011, \"Anisotropic modulus stabilisation: strings at LHC scales with micron-sized extra dimensions\"",
    "kind": "paper",
    "opened": true
   },
@@ -6018,7 +6024,7 @@
   },
   {
    "id": "paper:2205.12293",
-   "label": "Montero, Vafa & Valenzuela 2022, \"The Dark Dimension and the Swampland\"",
+   "label": "M. Montero, C. Vafa & I. Valenzuela 2022, \"The Dark Dimension and the Swampland\"",
    "kind": "paper",
    "opened": true
   },
@@ -6426,6 +6432,12 @@
    "label": "Hinterleitner 2024 (revised 2025)",
    "kind": "paper",
    "opened": true
+  },
+  {
+   "id": "paper:2403.12899",
+   "label": "J. H. Schwarz 2024, a note on the dark dimension's string realisation (circle or interval)",
+   "kind": "paper",
+   "opened": false
   },
   {
    "id": "paper:2403.14008",
@@ -7463,7 +7475,7 @@
   },
   {
    "id": "paper:hep-ph/0008116",
-   "label": "Kaplan & Wise 2000, \"Couplings of a Light Dilaton and Violations of the Equivalence Principle\"",
+   "label": "D. B. Kaplan & M. B. Wise 2000, \"Couplings of a light dilaton and violations of the equivalence principle\"",
    "kind": "paper",
    "opened": true,
    "note": "sources/notes/hep-ph_0008116.md"
@@ -7525,6 +7537,12 @@
   {
    "id": "paper:hep-ph/9804398",
    "label": "Antoniadis, Arkani-Hamed, Dimopoulos & Dvali 1998",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:hep-ph/9905417",
+   "label": "A. Kehagias & K. Sfetsos 1999, \"Deviations from the 1/r² Newton law due to extra dimensions\"",
    "kind": "paper",
    "opened": true
   },
@@ -26540,6 +26558,46 @@
   },
   {
    "from": "file:problems/gravitational-entanglement/partial/quadratic-gravity-prediction.md",
+   "rel": "refers",
+   "to": "test:inverse-square-short-range"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/string-entangling-departure.md",
+   "rel": "cites",
+   "to": "paper:1105.2107"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/string-entangling-departure.md",
+   "rel": "cites",
+   "to": "paper:2002.11761"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/string-entangling-departure.md",
+   "rel": "cites",
+   "to": "paper:2205.12293"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/string-entangling-departure.md",
+   "rel": "cites",
+   "to": "paper:2403.12899"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/string-entangling-departure.md",
+   "rel": "cites",
+   "to": "paper:hep-ph/0008116"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/string-entangling-departure.md",
+   "rel": "cites",
+   "to": "paper:hep-ph/9905417"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/string-entangling-departure.md",
+   "rel": "refers",
+   "to": "cell:string-theory/inverse-square-short-range"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/string-entangling-departure.md",
    "rel": "refers",
    "to": "test:inverse-square-short-range"
   },
