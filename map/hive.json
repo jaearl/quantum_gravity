@@ -1872,6 +1872,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/newton-41/partial/gravitino-term-needs-off-shell-data.md",
+   "path": "problems/newton-41/partial/gravitino-term-needs-off-shell-data.md",
+   "label": "The gravitino term needs off-shell data: the 1/r³ weight of a massless field is (120c + 90b)/(45π), and on-shell anomaly tables do not fix it",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/newton-41/partial/invariant-observable-coefficient.md",
    "path": "problems/newton-41/partial/invariant-observable-coefficient.md",
    "label": "Without an S-matrix: an invariant metric observable gives 41/(10π) from graviton loops, and 31/(60π) in total around a quantum point source",
@@ -26308,6 +26314,36 @@
   },
   {
    "from": "file:problems/newton-41/partial/four-momentum-estimator.md",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
+  },
+  {
+   "from": "file:problems/newton-41/partial/gravitino-term-needs-off-shell-data.md",
+   "rel": "cites",
+   "to": "paper:1006.3808"
+  },
+  {
+   "from": "file:problems/newton-41/partial/gravitino-term-needs-off-shell-data.md",
+   "rel": "cites",
+   "to": "paper:1412.6021"
+  },
+  {
+   "from": "file:problems/newton-41/partial/gravitino-term-needs-off-shell-data.md",
+   "rel": "cites",
+   "to": "paper:1810.04694"
+  },
+  {
+   "from": "file:problems/newton-41/partial/gravitino-term-needs-off-shell-data.md",
+   "rel": "cites",
+   "to": "paper:hep-th/9308075"
+  },
+  {
+   "from": "file:problems/newton-41/partial/gravitino-term-needs-off-shell-data.md",
+   "rel": "refers",
+   "to": "cell:supergravity/newton-quantum-correction"
+  },
+  {
+   "from": "file:problems/newton-41/partial/gravitino-term-needs-off-shell-data.md",
    "rel": "uses",
    "to": "number:newton-quantum-coefficient"
   },
