@@ -13,7 +13,7 @@ python scripts/trace.py proposals/zero-action-gravity/proposal.md
 python scripts/trace.py number:zag-metric-loop-g
 ```
 
-Counts: 8 approach, 32 attack, 144 cell, 60 development, 103 file, 56 note, 13 number, 842 paper, 31 proposal, 7 qg, 533 question, 11 requirement, 64 scorecard, 19 synthesis, 18 test; 4958 links.
+Counts: 8 approach, 32 attack, 144 cell, 61 development, 103 file, 56 note, 13 number, 842 paper, 31 proposal, 7 qg, 538 question, 11 requirement, 64 scorecard, 19 synthesis, 18 test; 4979 links.
 
 ## Numbers
 
@@ -24,7 +24,7 @@ Each number the project relies on in more than one file, from the register `map/
 | `double-pulsar-ratio`: Double pulsar orbital decay, observed over predicted | 0.999963 | measurement | `constraints/gr-limit.md` | 1 file(s) |
 | `graviton-mass-bound`: Upper bound on the graviton mass from gravitational-wave dispersion | 1.92e-23 eV/c^2 | measurement, 90% credible | `constraints/graviton-mass.md` | 1 file(s) |
 | `gw-speed-window`: Allowed fractional difference between the speeds of gravity and light, GW170817 | 3e-15, 7e-16 | measurement | `constraints/gw-speed.md` | 0 file(s) |
-| `newton-quantum-coefficient`: Coefficient of the one-loop quantum correction to Newton's potential, in units of G hbar/(c^3 r^2) | 41 /(10π) | established calculation | `constraints/newton-quantum-correction.md` | 39 file(s) |
+| `newton-quantum-coefficient`: Coefficient of the one-loop quantum correction to Newton's potential, in units of G hbar/(c^3 r^2) | 41 /(10π) | established calculation | `constraints/newton-quantum-correction.md` | 40 file(s) |
 | `one-loop-scalar-coefficient`: One-loop R^2 counterterm coefficient for gravity with a minimally coupled scalar ('t Hooft-Veltman) | 203 /80 | established calculation | `constraints/one-loop-gravity.md` | 5 file(s) |
 | `planck-length`: Planck length | 1.616255e-35 m | CODATA 2018 | `qg/constants.py` | 6 file(s) |
 | `sen-c-local-pure-gravity`: Sen's local coefficient C_local for pure gravity in four dimensions (212/45); the Schwarzschild entropy's ln a coefficient is C_local - k by ensemble | 212 /45 | reviewed (Sen 2012, arXiv:1205.0971, Eq. 1.2) | `sources/notes/1205.0971.md` | 8 file(s) |
@@ -61,15 +61,15 @@ Papers by the number of files that cite them. A challenge to one of these reache
 | arXiv:2005.10293, Anselmi, Bianchi & Piva 2020, "Predictions of quantum gravity in inflationary cosmology: effects of the Weyl-squared term" | 11 | - |
 | arXiv:2102.04492, Dai, Laiho, Schiffer & Unmuth-Yockey 2021, "Newtonian Binding from Lattice Quantum Gravity" | 11 | `sources/notes/2102.04492.md` |
 | arXiv:2404.11670, Homšak & Veroni 2024, "Boltzmannian state counting for black hole entropy in Causal Set Theory" | 11 | `sources/notes/2404.11670.md` |
+| arXiv:hep-th/0211072, Bjerrum-Bohr, Donoghue & Holstein 2003, "Quantum Gravitational Corrections to the Nonrelativistic Scattering Potential of Two Masses", Phys. Rev. D 67, 084033 | 11 | `sources/notes/hep-th_0211072.md` |
 | arXiv:hep-th/0303185, Smolin 2003, "How far are we from the quantum theory of gravity?" | 11 | `sources/notes/hep-th_0303185.md` |
 | arXiv:0804.4672, Porrati 2008, "Universal Limits on Massless High-Spin Particles" | 10 | - |
 | arXiv:1311.2938, McGady & Rodina 2014, "Higher-spin massless S-matrices in four-dimensions" | 10 | `sources/notes/1311.2938.md` |
-| arXiv:1411.6513, Belenchia, Benincasa & Liberati 2014, "Nonlocal Scalar Quantum Field Theory from Causal Sets" | 10 | `sources/notes/1411.6513.md` |
 
 ## Frameworks
 
 - **entire-form-factor-gravity** (speculative): 0 attacks (); 12 of 18 scorecard cells (6 consistent, 4 not-addressed, 2 partial); 2 development files.
 - **fixed-point-standard-model** (speculative): 0 attacks (); 16 of 18 scorecard cells (11 consistent, 5 not-addressed); 1 development files.
 - **quadratic-gravity-fakeon** (speculative): 0 attacks (); 18 of 18 scorecard cells (5 consistent, 3 not-addressed, 10 partial); 14 development files.
-- **zero-action-gravity** (speculative): 7 attacks (4 needs-change, 3 pending); 18 of 18 scorecard cells (6 consistent, 2 not-addressed, 10 partial); 43 development files.
+- **zero-action-gravity** (speculative): 7 attacks (4 needs-change, 3 pending); 18 of 18 scorecard cells (6 consistent, 2 not-addressed, 10 partial); 44 development files.
 

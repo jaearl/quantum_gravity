@@ -1404,6 +1404,11 @@
    "label": "Black-hole superradiance and the hidden scalars of zero-action-gravity",
    "kind": "development"
   },
+  "development:zero-action-gravity/two-mass-amplitude": {
+   "path": "proposals/zero-action-gravity/development/two-mass-amplitude.md",
+   "label": "zero-action-gravity: the two-mass amplitude at leading order in 1/N: the logarithm is (N₂/15)A₂ + (S/18)T₁T₂, there is no 1/√(−t) term at this order, and the metric's loop would add 41/5",
+   "kind": "development"
+  },
   "development:zero-action-gravity/two-metrics": {
    "path": "proposals/zero-action-gravity/development/two-metrics.md",
    "label": "zero-action-gravity: rule 2 with two metrics gives parallel worlds, and the Standard Model cannot have one to itself",
@@ -8703,6 +8708,46 @@
    "path": "proposals/zero-action-gravity/development/superradiance.md",
    "section": "Not done",
    "text": "[E]'s Eq. 57 (the number of quanta to spin a hole down) was read only in a summary; the \"of order 10² e-foldings\" also follows the reviewer's reading."
+  },
+  "question:development:zero-action-gravity/two-mass-amplitude#1": {
+   "label": "Not done: the diagrams with two exchanges in this framework (the classical term and the metric's 41/5). They need the induced three-point vertex; that it equ...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/two-mass-amplitude.md",
+   "section": "What was tried and not done",
+   "text": "Not done: the diagrams with two exchanges in this framework (the classical term and the metric's 41/5). They need the induced three-point vertex; that it equals Einstein's at low momentum is expected from the induced action and is not computed here."
+  },
+  "question:development:zero-action-gravity/two-mass-amplitude#2": {
+   "label": "Not done: massive species in the loops; the top quark, W, Z and Higgs stop contributing below their masses, so at laboratory distances N₂ and S are those of...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/two-mass-amplitude.md",
+   "section": "What was tried and not done",
+   "text": "Not done: massive species in the loops; the top quark, W, Z and Higgs stop contributing below their masses, so at laboratory distances N₂ and S are those of the light species only. The table is the all-massless value the proposal quotes."
+  },
+  "question:development:zero-action-gravity/two-mass-amplitude#3": {
+   "label": "Not done: external particles other than minimal scalars; spin-dependent terms.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/two-mass-amplitude.md",
+   "section": "What was tried and not done",
+   "text": "Not done: external particles other than minimal scalars; spin-dependent terms."
+  },
+  "question:development:zero-action-gravity/two-mass-amplitude#4": {
+   "label": "The O(G³q²ln²q²) terms of 1/D are not extracted.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/two-mass-amplitude.md",
+   "section": "What was tried and not done",
+   "text": "The O(G³q²ln²q²) terms of 1/D are not extracted."
+  },
+  "question:development:zero-action-gravity/two-mass-amplitude#5": {
+   "label": "The individual box, triangle and vertex results of [1] were not re-derived; only the vacuum-polarisation value and the total are used.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/two-mass-amplitude.md",
+   "section": "What was tried and not done",
+   "text": "The individual box, triangle and vertex results of [1] were not re-derived; only the vacuum-polarisation value and the total are used."
   },
   "question:development:zero-action-gravity/two-metrics#1": {
    "label": "Step 4's mass and sign (its mode content is settled by [3]: a ghost or a tachyon); Step 5 beyond its leading term. Both are argued, not derived.",
@@ -23263,6 +23308,86 @@
    "to": "test:kerr-ringdown"
   },
   {
+   "from": "development:zero-action-gravity/two-mass-amplitude",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/static-potential"
+  },
+  {
+   "from": "development:zero-action-gravity/two-mass-amplitude",
+   "rel": "bears-on",
+   "to": "scorecard:zero-action-gravity/newton-quantum-correction"
+  },
+  {
+   "from": "development:zero-action-gravity/two-mass-amplitude",
+   "rel": "bears-on",
+   "to": "scorecard:zero-action-gravity/one-loop-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/two-mass-amplitude",
+   "rel": "bears-on",
+   "to": "test:newton-quantum-correction"
+  },
+  {
+   "from": "development:zero-action-gravity/two-mass-amplitude",
+   "rel": "bears-on",
+   "to": "test:one-loop-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/two-mass-amplitude",
+   "rel": "cites",
+   "to": "paper:hep-th/0211072"
+  },
+  {
+   "from": "development:zero-action-gravity/two-mass-amplitude",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/two-mass-amplitude",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/two-mass-amplitude#1"
+  },
+  {
+   "from": "development:zero-action-gravity/two-mass-amplitude",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/two-mass-amplitude#2"
+  },
+  {
+   "from": "development:zero-action-gravity/two-mass-amplitude",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/two-mass-amplitude#3"
+  },
+  {
+   "from": "development:zero-action-gravity/two-mass-amplitude",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/two-mass-amplitude#4"
+  },
+  {
+   "from": "development:zero-action-gravity/two-mass-amplitude",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/two-mass-amplitude#5"
+  },
+  {
+   "from": "development:zero-action-gravity/two-mass-amplitude",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/two-mass-amplitude",
+   "rel": "refers",
+   "to": "test:newton-quantum-correction"
+  },
+  {
+   "from": "development:zero-action-gravity/two-mass-amplitude",
+   "rel": "refers",
+   "to": "test:one-loop-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/two-mass-amplitude",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
+  },
+  {
    "from": "development:zero-action-gravity/two-metrics",
    "rel": "bears-on",
    "to": "file:proposals/zero-action-gravity/requirements.md"
@@ -30939,6 +31064,31 @@
   },
   {
    "from": "question:development:zero-action-gravity/superradiance#7",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/two-mass-amplitude#1",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/two-mass-amplitude#2",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/two-mass-amplitude#3",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/two-mass-amplitude#4",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/two-mass-amplitude#5",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
   },
