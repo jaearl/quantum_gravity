@@ -1934,6 +1934,11 @@
    "label": "Coupling a Point-Like Mass to Quantum Gravity with Causal Dynamical Triangulations",
    "kind": "note"
   },
+  "note:1003.5666": {
+   "path": "sources/notes/1003.5666.md",
+   "label": "Lessons from the decoupling limit of Horava gravity",
+   "kind": "note"
+  },
   "note:1005.4276": {
    "path": "sources/notes/1005.4276.md",
    "label": "Gravitational Waves in the Spectral Action of Noncommutative Geometry",
@@ -2766,9 +2771,10 @@
    "opened": true
   },
   "paper:1003.5666": {
-   "label": "Kimpton & Padilla 2010",
+   "label": "Kimpton & Padilla 2010, \"Lessons from the decoupling limit of Horava gravity\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1003.5666.md"
   },
   "paper:1004.3558": {
    "label": "[E] Arvanitaki & Dubovsky 2011, \"Exploring the String Axiverse with Precision Black Hole Physics\"",
@@ -25935,6 +25941,31 @@
    "from": "note:1002.4618",
    "rel": "refers",
    "to": "proposal:cdt-newton-binding"
+  },
+  {
+   "from": "note:1003.5666",
+   "rel": "cites",
+   "to": "paper:1003.5666"
+  },
+  {
+   "from": "note:1003.5666",
+   "rel": "notes",
+   "to": "paper:1003.5666"
+  },
+  {
+   "from": "note:1003.5666",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/equivalence-principle"
+  },
+  {
+   "from": "note:1003.5666",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/gr-limit"
+  },
+  {
+   "from": "note:1003.5666",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/inverse-square-short-range"
   },
   {
    "from": "note:1005.4276",
