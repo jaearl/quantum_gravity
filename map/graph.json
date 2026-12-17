@@ -1579,6 +1579,11 @@
    "label": "The seven-loop counterterm of N = 8 supergravity: the two 2011 arguments contradict each other, and neither has been withdrawn",
    "kind": "file"
   },
+  "file:problems/n8-finiteness/partial/three-and-four-loop-poles.md": {
+   "path": "problems/n8-finiteness/partial/three-and-four-loop-poles.md",
+   "label": "The three- and four-loop N = 8 papers opened: the bound is saturated with a nonzero pole at two, three and four loops, at N = 4 super-Yang–Mills' critical dimension",
+   "kind": "file"
+  },
   "file:problems/newton-41/partial/as-propagator-yukawa-tail.md": {
    "path": "problems/newton-41/partial/as-propagator-yukawa-tail.md",
    "label": "The asymptotic-safety spin-2 propagator of Bosma, Knorr & Saueressig has no 1/r³ term",
@@ -2490,6 +2495,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:0808.4112": {
+   "label": "Z. Bern, L. J. Dixon, D. C. Dunbar, M. Perelstein and J. S. Rozowsky, Nucl. Phys. B 530, 401 (1998)",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:0810.5591": {
    "label": "Philpott, Dowker & Sorkin 2008 (v3 2009), \"Energy-momentum diffusion from spacetime discreteness\"",
    "kind": "paper",
@@ -2573,9 +2583,9 @@
    "opened": true
   },
   "paper:0905.2326": {
-   "label": "Bern et al. 2009",
+   "label": "Z. Bern, J. J. Carrasco, L. J. Dixon, H. Johansson and R. Roiban, \"The Ultraviolet Behavior of N = 8 Supergravity at Four Loops\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:0905.2579": {
    "label": "Charmousis, Niz, Padilla & Saffin 2009",
@@ -3080,6 +3090,11 @@
   },
   "paper:1112.3385": {
    "label": "Vernieri & Sotiriou 2011",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1201.5366": {
+   "label": "Z. Bern, J. J. M. Carrasco, L. J. Dixon, H. Johansson and R. Roiban, \"Simplifying Multiloop Integrands and Ultraviolet Divergences of Gauge Theory and Gravity A",
    "kind": "paper",
    "opened": true
   },
@@ -6375,9 +6390,9 @@
    "opened": false
   },
   "paper:hep-th/0702112": {
-   "label": "Bern et al. 2007",
+   "label": "Z. Bern, J. J. Carrasco, L. J. Dixon, H. Johansson, D. A. Kosower and R. Roiban, \"Three-Loop Superfiniteness of N = 8 Supergravity\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:hep-th/9205027": {
    "label": "Kallosh, Linde, Ortín, Peet & Van Proeyen 1992, \"Supersymmetry as a Cosmic Censor\"",
@@ -6492,6 +6507,11 @@
   },
   "paper:hep-th/9711200": {
    "label": "Maldacena 1997, \"The Large N Limit of Superconformal Field Theories and Supergravity\", Adv. Theor. Math. Phys. 2, 231",
+   "kind": "paper",
+   "opened": false
+  },
+  "paper:hep-th/9802162": {
+   "label": "Z. Bern, L. J. Dixon, D. C. Dunbar, M. Perelstein and J. S. Rozowsky, Nucl. Phys. B 530, 401 (1998)",
    "kind": "paper",
    "opened": false
   },
@@ -24391,6 +24411,41 @@
    "from": "file:problems/n8-finiteness/partial/seven-loop-counterterm-dispute.md",
    "rel": "mentions",
    "to": "paper:2405.20275"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/three-and-four-loop-poles.md",
+   "rel": "cites",
+   "to": "paper:0808.4112"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/three-and-four-loop-poles.md",
+   "rel": "cites",
+   "to": "paper:0905.2326"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/three-and-four-loop-poles.md",
+   "rel": "cites",
+   "to": "paper:1201.5366"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/three-and-four-loop-poles.md",
+   "rel": "cites",
+   "to": "paper:1804.09311"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/three-and-four-loop-poles.md",
+   "rel": "cites",
+   "to": "paper:hep-th/0702112"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/three-and-four-loop-poles.md",
+   "rel": "cites",
+   "to": "paper:hep-th/9802162"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/three-and-four-loop-poles.md",
+   "rel": "refers",
+   "to": "cell:supergravity/two-loop-divergence"
   },
   {
    "from": "file:problems/newton-41/partial/as-propagator-yukawa-tail.md",
