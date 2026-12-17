@@ -1812,6 +1812,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/gravitational-entanglement/partial/supergravity-entangling-departure.md",
+   "path": "problems/gravitational-entanglement/partial/supergravity-entangling-departure.md",
+   "label": "Supergravity's departure from the linearised entangling rate: order one for half-BPS sources, 8 × 10⁻⁶² at one loop for neutral masses, at most 0.84% from the N = 8 graviscalar",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/gravitational-entanglement/partial/what-entanglement-would-show.md",
    "path": "problems/gravitational-entanglement/partial/what-entanglement-would-show.md",
    "label": "What an observed two-mass entanglement would show: the constraint reading and the locality reading",
@@ -26648,6 +26654,31 @@
    "from": "file:problems/gravitational-entanglement/partial/string-entangling-departure.md",
    "rel": "refers",
    "to": "test:inverse-square-short-range"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/supergravity-entangling-departure.md",
+   "rel": "cites",
+   "to": "paper:1810.04694"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/supergravity-entangling-departure.md",
+   "rel": "cites",
+   "to": "paper:hep-ph/9605443"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/supergravity-entangling-departure.md",
+   "rel": "refers",
+   "to": "cell:supergravity/inverse-square-short-range"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/supergravity-entangling-departure.md",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/supergravity-entangling-departure.md",
+   "rel": "uses",
+   "to": "number:short-range-lambda"
   },
   {
    "from": "file:problems/gravitational-entanglement/partial/what-entanglement-would-show.md",

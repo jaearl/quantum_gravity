@@ -13,7 +13,7 @@ python scripts/trace.py proposals/zero-action-gravity/proposal.md
 python scripts/trace.py number:zag-metric-loop-g
 ```
 
-Counts: 8 approach, 32 attack, 144 cell, 64 development, 110 file, 56 note, 13 number, 857 paper, 31 proposal, 7 qg, 550 question, 11 requirement, 65 scorecard, 19 synthesis, 18 test; 5080 links.
+Counts: 8 approach, 32 attack, 144 cell, 64 development, 111 file, 56 note, 13 number, 857 paper, 31 proposal, 7 qg, 550 question, 11 requirement, 65 scorecard, 19 synthesis, 18 test; 5085 links.
 
 ## Numbers
 
@@ -24,11 +24,11 @@ Each number the project relies on in more than one file, from the register `map/
 | `double-pulsar-ratio`: Double pulsar orbital decay, observed over predicted | 0.999963 | measurement | `constraints/gr-limit.md` | 1 file(s) |
 | `graviton-mass-bound`: Upper bound on the graviton mass from gravitational-wave dispersion | 1.92e-23 eV/c^2 | measurement, 90% credible | `constraints/graviton-mass.md` | 1 file(s) |
 | `gw-speed-window`: Allowed fractional difference between the speeds of gravity and light, GW170817 | 3e-15, 7e-16 | measurement | `constraints/gw-speed.md` | 0 file(s) |
-| `newton-quantum-coefficient`: Coefficient of the one-loop quantum correction to Newton's potential, in units of G hbar/(c^3 r^2) | 41 /(10π) | established calculation | `constraints/newton-quantum-correction.md` | 40 file(s) |
+| `newton-quantum-coefficient`: Coefficient of the one-loop quantum correction to Newton's potential, in units of G hbar/(c^3 r^2) | 41 /(10π) | established calculation | `constraints/newton-quantum-correction.md` | 41 file(s) |
 | `one-loop-scalar-coefficient`: One-loop R^2 counterterm coefficient for gravity with a minimally coupled scalar ('t Hooft-Veltman) | 203 /80 | established calculation | `constraints/one-loop-gravity.md` | 5 file(s) |
 | `planck-length`: Planck length | 1.616255e-35 m | CODATA 2018 | `qg/constants.py` | 7 file(s) |
 | `sen-c-local-pure-gravity`: Sen's local coefficient C_local for pure gravity in four dimensions (212/45); the Schwarzschild entropy's ln a coefficient is C_local - k by ensemble | 212 /45 | reviewed (Sen 2012, arXiv:1205.0971, Eq. 1.2) | `sources/notes/1205.0971.md` | 10 file(s) |
-| `short-range-lambda`: Largest range of a gravitational-strength Yukawa force allowed (|alpha| = 1) | 38.6 µm | measurement, 95% confidence | `constraints/inverse-square-short-range.md` | 5 file(s) |
+| `short-range-lambda`: Largest range of a gravitational-strength Yukawa force allowed (|alpha| = 1) | 38.6 µm | measurement, 95% confidence | `constraints/inverse-square-short-range.md` | 6 file(s) |
 | `sm-weyl-weight`: Weyl-squared weight N2 = Ns + 3 Nw + 12 Nv of the Standard Model (283) and with three right-handed neutrinos (292) | 283, 292 | computed (qg.fields.n2, tested) | `qg/fields.py` | 1 file(s) |
 | `tensor-to-scalar-bound`: Upper bound on the tensor-to-scalar ratio r at 0.05/Mpc | 0.036, 0.032, 0.034 | measurement, 95% confidence (BICEP/Keck 2021; with Planck PR4 and BAO 2022; with SPT and ACT 2025) | `constraints/tensor-modes.md` | 20 file(s) |
 | `two-loop-coefficient`: Two-loop counterterm coefficient of pure gravity (Goroff-Sagnotti, van de Ven) | 209 /1440 or /2880, by normalisation | established calculation | `constraints/two-loop-divergence.md` | 7 file(s) |
