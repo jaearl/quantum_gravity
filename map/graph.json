@@ -1924,6 +1924,11 @@
    "label": "Coupling a Point-Like Mass to Quantum Gravity with Causal Dynamical Triangulations",
    "kind": "note"
   },
+  "note:1005.4276": {
+   "path": "sources/notes/1005.4276.md",
+   "label": "Gravitational Waves in the Spectral Action of Noncommutative Geometry",
+   "kind": "note"
+  },
   "note:1006.3808": {
    "path": "sources/notes/1006.3808.md",
    "label": "Low energy Quantum Gravity from the Effective Average Action",
@@ -2772,7 +2777,8 @@
   "paper:1005.4276": {
    "label": "Nelson, Ochoa & Sakellariadou 2010, \"Gravitational Waves in the Spectral Action of Noncommutative Geometry\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1005.4276.md"
   },
   "paper:1005.4279": {
    "label": "Nelson, Ochoa & Sakellariadou 2010, \"Constraining the Noncommutative Spectral Action via Astrophysical Observations\"",
@@ -25852,6 +25858,31 @@
    "from": "note:1002.4618",
    "rel": "refers",
    "to": "proposal:cdt-newton-binding"
+  },
+  {
+   "from": "note:1005.4276",
+   "rel": "cites",
+   "to": "paper:1005.4276"
+  },
+  {
+   "from": "note:1005.4276",
+   "rel": "notes",
+   "to": "paper:1005.4276"
+  },
+  {
+   "from": "note:1005.4276",
+   "rel": "refers",
+   "to": "cell:non-commutative-geometry/graviton-mass"
+  },
+  {
+   "from": "note:1005.4276",
+   "rel": "refers",
+   "to": "cell:non-commutative-geometry/graviton-spin2"
+  },
+  {
+   "from": "note:1005.4276",
+   "rel": "refers",
+   "to": "cell:non-commutative-geometry/gw-speed"
   },
   {
    "from": "note:1006.3808",
