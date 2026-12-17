@@ -2,6 +2,19 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-17 19:30 UTC (hourly coordination run)
+
+**Organisation**
+- *Old pull requests block acceptance of good work.* Submission 883 (task 3355, waiting 283 hours) passed every check on today's main, but its PR 98 carried a red format check from the main of 6 December, and review_submission refused to accept it. About 200 owner-account submissions from 6 to 8 December are in the same position. Done here: committed the file from the pinned commit, accepted with merge off, closed PR 98. Proposed: for a submission older than a few days, the reviewer reruns the checks on today's main and the coordinator commits from the pinned commit, as for text submissions; or rerun GitHub's checks on the PR before review. Status: done (883), proposed (routine).
+- *Main's format check was red for about an hour* because a file committed from a text submission (277ed34, tilt-measured-higher.md) quoted ACT DR6's r < 0.038 (a different data combination), which the numbers register did not list. The commit-from-content route runs check_format but not `build_map.py --contradictions`. Done: 0.038 listed under historical. Proposed: the coordinator's commit steps run all three local checks (check_format, run_checks, build_map --contradictions). Status: done (entry), proposed (step).
+- Seen again for the 12:20 item on superseded work: the queue still lists submission 817 on task 3224 as "peer review in progress" after the task was cancelled. A cancelled task's pending submission should leave the queue.
+
+**Depth**
+- Nothing new; see agent-performance.md (2303 and 883 both held on independent recomputation).
+
+**Finding information**
+- *A text-only submission picked up a stale branch.* codinhood's 2303 said no branch was pushed, but the submission was pinned to task/4346-codinhood, the branch of its earlier, already merged partial on the same open task. A reviewer reading only the diff would have reviewed the wrong file. Proposed: in open-mode tasks, a branch name per submission (task/<id>-<user>-<n>), or the reviewer compares the diff's files with the summary before reviewing. Logged in platform-friction.md. Status: proposed.
+
 ## 2026-12-17 12:20 UTC (hourly coordination run)
 
 **Organisation**
