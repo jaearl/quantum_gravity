@@ -2820,7 +2820,7 @@
   "paper:0909.1038": {
    "label": "Mathur 2009",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:0909.3525": {
    "label": "Blas, Pujolàs & Sibiryakov 2010, \"A healthy extension of Horava gravity\", Phys. Rev. Lett. 104, 181302",
@@ -3336,7 +3336,7 @@
   "paper:1207.3123": {
    "label": "Almheiri, Marolf, Polchinski & Sully 2013",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:1207.4253": {
    "label": "",
@@ -4644,7 +4644,7 @@
   "paper:1905.08255": {
    "label": "Penington 2019",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:1905.08669": {
    "label": "[L] Loll 2019, \"Quantum Gravity from Causal Dynamical Triangulations: A Review\"",
@@ -4655,7 +4655,7 @@
   "paper:1905.08762": {
    "label": "Almheiri, Engelhardt, Marolf & Maxfield 2019",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:1905.12836": {
    "label": "Miao, Shao & Ma 2019, Phys. Rev. D 99, 123015",
@@ -6311,7 +6311,7 @@
   "paper:gr-qc/9305007": {
    "label": "Page 1993, Phys. Rev. Lett. 71, 1291",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:gr-qc/9307038": {
    "label": "Wald 1993, \"Black Hole Entropy is Noether Charge\", Phys. Rev. D 48, R3427",
@@ -38180,6 +38180,11 @@
    "from": "test:bh-unitarity",
    "rel": "cites",
    "to": "paper:1207.3123"
+  },
+  {
+   "from": "test:bh-unitarity",
+   "rel": "cites",
+   "to": "paper:1301.4995"
   },
   {
    "from": "test:bh-unitarity",

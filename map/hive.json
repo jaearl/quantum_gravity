@@ -3325,7 +3325,7 @@
    "id": "paper:0909.1038",
    "label": "Mathur 2009",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:0909.3525",
@@ -3941,7 +3941,7 @@
    "id": "paper:1207.3123",
    "label": "Almheiri, Marolf, Polchinski & Sully 2013",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:1207.4253",
@@ -5508,7 +5508,7 @@
    "id": "paper:1905.08255",
    "label": "Penington 2019",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:1905.08669",
@@ -5521,7 +5521,7 @@
    "id": "paper:1905.08762",
    "label": "Almheiri, Engelhardt, Marolf & Maxfield 2019",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:1905.12836",
@@ -7505,7 +7505,7 @@
    "id": "paper:gr-qc/9305007",
    "label": "Page 1993, Phys. Rev. Lett. 71, 1291",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:gr-qc/9307038",
@@ -40204,6 +40204,11 @@
    "from": "test:bh-unitarity",
    "rel": "cites",
    "to": "paper:1207.3123"
+  },
+  {
+   "from": "test:bh-unitarity",
+   "rel": "cites",
+   "to": "paper:1301.4995"
   },
   {
    "from": "test:bh-unitarity",
