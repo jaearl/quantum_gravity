@@ -1824,6 +1824,11 @@
    "label": "The dimensionally reduced island Page curve holds the temperature fixed: its Page time 3 − 2√2 of its end time is not a four-dimensional number",
    "kind": "file"
   },
+  "file:problems/page-curve/partial/hair-amplitudes-size.md": {
+   "path": "problems/page-curve/partial/hair-amplitudes-size.md",
+   "label": "How large is quantum hair in the Hawking amplitudes?",
+   "kind": "file"
+  },
   "file:problems/page-curve/partial/islands-in-the-stream-greybody.md": {
    "path": "problems/page-curve/partial/islands-in-the-stream-greybody.md",
    "label": "The islands-in-the-stream Page curve with a greybody factor: Page's rule with β = ξ, and the printed s-wave coefficients are off by 4π in frequency",
@@ -4975,6 +4980,11 @@
    "opened": true,
    "note": "sources/notes/1909.08620.md"
   },
+  "paper:1909.13277": {
+   "label": "X. Calmet, R. Casadio & F. Kuipers, \"Quantum gravitational corrections to a star metric and the black hole limit\", Phys. Rev. D 100 (2019) 086010",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1911.00529": {
    "label": "Casini, Huerta, Magán & Pontello 2019, \"On the logarithmic coefficient of the entanglement entropy of a Maxwell field\", Phys. Rev. D 101, 065020",
    "kind": "paper",
@@ -5346,9 +5356,9 @@
    "opened": false
   },
   "paper:2110.09386": {
-   "label": "Calmet, Casadio, Hsu & Kuipers 2022, \"Quantum Hair from Gravity\"",
+   "label": "X. Calmet, R. Casadio, S. D. H. Hsu & F. Kuipers, \"Quantum hair from gravity\", Phys. Rev. Lett. 128 (2022) 111301",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:2110.10670": {
    "label": "Han, Huang, Liu & Qu 2021",
@@ -5589,6 +5599,11 @@
   },
   "paper:2302.04272": {
    "label": "Platania 2023, \"Black Holes in Asymptotically Safe Gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:2303.00310": {
+   "label": "X. Calmet, S. D. H. Hsu & M. Sebastianutti, \"Quantum gravitational corrections to particle creation by black holes\", Phys. Lett. B 841 (2023) 137820",
    "kind": "paper",
    "opened": true
   },
@@ -5963,7 +5978,7 @@
    "opened": false
   },
   "paper:2412.07807": {
-   "label": "Calmet & Hsu 2024, \"Black Hole Information, Replica Wormholes, and Macroscopic Entanglement\"",
+   "label": "X. Calmet & S. D. H. Hsu, \"Black hole information, replica wormholes, and macroscopic entanglement\"",
    "kind": "paper",
    "opened": true
   },
@@ -26678,6 +26693,26 @@
    "from": "file:problems/page-curve/partial/dreh-island-fixed-temperature.md",
    "rel": "cites",
    "to": "paper:2507.17855"
+  },
+  {
+   "from": "file:problems/page-curve/partial/hair-amplitudes-size.md",
+   "rel": "cites",
+   "to": "paper:1909.13277"
+  },
+  {
+   "from": "file:problems/page-curve/partial/hair-amplitudes-size.md",
+   "rel": "cites",
+   "to": "paper:2110.09386"
+  },
+  {
+   "from": "file:problems/page-curve/partial/hair-amplitudes-size.md",
+   "rel": "cites",
+   "to": "paper:2303.00310"
+  },
+  {
+   "from": "file:problems/page-curve/partial/hair-amplitudes-size.md",
+   "rel": "cites",
+   "to": "paper:2412.07807"
   },
   {
    "from": "file:problems/page-curve/partial/islands-in-the-stream-greybody.md",
