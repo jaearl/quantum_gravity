@@ -31,7 +31,7 @@ This is the first black-hole number on which the framework's two ways of meeting
 
 ## Calculation
 
-**Step 1: the logarithm from the framework's own rule.** On a hole of size a the proper-time integral is cut below by ℓ² (rule 2) and above by the size of the geometry, s ≈ a², beyond which the expansion in s fails and the non-zero modes are damped [1, Sec. 2.2]. The s⁰ term gives
+**Step 1: the logarithm from the framework's own rule.** On a hole of size a the proper-time integral is cut below by ℓ² (rule 2) and above at s of order a² (in Sen's treatment by subtracting a reference hole of fixed size, so that s/a² stays small and the small-s expansion applies) [1, Sec. 2.3, Eq. 2.19]. The s⁰ term gives
 
 $$\ln Z \supset \tfrac12\int_{\ell^2}^{a^2}\frac{ds}{s}\;\sum_i w_i\!\int\! d^4x\sqrt{g}\,K_0^{(i)} = C\,\ln\frac{a}{\ell},\qquad C=\sum_i w_i\!\int\! d^4x\sqrt g\,K_0^{(i)},$$
 

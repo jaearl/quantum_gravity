@@ -14,14 +14,14 @@ Loop quantum gravity counts horizon states directly: the horizon degrees of free
 6. Ghosh & Perez 2011, "Black hole entropy and isolated horizons thermodynamics", arXiv:1107.1320v3. **Abstract opened.**
 7. Frodden, Geiller, Noui & Perez 2014, "Black Hole Entropy from complex Ashtekar variables", arXiv:1212.4060v2. **Abstract opened.**
 8. Jacobson 2007, "Renormalization and black hole entropy in Loop Quantum Gravity", arXiv:0707.4026v2. **Abstract opened.**
-9. Sen 2012, "Logarithmic Corrections to Schwarzschild and Other Non-extremal Black Hole Entropy", arXiv:1205.0971, abstract and Sec. 1. **Opened** in part.
+9. Sen 2012, "Logarithmic Corrections to Schwarzschild and Other Non-extremal Black Hole Entropy", arXiv:1205.0971, abstract, Sec. 1 and Sec. 4. **Opened** in part.
 10. Agulló, Barbero, Borja, Díaz-Polo & Villaseñor 2009, "The combinatorics of the SU(2) black hole entropy in loop quantum gravity", arXiv:0906.4529v3, Eq. 9 and the text after it. **Opened** in part.
 11. Rovelli 2010, "Loop quantum gravity: the first twenty five years", arXiv:1012.4707v5, Sec. V B. Review. **Opened** in part.
 
 ## Special cases and limits
 - **Which black holes:** [1] covers large non-rotating holes, and with the same γ those carrying electric or dilatonic charge, not necessarily near extremal. No derivation for Kerr was opened here.
 - **Value of γ:** [2] reports that the earlier count underestimated the states, because spins above ½ are not negligible, which changed the required γ. [3] gives the corrected value above.
-- **Logarithmic term:** published values differ. [3] finds −½ ln A; [5] finds −3/2 ln A in an SU(2) Chern–Simons treatment. [4] reports a logarithmic term (coefficient not in the abstract).
+- **Logarithmic term:** [3] finds −½ ln A; [5] finds −3/2 ln A in an SU(2) Chern–Simons treatment. [9, Sec. 4] attributes the difference to the ensemble counted (J₃ = 0 against rotation singlets) and finds the two consistent with each other (source check, task 3578). [4] reports a logarithmic term (coefficient not in the abstract).
 - **Without fixing γ:** [6] reports agreement with Hawking's semiclassical analysis for all values of γ, using an energy defined for local observers. [7] finds exp(A/4l_P²) states after continuing γ to ±i, in the large-spin limit.
 
 ## Disputes

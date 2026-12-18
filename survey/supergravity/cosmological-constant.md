@@ -3,7 +3,7 @@
 - verdict: contested
 
 ## Basis
-**Unbroken supersymmetry doesn't help directly.** With equal bosons and fermions the one-loop contribution to the cosmological constant cancels [1, footnote 6]. Nature breaks supersymmetry, and the cancellation goes with it (judgment). I found no mechanism in the papers read that fixes the measured value.
+**Unbroken supersymmetry doesn't help directly.** With equal numbers of bosonic and fermionic degrees of freedom there is no one-loop renormalisation of the cosmological constant [1, footnote 6, a remark about the leading divergence]. Nature breaks supersymmetry, and the cancellation goes with it (judgment). I found no mechanism in the papers read that fixes the measured value.
 
 **Can de Sitter with small Λ exist?**
 - **N = 8, 4, 2 gauged theories:** all the de Sitter extrema studied in [2] are unstable saddle points, with tachyonic mass² = −6H² and potentials unbounded below in all models analysed. They can still describe present acceleration, but then have a limited lifetime [3]: the universe eventually collapses, in a time comparable to its present age in these models.

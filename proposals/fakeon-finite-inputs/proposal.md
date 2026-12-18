@@ -47,7 +47,7 @@ assert len(["M_Pl", "Lambda", "m_phi", "m_chi"]) == 4
 
 ## What it has been checked against
 - `scorecard/two-loop-divergence.md` and `one-loop-gravity.md`: same power counting; the one-loop counterterms found there are of the action's form.
-- [2]'s one-loop renormalisation, done under the rule with arbitrary gauge parameter: counterterms of the action's form (its Eqs. 3.12, 3.13).
+- [2]'s one-loop renormalisation, with arbitrary gauge parameters; by [1] it is the same with the rule (its Eqs. 3.12, 3.13). [2] does not recompute it with the rule (source check, task 3602).
 - Not checked: any two-loop counterterm; Step 2 beyond one loop.
 
 ## Requirements it meets
