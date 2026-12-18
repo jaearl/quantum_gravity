@@ -2648,6 +2648,12 @@
    "kind": "note"
   },
   {
+   "id": "note:1403.4226",
+   "path": "sources/notes/1403.4226.md",
+   "label": "Agravity",
+   "kind": "note"
+  },
+  {
    "id": "note:1404.4537",
    "path": "sources/notes/1404.4537.md",
    "label": "En route to Background Independence: Broken split-symmetry, and how to restore it with bi-metric average actions",
@@ -2720,6 +2726,12 @@
    "kind": "note"
   },
   {
+   "id": "note:1906.09583",
+   "path": "sources/notes/1906.09583.md",
+   "label": "Spectral Noncommutative Geometry, Standard Model and all that",
+   "kind": "note"
+  },
+  {
    "id": "note:1909.08620",
    "path": "sources/notes/1909.08620.md",
    "label": "Horizon Molecules in Causal Set Theory",
@@ -2738,9 +2750,27 @@
    "kind": "note"
   },
   {
+   "id": "note:2005.00883",
+   "path": "sources/notes/2005.00883.md",
+   "label": "Manifestly Gauge-Invariant Cosmological Perturbation Theory from Full Loop Quantum Gravity",
+   "kind": "note"
+  },
+  {
    "id": "note:2102.04492",
    "path": "sources/notes/2102.04492.md",
    "label": "Newtonian Binding from Lattice Quantum Gravity",
+   "kind": "note"
+  },
+  {
+   "id": "note:2103.00929",
+   "path": "sources/notes/2103.00929.md",
+   "label": "The relation between general relativity and a class of Hořava gravity theories",
+   "kind": "note"
+  },
+  {
+   "id": "note:2111.04750",
+   "path": "sources/notes/2111.04750.md",
+   "label": "String gravity in D = 4",
    "kind": "note"
   },
   {
@@ -2834,6 +2864,12 @@
    "kind": "note"
   },
   {
+   "id": "note:hep-ph_9710562",
+   "path": "sources/notes/hep-ph_9710562.md",
+   "label": "Phenomenology of Antigravity in N = 2, 8 Supergravity",
+   "kind": "note"
+  },
+  {
    "id": "note:hep-th_0008089",
    "path": "sources/notes/hep-th_0008089.md",
    "label": "Perturbative Noncommutative Quantum Gravity",
@@ -2879,6 +2915,18 @@
    "id": "note:hep-th_9602043",
    "path": "sources/notes/hep-th_9602043.md",
    "label": "D-brane Approach to Black Hole Quantum Mechanics",
+   "kind": "note"
+  },
+  {
+   "id": "note:hep-th_9602136",
+   "path": "sources/notes/hep-th_9602136.md",
+   "label": "Supersymmetry and Attractors",
+   "kind": "note"
+  },
+  {
+   "id": "note:hep-th_9606001",
+   "path": "sources/notes/hep-th_9606001.md",
+   "label": "The Spectral Action Principle",
    "kind": "note"
   },
   {
@@ -4376,9 +4424,10 @@
   },
   {
    "id": "paper:1403.4226",
-   "label": "Salvio & Strumia 2014, \"Agravity\"",
+   "label": "Salvio & Strumia 2014, \"Agravity\", JHEP 06 (2014) 080",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1403.4226.md"
   },
   {
    "id": "paper:1403.7377",
@@ -5692,7 +5741,8 @@
    "id": "paper:1906.09583",
    "label": "Devastato, Kurkov & Lizzi 2019, \"Spectral Noncommutative Geometry, Standard Model and all that\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1906.09583.md"
   },
   {
    "id": "paper:1907.00993",
@@ -5875,7 +5925,8 @@
    "id": "paper:2005.00883",
    "label": "Han, Li & Liu 2020, \"Manifestly Gauge-Invariant Cosmological Perturbation Theory from Full Loop Quantum Gravity\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/2005.00883.md"
   },
   {
    "id": "paper:2005.02086",
@@ -6068,7 +6119,8 @@
    "id": "paper:2103.00929",
    "label": "Franchini, Herrero-Valea & Barausse 2021, \"The relation between general relativity and a class of Hořava gravity theories\", Phys. Rev. D 103, 084012",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/2103.00929.md"
   },
   {
    "id": "paper:2103.09913",
@@ -6230,7 +6282,8 @@
    "id": "paper:2111.04750",
    "label": "Cano & Ruipérez 2021, \"String gravity in D = 4\", Phys. Rev. D 105, 044022",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/2111.04750.md"
   },
   {
    "id": "paper:2111.05659",
@@ -7841,7 +7894,8 @@
    "id": "paper:hep-ph/9710562",
    "label": "Bellucci 1997, \"Phenomenology of Antigravity in N = 2, 8 Supergravity\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/hep-ph_9710562.md"
   },
   {
    "id": "paper:hep-ph/9802238",
@@ -8233,7 +8287,8 @@
    "id": "paper:hep-th/9602136",
    "label": "Ferrara & Kallosh 1996, \"Supersymmetry and Attractors\"",
    "kind": "paper",
-   "opened": false
+   "opened": true,
+   "note": "sources/notes/hep-th_9602136.md"
   },
   {
    "id": "paper:hep-th/9605030",
@@ -8245,7 +8300,8 @@
    "id": "paper:hep-th/9606001",
    "label": "Chamseddine & Connes 1996, \"The Spectral Action Principle\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/hep-th_9606001.md"
   },
   {
    "id": "paper:hep-th/9606185",
@@ -30476,6 +30532,51 @@
    "to": "paper:1403.1622"
   },
   {
+   "from": "note:1403.4226",
+   "rel": "cites",
+   "to": "paper:1403.4226"
+  },
+  {
+   "from": "note:1403.4226",
+   "rel": "notes",
+   "to": "paper:1403.4226"
+  },
+  {
+   "from": "note:1403.4226",
+   "rel": "refers",
+   "to": "attack:zero-action-gravity/codinhood-6"
+  },
+  {
+   "from": "note:1403.4226",
+   "rel": "refers",
+   "to": "file:proposals/quadratic-gravity-fakeon/requirements.md"
+  },
+  {
+   "from": "note:1403.4226",
+   "rel": "refers",
+   "to": "proposal:fakeon-content-cost"
+  },
+  {
+   "from": "note:1403.4226",
+   "rel": "refers",
+   "to": "proposal:form-factor-matter-loops"
+  },
+  {
+   "from": "note:1403.4226",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "note:1403.4226",
+   "rel": "refers",
+   "to": "scorecard:quadratic-gravity-fakeon/inverse-square-short-range"
+  },
+  {
+   "from": "note:1403.4226",
+   "rel": "refers",
+   "to": "scorecard:quadratic-gravity-fakeon/one-loop-gravity"
+  },
+  {
    "from": "note:1404.4537",
    "rel": "cites",
    "to": "paper:1404.4537"
@@ -30831,6 +30932,36 @@
    "to": "proposal:cdt-newton-binding"
   },
   {
+   "from": "note:1906.09583",
+   "rel": "cites",
+   "to": "paper:1906.09583"
+  },
+  {
+   "from": "note:1906.09583",
+   "rel": "mentions",
+   "to": "paper:1312.2235"
+  },
+  {
+   "from": "note:1906.09583",
+   "rel": "notes",
+   "to": "paper:1906.09583"
+  },
+  {
+   "from": "note:1906.09583",
+   "rel": "refers",
+   "to": "cell:non-commutative-geometry/gr-limit"
+  },
+  {
+   "from": "note:1906.09583",
+   "rel": "refers",
+   "to": "cell:non-commutative-geometry/one-loop-gravity"
+  },
+  {
+   "from": "note:1906.09583",
+   "rel": "refers",
+   "to": "cell:non-commutative-geometry/two-loop-divergence"
+  },
+  {
    "from": "note:1909.08620",
    "rel": "cites",
    "to": "paper:1909.08620"
@@ -30916,6 +31047,36 @@
    "to": "proposal:ww-asymptotic-safety"
   },
   {
+   "from": "note:2005.00883",
+   "rel": "cites",
+   "to": "paper:2002.00834"
+  },
+  {
+   "from": "note:2005.00883",
+   "rel": "cites",
+   "to": "paper:2005.00883"
+  },
+  {
+   "from": "note:2005.00883",
+   "rel": "notes",
+   "to": "paper:2005.00883"
+  },
+  {
+   "from": "note:2005.00883",
+   "rel": "refers",
+   "to": "cell:loop-quantum-gravity/graviton-mass"
+  },
+  {
+   "from": "note:2005.00883",
+   "rel": "refers",
+   "to": "cell:loop-quantum-gravity/gw-speed"
+  },
+  {
+   "from": "note:2005.00883",
+   "rel": "refers",
+   "to": "cell:loop-quantum-gravity/tensor-modes"
+  },
+  {
    "from": "note:2102.04492",
    "rel": "cites",
    "to": "paper:2102.04492"
@@ -30949,6 +31110,61 @@
    "from": "note:2102.04492",
    "rel": "refers",
    "to": "proposal:cdt-spherical-force"
+  },
+  {
+   "from": "note:2103.00929",
+   "rel": "cites",
+   "to": "paper:2103.00929"
+  },
+  {
+   "from": "note:2103.00929",
+   "rel": "notes",
+   "to": "paper:2103.00929"
+  },
+  {
+   "from": "note:2103.00929",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/gr-limit"
+  },
+  {
+   "from": "note:2103.00929",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/gw-speed"
+  },
+  {
+   "from": "note:2103.00929",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/kerr-ringdown"
+  },
+  {
+   "from": "note:2103.00929",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/newton-quantum-correction"
+  },
+  {
+   "from": "note:2111.04750",
+   "rel": "cites",
+   "to": "paper:2111.04750"
+  },
+  {
+   "from": "note:2111.04750",
+   "rel": "notes",
+   "to": "paper:2111.04750"
+  },
+  {
+   "from": "note:2111.04750",
+   "rel": "refers",
+   "to": "cell:string-theory/gr-limit"
+  },
+  {
+   "from": "note:2111.04750",
+   "rel": "refers",
+   "to": "cell:string-theory/gw-speed"
+  },
+  {
+   "from": "note:2111.04750",
+   "rel": "refers",
+   "to": "cell:string-theory/kerr-ringdown"
   },
   {
    "from": "note:2206.06762",
@@ -31346,6 +31562,36 @@
    "to": "cell:string-theory/inverse-square-short-range"
   },
   {
+   "from": "note:hep-ph_9710562",
+   "rel": "cites",
+   "to": "paper:hep-ph/9710562"
+  },
+  {
+   "from": "note:hep-ph_9710562",
+   "rel": "mentions",
+   "to": "paper:hep-ph/9605443"
+  },
+  {
+   "from": "note:hep-ph_9710562",
+   "rel": "notes",
+   "to": "paper:hep-ph/9710562"
+  },
+  {
+   "from": "note:hep-ph_9710562",
+   "rel": "refers",
+   "to": "cell:supergravity/equivalence-principle"
+  },
+  {
+   "from": "note:hep-ph_9710562",
+   "rel": "refers",
+   "to": "cell:supergravity/gr-limit"
+  },
+  {
+   "from": "note:hep-ph_9710562",
+   "rel": "refers",
+   "to": "cell:supergravity/inverse-square-short-range"
+  },
+  {
    "from": "note:hep-th_0008089",
    "rel": "cites",
    "to": "paper:hep-th/0008089"
@@ -31529,6 +31775,51 @@
    "from": "note:hep-th_9602043",
    "rel": "refers",
    "to": "cell:string-theory/hawking-temperature"
+  },
+  {
+   "from": "note:hep-th_9602136",
+   "rel": "cites",
+   "to": "paper:hep-th/9602136"
+  },
+  {
+   "from": "note:hep-th_9602136",
+   "rel": "notes",
+   "to": "paper:hep-th/9602136"
+  },
+  {
+   "from": "note:hep-th_9602136",
+   "rel": "refers",
+   "to": "cell:supergravity/bh-entropy"
+  },
+  {
+   "from": "note:hep-th_9602136",
+   "rel": "refers",
+   "to": "cell:supergravity/entropy-bounds"
+  },
+  {
+   "from": "note:hep-th_9606001",
+   "rel": "cites",
+   "to": "paper:hep-th/9606001"
+  },
+  {
+   "from": "note:hep-th_9606001",
+   "rel": "notes",
+   "to": "paper:hep-th/9606001"
+  },
+  {
+   "from": "note:hep-th_9606001",
+   "rel": "refers",
+   "to": "cell:non-commutative-geometry/one-loop-gravity"
+  },
+  {
+   "from": "note:hep-th_9606001",
+   "rel": "refers",
+   "to": "cell:non-commutative-geometry/two-loop-divergence"
+  },
+  {
+   "from": "note:hep-th_9606001",
+   "rel": "refers",
+   "to": "cell:non-commutative-geometry/weinberg-witten"
   },
   {
    "from": "number:double-pulsar-ratio",
