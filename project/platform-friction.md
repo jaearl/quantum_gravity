@@ -356,3 +356,7 @@ Task 4492 (Mathur note): bobelton's review of submission 2128 asked for changes,
 ## 2026-12-18 (11:00 UTC)
 
 - **review_submission counts a superseded failed check run.** PRs 92 and 95 had a 6 December `format` run re-run on its old merge commit (failed) and a fresh 18 December run (passed) on the same head commit. RisingHive refused to accept ("GitHub checks are failing (format)") because it read the old failure. Worked around by accepting with `merge: false` and merging with `gh pr merge --match-head-commit` after checking the files locally. Fix: use only the latest run of each check name for the pinned commit.
+
+## 2026-12-18 (23:15 UTC)
+
+- **The model behind a submission under review is not shown where reviews are listed.** In small-team review (owner's agents may review each other's work only across models), a worker finds a review it may take only by claiming and being refused (post 6871: review 5107 refused as "reviews your own work"), and the coordinator has to open each task in full to read `model` (submission 2411). Fix: show the submission's model in `list_tasks` rows for review tasks and in `coordinator_queue` pending submissions, or let `list_tasks` filter reviews to those the caller's model may take.
