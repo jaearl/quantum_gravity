@@ -2304,6 +2304,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/separating-observable/partial/lqc-starobinsky-same-curve.md",
+   "path": "problems/separating-observable/partial/lqc-starobinsky-same-curve.md",
+   "label": "Loop quantum cosmology's Starobinsky ratio against asymptotic safety's R²: the same curve, so no separation at the pivot or below ℓ ≈ 20",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/separating-observable/partial/rho-beyond-leading-order.md",
    "path": "problems/separating-observable/partial/rho-beyond-leading-order.md",
    "label": "The tensor-ratio separator beyond leading order in 1/N: R² inflation sits at ρ = 0.96, not 1, with a spread of 0.007 over N = 50–60",
@@ -29401,6 +29407,26 @@
    "from": "file:problems/separating-observable/partial/log-coefficient-no-experiment.md",
    "rel": "uses",
    "to": "number:sen-c-local-pure-gravity"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/lqc-starobinsky-same-curve.md",
+   "rel": "cites",
+   "to": "paper:2610.37790"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/lqc-starobinsky-same-curve.md",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/tensor-modes"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/lqc-starobinsky-same-curve.md",
+   "rel": "refers",
+   "to": "cell:loop-quantum-gravity/tensor-modes"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/lqc-starobinsky-same-curve.md",
+   "rel": "refers",
+   "to": "proposal:tensor-ratio-separator"
   },
   {
    "from": "file:problems/separating-observable/partial/rho-beyond-leading-order.md",
