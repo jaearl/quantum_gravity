@@ -3,7 +3,7 @@
 - verdict: partial
 
 ## Basis
-For near-extremal black holes made of D-branes, in five dimensions with three charges and in four dimensions with four charges, the emission calculated in string theory agrees with Hawking's: the temperature and rate [1], the low-energy emission rate of scalars [2], and the frequency-dependent greybody factors [3; [9] for D = 4]. The entry counts results for special black holes as partial. I found no string calculation of the radiation of a large Schwarzschild or Kerr black hole in four dimensions.
+For near-extremal black holes made of D-branes, in five dimensions with three charges and in four dimensions with four charges, the emission calculated in string theory agrees with Hawking's: the temperature and the thermal form of the rate, proportional to the area, with its coefficient left uncomputed [1, Sec. 4], the low-energy emission rate of scalars [2], and the frequency-dependent greybody factors [3; [9] for D = 4]. The entry counts results for special black holes as partial. I found no string calculation of the radiation of a large Schwarzschild or Kerr black hole in four dimensions.
 
 ## Sources
 1. Callan & Maldacena 1996, "D-Brane Approach to Black Hole Quantum Mechanics", arXiv:hep-th/9602043v2. **Abstract opened.**
