@@ -111,5 +111,5 @@ Derived: S1's reduction, S2, S3. From [1]: Eq. 9 and the action. Argued: predict
 
 ## Sources
 1. Conroy, Mazumdar & Teimouri 2015, "Wald's gravitational entropy for ghost-free, infinite derivative theories of Gravity", arXiv:1503.05568. **Opened** (ar5iv), whole text.
-2. Biswas, Gerwick, Koivisto & Mazumdar 2012, arXiv:1110.5249. **Opened** for the proposal; the choice F₃ = 0 is from memory of it, not reread.
+2. Biswas, Gerwick, Koivisto & Mazumdar 2012, arXiv:1110.5249. **Opened** for the proposal; appendix Eqs. 27–33 reread (source check 3605): the paper does not set F₃ = 0.
 3. `proposals/entire-form-factor-gravity/proposal.md`, `requirements.md`; `proposals/form-factor-matter-loops/proposal.md` (commit 6d60a06). Disclosure: I wrote all three. The project checker was not run.

@@ -17,7 +17,7 @@ For the Litim shape r = (1 − z)θ(1 − z) the integral is −1/3, giving −k
 The condition is a property of the regulator, not a check on a truncation.
 
 ## 2. The condition that can fail is already published
-A truncated flow does not obey the split identity, so its endpoint Γ₀ need not depend on ḡ + h alone even though the regulator term has gone. That is Becker & Reuter's subject [2]. In a bi-metric Einstein–Hilbert truncation they ask whether split symmetry at k = 0 "can be realized by a judicious choice of the trajectory's 'initial' conditions" [2, Sec. 5]. Their answer: "there exists a subset of RG trajectories which are both asymptotically safe and split-symmetry restoring" [2, abstract]. Generic trajectories of the background couplings run to (3π/5, −2/5), not to zero [2, Sec. 5.3, Eq. 5.14]; the restoring one is picked by a final condition at k = 0. So the condition "a truncation can fail" exists, has been tested, and is failed by generic trajectories of that truncation. It was stated as background independence, without the theorem.
+A truncated flow does not obey the split identity, so its endpoint Γ₀ need not depend on ḡ + h alone even though the regulator term has gone. That is Becker & Reuter's subject [2]. In a bi-metric Einstein–Hilbert truncation they ask whether split symmetry at k = 0 "can be realized by a judicious choice of the trajectory's 'initial' conditions" [2, Sec. 5]. Their answer: "there exists a subset of RG trajectories which are both asymptotically safe and split-symmetry restoring" [2, abstract]. Exactly one choice of background couplings restores it: the trajectory whose dimensionless couplings reach (3π/5, −2/5) at k = 0, picked by a final condition [2, Sec. 5.4.3, Eqs. 5.25, 5.26, comments A and C]. Every other trajectory keeps 1/G^B ≠ 0 at k = 0. (Item (C) of Sec. 5.3 words this the other way round; Sec. 5.4.3 and Eq. 5.15 decide. Corrected after source check 3606.) So the condition "a truncation can fail" exists, has been tested, and is failed by generic trajectories of that truncation. It was stated as background independence, without the theorem.
 
 What remains new is one sentence: split-symmetry restoration at k = 0 is also what the Weinberg–Witten theorem requires of the natural stress tensor δΓ/δḡ. I found no paper that says this.
 
@@ -40,5 +40,5 @@ Needs a stated change, not dead. The argument that the escape is general relativ
 
 ## Sources
 1. Dietz & Morris 2015, arXiv:1502.07396v3, JHEP 04 (2015) 118, Sec. 1, Eq. 1.7. **Opened** in part (abstract, introduction).
-2. Becker & Reuter 2014, arXiv:1404.4537v2, abstract, Secs. 3–5.3, Eq. 5.14. **Opened** in part; Secs. 5.4 on not read.
+2. Becker & Reuter 2014, arXiv:1404.4537v2, abstract, Secs. 3–5.3, Eq. 5.14. **Opened** in part; Sec. 5.4.3 read in source check 3606.
 3. Basile, Knorr, Platania & Schiffer 2026, arXiv:2502.12290v3, SciPost Phys. 20, 027, footnotes 5 and 22. **Opened**; text read.
