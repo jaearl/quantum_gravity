@@ -1734,6 +1734,11 @@
    "label": "String theory's one Schwarzschild logarithm match is a matching condition, not a count",
    "kind": "file"
   },
+  "file:problems/log-correction/partial/supergravity-schwarzschild-logarithm.md": {
+   "path": "problems/log-correction/partial/supergravity-schwarzschild-logarithm.md",
+   "label": "Supergravity: the Schwarzschild logarithm for every N, and its tie to the counted BPS logarithm",
+   "kind": "file"
+  },
   "file:problems/n8-finiteness/partial/evanescent-ambiguity-at-seven-loops.md": {
    "path": "problems/n8-finiteness/partial/evanescent-ambiguity-at-seven-loops.md",
    "label": "The seven-loop N = 8 pole is free of the evanescent ambiguity that makes pure gravity's 209 scheme-dependent; the N = 4 four-loop precedent is not",
@@ -4595,7 +4600,7 @@
    "opened": true
   },
   "paper:1801.01926": {
-   "label": "Castro, Godet, Larsen & Zeng 2018",
+   "label": "Castro, Godet, Larsen & Zeng 2018, \"Logarithmic Corrections to Black Hole Entropy: the Non-BPS Branch\"",
    "kind": "paper",
    "opened": false
   },
@@ -26201,6 +26206,41 @@
   },
   {
    "from": "file:problems/log-correction/partial/string-correspondence-logarithm.md",
+   "rel": "uses",
+   "to": "number:sen-c-local-pure-gravity"
+  },
+  {
+   "from": "file:problems/log-correction/partial/supergravity-schwarzschild-logarithm.md",
+   "rel": "cites",
+   "to": "paper:1205.0971"
+  },
+  {
+   "from": "file:problems/log-correction/partial/supergravity-schwarzschild-logarithm.md",
+   "rel": "cites",
+   "to": "paper:1505.01156"
+  },
+  {
+   "from": "file:problems/log-correction/partial/supergravity-schwarzschild-logarithm.md",
+   "rel": "cites",
+   "to": "paper:1801.01926"
+  },
+  {
+   "from": "file:problems/log-correction/partial/supergravity-schwarzschild-logarithm.md",
+   "rel": "refers",
+   "to": "cell:supergravity/bh-entropy"
+  },
+  {
+   "from": "file:problems/log-correction/partial/supergravity-schwarzschild-logarithm.md",
+   "rel": "refers",
+   "to": "note:1205.0971"
+  },
+  {
+   "from": "file:problems/log-correction/partial/supergravity-schwarzschild-logarithm.md",
+   "rel": "refers",
+   "to": "note:1505.01156"
+  },
+  {
+   "from": "file:problems/log-correction/partial/supergravity-schwarzschild-logarithm.md",
    "rel": "uses",
    "to": "number:sen-c-local-pure-gravity"
   },
