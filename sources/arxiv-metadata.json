@@ -1632,6 +1632,13 @@
   ],
   "published": "2014-06-19"
  },
+ "1406.7304": {
+  "title": "Entanglement entropy and nonabelian gauge symmetry",
+  "authors": [
+   "William Donnelly"
+  ],
+  "published": "2014-06-27"
+ },
  "1407.3331": {
   "title": "Towards LHC Physics with Non-local Standard Model",
   "authors": [
@@ -1813,6 +1820,13 @@
   ],
   "published": "2015-02-03"
  },
+ "1502.03758": {
+  "title": "Newton constant, contact terms and entropy",
+  "authors": [
+   "Sergey N. Solodukhin"
+  ],
+  "published": "2015-02-12"
+ },
  "1502.04320": {
   "title": "Hypothesis on the Nature of Time",
   "authors": [
@@ -1946,6 +1960,14 @@
    "Yiwei Zhu"
   ],
   "published": "2015-06-15"
+ },
+ "1506.05792": {
+  "title": "Geometric entropy and edge modes of the electromagnetic field",
+  "authors": [
+   "William Donnelly",
+   "Aron C. Wall"
+  ],
+  "published": "2015-06-18"
  },
  "1506.08794": {
   "title": "No fermion doubling in quantum geometry",
@@ -2627,6 +2649,15 @@
    "Jean-Philippe Uzan"
   ],
   "published": "2017-12-01"
+ },
+ "1712.03338": {
+  "title": "Gauge and parametrization ambiguity in quantum gravity",
+  "authors": [
+   "Jeferson D. Gonçalves",
+   "Tibério de Paula Netto",
+   "Ilya L. Shapiro"
+  ],
+  "published": "2017-12-09"
  },
  "1712.04227": {
   "title": "On the Entanglement Entropy of Quantum Fields in Causal Sets",
@@ -7236,6 +7267,14 @@
    "X. Zuo"
   ],
   "published": "2024-02-08"
+ },
+ "2402.08713": {
+  "title": "Combination of measurements of the top quark mass from data collected by the ATLAS and CMS experiments at $\\sqrt{s}$ = 7 and 8 TeV",
+  "authors": [
+   "CMS Collaboration",
+   "ATLAS Collaboration"
+  ],
+  "published": "2024-02-13"
  },
  "2403.11864": {
   "title": "Symmetry-reduced Loop Quantum Gravity: Plane Waves, Flat Space and the Hamiltonian Constraint",
