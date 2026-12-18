@@ -5315,6 +5315,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:2109.13961": {
+   "label": "Carullo, Laghi, Johnson-McDaniel, Del Pozzo, Dias, Godazgar & Santos 2022, \"Constraints on Kerr-Newman black holes from merger-ringdown gravitational-wave obser",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:2109.15070": {
    "label": "McPeak 2020, \"Holography, Supergravity, and the Weak Gravity Conjecture\" (PhD thesis, University of Michigan)",
    "kind": "paper",
@@ -20398,6 +20403,11 @@
    "from": "cell:supergravity/kerr-ringdown",
    "rel": "cites",
    "to": "paper:2109.13949"
+  },
+  {
+   "from": "cell:supergravity/kerr-ringdown",
+   "rel": "cites",
+   "to": "paper:2109.13961"
   },
   {
    "from": "cell:supergravity/kerr-ringdown",
