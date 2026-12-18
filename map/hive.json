@@ -1998,6 +1998,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/page-curve/partial/islands-in-the-stream-greybody.md",
+   "path": "problems/page-curve/partial/islands-in-the-stream-greybody.md",
+   "label": "The islands-in-the-stream Page curve with a greybody factor: Page's rule with β = ξ, and the printed s-wave coefficients are off by 4π in frequency",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/page-curve/partial/islands-paper-beta-two.md",
    "path": "problems/page-curve/partial/islands-paper-beta-two.md",
    "label": "The four-dimensional island calculation has the one-dimensional emission in it: its Page time corresponds to β = 2, not Page's 1.4847",
@@ -5844,6 +5850,12 @@
    "opened": false
   },
   {
+   "id": "paper:2104.00052",
+   "label": "T. J. Hollowood, S. P. Kumar, A. Legramandi & N. Talwar 2021, \"Islands in the Stream of Hawking Radiation\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:2104.03957",
    "label": "Herrmann, Parra-Martinez, Ruf & Zeng 2021, \"Radiative Classical Gravitational Observables at O(G³) from Scattering Amplitudes\"",
    "kind": "paper",
@@ -5972,6 +5984,12 @@
   {
    "id": "paper:2110.14688",
    "label": "Barvinsky, Kurov & Sibiryakov 2021, \"Beta functions of (3+1)-dimensional projectable Hořava gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:2111.02248",
+   "label": "T. J. Hollowood, S. P. Kumar, A. Legramandi & N. Talwar 2022, \"Grey-body Factors, Irreversibility and Multiple Island Saddles\", JHEP 03 (2022) 110 (journal refe",
    "kind": "paper",
    "opened": true
   },
@@ -27509,6 +27527,21 @@
    "from": "file:problems/page-curve/partial/dreh-island-fixed-temperature.md",
    "rel": "cites",
    "to": "paper:2507.17855"
+  },
+  {
+   "from": "file:problems/page-curve/partial/islands-in-the-stream-greybody.md",
+   "rel": "cites",
+   "to": "paper:1301.4995"
+  },
+  {
+   "from": "file:problems/page-curve/partial/islands-in-the-stream-greybody.md",
+   "rel": "cites",
+   "to": "paper:2104.00052"
+  },
+  {
+   "from": "file:problems/page-curve/partial/islands-in-the-stream-greybody.md",
+   "rel": "cites",
+   "to": "paper:2111.02248"
   },
   {
    "from": "file:problems/page-curve/partial/islands-paper-beta-two.md",
