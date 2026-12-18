@@ -1555,6 +1555,11 @@
    "label": "Free particles give a positive \"binding energy\": the estimator on regular lattices and on two-dimensional causal triangulations",
    "kind": "file"
   },
+  "file:problems/cdt-two-mass-force/partial/matter-backreaction-in-2d-cdt.md": {
+   "path": "problems/cdt-two-mass-force/partial/matter-backreaction-in-2d-cdt.md",
+   "label": "Matter that changes two-dimensional causal triangulations: a global blob, never a local source",
+   "kind": "file"
+  },
   "file:problems/cdt-two-mass-force/partial/matter-backreaction-in-4d-cdt.md": {
    "path": "problems/cdt-two-mass-force/partial/matter-backreaction-in-4d-cdt.md",
    "label": "Four-dimensional CDT with matter: the one geometry-changing source is global, and its minisuperspace threshold does not depend on T while the data do",
@@ -3391,6 +3396,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1201.1590": {
+   "label": "J. Ambjørn, A. Görlich, J. Jurkiewicz, H.-G. Zhang, \"Pseudo-topological transitions in 2D gravity models coupled to massless scalar fields\", Nucl. Phys. B 863 (",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:1201.5366": {
    "label": "Z. Bern, J. J. M. Carrasco, L. J. Dixon, H. Johansson and R. Roiban, \"Simplifying Multiloop Integrands and Ultraviolet Divergences of Gauge Theory and Gravity A",
    "kind": "paper",
@@ -3900,6 +3910,16 @@
    "kind": "paper",
    "opened": true,
    "note": "sources/notes/1412.1895.md"
+  },
+  "paper:1412.3434": {
+   "label": "J. Ambjørn, A. Görlich, J. Jurkiewicz, H.-G. Zhang, \"The spectral dimension in 2D CDT gravity coupled to scalar fields\"",
+   "kind": "paper",
+   "opened": false
+  },
+  "paper:1412.3873": {
+   "label": "J. Ambjørn, A. Görlich, J. Jurkiewicz, H.-G. Zhang, \"A c=1 phase transition in two-dimensional CDT/Hořava-Lifshitz gravity?\"",
+   "kind": "paper",
+   "opened": false
   },
   "paper:1412.6021": {
    "label": "Burns & Pilaftsis 2015, \"Matter Quantum Corrections to the Graviton Self-Energy and the Newtonian Potential\"",
@@ -25003,6 +25023,21 @@
    "from": "file:problems/cdt-two-mass-force/partial/free-particle-controls.md",
    "rel": "refers",
    "to": "proposal:cdt-newton-binding"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/matter-backreaction-in-2d-cdt.md",
+   "rel": "cites",
+   "to": "paper:1201.1590"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/matter-backreaction-in-2d-cdt.md",
+   "rel": "cites",
+   "to": "paper:1412.3434"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/matter-backreaction-in-2d-cdt.md",
+   "rel": "cites",
+   "to": "paper:1412.3873"
   },
   {
    "from": "file:problems/cdt-two-mass-force/partial/matter-backreaction-in-4d-cdt.md",
