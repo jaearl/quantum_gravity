@@ -2016,6 +2016,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/log-correction/partial/random-horizon-logarithm.md",
+   "path": "problems/log-correction/partial/random-horizon-logarithm.md",
+   "label": "Random-surface horizons: the logarithm when the horizon geometry is summed over",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/log-correction/partial/rg-improved-logarithm-sign.md",
    "path": "problems/log-correction/partial/rg-improved-logarithm-sign.md",
    "label": "Asymptotic safety's RG-improved logarithm: Clausius' rule gives π times the matching constant (sign set by the one-loop potential used), and the same papers' Euclidean entropy has no logarithm",
@@ -4106,6 +4112,12 @@
   {
    "id": "paper:1112.3385",
    "label": "Vernieri & Sotiriou 2011",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:1112.4662",
+   "label": "Solodukhin 2012, \"Entropy of random entangling surfaces\"",
    "kind": "paper",
    "opened": true
   },
@@ -28310,6 +28322,36 @@
    "from": "file:problems/log-correction/partial/noncommutative-logarithm-is-one-scalar.md",
    "rel": "refers",
    "to": "cell:non-commutative-geometry/bh-entropy"
+  },
+  {
+   "from": "file:problems/log-correction/partial/random-horizon-logarithm.md",
+   "rel": "cites",
+   "to": "paper:1104.3712"
+  },
+  {
+   "from": "file:problems/log-correction/partial/random-horizon-logarithm.md",
+   "rel": "cites",
+   "to": "paper:1112.4662"
+  },
+  {
+   "from": "file:problems/log-correction/partial/random-horizon-logarithm.md",
+   "rel": "cites",
+   "to": "paper:1205.0971"
+  },
+  {
+   "from": "file:problems/log-correction/partial/random-horizon-logarithm.md",
+   "rel": "cites",
+   "to": "paper:1505.01156"
+  },
+  {
+   "from": "file:problems/log-correction/partial/random-horizon-logarithm.md",
+   "rel": "cites",
+   "to": "paper:gr-qc/0506035"
+  },
+  {
+   "from": "file:problems/log-correction/partial/random-horizon-logarithm.md",
+   "rel": "uses",
+   "to": "number:sen-c-local-pure-gravity"
   },
   {
    "from": "file:problems/log-correction/partial/rg-improved-logarithm-sign.md",
