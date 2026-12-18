@@ -2207,6 +2207,11 @@
    "label": "Hořava Gravity after GW170817",
    "kind": "note"
   },
+  "note:1805.10299": {
+   "path": "sources/notes/1805.10299.md",
+   "label": "Revisiting Lorentz violation in Hořava gravity",
+   "kind": "note"
+  },
   "note:1809.05037": {
    "path": "sources/notes/1809.05037.md",
    "label": "Fakeons, Microcausality and the Classical Limit of Quantum Gravity",
@@ -4455,9 +4460,10 @@
    "opened": false
   },
   "paper:1805.10299": {
-   "label": "Coates, Melby-Thompson & Mukohyama 2018",
+   "label": "Coates, Melby-Thompson & Mukohyama 2018, \"Revisiting Lorentz violation in Hořava gravity\"",
    "kind": "paper",
-   "opened": false
+   "opened": true,
+   "note": "sources/notes/1805.10299.md"
   },
   "paper:1806.00648": {
    "label": "Ashtekar, Olmedo & Singh 2018",
@@ -28193,6 +28199,31 @@
    "from": "note:1711.08845",
    "rel": "refers",
    "to": "cell:horava-lifshitz/lorentz-violation-photons"
+  },
+  {
+   "from": "note:1805.10299",
+   "rel": "cites",
+   "to": "paper:1805.10299"
+  },
+  {
+   "from": "note:1805.10299",
+   "rel": "notes",
+   "to": "paper:1805.10299"
+  },
+  {
+   "from": "note:1805.10299",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/lorentz-violation-photons"
+  },
+  {
+   "from": "note:1805.10299",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/one-loop-gravity"
+  },
+  {
+   "from": "note:1805.10299",
+   "rel": "refers",
+   "to": "cell:supergravity/lorentz-violation-photons"
   },
   {
    "from": "note:1809.05037",
