@@ -2660,6 +2660,12 @@
    "kind": "note"
   },
   {
+   "id": "note:2305.07595",
+   "path": "sources/notes/2305.07595.md",
+   "label": "Towards a bound on the Higgs mass in causal set quantum gravity",
+   "kind": "note"
+  },
+  {
    "id": "note:2312.13935",
    "path": "sources/notes/2312.13935.md",
    "label": "Area-metric gravity revisited",
@@ -6367,7 +6373,8 @@
    "id": "paper:2305.07595",
    "label": "de Brito, Eichhorn & Fausten 2023, \"Towards a bound on the Higgs mass in causal set quantum gravity\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/2305.07595.md"
   },
   {
    "id": "paper:2305.18192",
@@ -30463,6 +30470,31 @@
    "from": "note:2304.03819",
    "rel": "refers",
    "to": "proposal:one-length"
+  },
+  {
+   "from": "note:2305.07595",
+   "rel": "cites",
+   "to": "paper:2305.07595"
+  },
+  {
+   "from": "note:2305.07595",
+   "rel": "notes",
+   "to": "paper:2305.07595"
+  },
+  {
+   "from": "note:2305.07595",
+   "rel": "refers",
+   "to": "cell:causal-sets/inverse-square-short-range"
+  },
+  {
+   "from": "note:2305.07595",
+   "rel": "refers",
+   "to": "cell:causal-sets/one-loop-gravity"
+  },
+  {
+   "from": "note:2305.07595",
+   "rel": "refers",
+   "to": "cell:causal-sets/two-loop-divergence"
   },
   {
    "from": "note:2312.13935",
