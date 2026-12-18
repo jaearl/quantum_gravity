@@ -14,7 +14,7 @@ The published dispersion relations of the tensor graviton have no mass term. In 
 
 ## Special cases and limits
 - **Not a mass:** the theory changes the dispersion relation by powers of momentum, not a constant. [3, Eq. 1] writes E² = p²c² + m_g²c⁴ + 𝔸p^α c^α, and puts Hořava-Lifshitz at α = 4, 𝔸 = κ⁴_hl μ²_hl/16, "but with m_g=0". The entry's bound is the α = 0 case, so it does not bound these terms (my reading).
-- **Bounds on the p⁴ term:** [4, Table I] gives approximate 90% upper bounds on κ⁴_hl μ²_hl of 1.5 × 10⁶ eV⁻² (GW150914) and 6.9 × 10⁶ eV⁻² (GW151226). [5, Sec. II] says gravitational waves give only "a very mild lower bound" on the scale M⋆, of the order of an eV.
+- **Bounds on the p⁴ term:** [4, Table I] gives approximate 90% upper bounds on κ⁴_hl μ²_hl of 1.5 × 10⁶ eV⁻² (GW150914) and 6.9 × 10⁶ eV⁻² (GW151226). The entry's source names Hořava–Lifshitz as the α = 4 case and gives −620 < A₄ < 190 eV⁻² (90%, GWTC-4.0; arXiv:2603.19020, Sec. 3.1 and MDR amplitude table); with [3]'s A₄ = κ⁴_hl μ²_hl/16, κ⁴_hl μ²_hl < 3 × 10³ eV⁻² (computed), superseding [4] (challenge 2237, codinhood). [5, Sec. II] says gravitational waves give only "a very mild lower bound" on the scale M⋆, of the order of an eV.
 - **Speed:** a constant c_t ≠ c is not a mass either; see `gw-speed`, where |β| ≲ 10⁻¹⁵ [5, Eq. 14]. [4, Sec. I] notes that a frequency-independent speed change cannot be seen in the wave's phase.
 - **Backgrounds:** [1] is about flat space and [2] is the low-energy theory. I did not open a calculation on a cosmological background.
 - **Other modes:** the theory has an extra scalar graviton [1, Eq. 50; 5, Sec. I]. The entry lists "several modes" as not directly comparable.
@@ -23,4 +23,4 @@ The published dispersion relations of the tensor graviton have no mass term. In 
 - **Generation:** [3, Sec. I] lists Hořava-Lifshitz among theories that also change how waves are generated, and [2] computes such changes. Under the entry this makes the comparison indirect unless the couplings are near their general-relativity values. No paper opened disputes that the tensor mode is massless.
 - None found claiming a tensor mass or a conflict with the bound.
 
-Searched 30 November 2026: the five papers above. The entry's source for the bound (arXiv:2603.19020) could not be opened this time, so whether it names Hořava-Lifshitz is not checked.
+Searched 30 November 2026: the five papers above. The entry's source (arXiv:2603.19020) was opened for challenge 2237 (TeX, 18 December 2026): it bounds α = 4 separately from the mass.

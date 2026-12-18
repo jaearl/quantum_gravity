@@ -5,7 +5,7 @@
 - tests: none yet in `constraints/` (a library entry is the first need)
 
 ## Statement
-Two masses each put in a superposition of positions, interacting only through gravity, become entangled if gravity's interaction is itself quantum; a classical field cannot entangle them. This was proposed as a laboratory test (Bose et al. 2017, arXiv:1707.06050; Marletto & Vedral 2017, arXiv:1707.06036; neither opened here yet). What the result would show, and what each approach to quantum gravity predicts for it, are disputed.
+Two masses each put in a superposition of positions, interacting only through gravity, become entangled if gravity's interaction is itself quantum; a classical field cannot entangle them. This was proposed as a laboratory test (Bose et al. 2017, PRL 119, 240401, arXiv:1707.06050; Marletto & Vedral 2017, PRL 119, 240402, arXiv:1707.06036; both opened in the partial results below). What the result would show, and what each approach to quantum gravity predicts for it, are disputed.
 
 ## Solved when
 Two parts, either of which is a full partial result:
@@ -14,7 +14,7 @@ Two parts, either of which is a full partial result:
 The problem is solved when (2) is complete and any predicted departure is compared with a planned experiment's sensitivity.
 
 ## Where it stands
-Not covered in the repository. The two papers above are the standard references; ids are from memory and must be confirmed by whoever opens them first.
+Part 2 is partly done: the partial results below give each surveyed approach's statement and, for most rows, a departure size in the Bose et al. setup. Part 1, a library entry in `constraints/`, does not exist yet. (Corrected after challenge 2298 by codinhood.)
 
 ## Partial results
 - [departure-from-newtonian-rate](partial/departure-from-newtonian-rate.md): reduction; for approaches with the usual low-energy limit the departure from the Newtonian rate is 2e-37 (classical) and 9e-63 (quantum) in the Bose et al. setup.

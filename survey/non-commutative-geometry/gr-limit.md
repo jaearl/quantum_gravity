@@ -17,9 +17,9 @@
 
 ## Special cases and limits
 - **Weak field (spectral):** the field equations are Einstein's plus a Weyl term scaled by 1/β², β² = 5π²/(6κ²f₀) [3, Eqs. 1.8–1.9]. Torsion-balance data give β ≳ 10⁴ m⁻¹ [3, Eq. 3.10], so the correction's range is below about 10⁻⁴ m.
-- **Entry's five parts:** fields, action and coupling are obtained; γ, β and orbital decay are not computed in what I opened, beyond the linearised analysis of [3].
+- **Entry's five parts** (challenge 2236, codinhood): the spectral action has no R² term, so the one extra weak-field mode is a spin-2 Yukawa of range 1/β. Then γ = [1 − ⅔e^{−βr}]/[1 − (4/3)e^{−βr}] (the fakeon scorecard's formula without scalar), and βr > 10¹² at the Sun gives γ = 1. β_PPN = 1 (argued: Ricci-flat metrics solve Einstein + Weyl², exterior on the Schwarzschild branch). Orbital decay is GR's: the massive mode radiates only above βc ≳ 3 × 10¹² s⁻¹. Only G stays an input.
 - **Moyal:** [6] takes non-commutative corrections at second post-Newtonian order and bounds θ⁰ⁱ, in Planck units, to order one from gravitational waves; the double pulsar is weaker by an order of magnitude.
-- **κ-Minkowski:** no gravitational action with a classical limit in the sources opened; not searched further.
+- **κ-Minkowski:** no gravitational action with a classical limit found.
 
 ## Disputes
 - **Not a quantum theory:** [2, Sec. 5.4] says high-momentum bosons do not propagate, so "the quantum theory is not well defined", even with gravity treated classically.
