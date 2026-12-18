@@ -2,7 +2,7 @@
 
 - id: gravitational-entanglement
 - kind: widely-held-expectation
-- status: speculative
+- status: reviewed
 
 ## Statement
 **Expected:** two masses, each in a superposition of two positions and interacting only through gravity, become entangled. Each pair of branches at separation r gains the phase G m₁m₂τ/(ħr) [1, Eqs. 1–3 and the estimate that follows]. For 10⁻¹⁴ kg masses, branches 250 µm apart, closest approach 200 µm and τ = 2.5 s, the largest phase is 0.79 rad.
