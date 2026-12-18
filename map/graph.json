@@ -2337,6 +2337,11 @@
    "label": "The String Dilaton and a Least Coupling Principle",
    "kind": "note"
   },
+  "note:hep-th_9602043": {
+   "path": "sources/notes/hep-th_9602043.md",
+   "label": "D-brane Approach to Black Hole Quantum Mechanics",
+   "kind": "note"
+  },
   "number:double-pulsar-ratio": {
    "label": "Double pulsar orbital decay, observed over predicted",
    "kind": "number",
@@ -6766,9 +6771,10 @@
    "opened": true
   },
   "paper:hep-th/9602043": {
-   "label": "Callan & Maldacena 1996, \"D-Brane Approach to Black Hole Quantum Mechanics\"",
+   "label": "Callan & Maldacena 1996, \"D-brane Approach to Black Hole Quantum Mechanics\"",
    "kind": "paper",
-   "opened": false
+   "opened": true,
+   "note": "sources/notes/hep-th_9602043.md"
   },
   "paper:hep-th/9602136": {
    "label": "Ferrara & Kallosh 1996, \"Supersymmetry and Attractors\"",
@@ -28850,6 +28856,31 @@
    "from": "note:hep-th_9401069",
    "rel": "refers",
    "to": "cell:string-theory/inverse-square-short-range"
+  },
+  {
+   "from": "note:hep-th_9602043",
+   "rel": "cites",
+   "to": "paper:hep-th/9602043"
+  },
+  {
+   "from": "note:hep-th_9602043",
+   "rel": "notes",
+   "to": "paper:hep-th/9602043"
+  },
+  {
+   "from": "note:hep-th_9602043",
+   "rel": "refers",
+   "to": "cell:string-theory/bh-entropy"
+  },
+  {
+   "from": "note:hep-th_9602043",
+   "rel": "refers",
+   "to": "cell:string-theory/bh-unitarity"
+  },
+  {
+   "from": "note:hep-th_9602043",
+   "rel": "refers",
+   "to": "cell:string-theory/hawking-temperature"
   },
   {
    "from": "number:double-pulsar-ratio",
