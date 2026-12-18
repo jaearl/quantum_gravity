@@ -272,6 +272,13 @@
    "outcome": "",
    "route": ""
   },
+  "attack:ringdown-one-loop-constant/jaearl-2": {
+   "path": "proposals/ringdown-one-loop-constant/attacks/jaearl-2.md",
+   "label": "Attack 2 on ringdown-one-loop-constant: the state and the mass are part of the number",
+   "kind": "attack",
+   "outcome": "",
+   "route": ""
+  },
   "attack:rotating-ringdown-estimate/jaearl-1": {
    "path": "proposals/rotating-ringdown-estimate/attacks/jaearl-1.md",
    "label": "Attack: has it been done?",
@@ -1837,6 +1844,11 @@
    "label": "The curve a flat-space derivation has to reproduce: Page's 2013 numbers and what they assume",
    "kind": "file"
   },
+  "file:problems/page-curve/partial/quantum-hair-purity-rule.md": {
+   "path": "problems/page-curve/partial/quantum-hair-purity-rule.md",
+   "label": "Quantum hair gives a purity rule, not a curve, and its stated correction size e^{−S} puts the turn-over at 0.72 of the lifetime and breaks the unitarity bound after the Page time",
+   "kind": "file"
+  },
   "file:problems/page-curve/partial/rst-island-curve-exact.md": {
    "path": "problems/page-curve/partial/rst-island-curve-exact.md",
    "label": "The RST island Page curve beyond leading order: the turn-over stays at one third of the lifetime up to c/(3M), and the curve stops at (N/6) ln(4/√3), not zero",
@@ -2908,6 +2920,11 @@
   },
   "paper:0905.2798": {
    "label": "Sotiriou, Visser & Weinfurtner 2009",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:0905.2975": {
+   "label": "Berti, Cardoso & Starinets 2009",
    "kind": "paper",
    "opened": true
   },
@@ -5313,6 +5330,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:2110.09386": {
+   "label": "Calmet, Casadio, Hsu & Kuipers 2022, \"Quantum Hair from Gravity\"",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:2110.10670": {
    "label": "Han, Huang, Liu & Qu 2021",
    "kind": "paper",
@@ -5358,6 +5380,11 @@
    "label": "New topological observables in a model of Causal Dynamical Triangulations on a torus",
    "kind": "paper",
    "opened": false
+  },
+  "paper:2112.05171": {
+   "label": "Calmet & Hsu 2022, \"Quantum Hair and Black Hole Information\"",
+   "kind": "paper",
+   "opened": true
   },
   "paper:2112.06795": {
    "label": "Kramer et al. 2021, Phys. Rev. X 11, 041050",
@@ -5783,6 +5810,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:2404.02331": {
+   "label": "Calmet & Hsu 2024, \"Replica Wormholes and Quantum Hair\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:2404.07589": {
    "label": "Pedrotti & Vagnozzi 2024",
    "kind": "paper",
@@ -5914,6 +5946,11 @@
    "label": "Ong 2024, \"The Case For Black Hole Remnants: A Review\"",
    "kind": "paper",
    "opened": false
+  },
+  "paper:2412.07807": {
+   "label": "Calmet & Hsu 2024, \"Black Hole Information, Replica Wormholes, and Macroscopic Entanglement\"",
+   "kind": "paper",
+   "opened": true
   },
   "paper:2412.17073": {
    "label": "Blázquez-Salcedo, Khoo, Kleihaus & Kunz 2024",
@@ -6500,6 +6537,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:gr-qc/0601020": {
+   "label": "Kirilin 2007",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:gr-qc/0601121": {
    "label": "Henson 2006, \"The causal set approach to quantum gravity\"",
    "kind": "paper",
@@ -6595,6 +6637,16 @@
   },
   "paper:gr-qc/9603064": {
    "label": "Barreira, Carfora & Rovelli 1996",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:gr-qc/9604007": {
+   "label": "Visser 1996",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:gr-qc/9703001": {
+   "label": "Visser 1997",
    "kind": "paper",
    "opened": true
   },
@@ -7515,6 +7567,22 @@
    "path": "qg/seeley_dewitt.py",
    "label": "Local heat-kernel (Seeley-DeWitt) coefficients of free fields in four dimensions, without boundary.",
    "kind": "qg"
+  },
+  "question:attack:ringdown-one-loop-constant/jaearl-2#1": {
+   "label": "Neither state's κ computed; the size of their difference is power counting.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/ringdown-one-loop-constant/attacks/jaearl-2.md",
+   "section": "Not done",
+   "text": "Neither state's κ computed; the size of their difference is power counting."
+  },
+  "question:attack:ringdown-one-loop-constant/jaearl-2#2": {
+   "label": "Page's approximation is for a conformal scalar; I did not scale it to photons.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/ringdown-one-loop-constant/attacks/jaearl-2.md",
+   "section": "Not done",
+   "text": "Page's approximation is for a conformal scalar; I did not scale it to photons."
   },
   "question:development:entire-form-factor-gravity/horizon-threshold#1": {
    "label": "Not solved: the full non-linear equations, or their truncation at finite order in □/M². A truncation at order n has the extra poles of a higher-derivative th...",
@@ -13635,6 +13703,56 @@
    "from": "attack:ringdown-one-loop-constant/jaearl-1",
    "rel": "cites",
    "to": "paper:2511.11726"
+  },
+  {
+   "from": "attack:ringdown-one-loop-constant/jaearl-2",
+   "rel": "attacks",
+   "to": "proposal:ringdown-one-loop-constant"
+  },
+  {
+   "from": "attack:ringdown-one-loop-constant/jaearl-2",
+   "rel": "cites",
+   "to": "paper:0905.2975"
+  },
+  {
+   "from": "attack:ringdown-one-loop-constant/jaearl-2",
+   "rel": "cites",
+   "to": "paper:gr-qc/0601020"
+  },
+  {
+   "from": "attack:ringdown-one-loop-constant/jaearl-2",
+   "rel": "cites",
+   "to": "paper:gr-qc/9604007"
+  },
+  {
+   "from": "attack:ringdown-one-loop-constant/jaearl-2",
+   "rel": "cites",
+   "to": "paper:gr-qc/9703001"
+  },
+  {
+   "from": "attack:ringdown-one-loop-constant/jaearl-2",
+   "rel": "cites",
+   "to": "paper:hep-th/0409024"
+  },
+  {
+   "from": "attack:ringdown-one-loop-constant/jaearl-2",
+   "rel": "raises",
+   "to": "question:attack:ringdown-one-loop-constant/jaearl-2#1"
+  },
+  {
+   "from": "attack:ringdown-one-loop-constant/jaearl-2",
+   "rel": "raises",
+   "to": "question:attack:ringdown-one-loop-constant/jaearl-2#2"
+  },
+  {
+   "from": "attack:ringdown-one-loop-constant/jaearl-2",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/collapse-exterior"
+  },
+  {
+   "from": "attack:ringdown-one-loop-constant/jaearl-2",
+   "rel": "refers",
+   "to": "proposal:ringdown-one-loop-constant"
   },
   {
    "from": "attack:rotating-ringdown-estimate/jaearl-1",
@@ -26557,6 +26675,31 @@
    "to": "paper:1301.4995"
   },
   {
+   "from": "file:problems/page-curve/partial/quantum-hair-purity-rule.md",
+   "rel": "cites",
+   "to": "paper:1301.4995"
+  },
+  {
+   "from": "file:problems/page-curve/partial/quantum-hair-purity-rule.md",
+   "rel": "cites",
+   "to": "paper:2110.09386"
+  },
+  {
+   "from": "file:problems/page-curve/partial/quantum-hair-purity-rule.md",
+   "rel": "cites",
+   "to": "paper:2112.05171"
+  },
+  {
+   "from": "file:problems/page-curve/partial/quantum-hair-purity-rule.md",
+   "rel": "cites",
+   "to": "paper:2404.02331"
+  },
+  {
+   "from": "file:problems/page-curve/partial/quantum-hair-purity-rule.md",
+   "rel": "cites",
+   "to": "paper:2412.07807"
+  },
+  {
    "from": "file:problems/page-curve/partial/rst-island-curve-exact.md",
    "rel": "cites",
    "to": "paper:2004.00598"
@@ -32100,6 +32243,16 @@
    "from": "qg:seeley_dewitt",
    "rel": "uses",
    "to": "qg:heat_kernel"
+  },
+  {
+   "from": "question:attack:ringdown-one-loop-constant/jaearl-2#1",
+   "rel": "on",
+   "to": "proposal:ringdown-one-loop-constant"
+  },
+  {
+   "from": "question:attack:ringdown-one-loop-constant/jaearl-2#2",
+   "rel": "on",
+   "to": "proposal:ringdown-one-loop-constant"
   },
   {
    "from": "question:development:entire-form-factor-gravity/horizon-threshold#1",

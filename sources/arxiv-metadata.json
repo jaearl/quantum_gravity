@@ -371,6 +371,15 @@
   ],
   "published": "2009-05-18"
  },
+ "0905.2975": {
+  "title": "Quasinormal modes of black holes and black branes",
+  "authors": [
+   "Emanuele Berti",
+   "Vitor Cardoso",
+   "Andrei O. Starinets"
+  ],
+  "published": "2009-05-19"
+ },
  "0905.3168": {
   "title": "Black hole entropy and SU(2) Chern-Simons theory",
   "authors": [
@@ -15540,6 +15549,13 @@
   ],
   "published": "2005-12-29"
  },
+ "gr-qc/0601020": {
+  "title": "Quantum corrections to the Schwarzschild metric and reparametrization transformations",
+  "authors": [
+   "G. G. Kirilin"
+  ],
+  "published": "2006-01-05"
+ },
  "gr-qc/0601121": {
   "title": "The causal set approach to quantum gravity",
   "authors": [
@@ -15668,6 +15684,20 @@
    "Carlo Rovelli"
   ],
   "published": "1996-04-01"
+ },
+ "gr-qc/9604007": {
+  "title": "Gravitational vacuum polarization I: Energy conditions in the Hartle--Hawking vacuum",
+  "authors": [
+   "Matt Visser"
+  ],
+  "published": "1996-04-03"
+ },
+ "gr-qc/9703001": {
+  "title": "Gravitational vacuum polarization IV: Energy conditions in the Unruh vacuum",
+  "authors": [
+   "Matt Visser"
+  ],
+  "published": "1997-02-28"
  },
  "gr-qc/9705019": {
   "title": "QSD V : Quantum Gravity as the Natural Regulator of Matter Quantum Field Theories",
