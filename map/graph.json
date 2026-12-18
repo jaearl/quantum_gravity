@@ -1769,6 +1769,11 @@
    "label": "The three- and four-loop N = 8 papers opened: the bound is saturated with a nonzero pole at two, three and four loops, at N = 4 super-Yang–Mills' critical dimension",
    "kind": "file"
   },
+  "file:problems/newton-41/partial/as-infrared-log-from-boundary.md": {
+   "path": "problems/newton-41/partial/as-infrared-log-from-boundary.md",
+   "label": "Where asymptotic safety's infrared logarithm comes from (Glaviano 2026)",
+   "kind": "file"
+  },
   "file:problems/newton-41/partial/as-propagator-yukawa-tail.md": {
    "path": "problems/newton-41/partial/as-propagator-yukawa-tail.md",
    "label": "The asymptotic-safety spin-2 propagator of Bosma, Knorr & Saueressig has no 1/r³ term",
@@ -6312,6 +6317,11 @@
    "label": "Dong et al. 2026, \"Quasinormal modes of a rotating loop quantum black hole\"",
    "kind": "paper",
    "opened": true
+  },
+  "paper:2605.29159": {
+   "label": "E. M. Glaviano 2026, \"Asymptotically Safe Gravitational Form Factors from the Proper-Time Flow Equation\"",
+   "kind": "paper",
+   "opened": false
   },
   "paper:2606.12901": {
    "label": "",
@@ -26493,6 +26503,26 @@
    "from": "file:problems/n8-finiteness/partial/three-and-four-loop-poles.md",
    "rel": "refers",
    "to": "cell:supergravity/two-loop-divergence"
+  },
+  {
+   "from": "file:problems/newton-41/partial/as-infrared-log-from-boundary.md",
+   "rel": "cites",
+   "to": "paper:1006.3808"
+  },
+  {
+   "from": "file:problems/newton-41/partial/as-infrared-log-from-boundary.md",
+   "rel": "cites",
+   "to": "paper:2605.29159"
+  },
+  {
+   "from": "file:problems/newton-41/partial/as-infrared-log-from-boundary.md",
+   "rel": "cites",
+   "to": "paper:2606.13098"
+  },
+  {
+   "from": "file:problems/newton-41/partial/as-infrared-log-from-boundary.md",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
   },
   {
    "from": "file:problems/newton-41/partial/as-propagator-yukawa-tail.md",
