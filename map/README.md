@@ -13,7 +13,7 @@ python scripts/trace.py proposals/zero-action-gravity/proposal.md
 python scripts/trace.py number:zag-metric-loop-g
 ```
 
-Counts: 8 approach, 32 attack, 144 cell, 64 development, 113 file, 58 note, 13 number, 859 paper, 31 proposal, 7 qg, 552 question, 11 requirement, 66 scorecard, 19 synthesis, 18 test; 5116 links.
+Counts: 8 approach, 32 attack, 144 cell, 64 development, 113 file, 58 note, 13 number, 859 paper, 31 proposal, 7 qg, 554 question, 11 requirement, 67 scorecard, 19 synthesis, 18 test; 5128 links.
 
 ## Numbers
 
@@ -21,7 +21,7 @@ Each number the project relies on in more than one file, from the register `map/
 
 | Number | Value | Status | Source | Stated in |
 |---|---|---|---|---|
-| `double-pulsar-ratio`: Double pulsar orbital decay, observed over predicted | 0.999963 | measurement | `constraints/gr-limit.md` | 1 file(s) |
+| `double-pulsar-ratio`: Double pulsar orbital decay, observed over predicted | 0.999963 | measurement | `constraints/gr-limit.md` | 2 file(s) |
 | `graviton-mass-bound`: Upper bound on the graviton mass from gravitational-wave dispersion | 1.92e-23 eV/c^2 | measurement, 90% credible | `constraints/graviton-mass.md` | 1 file(s) |
 | `gw-speed-window`: Allowed fractional difference between the speeds of gravity and light, GW170817 | 3e-15, 7e-16 | measurement | `constraints/gw-speed.md` | 0 file(s) |
 | `newton-quantum-coefficient`: Coefficient of the one-loop quantum correction to Newton's potential, in units of G hbar/(c^3 r^2) | 41 /(10π) | established calculation | `constraints/newton-quantum-correction.md` | 41 file(s) |
@@ -66,7 +66,7 @@ Papers by the number of files that cite them. A challenge to one of these reache
 
 ## Frameworks
 
-- **entire-form-factor-gravity** (speculative): 0 attacks (); 14 of 18 scorecard cells (8 consistent, 4 not-addressed, 2 partial); 2 development files.
+- **entire-form-factor-gravity** (speculative): 0 attacks (); 15 of 18 scorecard cells (8 consistent, 4 not-addressed, 3 partial); 2 development files.
 - **fixed-point-standard-model** (speculative): 0 attacks (); 16 of 18 scorecard cells (11 consistent, 5 not-addressed); 1 development files.
 - **quadratic-gravity-fakeon** (speculative): 0 attacks (); 18 of 18 scorecard cells (5 consistent, 3 not-addressed, 10 partial); 14 development files.
 - **zero-action-gravity** (speculative): 7 attacks (4 needs-change, 3 pending); 18 of 18 scorecard cells (6 consistent, 2 not-addressed, 10 partial); 47 development files.

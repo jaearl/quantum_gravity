@@ -10255,6 +10255,22 @@
    "section": "What would change the verdict",
    "text": "Pending attacks (tasks 3466, 3473, 3475): 3466 as above; 3473 (matter loops) bears on the Loops line; 3475 does not bear on this cell."
   },
+  "question:scorecard:entire-form-factor-gravity/gr-limit#1": {
+   "label": "To reproduces: β from the second-order solution, the quadrupole formula, and G and the coupling derived (the test's condition, which closes \"reproduces\" whil...",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/entire-form-factor-gravity/scorecard/gr-limit.md",
+   "section": "What would change the verdict",
+   "text": "To reproduces: β from the second-order solution, the quadrupole formula, and G and the coupling derived (the test's condition, which closes \"reproduces\" while they are inputs)."
+  },
+  "question:scorecard:entire-form-factor-gravity/gr-limit#2": {
+   "label": "To in-tension: a long-range term from the dressed propagator (pending attacks, tasks 3466 and 3473).",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/entire-form-factor-gravity/scorecard/gr-limit.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: a long-range term from the dressed propagator (pending attacks, tasks 3466 and 3473)."
+  },
   "question:scorecard:entire-form-factor-gravity/graviton-mass#1": {
    "label": "To partial: the dispersion relation derived on the observed background (matter plus Λ) from the rule.",
    "kind": "question",
@@ -11683,6 +11699,12 @@
    "label": "entire-form-factor-gravity x equivalence-principle",
    "kind": "scorecard",
    "verdict": "consistent"
+  },
+  "scorecard:entire-form-factor-gravity/gr-limit": {
+   "path": "proposals/entire-form-factor-gravity/scorecard/gr-limit.md",
+   "label": "entire-form-factor-gravity x gr-limit",
+   "kind": "scorecard",
+   "verdict": "partial"
   },
   "scorecard:entire-form-factor-gravity/graviton-mass": {
    "path": "proposals/entire-form-factor-gravity/scorecard/graviton-mass.md",
@@ -32104,6 +32126,16 @@
    "to": "proposal:entire-form-factor-gravity"
   },
   {
+   "from": "question:scorecard:entire-form-factor-gravity/gr-limit#1",
+   "rel": "on",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "question:scorecard:entire-form-factor-gravity/gr-limit#2",
+   "rel": "on",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
    "from": "question:scorecard:entire-form-factor-gravity/graviton-mass#1",
    "rel": "on",
    "to": "proposal:entire-form-factor-gravity"
@@ -33217,6 +33249,56 @@
    "from": "scorecard:entire-form-factor-gravity/equivalence-principle",
    "rel": "refers",
    "to": "test:equivalence-principle"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/gr-limit",
+   "rel": "of",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/gr-limit",
+   "rel": "on",
+   "to": "test:gr-limit"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/gr-limit",
+   "rel": "raises",
+   "to": "question:scorecard:entire-form-factor-gravity/gr-limit#1"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/gr-limit",
+   "rel": "raises",
+   "to": "question:scorecard:entire-form-factor-gravity/gr-limit#2"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/gr-limit",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/gr-limit",
+   "rel": "refers",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/gr-limit",
+   "rel": "refers",
+   "to": "proposal:form-factor-observable-content"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/gr-limit",
+   "rel": "refers",
+   "to": "synthesis:gr-limit"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/gr-limit",
+   "rel": "refers",
+   "to": "test:gr-limit"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/gr-limit",
+   "rel": "uses",
+   "to": "number:double-pulsar-ratio"
   },
   {
    "from": "scorecard:entire-form-factor-gravity/graviton-mass",
