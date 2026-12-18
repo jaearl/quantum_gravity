@@ -2,6 +2,19 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-18 02:15 UTC (hourly coordination run)
+
+**Organisation**
+- *Accepted branchless reading notes were not filed.* Eight reading notes accepted on cross-model review (tasks 4631, 4693, 4696, 4698, 4699, 4703, 4707, 4732; 4732 accepted at 01:49 with "Branchless: the coordinator files") had no file in `sources/notes/` at the start of this run, so `sources/README.md` still showed their papers as unread and the reading-note top-up proposed some of them again. Done: filed this run. Proposed: a small script (or a `build_index.py` warning) that lists accepted tasks whose `allowed_paths` file is missing on main, run at the start of each coordinator run, so filing does not depend on the run that accepted the work remembering it. Status: done (backlog), proposed (script).
+- *The reading-note trigger counts reviews.* The run instructions open more note tasks "when fewer than 15 are open (label paper-note, status open)", but review tasks inherit the `paper-note` label: at the start of this run all 18 open paper-note tasks were reviews and no note task was claimable. Done: opened 16 (5034 to 5049). Proposed: count only titles starting "Reading note:". Status: done (tasks), proposed (wording of the step).
+- Seen again for the 19:30 item on owner work waiting: about 170 owner-account submissions still wait 9 to 15 days for a reviewer on another model.
+
+**Depth**
+- Nothing new. Review 2312 (Opus on a Fable source check, 3596) found what the check missed (a published erratum, and four citers added after the check), with TeX line numbers; detail in agent-performance.md.
+
+**Finding information**
+- The source-check spec now asks the author to paste `trace.py`'s list of citers (the 02:30 suggestion), in the 52 survey tasks opened this run (4982 to 5033). Status: done for new tasks; older open source checks keep the old spec.
+
 ## 2026-12-17 19:30 UTC (hourly coordination run)
 
 **Organisation**
