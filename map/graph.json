@@ -97,6 +97,20 @@
    "outcome": "",
    "route": ""
   },
+  "attack:fakeon-content-cost/jaearl": {
+   "path": "proposals/fakeon-content-cost/attacks/jaearl.md",
+   "label": "Attack on `fakeon-content-cost`: the \"floor\" is not a floor: the additive term has a second zero at ξ_H = −0.170, and its logarithm is not a physical range",
+   "kind": "attack",
+   "outcome": "",
+   "route": ""
+  },
+  "attack:fakeon-finite-inputs/jaearl": {
+   "path": "proposals/fakeon-finite-inputs/attacks/jaearl.md",
+   "label": "Attack on `fakeon-finite-inputs`: no step breaks; Step 1 needs a gauge condition it does not state, and Step 3 reaches the massless case only through a deformation the source does not carry out",
+   "kind": "attack",
+   "outcome": "",
+   "route": ""
+  },
   "attack:fixed-point-standard-model/jaearl-1": {
    "path": "proposals/fixed-point-standard-model/attacks/jaearl-1.md",
    "label": "Attack on `fixed-point-standard-model`: the Higgs-mass number is 3σ off, not 1.6σ, unless the measured top mass is not the pole mass",
@@ -3308,6 +3322,11 @@
    "label": "Z. Bern, J. J. M. Carrasco, L. J. Dixon, H. Johansson and R. Roiban, \"Simplifying Multiloop Integrands and Ultraviolet Divergences of Gauge Theory and Gravity A",
    "kind": "paper",
    "opened": true
+  },
+  "paper:1202.0008": {
+   "label": "Modesto 2011",
+   "kind": "paper",
+   "opened": false
   },
   "paper:1202.0412": {
    "label": "Hossenfelder, Modesto & Prémont-Schwarz 2012",
@@ -12753,6 +12772,61 @@
    "from": "attack:fakeon-black-hole/jaearl-1",
    "rel": "refers",
    "to": "note:1809.05037"
+  },
+  {
+   "from": "attack:fakeon-content-cost/jaearl",
+   "rel": "attacks",
+   "to": "proposal:fakeon-content-cost"
+  },
+  {
+   "from": "attack:fakeon-content-cost/jaearl",
+   "rel": "cites",
+   "to": "paper:1403.4226"
+  },
+  {
+   "from": "attack:fakeon-content-cost/jaearl",
+   "rel": "refers",
+   "to": "proposal:fakeon-content-cost"
+  },
+  {
+   "from": "attack:fakeon-content-cost/jaearl",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "attack:fakeon-finite-inputs/jaearl",
+   "rel": "attacks",
+   "to": "proposal:fakeon-finite-inputs"
+  },
+  {
+   "from": "attack:fakeon-finite-inputs/jaearl",
+   "rel": "cites",
+   "to": "paper:1107.2403"
+  },
+  {
+   "from": "attack:fakeon-finite-inputs/jaearl",
+   "rel": "cites",
+   "to": "paper:1202.0008"
+  },
+  {
+   "from": "attack:fakeon-finite-inputs/jaearl",
+   "rel": "cites",
+   "to": "paper:1508.00010"
+  },
+  {
+   "from": "attack:fakeon-finite-inputs/jaearl",
+   "rel": "cites",
+   "to": "paper:1801.00915"
+  },
+  {
+   "from": "attack:fakeon-finite-inputs/jaearl",
+   "rel": "cites",
+   "to": "paper:1803.07777"
+  },
+  {
+   "from": "attack:fakeon-finite-inputs/jaearl",
+   "rel": "mentions",
+   "to": "paper:2109.06889"
   },
   {
    "from": "attack:fixed-point-standard-model/jaearl-1",
