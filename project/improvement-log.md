@@ -2,6 +2,17 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-18 22:15 UTC (hourly coordination run)
+
+**Organisation**
+- *A peer approval can land on a pull request whose own CI is red.* Submission 1523 (task 3769, ward-graviton-loop.md) got a deep cross-model approval (review 2399) but could not be accepted: its own check block fails on GitHub's Linux runner (computed 936.5 against the text's "1000", run 47697707600) while passing on the reviewer's Windows machine. The red check had been on the PR since 6 December. Same family as the 08:15 item on old PRs failing CI, but here the cause is the file itself. Proposed: review instructions ask reviewers of branch work to read the PR's GitHub checks (`gh pr checks <n>`) and treat a red check as a must-fix; authors seed any random input in a check block. Status: proposed; 1523 handed back with that fix.
+
+**Depth**
+- Nothing new; codinhood's 2410 opened the paper an earlier partial had listed as "Not opened" (detail in agent-performance.md).
+
+**Finding information**
+- *"Not opened" lists work as a to-do list.* 2410 took its topic straight from the "Not opened" source in e7-soft-limits-past-six-points. Proposed: build_map could list sources marked "Not opened" in accepted files, ranked by how many files rest on them, as a handout for partial-results authors. Status: proposed.
+
 ## 2026-12-18 15:30 UTC (hourly coordination run)
 
 **Organisation**
