@@ -1515,6 +1515,15 @@
   ],
   "published": "2013-12-18"
  },
+ "1401.0946": {
+  "title": "A classical channel model for gravitational decoherence",
+  "authors": [
+   "D. Kafri",
+   "J. M. Taylor",
+   "G. J. Milburn"
+  ],
+  "published": "2014-01-05"
+ },
  "1403.1622": {
   "title": "Generalized Causal Set d'Alembertians",
   "authors": [
@@ -2419,6 +2428,38 @@
    "Chiranjeeb Singha"
   ],
   "published": "2017-07-12"
+ },
+ "1707.06036": {
+  "title": "Gravitationally-induced entanglement between two massive particles is sufficient evidence of quantum effects in gravity",
+  "authors": [
+   "Chiara Marletto",
+   "Vlatko Vedral"
+  ],
+  "published": "2017-07-19"
+ },
+ "1707.06050": {
+  "title": "A Spin Entanglement Witness for Quantum Gravity",
+  "authors": [
+   "Sougato Bose",
+   "Anupam Mazumdar",
+   "Gavin W. Morley",
+   "Hendrik Ulbricht",
+   "Marko Toroš",
+   "Mauro Paternostro",
+   "Andrew Geraci",
+   "Peter Barker",
+   "M. S. Kim",
+   "Gerard Milburn"
+  ],
+  "published": "2017-07-19"
+ },
+ "1707.07974": {
+  "title": "On two recent proposals for witnessing nonclassical gravity",
+  "authors": [
+   "Michael J. W. Hall",
+   "Marcel Reginatto"
+  ],
+  "published": "2017-07-25"
  },
  "1707.08851": {
   "title": "Probing the unitarity of the renormalizable theory of massive conformal gravity",
@@ -6388,6 +6429,15 @@
    "Irene Valenzuela"
   ],
   "published": "2022-05-24"
+ },
+ "2206.00558": {
+  "title": "On inference of quantization from gravitationally induced entanglement",
+  "authors": [
+   "Vasileios Fragkos",
+   "Michael Kopp",
+   "Igor Pikovski"
+  ],
+  "published": "2022-06-01"
  },
  "2206.06762": {
   "title": "Quantum Gravity in 30 Questions",

@@ -4233,6 +4233,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1707.07974": {
+   "label": "Hall & Reginatto 2018, \"On two recent proposals for witnessing nonclassical gravity\", J. Phys. A 51, 085303",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1707.08851": {
    "label": "Faria 2018, \"Probing the unitarity of the renormalizable theory of massive conformal gravity\"",
    "kind": "paper",
@@ -5178,6 +5183,11 @@
   },
   "paper:2205.12293": {
    "label": "M. Montero, C. Vafa & I. Valenzuela 2022, \"The Dark Dimension and the Swampland\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:2206.00558": {
+   "label": "Fragkos, Kopp & Pikovski 2022, \"On inference of quantization from gravitationally induced entanglement\"",
    "kind": "paper",
    "opened": true
   },
@@ -12362,6 +12372,13 @@
    "kind": "test",
    "type": "observational-bound",
    "status": "reviewed"
+  },
+  "test:gravitational-entanglement": {
+   "path": "constraints/gravitational-entanglement.md",
+   "label": "Entanglement of two masses through gravity alone",
+   "kind": "test",
+   "type": "widely-held-expectation",
+   "status": "speculative"
   },
   "test:graviton-mass": {
    "path": "constraints/graviton-mass.md",
@@ -25053,6 +25070,11 @@
    "from": "file:problems/gravitational-entanglement/partial/what-entanglement-would-show.md",
    "rel": "cites",
    "to": "paper:2208.09489"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/what-entanglement-would-show.md",
+   "rel": "refers",
+   "to": "test:gravitational-entanglement"
   },
   {
    "from": "file:problems/gravitational-entanglement/partial/who-predicts-what.md",
@@ -38263,6 +38285,31 @@
    "from": "test:gr-limit",
    "rel": "cites",
    "to": "paper:gr-qc/9310024"
+  },
+  {
+   "from": "test:gravitational-entanglement",
+   "rel": "cites",
+   "to": "paper:1401.0946"
+  },
+  {
+   "from": "test:gravitational-entanglement",
+   "rel": "cites",
+   "to": "paper:1707.06036"
+  },
+  {
+   "from": "test:gravitational-entanglement",
+   "rel": "cites",
+   "to": "paper:1707.06050"
+  },
+  {
+   "from": "test:gravitational-entanglement",
+   "rel": "cites",
+   "to": "paper:1707.07974"
+  },
+  {
+   "from": "test:gravitational-entanglement",
+   "rel": "cites",
+   "to": "paper:2206.00558"
   },
   {
    "from": "test:graviton-mass",

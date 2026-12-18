@@ -273,3 +273,18 @@ Library entry: [cosmological-constant](../constraints/cosmological-constant.md) 
 | [Hořava-Lifshitz gravity](horava-lifshitz/cosmological-constant.md) | consistent | **Without detailed balance, Λ is free.** In the general theory, the potential includes a constant term g₀ that controls the cosmological constant [1]. |
 | [Non-commutative geometry](non-commutative-geometry/cosmological-constant.md) | consistent | In the spectral standard model, the leading term in the spectral action scales as the fourth power of the cutoff and multiplies the four-volume [1]. |
 | [Supergravity](supergravity/cosmological-constant.md) | contested | **Unbroken supersymmetry doesn't help directly.** With equal bosons and fermions the one-loop contribution to the cosmological constant cancels [1, footnote 6]. |
+
+## Entanglement of two masses through gravity alone
+
+Library entry: [gravitational-entanglement](../constraints/gravitational-entanglement.md) (widely-held-expectation, speculative).
+
+| Approach | Verdict | In brief |
+|---|---|---|
+| String theory | open |  |
+| Loop quantum gravity | open |  |
+| Asymptotic safety | open |  |
+| Causal dynamical triangulations | open |  |
+| Causal sets | open |  |
+| Hořava-Lifshitz gravity | open |  |
+| Non-commutative geometry | open |  |
+| Supergravity | open |  |

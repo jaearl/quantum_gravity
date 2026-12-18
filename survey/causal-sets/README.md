@@ -24,3 +24,4 @@ partial 5, contested 1, not-addressed 12.
 | [tensor-modes](tensor-modes.md) | not-addressed | I found no published calculation of primordial tensor fluctuations, or of r, from causal set theory. |
 | [kerr-ringdown](kerr-ringdown.md) | not-addressed | I found no published calculation of quasinormal modes, ringdown, or any rotating black hole in causal set theory. |
 | [cosmological-constant](cosmological-constant.md) | contested | Sorkin argued before the 1998 measurements that Λ should fluctuate with size about 1/√V, where V is the space-time volume of the visible universe, giving about 10⁻¹²⁰ in Planck units [1, Sec. 7.1]. |
+| gravitational-entanglement | open |  |

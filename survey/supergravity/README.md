@@ -24,3 +24,4 @@ partial 8, consistent 6, contested 2, not-addressed 2.
 | [tensor-modes](tensor-modes.md) | consistent | **Inflation is built in by choosing functions.** [1] presents minimal N = 1 models that can describe any inflaton potential that vanishes at its minimum and grows away from it, and says that "one can fit any desirable choice of… |
 | [kerr-ringdown](kerr-ringdown.md) | consistent | **Kerr and Kerr–Newman are inside.** Any solution of four-dimensional Einstein–Maxwell theory remains one in N ≥ 2 supergravity, with constant scalars and other fields zero [1]. |
 | [cosmological-constant](cosmological-constant.md) | contested | **Unbroken supersymmetry doesn't help directly.** With equal bosons and fermions the one-loop contribution to the cosmological constant cancels [1, footnote 6]. |
+| gravitational-entanglement | open |  |

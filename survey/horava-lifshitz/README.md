@@ -24,3 +24,4 @@ partial 8, consistent 5, contested 3, not-addressed 2.
 | [tensor-modes](tensor-modes.md) | consistent | **Scalar perturbations without inflation.** [1] finds that z = 3 scaling makes a scalar field's fluctuations scale-invariant whatever the expansion rate, for a ∝ t^p with p > 1/3, later converted to curvature perturbations by a curvaton… |
 | [kerr-ringdown](kerr-ringdown.md) | partial | For α = β = 0 (couplings singled out by gravitational-wave, solar-system and moving-black-hole constraints), odd and even metric perturbations of the static black hole obey general relativity's equations, so their quasinormal frequencies… |
 | [cosmological-constant](cosmological-constant.md) | consistent | **Without detailed balance, Λ is free.** In the general theory, the potential includes a constant term g₀ that controls the cosmological constant [1]. |
+| gravitational-entanglement | open |  |

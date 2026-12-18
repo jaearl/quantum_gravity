@@ -24,3 +24,4 @@ partial 1, consistent 3, contested 1, not-addressed 13.
 | [tensor-modes](tensor-modes.md) | not-addressed | I found no calculation of a primordial tensor spectrum, or of r, from this approach. |
 | [kerr-ringdown](kerr-ringdown.md) | not-addressed | I found no work in this approach on quasinormal modes, rotating black holes, mergers or area increase. |
 | [cosmological-constant](cosmological-constant.md) | consistent | The approach gives the sign but not the size. |
+| gravitational-entanglement | open |  |

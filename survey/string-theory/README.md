@@ -24,3 +24,4 @@ partial 11, consistent 6, contested 1.
 | [tensor-modes](tensor-modes.md) | consistent | String theory contains inflation models, but I found no derivation that picks one, so r is not predicted uniquely. |
 | [kerr-ringdown](kerr-ringdown.md) | consistent | The entry requires stellar-mass remnants to ring like Kerr black holes within a few per cent. |
 | [cosmological-constant](cosmological-constant.md) | contested | Published work argues that string theory has no metastable de Sitter vacua, which would conflict with a constant Λ > 0 [4, 5]. |
+| gravitational-entanglement | open |  |
