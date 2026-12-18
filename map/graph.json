@@ -97,6 +97,13 @@
    "outcome": "",
    "route": ""
   },
+  "attack:fixed-point-standard-model/jaearl-2": {
+   "path": "proposals/fixed-point-standard-model/attacks/jaearl-2.md",
+   "label": "Attack on `fixed-point-standard-model`: the Standard Model's fixed point survives later work, the content condition does not",
+   "kind": "attack",
+   "outcome": "",
+   "route": ""
+  },
   "attack:form-factor-matter-loops/jaearl": {
    "path": "proposals/form-factor-matter-loops/attacks/jaearl.md",
    "label": "Attack on `form-factor-matter-loops`: kill conditions 1 and 2 do not fire; kill condition 3 does",
@@ -4250,6 +4257,11 @@
    "label": "Rovelli 2017, \"Black holes have more states than those giving the Bekenstein-Hawking entropy\"",
    "kind": "paper",
    "opened": false
+  },
+  "paper:1710.04669": {
+   "label": "Christiansen, Litim, Pawlowski & Reichert 2018",
+   "kind": "paper",
+   "opened": true
   },
   "paper:1710.05834": {
    "label": "LIGO, Virgo, Fermi GBM and INTEGRAL 2017, \"Gravitational Waves and Gamma-Rays from a Binary Neutron Star Merger: GW170817 and GRB 170817A\", ApJL 848, L13",
@@ -12644,6 +12656,41 @@
   },
   {
    "from": "attack:fixed-point-standard-model/jaearl-1",
+   "rel": "refers",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "attack:fixed-point-standard-model/jaearl-2",
+   "rel": "attacks",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "attack:fixed-point-standard-model/jaearl-2",
+   "rel": "cites",
+   "to": "paper:1311.2898"
+  },
+  {
+   "from": "attack:fixed-point-standard-model/jaearl-2",
+   "rel": "cites",
+   "to": "paper:1510.07018"
+  },
+  {
+   "from": "attack:fixed-point-standard-model/jaearl-2",
+   "rel": "cites",
+   "to": "paper:1702.06539"
+  },
+  {
+   "from": "attack:fixed-point-standard-model/jaearl-2",
+   "rel": "cites",
+   "to": "paper:1710.04669"
+  },
+  {
+   "from": "attack:fixed-point-standard-model/jaearl-2",
+   "rel": "cites",
+   "to": "paper:1802.00498"
+  },
+  {
+   "from": "attack:fixed-point-standard-model/jaearl-2",
    "rel": "refers",
    "to": "proposal:fixed-point-standard-model"
   },

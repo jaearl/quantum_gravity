@@ -1996,6 +1996,15 @@
   ],
   "published": "2015-10-15"
  },
+ "1510.07018": {
+  "title": "Asymptotic safety of gravity-matter systems",
+  "authors": [
+   "Jan Meibohm",
+   "Jan M. Pawlowski",
+   "Manuel Reichert"
+  ],
+  "published": "2015-10-23"
+ },
  "1510.08766": {
   "title": "Observational Exclusion of a Consistent Quantum Cosmology Scenario",
   "authors": [
@@ -2274,6 +2283,15 @@
   ],
   "published": "2017-01-26"
  },
+ "1702.06539": {
+  "title": "Renormalization group fixed points of foliated gravity-matter systems",
+  "authors": [
+   "Jorn Biemans",
+   "Alessia Platania",
+   "Frank Saueressig"
+  ],
+  "published": "2017-02-21"
+ },
  "1703.00024": {
   "title": "Subleading Soft Graviton Theorem for Loop Amplitudes",
   "authors": [
@@ -2434,6 +2452,16 @@
   ],
   "published": "2017-09-30"
  },
+ "1710.04669": {
+  "title": "One force to rule them all: asymptotic safety of gravity with matter",
+  "authors": [
+   "Nicolai Christiansen",
+   "Daniel F. Litim",
+   "Jan M. Pawlowski",
+   "Manuel Reichert"
+  ],
+  "published": "2017-10-12"
+ },
  "1710.05834": {
   "title": "Gravitational Waves and Gamma-rays from a Binary Neutron Star Merger: GW170817 and GRB 170817A",
   "authors": [
@@ -2569,6 +2597,14 @@
    "Fabio D'Ambrosio"
   ],
   "published": "2018-01-09"
+ },
+ "1802.00498": {
+  "title": "Asymptotically safe f(R)-gravity coupled to matter I: the polynomial case",
+  "authors": [
+   "Natalia Alkofer",
+   "Frank Saueressig"
+  ],
+  "published": "2018-02-01"
  },
  "1802.04264": {
   "title": "White Holes as Remnants: A Surprising Scenario for the End of a Black Hole",

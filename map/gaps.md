@@ -72,11 +72,11 @@ Weight: files that rest on the raising file, plus three for each test, file, req
 | 19 | 89 | kill | Acausal effects at 1/M in conflict with a measurement. | `proposals/entire-form-factor-gravity/proposal.md` (What would kill it) | - |
 | 20 | 89 | kill | The C² counterterm of matter loops entering otherwise than assumed in form-factor-matter-loops, in a way that gives this class a real pole. | `proposals/entire-form-factor-gravity/proposal.md` (What would kill it) | - |
 | 21 | 89 | kill | Non-linear solutions with horizons below the threshold. | `proposals/entire-form-factor-gravity/proposal.md` (What would kill it) | - |
-| 22 | 82 | kill | The fixed point failing to exist with Standard Model matter in larger truncations. | `proposals/fixed-point-standard-model/proposal.md` (What would kill it) | - |
-| 23 | 82 | kill | A reliable computation giving a_λ < 0 or a_h > 0. | `proposals/fixed-point-standard-model/proposal.md` (What would kill it) | - |
-| 24 | 82 | kill | m_t and m_H known well enough that λ(k_tr) ≈ 0 is excluded beyond the theory error: with F5, m_t above 173.1 GeV at a theory error of 1.1 GeV is 2σ. | `proposals/fixed-point-standard-model/proposal.md` (What would kill it) | - |
-| 25 | 82 | kill | Discovery of superpartners or of a large scalar sector. | `proposals/fixed-point-standard-model/proposal.md` (What would kill it) | - |
-| 26 | 82 | kill | Extra poles of negative residue on trajectories from the fixed point (assumption 3). | `proposals/fixed-point-standard-model/proposal.md` (What would kill it) | - |
+| 22 | 83 | kill | The fixed point failing to exist with Standard Model matter in larger truncations. | `proposals/fixed-point-standard-model/proposal.md` (What would kill it) | - |
+| 23 | 83 | kill | A reliable computation giving a_λ < 0 or a_h > 0. | `proposals/fixed-point-standard-model/proposal.md` (What would kill it) | - |
+| 24 | 83 | kill | m_t and m_H known well enough that λ(k_tr) ≈ 0 is excluded beyond the theory error: with F5, m_t above 173.1 GeV at a theory error of 1.1 GeV is 2σ. | `proposals/fixed-point-standard-model/proposal.md` (What would kill it) | - |
+| 25 | 83 | kill | Discovery of superpartners or of a large scalar sector. | `proposals/fixed-point-standard-model/proposal.md` (What would kill it) | - |
+| 26 | 83 | kill | Extra poles of negative residue on trajectories from the fixed point (assumption 3). | `proposals/fixed-point-standard-model/proposal.md` (What would kill it) | - |
 | 27 | 13 | not-done | Not done: the strong-field solution; the spin-dependent (Kerr) part of the correction; the h_ij potential; the metric's own loop (in general relativity, +41/... | `proposals/zero-action-gravity/development/kerr.md` (What was tried and not done) | proposal:zero-action-gravity |
 | 28 | 11 | kill | The C² term not adding to e^H as in Step 3 (assumption 3), for instance if consistency forces the counterterm inside the form factor. | `proposals/form-factor-matter-loops/proposal.md` (What would kill it) | - |
 | 29 | 11 | kill | The dropped imaginary part moving the Step 4 zero off to where no pole remains. | `proposals/form-factor-matter-loops/proposal.md` (What would kill it) | - |
