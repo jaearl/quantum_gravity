@@ -1902,6 +1902,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/n8-finiteness/partial/five-loop-symmetry-factors.md",
+   "path": "problems/n8-finiteness/partial/five-loop-symmetry-factors.md",
+   "label": "The five-loop N = 8 pole is not the subleading-colour combination; the no-triangle rule alone leaves two graphs, weighted 1/|Aut|",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/n8-finiteness/partial/n4-four-loop-divergence.md",
    "path": "problems/n8-finiteness/partial/n4-four-loop-divergence.md",
    "label": "The N = 4 four-loop divergence, opened: the coefficient, the matter dependence, and why the authors tie it to the anomaly",
@@ -5154,7 +5160,7 @@
   },
   {
    "id": "paper:1804.09311",
-   "label": "Z. Bern et al. 2018, \"Ultraviolet Properties of N = 8 Supergravity at Five Loops\", Phys. Rev. D 98, 086021",
+   "label": "Z. Bern, J. J. Carrasco, W.-M. Chen, A. Edison, H. Johansson, J. Parra-Martinez, R. Roiban and M. Zeng, \"Ultraviolet Properties of N = 8 Supergravity at Five Lo",
    "kind": "paper",
    "opened": true
   },
@@ -27128,6 +27134,11 @@
    "from": "file:problems/n8-finiteness/partial/evanescent-ambiguity-at-seven-loops.md",
    "rel": "uses",
    "to": "number:two-loop-coefficient"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/five-loop-symmetry-factors.md",
+   "rel": "cites",
+   "to": "paper:1804.09311"
   },
   {
    "from": "file:problems/n8-finiteness/partial/n4-four-loop-divergence.md",
