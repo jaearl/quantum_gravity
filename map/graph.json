@@ -2282,6 +2282,11 @@
    "label": "Asymptotically safe quantum gravity and its phenomenology -- a review",
    "kind": "note"
   },
+  "note:2611.09056": {
+   "path": "sources/notes/2611.09056.md",
+   "label": "The Weyl Tensor for Gravitational-Wave Causal Sets: Thickness of Geodesic Analogs and Geodesic Deviation",
+   "kind": "note"
+  },
   "note:gr-qc_0506035": {
    "path": "sources/notes/gr-qc_0506035.md",
    "label": "Counting a black hole in Lorentzian product triangulations",
@@ -6080,9 +6085,10 @@
    "opened": false
   },
   "paper:2611.09056": {
-   "label": "Ibrahim & Bombelli 2026, \"The Weyl Tensor for Gravitational-Wave Causal Sets\"",
+   "label": "Ibrahim & Bombelli 2026, \"The Weyl Tensor for Gravitational-Wave Causal Sets: Thickness of Geodesic Analogs and Geodesic Deviation\"",
    "kind": "paper",
-   "opened": false
+   "opened": true,
+   "note": "sources/notes/2611.09056.md"
   },
   "paper:2611.30337": {
    "label": "Devecioğlu & Park 2026, \"Rotating Black Holes from Scaling Transformations in Horava Gravity\"",
@@ -28591,6 +28597,31 @@
    "from": "note:2606.21522",
    "rel": "notes",
    "to": "paper:2606.21522"
+  },
+  {
+   "from": "note:2611.09056",
+   "rel": "cites",
+   "to": "paper:2611.09056"
+  },
+  {
+   "from": "note:2611.09056",
+   "rel": "notes",
+   "to": "paper:2611.09056"
+  },
+  {
+   "from": "note:2611.09056",
+   "rel": "refers",
+   "to": "cell:causal-sets/graviton-spin2"
+  },
+  {
+   "from": "note:2611.09056",
+   "rel": "refers",
+   "to": "cell:causal-sets/gw-speed"
+  },
+  {
+   "from": "note:2611.09056",
+   "rel": "refers",
+   "to": "cell:causal-sets/kerr-ringdown"
   },
   {
    "from": "note:gr-qc_0506035",
