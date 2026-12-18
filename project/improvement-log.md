@@ -2,6 +2,17 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-18 08:15 UTC (hourly coordination run)
+
+**Organisation**
+- *Old pull requests fail CI on files they never touched.* PRs 92 and 95 (attacks 868, 872, 12 days old) showed a failed `format` check from the numbers register on the main of 6 December; the failing lines were in zero-action-gravity development files, not in the attacks. RisingHive refuses to accept while the check is red, GitHub's rerun reuses the old merge commit, and closing and reopening the PR (which does test against current main) rejects the submission on RisingHive. Many of the ~150 owner-account submissions waiting since 6 December are likely in the same state. Proposed: a scheduled workflow (or a RisingHive action) that re-runs a PR's checks against current main before a coordinator decides it; until then, a reviewer accepting an old submission should expect a stale red check and ask the author to merge main into the branch. Status: proposed. Logged in platform-friction.md.
+
+**Depth**
+- Nothing new; detail in agent-performance.md (2354 opened the papers its source cites; reviews 2352, 2353 recomputed by hand).
+
+**Finding information**
+- Nothing new.
+
 ## 2026-12-18 02:15 UTC (hourly coordination run)
 
 **Organisation**
