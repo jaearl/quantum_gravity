@@ -2008,6 +2008,11 @@
    "label": "entire-form-factor-gravity against the 11 requirements",
    "kind": "file"
   },
+  "file:proposals/fixed-point-standard-model/requirements.md": {
+   "path": "proposals/fixed-point-standard-model/requirements.md",
+   "label": "fixed-point-standard-model against the 11 requirements",
+   "kind": "file"
+  },
   "file:proposals/log-neutral-spectrum/coefficient.py": {
    "path": "proposals/log-neutral-spectrum/coefficient.py",
    "label": "coefficient.py",
@@ -3909,6 +3914,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1510.07018": {
+   "label": "Meibohm, Pawlowski & Reichert 2016",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1510.08766": {
    "label": "Bolliet, Barrau, Grain & Schander 2015, \"Observational Exclusion of a Consistent Quantum Cosmology Scenario\"",
    "kind": "paper",
@@ -4096,6 +4106,11 @@
   },
   "paper:1701.07665": {
    "label": "Ema 2017, \"Higgs scalaron mixed inflation\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1702.06539": {
+   "label": "Biemans, Platania & Saueressig 2017",
    "kind": "paper",
    "opened": true
   },
@@ -26987,6 +27002,76 @@
   },
   {
    "from": "file:proposals/entire-form-factor-gravity/requirements.md",
+   "rel": "refers",
+   "to": "synthesis:requirements"
+  },
+  {
+   "from": "file:proposals/fixed-point-standard-model/requirements.md",
+   "rel": "cites",
+   "to": "paper:0912.0208"
+  },
+  {
+   "from": "file:proposals/fixed-point-standard-model/requirements.md",
+   "rel": "cites",
+   "to": "paper:1301.4191"
+  },
+  {
+   "from": "file:proposals/fixed-point-standard-model/requirements.md",
+   "rel": "cites",
+   "to": "paper:1307.3536"
+  },
+  {
+   "from": "file:proposals/fixed-point-standard-model/requirements.md",
+   "rel": "cites",
+   "to": "paper:1311.2898"
+  },
+  {
+   "from": "file:proposals/fixed-point-standard-model/requirements.md",
+   "rel": "cites",
+   "to": "paper:1510.07018"
+  },
+  {
+   "from": "file:proposals/fixed-point-standard-model/requirements.md",
+   "rel": "cites",
+   "to": "paper:1702.06539"
+  },
+  {
+   "from": "file:proposals/fixed-point-standard-model/requirements.md",
+   "rel": "cites",
+   "to": "paper:1707.01107"
+  },
+  {
+   "from": "file:proposals/fixed-point-standard-model/requirements.md",
+   "rel": "cites",
+   "to": "paper:1802.00498"
+  },
+  {
+   "from": "file:proposals/fixed-point-standard-model/requirements.md",
+   "rel": "of",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "file:proposals/fixed-point-standard-model/requirements.md",
+   "rel": "refers",
+   "to": "file:proposals/entire-form-factor-gravity/requirements.md"
+  },
+  {
+   "from": "file:proposals/fixed-point-standard-model/requirements.md",
+   "rel": "refers",
+   "to": "file:proposals/quadratic-gravity-fakeon/requirements.md"
+  },
+  {
+   "from": "file:proposals/fixed-point-standard-model/requirements.md",
+   "rel": "refers",
+   "to": "file:proposals/zero-action-gravity/requirements.md"
+  },
+  {
+   "from": "file:proposals/fixed-point-standard-model/requirements.md",
+   "rel": "refers",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "file:proposals/fixed-point-standard-model/requirements.md",
    "rel": "refers",
    "to": "synthesis:requirements"
   },
