@@ -2020,6 +2020,16 @@
   ],
   "published": "2015-08-12"
  },
+ "1509.01247": {
+  "title": "Non-local gravity in D-dimensions: Propagator, entropy and bouncing Cosmology",
+  "authors": [
+   "Aindriu Conroy",
+   "Anupam Mazumdar",
+   "Spyridon Talaganis",
+   "Ali Teimouri"
+  ],
+  "published": "2015-09-03"
+ },
  "1510.04656": {
   "title": "The continuum limit of a 4-dimensional causal set scalar d'Alembertian",
   "authors": [
@@ -2315,6 +2325,13 @@
    "Yohei Ema"
   ],
   "published": "2017-01-26"
+ },
+ "1702.00915": {
+  "title": "Entropy of black hole in the infinite-derivative gravity",
+  "authors": [
+   "Yun Soo Myung"
+  ],
+  "published": "2017-02-03"
  },
  "1702.06539": {
   "title": "Renormalization group fixed points of foliated gravity-matter systems",

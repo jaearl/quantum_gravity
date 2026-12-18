@@ -146,6 +146,14 @@
    "route": ""
   },
   {
+   "id": "attack:form-factor-horizon-entropy/jaearl",
+   "path": "proposals/form-factor-horizon-entropy/attacks/jaearl.md",
+   "label": "Attack on `form-factor-horizon-entropy`: the correction is right, and it is published; kill conditions 1 and 4 do not fire",
+   "kind": "attack",
+   "outcome": "",
+   "route": ""
+  },
+  {
    "id": "attack:form-factor-matter-loops/jaearl",
    "path": "proposals/form-factor-matter-loops/attacks/jaearl.md",
    "label": "Attack on `form-factor-matter-loops`: kill conditions 1 and 2 do not fire; kill condition 3 does",
@@ -4745,6 +4753,12 @@
    "opened": false
   },
   {
+   "id": "paper:1509.01247",
+   "label": "Conroy, Mazumdar, Talaganis & Teimouri 2015",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1510.04656",
    "label": "Belenchia, Benincasa & Dowker 2015, \"The continuum limit of a 4-dimensional causal set scalar d'Alembertian\"",
    "kind": "paper",
@@ -4988,6 +5002,12 @@
   {
    "id": "paper:1701.07665",
    "label": "Ema 2017, \"Higgs scalaron mixed inflation\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:1702.00915",
+   "label": "Myung 2017",
    "kind": "paper",
    "opened": true
   },
@@ -14932,6 +14952,26 @@
    "from": "attack:fixed-point-standard-model/jaearl-2",
    "rel": "refers",
    "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "attack:form-factor-horizon-entropy/jaearl",
+   "rel": "attacks",
+   "to": "proposal:form-factor-horizon-entropy"
+  },
+  {
+   "from": "attack:form-factor-horizon-entropy/jaearl",
+   "rel": "cites",
+   "to": "paper:1503.05568"
+  },
+  {
+   "from": "attack:form-factor-horizon-entropy/jaearl",
+   "rel": "cites",
+   "to": "paper:1509.01247"
+  },
+  {
+   "from": "attack:form-factor-horizon-entropy/jaearl",
+   "rel": "cites",
+   "to": "paper:1702.00915"
   },
   {
    "from": "attack:form-factor-matter-loops/jaearl",
