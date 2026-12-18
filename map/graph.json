@@ -1824,6 +1824,11 @@
    "label": "The number to reproduce depends on the massless fields in the loop",
    "kind": "file"
   },
+  "file:problems/newton-41/partial/vertex-and-contact-form-factors.md": {
+   "path": "problems/newton-41/partial/vertex-and-contact-form-factors.md",
+   "label": "The 1/r³ term in the form-factor amplitude: what the vertex and four-scalar form factors must supply",
+   "kind": "file"
+  },
   "file:problems/page-curve/partial/anti-page-needs-short-life.md": {
    "path": "problems/page-curve/partial/anti-page-needs-short-life.md",
    "label": "The 4D \"anti-Page\" island growth begins where the adiabatic eternal formula stops applying",
@@ -5596,6 +5601,11 @@
    "label": "J. Lewandowski, Y. Ma, J. Yang & C. Zhang, \"Quantum Oppenheimer-Snyder and Swiss Cheese models\", Phys. Rev. Lett. 130, 101501 (2023)",
    "kind": "paper",
    "opened": true
+  },
+  "paper:2210.16072": {
+   "label": "Knorr, Ripken & Saueressig 2022",
+   "kind": "paper",
+   "opened": false
   },
   "paper:2212.00933": {
    "label": "Zhang, Liu & Han 2022",
@@ -26781,6 +26791,31 @@
   },
   {
    "from": "file:problems/newton-41/partial/target-with-massless-matter.md",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
+  },
+  {
+   "from": "file:problems/newton-41/partial/vertex-and-contact-form-factors.md",
+   "rel": "cites",
+   "to": "paper:1006.3808"
+  },
+  {
+   "from": "file:problems/newton-41/partial/vertex-and-contact-form-factors.md",
+   "rel": "cites",
+   "to": "paper:2007.04396"
+  },
+  {
+   "from": "file:problems/newton-41/partial/vertex-and-contact-form-factors.md",
+   "rel": "cites",
+   "to": "paper:2210.16072"
+  },
+  {
+   "from": "file:problems/newton-41/partial/vertex-and-contact-form-factors.md",
+   "rel": "refers",
+   "to": "proposal:frg-newton-41"
+  },
+  {
+   "from": "file:problems/newton-41/partial/vertex-and-contact-form-factors.md",
    "rel": "uses",
    "to": "number:newton-quantum-coefficient"
   },
