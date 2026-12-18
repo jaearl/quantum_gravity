@@ -1754,6 +1754,11 @@
    "label": "Supergravity: the Schwarzschild logarithm for every N, and its tie to the counted BPS logarithm",
    "kind": "file"
   },
+  "file:problems/n8-finiteness/partial/e7-anomaly-freedom-scope.md": {
+   "path": "problems/n8-finiteness/partial/e7-anomaly-freedom-scope.md",
+   "label": "What the E₇₍₇₎ anomaly-freedom proof establishes, and what it leaves to seven loops",
+   "kind": "file"
+  },
   "file:problems/n8-finiteness/partial/e7-soft-limits-past-six-points.md": {
    "path": "problems/n8-finiteness/partial/e7-soft-limits-past-six-points.md",
    "label": "The E₇₍₇₎ soft-limit test of the seven-loop counterterm stops at six points; at eight it needs a cancellation that rests on a disputed invariant",
@@ -3286,9 +3291,9 @@
    "note": "sources/notes/1007.5199.md"
   },
   "paper:1007.5472": {
-   "label": "G. Bossard, C. Hillmann & H. Nicolai 2010, \"Perturbative quantum E7(7) symmetry in N=8 supergravity\"",
+   "label": "G. Bossard, C. Hillmann & H. Nicolai 2010, \"E₇₍₇₎ symmetry in perturbatively quantised N = 8 supergravity\" (TeX metadata title \"Perturbative quantum E7(7) symme",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:1008.3637": {
    "label": "Wang 2010",
@@ -3742,6 +3747,11 @@
    "label": "Bambi & Modesto 2013",
    "kind": "paper",
    "opened": true
+  },
+  "paper:1303.3540": {
+   "label": "M. Günaydin & R. Kallosh 2013, \"Obstruction to E₇₍₇₎ deformation in N = 8 supergravity\"",
+   "kind": "paper",
+   "opened": false
   },
   "paper:1304.4358": {
    "label": "Li & Zhang 2013, \"Reexamination of inflation in noncommutative space-time after Planck results\"",
@@ -26733,6 +26743,31 @@
    "from": "file:problems/log-correction/partial/supergravity-schwarzschild-logarithm.md",
    "rel": "uses",
    "to": "number:sen-c-local-pure-gravity"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/e7-anomaly-freedom-scope.md",
+   "rel": "cites",
+   "to": "paper:1007.5472"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/e7-anomaly-freedom-scope.md",
+   "rel": "cites",
+   "to": "paper:1105.6087"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/e7-anomaly-freedom-scope.md",
+   "rel": "cites",
+   "to": "paper:1303.3540"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/e7-anomaly-freedom-scope.md",
+   "rel": "cites",
+   "to": "paper:1409.3089"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/e7-anomaly-freedom-scope.md",
+   "rel": "refers",
+   "to": "cell:supergravity/two-loop-divergence"
   },
   {
    "from": "file:problems/n8-finiteness/partial/e7-soft-limits-past-six-points.md",
