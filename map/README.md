@@ -13,7 +13,7 @@ python scripts/trace.py proposals/zero-action-gravity/proposal.md
 python scripts/trace.py number:zag-metric-loop-g
 ```
 
-Counts: 8 approach, 37 attack, 144 cell, 64 development, 114 file, 65 note, 13 number, 868 paper, 31 proposal, 7 qg, 563 question, 11 requirement, 71 scorecard, 19 synthesis, 19 test; 5260 links.
+Counts: 8 approach, 39 attack, 144 cell, 64 development, 114 file, 65 note, 13 number, 869 paper, 31 proposal, 7 qg, 563 question, 11 requirement, 71 scorecard, 19 synthesis, 19 test; 5270 links.
 
 ## Numbers
 
@@ -51,23 +51,23 @@ Papers by the number of files that cite them. A challenge to one of these reache
 | arXiv:0704.0777, Green, Ooguri & Schwarz 2007, "Decoupling Supergravity from the Superstring" | 13 | - |
 | arXiv:2604.05641, Ambjørn & Loll 2026, "Causal Dynamical Triangulations: New Lattice Theory of Quantum Gravity" | 13 | `sources/notes/2604.05641.md` |
 | arXiv:0904.0453, Jenkins 2009, "Constraints on emergent gravity" | 12 | `sources/notes/0904.0453.md` |
+| arXiv:2005.10293, Anselmi, Bianchi & Piva 2020, "Predictions of quantum gravity in inflationary cosmology: effects of the Weyl-squared term" | 12 | - |
 | arXiv:2606.21522, Eichhorn 2026, "Asymptotically safe quantum gravity and its phenomenology -- a review" | 12 | `sources/notes/2606.21522.md` |
 | arXiv:1002.4618, Khavkine, Loll & Reska 2010, "Coupling a Point-Like Mass to Quantum Gravity with Causal Dynamical Triangulations" | 11 | `sources/notes/1002.4618.md` |
 | arXiv:1403.1622, Aslanbeigi, Saravani & Sorkin 2014, "Generalized Causal Set d'Alembertians", JHEP 06 (2014) 024 | 11 | `sources/notes/1403.1622.md` |
 | arXiv:1711.08845, Emir Gümrükçüoğlu, Saravani & Sotiriou 2018, "Hořava Gravity after GW170817", Phys. Rev. D 97, 024032 | 11 | `sources/notes/1711.08845.md` |
+| arXiv:1809.05037, Anselmi 2018, "Fakeons, microcausality and the classical limit of quantum gravity" | 11 | `sources/notes/1809.05037.md` |
 | arXiv:1911.02967, Donoghue 2020, "A Critique of the Asymptotic Safety Program", Frontiers in Physics 8, 56 | 11 | `sources/notes/1911.02967.md` |
-| arXiv:2005.10293, Anselmi, Bianchi & Piva 2020, "Predictions of quantum gravity in inflationary cosmology: effects of the Weyl-squared term" | 11 | - |
 | arXiv:2102.04492, Dai, Laiho, Schiffer & Unmuth-Yockey 2021, "Newtonian Binding from Lattice Quantum Gravity" | 11 | `sources/notes/2102.04492.md` |
 | arXiv:2404.11670, Homšak & Veroni 2024, "Boltzmannian state counting for black hole entropy in Causal Set Theory" | 11 | `sources/notes/2404.11670.md` |
 | arXiv:hep-th/0211072, Bjerrum-Bohr, Donoghue & Holstein 2003, "Quantum Gravitational Corrections to the Nonrelativistic Scattering Potential of Two Masses", Phys. Rev. D 67, 084033 | 11 | `sources/notes/hep-th_0211072.md` |
 | arXiv:hep-th/0303185, Smolin 2003, "How far are we from the quantum theory of gravity?" | 11 | `sources/notes/hep-th_0303185.md` |
 | arXiv:0804.4672, Porrati 2008, "Universal Limits on Massless High-Spin Particles" | 10 | - |
-| arXiv:1311.2938, McGady & Rodina 2014, "Higher-spin massless S-matrices in four-dimensions" | 10 | `sources/notes/1311.2938.md` |
 
 ## Frameworks
 
 - **entire-form-factor-gravity** (speculative): 1 attacks (1 pending); 18 of 18 scorecard cells (10 consistent, 4 not-addressed, 4 partial); 2 development files.
 - **fixed-point-standard-model** (speculative): 2 attacks (2 pending); 17 of 18 scorecard cells (11 consistent, 5 not-addressed, 1 partial); 1 development files.
-- **quadratic-gravity-fakeon** (speculative): 1 attacks (1 pending); 18 of 18 scorecard cells (5 consistent, 3 not-addressed, 10 partial); 14 development files.
+- **quadratic-gravity-fakeon** (speculative): 2 attacks (2 pending); 18 of 18 scorecard cells (5 consistent, 3 not-addressed, 10 partial); 14 development files.
 - **zero-action-gravity** (speculative): 7 attacks (4 needs-change, 3 pending); 18 of 18 scorecard cells (6 consistent, 2 not-addressed, 10 partial); 47 development files.
 

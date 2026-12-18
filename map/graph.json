@@ -90,6 +90,13 @@
    "outcome": "",
    "route": ""
   },
+  "attack:fakeon-black-hole/jaearl-1": {
+   "path": "proposals/fakeon-black-hole/attacks/jaearl-1.md",
+   "label": "Attack 1 on `fakeon-black-hole`: the quoted numbers are right; B4 does not follow, the sourced solutions of the same authors have no horizon, and S1 cannot count A/4G",
+   "kind": "attack",
+   "outcome": "",
+   "route": ""
+  },
   "attack:fixed-point-standard-model/jaearl-1": {
    "path": "proposals/fixed-point-standard-model/attacks/jaearl-1.md",
    "label": "Attack on `fixed-point-standard-model`: the Higgs-mass number is 3σ off, not 1.6σ, unless the measured top mass is not the pole mass",
@@ -205,6 +212,13 @@
   "attack:quadratic-gravity-fakeon/jaearl-1": {
    "path": "proposals/quadratic-gravity-fakeon/attacks/jaearl-1.md",
    "label": "Attack 1 on `quadratic-gravity-fakeon`: the rule's published claims check out; the weak point is that unitarity needs Λ ≡ 0 and the theory's own running switches Λ on",
+   "kind": "attack",
+   "outcome": "",
+   "route": ""
+  },
+  "attack:quadratic-gravity-fakeon/jaearl-2": {
+   "path": "proposals/quadratic-gravity-fakeon/attacks/jaearl-2.md",
+   "label": "Attack 2 on `quadratic-gravity-fakeon`: the inflation window is right but not this theory's alone, and kill conditions 1 and 5 undo each other",
    "kind": "attack",
    "outcome": "",
    "route": ""
@@ -3963,6 +3977,11 @@
   },
   "paper:1507.06308": {
    "label": "Codello & Jain 2016",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1508.00010": {
+   "label": "Lü, Perkins, Pope & Stelle 2015",
    "kind": "paper",
    "opened": true
   },
@@ -12706,6 +12725,36 @@
    "to": "paper:1803.08827"
   },
   {
+   "from": "attack:fakeon-black-hole/jaearl-1",
+   "rel": "attacks",
+   "to": "proposal:fakeon-black-hole"
+  },
+  {
+   "from": "attack:fakeon-black-hole/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1403.4226"
+  },
+  {
+   "from": "attack:fakeon-black-hole/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1502.01028"
+  },
+  {
+   "from": "attack:fakeon-black-hole/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1508.00010"
+  },
+  {
+   "from": "attack:fakeon-black-hole/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1809.05037"
+  },
+  {
+   "from": "attack:fakeon-black-hole/jaearl-1",
+   "rel": "refers",
+   "to": "note:1809.05037"
+  },
+  {
    "from": "attack:fixed-point-standard-model/jaearl-1",
    "rel": "attacks",
    "to": "proposal:fixed-point-standard-model"
@@ -13159,6 +13208,26 @@
    "from": "attack:quadratic-gravity-fakeon/jaearl-1",
    "rel": "refers",
    "to": "test:cosmological-constant"
+  },
+  {
+   "from": "attack:quadratic-gravity-fakeon/jaearl-2",
+   "rel": "attacks",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "attack:quadratic-gravity-fakeon/jaearl-2",
+   "rel": "cites",
+   "to": "paper:1311.0472"
+  },
+  {
+   "from": "attack:quadratic-gravity-fakeon/jaearl-2",
+   "rel": "cites",
+   "to": "paper:1807.06209"
+  },
+  {
+   "from": "attack:quadratic-gravity-fakeon/jaearl-2",
+   "rel": "cites",
+   "to": "paper:2005.10293"
   },
   {
    "from": "attack:rotating-ringdown-estimate/jaearl-1",
