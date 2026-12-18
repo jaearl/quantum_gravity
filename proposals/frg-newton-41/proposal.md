@@ -75,4 +75,4 @@ The last term has all modes below Λ_UV screened, so it is analytic in external 
 1. Bjerrum-Bohr, Donoghue & Holstein 2003, arXiv:hep-th/0211072, Sec. 3, Eqs. 18–44. **Opened.**
 2. Satz, Codello & Mazzitelli 2010, "Low energy Quantum Gravity from the Effective Average Action", arXiv:1006.3808v2, Sec. 4, Eqs. 29–44, conclusions. **Opened** in part.
 3. Draper, Knorr, Ripken & Saueressig 2020, arXiv:2007.04396v1, Secs. 5.1, 5.4. **Opened** in part.
-4. Bonanno et al. 2020, "Critical reflections on asymptotically safe gravity", arXiv:2004.06810, Secs. VI A, VII. **Opened** in part.
+4. Bonanno et al. 2020, "Critical reflections on asymptotically safe gravity", arXiv:2004.06810, Secs. III E, VII D. **Opened** in part.
