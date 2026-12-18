@@ -276,7 +276,7 @@ Library entry: [cosmological-constant](../constraints/cosmological-constant.md) 
 
 ## Entanglement of two masses through gravity alone
 
-Library entry: [gravitational-entanglement](../constraints/gravitational-entanglement.md) (widely-held-expectation, speculative).
+Library entry: [gravitational-entanglement](../constraints/gravitational-entanglement.md) (widely-held-expectation, reviewed).
 
 | Approach | Verdict | In brief |
 |---|---|---|

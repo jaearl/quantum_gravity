@@ -12378,7 +12378,7 @@
    "label": "Entanglement of two masses through gravity alone",
    "kind": "test",
    "type": "widely-held-expectation",
-   "status": "speculative"
+   "status": "reviewed"
   },
   "test:graviton-mass": {
    "path": "constraints/graviton-mass.md",
