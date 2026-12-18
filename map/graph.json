@@ -2357,6 +2357,11 @@
    "label": "Loop quantum gravity: an outside view",
    "kind": "note"
   },
+  "note:hep-th_0610241": {
+   "path": "sources/notes/hep-th_0610241.md",
+   "label": "Gravity and the standard model with neutrino mixing",
+   "kind": "note"
+  },
   "note:hep-th_9401069": {
    "path": "sources/notes/hep-th_9401069.md",
    "label": "The String Dilaton and a Least Coupling Principle",
@@ -6732,7 +6737,8 @@
   "paper:hep-th/0610241": {
    "label": "Chamseddine, Connes & Marcolli 2006, \"Gravity and the standard model with neutrino mixing\", Adv. Theor. Math. Phys. 11 (2007) 991",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/hep-th_0610241.md"
   },
   "paper:hep-th/0611174": {
    "label": "Yang 2006, \"Emergent Gravity from Noncommutative Spacetime\"",
@@ -28981,6 +28987,36 @@
    "from": "note:hep-th_0501114",
    "rel": "notes",
    "to": "paper:hep-th/0501114"
+  },
+  {
+   "from": "note:hep-th_0610241",
+   "rel": "cites",
+   "to": "paper:hep-th/0610241"
+  },
+  {
+   "from": "note:hep-th_0610241",
+   "rel": "notes",
+   "to": "paper:hep-th/0610241"
+  },
+  {
+   "from": "note:hep-th_0610241",
+   "rel": "refers",
+   "to": "cell:non-commutative-geometry/equivalence-principle"
+  },
+  {
+   "from": "note:hep-th_0610241",
+   "rel": "refers",
+   "to": "cell:non-commutative-geometry/gr-limit"
+  },
+  {
+   "from": "note:hep-th_0610241",
+   "rel": "refers",
+   "to": "cell:non-commutative-geometry/graviton-spin2"
+  },
+  {
+   "from": "note:hep-th_0610241",
+   "rel": "refers",
+   "to": "cell:non-commutative-geometry/two-loop-divergence"
   },
   {
    "from": "note:hep-th_9401069",
