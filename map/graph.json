@@ -1984,6 +1984,11 @@
    "label": "Causal sets: the published higher-curvature operators vanish on shell, so none carries the Goroff–Sagnotti term",
    "kind": "file"
   },
+  "file:problems/two-loop-divergence/partial/causal-set-riemann-cube-operator.md": {
+   "path": "problems/two-loop-divergence/partial/causal-set-riemann-cube-operator.md",
+   "label": "Causal sets: Madsen's Riemann reconstruction gives a Goroff–Sagnotti density from counts, but its coefficient is put in by hand",
+   "kind": "file"
+  },
   "file:problems/two-loop-divergence/partial/cdt-volume-data-blind-to-r3.md": {
    "path": "problems/two-loop-divergence/partial/cdt-volume-data-blind-to-r3.md",
    "label": "Causal dynamical triangulations: the volume profile and its fluctuations cannot fix the Goroff–Sagnotti coefficient",
@@ -6383,7 +6388,7 @@
   "paper:2610.36695": {
    "label": "Madsen 2026, \"Reconstruction of the Riemann tensor from causal order and element counts\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:2610.37790": {
    "label": "Jamil & Singh 2026, \"Primordial Gravitational Waves in Loop Quantum Cosmology\"",
@@ -27401,6 +27406,36 @@
   },
   {
    "from": "file:problems/two-loop-divergence/partial/causal-set-curvature-powers-vanish-on-shell.md",
+   "rel": "refers",
+   "to": "test:two-loop-divergence"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/causal-set-riemann-cube-operator.md",
+   "rel": "cites",
+   "to": "paper:2301.13525"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/causal-set-riemann-cube-operator.md",
+   "rel": "cites",
+   "to": "paper:2610.36695"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/causal-set-riemann-cube-operator.md",
+   "rel": "cites",
+   "to": "paper:2611.09056"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/causal-set-riemann-cube-operator.md",
+   "rel": "refers",
+   "to": "cell:causal-sets/two-loop-divergence"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/causal-set-riemann-cube-operator.md",
+   "rel": "refers",
+   "to": "note:2611.09056"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/causal-set-riemann-cube-operator.md",
    "rel": "refers",
    "to": "test:two-loop-divergence"
   },
