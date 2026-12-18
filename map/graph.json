@@ -1329,6 +1329,11 @@
    "label": "zero-action-gravity: horizon entropy on the cone, species by species",
    "kind": "development"
   },
+  "development:zero-action-gravity/cone-metric-determinants": {
+   "path": "proposals/zero-action-gravity/development/cone-metric-determinants.md",
+   "label": "zero-action-gravity: the unimodular metric determinants on the flat cone give −10 with regular modes; −16 needs the curvature potentials placed at the tip",
+   "kind": "development"
+  },
   "development:zero-action-gravity/cone-metric-share": {
    "path": "proposals/zero-action-gravity/development/cone-metric-share.md",
    "label": "zero-action-gravity: the metric's share of the horizon entropy on the cone is −16, argued from gauge independence",
@@ -7221,6 +7226,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:hep-th/9605153": {
+   "label": "Fursaev & Miele 1996, \"Cones, Spins and Heat Kernels\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:hep-th/9606001": {
    "label": "Chamseddine & Connes 1996, \"The Spectral Action Principle\"",
    "kind": "paper",
@@ -8417,6 +8427,46 @@
    "path": "proposals/zero-action-gravity/development/cone-entropy.md",
    "section": "What was tried and not done",
    "text": "Not done: the unimodular metric determinants on the cone; the Schwarzschild background; non-abelian or interacting fields; the logarithmic term (see development/log-coefficient.md); later work reading the vector contact term as edge modes (the proposal's [7], not opened)."
+  },
+  "question:development:zero-action-gravity/cone-metric-determinants#1": {
+   "label": "Not done: a derivation of the tip condition from the framework's rules. Rule 2 defines the loop by a proper-time cut; it does not say which self-adjoint exte...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/cone-metric-determinants.md",
+   "section": "What was tried and not done",
+   "text": "Not done: a derivation of the tip condition from the framework's rules. Rule 2 defines the loop by a proper-time cut; it does not say which self-adjoint extension the metric's operators take at a conical tip. That is the missing input."
+  },
+  "question:development:zero-action-gravity/cone-metric-determinants#2": {
+   "label": "Not done: the determinants on a cone that is not flat off the tip (Schwarzschild), where the potentials act off the tip too.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/cone-metric-determinants.md",
+   "section": "What was tried and not done",
+   "text": "Not done: the determinants on a cone that is not flat off the tip (Schwarzschild), where the potentials act off the tip too."
+  },
+  "question:development:zero-action-gravity/cone-metric-determinants#3": {
+   "label": "Not done: the transverse-traceless and transverse decompositions on the cone itself; Step 2 uses them off the tip and counts components. [1, Sec. 3.2] shows...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/cone-metric-determinants.md",
+   "section": "What was tried and not done",
+   "text": "Not done: the transverse-traceless and transverse decompositions on the cone itself; Step 2 uses them off the tip and counts components. [1, Sec. 3.2] shows this is where the extra spin-2 modes arise."
+  },
+  "question:development:zero-action-gravity/cone-metric-determinants#4": {
+   "label": "The regular-mode trace is not the published trace as a function of α (the published one has a constant 8π; this one vanishes at α = 1 and has a kink there)....",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/cone-metric-determinants.md",
+   "section": "What was tried and not done",
+   "text": "The regular-mode trace is not the published trace as a function of α (the published one has a constant 8π; this one vanishes at α = 1 and has a kink there). Only the entropies from α < 1 agree: −24 for the tensor's surface part in both."
+  },
+  "question:development:zero-action-gravity/cone-metric-determinants#5": {
+   "label": "The content-dependent correction to g (attack 5, item 3) is not included.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/zero-action-gravity/development/cone-metric-determinants.md",
+   "section": "What was tried and not done",
+   "text": "The content-dependent correction to g (attack 5, item 3) is not included."
   },
   "question:development:zero-action-gravity/cone-metric-share#1": {
    "label": "The unimodular determinants were not computed on the cone itself; Step 4 replaces that by a symmetry argument, and assumes the one-loop action is a local cov...",
@@ -22325,6 +22375,86 @@
    "to": "number:zag-metric-loop-g"
   },
   {
+   "from": "development:zero-action-gravity/cone-metric-determinants",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/cone-entropy"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-metric-determinants",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/cone-metric-share"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-metric-determinants",
+   "rel": "bears-on",
+   "to": "requirement:7"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-metric-determinants",
+   "rel": "bears-on",
+   "to": "requirement:8"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-metric-determinants",
+   "rel": "bears-on",
+   "to": "scorecard:zero-action-gravity/bh-entropy"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-metric-determinants",
+   "rel": "bears-on",
+   "to": "test:bh-entropy"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-metric-determinants",
+   "rel": "cites",
+   "to": "paper:1502.03758"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-metric-determinants",
+   "rel": "cites",
+   "to": "paper:hep-th/9605153"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-metric-determinants",
+   "rel": "of",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-metric-determinants",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/cone-metric-determinants#1"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-metric-determinants",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/cone-metric-determinants#2"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-metric-determinants",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/cone-metric-determinants#3"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-metric-determinants",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/cone-metric-determinants#4"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-metric-determinants",
+   "rel": "raises",
+   "to": "question:development:zero-action-gravity/cone-metric-determinants#5"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-metric-determinants",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/cone-entropy"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-metric-determinants",
+   "rel": "refers",
+   "to": "test:bh-entropy"
+  },
+  {
    "from": "development:zero-action-gravity/cone-metric-share",
    "rel": "bears-on",
    "to": "development:zero-action-gravity/cone-entropy"
@@ -33248,6 +33378,31 @@
    "from": "question:development:zero-action-gravity/cone-entropy#2",
    "rel": "refers",
    "to": "development:zero-action-gravity/log-coefficient"
+  },
+  {
+   "from": "question:development:zero-action-gravity/cone-metric-determinants#1",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/cone-metric-determinants#2",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/cone-metric-determinants#3",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/cone-metric-determinants#4",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/cone-metric-determinants#5",
+   "rel": "on",
+   "to": "proposal:zero-action-gravity"
   },
   {
    "from": "question:development:zero-action-gravity/cone-metric-share#1",
