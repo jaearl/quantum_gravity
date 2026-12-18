@@ -12023,6 +12023,24 @@
    "text": "Pending attacks (tasks 3466, 3473, 3475): 3466 as above. 3473 and 3475, on the notes about matter loops and horizon entropy, do not bear on this cell's tree-level statement."
   },
   {
+   "id": "question:scorecard:entire-form-factor-gravity/graviton-spin2#1",
+   "label": "To reproduces: the soft factor for fermions, vectors and gravitons from the framework's own vertices, and the statement at loop level.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/entire-form-factor-gravity/scorecard/graviton-spin2.md",
+   "section": "What would change the verdict",
+   "text": "To reproduces: the soft factor for fermions, vectors and gravitons from the framework's own vertices, and the statement at loop level."
+  },
+  {
+   "id": "question:scorecard:entire-form-factor-gravity/graviton-spin2#2",
+   "label": "To in-tension: the dressed propagator's complex poles (pending attacks, tasks 3466 and 3473) counted as states, which would break \"no ghosts\".",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/entire-form-factor-gravity/scorecard/graviton-spin2.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: the dressed propagator's complex poles (pending attacks, tasks 3466 and 3473) counted as states, which would break \"no ghosts\"."
+  },
+  {
    "id": "question:scorecard:entire-form-factor-gravity/gw-speed#1",
    "label": "To reproduces: the tensor wave equation on a matter-plus-Λ background derived from the rule, with the correction's coefficient.",
    "kind": "question",
@@ -12165,6 +12183,24 @@
    "path": "proposals/entire-form-factor-gravity/scorecard/lorentz-violation-photons.md",
    "section": "What would change the verdict",
    "text": "Pending attacks (tasks 3466, 3473, 3475): 3473 is on the matter-loop note, whose continuation is the same one; the others do not bear on this cell."
+  },
+  {
+   "id": "question:scorecard:entire-form-factor-gravity/newton-quantum-correction#1",
+   "label": "To partial or reproduces: a development file with the one-loop scattering of two heavy scalars from the framework's vertices, showing 41/(10π) for r ≫ 1/M, a...",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/entire-form-factor-gravity/scorecard/newton-quantum-correction.md",
+   "section": "What would change the verdict",
+   "text": "To partial or reproduces: a development file with the one-loop scattering of two heavy scalars from the framework's vertices, showing 41/(10π) for r ≫ 1/M, and the photon's term."
+  },
+  {
+   "id": "question:scorecard:entire-form-factor-gravity/newton-quantum-correction#2",
+   "label": "To in-tension: a different coefficient from that calculation, or a light pole from the dressed propagator that adds a long-range term.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/entire-form-factor-gravity/scorecard/newton-quantum-correction.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: a different coefficient from that calculation, or a light pole from the dressed propagator that adds a long-range term."
   },
   {
    "id": "question:scorecard:entire-form-factor-gravity/one-loop-gravity#1",
@@ -13614,6 +13650,13 @@
    "verdict": "consistent"
   },
   {
+   "id": "scorecard:entire-form-factor-gravity/graviton-spin2",
+   "path": "proposals/entire-form-factor-gravity/scorecard/graviton-spin2.md",
+   "label": "entire-form-factor-gravity x graviton-spin2",
+   "kind": "scorecard",
+   "verdict": "partial"
+  },
+  {
    "id": "scorecard:entire-form-factor-gravity/gw-speed",
    "path": "proposals/entire-form-factor-gravity/scorecard/gw-speed.md",
    "label": "entire-form-factor-gravity x gw-speed",
@@ -13645,6 +13688,13 @@
    "id": "scorecard:entire-form-factor-gravity/lorentz-violation-photons",
    "path": "proposals/entire-form-factor-gravity/scorecard/lorentz-violation-photons.md",
    "label": "entire-form-factor-gravity x lorentz-violation-photons",
+   "kind": "scorecard",
+   "verdict": "consistent"
+  },
+  {
+   "id": "scorecard:entire-form-factor-gravity/newton-quantum-correction",
+   "path": "proposals/entire-form-factor-gravity/scorecard/newton-quantum-correction.md",
+   "label": "entire-form-factor-gravity x newton-quantum-correction",
    "kind": "scorecard",
    "verdict": "consistent"
   },
@@ -34154,6 +34204,16 @@
    "to": "proposal:entire-form-factor-gravity"
   },
   {
+   "from": "question:scorecard:entire-form-factor-gravity/graviton-spin2#1",
+   "rel": "on",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "question:scorecard:entire-form-factor-gravity/graviton-spin2#2",
+   "rel": "on",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
    "from": "question:scorecard:entire-form-factor-gravity/gw-speed#1",
    "rel": "on",
    "to": "proposal:entire-form-factor-gravity"
@@ -34230,6 +34290,16 @@
   },
   {
    "from": "question:scorecard:entire-form-factor-gravity/lorentz-violation-photons#3",
+   "rel": "on",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "question:scorecard:entire-form-factor-gravity/newton-quantum-correction#1",
+   "rel": "on",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "question:scorecard:entire-form-factor-gravity/newton-quantum-correction#2",
    "rel": "on",
    "to": "proposal:entire-form-factor-gravity"
   },
@@ -35359,6 +35429,51 @@
    "to": "test:graviton-mass"
   },
   {
+   "from": "scorecard:entire-form-factor-gravity/graviton-spin2",
+   "rel": "of",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/graviton-spin2",
+   "rel": "on",
+   "to": "test:graviton-spin2"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/graviton-spin2",
+   "rel": "raises",
+   "to": "question:scorecard:entire-form-factor-gravity/graviton-spin2#1"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/graviton-spin2",
+   "rel": "raises",
+   "to": "question:scorecard:entire-form-factor-gravity/graviton-spin2#2"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/graviton-spin2",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/graviton-spin2",
+   "rel": "refers",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/graviton-spin2",
+   "rel": "refers",
+   "to": "proposal:form-factor-observable-content"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/graviton-spin2",
+   "rel": "refers",
+   "to": "synthesis:graviton-spin2"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/graviton-spin2",
+   "rel": "refers",
+   "to": "test:graviton-spin2"
+  },
+  {
    "from": "scorecard:entire-form-factor-gravity/gw-speed",
    "rel": "cites",
    "to": "paper:1110.5249"
@@ -35622,6 +35737,51 @@
    "from": "scorecard:entire-form-factor-gravity/lorentz-violation-photons",
    "rel": "refers",
    "to": "test:lorentz-violation-photons"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/newton-quantum-correction",
+   "rel": "of",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/newton-quantum-correction",
+   "rel": "on",
+   "to": "test:newton-quantum-correction"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/newton-quantum-correction",
+   "rel": "raises",
+   "to": "question:scorecard:entire-form-factor-gravity/newton-quantum-correction#1"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/newton-quantum-correction",
+   "rel": "raises",
+   "to": "question:scorecard:entire-form-factor-gravity/newton-quantum-correction#2"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/newton-quantum-correction",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/newton-quantum-correction",
+   "rel": "refers",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/newton-quantum-correction",
+   "rel": "refers",
+   "to": "synthesis:newton-quantum-correction"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/newton-quantum-correction",
+   "rel": "refers",
+   "to": "test:newton-quantum-correction"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/newton-quantum-correction",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
   },
   {
    "from": "scorecard:entire-form-factor-gravity/one-loop-gravity",
