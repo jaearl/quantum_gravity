@@ -2310,6 +2310,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/rotating-ringdown/partial/type-ii-r4-220-combined.md",
+   "path": "problems/rotating-ringdown/partial/type-ii-r4-220-combined.md",
+   "label": "Type II strings give the published isospectral quartic theory, ε = ζ(3)α′³/256: [1]'s summed 220 fits agree with the modified-Teukolsky curves to 9% for a ≤ 0.65, and at a = 0.68 δf/f ≈ −6.4α (polar), δτ/τ ≈ −24α (axial)",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/separating-observable/partial/blue-tilt-out-of-reach.md",
    "path": "problems/separating-observable/partial/blue-tilt-out-of-reach.md",
    "label": "The form factor's blue tensor tilt is out of reach of the opened CMB forecasts: the tensor-form-factor separator's F5 tilt item checked",
@@ -3731,6 +3737,12 @@
   {
    "id": "paper:0912.5297",
    "label": "Carr, Kohri, Sendouda & Yokoyama 2010, \"New cosmological constraints on primordial black holes\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:1001.2535",
+   "label": "Green, Russo & Vanhove 2010, \"Automorphic properties of low energy string amplitudes in various dimensions\"",
    "kind": "paper",
    "opened": true
   },
@@ -6935,6 +6947,12 @@
    "opened": true
   },
   {
+   "id": "paper:2310.12326",
+   "label": "Bolokhov 2023",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:2311.05380",
    "label": "Zinhailo 2023 (revised 2024), \"Quasinormal spectrum in the asymptotically safe gravity\"",
    "kind": "paper",
@@ -7133,6 +7151,12 @@
    "label": "Stashko 2024",
    "kind": "paper",
    "opened": false
+  },
+  {
+   "id": "paper:2407.12080",
+   "label": "Cano & David 2024, \"Isospectrality in Effective Field Theory Extensions of General Relativity\"",
+   "kind": "paper",
+   "opened": true
   },
   {
    "id": "paper:2407.20760",
@@ -7406,6 +7430,12 @@
    "opened": true
   },
   {
+   "id": "paper:2509.08664",
+   "label": "Cano, David & van der Velde 2025, \"Eikonal quasinormal modes of highly-spinning black holes in higher-curvature gravity: a window into extremality\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:2510.10270",
    "label": "Feng & Yang 2025",
    "kind": "paper",
@@ -7414,6 +7444,12 @@
   {
    "id": "paper:2510.14552",
    "label": "Spina 2025, \"Black Holes in Asymptotic Safety\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:2510.17962",
+   "label": "Cano, David & van der Velde 2025, \"Amplification of new physics in the quasinormal mode spectrum of highly-rotating black holes\"",
    "kind": "paper",
    "opened": true
   },
@@ -29785,6 +29821,51 @@
    "from": "file:problems/rotating-ringdown/partial/smeared-kerr-scalar-220.md",
    "rel": "uses",
    "to": "number:planck-length"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/type-ii-r4-220-combined.md",
+   "rel": "cites",
+   "to": "paper:1001.2535"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/type-ii-r4-220-combined.md",
+   "rel": "cites",
+   "to": "paper:2307.07431"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/type-ii-r4-220-combined.md",
+   "rel": "cites",
+   "to": "paper:2310.12326"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/type-ii-r4-220-combined.md",
+   "rel": "cites",
+   "to": "paper:2407.12080"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/type-ii-r4-220-combined.md",
+   "rel": "cites",
+   "to": "paper:2409.04517"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/type-ii-r4-220-combined.md",
+   "rel": "cites",
+   "to": "paper:2411.17893"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/type-ii-r4-220-combined.md",
+   "rel": "cites",
+   "to": "paper:2509.08664"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/type-ii-r4-220-combined.md",
+   "rel": "cites",
+   "to": "paper:2510.17962"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/type-ii-r4-220-combined.md",
+   "rel": "refers",
+   "to": "test:kerr-ringdown"
   },
   {
    "from": "file:problems/separating-observable/partial/blue-tilt-out-of-reach.md",
