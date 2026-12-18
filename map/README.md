@@ -13,7 +13,7 @@ python scripts/trace.py proposals/zero-action-gravity/proposal.md
 python scripts/trace.py number:zag-metric-loop-g
 ```
 
-Counts: 8 approach, 36 attack, 144 cell, 64 development, 114 file, 65 note, 13 number, 866 paper, 31 proposal, 7 qg, 563 question, 11 requirement, 71 scorecard, 19 synthesis, 19 test; 5251 links.
+Counts: 8 approach, 37 attack, 144 cell, 64 development, 114 file, 65 note, 13 number, 868 paper, 31 proposal, 7 qg, 563 question, 11 requirement, 71 scorecard, 19 synthesis, 19 test; 5260 links.
 
 ## Numbers
 
@@ -47,8 +47,8 @@ Papers by the number of files that cite them. A challenge to one of these reache
 | arXiv:2004.06810, Bonanno, Eichhorn, Gies, Pawlowski, Percacci, Reuter, Saueressig & Vacca 2020, "Critical reflections on asymptotically safe gravity" | 21 | `sources/notes/2004.06810.md` |
 | arXiv:1905.08669, [L] Loll 2019, "Quantum Gravity from Causal Dynamical Triangulations: A Review" | 20 | `sources/notes/1905.08669.md` |
 | arXiv:1903.11544, Surya 2019, "The causal set approach to quantum gravity", Living Rev. Relativ | 17 | `sources/notes/1903.11544.md` |
+| arXiv:1704.07728, Anselmi 2017, "On the quantum field theory of the gravitational interactions" | 14 | - |
 | arXiv:0704.0777, Green, Ooguri & Schwarz 2007, "Decoupling Supergravity from the Superstring" | 13 | - |
-| arXiv:1704.07728, Anselmi 2017, "On the quantum field theory of the gravitational interactions" | 13 | - |
 | arXiv:2604.05641, Ambjørn & Loll 2026, "Causal Dynamical Triangulations: New Lattice Theory of Quantum Gravity" | 13 | `sources/notes/2604.05641.md` |
 | arXiv:0904.0453, Jenkins 2009, "Constraints on emergent gravity" | 12 | `sources/notes/0904.0453.md` |
 | arXiv:2606.21522, Eichhorn 2026, "Asymptotically safe quantum gravity and its phenomenology -- a review" | 12 | `sources/notes/2606.21522.md` |
@@ -68,6 +68,6 @@ Papers by the number of files that cite them. A challenge to one of these reache
 
 - **entire-form-factor-gravity** (speculative): 1 attacks (1 pending); 18 of 18 scorecard cells (10 consistent, 4 not-addressed, 4 partial); 2 development files.
 - **fixed-point-standard-model** (speculative): 2 attacks (2 pending); 17 of 18 scorecard cells (11 consistent, 5 not-addressed, 1 partial); 1 development files.
-- **quadratic-gravity-fakeon** (speculative): 0 attacks (); 18 of 18 scorecard cells (5 consistent, 3 not-addressed, 10 partial); 14 development files.
+- **quadratic-gravity-fakeon** (speculative): 1 attacks (1 pending); 18 of 18 scorecard cells (5 consistent, 3 not-addressed, 10 partial); 14 development files.
 - **zero-action-gravity** (speculative): 7 attacks (4 needs-change, 3 pending); 18 of 18 scorecard cells (6 consistent, 2 not-addressed, 10 partial); 47 development files.
 

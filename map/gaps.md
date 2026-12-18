@@ -59,12 +59,12 @@ Weight: files that rest on the raising file, plus three for each test, file, req
 | 6 | 290 | kill | A bound, below what prediction 1 needs, on the number of species that are lighter than the inflationary Hubble rate or were ever thermalised. | `proposals/zero-action-gravity/proposal.md` (What would kill it) | - |
 | 7 | 290 | kill | Primordial tensor modes at r > 0.005 with a hidden scalar found above 1.3 × 10⁻¹⁶ eV (isocurvature.md). | `proposals/zero-action-gravity/proposal.md` (What would kill it) | - |
 | 8 | 290 | kill | Gravity shown unable to entangle two masses. | `proposals/zero-action-gravity/proposal.md` (What would kill it) | - |
-| 9 | 147 | kill | Primordial tensor modes with r above 12/N² (0.005 for N ≥ 50). | `proposals/quadratic-gravity-fakeon/proposal.md` (What would kill it) | - |
-| 10 | 147 | kill | A measured n_T that is not −r/8. | `proposals/quadratic-gravity-fakeon/proposal.md` (What would kill it) | - |
-| 11 | 147 | kill | A proof that the purely-virtual rule fails at some loop order, or breaks diffeomorphism Ward identities. | `proposals/quadratic-gravity-fakeon/proposal.md` (What would kill it) | - |
-| 12 | 147 | kill | A non-perturbative effect (for instance in black-hole formation) in which χ appears as a state. | `proposals/quadratic-gravity-fakeon/proposal.md` (What would kill it) | - |
-| 13 | 147 | kill | Evidence that inflation was not driven by φ: prediction 1 then becomes a bound on nothing, and the framework has no number that differs from general relativi... | `proposals/quadratic-gravity-fakeon/proposal.md` (What would kill it) | - |
-| 14 | 147 | kill | Unitarity failing for Λ > 0 in a way the size of Λ does not suppress. | `proposals/quadratic-gravity-fakeon/proposal.md` (What would kill it) | - |
+| 9 | 148 | kill | Primordial tensor modes with r above 12/N² (0.005 for N ≥ 50). | `proposals/quadratic-gravity-fakeon/proposal.md` (What would kill it) | - |
+| 10 | 148 | kill | A measured n_T that is not −r/8. | `proposals/quadratic-gravity-fakeon/proposal.md` (What would kill it) | - |
+| 11 | 148 | kill | A proof that the purely-virtual rule fails at some loop order, or breaks diffeomorphism Ward identities. | `proposals/quadratic-gravity-fakeon/proposal.md` (What would kill it) | - |
+| 12 | 148 | kill | A non-perturbative effect (for instance in black-hole formation) in which χ appears as a state. | `proposals/quadratic-gravity-fakeon/proposal.md` (What would kill it) | - |
+| 13 | 148 | kill | Evidence that inflation was not driven by φ: prediction 1 then becomes a bound on nothing, and the framework has no number that differs from general relativi... | `proposals/quadratic-gravity-fakeon/proposal.md` (What would kill it) | - |
+| 14 | 148 | kill | Unitarity failing for Λ > 0 in a way the size of Λ does not suppress. | `proposals/quadratic-gravity-fakeon/proposal.md` (What would kill it) | - |
 | 15 | 89 | kill | A complex zero of the dressed propagator that is a state (the open half of [5]; attack tasks on the notes). | `proposals/entire-form-factor-gravity/proposal.md` (What would kill it) | - |
 | 16 | 89 | kill | The continuation from Euclidean momenta failing to give unitary amplitudes in gravity. | `proposals/entire-form-factor-gravity/proposal.md` (What would kill it) | - |
 | 17 | 89 | kill | A measured monotonic or Yukawa-type departure from the inverse-square law. | `proposals/entire-form-factor-gravity/proposal.md` (What would kill it) | - |

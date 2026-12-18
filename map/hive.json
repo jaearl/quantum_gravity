@@ -234,6 +234,14 @@
    "route": "inconsistency"
   },
   {
+   "id": "attack:quadratic-gravity-fakeon/jaearl-1",
+   "path": "proposals/quadratic-gravity-fakeon/attacks/jaearl-1.md",
+   "label": "Attack 1 on `quadratic-gravity-fakeon`: the rule's published claims check out; the weak point is that unitarity needs Λ ≡ 0 and the theory's own running switches Λ on",
+   "kind": "attack",
+   "outcome": "",
+   "route": ""
+  },
+  {
    "id": "attack:rotating-ringdown-estimate/jaearl-1",
    "path": "proposals/rotating-ringdown-estimate/attacks/jaearl-1.md",
    "label": "Attack: has it been done?",
@@ -5641,6 +5649,12 @@
    "opened": true
   },
   {
+   "id": "paper:1909.04955",
+   "label": "Anselmi 2019",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:1909.08620",
    "label": "Barton, Counsell, Dowker, Gould, Jubb & Taylor 2019, \"Horizon molecules in causal set theory\"",
    "kind": "paper",
@@ -6477,7 +6491,7 @@
   },
   {
    "id": "paper:2308.09006",
-   "label": "",
+   "label": "Kubo & Kugo 2023",
    "kind": "paper",
    "opened": false
   },
@@ -6562,6 +6576,12 @@
   {
    "id": "paper:2312.06794",
    "label": "",
+   "kind": "paper",
+   "opened": false
+  },
+  {
+   "id": "paper:2312.09045",
+   "label": "Piva 2023",
    "kind": "paper",
    "opened": false
   },
@@ -15128,6 +15148,51 @@
    "from": "attack:one-length/jaearl-3",
    "rel": "cites",
    "to": "paper:gr-qc/0503057"
+  },
+  {
+   "from": "attack:quadratic-gravity-fakeon/jaearl-1",
+   "rel": "attacks",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "attack:quadratic-gravity-fakeon/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1704.07728"
+  },
+  {
+   "from": "attack:quadratic-gravity-fakeon/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1801.00915"
+  },
+  {
+   "from": "attack:quadratic-gravity-fakeon/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1803.07777"
+  },
+  {
+   "from": "attack:quadratic-gravity-fakeon/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1806.03605"
+  },
+  {
+   "from": "attack:quadratic-gravity-fakeon/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1909.04955"
+  },
+  {
+   "from": "attack:quadratic-gravity-fakeon/jaearl-1",
+   "rel": "cites",
+   "to": "paper:2308.09006"
+  },
+  {
+   "from": "attack:quadratic-gravity-fakeon/jaearl-1",
+   "rel": "cites",
+   "to": "paper:2312.09045"
+  },
+  {
+   "from": "attack:quadratic-gravity-fakeon/jaearl-1",
+   "rel": "refers",
+   "to": "test:cosmological-constant"
   },
   {
    "from": "attack:rotating-ringdown-estimate/jaearl-1",

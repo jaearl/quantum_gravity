@@ -2757,6 +2757,14 @@
   ],
   "published": "2018-06-02"
  },
+ "1806.03605": {
+  "title": "Quantum Gravity, Fakeons And Microcausality",
+  "authors": [
+   "Damiano Anselmi",
+   "Marco Piva"
+  ],
+  "published": "2018-06-10"
+ },
  "1806.05407": {
   "title": "Inflation in an effective gravitational model & asymptotic safety",
   "authors": [
@@ -3468,6 +3476,13 @@
    "Andrew J. Tolley"
   ],
   "published": "2019-09-02"
+ },
+ "1909.04955": {
+  "title": "Fakeons, unitarity, massive gravitons and the cosmological constant",
+  "authors": [
+   "Damiano Anselmi"
+  ],
+  "published": "2019-09-11"
  },
  "1909.08620": {
   "title": "Horizon Molecules in Causal Set Theory",
@@ -6780,6 +6795,14 @@
   ],
   "published": "2023-08-05"
  },
+ "2308.09006": {
+  "title": "Unitarity Violation in Field Theories of Lee-Wick's Complex Ghost",
+  "authors": [
+   "Jisuke Kubo",
+   "Taichiro Kugo"
+  ],
+  "published": "2023-08-17"
+ },
  "2309.00722": {
   "title": "Quasinormal modes of loop quantum black holes near the Planck scale",
   "authors": [
@@ -6855,6 +6878,13 @@
    "Benjamin Knorr"
   ],
   "published": "2023-12-06"
+ },
+ "2312.09045": {
+  "title": "High-energy behavior of scattering amplitudes in theories with purely virtual particles",
+  "authors": [
+   "Marco Piva"
+  ],
+  "published": "2023-12-14"
  },
  "2312.13935": {
   "title": "Area-metric gravity revisited",
