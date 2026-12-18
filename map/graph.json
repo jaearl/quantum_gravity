@@ -1899,6 +1899,11 @@
    "label": "The axial gravitational 220 tone on the two model metrics without spin: 11–13% larger shifts than the scalar, and the light ring 15% low",
    "kind": "file"
   },
+  "file:problems/rotating-ringdown/partial/cubic-eft-hole-modes.md": {
+   "path": "problems/rotating-ringdown/partial/cubic-eft-hole-modes.md",
+   "label": "The Calmet–Kuipers c₆ hole: its published modes are test-field modes; the gravitational 220 follows from Cano et al. with α_ev = 16π c₆ (l_P/GM)⁴",
+   "kind": "file"
+  },
   "file:problems/rotating-ringdown/partial/cutoff-choice-not-unique.md": {
    "path": "problems/rotating-ringdown/partial/cutoff-choice-not-unique.md",
    "label": "The rotating Bonanno–Reuter metric is not unique: the cutoff choices its authors allow move the light-ring shift coefficient by a factor of 19 at a/M = 0.68",
@@ -5168,6 +5173,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:2005.13923": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:2005.14705": {
    "label": "Frusciante & Benetti 2021, \"Cosmological constraints on Hořava gravity revised in light of GW170817 and GRB170817A and the degeneracy with massive neutrinos\", P",
    "kind": "paper",
@@ -5371,7 +5381,7 @@
    "opened": false
   },
   "paper:2108.06824": {
-   "label": "Calmet & Kuipers 2021, \"Quantum gravitational corrections to the entropy of a Schwarzschild black hole\"",
+   "label": "Calmet & Kuipers 2021, \"Quantum gravitational corrections to the entropy of a Schwarzschild black hole\", Phys. Rev. D 104, 066012",
    "kind": "paper",
    "opened": true
   },
@@ -6137,6 +6147,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:2506.10847": {
+   "label": "Casadio, Noberto Souza & da Rocha 2025, \"Quantum gravitational corrections at third-order curvature, acoustic analog black holes and their quasinormal modes\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:2506.18745": {
    "label": "Boguñá & Krioukov 2025, \"Local d'Alembertian for causal sets\"",
    "kind": "paper",
@@ -6437,6 +6452,11 @@
   },
   "paper:2610.16054": {
    "label": "Lui & Chung 2026, \"Quasinormal modes of rotating black holes with ultralight scalar fields\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:2610.20996": {
+   "label": "C. Noberto de Souza 2026, \"Quantum-Corrected and Hairy Black Holes via Analogue Gravity\" (PhD thesis, supervisor R. da Rocha)",
    "kind": "paper",
    "opened": true
   },
@@ -27028,6 +27048,61 @@
    "from": "file:problems/rotating-ringdown/partial/axial-220-no-spin.md",
    "rel": "refers",
    "to": "test:kerr-ringdown"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/cubic-eft-hole-modes.md",
+   "rel": "cites",
+   "to": "paper:2108.06824"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/cubic-eft-hole-modes.md",
+   "rel": "cites",
+   "to": "paper:2307.07431"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/cubic-eft-hole-modes.md",
+   "rel": "cites",
+   "to": "paper:2405.13552"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/cubic-eft-hole-modes.md",
+   "rel": "cites",
+   "to": "paper:2409.04517"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/cubic-eft-hole-modes.md",
+   "rel": "cites",
+   "to": "paper:2411.17893"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/cubic-eft-hole-modes.md",
+   "rel": "cites",
+   "to": "paper:2506.10847"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/cubic-eft-hole-modes.md",
+   "rel": "cites",
+   "to": "paper:2610.20996"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/cubic-eft-hole-modes.md",
+   "rel": "mentions",
+   "to": "paper:1808.08962"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/cubic-eft-hole-modes.md",
+   "rel": "mentions",
+   "to": "paper:2005.13923"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/cubic-eft-hole-modes.md",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/ringdown-kappa"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/cubic-eft-hole-modes.md",
+   "rel": "refers",
+   "to": "proposal:ringdown-one-loop-constant"
   },
   {
    "from": "file:problems/rotating-ringdown/partial/cutoff-choice-not-unique.md",
