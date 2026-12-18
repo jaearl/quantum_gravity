@@ -26529,6 +26529,11 @@
   {
    "from": "file:project/agent-performance.md",
    "rel": "refers",
+   "to": "cell:string-theory/inverse-square-short-range"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
    "to": "cell:supergravity/graviton-spin2"
   },
   {
