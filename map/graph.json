@@ -1545,6 +1545,11 @@
    "label": "The binding-energy method tests the 1/r law only through a mass exponent: what the 1996 table shows and what the 2021 exponent constrains",
    "kind": "file"
   },
+  "file:problems/cdt-two-mass-force/partial/eight-ising-spins-in-2d-cdt.md": {
+   "path": "problems/cdt-two-mass-force/partial/eight-ising-spins-in-2d-cdt.md",
+   "label": "Eight Ising spins on two-dimensional causal triangulations: the source behind the d_H = 3 citation, and what it measured",
+   "kind": "file"
+  },
   "file:problems/cdt-two-mass-force/partial/exact-curve-for-the-binding-ratio.md": {
    "path": "problems/cdt-two-mass-force/partial/exact-curve-for-the-binding-ratio.md",
    "label": "The curve the binding ratio follows for exact Newtonian attraction: what the three-parameter fit returns on a short lattice, and a short-distance form that measures G and the power of 1/r",
@@ -6616,6 +6621,16 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:hep-lat/9908054": {
+   "label": "J. Ambjørn, K. N. Anagnostopoulos, R. Loll, \"On the phase diagram of 2d Lorentzian Quantum Gravity\"",
+   "kind": "paper",
+   "opened": false
+  },
+  "paper:hep-lat/9909129": {
+   "label": "J. Ambjørn, K. N. Anagnostopoulos, R. Loll, \"Crossing the c=1 barrier in 2d Lorentzian quantum gravity\"",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:hep-ph/0008116": {
    "label": "D. B. Kaplan & M. B. Wise 2000, \"Couplings of a light dilaton and violations of the equivalence principle\"",
    "kind": "paper",
@@ -6713,6 +6728,11 @@
    "kind": "paper",
    "opened": true,
    "note": "sources/notes/hep-th_0008089.md"
+  },
+  "paper:hep-th/0011194": {
+   "label": "\"Discrete Lorentzian Quantum Gravity\"",
+   "kind": "paper",
+   "opened": false
   },
   "paper:hep-th/0105082": {
    "label": "Carroll, Harvey, Kostelecký, Lane & Okamoto 2001, \"Noncommutative Field Theory and Lorentz Violation\"",
@@ -7057,6 +7077,11 @@
    "label": "Becker & Becker 1998, \"Quantum Gravity Corrections for Schwarzschild Black Holes\"",
    "kind": "paper",
    "opened": true
+  },
+  "paper:hep-th/9904012": {
+   "label": "J. Ambjørn, K. N. Anagnostopoulos, R. Loll, \"A new perspective on matter coupling in 2d quantum gravity\", Phys. Rev. D 60 (1999) 104035",
+   "kind": "paper",
+   "opened": false
   },
   "paper:hep-th/9905177": {
    "label": "Bousso 1999, \"A Covariant Entropy Conjecture\"",
@@ -24995,6 +25020,31 @@
    "to": "paper:hep-lat/9604023"
   },
   {
+   "from": "file:problems/cdt-two-mass-force/partial/eight-ising-spins-in-2d-cdt.md",
+   "rel": "cites",
+   "to": "paper:1201.1590"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/eight-ising-spins-in-2d-cdt.md",
+   "rel": "cites",
+   "to": "paper:hep-lat/9908054"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/eight-ising-spins-in-2d-cdt.md",
+   "rel": "cites",
+   "to": "paper:hep-lat/9909129"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/eight-ising-spins-in-2d-cdt.md",
+   "rel": "cites",
+   "to": "paper:hep-th/0011194"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/eight-ising-spins-in-2d-cdt.md",
+   "rel": "cites",
+   "to": "paper:hep-th/9904012"
+  },
+  {
    "from": "file:problems/cdt-two-mass-force/partial/exact-curve-for-the-binding-ratio.md",
    "rel": "cites",
    "to": "paper:2102.04492"
@@ -25038,6 +25088,11 @@
    "from": "file:problems/cdt-two-mass-force/partial/matter-backreaction-in-2d-cdt.md",
    "rel": "cites",
    "to": "paper:1412.3873"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/matter-backreaction-in-2d-cdt.md",
+   "rel": "cites",
+   "to": "paper:hep-lat/9909129"
   },
   {
    "from": "file:problems/cdt-two-mass-force/partial/matter-backreaction-in-4d-cdt.md",
