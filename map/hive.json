@@ -1458,6 +1458,12 @@
    "kind": "development"
   },
   {
+   "id": "development:quadratic-gravity-fakeon/horizon-cone-entropy",
+   "path": "proposals/quadratic-gravity-fakeon/development/horizon-cone-entropy.md",
+   "label": "Entanglement entropy across a Rindler horizon with the graviton, φ and χ on the cone: χ enters with weight −13, and the cone's logarithm is not the published running of 1/G, for quadratic-gravity-fakeon",
+   "kind": "development"
+  },
+  {
    "id": "development:quadratic-gravity-fakeon/inflation-spectra",
    "path": "proposals/quadratic-gravity-fakeon/development/inflation-spectra.md",
    "label": "The tensor and scalar spectra of inflation with the purely-virtual projection, and the window at next order, for quadratic-gravity-fakeon",
@@ -5630,6 +5636,12 @@
    "opened": true
   },
   {
+   "id": "paper:1804.09944",
+   "label": "Salvio 2018, \"Quadratic Gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1804.11315",
    "label": "Anastopoulos & Hu 2018, comment on [1] and [2]",
    "kind": "paper",
@@ -9321,6 +9333,51 @@
    "path": "proposals/quadratic-gravity-fakeon/development/euler-counterterm.md",
    "section": "What was tried and not done",
    "text": "The project checker and build_map.py were not run; the block runs in my own script."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/horizon-cone-entropy#1",
+   "label": "Not done: the cone with the full fourth-order operator, including the terms where the tip's curvature mixes h's sectors; Step 5(c) says they matter. A defini...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/horizon-cone-entropy.md",
+   "section": "What was tried and not done",
+   "text": "Not done: the cone with the full fourth-order operator, including the terms where the tip's curvature mixes h's sectors; Step 5(c) says they matter. A definition of the quantum theory of the metric on a singular background is missing: \"one must first formulate the quantum theory for the metric perturbations on singular backgrounds\" [1, Sec. 5.3]."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/horizon-cone-entropy#2",
+   "label": "Not done: Schwarzschild in place of Rindler; a physical (gauge-invariant) version of the comparison, such as the running of m_χ²/M̄².",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/horizon-cone-entropy.md",
+   "section": "What was tried and not done",
+   "text": "Not done: Schwarzschild in place of Rindler; a physical (gauge-invariant) version of the comparison, such as the running of m_χ²/M̄²."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/horizon-cone-entropy#3",
+   "label": "Not done: X of [2] in the gauge used here.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/horizon-cone-entropy.md",
+   "section": "What was tried and not done",
+   "text": "Not done: X of [2] in the gauge used here."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/horizon-cone-entropy#4",
+   "label": "The derivative at β = 2π is taken from α < 1. From α > 1 the |j| term changes sign (the mode sum has a kink at α = 1 for j ≠ 0); [1] continues analytically f...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/horizon-cone-entropy.md",
+   "section": "What was tried and not done",
+   "text": "The derivative at β = 2π is taken from α < 1. From α > 1 the |j| term changes sign (the mode sum has a kink at α = 1 for j ≠ 0); [1] continues analytically from one side, as here."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/horizon-cone-entropy#5",
+   "label": "Tried: reading the spin-2 tip term from tr E = −6R of the Lichnerowicz operator. It gives −3j² per component where the modes give −3|j|; they agree for j = 1...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/horizon-cone-entropy.md",
+   "section": "What was tried and not done",
+   "text": "Tried: reading the spin-2 tip term from tr E = −6R of the Lichnerowicz operator. It gives −3j² per component where the modes give −3|j|; they agree for j = 1 and differ for j = 2 (Step 2)."
   },
   {
    "id": "question:development:quadratic-gravity-fakeon/inflation-spectra#1",
@@ -23245,6 +23302,86 @@
    "to": "test:bh-entropy"
   },
   {
+   "from": "development:quadratic-gravity-fakeon/horizon-cone-entropy",
+   "rel": "bears-on",
+   "to": "file:proposals/quadratic-gravity-fakeon/requirements.md"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/horizon-cone-entropy",
+   "rel": "bears-on",
+   "to": "proposal:fakeon-black-hole"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/horizon-cone-entropy",
+   "rel": "bears-on",
+   "to": "requirement:7"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/horizon-cone-entropy",
+   "rel": "bears-on",
+   "to": "scorecard:quadratic-gravity-fakeon/bh-entropy"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/horizon-cone-entropy",
+   "rel": "bears-on",
+   "to": "test:bh-entropy"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/horizon-cone-entropy",
+   "rel": "cites",
+   "to": "paper:1804.09944"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/horizon-cone-entropy",
+   "rel": "cites",
+   "to": "paper:hep-th/9605153"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/horizon-cone-entropy",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/horizon-cone-entropy",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/horizon-cone-entropy#1"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/horizon-cone-entropy",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/horizon-cone-entropy#2"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/horizon-cone-entropy",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/horizon-cone-entropy#3"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/horizon-cone-entropy",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/horizon-cone-entropy#4"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/horizon-cone-entropy",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/horizon-cone-entropy#5"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/horizon-cone-entropy",
+   "rel": "refers",
+   "to": "development:quadratic-gravity-fakeon/euler-counterterm"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/horizon-cone-entropy",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/cone-entropy"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/horizon-cone-entropy",
+   "rel": "refers",
+   "to": "proposal:fakeon-black-hole"
+  },
+  {
    "from": "development:quadratic-gravity-fakeon/inflation-spectra",
    "rel": "bears-on",
    "to": "file:proposals/quadratic-gravity-fakeon/requirements.md"
@@ -24558,6 +24695,11 @@
    "from": "development:zero-action-gravity/cone-metric-determinants",
    "rel": "raises",
    "to": "question:development:zero-action-gravity/cone-metric-determinants#5"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-metric-determinants",
+   "rel": "refers",
+   "to": "development:quadratic-gravity-fakeon/horizon-cone-entropy"
   },
   {
    "from": "development:zero-action-gravity/cone-metric-determinants",
@@ -35111,6 +35253,31 @@
   },
   {
    "from": "question:development:quadratic-gravity-fakeon/euler-counterterm#4",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/horizon-cone-entropy#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/horizon-cone-entropy#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/horizon-cone-entropy#3",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/horizon-cone-entropy#4",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/horizon-cone-entropy#5",
    "rel": "on",
    "to": "proposal:quadratic-gravity-fakeon"
   },
