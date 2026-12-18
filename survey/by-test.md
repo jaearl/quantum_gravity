@@ -70,7 +70,7 @@ Library entry: [hawking-temperature](../constraints/hawking-temperature.md) (est
 
 | Approach | Verdict | In brief |
 |---|---|---|
-| [String theory](string-theory/hawking-temperature.md) | partial | For near-extremal black holes made of D-branes, in five dimensions with three charges and in four dimensions with four charges, the emission calculated in string theory agrees with Hawking's: the temperature and rate [1], the low-energy… |
+| [String theory](string-theory/hawking-temperature.md) | partial | For near-extremal black holes made of D-branes, in five dimensions with three charges and in four dimensions with four charges, the emission calculated in string theory agrees with Hawking's: the temperature and the thermal form of the… |
 | [Loop quantum gravity](loop-quantum-gravity/hawking-temperature.md) | partial | I found no emission calculation from the full theory. |
 | [Asymptotic safety](asymptotic-safety/hawking-temperature.md) | partial | The temperature is obtained for model metrics, not from the full theory. |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/hawking-temperature.md) | not-addressed | I found no calculation or measurement of Hawking radiation, or of a horizon temperature, in this approach. |
