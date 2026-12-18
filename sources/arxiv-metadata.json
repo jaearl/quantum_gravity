@@ -4207,6 +4207,14 @@
   ],
   "published": "2021-07-19"
  },
+ "2108.06824": {
+  "title": "Quantum Gravitational Corrections to the Entropy of a Schwarzschild Black Hole",
+  "authors": [
+   "Xavier Calmet",
+   "Folkert Kuipers"
+  ],
+  "published": "2021-08-15"
+ },
  "2109.07096": {
   "title": "Light Speed Variation with Brane/String-Inspired Space-Time Foam",
   "authors": [
@@ -7326,6 +7334,13 @@
   ],
   "published": "2024-05-07"
  },
+ "2405.13552": {
+  "title": "Quantum gravitational corrections to the Schwarzschild spacetime and quasinormal frequencies",
+  "authors": [
+   "Alexey Dubinsky"
+  ],
+  "published": "2024-05-22"
+ },
  "2406.03353": {
   "title": "Quasinormal Modes in Noncommutative Schwarzschild Black Holes: A Spectral Analysis",
   "authors": [
@@ -9564,6 +9579,13 @@
    "Ali H. Chamseddine"
   ],
   "published": "2025-11-08"
+ },
+ "2511.11726": {
+  "title": "Universality of Quasinormal-Mode Shifts from Small Nonlocal Effective Couplings",
+  "authors": [
+   "Anisur Rahaman"
+  ],
+  "published": "2025-11-13"
  },
  "2512.10613": {
   "title": "Inflation at the End of 2025: Constraints on $r$ and $n_s$ Using the Latest CMB and BAO Data",

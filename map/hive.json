@@ -306,6 +306,14 @@
    "route": ""
   },
   {
+   "id": "attack:ringdown-one-loop-constant/jaearl-1",
+   "path": "proposals/ringdown-one-loop-constant/attacks/jaearl-1.md",
+   "label": "Attack 1 on ringdown-one-loop-constant: prior work, and whether the background stays put",
+   "kind": "attack",
+   "outcome": "",
+   "route": ""
+  },
+  {
    "id": "attack:rotating-ringdown-estimate/jaearl-1",
    "path": "proposals/rotating-ringdown-estimate/attacks/jaearl-1.md",
    "label": "Attack: has it been done?",
@@ -15672,6 +15680,31 @@
    "from": "attack:quadratic-gravity-fakeon/jaearl-2",
    "rel": "cites",
    "to": "paper:2005.10293"
+  },
+  {
+   "from": "attack:ringdown-one-loop-constant/jaearl-1",
+   "rel": "attacks",
+   "to": "proposal:ringdown-one-loop-constant"
+  },
+  {
+   "from": "attack:ringdown-one-loop-constant/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1704.00261"
+  },
+  {
+   "from": "attack:ringdown-one-loop-constant/jaearl-1",
+   "rel": "cites",
+   "to": "paper:2108.06824"
+  },
+  {
+   "from": "attack:ringdown-one-loop-constant/jaearl-1",
+   "rel": "cites",
+   "to": "paper:2405.13552"
+  },
+  {
+   "from": "attack:ringdown-one-loop-constant/jaearl-1",
+   "rel": "cites",
+   "to": "paper:2511.11726"
   },
   {
    "from": "attack:rotating-ringdown-estimate/jaearl-1",
