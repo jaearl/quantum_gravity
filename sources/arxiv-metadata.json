@@ -1076,12 +1076,35 @@
   ],
   "published": "2012-05-04"
  },
+ "1205.2893": {
+  "title": "Higgs boson mass and new physics",
+  "authors": [
+   "Fedor Bezrukov",
+   "Mikhail Yu. Kalmykov",
+   "Bernd A. Kniehl",
+   "Mikhail Shaposhnikov"
+  ],
+  "published": "2012-05-13"
+ },
  "1205.3365": {
   "title": "Everything You Always Wanted To Know About The Cosmological Constant Problem (But Were Afraid To Ask)",
   "authors": [
    "Jerome Martin"
   ],
   "published": "2012-05-15"
+ },
+ "1205.6497": {
+  "title": "Higgs mass and vacuum stability in the Standard Model at NNLO",
+  "authors": [
+   "Giuseppe Degrassi",
+   "Stefano Di Vita",
+   "Joan Elias-Miró",
+   "José R. Espinosa",
+   "Gian F. Giudice",
+   "Gino Isidori",
+   "Alessandro Strumia"
+  ],
+  "published": "2012-05-29"
  },
  "1206.5831": {
   "title": "Do gauge fields really contribute negatively to black hole entropy?",

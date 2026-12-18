@@ -90,6 +90,13 @@
    "outcome": "",
    "route": ""
   },
+  "attack:fixed-point-standard-model/jaearl-1": {
+   "path": "proposals/fixed-point-standard-model/attacks/jaearl-1.md",
+   "label": "Attack on `fixed-point-standard-model`: the Higgs-mass number is 3σ off, not 1.6σ, unless the measured top mass is not the pole mass",
+   "kind": "attack",
+   "outcome": "",
+   "route": ""
+  },
   "attack:form-factor-matter-loops/jaearl": {
    "path": "proposals/form-factor-matter-loops/attacks/jaearl.md",
    "label": "Attack on `form-factor-matter-loops`: kill conditions 1 and 2 do not fire; kill condition 3 does",
@@ -3284,8 +3291,18 @@
    "opened": true,
    "note": "sources/notes/1205.0971.md"
   },
+  "paper:1205.2893": {
+   "label": "Bezrukov, Kalmykov, Kniehl & Shaposhnikov 2012",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1205.3365": {
    "label": "Martin 2012",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1205.6497": {
+   "label": "Degrassi et al. 2012",
    "kind": "paper",
    "opened": true
   },
@@ -12599,6 +12616,36 @@
    "from": "attack:entire-form-factor-gravity/jaearl",
    "rel": "cites",
    "to": "paper:1803.08827"
+  },
+  {
+   "from": "attack:fixed-point-standard-model/jaearl-1",
+   "rel": "attacks",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "attack:fixed-point-standard-model/jaearl-1",
+   "rel": "cites",
+   "to": "paper:0912.0208"
+  },
+  {
+   "from": "attack:fixed-point-standard-model/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1205.2893"
+  },
+  {
+   "from": "attack:fixed-point-standard-model/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1205.6497"
+  },
+  {
+   "from": "attack:fixed-point-standard-model/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1307.3536"
+  },
+  {
+   "from": "attack:fixed-point-standard-model/jaearl-1",
+   "rel": "refers",
+   "to": "proposal:fixed-point-standard-model"
   },
   {
    "from": "attack:form-factor-matter-loops/jaearl",
