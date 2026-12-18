@@ -2334,6 +2334,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/two-loop-divergence/partial/cdt-volume-data-blind-to-r3.md",
+   "path": "problems/two-loop-divergence/partial/cdt-volume-data-blind-to-r3.md",
+   "label": "Causal dynamical triangulations: the volume profile and its fluctuations cannot fix the Goroff–Sagnotti coefficient",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/two-loop-divergence/partial/horava-marginal-r3-piece.md",
    "path": "problems/two-loop-divergence/partial/horava-marginal-r3-piece.md",
    "label": "Hořava gravity: only the time-symmetric piece of the Goroff–Sagnotti density, ν₃ tr(Ric³), is a marginal coupling",
@@ -3889,6 +3895,12 @@
    "opened": false
   },
   {
+   "id": "paper:1104.2846",
+   "label": "Maldacena & Pimentel 2011, \"On graviton non-gaussianities during inflation\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1104.2889",
    "label": "Barausse, Jacobson & Sotiriou 2011",
    "kind": "paper",
@@ -4954,6 +4966,12 @@
    "label": "Meibohm, Pawlowski & Reichert 2016",
    "kind": "paper",
    "opened": true
+  },
+  {
+   "id": "paper:1510.08719",
+   "label": "",
+   "kind": "paper",
+   "opened": false
   },
   {
    "id": "paper:1510.08766",
@@ -29477,6 +29495,51 @@
    "from": "file:problems/two-loop-divergence/partial/causal-set-curvature-powers-vanish-on-shell.md",
    "rel": "refers",
    "to": "test:two-loop-divergence"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/cdt-volume-data-blind-to-r3.md",
+   "rel": "cites",
+   "to": "paper:0712.2485"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/cdt-volume-data-blind-to-r3.md",
+   "rel": "cites",
+   "to": "paper:1104.2846"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/cdt-volume-data-blind-to-r3.md",
+   "rel": "cites",
+   "to": "paper:1507.06118"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/cdt-volume-data-blind-to-r3.md",
+   "rel": "mentions",
+   "to": "paper:1510.08719"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/cdt-volume-data-blind-to-r3.md",
+   "rel": "refers",
+   "to": "cell:causal-dynamical-triangulations/bh-entropy"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/cdt-volume-data-blind-to-r3.md",
+   "rel": "refers",
+   "to": "cell:causal-dynamical-triangulations/two-loop-divergence"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/cdt-volume-data-blind-to-r3.md",
+   "rel": "refers",
+   "to": "note:0712.2485"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/cdt-volume-data-blind-to-r3.md",
+   "rel": "refers",
+   "to": "test:two-loop-divergence"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/cdt-volume-data-blind-to-r3.md",
+   "rel": "uses",
+   "to": "number:two-loop-coefficient"
   },
   {
    "from": "file:problems/two-loop-divergence/partial/horava-marginal-r3-piece.md",
