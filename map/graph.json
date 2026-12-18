@@ -1969,6 +1969,11 @@
    "label": "Loop quantum cosmology's Starobinsky ratio against asymptotic safety's R²: the same curve, so no separation at the pivot or below ℓ ≈ 20",
    "kind": "file"
   },
+  "file:problems/separating-observable/partial/ncg-higgs-no-tensor-ratio.md": {
+   "path": "problems/separating-observable/partial/ncg-higgs-no-tensor-ratio.md",
+   "label": "The spectral action's Higgs gives no tensor ratio to separate",
+   "kind": "file"
+  },
   "file:problems/separating-observable/partial/rho-beyond-leading-order.md": {
    "path": "problems/separating-observable/partial/rho-beyond-leading-order.md",
    "label": "The tensor-ratio separator beyond leading order in 1/N: R² inflation sits at ρ = 0.96, not 1, with a spread of 0.007 over N = 50–60",
@@ -2900,7 +2905,7 @@
   "paper:0903.1520": {
    "label": "Nelson & Sakellariadou 2009, \"Natural inflation mechanism in asymptotic noncommutative geometry\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:0904.0453": {
    "label": "Jenkins 2009, \"Constraints on emergent gravity\"",
@@ -3180,7 +3185,7 @@
   "paper:1005.1188": {
    "label": "Buck, Fairbairn & Sakellariadou 2010, \"Inflation in models with Conformally Coupled Scalar fields: An application to the Noncommutative Spectral Action\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:1005.3044": {
    "label": "Banerjee, Gupta & Sen 2011, \"Logarithmic Corrections to Extremal Black Hole Entropy from Quantum Entropy Function\"",
@@ -27363,6 +27368,26 @@
    "from": "file:problems/separating-observable/partial/lqc-starobinsky-same-curve.md",
    "rel": "refers",
    "to": "proposal:tensor-ratio-separator"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/ncg-higgs-no-tensor-ratio.md",
+   "rel": "cites",
+   "to": "paper:0710.3755"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/ncg-higgs-no-tensor-ratio.md",
+   "rel": "cites",
+   "to": "paper:0903.1520"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/ncg-higgs-no-tensor-ratio.md",
+   "rel": "cites",
+   "to": "paper:1005.1188"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/ncg-higgs-no-tensor-ratio.md",
+   "rel": "cites",
+   "to": "paper:hep-th/0610241"
   },
   {
    "from": "file:problems/separating-observable/partial/rho-beyond-leading-order.md",
