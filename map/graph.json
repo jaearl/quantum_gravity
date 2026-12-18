@@ -2127,6 +2127,11 @@
    "label": "Directions in Causal Set Quantum Gravity",
    "kind": "note"
   },
+  "note:1106.0080": {
+   "path": "sources/notes/1106.0080.md",
+   "label": "Logarithmic Corrections to N=4 and N=8 Black Hole Entropy: A One Loop Test of Quantum Gravity",
+   "kind": "note"
+  },
   "note:1106.1417": {
    "path": "sources/notes/1106.1417.md",
    "label": "Small Lorentz violations in quantum gravity: do they lead to unacceptably large effects?",
@@ -3176,7 +3181,8 @@
   "paper:1106.0080": {
    "label": "Banerjee, Gupta, Mandal & Sen 2011, \"Logarithmic Corrections to N=4 and N=8 Black Hole Entropy: A One Loop Test of Quantum Gravity\", JHEP 1111:143",
    "kind": "paper",
-   "opened": false
+   "opened": true,
+   "note": "sources/notes/1106.0080.md"
   },
   "paper:1106.1417": {
    "label": "Gambini, Rastgoo & Pullin 2011, \"Small Lorentz violations in quantum gravity: do they lead to unacceptably large effects?\", Class. Quantum Grav. 28, 155005",
@@ -27740,6 +27746,31 @@
    "from": "note:1103.6272",
    "rel": "refers",
    "to": "cell:causal-sets/two-loop-divergence"
+  },
+  {
+   "from": "note:1106.0080",
+   "rel": "cites",
+   "to": "paper:1106.0080"
+  },
+  {
+   "from": "note:1106.0080",
+   "rel": "notes",
+   "to": "paper:1106.0080"
+  },
+  {
+   "from": "note:1106.0080",
+   "rel": "refers",
+   "to": "cell:supergravity/bh-entropy"
+  },
+  {
+   "from": "note:1106.0080",
+   "rel": "refers",
+   "to": "cell:supergravity/entropy-bounds"
+  },
+  {
+   "from": "note:1106.0080",
+   "rel": "refers",
+   "to": "proposal:log-neutral-spectrum"
   },
   {
    "from": "note:1106.1417",
