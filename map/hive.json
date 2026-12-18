@@ -17015,6 +17015,11 @@
   {
    "from": "cell:asymptotic-safety/two-loop-divergence",
    "rel": "cites",
+   "to": "paper:2312.03831"
+  },
+  {
+   "from": "cell:asymptotic-safety/two-loop-divergence",
+   "rel": "cites",
    "to": "paper:hep-th/9605030"
   },
   {
@@ -21776,6 +21781,21 @@
    "from": "cell:string-theory/kerr-ringdown",
    "rel": "cites",
    "to": "paper:2111.04750"
+  },
+  {
+   "from": "cell:string-theory/kerr-ringdown",
+   "rel": "cites",
+   "to": "paper:2307.07431"
+  },
+  {
+   "from": "cell:string-theory/kerr-ringdown",
+   "rel": "cites",
+   "to": "paper:2411.12428"
+  },
+  {
+   "from": "cell:string-theory/kerr-ringdown",
+   "rel": "cites",
+   "to": "paper:2411.17893"
   },
   {
    "from": "cell:string-theory/kerr-ringdown",
@@ -42021,6 +42041,11 @@
    "from": "test:newton-quantum-correction",
    "rel": "cites",
    "to": "paper:hep-th/0211072"
+  },
+  {
+   "from": "test:newton-quantum-correction",
+   "rel": "mentions",
+   "to": "paper:2109.09753"
   },
   {
    "from": "test:one-loop-gravity",

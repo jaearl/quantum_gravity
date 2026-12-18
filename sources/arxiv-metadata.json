@@ -6861,6 +6861,16 @@
   ],
   "published": "2023-07-10"
  },
+ "2307.07431": {
+  "title": "Quasinormal modes of rotating black holes in higher-derivative gravity",
+  "authors": [
+   "Pablo A. Cano",
+   "Kwinten Fransen",
+   "Thomas Hertog",
+   "Simon Maenaut"
+  ],
+  "published": "2023-07-14"
+ },
  "2307.13099": {
   "title": "Measuring Gravitational Wave Speed and Lorentz Violation with the First Three Gravitational-Wave Catalogs",
   "authors": [
@@ -7418,6 +7428,14 @@
   ],
   "published": "2024-11-04"
  },
+ "2411.12428": {
+  "title": "Can We Detect Deviations from Einstein's Gravity in Black Hole Ringdowns?",
+  "authors": [
+   "A. Kehagias",
+   "A. Riotto"
+  ],
+  "published": "2024-11-19"
+ },
  "2411.13574": {
   "title": "Renormalization group flow of projectable Hořava gravity in (3+1) dimensions",
   "authors": [
@@ -7426,6 +7444,19 @@
    "Sergey M. Sibiryakov"
   ],
   "published": "2024-11-13"
+ },
+ "2411.17893": {
+  "title": "Ringdown Analysis of Rotating Black Holes in Effective Field Theory Extensions of General Relativity",
+  "authors": [
+   "Simon Maenaut",
+   "Gregorio Carullo",
+   "Pablo A. Cano",
+   "Anna Liu",
+   "Vitor Cardoso",
+   "Thomas Hertog",
+   "Tjonnie G. F. Li"
+  ],
+  "published": "2024-11-26"
  },
  "2412.00322": {
   "title": "The Case For Black Hole Remnants: A Review",
