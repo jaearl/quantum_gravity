@@ -22,8 +22,8 @@ I found no derivation from the theory of a final state or of the entry's S_R(t).
 - **Status:** [5] says results of RG improvement are not derivations, which covers the metrics in [1–4] so far as they rest on it (my reading).
 
 ## Disputes
-- **Endpoint:** [2] and [3] describe a cold, Planck-size remnant. [4] finds that including the running cosmological constant makes black holes evaporate completely, with no remnant. [2] and [3] discuss scale-setting with Λ as an open difficulty; [2] says such an identification may be inappropriate with several scales present.
-- **Time to reach it:** [2] quotes infinite proper time to cool to the remnant; [3] says in one place that evaporation ends after a finite time, and elsewhere describes an asymptotic approach.
+- **Endpoint:** [2] and [3] describe a cold, Planck-size remnant. [4] finds that including the running cosmological constant makes black holes evaporate completely, with no remnant. [2] discusses scale-setting with Λ as an open difficulty; [3] says a running cosmological constant brings the singularity back unless its fixed-point value vanishes, and asks whether that is compatible with a positive Λ at large distances (source check, task 3662); [2] says such an identification may be inappropriate with several scales present.
+- **Time to reach it:** [2] quotes infinite proper time to cool to the remnant; [3]'s main text says the remnant is reached only asymptotically; one figure caption says "after a finite amount of time".
 - **Inner horizon:** [3] says its stability is "under heated debate".
 - **Remnants:** [7] reports traditional criticism of them from high-energy physics, and argues they remain viable.
 - **The theory's own unitarity:** [5] calls it currently unclear; see `graviton-spin2`.
