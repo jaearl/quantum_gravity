@@ -1982,6 +1982,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/log-correction/partial/loop-count-interval-is-area.md",
+   "path": "problems/log-correction/partial/loop-count-interval-is-area.md",
+   "label": "The loop counts Sen cites are per unit area, whether at fixed puncture number or fixed area; the +ln a conversion and the 167/90 gap do not depend on which",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/log-correction/partial/lqg-values-two-ensembles.md",
    "path": "problems/log-correction/partial/lqg-values-two-ensembles.md",
    "label": "Loop quantum gravity's −½ ln A and −3/2 ln A are one count in two ensembles; both miss the Euclidean value by the same 167/90 ln A",
@@ -3448,6 +3454,12 @@
    "opened": true
   },
   {
+   "id": "paper:0907.0846",
+   "label": "Basu, Kaul & Majumdar 2009, \"Entropy of Isolated Horizons revisited\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:0907.1549",
    "label": "Yamamoto, Kobayashi & Nakamura 2009",
    "kind": "paper",
@@ -4024,6 +4036,12 @@
   {
    "id": "paper:1201.5366",
    "label": "Z. Bern, J. J. M. Carrasco, L. J. Dixon, H. Johansson and R. Roiban, \"Simplifying Multiloop Integrands and Ultraviolet Divergences of Gauge Theory and Gravity A",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:1201.6102",
+   "label": "Kaul 2012, \"Entropy of Quantum Black Holes\", SIGMA 8 (2012) 005",
    "kind": "paper",
    "opened": true
   },
@@ -27952,6 +27970,26 @@
   },
   {
    "from": "file:problems/log-correction/partial/horizon-cft-cardy-prefactor.md",
+   "rel": "uses",
+   "to": "number:sen-c-local-pure-gravity"
+  },
+  {
+   "from": "file:problems/log-correction/partial/loop-count-interval-is-area.md",
+   "rel": "cites",
+   "to": "paper:0907.0846"
+  },
+  {
+   "from": "file:problems/log-correction/partial/loop-count-interval-is-area.md",
+   "rel": "cites",
+   "to": "paper:1201.6102"
+  },
+  {
+   "from": "file:problems/log-correction/partial/loop-count-interval-is-area.md",
+   "rel": "cites",
+   "to": "paper:1205.0971"
+  },
+  {
+   "from": "file:problems/log-correction/partial/loop-count-interval-is-area.md",
    "rel": "uses",
    "to": "number:sen-c-local-pure-gravity"
   },
