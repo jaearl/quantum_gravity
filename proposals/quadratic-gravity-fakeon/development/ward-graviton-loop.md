@@ -12,8 +12,8 @@
 
    V(L_ξδ; A, B) = −A·K(l₁)·(L_ξB) − (L_ξA)·K(l₂)·B.
 
-   It holds to 10⁻¹⁶ of the vertex's size at random complex momenta, for the gravitational action and for the gauge-fixing term separately.
-2. **On the cut.** Put the χ leg on its mass shell (one of the five null vectors of K(l₂) at l₂² = −m_χ²), above the threshold. Then the contracted vertex is −K(l₁)Λ with Λ = L_ξB, and multiplying by the propagator of the other line gives −Λ: finite as l₁² → 0, although the propagator itself grows as 1/l₁⁴ (measured exponent 1.99) and a vertex with a generic background grows with it. The same holds with the legs exchanged. With both legs on shell the amplitude for a pure-gauge background is below 10⁻¹⁵, against 13 for a generic one.
+   At the seeded random complex momenta of the check block it holds to 2 × 10⁻¹⁶ of the vertex's size (the block asserts 10⁻¹²), for the gravitational action and for the gauge-fixing term separately.
+2. **On the cut.** Put the χ leg on its mass shell (a polarisation in the five-dimensional null space of K(l₂) at l₂² = −m_χ²; the check block takes a fixed vector projected on that space, so the numbers do not depend on the basis the SVD returns), above the threshold. Then the contracted vertex is −K(l₁)Λ with Λ = L_ξB, and multiplying by the propagator of the other line gives −Λ: finite as l₁² → 0, although the propagator itself grows as 1/l₁⁴ (measured exponent 1.99) and a vertex with a generic background grows with it. The same holds with the legs exchanged. With both legs on shell the amplitudes for a pure-gauge background are below 10⁻¹⁴ (largest singular value over the two null spaces), against 22 for a generic one.
 3. **Consequence for the rule.** p_μ times the loop integrand with one χ and one graviton line is a sum of two terms, each with one propagator only. Neither has the two-particle cut. So the contraction of the diagram has no discontinuity at the χ threshold: the two analytic continuations of p_μΠ^{μν,ρσ} agree, their average equals each, and **the identity that holds for the Feynman amplitude holds unchanged for the real part**. The part the rule removes (half the discontinuity) is transverse by itself, point by point in phase space.
 4. **Verdict.** This is "the three-graviton identity, under the rule" of `scorecard/weinberg-witten.md`'s route to reproduces, at one loop, in one family of gauges, for the threshold with one χ line. I recommend the cell's reviewers consider moving it; I do not move it. `requirements.md` row 6: its open part (the identity with gravitational vertices) is computed for this diagram.
 
@@ -34,11 +34,11 @@
 
 | l₁² | largest entry of K(l₁)⁻¹ | K⁻¹·V, pure-gauge background | K⁻¹·V, generic background |
 |---|---|---|---|
-| −0.34 | 96 | 1.8 (= Λ) | 1.0 × 10³ |
-| −9.8 × 10⁻³ | 2.1 × 10⁴ | 1.5 (= Λ) | 1.1 × 10⁵ |
-| −9.8 × 10⁻⁵ | 2.0 × 10⁸ | 1.5 (= Λ) | 1.0 × 10⁹ |
+| −0.34 | 96 | 2.0 (= Λ) | 6.2 × 10² |
+| −9.8 × 10⁻³ | 2.1 × 10⁴ | 1.7 (= Λ) | 7.2 × 10⁴ |
+| −9.8 × 10⁻⁵ | 2.0 × 10⁸ | 1.7 (= Λ) | 6.6 × 10⁸ |
 
-The propagator's 1/l⁴ growth comes from its gauge parts (terms l_μl_ν/l⁴ and beyond), the "1/p⁴ parts" of the task. They are cancelled with the rest: the identity is a matrix statement and does not distinguish physical from gauge components.
+The propagator's 1/l⁴ growth comes from its gauge parts (terms l_μl_ν/l⁴ and beyond), the "1/p⁴ parts" of the task. They are cancelled with the rest: the identity is a matrix statement and does not distinguish physical from gauge components. The cancellation is of the χ-line product only: in Step 4 the term that keeps D(l₁) still carries the massless line's 1/l⁴ gauge parts, which is harmless for the χ threshold because it is one line.
 
 **Step 3: the massless leg on shell.** K(l₁) at l₁² = 0 has six null vectors (two physical, four gauge). For A one of them and the χ leg off shell, V(L_ξδ; A, ·) = −K(l₂)Λ′, and K(l₂)⁻¹ times it is −Λ′ (10⁻¹⁰).
 
@@ -138,7 +138,8 @@ assert (k + E2)**2 > m2                            # s = (E1 + E2)^2 above m_chi
 for alpha in (0.9, 0.3):
     par = (-0.5, 2.0, -2 / 3 - 1 / 48, alpha); l2 = np.array([*(-k * n), 1j * E2])
     sv = np.linalg.svd(kin(l2, par)); nullB = sv[2][5:].conj(); assert sv[1][4] > 1e-3 and sv[1][5] < 1e-12       # five polarisations of chi
-    Bn = tens(nullB[0]); norms = []
+    pick = lambda N, v: (lambda u: u / np.linalg.norm(u))(N.T @ (N.conj() @ v))   # fixed vector projected on the null space: independent of the SVD's basis
+    Bn = tens(pick(nullB, np.arange(1.0, 11.0))); norms = []
     for delta in (0.3, 1e-2, 1e-4):
         l1 = np.array([*(k * n), 1j * k * (1 + delta)]); p = -l1 - l2; K1 = kin(l1, par); D1 = np.linalg.inv(K1)
         X = np.array([vertex([p, l1, l2], 1j * (np.outer(p, xi) + np.outer(xi, p)), EA, Bn, par) for EA in BASIS])
@@ -150,17 +151,17 @@ for alpha in (0.9, 0.3):
     slope = np.log(norms[2][1] / norms[1][1]) / np.log(norms[1][0] / norms[2][0])
     assert near(slope, 2, abs=0.05) and norms[2][2] > 1e3 * norms[1][2]                      # D(l1) grows as 1/l1^4; a generic vertex feels it
     if alpha == 0.9:                                                                         # the table
-        for row, st in zip(norms, ((0.34, 96, 1.0e3, 1.8), (9.8e-3, 2.1e4, 1.1e5, 1.5), (9.8e-5, 2.0e8, 1.0e9, 1.5))):
+        for row, st in zip(norms, ((0.34, 96, 6.2e2, 2.0), (9.8e-3, 2.1e4, 7.2e4, 1.7), (9.8e-5, 2.0e8, 6.6e8, 1.7))):
             assert all(near(v, w_, rel=0.05) for v, w_ in zip(row, st))
         assert near(slope, 1.99, abs=0.01) and near(sv[1][4], 0.035, rel=0.02)
     # both lines on shell: amplitudes into the null vectors of both kinetic matrices
     l1 = np.array([*(k * n), 1j * k]); p = -l1 - l2; s1 = np.linalg.svd(kin(l1, par)); nA = int((s1[1] < 1e-10).sum()); assert nA == 6
     nullA = s1[2][10 - nA:].conj(); eps_xi = 1j * (np.outer(p, xi) + np.outer(xi, p))
-    Mg = max(abs(vertex([p, l1, l2], eps_xi, tens(a_), tens(b_), par)) for a_ in nullA for b_ in nullB)
-    Mv = max(abs(vertex([p, l1, l2], epsg, tens(a_), tens(b_), par)) for a_ in nullA for b_ in nullB)
-    assert Mg < 1e-12 and Mv > 5 and (alpha != 0.9 or near(Mv, 13, rel=0.03))
+    amp = lambda eps: np.linalg.norm(np.array([[vertex([p, l1, l2], eps, tens(a_), tens(b_), par) for b_ in nullB] for a_ in nullA]), 2)   # largest singular value: basis-independent
+    Mg, Mv = amp(eps_xi), amp(epsg)
+    assert Mg < 1e-12 and Mv > 5 and near(Mv, 22, rel=0.03)
     # massless leg on shell, chi leg off shell
-    l2o = np.array([*(-k * n), 1j * E2 * 1.3]); po = -l1 - l2o; A0 = tens(nullA[0]); K2 = kin(l2o, par)
+    l2o = np.array([*(-k * n), 1j * E2 * 1.3]); po = -l1 - l2o; A0 = tens(pick(nullA, np.arange(1.0, 11.0))); K2 = kin(l2o, par)
     Y = np.array([vertex([po, l1, l2o], 1j * (np.outer(po, xi) + np.outer(xi, po)), A0, EB, par) for EB in BASIS])
     lam = coords(lie(Ctx([po, l1, l2o]), {1: xi}, {2: A0.astype(complex)})[3])
     assert abs(Y + K2 @ lam).max() < 1e-12 and abs(np.linalg.inv(K2) @ Y + lam).max() < 1e-10 and abs(Y).max() > 1
