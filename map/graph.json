@@ -1744,6 +1744,11 @@
    "label": "Supergravity: the Schwarzschild logarithm for every N, and its tie to the counted BPS logarithm",
    "kind": "file"
   },
+  "file:problems/n8-finiteness/partial/e7-soft-limits-past-six-points.md": {
+   "path": "problems/n8-finiteness/partial/e7-soft-limits-past-six-points.md",
+   "label": "The E₇₍₇₎ soft-limit test of the seven-loop counterterm stops at six points; at eight it needs a cancellation that rests on a disputed invariant",
+   "kind": "file"
+  },
   "file:problems/n8-finiteness/partial/evanescent-ambiguity-at-seven-loops.md": {
    "path": "problems/n8-finiteness/partial/evanescent-ambiguity-at-seven-loops.md",
    "label": "The seven-loop N = 8 pole is free of the evanescent ambiguity that makes pure gravity's 209 scheme-dependent; the N = 4 four-loop precedent is not",
@@ -3044,6 +3049,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:0908.3883": {
+   "label": "G. Bossard, P. S. Howe & K. S. Stelle 2009, \"A note on the UV behaviour of maximally supersymmetric Yang-Mills theories\", Phys. Lett. B 682, 137",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:0908.4132": {
    "label": "Myung 2009/2010, \"Entropy of black holes in the deformed Hořava-Lifshitz gravity\"",
    "kind": "paper",
@@ -3245,15 +3255,20 @@
    "opened": true,
    "note": "sources/notes/1007.5199.md"
   },
+  "paper:1007.5472": {
+   "label": "G. Bossard, C. Hillmann & H. Nicolai 2010, \"Perturbative quantum E7(7) symmetry in N=8 supergravity\"",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:1008.3637": {
    "label": "Wang 2010",
    "kind": "paper",
    "opened": false
   },
   "paper:1009.1643": {
-   "label": "Beisert, Elvang, Freedman, Kiermaier, Morales & Stieberger 2010, \"E7(7) constraints on counterterms in N=8 supergravity\"",
+   "label": "N. Beisert, H. Elvang, D. Z. Freedman, M. Kiermaier, A. Morales & S. Stieberger 2010, \"E7(7) constraints on counterterms in N=8 supergravity\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:1009.2448": {
    "label": "Gorbunov & Panin 2011, \"Scalaron the mighty: producing dark matter and baryon asymmetry at reheating\"",
@@ -26388,6 +26403,26 @@
    "from": "file:problems/log-correction/partial/supergravity-schwarzschild-logarithm.md",
    "rel": "uses",
    "to": "number:sen-c-local-pure-gravity"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/e7-soft-limits-past-six-points.md",
+   "rel": "cites",
+   "to": "paper:0908.3883"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/e7-soft-limits-past-six-points.md",
+   "rel": "cites",
+   "to": "paper:1007.5472"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/e7-soft-limits-past-six-points.md",
+   "rel": "cites",
+   "to": "paper:1009.1643"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/e7-soft-limits-past-six-points.md",
+   "rel": "cites",
+   "to": "paper:1105.6087"
   },
   {
    "from": "file:problems/n8-finiteness/partial/evanescent-ambiguity-at-seven-loops.md",
