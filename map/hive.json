@@ -106,6 +106,14 @@
    "route": ""
   },
   {
+   "id": "attack:form-factor-matter-loops/jaearl",
+   "path": "proposals/form-factor-matter-loops/attacks/jaearl.md",
+   "label": "Attack on `form-factor-matter-loops`: kill conditions 1 and 2 do not fire; kill condition 3 does",
+   "kind": "attack",
+   "outcome": "",
+   "route": ""
+  },
+  {
    "id": "attack:frg-newton-41/jaearl-1",
    "path": "proposals/frg-newton-41/attacks/jaearl-1.md",
    "label": "Attack on frg-newton-41: the diagram table and the one-loop identity",
@@ -12445,6 +12453,33 @@
    "text": "Pending attacks (tasks 3696, 3697): 3697 bears on every cell of this framework; 3696 does not bear on this one."
   },
   {
+   "id": "question:scorecard:fixed-point-standard-model/gr-limit#1",
+   "label": "To reproduces: the low-energy action derived from a trajectory with Standard Model matter, beyond f(R), with β and the orbital decay.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/gr-limit.md",
+   "section": "What would change the verdict",
+   "text": "To reproduces: the low-energy action derived from a trajectory with Standard Model matter, beyond f(R), with β and the orbital decay."
+  },
+  {
+   "id": "question:scorecard:fixed-point-standard-model/gr-limit#2",
+   "label": "To in-tension: a scalar or spin-2 mode forced to a range above 10⁸ m.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/gr-limit.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: a scalar or spin-2 mode forced to a range above 10⁸ m."
+  },
+  {
+   "id": "question:scorecard:fixed-point-standard-model/gr-limit#3",
+   "label": "Pending: the verdict leans on assumption 1 (the fixed point beyond its truncations); task 3696 (the Higgs mass) does not bear on it.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/fixed-point-standard-model/scorecard/gr-limit.md",
+   "section": "What would change the verdict",
+   "text": "Pending: the verdict leans on assumption 1 (the fixed point beyond its truncations); task 3696 (the Higgs mass) does not bear on it."
+  },
+  {
    "id": "question:scorecard:fixed-point-standard-model/graviton-mass#1",
    "label": "To partial: the graviton's spectral function computed on a trajectory from the fixed point with Standard Model matter, in a stated truncation, showing one ma...",
    "kind": "question",
@@ -13788,6 +13823,13 @@
    "verdict": "consistent"
   },
   {
+   "id": "scorecard:fixed-point-standard-model/gr-limit",
+   "path": "proposals/fixed-point-standard-model/scorecard/gr-limit.md",
+   "label": "fixed-point-standard-model x gr-limit",
+   "kind": "scorecard",
+   "verdict": "partial"
+  },
+  {
    "id": "scorecard:fixed-point-standard-model/graviton-mass",
    "path": "proposals/fixed-point-standard-model/scorecard/graviton-mass.md",
    "label": "fixed-point-standard-model x graviton-mass",
@@ -14555,6 +14597,16 @@
    "from": "attack:entire-form-factor-gravity/jaearl",
    "rel": "cites",
    "to": "paper:1803.08827"
+  },
+  {
+   "from": "attack:form-factor-matter-loops/jaearl",
+   "rel": "attacks",
+   "to": "proposal:form-factor-matter-loops"
+  },
+  {
+   "from": "attack:form-factor-matter-loops/jaearl",
+   "rel": "cites",
+   "to": "paper:1503.00261"
   },
   {
    "from": "attack:frg-newton-41/jaearl-1",
@@ -34492,6 +34544,21 @@
    "to": "proposal:fixed-point-standard-model"
   },
   {
+   "from": "question:scorecard:fixed-point-standard-model/gr-limit#1",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/gr-limit#2",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:scorecard:fixed-point-standard-model/gr-limit#3",
+   "rel": "on",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
    "from": "question:scorecard:fixed-point-standard-model/graviton-mass#1",
    "rel": "on",
    "to": "proposal:fixed-point-standard-model"
@@ -36338,6 +36405,61 @@
   },
   {
    "from": "scorecard:fixed-point-standard-model/equivalence-principle",
+   "rel": "refers",
+   "to": "test:inverse-square-short-range"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/gr-limit",
+   "rel": "of",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/gr-limit",
+   "rel": "on",
+   "to": "test:gr-limit"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/gr-limit",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/gr-limit#1"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/gr-limit",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/gr-limit#2"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/gr-limit",
+   "rel": "raises",
+   "to": "question:scorecard:fixed-point-standard-model/gr-limit#3"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/gr-limit",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/gr-limit"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/gr-limit",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/gr-limit",
+   "rel": "refers",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/gr-limit",
+   "rel": "refers",
+   "to": "synthesis:gr-limit"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/gr-limit",
+   "rel": "refers",
+   "to": "test:gr-limit"
+  },
+  {
+   "from": "scorecard:fixed-point-standard-model/gr-limit",
    "rel": "refers",
    "to": "test:inverse-square-short-range"
   },
