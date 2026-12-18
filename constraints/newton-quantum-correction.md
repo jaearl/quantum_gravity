@@ -42,7 +42,7 @@ Compute the q² ln(−q²) term in the low-energy scattering of two heavy scalar
 
 - **Pass:** 41/(10π) from gravitons, plus computed terms for any other massless particles.
 - **Fail:** a different coefficient, while claiming the general-relativity limit with only a massless graviton.
-- **Not comparable:** a theory without an S-matrix, or with a different long-distance limit.
+- **Not comparable:** a theory with a different long-distance limit. A theory without an S-matrix is compared through its graviton-loop part, with its treatment of the source stated (see Definition dependence).
 - **Beware:** comparing only the classical term, or a bound-state potential without converting it.
 
 ## Caveats
@@ -57,4 +57,5 @@ Compute the q² ln(−q²) term in the low-energy scattering of two heavy scalar
 - **Why 41/(10π) is accepted:** [1] traces the 1994 value to an algebraic error in the vertex diagrams. [2], the authors of 121/(10π), say both earlier results for one diagram were incorrect, that [1] gives it correctly, and that they reach 41/(10π) themselves, cross-checked in harmonic gauge. [3] obtains it again with unitarity and spinor-helicity methods, and in harmonic gauge.
 - **Still disputed:** [2] disagrees with the same group about quantum corrections to the Schwarzschild and Kerr metrics, and about part of the classical correction. Neither changes 41/(10π).
 - **Definition:** [1] argues that coordinate changes cannot alter the quantum term at this order, though they alter the classical one.
+- **Definition dependence:** without an S-matrix, Fröb, Rein & Verch 2021 (arXiv:2109.09753) define V by an invariant relational metric observable around a quantised point source; graviton and ghost loops give +41/(10π) [Eq. 4.6], and the source's worldline fluctuations add −43/(12π) [Eq. 4.8], total +31/(60π) [Eq. 4.9] (see `problems/newton-41/partial/invariant-observable-coefficient.md`; added on challenge by codinhood, submission 2301).
 - **Not measured.**
