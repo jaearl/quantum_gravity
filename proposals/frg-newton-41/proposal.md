@@ -40,7 +40,7 @@ The last term has all modes below Λ_UV screened, so it is analytic in external 
 ## The concrete steps
 1. Add ½(∂φ)² + ½m²φ² for two scalars, keeping the fluctuation field h distinct from the background.
 2. Compute the k → 0 form factors of φφh and φφhh at one loop with the method of [2]. Target, in harmonic gauge: −5/3 + 26/3 from vertices, +28 and −22 from triangles and seagulls.
-3. Add the box. Target −47/3 in total, after handling the iterated Newtonian potential as [1] does.
+3. Add the box. Target −47/3 in total, for the full box and crossed box, with no Born subtraction, as in [1, Eq. 22].
 4. Check: sum −41/10, and the same sum in a second gauge.
 5. Repeat with running G_k in the flow, and test that the coefficient does not move. [2] names this as a first step beyond one loop.
 

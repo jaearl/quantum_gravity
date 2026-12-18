@@ -26,7 +26,7 @@
 
 - **Units and signs.** Signature (+, −, −, −). q is the momentum transfer, with q² < 0 for scattering. G = κ²/32π; ħ = c = 1 except where shown.
 - **The action.** R/κ² plus −C²/f₂² and an R² term with f₀², as in the proposal; the spin-2 mass is m_χ² = ½f₂²M̄_Pl² (`proposal.md`, Poles and couplings). The proposal gives m_χ > 7.2 × 10¹² GeV and m_φ = 2.9 × 10¹³ GeV; the numbers below that use m_χ are its values at the bound. [1] writes the same terms as aR² + bR_μνR^μν.
-- **Regularisation and gauge.** Dimensional regularisation, harmonic gauge, as in [2].
+- **Regularisation and gauge.** Harmonic gauge, as in [2]; dimensional regularisation (our choice; [2] does not name its regulator, and the non-analytic terms do not depend on it).
 - **The potential.** Defined from the non-relativistic amplitude by Fourier transform [2, Sec. 2].
 
 ## Calculation
