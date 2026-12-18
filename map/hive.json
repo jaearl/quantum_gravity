@@ -30110,6 +30110,11 @@
   {
    "from": "file:project/improvement-log.md",
    "rel": "refers",
+   "to": "scorecard:quadratic-gravity-fakeon/lorentz-violation-photons"
+  },
+  {
+   "from": "file:project/improvement-log.md",
+   "rel": "refers",
    "to": "test:lorentz-violation-photons"
   },
   {
