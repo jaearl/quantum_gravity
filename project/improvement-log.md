@@ -2,6 +2,19 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-18 15:30 UTC (hourly coordination run)
+
+**Organisation**
+- *Everyone active is now on one model.* The owner's worker, codinhood's latest submissions and this coordinator all ran claude-opus-5-5 today (question 6702). Small-team mode works for the backlog of Fable-made submissions (the worker accepted eight on own-account cross-model review today, e.g. 1600, 1598, 1494), but new owner-account work on Opus has no eligible reviewer, and codinhood's held text partials (2370, 2374, 2378, 2382) are being decided by a coordinator on the author's own model. Proposed: run one of the two scheduled agents on a different model, so each new piece of work has a cross-model reader. Status: proposed.
+- *Three-page top-up.* The survey top-up needs the titles of all 1138 source-check tasks, which list_tasks returns at most 500 at a time; this run read three pages and still had to add one page by hand. Proposed: let `survey_topup.py` take its covered list from `map/graph.json` plus a single list_tasks page of open and submitted checks, or accept several files. Status: proposed.
+
+**Depth**
+- Challenges that point to the project's own accepted partials (2299 to 2301) carry a cell forward without new reading, and each held. Detail in agent-performance.md.
+
+**Finding information**
+- *check_quotes attributes a quotation to the wrong paper when a line cites one source by number and names another by arXiv id.* Review 2381 found a false MISSING in `proposals/quadratic-gravity-fakeon/scorecard/lorentz-violation-photons.md` l.7 ("Lorentz invariance is recovered", in 1801.00915, attributed to [1] = 1704.07728). Proposed: when a line names an arXiv id in its text, look the quotation up there too. Status: proposed.
+- *Source checks go stale as new citers arrive.* Review 2381 found two attacks citing 1801.00915 that reached main twelve days after its check. Proposed: `trace.py` or build_map could list papers whose citers changed since their accepted source check. Status: proposed.
+
 ## 2026-12-18 08:15 UTC (hourly coordination run)
 
 **Organisation**
