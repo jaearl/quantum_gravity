@@ -2436,6 +2436,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/two-loop-divergence/partial/spin-foam-weyl-form-factor-r3.md",
+   "path": "problems/two-loop-divergence/partial/spin-foam-weyl-form-factor-r3.md",
+   "label": "Spin foams' area-metric effective action: its Weyl form factor gives an on-shell R³ term at order 1/m⁴, but the quadratic action cannot fix the R³ coefficient",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/two-loop-divergence/partial/spin-two-threshold-r3.md",
    "path": "problems/two-loop-divergence/partial/spin-two-threshold-r3.md",
    "label": "Quadratic gravity's R³ coefficient below the heavy masses: a one-loop threshold of 5/m₂² + 1/m₀² (in units of 1/(483840π²)), set by the spin-2 heat-kernel coefficient 5/15120",
@@ -6385,6 +6391,12 @@
    "opened": true
   },
   {
+   "id": "paper:2105.10808",
+   "label": "Dittrich 2021, \"Modified Graviton Dynamics From Spin Foams: The Area Regge Action\"",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:2105.13886",
    "label": "",
    "kind": "paper",
@@ -6582,6 +6594,12 @@
    "label": "Oppenheim, Sparaciari, Šoda & Weller-Davies 2022, \"Gravitationally induced decoherence vs space-time diffusion: testing the quantum nature of gravity\"",
    "kind": "paper",
    "opened": true
+  },
+  {
+   "id": "paper:2203.02409",
+   "label": "Dittrich & Kogios 2022, \"From spin foams to area metric dynamics to gravitons\"",
+   "kind": "paper",
+   "opened": false
   },
   {
    "id": "paper:2203.02516",
@@ -30371,6 +30389,36 @@
    "from": "file:problems/two-loop-divergence/partial/spectral-action-a6.md",
    "rel": "uses",
    "to": "qg:seeley_dewitt"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/spin-foam-weyl-form-factor-r3.md",
+   "rel": "cites",
+   "to": "paper:2105.10808"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/spin-foam-weyl-form-factor-r3.md",
+   "rel": "cites",
+   "to": "paper:2203.02409"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/spin-foam-weyl-form-factor-r3.md",
+   "rel": "cites",
+   "to": "paper:2207.03307"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/spin-foam-weyl-form-factor-r3.md",
+   "rel": "refers",
+   "to": "cell:loop-quantum-gravity/two-loop-divergence"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/spin-foam-weyl-form-factor-r3.md",
+   "rel": "refers",
+   "to": "test:two-loop-divergence"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/spin-foam-weyl-form-factor-r3.md",
+   "rel": "uses",
+   "to": "number:two-loop-coefficient"
   },
   {
    "from": "file:problems/two-loop-divergence/partial/spin-two-threshold-r3.md",

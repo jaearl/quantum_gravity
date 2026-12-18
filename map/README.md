@@ -13,7 +13,7 @@ python scripts/trace.py proposals/zero-action-gravity/proposal.md
 python scripts/trace.py number:zag-metric-loop-g
 ```
 
-Counts: 8 approach, 47 attack, 144 cell, 66 development, 132 file, 73 note, 13 number, 912 paper, 31 proposal, 7 qg, 575 question, 11 requirement, 71 scorecard, 19 synthesis, 19 test; 5524 links.
+Counts: 8 approach, 47 attack, 144 cell, 66 development, 133 file, 73 note, 13 number, 914 paper, 31 proposal, 7 qg, 575 question, 11 requirement, 71 scorecard, 19 synthesis, 19 test; 5530 links.
 
 ## Numbers
 
@@ -31,7 +31,7 @@ Each number the project relies on in more than one file, from the register `map/
 | `short-range-lambda`: Largest range of a gravitational-strength Yukawa force allowed (|alpha| = 1) | 38.6 µm | measurement, 95% confidence | `constraints/inverse-square-short-range.md` | 6 file(s) |
 | `sm-weyl-weight`: Weyl-squared weight N2 = Ns + 3 Nw + 12 Nv of the Standard Model (283) and with three right-handed neutrinos (292) | 283, 292 | computed (qg.fields.n2, tested) | `qg/fields.py` | 1 file(s) |
 | `tensor-to-scalar-bound`: Upper bound on the tensor-to-scalar ratio r at 0.05/Mpc | 0.036, 0.032, 0.034 | measurement, 95% confidence (BICEP/Keck 2021; with Planck PR4 and BAO 2022; with SPT and ACT 2025) | `constraints/tensor-modes.md` | 20 file(s) |
-| `two-loop-coefficient`: Two-loop counterterm coefficient of pure gravity (Goroff-Sagnotti, van de Ven) | 209 /1440 or /2880, by normalisation | established calculation | `constraints/two-loop-divergence.md` | 9 file(s) |
+| `two-loop-coefficient`: Two-loop counterterm coefficient of pure gravity (Goroff-Sagnotti, van de Ven) | 209 /1440 or /2880, by normalisation | established calculation | `constraints/two-loop-divergence.md` | 10 file(s) |
 | `zag-hidden-scalars`: Hidden minimal scalars zero-action-gravity needs beyond the Standard Model (range over g benchmarks) | 67, 110 scalars | speculative: computed in kernel_poles.py for revision 3 | `proposals/zero-action-gravity/proposal.md` | 6 file(s) |
 | `zag-metric-loop-g`: The metric's own loop g in zero-action-gravity's 1/G = (N1 - g)/(12 pi l^2): published benchmarks only, not computed for the proposal's rule | 0, 14, 16, 20, 22, 46 | speculative: benchmarks from other theories (unimodular 14 or 20, ordinary gravity 22 or 46; 16 from attack 1050) | `proposals/zero-action-gravity/proposal.md` | 23 file(s) |
 
