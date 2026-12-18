@@ -98,6 +98,14 @@
    "route": "inconsistency"
   },
   {
+   "id": "attack:entire-form-factor-gravity/jaearl",
+   "path": "proposals/entire-form-factor-gravity/attacks/jaearl.md",
+   "label": "Attack on `entire-form-factor-gravity`: kill condition 1: the poles are there for the whole class; whether they are states is open; \"no prescription\" does not survive",
+   "kind": "attack",
+   "outcome": "",
+   "route": ""
+  },
+  {
    "id": "attack:frg-newton-41/jaearl-1",
    "path": "proposals/frg-newton-41/attacks/jaearl-1.md",
    "label": "Attack on frg-newton-41: the diagram table and the one-loop identity",
@@ -4655,7 +4663,7 @@
   },
   {
    "id": "paper:1512.07600",
-   "label": "Modesto & Shapiro 2016",
+   "label": "Modesto & Shapiro 2015",
    "kind": "paper",
    "opened": false
   },
@@ -12275,6 +12283,24 @@
    "text": "To in-tension: a two-loop divergence of dimension six with matter, or the dressed poles of the pending attacks (tasks 3466, 3473) spoiling the convergence argument."
   },
   {
+   "id": "question:scorecard:entire-form-factor-gravity/weinberg-witten#1",
+   "label": "To partial: a development file showing a Ward identity for the graviton self-energy with the form factor at one loop.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/entire-form-factor-gravity/scorecard/weinberg-witten.md",
+   "section": "What would change the verdict",
+   "text": "To partial: a development file showing a Ward identity for the graviton self-energy with the form factor at one loop."
+  },
+  {
+   "id": "question:scorecard:entire-form-factor-gravity/weinberg-witten#2",
+   "label": "To in-tension: a result that the continuation from Euclidean momenta breaks the gauge identities.",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/entire-form-factor-gravity/scorecard/weinberg-witten.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: a result that the continuation from Euclidean momenta breaks the gauge identities."
+  },
+  {
    "id": "question:scorecard:fixed-point-standard-model/bh-entropy#1",
    "label": "To consistent: a development file giving the entropy from the framework's effective action below k_tr, with the third input's correction, and answering the s...",
    "kind": "question",
@@ -13720,6 +13746,13 @@
    "verdict": "consistent"
   },
   {
+   "id": "scorecard:entire-form-factor-gravity/weinberg-witten",
+   "path": "proposals/entire-form-factor-gravity/scorecard/weinberg-witten.md",
+   "label": "entire-form-factor-gravity x weinberg-witten",
+   "kind": "scorecard",
+   "verdict": "consistent"
+  },
+  {
    "id": "scorecard:fixed-point-standard-model/bh-entropy",
    "path": "proposals/fixed-point-standard-model/scorecard/bh-entropy.md",
    "label": "fixed-point-standard-model x bh-entropy",
@@ -14497,6 +14530,31 @@
    "from": "attack:cdt-spherical-force/jaearl-1",
    "rel": "cites",
    "to": "paper:hep-th/0505154"
+  },
+  {
+   "from": "attack:entire-form-factor-gravity/jaearl",
+   "rel": "attacks",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "attack:entire-form-factor-gravity/jaearl",
+   "rel": "cites",
+   "to": "paper:1502.00106"
+  },
+  {
+   "from": "attack:entire-form-factor-gravity/jaearl",
+   "rel": "cites",
+   "to": "paper:1503.00261"
+  },
+  {
+   "from": "attack:entire-form-factor-gravity/jaearl",
+   "rel": "cites",
+   "to": "paper:1512.07600"
+  },
+  {
+   "from": "attack:entire-form-factor-gravity/jaearl",
+   "rel": "cites",
+   "to": "paper:1803.08827"
   },
   {
    "from": "attack:frg-newton-41/jaearl-1",
@@ -34344,6 +34402,16 @@
    "to": "proposal:entire-form-factor-gravity"
   },
   {
+   "from": "question:scorecard:entire-form-factor-gravity/weinberg-witten#1",
+   "rel": "on",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "question:scorecard:entire-form-factor-gravity/weinberg-witten#2",
+   "rel": "on",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
    "from": "question:scorecard:fixed-point-standard-model/bh-entropy#1",
    "rel": "on",
    "to": "proposal:fixed-point-standard-model"
@@ -35972,6 +36040,46 @@
    "from": "scorecard:entire-form-factor-gravity/two-loop-divergence",
    "rel": "uses",
    "to": "number:two-loop-coefficient"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/weinberg-witten",
+   "rel": "of",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/weinberg-witten",
+   "rel": "on",
+   "to": "test:weinberg-witten"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/weinberg-witten",
+   "rel": "raises",
+   "to": "question:scorecard:entire-form-factor-gravity/weinberg-witten#1"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/weinberg-witten",
+   "rel": "raises",
+   "to": "question:scorecard:entire-form-factor-gravity/weinberg-witten#2"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/weinberg-witten",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/weinberg-witten",
+   "rel": "refers",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/weinberg-witten",
+   "rel": "refers",
+   "to": "synthesis:weinberg-witten"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/weinberg-witten",
+   "rel": "refers",
+   "to": "test:weinberg-witten"
   },
   {
    "from": "scorecard:fixed-point-standard-model/bh-entropy",
