@@ -12203,6 +12203,24 @@
    "text": "Pending attacks (tasks 3466, 3473, 3475): none bears on this cell; 3466 (loop-induced poles) could add tensor states."
   },
   {
+   "id": "question:scorecard:entire-form-factor-gravity/two-loop-divergence#1",
+   "label": "To partial or reproduces: a development file with the two-loop identical-helicity amplitude in this theory with ln M² in place of ln μ² and the coefficient o...",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/entire-form-factor-gravity/scorecard/two-loop-divergence.md",
+   "section": "What would change the verdict",
+   "text": "To partial or reproduces: a development file with the two-loop identical-helicity amplitude in this theory with ln M² in place of ln μ² and the coefficient of the constraint."
+  },
+  {
+   "id": "question:scorecard:entire-form-factor-gravity/two-loop-divergence#2",
+   "label": "To in-tension: a two-loop divergence of dimension six with matter, or the dressed poles of the pending attacks (tasks 3466, 3473) spoiling the convergence ar...",
+   "kind": "question",
+   "type": "verdict",
+   "path": "proposals/entire-form-factor-gravity/scorecard/two-loop-divergence.md",
+   "section": "What would change the verdict",
+   "text": "To in-tension: a two-loop divergence of dimension six with matter, or the dressed poles of the pending attacks (tasks 3466, 3473) spoiling the convergence argument."
+  },
+  {
    "id": "question:scorecard:fixed-point-standard-model/bh-entropy#1",
    "label": "To consistent: a development file giving the entropy from the framework's effective action below k_tr, with the third input's correction, and answering the s...",
    "kind": "question",
@@ -13618,6 +13636,13 @@
    "label": "entire-form-factor-gravity x tensor-modes",
    "kind": "scorecard",
    "verdict": "not-addressed"
+  },
+  {
+   "id": "scorecard:entire-form-factor-gravity/two-loop-divergence",
+   "path": "proposals/entire-form-factor-gravity/scorecard/two-loop-divergence.md",
+   "label": "entire-form-factor-gravity x two-loop-divergence",
+   "kind": "scorecard",
+   "verdict": "consistent"
   },
   {
    "id": "scorecard:fixed-point-standard-model/bh-entropy",
@@ -34204,6 +34229,16 @@
    "to": "proposal:entire-form-factor-gravity"
   },
   {
+   "from": "question:scorecard:entire-form-factor-gravity/two-loop-divergence#1",
+   "rel": "on",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "question:scorecard:entire-form-factor-gravity/two-loop-divergence#2",
+   "rel": "on",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
    "from": "question:scorecard:fixed-point-standard-model/bh-entropy#1",
    "rel": "on",
    "to": "proposal:fixed-point-standard-model"
@@ -35637,6 +35672,61 @@
    "from": "scorecard:entire-form-factor-gravity/tensor-modes",
    "rel": "uses",
    "to": "number:tensor-to-scalar-bound"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/two-loop-divergence",
+   "rel": "cites",
+   "to": "paper:1107.2403"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/two-loop-divergence",
+   "rel": "cites",
+   "to": "paper:1503.00261"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/two-loop-divergence",
+   "rel": "of",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/two-loop-divergence",
+   "rel": "on",
+   "to": "test:two-loop-divergence"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/two-loop-divergence",
+   "rel": "raises",
+   "to": "question:scorecard:entire-form-factor-gravity/two-loop-divergence#1"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/two-loop-divergence",
+   "rel": "raises",
+   "to": "question:scorecard:entire-form-factor-gravity/two-loop-divergence#2"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/two-loop-divergence",
+   "rel": "refers",
+   "to": "file:project/framework-cell.md"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/two-loop-divergence",
+   "rel": "refers",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/two-loop-divergence",
+   "rel": "refers",
+   "to": "synthesis:two-loop-divergence"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/two-loop-divergence",
+   "rel": "refers",
+   "to": "test:two-loop-divergence"
+  },
+  {
+   "from": "scorecard:entire-form-factor-gravity/two-loop-divergence",
+   "rel": "uses",
+   "to": "number:two-loop-coefficient"
   },
   {
    "from": "scorecard:fixed-point-standard-model/bh-entropy",
