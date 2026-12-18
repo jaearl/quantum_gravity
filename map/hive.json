@@ -2178,6 +2178,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/page-curve/partial/as-island-weak-field-horizon.md",
+   "path": "problems/page-curve/partial/as-island-weak-field-horizon.md",
+   "label": "The asymptotic-safety island Page curve uses a weak-field metric at its horizon, and its Page-time table does not follow from its formulas",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/page-curve/partial/dreh-island-fixed-temperature.md",
    "path": "problems/page-curve/partial/dreh-island-fixed-temperature.md",
    "label": "The dimensionally reduced island Page curve holds the temperature fixed: its Page time 3 − 2√2 of its end time is not a four-dimensional number",
@@ -6951,6 +6957,12 @@
    "label": "Anchordoqui, Antoniadis, Lüst & Lüst 2023",
    "kind": "paper",
    "opened": false
+  },
+  {
+   "id": "paper:2309.17043",
+   "label": "Pawlowski & Tränkle 2024, \"Effective action and black hole solutions in asymptotically safe quantum gravity\", Phys. Rev. D 110, 086011",
+   "kind": "paper",
+   "opened": true
   },
   {
    "id": "paper:2310.00848",
@@ -29361,6 +29373,26 @@
    "from": "file:problems/page-curve/partial/anti-page-needs-short-life.md",
    "rel": "cites",
    "to": "paper:2110.04233"
+  },
+  {
+   "from": "file:problems/page-curve/partial/as-island-weak-field-horizon.md",
+   "rel": "cites",
+   "to": "paper:2004.05863"
+  },
+  {
+   "from": "file:problems/page-curve/partial/as-island-weak-field-horizon.md",
+   "rel": "cites",
+   "to": "paper:2309.17043"
+  },
+  {
+   "from": "file:problems/page-curve/partial/as-island-weak-field-horizon.md",
+   "rel": "cites",
+   "to": "paper:2512.21995"
+  },
+  {
+   "from": "file:problems/page-curve/partial/as-island-weak-field-horizon.md",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/bh-unitarity"
   },
   {
    "from": "file:problems/page-curve/partial/dreh-island-fixed-temperature.md",
