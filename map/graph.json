@@ -1974,6 +1974,11 @@
    "label": "The tensor-ratio separator's tilt condition: a ± 0.002 tilt is forecast (Simons Observatory), but the 2025 tilts sit higher, which lowers the R² ratio and LiteBIRD's reach to 1.5–2.3σ",
    "kind": "file"
   },
+  "file:problems/two-loop-divergence/partial/causal-set-curvature-powers-vanish-on-shell.md": {
+   "path": "problems/two-loop-divergence/partial/causal-set-curvature-powers-vanish-on-shell.md",
+   "label": "Causal sets: the published higher-curvature operators vanish on shell, so none carries the Goroff–Sagnotti term",
+   "kind": "file"
+  },
   "file:problems/two-loop-divergence/partial/horava-marginal-r3-piece.md": {
    "path": "problems/two-loop-divergence/partial/horava-marginal-r3-piece.md",
    "label": "Hořava gravity: only the time-symmetric piece of the Goroff–Sagnotti density, ν₃ tr(Ric³), is a marginal coupling",
@@ -5575,7 +5580,7 @@
   "paper:2301.13525": {
    "label": "de Brito, Eichhorn & Pfeiffer 2023, \"Higher-order curvature operators in causal set quantum gravity\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:2301.13580": {
    "label": "Barvinsky 2023, \"Hořava models as palladium of unitarity and renormalizability in quantum gravity\"",
@@ -6344,6 +6349,11 @@
    "label": "Lui & Chung 2026, \"Quasinormal modes of rotating black holes with ultralight scalar fields\"",
    "kind": "paper",
    "opened": true
+  },
+  "paper:2610.36695": {
+   "label": "Madsen 2026, \"Reconstruction of the Riemann tensor from causal order and element counts\"",
+   "kind": "paper",
+   "opened": false
   },
   "paper:2610.37790": {
    "label": "Jamil & Singh 2026, \"Primordial Gravitational Waves in Loop Quantum Cosmology\"",
@@ -27313,6 +27323,36 @@
    "from": "file:problems/separating-observable/partial/tilt-measured-higher.md",
    "rel": "uses",
    "to": "number:tensor-to-scalar-bound"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/causal-set-curvature-powers-vanish-on-shell.md",
+   "rel": "cites",
+   "to": "paper:1507.06118"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/causal-set-curvature-powers-vanish-on-shell.md",
+   "rel": "cites",
+   "to": "paper:2301.13525"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/causal-set-curvature-powers-vanish-on-shell.md",
+   "rel": "cites",
+   "to": "paper:2610.36695"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/causal-set-curvature-powers-vanish-on-shell.md",
+   "rel": "cites",
+   "to": "paper:2611.09056"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/causal-set-curvature-powers-vanish-on-shell.md",
+   "rel": "refers",
+   "to": "cell:causal-sets/two-loop-divergence"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/causal-set-curvature-powers-vanish-on-shell.md",
+   "rel": "refers",
+   "to": "test:two-loop-divergence"
   },
   {
    "from": "file:problems/two-loop-divergence/partial/horava-marginal-r3-piece.md",
