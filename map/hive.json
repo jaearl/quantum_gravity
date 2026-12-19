@@ -290,6 +290,14 @@
    "route": "inconsistency"
   },
   {
+   "id": "attack:proper-time-all-orders/jaearl-2",
+   "path": "proposals/proper-time-all-orders/attacks/jaearl-2.md",
+   "label": "Attack 2 on proper-time-all-orders: the rule is not defined where the spin-2 kernel is negative; unitarity; requirement 11",
+   "kind": "attack",
+   "outcome": "",
+   "route": ""
+  },
+  {
    "id": "attack:quadratic-gravity-fakeon/jaearl-1",
    "path": "proposals/quadratic-gravity-fakeon/attacks/jaearl-1.md",
    "label": "Attack 1 on `quadratic-gravity-fakeon`: the rule's published claims check out; the weak point is that unitarity needs Λ ≡ 0 and the theory's own running switches Λ on",
@@ -4834,6 +4842,12 @@
    "opened": false
   },
   {
+   "id": "paper:1412.3467",
+   "label": "Talaganis, Biswas & Mazumdar 2014",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1412.3873",
    "label": "J. Ambjørn, A. Görlich, J. Jurkiewicz, H.-G. Zhang, \"A c=1 phase transition in two-dimensional CDT/Hořava-Lifshitz gravity?\"",
    "kind": "paper",
@@ -5196,6 +5210,12 @@
    "opened": true
   },
   {
+   "id": "paper:1604.01783",
+   "label": "Pius & Sen 2016, \"Cutkosky rules for superstring field theory\"",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:1604.01989",
    "label": "Edholm, Koshelev & Mazumdar 2016",
    "kind": "paper",
@@ -5231,6 +5251,12 @@
    "label": "Pradhan 2016",
    "kind": "paper",
    "opened": true
+  },
+  {
+   "id": "paper:1605.02030",
+   "label": "Carone 2016, \"Unitarity and microscopic acausality in a nonlocal theory\"",
+   "kind": "paper",
+   "opened": false
   },
   {
    "id": "paper:1606.01250",
@@ -16073,6 +16099,46 @@
    "from": "attack:one-length/jaearl-3",
    "rel": "cites",
    "to": "paper:gr-qc/0503057"
+  },
+  {
+   "from": "attack:proper-time-all-orders/jaearl-2",
+   "rel": "attacks",
+   "to": "proposal:proper-time-all-orders"
+  },
+  {
+   "from": "attack:proper-time-all-orders/jaearl-2",
+   "rel": "cites",
+   "to": "paper:1412.3467"
+  },
+  {
+   "from": "attack:proper-time-all-orders/jaearl-2",
+   "rel": "cites",
+   "to": "paper:1604.01783"
+  },
+  {
+   "from": "attack:proper-time-all-orders/jaearl-2",
+   "rel": "cites",
+   "to": "paper:1605.02030"
+  },
+  {
+   "from": "attack:proper-time-all-orders/jaearl-2",
+   "rel": "cites",
+   "to": "paper:1803.08827"
+  },
+  {
+   "from": "attack:proper-time-all-orders/jaearl-2",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/kernel-poles-g16"
+  },
+  {
+   "from": "attack:proper-time-all-orders/jaearl-2",
+   "rel": "refers",
+   "to": "synthesis:requirements"
+  },
+  {
+   "from": "attack:proper-time-all-orders/jaearl-2",
+   "rel": "refers",
+   "to": "synthesis:two-loop-divergence"
   },
   {
    "from": "attack:quadratic-gravity-fakeon/jaearl-1",

@@ -1777,6 +1777,15 @@
   ],
   "published": "2014-12-05"
  },
+ "1412.3467": {
+  "title": "Towards understanding the ultraviolet behavior of quantum loops in infinite-derivative theories of gravity",
+  "authors": [
+   "Spyridon Talaganis",
+   "Tirthabir Biswas",
+   "Anupam Mazumdar"
+  ],
+  "published": "2014-12-10"
+ },
  "1412.7546": {
   "title": "SL(2,C) Chern-Simons Theory, a non-Planar Graph Operator, and 4D Loop Quantum Gravity with a Cosmological Constant: Semiclassical Geometry",
   "authors": [
@@ -2232,6 +2241,14 @@
   ],
   "published": "2016-04-02"
  },
+ "1604.01783": {
+  "title": "Cutkosky Rules for Superstring Field Theory",
+  "authors": [
+   "Roji Pius",
+   "Ashoke Sen"
+  ],
+  "published": "2016-04-06"
+ },
  "1604.01989": {
   "title": "Behavior of the Newtonian potential for ghost-free gravity and singularity-free gravity",
   "authors": [
@@ -2276,6 +2293,13 @@
    "Parthapratim Pradhan"
   ],
   "published": "2016-05-04"
+ },
+ "1605.02030": {
+  "title": "Unitarity and microscopic acausality in a nonlocal theory",
+  "authors": [
+   "Christopher D. Carone"
+  ],
+  "published": "2016-05-06"
  },
  "1607.06888": {
   "title": "Holographic bound in covariant loop quantum gravity",
