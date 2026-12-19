@@ -2528,6 +2528,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/two-loop-divergence/partial/nonlocal-gravity-r3-from-riemann-form-factor.md",
+   "path": "problems/two-loop-divergence/partial/nonlocal-gravity-r3-from-riemann-form-factor.md",
+   "label": "Non-local (ghost-free form factor) gravity: the on-shell R³ coefficient comes only from the Riemann form factor, and one-loop finiteness forces that form factor on without fixing the coefficient",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/two-loop-divergence/partial/perturbative-slope-sign.md",
    "path": "problems/two-loop-divergence/partial/perturbative-slope-sign.md",
    "label": "The perturbative R³ slope in asymptotic-safety units: −G/(3840π³), so the flow's −43/(322560π³) has the right sign and 43/84 of the size",
@@ -7784,6 +7790,12 @@
    "label": "",
    "kind": "paper",
    "opened": false
+  },
+  {
+   "id": "paper:2512.18006",
+   "label": "Koshelev, Melichev & Rachwał, \"Cancellation of UV divergences in ghost-free infinite derivative gravity\"",
+   "kind": "paper",
+   "opened": true
   },
   {
    "id": "paper:2512.21995",
@@ -31319,6 +31331,41 @@
    "from": "file:problems/two-loop-divergence/partial/natural-scheme-slope-sign.md",
    "rel": "refers",
    "to": "attack:frg-two-loop-log/jaearl-2"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/nonlocal-gravity-r3-from-riemann-form-factor.md",
+   "rel": "cites",
+   "to": "paper:1506.04589"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/nonlocal-gravity-r3-from-riemann-form-factor.md",
+   "rel": "cites",
+   "to": "paper:1604.03127"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/nonlocal-gravity-r3-from-riemann-form-factor.md",
+   "rel": "cites",
+   "to": "paper:2512.18006"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/nonlocal-gravity-r3-from-riemann-form-factor.md",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/riem-box-riem"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/nonlocal-gravity-r3-from-riemann-form-factor.md",
+   "rel": "refers",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/nonlocal-gravity-r3-from-riemann-form-factor.md",
+   "rel": "refers",
+   "to": "scorecard:entire-form-factor-gravity/two-loop-divergence"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/nonlocal-gravity-r3-from-riemann-form-factor.md",
+   "rel": "refers",
+   "to": "test:two-loop-divergence"
   },
   {
    "from": "file:problems/two-loop-divergence/partial/perturbative-slope-sign.md",
