@@ -174,6 +174,13 @@
    "outcome": "needs-change",
    "route": "prior-work"
   },
+  "attack:higgs-coupling-content/jaearl-1": {
+   "path": "proposals/higgs-coupling-content/attacks/jaearl-1.md",
+   "label": "Attack 1 on higgs-coupling-content: the plateau survives the cut, its slope does not",
+   "kind": "attack",
+   "outcome": "",
+   "route": ""
+  },
   "attack:higgs-coupling-content/jaearl-2": {
    "path": "proposals/higgs-coupling-content/attacks/jaearl-2.md",
    "label": "Attack: what the inflationary Higgs coupling does elsewhere",
@@ -5074,7 +5081,7 @@
    "note": "sources/notes/1906.09583.md"
   },
   "paper:1907.00993": {
-   "label": "Ema 2019, \"Dynamical emergence of scalaron in Higgs inflation\"",
+   "label": "Ema 2019, \"Dynamical Emergence of Scalaron in Higgs Inflation\"",
    "kind": "paper",
    "opened": true
   },
@@ -5173,7 +5180,7 @@
   "paper:2002.11739": {
    "label": "Ema 2019, \"Dynamical emergence of scalaron in Higgs inflation\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:2002.11761": {
    "label": "Lee, Adelberger, Cook, Fleischer & Heckel 2020, \"New Test of the Gravitational 1/r² Law at Separations down to 52 µm\", Phys. Rev. Lett. 124, 101101",
@@ -13669,6 +13676,31 @@
    "from": "attack:frg-two-loop-log/jaearl-3",
    "rel": "uses",
    "to": "number:two-loop-coefficient"
+  },
+  {
+   "from": "attack:higgs-coupling-content/jaearl-1",
+   "rel": "attacks",
+   "to": "proposal:higgs-coupling-content"
+  },
+  {
+   "from": "attack:higgs-coupling-content/jaearl-1",
+   "rel": "cites",
+   "to": "paper:0710.3755"
+  },
+  {
+   "from": "attack:higgs-coupling-content/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1907.00993"
+  },
+  {
+   "from": "attack:higgs-coupling-content/jaearl-1",
+   "rel": "cites",
+   "to": "paper:2002.11739"
+  },
+  {
+   "from": "attack:higgs-coupling-content/jaearl-1",
+   "rel": "refers",
+   "to": "proposal:higgs-coupling-content"
   },
   {
    "from": "attack:higgs-coupling-content/jaearl-2",
