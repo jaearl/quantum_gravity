@@ -1762,6 +1762,11 @@
    "label": "The loop counts Sen cites are per unit area, whether at fixed puncture number or fixed area; the +ln a conversion and the 167/90 gap do not depend on which",
    "kind": "file"
   },
+  "file:problems/log-correction/partial/lqg-complex-gamma-logarithm.md": {
+   "path": "problems/log-correction/partial/lqg-complex-gamma-logarithm.md",
+   "label": "Loop quantum gravity at γ = ±i: the published −3/2 ln A is a grand-canonical entropy of a one-colour model, not a count; the counts behind it give −9/4 (one colour) and −2 (every colour allowed)",
+   "kind": "file"
+  },
   "file:problems/log-correction/partial/lqg-values-two-ensembles.md": {
    "path": "problems/log-correction/partial/lqg-values-two-ensembles.md",
    "label": "Loop quantum gravity's −½ ln A and −3/2 ln A are one count in two ensembles; both miss the Euclidean value by the same 167/90 ln A",
@@ -3689,7 +3694,7 @@
    "opened": true
   },
   "paper:1205.0971": {
-   "label": "Sen 2012, \"Logarithmic Corrections to Schwarzschild and Other Non-extremal Black Hole Entropy in Different Dimensions\", JHEP04(2013)156",
+   "label": "`problems/log-correction/partial/loop-count-interval-is-area.md` and `lqg-values-two-ensembles.md` (this account's accepted partials, submissions 2354 and 1801)",
    "kind": "paper",
    "opened": true,
    "note": "sources/notes/1205.0971.md"
@@ -4055,6 +4060,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1406.6021": {
+   "label": "Ben Achour, Mouchet & Noui 2014, \"Analytic Continuation of Black Hole Entropy in Loop Quantum Gravity\", JHEP 06 (2015) 145",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1406.6987": {
    "label": "Bern, Davies, Di Vecchia & Nohle 2014",
    "kind": "paper",
@@ -4173,6 +4183,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:1412.5851": {
+   "label": "Asin, Ben Achour, Geiller, Noui & Perez 2014, \"Black holes as gases of punctures with a chemical potential: Bose–Einstein condensation and logarithmic correctio",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1412.6021": {
    "label": "Burns & Pilaftsis 2015, \"Matter Quantum Corrections to the Graviton Self-Energy and the Newtonian Potential\"",
    "kind": "paper",
@@ -4187,6 +4202,11 @@
    "label": "Dias, Godazgar & Santos 2015, \"Linear mode stability of Kerr-Newman and its quasinormal modes\"",
    "kind": "paper",
    "opened": false
+  },
+  "paper:1501.05523": {
+   "label": "Ben Achour & Noui 2015, \"Analytic continuation of real Loop Quantum Gravity: Lessons from black hole thermodynamics\"",
+   "kind": "paper",
+   "opened": true
   },
   "paper:1501.05848": {
    "label": "Eichhorn 2015",
@@ -27132,6 +27152,31 @@
   },
   {
    "from": "file:problems/log-correction/partial/loop-count-interval-is-area.md",
+   "rel": "uses",
+   "to": "number:sen-c-local-pure-gravity"
+  },
+  {
+   "from": "file:problems/log-correction/partial/lqg-complex-gamma-logarithm.md",
+   "rel": "cites",
+   "to": "paper:1205.0971"
+  },
+  {
+   "from": "file:problems/log-correction/partial/lqg-complex-gamma-logarithm.md",
+   "rel": "cites",
+   "to": "paper:1406.6021"
+  },
+  {
+   "from": "file:problems/log-correction/partial/lqg-complex-gamma-logarithm.md",
+   "rel": "cites",
+   "to": "paper:1412.5851"
+  },
+  {
+   "from": "file:problems/log-correction/partial/lqg-complex-gamma-logarithm.md",
+   "rel": "cites",
+   "to": "paper:1501.05523"
+  },
+  {
+   "from": "file:problems/log-correction/partial/lqg-complex-gamma-logarithm.md",
    "rel": "uses",
    "to": "number:sen-c-local-pure-gravity"
   },
