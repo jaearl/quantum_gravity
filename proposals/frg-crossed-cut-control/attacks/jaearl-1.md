@@ -61,7 +61,7 @@ for lam, tau in [(1, 1), (2, 1), (1, 3)]:
 
 ## 2. Can the test fail? Yes, through its inputs
 
-The note's procedure is: compute two amplitudes from the candidate, the tree $(--++)$ and the one-loop all-plus, then sew them. In [1] the cut is "the relabeled product of Eqs. (16) and (17)" (before Eq. 18); the three-particle cuts vanish, and only gravitons cross the two-particle cut. The sewn coefficient is therefore bilinear in the inputs: a candidate whose one-loop amplitude is $\lambda$ times Eq. 16 and whose tree is $	au$ times Eq. 17 gives $-\lambda	au/4$ (block). Amplitudes that converge under changes of gauge, cutoff and truncation need not equal Einstein's, so the quoted kill condition can fire.
+The note's procedure is: compute two amplitudes from the candidate, the tree $(--++)$ and the one-loop all-plus, then sew them. In [1] the cut is "the relabeled product of Eqs. (16) and (17)" (before Eq. 18); the three-particle cuts vanish, and only gravitons cross the two-particle cut. The sewn coefficient is therefore bilinear in the inputs: a candidate whose one-loop amplitude is $\lambda$ times Eq. 16 and whose tree is $\tau$ times Eq. 17 gives $-\lambda\tau/4$ (block). Amplitudes that converge under changes of gauge, cutoff and truncation need not equal Einstein's, so the quoted kill condition can fire.
 
 What the sewing does not do is add information once both inputs are known over the cut's phase space. A mismatch in the sewn coefficient implies a mismatch in an input; the converse need not hold, since the cut integrates the product over angles. This is redundancy, not a defect, and the note concedes it: "This recovers the target using known subamplitudes; testing an asymptotic-safety trajectory requires replacing those inputs."
 
