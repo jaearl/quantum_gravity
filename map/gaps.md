@@ -641,7 +641,7 @@ Remarks a file makes about itself: a source not opened, a number from memory, th
 - The project checker was not run; the block runs in my own script. (`proposals/zero-action-gravity/development/isocurvature.md`)
 - The project checker, qg.seeley_dewitt and kernel_poles.py were not run; the block runs in my own script (about one second). (`proposals/zero-action-gravity/development/kernel-poles-g16.md`)
 - The project checker was not run; the block runs in my own script. (`proposals/zero-action-gravity/development/ringdown-220.md`)
-- Not opened: [2] beyond its introduction; Page 1982; York 1985; Candelas 1980. Step 5 rests on a formula from memory and is an estimate. (`proposals/zero-action-gravity/development/ringdown-kappa.md`)
+- Not opened: [2] beyond its introduction; the bodies of Page 1982 and York 1985 (their formulas are taken from the reprints [7, 8]). Step 5 is an estimate. (`proposals/zero-action-gravity/development/ringdown-kappa.md`)
 - The project checker was not run; the block runs in my own script. (`proposals/zero-action-gravity/development/ringdown-kappa.md`)
 - kernel_poles.py and qg were read, not run; the numbers and the block run in my own scripts (block: about 3 s). The project checker was not run. (`proposals/zero-action-gravity/development/smooth-cutoff.md`)
 - Step 5's sharp-cut numbers were computed in my own script and are quoted, not asserted in the block; the block asserts the zero, the residue, the table's ent... (`proposals/zero-action-gravity/development/static-potential.md`)

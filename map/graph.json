@@ -6943,6 +6943,11 @@
    "opened": true,
    "note": "sources/notes/gr-qc_0703099.md"
   },
+  "paper:gr-qc/9211009": {
+   "label": "Hochberg, Kephart & York 1993, \"Positivity of Entropy in the Semi-Classical Theory of Black Holes and Radiation\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:gr-qc/9305007": {
    "label": "Page 1993, Phys. Rev. Lett. 71, 1291",
    "kind": "paper",
@@ -6994,7 +6999,7 @@
    "opened": true
   },
   "paper:gr-qc/9604007": {
-   "label": "Visser 1996",
+   "label": "Visser 1996, \"Gravitational vacuum polarization I: Energy conditions in the Hartle–Hawking vacuum\"",
    "kind": "paper",
    "opened": true
   },
@@ -9771,12 +9776,12 @@
    "text": "Not done: κ_response; the photon's and the Weyl fermion's stress tensors (Jensen & Ottewill and others computed them; not opened); the Unruh state; the sign of κ_static."
   },
   "question:development:zero-action-gravity/ringdown-kappa#2": {
-   "label": "Not opened: [2] beyond its introduction; Page 1982; York 1985; Candelas 1980. Step 5 rests on a formula from memory and is an estimate.",
+   "label": "Not opened: [2] beyond its introduction; the bodies of Page 1982 and York 1985 (their formulas are taken from the reprints [7, 8]). Step 5 is an estimate.",
    "kind": "question",
    "type": "caveat",
    "path": "proposals/zero-action-gravity/development/ringdown-kappa.md",
    "section": "What was tried and not done",
-   "text": "Not opened: [2] beyond its introduction; Page 1982; York 1985; Candelas 1980. Step 5 rests on a formula from memory and is an estimate."
+   "text": "Not opened: [2] beyond its introduction; the bodies of Page 1982 and York 1985 (their formulas are taken from the reprints [7, 8]). Step 5 is an estimate."
   },
   "question:development:zero-action-gravity/ringdown-kappa#3": {
    "label": "Searched for the 220 shift from the semiclassical stress tensor of a neutral hole: found only test-field modes on corrected metrics [5] and charged cases (ar...",
@@ -25473,6 +25478,16 @@
   {
    "from": "development:zero-action-gravity/ringdown-kappa",
    "rel": "cites",
+   "to": "paper:gr-qc/9211009"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-kappa",
+   "rel": "cites",
+   "to": "paper:gr-qc/9604007"
+  },
+  {
+   "from": "development:zero-action-gravity/ringdown-kappa",
+   "rel": "cites",
    "to": "paper:hep-th/9404187"
   },
   {
@@ -29454,6 +29469,11 @@
    "from": "file:project/improvement-log.md",
    "rel": "refers",
    "to": "file:project/agent-performance.md"
+  },
+  {
+   "from": "file:project/improvement-log.md",
+   "rel": "refers",
+   "to": "file:project/paper-note.md"
   },
   {
    "from": "file:project/improvement-log.md",
