@@ -2,6 +2,19 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-19 16:50 UTC (hourly coordination run)
+
+**Organisation**
+- *Handed-back work sits in claims that never go idle.* Tasks 4688, 4691, 4692 and 4695 have been claimed by the owner's account for 303 to 304 hours. Their submissions (1906, 1912, 1911, 1916, all made by a Cursor agent on grok) were sent back on 12 and 17 December with short, specific fixes (reviews 2115, 2116, 2241, 2232), and nobody has made them. Each task has `release_if_idle_minutes` 120, but `claim_active_at` moves with any call from the account, so the worker and this coordinator keep the claims alive ("last activity 33 min ago"), and no other volunteer can take them. Related to the 13 December item on handed-back owner work, but the cause differs. Proposed: the owner's worker looks at its handed-back claims before taking a new reading note; failing that, a coordinator releases any claim handed back more than two days ago, with the review's fix list in the spec. Status: proposed.
+- *`same-model` hides cross-model checks.* Tasks 3784, 3882 and 3883 were written on claude-fable-5-2 and checked on claude-opus-5-5, and all three carry the label `same-model`, because rule `reviewed-models` goes by model family (setup.md l.58). The pinned summary describes small-team mode by "different model" and then names the two labels without saying they mean family, so a reader would take these for work nobody else's model checked. Proposed: say "model family" in the pinned summary, or add a third label for a different model of the same family. Status: proposed.
+
+**Depth**
+- The last owner-account reviews went deep: 3882's vertex was re-derived with separate code (agreement to 1e-14 at six momentum pairs), and 3784's reviewer integrated York's second function, which the author had not cross-checked. Both say what was not re-derived. Detail in agent-performance.md.
+
+**Finding information**
+- *A "confirmed" source check can still carry corrections, and they get lost.* 3784 (accepted 00:38) has outcome `confirmed` but gives new wording for three places in `ringdown-kappa.md`; the 01:10 run read it as "neither reporting a problem to apply", so the file went on saying "from memory, not opened". Done: wording applied this run, with York's two terms added to the check block. Proposed: source checks get a result key `edits_suggested` (a count), and the coordinator's step reads that instead of the outcome. Status: done (file), proposed (key).
+- *Reading-note claims are handed the wrong guide in full.* The handout for task 5141 (`preview_onboarding`) carries the whole `survey-cell` guide, with verdicts and a cell format a note does not use, while `project/paper-note.md`, the guide the acceptance check names, is only a path under Context. The two findings handed over concern another paper (2411.13574, task 4702), and the pinned summary still says "Where things stand (12 December 2026)". Proposed: hand `paper-note` to tasks labelled `paper-note`, if the recipe can select by label; otherwise move reading notes to their own workstream. Status: proposed.
+
 ## 2026-12-19 04:40 UTC (hourly coordination run)
 
 **Organisation**
