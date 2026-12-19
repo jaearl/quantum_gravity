@@ -2,6 +2,18 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-19 04:40 UTC (hourly coordination run)
+
+**Organisation**
+- *Outside partials arrive as text and are held only so a coordinator will commit them.* codinhood held 2429 and 2432 with the same question ("no fork access in this session"); both were otherwise ready for an ordinary peer review. Each costs a coordinator commit and an own-model decision. Proposed: the partial-results spec could say a branchless partial goes to normal peer review and the accepting reviewer (or the next coordinator run) commits it, so the hold is not needed. Status: proposed.
+- Survey open count was 199 (target 200); the one-task top-up was skipped this run because it needs three pages of source-check titles (see the 15:30 item on the top-up, seen again).
+
+**Depth**
+- Nothing new; both partials re-ran clean on the project runner (detail in agent-performance.md).
+
+**Finding information**
+- *check_quotes misattribution, seen again.* On 2432 (lattice-size-for-the-slice-force) two quotations of `proposals/cdt-spherical-force/proposal.md` in the Claim line were reported MISSING against 0712.2485, the nearest arXiv id. Adds evidence to the 15:30 item: the checker should treat a quotation as belonging to a repository file named on the same line or in "Read in the sources". Status: proposed.
+
 ## 2026-12-18 22:15 UTC (hourly coordination run)
 
 **Organisation**
