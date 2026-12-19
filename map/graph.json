@@ -1267,6 +1267,11 @@
    "label": "Where a horizon first appears beyond the linear solution: the effective-source estimate, for entire-form-factor-gravity",
    "kind": "development"
   },
+  "development:entire-form-factor-gravity/horizon-threshold-second-order": {
+   "path": "proposals/entire-form-factor-gravity/development/horizon-threshold-second-order.md",
+   "label": "The horizon threshold at second order in Gm: it moves down from 1.904 to about 1.45, for entire-form-factor-gravity",
+   "kind": "development"
+  },
   "development:entire-form-factor-gravity/temperature-first-law": {
    "path": "proposals/entire-form-factor-gravity/development/temperature-first-law.md",
    "label": "Temperature and first law for a hole with GmM ≫ 1 in the effective-source metric, for entire-form-factor-gravity",
@@ -3840,6 +3845,11 @@
    "label": "Ferrara, Kallosh, Linde & Porrati 2013",
    "kind": "paper",
    "opened": false
+  },
+  "paper:1308.2319": {
+   "label": "Biswas, Conroy, Koshelev & Mazumdar 2013, \"Generalized ghost-free quadratic curvature gravity\"",
+   "kind": "paper",
+   "opened": true
   },
   "paper:1308.6631": {
    "label": "Hansen & Yunes 2013",
@@ -7945,6 +7955,54 @@
    "path": "proposals/entire-form-factor-gravity/development/horizon-threshold.md",
    "section": "What was tried and not done",
    "text": "Stability of the inner horizon, and time-dependent collapse beyond [3]'s linear treatment: not addressed."
+  },
+  "question:development:entire-form-factor-gravity/horizon-threshold-second-order#1": {
+   "label": "Not computed: the third order (it needs the quartic vertex and the second-order metric h₂, not only its 00 source); the ± 0.2 is the spread of three truncati...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/entire-form-factor-gravity/development/horizon-threshold-second-order.md",
+   "section": "What was tried and not done",
+   "text": "Not computed: the third order (it needs the quartic vertex and the second-order metric h₂, not only its 00 source); the ± 0.2 is the spread of three truncations, not a bound."
+  },
+  "question:development:entire-form-factor-gravity/horizon-threshold-second-order#2": {
+   "label": "Not computed: h₂ itself, g_tt at second order, or the surface gravity. Only the 00 equation was needed for g^{RR}.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/entire-form-factor-gravity/development/horizon-threshold-second-order.md",
+   "section": "What was tried and not done",
+   "text": "Not computed: h₂ itself, g_tt at second order, or the surface gravity. Only the 00 equation was needed for g^{RR}."
+  },
+  "question:development:entire-form-factor-gravity/horizon-threshold-second-order#3": {
+   "label": "Not done: the alternative in the task, a truncation of F at finite order in □. The series of e^{−t□} on the first-order curvature (a Gaussian of width 1/M²)...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/entire-form-factor-gravity/development/horizon-threshold-second-order.md",
+   "section": "What was tried and not done",
+   "text": "Not done: the alternative in the task, a truncation of F at finite order in □. The series of e^{−t□} on the first-order curvature (a Gaussian of width 1/M²) has radius of convergence exactly t = 1/M², the value needed, so a truncation in □ does not converge on this solution."
+  },
+  "question:development:entire-form-factor-gravity/horizon-threshold-second-order#4": {
+   "label": "Tried first: the field equations of [1] expanded directly. Abandoned for the action, because gauge invariance of the cubic term is then a complete test.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/entire-form-factor-gravity/development/horizon-threshold-second-order.md",
+   "section": "What was tried and not done",
+   "text": "Tried first: the field equations of [1] expanded directly. Abandoned for the action, because gauge invariance of the cubic term is then a complete test."
+  },
+  "question:development:entire-form-factor-gravity/horizon-threshold-second-order#5": {
+   "label": "The exponential form factor only. The proposal's H (a power-law form factor) has a different F and was not treated.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/entire-form-factor-gravity/development/horizon-threshold-second-order.md",
+   "section": "What was tried and not done",
+   "text": "The exponential form factor only. The proposal's H (a power-law form factor) has a different F and was not treated."
+  },
+  "question:development:entire-form-factor-gravity/horizon-threshold-second-order#6": {
+   "label": "The Riemann-squared function F₃ is zero, as in the proposal; a non-zero F₃ changes V.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/entire-form-factor-gravity/development/horizon-threshold-second-order.md",
+   "section": "What was tried and not done",
+   "text": "The Riemann-squared function F₃ is zero, as in the proposal; a non-zero F₃ changes V."
   },
   "question:development:entire-form-factor-gravity/temperature-first-law#1": {
    "label": "No mode calculation of the flux with the form factor; Step 4 is an argument.",
@@ -21270,6 +21328,76 @@
    "to": "proposal:form-factor-horizon-entropy"
   },
   {
+   "from": "development:entire-form-factor-gravity/horizon-threshold-second-order",
+   "rel": "bears-on",
+   "to": "development:entire-form-factor-gravity/horizon-threshold"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/horizon-threshold-second-order",
+   "rel": "bears-on",
+   "to": "file:proposals/entire-form-factor-gravity/requirements.md"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/horizon-threshold-second-order",
+   "rel": "bears-on",
+   "to": "requirement:7"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/horizon-threshold-second-order",
+   "rel": "bears-on",
+   "to": "requirement:8"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/horizon-threshold-second-order",
+   "rel": "cites",
+   "to": "paper:1308.2319"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/horizon-threshold-second-order",
+   "rel": "of",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/horizon-threshold-second-order",
+   "rel": "raises",
+   "to": "question:development:entire-form-factor-gravity/horizon-threshold-second-order#1"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/horizon-threshold-second-order",
+   "rel": "raises",
+   "to": "question:development:entire-form-factor-gravity/horizon-threshold-second-order#2"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/horizon-threshold-second-order",
+   "rel": "raises",
+   "to": "question:development:entire-form-factor-gravity/horizon-threshold-second-order#3"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/horizon-threshold-second-order",
+   "rel": "raises",
+   "to": "question:development:entire-form-factor-gravity/horizon-threshold-second-order#4"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/horizon-threshold-second-order",
+   "rel": "raises",
+   "to": "question:development:entire-form-factor-gravity/horizon-threshold-second-order#5"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/horizon-threshold-second-order",
+   "rel": "raises",
+   "to": "question:development:entire-form-factor-gravity/horizon-threshold-second-order#6"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/horizon-threshold-second-order",
+   "rel": "refers",
+   "to": "development:entire-form-factor-gravity/horizon-threshold"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/horizon-threshold-second-order",
+   "rel": "refers",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
    "from": "development:entire-form-factor-gravity/temperature-first-law",
    "rel": "bears-on",
    "to": "file:proposals/entire-form-factor-gravity/requirements.md"
@@ -33536,6 +33664,36 @@
   },
   {
    "from": "question:development:entire-form-factor-gravity/horizon-threshold#4",
+   "rel": "on",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "question:development:entire-form-factor-gravity/horizon-threshold-second-order#1",
+   "rel": "on",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "question:development:entire-form-factor-gravity/horizon-threshold-second-order#2",
+   "rel": "on",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "question:development:entire-form-factor-gravity/horizon-threshold-second-order#3",
+   "rel": "on",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "question:development:entire-form-factor-gravity/horizon-threshold-second-order#4",
+   "rel": "on",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "question:development:entire-form-factor-gravity/horizon-threshold-second-order#5",
+   "rel": "on",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "question:development:entire-form-factor-gravity/horizon-threshold-second-order#6",
    "rel": "on",
    "to": "proposal:entire-form-factor-gravity"
   },
