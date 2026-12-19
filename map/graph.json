@@ -1647,6 +1647,11 @@
    "label": "The Regge-calculus Wilson-line potential, and why it does not carry over to a causal triangulation as written",
    "kind": "file"
   },
+  "file:problems/cdt-two-mass-force/partial/static-masses-need-a-local-lapse.md": {
+   "path": "problems/cdt-two-mass-force/partial/static-masses-need-a-local-lapse.md",
+   "label": "With a lapse that depends only on time, the two-mass estimator does not see Newton's force",
+   "kind": "file"
+  },
   "file:problems/cdt-two-mass-force/partial/wilson-line-without-a-force.md": {
    "path": "problems/cdt-two-mass-force/partial/wilson-line-without-a-force.md",
    "label": "The Wilson-line potential without a force: heavy-particle loops on two-dimensional causal triangulations",
@@ -3101,6 +3106,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:0905.3563": {
+   "label": "Mukohyama 2009, \"Dark matter as integration constant in Hořava–Lifshitz gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:0905.4082": {
    "label": "Bianchi, Magliaro & Perini 2009, \"LQG propagator from the new spin foams\"",
    "kind": "paper",
@@ -3632,6 +3642,11 @@
    "label": "Horvat & Trampetić 2011, \"A bound on the scale of spacetime noncommutativity from the reheating phase after inflation\"",
    "kind": "paper",
    "opened": false
+  },
+  "paper:1111.6634": {
+   "label": "Anderson, Carlip, Cooperman, Hořava, Kommu & Zulkowski 2012, \"Quantizing Hořava–Lifshitz Gravity via Causal Dynamical Triangulations\"",
+   "kind": "paper",
+   "opened": true
   },
   "paper:1112.3385": {
    "label": "Vernieri & Sotiriou 2011",
@@ -7186,6 +7201,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:hep-th/0103186": {
+   "label": "Dasgupta & Loll 2001, \"A proper-time cure for the conformal sickness in quantum gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:hep-th/0105082": {
    "label": "Carroll, Harvey, Kostelecký, Lane & Okamoto 2001, \"Noncommutative Field Theory and Lorentz Violation\"",
    "kind": "paper",
@@ -7296,6 +7316,11 @@
   },
   "paper:hep-th/0409024": {
    "label": "Page 2005, \"Hawking radiation and black hole thermodynamics\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:hep-th/0409057": {
+   "label": "Markopoulou & Smolin 2004, \"Gauge fixing in Causal Dynamical Triangulations\"",
    "kind": "paper",
    "opened": true
   },
@@ -26469,6 +26494,46 @@
    "from": "file:problems/cdt-two-mass-force/partial/regge-wilson-line-potential.md",
    "rel": "mentions",
    "to": "paper:0706.2342"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/static-masses-need-a-local-lapse.md",
+   "rel": "cites",
+   "to": "paper:0905.3563"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/static-masses-need-a-local-lapse.md",
+   "rel": "cites",
+   "to": "paper:1002.4618"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/static-masses-need-a-local-lapse.md",
+   "rel": "cites",
+   "to": "paper:1007.5199"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/static-masses-need-a-local-lapse.md",
+   "rel": "cites",
+   "to": "paper:1111.6634"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/static-masses-need-a-local-lapse.md",
+   "rel": "cites",
+   "to": "paper:hep-th/0103186"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/static-masses-need-a-local-lapse.md",
+   "rel": "cites",
+   "to": "paper:hep-th/0409057"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/static-masses-need-a-local-lapse.md",
+   "rel": "refers",
+   "to": "proposal:cdt-newton-binding"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/static-masses-need-a-local-lapse.md",
+   "rel": "refers",
+   "to": "proposal:cdt-spherical-force"
   },
   {
    "from": "file:problems/cdt-two-mass-force/partial/wilson-line-without-a-force.md",
