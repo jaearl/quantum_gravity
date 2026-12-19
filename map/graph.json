@@ -2117,6 +2117,11 @@
    "label": "The perturbative R³ slope in asymptotic-safety units: −G/(3840π³), so the flow's −43/(322560π³) has the right sign and 43/84 of the size",
    "kind": "file"
   },
+  "file:problems/two-loop-divergence/partial/pure-connection-r3-coefficient.md": {
+   "path": "problems/two-loop-divergence/partial/pure-connection-r3-coefficient.md",
+   "label": "Krasnov's BF-plus-potential deformations of GR: the R³ coefficient they print is off in one term; corrected, it is l⁴(5 − 4g₃/3g₂)/(64g₂²), a free combination of potential parameters",
+   "kind": "file"
+  },
   "file:problems/two-loop-divergence/partial/spectral-action-a6.md": {
    "path": "problems/two-loop-divergence/partial/spectral-action-a6.md",
    "label": "The spectral action's R³ coefficient on a Ricci-flat background: 1/3780 per Dirac fermion, times one free moment of the cutoff function",
@@ -3173,6 +3178,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:0910.4028": {
+   "label": "K. Krasnov, \"Metric Lagrangians with two propagating degrees of freedom\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:0911.1168": {
    "label": "Barvinsky, Gusev, Zhytnikov & Vilkovisky 1993/2009, \"Covariant perturbation theory (IV). Third order in the curvature\"",
    "kind": "paper",
@@ -3185,6 +3195,11 @@
   },
   "paper:0911.2123": {
    "label": "Banerjee, Gangopadhyay & Modak 2009/2010, \"Voros product, Noncommutative Schwarzschild Black Hole and Corrected Area Law\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:0911.4903": {
+   "label": "K. Krasnov, \"Effective metric Lagrangians from an underlying theory with two propagating degrees of freedom\"",
    "kind": "paper",
    "opened": true
   },
@@ -7315,6 +7330,11 @@
    "label": "Yang 2006, \"Emergent Gravity from Noncommutative Spacetime\"",
    "kind": "paper",
    "opened": false
+  },
+  "paper:hep-th/0611182": {
+   "label": "K. Krasnov, \"Renormalizable Non-Metric Quantum Gravity?\"",
+   "kind": "paper",
+   "opened": true
   },
   "paper:hep-th/0702112": {
    "label": "Z. Bern, J. J. Carrasco, L. J. Dixon, H. Johansson, D. A. Kosower and R. Roiban, \"Three-Loop Superfiniteness of N = 8 Supergravity\"",
@@ -28814,6 +28834,26 @@
    "from": "file:problems/two-loop-divergence/partial/perturbative-slope-sign.md",
    "rel": "uses",
    "to": "number:two-loop-coefficient"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/pure-connection-r3-coefficient.md",
+   "rel": "cites",
+   "to": "paper:0910.4028"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/pure-connection-r3-coefficient.md",
+   "rel": "cites",
+   "to": "paper:0911.4903"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/pure-connection-r3-coefficient.md",
+   "rel": "cites",
+   "to": "paper:hep-th/0611182"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/pure-connection-r3-coefficient.md",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/riem-box-riem"
   },
   {
    "from": "file:problems/two-loop-divergence/partial/spectral-action-a6.md",
