@@ -2168,6 +2168,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/n8-finiteness/partial/seven-loop-triangle-free-graphs.md",
+   "path": "problems/n8-finiteness/partial/seven-loop-triangle-free-graphs.md",
+   "label": "In four dimensions the no-triangle rule, without numerators, allows no vacuum graph below six loops, one at six and three at seven",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/n8-finiteness/partial/superspace-counting-track-record.md",
    "path": "problems/n8-finiteness/partial/superspace-counting-track-record.md",
    "label": "Off-shell superspace counting alone has missed every N = 8 onset it was tested on; the seven-loop expectation comes from adding duality",
@@ -3455,6 +3461,12 @@
    "label": "Green, Russo & Vanhove 2008",
    "kind": "paper",
    "opened": true
+  },
+  {
+   "id": "paper:0801.2856",
+   "label": "O. Schnetz, \"Quantum periods: A census of φ⁴-transcendentals\"",
+   "kind": "paper",
+   "opened": false
   },
   {
    "id": "paper:0801.3583",
@@ -29922,6 +29934,16 @@
    "from": "file:problems/n8-finiteness/partial/seven-loop-counterterm-dispute.md",
    "rel": "mentions",
    "to": "paper:2405.20275"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/seven-loop-triangle-free-graphs.md",
+   "rel": "cites",
+   "to": "paper:0801.2856"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/seven-loop-triangle-free-graphs.md",
+   "rel": "cites",
+   "to": "paper:1804.09311"
   },
   {
    "from": "file:problems/n8-finiteness/partial/superspace-counting-track-record.md",
