@@ -31591,6 +31591,11 @@
   {
    "from": "file:project/improvement-log.md",
    "rel": "refers",
+   "to": "proposal:cdt-spherical-force"
+  },
+  {
+   "from": "file:project/improvement-log.md",
+   "rel": "refers",
    "to": "scorecard:quadratic-gravity-fakeon/lorentz-violation-photons"
   },
   {
