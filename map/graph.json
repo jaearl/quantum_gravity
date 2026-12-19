@@ -1622,6 +1622,11 @@
    "label": "Free particles give a positive \"binding energy\": the estimator on regular lattices and on two-dimensional causal triangulations",
    "kind": "file"
   },
+  "file:problems/cdt-two-mass-force/partial/lattice-size-for-the-slice-force.md": {
+   "path": "problems/cdt-two-mass-force/partial/lattice-size-for-the-slice-force.md",
+   "label": "How large a CDT lattice the slice-force pilot needs",
+   "kind": "file"
+  },
   "file:problems/cdt-two-mass-force/partial/matter-backreaction-in-2d-cdt.md": {
    "path": "problems/cdt-two-mass-force/partial/matter-backreaction-in-2d-cdt.md",
    "label": "Matter that changes two-dimensional causal triangulations: a global blob, never a local source",
@@ -1930,6 +1935,11 @@
   "file:problems/page-curve/partial/islands-paper-beta-two.md": {
    "path": "problems/page-curve/partial/islands-paper-beta-two.md",
    "label": "The four-dimensional island calculation has the one-dimensional emission in it: its Page time corresponds to β = 2, not Page's 1.4847",
+   "kind": "file"
+  },
+  "file:problems/page-curve/partial/lqg-covariant-island-eternal.md": {
+   "path": "problems/page-curve/partial/lqg-covariant-island-eternal.md",
+   "label": "Loop quantum gravity's island calculation is eternal and bath-equivalent, its island shift is Planck-suppressed, and its evaporation-rate claim has the wrong sign",
    "kind": "file"
   },
   "file:problems/page-curve/partial/matter-only-algebra-curve.md": {
@@ -2939,6 +2949,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:0807.4481": {
+   "label": "J. Ambjørn, A. Görlich, J. Jurkiewicz & R. Loll, \"The Nonperturbative Quantum de Sitter Universe\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:0808.0691": {
    "label": "Cicoli, Burgess & Quevedo 2008, \"Fibre Inflation\"",
    "kind": "paper",
@@ -3274,7 +3289,7 @@
    "opened": true
   },
   "paper:1002.4618": {
-   "label": "Khavkine, Loll & Reska 2010, \"Coupling a Point-Like Mass to Quantum Gravity with Causal Dynamical Triangulations\"",
+   "label": "I. Khavkine, R. Loll & P. Reska, \"Coupling a Point-Like Mass to Quantum Gravity with Causal Dynamical Triangulations\"",
    "kind": "paper",
    "opened": true,
    "note": "sources/notes/1002.4618.md"
@@ -6389,6 +6404,11 @@
    "label": "Feng & Yang 2025",
    "kind": "paper",
    "opened": false
+  },
+  "paper:2510.11921": {
+   "label": "Du, Sun & Zhang 2025, \"Information paradox and island of covariant black holes in LQG\"",
+   "kind": "paper",
+   "opened": true
   },
   "paper:2510.14552": {
    "label": "Spina 2025, \"Black Holes in Asymptotic Safety\"",
@@ -26251,6 +26271,36 @@
    "to": "proposal:cdt-newton-binding"
   },
   {
+   "from": "file:problems/cdt-two-mass-force/partial/lattice-size-for-the-slice-force.md",
+   "rel": "cites",
+   "to": "paper:0712.2485"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/lattice-size-for-the-slice-force.md",
+   "rel": "cites",
+   "to": "paper:0807.4481"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/lattice-size-for-the-slice-force.md",
+   "rel": "cites",
+   "to": "paper:1002.4618"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/lattice-size-for-the-slice-force.md",
+   "rel": "refers",
+   "to": "attack:cdt-spherical-force/jaearl-1"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/lattice-size-for-the-slice-force.md",
+   "rel": "refers",
+   "to": "note:0712.2485"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/lattice-size-for-the-slice-force.md",
+   "rel": "refers",
+   "to": "proposal:cdt-spherical-force"
+  },
+  {
    "from": "file:problems/cdt-two-mass-force/partial/matter-backreaction-in-2d-cdt.md",
    "rel": "cites",
    "to": "paper:1201.1590"
@@ -27909,6 +27959,26 @@
    "from": "file:problems/page-curve/partial/islands-paper-beta-two.md",
    "rel": "cites",
    "to": "paper:2004.05863"
+  },
+  {
+   "from": "file:problems/page-curve/partial/lqg-covariant-island-eternal.md",
+   "rel": "cites",
+   "to": "paper:2004.05863"
+  },
+  {
+   "from": "file:problems/page-curve/partial/lqg-covariant-island-eternal.md",
+   "rel": "cites",
+   "to": "paper:2504.11998"
+  },
+  {
+   "from": "file:problems/page-curve/partial/lqg-covariant-island-eternal.md",
+   "rel": "cites",
+   "to": "paper:2510.11921"
+  },
+  {
+   "from": "file:problems/page-curve/partial/lqg-covariant-island-eternal.md",
+   "rel": "refers",
+   "to": "cell:loop-quantum-gravity/bh-unitarity"
   },
   {
    "from": "file:problems/page-curve/partial/matter-only-algebra-curve.md",
