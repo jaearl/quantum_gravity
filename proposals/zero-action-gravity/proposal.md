@@ -171,6 +171,6 @@ Derived here or in `development/`: the pole condition, the table, and the result
 13. Donà, Eichhorn & Percacci 2014, arXiv:1311.2898, Eqs. 17, 35, 46. **Opened** (HTML, v4).
 14. Codello & Zanusso 2012, arXiv:1203.2034, Eqs. 5.1–5.3. **Opened** (ar5iv).
 15. Modesto & Shapiro 2016, arXiv:1512.07600. **Not opened**; as quoted in attack 3.
-16. Eichhorn 2015, arXiv:1501.05848, Eq. 51 and the sentence after it. **Opened** (ar5iv).
+16. Eichhorn 2015, arXiv:1501.05848, Eq. 51 and, two paragraphs after Eq. 52, the sentence "This changes the factor 20 in Eq. (51) to 14". **Opened** (ar5iv).
 17. In this repository: `attacks/codinhood-1.md` to `-7.md`; in `development/`: `kerr.md`, `light-sheet-entropy.md`, `soft-factor.md`, `vacuum-term.md`, `induced-r3.md`, `log-coefficient.md`, `cone-entropy.md`, `ppn-gamma.md`, `superradiance.md`, `kernel-poles-g16.md`, `de-sitter-tensors.md`, `de-sitter-scalar.md`, `hidden-scalars.md`, `hidden-scalar-couplings.md`, `evaporation-rate.md`, `photon-dispersion.md`, `hawking-temperature.md`, `ward-identity.md`, `weak-field-classical.md`, `static-potential.md`, `unitarity.md`, `smooth-cutoff.md`, `two-metrics.md`, `isocurvature.md`, `cone-metric-share.md`; `requirements.md`; `scorecard/README.md`. Sources [1]–[16] were opened by revision 3's author, not reopened for this revision.
 18. Han & Willenbrock 2004, arXiv:hep-ph/0404182, Eqs. 2, 5, 6, 9. **Opened** for `development/unitarity.md`.
