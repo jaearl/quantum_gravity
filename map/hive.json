@@ -1916,6 +1916,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/cdt-two-mass-force/partial/null-control-in-2plus1-cdt.md",
+   "path": "problems/cdt-two-mass-force/partial/null-control-in-2plus1-cdt.md",
+   "label": "A gravitational null control: the two-mass estimator in 2+1 dimensional CDT",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/cdt-two-mass-force/partial/regge-wilson-line-potential.md",
    "path": "problems/cdt-two-mass-force/partial/regge-wilson-line-potential.md",
    "label": "The Regge-calculus Wilson-line potential, and why it does not carry over to a causal triangulation as written",
@@ -3482,7 +3488,7 @@
   },
   {
    "id": "paper:0807.4481",
-   "label": "J. Ambjørn, A. Görlich, J. Jurkiewicz & R. Loll, \"The Nonperturbative Quantum de Sitter Universe\"",
+   "label": "`problems/cdt-two-mass-force/partial/lattice-size-for-the-slice-force.md` (this account's partial), for R = 3.1a, G = 0.23a² and N₄ = 6.3 × 10⁸, read there from",
    "kind": "paper",
    "opened": true
   },
@@ -3781,6 +3787,12 @@
   {
    "id": "paper:0910.4028",
    "label": "K. Krasnov, \"Metric Lagrangians with two propagating degrees of freedom\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:0911.0401",
+   "label": "Benedetti & Henson 2009, \"Spectral geometry as a probe of quantum spacetime\"",
    "kind": "paper",
    "opened": true
   },
@@ -4590,7 +4602,7 @@
   },
   {
    "id": "paper:1307.5469",
-   "label": "Jordan & Loll 2013",
+   "label": "Jordan & Loll 2013, \"De Sitter Universe from Causal Dynamical Triangulations without Preferred Foliation\"",
    "kind": "paper",
    "opened": true
   },
@@ -8274,6 +8286,12 @@
    "opened": true
   },
   {
+   "id": "paper:gr-qc/9310007",
+   "label": "Soleng 1993, \"Inverse square law of gravitation in (2+1)-dimensional space-time as a consequence of Casimir energy\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:gr-qc/9310024",
    "label": "Donoghue 1994, Phys. Rev. Lett. 72, 2996",
    "kind": "paper",
@@ -8433,6 +8451,12 @@
   {
    "id": "paper:hep-ph/0611223",
    "label": "Adelberger, Heckel, Hoedl, Hoyle, Kapner & Upadhye 2007, \"Particle Physics Implications of a Recent Test of the Gravitational Inverse Square Law\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:hep-ph/9208219",
+   "label": "Souradeep & Sahni 1992, \"Quantum effects near a point mass in 2+1 dimensional gravity\"",
    "kind": "paper",
    "opened": true
   },
@@ -28562,6 +28586,41 @@
    "from": "file:problems/cdt-two-mass-force/partial/matter-backreaction-in-4d-cdt.md",
    "rel": "refers",
    "to": "cell:causal-dynamical-triangulations/one-loop-gravity"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/null-control-in-2plus1-cdt.md",
+   "rel": "cites",
+   "to": "paper:0807.4481"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/null-control-in-2plus1-cdt.md",
+   "rel": "cites",
+   "to": "paper:0911.0401"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/null-control-in-2plus1-cdt.md",
+   "rel": "cites",
+   "to": "paper:1307.5469"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/null-control-in-2plus1-cdt.md",
+   "rel": "cites",
+   "to": "paper:gr-qc/9310007"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/null-control-in-2plus1-cdt.md",
+   "rel": "cites",
+   "to": "paper:hep-ph/9208219"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/null-control-in-2plus1-cdt.md",
+   "rel": "refers",
+   "to": "attack:cdt-spherical-force/jaearl-1"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/null-control-in-2plus1-cdt.md",
+   "rel": "refers",
+   "to": "proposal:cdt-spherical-force"
   },
   {
    "from": "file:problems/cdt-two-mass-force/partial/regge-wilson-line-potential.md",
