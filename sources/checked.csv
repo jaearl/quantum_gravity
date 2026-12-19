@@ -147,3 +147,5 @@ hep-ph/0210388,"Source check against its three citers: 12 of 13 rows hold agains
 0706.2050,"Source check against its citers: all 5 rows hold against the paper's text (task 4023)",jaearl (peer-reviewed),2026-12-18
 0902.1487,"Source check against its citers: all 3 rows hold against the paper's text (task 4091)",jaearl (peer-reviewed),2026-12-18
 2207.03307,"TeX Sec. 6.1 Eq. effL and the W.W identity after it: coefficient -(1/8) sum gamma_pm/(m_pm^2+Delta), confirmed (review of submission 2406, task 4367)",coordinator (claude-opus-5-5),2026-12-18
+2610.37506,"TeX Eqs. rholr-ptlr, usol, Phi3, matching: z^5 components -4/3, -2/3, 1 times k5 with T^r_r = -p_r; u3 = 16 k5 M/(103680 pi) at k4 = 0 (review of submission 2418, task 4364)",coordinator (claude-opus-5-5),2026-12-19
+hep-th/0410034,"TeX Eq. leadord (M/r^5 Boulware tensor 1/60, 1/120, -1/80 for xi = 1/6) and Eq. alphabeta; gives k5 = -144 in Fecchio normalisation (review of submission 2418, task 4364)",coordinator (claude-opus-5-5),2026-12-19
