@@ -162,6 +162,14 @@
    "route": ""
   },
   {
+   "id": "attack:frg-crossed-cut-control/jaearl-1",
+   "path": "proposals/frg-crossed-cut-control/attacks/jaearl-1.md",
+   "label": "Attack on frg-crossed-cut-control: the equations are right, and the note claims no more than they give",
+   "kind": "attack",
+   "outcome": "held",
+   "route": "none"
+  },
+  {
    "id": "attack:frg-newton-41/jaearl-1",
    "path": "proposals/frg-newton-41/attacks/jaearl-1.md",
    "label": "Attack on frg-newton-41: the diagram table and the one-loop identity",
@@ -6273,6 +6281,12 @@
    "label": "Bozzola & Paschalidis 2020, \"General relativistic simulations of the quasi-circular inspiral and merger of charged black holes\"",
    "kind": "paper",
    "opened": false
+  },
+  {
+   "id": "paper:2007.00733",
+   "label": "Draper, Knorr, Ripken & Saueressig 2020, \"Finite Quantum Gravity Amplitudes: no strings attached\"",
+   "kind": "paper",
+   "opened": true
   },
   {
    "id": "paper:2007.04396",
@@ -15708,6 +15722,26 @@
    "from": "attack:form-factor-matter-loops/jaearl",
    "rel": "cites",
    "to": "paper:1503.00261"
+  },
+  {
+   "from": "attack:frg-crossed-cut-control/jaearl-1",
+   "rel": "attacks",
+   "to": "proposal:frg-crossed-cut-control"
+  },
+  {
+   "from": "attack:frg-crossed-cut-control/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1601.01800"
+  },
+  {
+   "from": "attack:frg-crossed-cut-control/jaearl-1",
+   "rel": "cites",
+   "to": "paper:1701.02422"
+  },
+  {
+   "from": "attack:frg-crossed-cut-control/jaearl-1",
+   "rel": "cites",
+   "to": "paper:2007.00733"
   },
   {
    "from": "attack:frg-newton-41/jaearl-1",
