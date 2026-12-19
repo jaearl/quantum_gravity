@@ -251,6 +251,13 @@
    "outcome": "needs-change",
    "route": "inconsistency"
   },
+  "attack:proper-time-all-orders/jaearl-1": {
+   "path": "proposals/proper-time-all-orders/attacks/jaearl-1.md",
+   "label": "Attack 1 on proper-time-all-orders: the fluctuation's self-energy is not transverse once charged lines are cut",
+   "kind": "attack",
+   "outcome": "",
+   "route": ""
+  },
   "attack:proper-time-all-orders/jaearl-2": {
    "path": "proposals/proper-time-all-orders/attacks/jaearl-2.md",
    "label": "Attack 2 on proper-time-all-orders: the rule is not defined where the spin-2 kernel is negative; unitarity; requirement 11",
@@ -7101,6 +7108,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:hep-th/0202188": {
+   "label": "Litim & Pawlowski 2002, \"Completeness and consistency of renormalisation group flows\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:hep-th/0203101": {
    "label": "Bousso 2002, \"The Holographic Principle\", Rev. Mod. Phys. 74, 825",
    "kind": "paper",
@@ -7272,6 +7284,11 @@
   },
   "paper:hep-th/0702112": {
    "label": "Z. Bern, J. J. Carrasco, L. J. Dixon, H. Johansson, D. A. Kosower and R. Roiban, \"Three-Loop Superfiniteness of N = 8 Supergravity\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:hep-th/9203016": {
+   "label": "Kleppe & Woodard 1992, \"Nonlocal Yang-Mills\"",
    "kind": "paper",
    "opened": true
   },
@@ -7829,6 +7846,38 @@
    "path": "qg/seeley_dewitt.py",
    "label": "Local heat-kernel (Seeley-DeWitt) coefficients of free fields in four dimensions, without boundary.",
    "kind": "qg"
+  },
+  "question:attack:proper-time-all-orders/jaearl-1#1": {
+   "label": "No graviton diagram. Scalar electrodynamics stands in for it.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/proper-time-all-orders/attacks/jaearl-1.md",
+   "section": "Not done, and limits",
+   "text": "No graviton diagram. Scalar electrodynamics stands in for it."
+  },
+  "question:attack:proper-time-all-orders/jaearl-1#2": {
+   "label": "Only $q=0$, Feynman gauge, massless scalar. The number will depend on these; a non-zero value in one gauge is enough for the inconsistency.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/proper-time-all-orders/attacks/jaearl-1.md",
+   "section": "Not done, and limits",
+   "text": "Only $q=0$, Feynman gauge, massless scalar. The number will depend on these; a non-zero value in one gauge is enough for the inconsistency."
+  },
+  "question:attack:proper-time-all-orders/jaearl-1#3": {
+   "label": "A photon with a Maxwell kinetic term was used, not one induced by $N$ scalars.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/proper-time-all-orders/attacks/jaearl-1.md",
+   "section": "Not done, and limits",
+   "text": "A photon with a Maxwell kinetic term was used, not one induced by $N$ scalars."
+  },
+  "question:attack:proper-time-all-orders/jaearl-1#4": {
+   "label": "I did not find a paper that states the per-line result above; the two papers were read in part.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/proper-time-all-orders/attacks/jaearl-1.md",
+   "section": "Not done, and limits",
+   "text": "I did not find a paper that states the per-line result above; the two papers were read in part."
   },
   "question:attack:ringdown-one-loop-constant/jaearl-2#1": {
    "label": "Neither state's κ computed; the size of their difference is power counting.",
@@ -13955,6 +14004,46 @@
    "from": "attack:one-length/jaearl-3",
    "rel": "cites",
    "to": "paper:gr-qc/0503057"
+  },
+  {
+   "from": "attack:proper-time-all-orders/jaearl-1",
+   "rel": "attacks",
+   "to": "proposal:proper-time-all-orders"
+  },
+  {
+   "from": "attack:proper-time-all-orders/jaearl-1",
+   "rel": "cites",
+   "to": "paper:hep-th/0202188"
+  },
+  {
+   "from": "attack:proper-time-all-orders/jaearl-1",
+   "rel": "cites",
+   "to": "paper:hep-th/9203016"
+  },
+  {
+   "from": "attack:proper-time-all-orders/jaearl-1",
+   "rel": "raises",
+   "to": "question:attack:proper-time-all-orders/jaearl-1#1"
+  },
+  {
+   "from": "attack:proper-time-all-orders/jaearl-1",
+   "rel": "raises",
+   "to": "question:attack:proper-time-all-orders/jaearl-1#2"
+  },
+  {
+   "from": "attack:proper-time-all-orders/jaearl-1",
+   "rel": "raises",
+   "to": "question:attack:proper-time-all-orders/jaearl-1#3"
+  },
+  {
+   "from": "attack:proper-time-all-orders/jaearl-1",
+   "rel": "raises",
+   "to": "question:attack:proper-time-all-orders/jaearl-1#4"
+  },
+  {
+   "from": "attack:proper-time-all-orders/jaearl-1",
+   "rel": "refers",
+   "to": "proposal:proper-time-all-orders"
   },
   {
    "from": "attack:proper-time-all-orders/jaearl-2",
@@ -33335,6 +33424,26 @@
    "from": "qg:seeley_dewitt",
    "rel": "uses",
    "to": "qg:heat_kernel"
+  },
+  {
+   "from": "question:attack:proper-time-all-orders/jaearl-1#1",
+   "rel": "on",
+   "to": "proposal:proper-time-all-orders"
+  },
+  {
+   "from": "question:attack:proper-time-all-orders/jaearl-1#2",
+   "rel": "on",
+   "to": "proposal:proper-time-all-orders"
+  },
+  {
+   "from": "question:attack:proper-time-all-orders/jaearl-1#3",
+   "rel": "on",
+   "to": "proposal:proper-time-all-orders"
+  },
+  {
+   "from": "question:attack:proper-time-all-orders/jaearl-1#4",
+   "rel": "on",
+   "to": "proposal:proper-time-all-orders"
   },
   {
    "from": "question:attack:ringdown-one-loop-constant/jaearl-2#1",

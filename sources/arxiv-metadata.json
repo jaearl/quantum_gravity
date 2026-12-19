@@ -15992,6 +15992,14 @@
   ],
   "published": "2001-10-26"
  },
+ "hep-th/0202188": {
+  "title": "Completeness and consistency of renormalisation group flows",
+  "authors": [
+   "Daniel F. Litim",
+   "Jan M. Pawlowski"
+  ],
+  "published": "2002-02-27"
+ },
  "hep-th/0203101": {
   "title": "The holographic principle",
   "authors": [
@@ -16226,6 +16234,14 @@
    "R. Roiban"
   ],
   "published": "2007-02-14"
+ },
+ "hep-th/9203016": {
+  "title": "Nonlocal Yang-Mills",
+  "authors": [
+   "Gary Kleppe",
+   "R. P. Woodard"
+  ],
+  "published": "1992-03-07"
  },
  "hep-th/9205027": {
   "title": "Supersymmetry as a Cosmic Censor",
