@@ -2156,6 +2156,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/n8-finiteness/partial/one-sum-rule-for-n5-anomalies.md",
+   "path": "problems/n8-finiteness/partial/one-sum-rule-for-n5-anomalies.md",
+   "label": "One spin sum rule gives every N ≥ 5 one-loop anomaly cancellation, chiral and conformal",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/n8-finiteness/partial/seven-loop-counterterm-dispute.md",
    "path": "problems/n8-finiteness/partial/seven-loop-counterterm-dispute.md",
    "label": "The seven-loop counterterm of N = 8 supergravity: the two 2011 arguments contradict each other, and neither has been withdrawn",
@@ -4322,6 +4328,12 @@
    "opened": true
   },
   {
+   "id": "paper:1201.0386",
+   "label": "M. J. Duff 1982, \"Ultraviolet divergences in extended supergravity\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1201.1590",
    "label": "J. Ambjørn, A. Görlich, J. Jurkiewicz, H.-G. Zhang, \"Pseudo-topological transitions in 2D gravity models coupled to massless scalar fields\", Nucl. Phys. B 863 (",
    "kind": "paper",
@@ -4569,6 +4581,12 @@
    "label": "M. Günaydin & R. Kallosh 2013, \"Obstruction to E₇₍₇₎ deformation in N = 8 supergravity\"",
    "kind": "paper",
    "opened": false
+  },
+  {
+   "id": "paper:1303.6219",
+   "label": "J. J. M. Carrasco, R. Kallosh, R. Roiban & A. A. Tseytlin 2013, \"On the U(1) duality anomaly and the S-matrix of N = 4 supergravity\"",
+   "kind": "paper",
+   "opened": true
   },
   {
    "id": "paper:1304.4358",
@@ -5410,9 +5428,9 @@
   },
   {
    "id": "paper:1607.07312",
-   "label": "Meissner & Nicolai 2016, \"Conformal Anomalies and Gravitational Waves\"",
+   "label": "K. A. Meissner & H. Nicolai 2016, \"Conformal Anomalies and Gravitational Waves\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:1609.05288",
@@ -5458,9 +5476,9 @@
   },
   {
    "id": "paper:1612.08978",
-   "label": "Kallosh 2017, \"Cancellation of Conformal and Chiral Anomalies in N ≥ 5 supergravities\", Phys. Rev. D 95, 041701",
+   "label": "R. Kallosh 2017, \"Cancellation of Conformal and Chiral Anomalies in N ≥ 5 supergravities\", Phys. Rev. D 95, 041701",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:1701.02422",
@@ -5518,9 +5536,9 @@
   },
   {
    "id": "paper:1703.03879",
-   "label": "Freedman, Kallosh, Murli, Van Proeyen & Yamada 2017, \"Absence of U(1) Anomalous Superamplitudes in N ≥ 5 Supergravities\"",
+   "label": "D. Z. Freedman, R. Kallosh, D. Murli, A. Van Proeyen & Y. Yamada 2017, \"Absence of U(1) Anomalous Superamplitudes in N ≥ 5 Supergravities\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:1703.06265",
@@ -29816,6 +29834,36 @@
    "from": "file:problems/n8-finiteness/partial/n4-four-loop-divergence.md",
    "rel": "refers",
    "to": "cell:supergravity/two-loop-divergence"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/one-sum-rule-for-n5-anomalies.md",
+   "rel": "cites",
+   "to": "paper:1007.5472"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/one-sum-rule-for-n5-anomalies.md",
+   "rel": "cites",
+   "to": "paper:1201.0386"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/one-sum-rule-for-n5-anomalies.md",
+   "rel": "cites",
+   "to": "paper:1303.6219"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/one-sum-rule-for-n5-anomalies.md",
+   "rel": "cites",
+   "to": "paper:1607.07312"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/one-sum-rule-for-n5-anomalies.md",
+   "rel": "cites",
+   "to": "paper:1612.08978"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/one-sum-rule-for-n5-anomalies.md",
+   "rel": "cites",
+   "to": "paper:1703.03879"
   },
   {
    "from": "file:problems/n8-finiteness/partial/seven-loop-counterterm-dispute.md",
