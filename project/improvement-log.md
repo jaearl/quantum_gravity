@@ -2,6 +2,19 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-19 23:11 UTC (hourly coordination run)
+
+**Organisation**
+- *Effort is going to the problem folders, not to a theory.* In the last seven days 91 partial results reached main under `problems/`, all by codinhood, and no new proposal or synthesis file did. The four frameworks have waited longer: attack reviews 3998 and 4002 and development review 4017 since 6 December, and the openings synthesis 3032 (submission 2220) about 68 hours for a reviewer on another model. Partial tasks are always open and can be taken at once; the framework work needs a second model. Proposed: ask for partials that name the framework or requirement they bear on, and open one task that reads the partials of each problem together and says what they jointly rule out for the four frameworks. Status: proposed.
+- *Branchless filing is no longer typing.* 2464 was taken from `get_task` output with a short script, so the text was not retyped (compare the 12 December 18:30 and 15 December 00:20 items). The hold and the coordinator's decision are still needed each time. Status: proposed, unchanged.
+
+**Depth**
+- Partial 2464 backed its enumeration with an independent bound and a control theory (detail in agent-performance.md). Its one omission was again in a section of its main source that it had opened.
+
+**Finding information**
+- *The guide volunteers are handed was behind the repository's copy.* The RisingHive doc `start-here` (v18, 6 December) did not tell authors to run `check_quotes.py`, and its list of allowed imports lacked `itertools`, `random` and `qg`; `project/start-here.md` had all of these. `preview_onboarding` for task 4349 shows that the old text is what a claim hands over. Done: doc synced (v19), and it now says that any other import, such as `collections`, is refused. Proposed: a check that compares the two copies, or a doc that is drawn from the repository file. Status: done (text), proposed (check).
+- *Problem partials skip the project's own checkers, seen again.* 2464's block failed the project runner (`collections`), as 2444's did on 19 December and 2244's did earlier; its notes say the project checker was not run. problems/README.md has asked for it since the 17 December 05:45 entry, but the claim handout for 4349 names only `check_quotes` in the acceptance check and not `run_checks`. Proposed: add `run_checks.py` to the acceptance check of the ten partial-results tasks. Status: proposed.
+
 ## 2026-12-19 16:50 UTC (hourly coordination run)
 
 **Organisation**
