@@ -2150,6 +2150,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/newton-41/partial/anomaly-action-boulware-coefficients.md",
+   "path": "problems/newton-41/partial/anomaly-action-boulware-coefficients.md",
+   "label": "The anomaly-induced action in the Boulware state: no 1/r³ term, and corrected r⁻⁶ coefficients",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/newton-41/partial/as-infrared-log-from-boundary.md",
    "path": "problems/newton-41/partial/as-infrared-log-from-boundary.md",
    "label": "Where asymptotic safety's infrared logarithm comes from (Glaviano 2026)",
@@ -7758,7 +7764,7 @@
   },
   {
    "id": "paper:2605.05903",
-   "label": "",
+   "label": "R. Fecchio & I. L. Shapiro, \"Trace anomaly, effective approach, and gravitational potential\"",
    "kind": "paper",
    "opened": false
   },
@@ -29662,6 +29668,26 @@
    "from": "file:problems/n8-finiteness/partial/three-and-four-loop-poles.md",
    "rel": "refers",
    "to": "cell:supergravity/two-loop-divergence"
+  },
+  {
+   "from": "file:problems/newton-41/partial/anomaly-action-boulware-coefficients.md",
+   "rel": "cites",
+   "to": "paper:2605.05903"
+  },
+  {
+   "from": "file:problems/newton-41/partial/anomaly-action-boulware-coefficients.md",
+   "rel": "cites",
+   "to": "paper:2610.37506"
+  },
+  {
+   "from": "file:problems/newton-41/partial/anomaly-action-boulware-coefficients.md",
+   "rel": "cites",
+   "to": "paper:hep-th/0410034"
+  },
+  {
+   "from": "file:problems/newton-41/partial/anomaly-action-boulware-coefficients.md",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
   },
   {
    "from": "file:problems/newton-41/partial/as-infrared-log-from-boundary.md",
