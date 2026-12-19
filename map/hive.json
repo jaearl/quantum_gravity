@@ -2118,6 +2118,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/newton-41/partial/boulware-k5-fixed-by-field-content.md",
+   "path": "problems/newton-41/partial/boulware-k5-fixed-by-field-content.md",
+   "label": "The Boulware stress tensor's 1/r³ term is not a free parameter: Anderson, Balbinot & Fabbri fix k₅ = −144 per conformal scalar, which gives 1/(45π), not 41/(10π)",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/newton-41/partial/causal-set-tree-level-term.md",
    "path": "problems/newton-41/partial/causal-set-tree-level-term.md",
    "label": "A causal-set scalar already has a 1/r³ term at tree level, with coefficient √6/π in units of the nonlocality length",
@@ -6529,6 +6535,12 @@
    "opened": false
   },
   {
+   "id": "paper:2110.14263",
+   "label": "de Paula Netto, Modesto & Shapiro 2022, \"Universal leading quantum correction to the Newton potential\", Eur. Phys. J. C 82, 160",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:2110.14688",
    "label": "Barvinsky, Kurov & Sibiryakov 2021, \"Beta functions of (3+1)-dimensional projectable Hořava gravity\"",
    "kind": "paper",
@@ -7653,6 +7665,12 @@
    "opened": false
   },
   {
+   "id": "paper:2605.05903",
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:2605.06813",
    "label": "Eichhorn, Gamito & Stokes 2026, \"Towards black-hole horizons and geodesic focusing in causal sets\"",
    "kind": "paper",
@@ -7777,6 +7795,12 @@
   {
    "id": "paper:2610.36695",
    "label": "Madsen 2026, \"Reconstruction of the Riemann tensor from causal order and element counts\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:2610.37506",
+   "label": "Fecchio 2026, \"Recovering the leading quantum correction to Newton Potential beyond the Trace Anomaly\"",
    "kind": "paper",
    "opened": true
   },
@@ -8480,6 +8504,12 @@
    "label": "Chamseddine 2004, \"Consistent Massive Colored Gravitons\"",
    "kind": "paper",
    "opened": false
+  },
+  {
+   "id": "paper:hep-th/0410034",
+   "label": "Anderson, Balbinot & Fabbri 2005, \"Cutoff AdS/CFT duality and the quest for braneworld black holes\", Phys. Rev. Lett. 94, 061301",
+   "kind": "paper",
+   "opened": true
   },
   {
    "id": "paper:hep-th/0410119",
@@ -29141,6 +29171,36 @@
   },
   {
    "from": "file:problems/newton-41/partial/as-propagator-yukawa-tail.md",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
+  },
+  {
+   "from": "file:problems/newton-41/partial/boulware-k5-fixed-by-field-content.md",
+   "rel": "cites",
+   "to": "paper:2110.14263"
+  },
+  {
+   "from": "file:problems/newton-41/partial/boulware-k5-fixed-by-field-content.md",
+   "rel": "cites",
+   "to": "paper:2610.37506"
+  },
+  {
+   "from": "file:problems/newton-41/partial/boulware-k5-fixed-by-field-content.md",
+   "rel": "cites",
+   "to": "paper:gr-qc/9703001"
+  },
+  {
+   "from": "file:problems/newton-41/partial/boulware-k5-fixed-by-field-content.md",
+   "rel": "cites",
+   "to": "paper:hep-th/0410034"
+  },
+  {
+   "from": "file:problems/newton-41/partial/boulware-k5-fixed-by-field-content.md",
+   "rel": "mentions",
+   "to": "paper:2605.05903"
+  },
+  {
+   "from": "file:problems/newton-41/partial/boulware-k5-fixed-by-field-content.md",
    "rel": "uses",
    "to": "number:newton-quantum-coefficient"
   },
