@@ -20,7 +20,7 @@ Searched 2 December 2026: two web searches.
 ## Special cases and limits
 - **Potentials tested in [4]:** chaotic and power-law inflation, which give large r without non-commutativity too; [4] used 2013 data, when the limit on r was weaker than the entry's.
 - **Origin of [4]'s framework:** the space-time uncertainty relation it uses is motivated by string theory; I include it as the published "non-commutative inflation" and did not check how it relates to the Moyal plane.
-- **Tensor propagation:** the Weyl-squared term changes gravitational-wave propagation (see the `graviton-mass` cell); its effect on the primordial tensor spectrum was not found computed.
+- **Tensor propagation:** the Weyl-squared term changes gravitational-wave propagation (see the `graviton-mass` cell); its effect on the primordial tensor spectrum was not found computed. Marcolli & Pierpaoli 2009 (arXiv:0908.3683, Sec. 4.4) claim a G_eff effect on waves, but from the background Friedmann equation, with no gradient term (finding 7153).
 
 ## Disputes
 - [3] contradicts the hope of [1] that the Higgs alone gives viable inflation. No reply or repaired scenario with a computed r was found (two web searches).
