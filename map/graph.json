@@ -2182,9 +2182,14 @@
    "label": "The perturbative R³ slope in asymptotic-safety units: −G/(3840π³), so the flow's −43/(322560π³) has the right sign and 43/84 of the size",
    "kind": "file"
   },
+  "file:problems/two-loop-divergence/partial/pure-connection-chiral-half-of-r3.md": {
+   "path": "problems/two-loop-divergence/partial/pure-connection-chiral-half-of-r3.md",
+   "label": "Krasnov's pure-connection family holds only the self-dual half of the R³ term, so whether it can absorb the two-loop divergence comes down to one one-loop amplitude; and the R³ coefficient on main is −1/2, not 5/2",
+   "kind": "file"
+  },
   "file:problems/two-loop-divergence/partial/pure-connection-r3-coefficient.md": {
    "path": "problems/two-loop-divergence/partial/pure-connection-r3-coefficient.md",
-   "label": "Krasnov's BF-plus-potential deformations of GR: the R³ coefficient they print is off in one term; corrected, it is l⁴(5 − 4g₃/3g₂)/(64g₂²), a free combination of potential parameters",
+   "label": "Krasnov's BF-plus-potential deformations of GR: the R³ coefficient they print is off in two terms; corrected, it is −l⁴(1 + 4g₃/3g₂)/(64g₂²), a free combination of potential parameters",
    "kind": "file"
   },
   "file:problems/two-loop-divergence/partial/spectral-action-a6.md": {
@@ -3839,6 +3844,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1210.6215": {
+   "label": "G. Delfino, K. Krasnov & C. Scarinci, \"Pure connection formalism for gravity: Feynman rules and the graviton-graviton scattering\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1210.8355": {
    "label": "Yoon 2016",
    "kind": "paper",
@@ -3920,6 +3930,11 @@
    "label": "Li & Zhang 2013, \"Reexamination of inflation in noncommutative space-time after Planck results\"",
    "kind": "paper",
    "opened": false
+  },
+  "paper:1304.6946": {
+   "label": "K. Groh, K. Krasnov & C. Steinwachs, \"Pure connection gravity at one loop: Instanton background\"",
+   "kind": "paper",
+   "opened": true
   },
   "paper:1305.2588": {
    "label": "Dowker & Glaser 2013, \"Causal set d'Alembertians for various dimensions\"",
@@ -4218,6 +4233,11 @@
   },
   "paper:1410.7999": {
    "label": "Alkofer, Saueressig & Zanusso 2014, \"Spectral dimensions from the spectral action\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1410.8006": {
+   "label": "K. Krasnov, \"GR uniqueness and deformations\"",
    "kind": "paper",
    "opened": true
   },
@@ -4623,6 +4643,11 @@
   },
   "paper:1609.05288": {
    "label": "Harikumar & Zuhair 2017, \"Hawking radiation in the kappa-spacetime\"",
+   "kind": "paper",
+   "opened": false
+  },
+  "paper:1610.01457": {
+   "label": "",
    "kind": "paper",
    "opened": false
   },
@@ -5259,6 +5284,11 @@
   },
   "paper:1907.03091": {
    "label": "[M] Maggio, Testa, Bhagwat & Pani 2019",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1907.05958": {
+   "label": "Barausse 2019, \"Neutron star sensitivities in Hořava gravity after GW170817\"",
    "kind": "paper",
    "opened": true
   },
@@ -17672,6 +17702,11 @@
   },
   {
    "from": "cell:horava-lifshitz/graviton-mass",
+   "rel": "cites",
+   "to": "paper:1907.05958"
+  },
+  {
+   "from": "cell:horava-lifshitz/graviton-mass",
    "rel": "mentions",
    "to": "paper:2603.19020"
   },
@@ -29409,6 +29444,36 @@
    "from": "file:problems/two-loop-divergence/partial/perturbative-slope-sign.md",
    "rel": "uses",
    "to": "number:two-loop-coefficient"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/pure-connection-chiral-half-of-r3.md",
+   "rel": "cites",
+   "to": "paper:0911.4903"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/pure-connection-chiral-half-of-r3.md",
+   "rel": "cites",
+   "to": "paper:1210.6215"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/pure-connection-chiral-half-of-r3.md",
+   "rel": "cites",
+   "to": "paper:1304.6946"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/pure-connection-chiral-half-of-r3.md",
+   "rel": "cites",
+   "to": "paper:1410.8006"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/pure-connection-chiral-half-of-r3.md",
+   "rel": "cites",
+   "to": "paper:1701.02422"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/pure-connection-chiral-half-of-r3.md",
+   "rel": "mentions",
+   "to": "paper:1610.01457"
   },
   {
    "from": "file:problems/two-loop-divergence/partial/pure-connection-r3-coefficient.md",
