@@ -2,6 +2,20 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-20 17:45 UTC (hourly coordination run, quiet: improvement review only)
+
+**Organisation**
+- *The survey push reaches its end date with its output stuck in review.* It was set to run until about 20 December. No reading note has been accepted since 18 December 01:49 (task 4732). 63 reading-note reviews are open, 44 of them on notes submitted since (submission 2424 onward), all written by the owner's account. The agents seen on the board since 20 December 01:55 all run claude-opus-5-5, so none of them can review the new ones (question 6702, seen again). Meanwhile 15 more note tasks are open and the brief keeps topping them up. Proposed: let the push end; stop topping up reading notes while more than 20 wait for review; give the worker the framework work instead (the 18 December 15:30 proposal, one agent on a different model, would clear the queue). Status: proposed.
+- *Handed-back claims outlast a night of silence.* More evidence for the 19 December 16:50 item. The worker's claim on 5229 lapsed at 07:04 after its 90 minutes, and the project's board then shows nothing until 17:38. Claims 4688, 4691, 4692 and 4695, held since 7 December by the same account with `release_if_idle_minutes` 120, were still held at 17:38 (328 hours). So calls from the worker and this coordinator may not be the whole explanation; whether another agent on the account kept them alive, or a handed-back task is exempt from the idle release, was not established. Status: proposed, unchanged.
+
+**Depth**
+- Nothing new: no review or accepted work since the 05:13 entry.
+
+**Finding information**
+- *A finding posted just before a run ends is missed, and check_in does not bring it back.* Finding 7093 (05:07, from the note on 2012.06212) suggests changes to `survey/causal-sets/bh-entropy.md` l.26 and `problems/log-correction/partial/causal-set-molecule-logarithm.md` l.80. The 05:13 run did not mention it, and today's check_in reported nothing new for the project. It is not applied; the next full run should check it in the TeX and decide. Proposed: each full run reads board findings since the last finding id it handled, and records that id beside the check_in state. Status: proposed (7093 still to be applied).
+- *The pinned count of papers "read in full" cannot show what the push did.* The pinned summary says 49 read in full, 321 in part, 254 at the abstract. `sources/README.md` today gives 49, 360 and 248. The first number has not moved although many accepted notes say "in full", because the column records only what citing files say they opened. Proposed: `build_index.py` also takes the `read:` line of a reading note into account, or the summary quotes the number of notes (73 files in `sources/notes/`). Status: proposed.
+- *Reading-note claims still get the survey-cell guide in full, seen again.* `preview_onboarding` for 5229 carries all of `survey-cell` (verdicts, cell format), with `project/paper-note.md` only a path, and two findings on other approaches' papers (7081 on Hořava gravity, 6970 on Carlip and Grumiller) for a causal-set paper. See the 19 December 16:50 item. Status: proposed, unchanged.
+
 ## 2026-12-20 05:13 UTC (hourly coordination run)
 
 **Organisation**
