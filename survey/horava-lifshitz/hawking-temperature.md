@@ -18,7 +18,7 @@ Black holes here have a Killing horizon and, inside it, a universal horizon trap
 2. Cropp, Liberati, Mohd & Visser 2013, arXiv:1312.0405. Abstract opened.
 3. Herrero-Valea, Liberati & Santos-García 2020, arXiv:2101.00028. **Opened** in part: introduction, comparison with [4], conclusions.
 4. Michel & Parentani 2015, arXiv:1505.00332. Abstract and introduction opened.
-5. Del Porro, Herrero-Valea, Liberati & Schneider 2023, arXiv:2310.01472. Abstract opened.
+5. Del Porro, Herrero-Valea, Liberati & Schneider 2023, arXiv:2310.01472. **Opened** in part: the tunnelling calculation, conclusions, every citation of [4].
 6. Xu & Ong 2020, arXiv:2005.02086. Abstract opened.
 7. Blas & Sibiryakov 2011, arXiv:1110.2195v2. **Opened** in part: abstract, Sec. 1, Discussion (task 3505).
 
@@ -32,5 +32,5 @@ Searched on 1 December 2026: INSPIRE titles for Hořava or Lifshitz gravity (Haw
 - In the original theory with negative Λ, [6] finds neutral black holes that reach zero temperature in four and five dimensions (detailed balance kept), so evaporation leaves a remnant.
 
 ## Disputes
-- [4] against [1], [2] and [3]. [3] traces this to the vacuum, not to a technical error: [4] takes the aether frame's, [3] that of the field's own free-falling rays. It leaves open which is physical [3, Introduction and conclusions]. [5] offers a resolution; I found no reply to it.
+- [4] against [1], [2] and [3]. [3] traces this to the vacuum, not to a technical error: [4] takes the aether frame's, [3] that of the field's own free-falling rays. It leaves open which is physical [3, Introduction and conclusions]. [5] cites [4] for mode behaviour and coordinates but does not discuss its conclusion that the universal horizon plays no role, and says "A full spectrum is still to be derived" [5, conclusions]; I found no reply to it. [5] also calls the group-velocity procedure behind earlier species-dependent temperatures, [3]'s included, "incorrect". (Added 20 December 2026 from finding 7102, task 5226.)
 - [7] argues that the universal horizon is unstable at non-linear level and becomes a singular core, which would undermine results needing it regular. The core may change the Hawking spectrum: in the extreme case "Hawking radiation gets completely suppressed" and the holes behave as "dark stars" [7, Discussion].
