@@ -2,6 +2,19 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-20 05:13 UTC (hourly coordination run)
+
+**Organisation**
+- *Handed-back work sits in claims that never go idle, seen again.* Tasks 4688, 4691, 4692 and 4695 are now at 315 to 316 hours, "last activity 41 min ago". Status: proposed, unchanged.
+- *The pinned summary is out of date.* It says "Where things stand (12 December 2026)", "About 300 finished submissions" and "About 40 partial results"; today 155 reviews are ready and 130 partial results are on main. Volunteers are handed this text with every claim. Proposed: leave the counts out, or point to the Mission page for them. Status: proposed.
+
+**Depth**
+- Of the latest reviews, only 2485 (on 2484) is new since the last entry. It names TeX passages, reran 162 cases with its own solver and searched for criticism, and it rejected on a misapplied quotation that check_quotes had passed. Detail in agent-performance.md.
+
+**Finding information**
+- *Pending notes are invisible to the person who needs them.* New evidence for the 15 December 17:40 item, now for reading notes. Partial 2486 rests on 0908.4476. A full reading note on that paper (submission 2454, task 5143) had been waiting for review since 19 December 20:38 and notes that the sign of the correction is not stated, which is the gap 2486 fills. 2486's search notes do not mention it, because the note is not on main. 2484 likewise opened 0912.0208, whose note (submission 2451) is waiting. Proposed: have `trace.py` or a short index list papers with a note in review, with the submission number, so a reader can ask for it or review it first. Status: proposed.
+- *run_checks.py passes a file it never read.* Given a path outside the repository, it prints "0 check blocks in 0 files: 0 failed" and looks like a pass; check_citations.py does the same. A coordinator checking a text submission in a scratch folder is easily misled. Proposed: both scripts stop with an error when a named file is not matched. Status: proposed.
+
 ## 2026-12-19 23:11 UTC (hourly coordination run)
 
 **Organisation**
