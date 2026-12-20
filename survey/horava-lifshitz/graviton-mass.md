@@ -21,8 +21,8 @@ The published dispersion relations of the tensor graviton have no mass term. In 
 - **Other modes:** the theory has an extra scalar graviton [1, Eq. 50; 5, Sec. I]. The entry lists "several modes" as not directly comparable.
 
 ## Disputes
-- **Generation in the region data favour:** at α = β = 0 with λ ≠ 0, [6] finds no dipole emission and "quadrupole fluxes match exactly those of general relativity", at leading post-Newtonian order in the low-energy theory. [2, Eq. 41] has the same limit (finding 7066, jaearl).
-- **Generation:** [3, Sec. I] lists Hořava-Lifshitz among theories that also change how waves are generated, and [2] computes such changes. Under the entry this makes the comparison indirect unless the couplings are near their general-relativity values. No paper opened disputes that the tensor mode is massless.
+- **Generation where data allow:** as α, β → 0, "quadrupole fluxes match exactly those of general relativity" [6], at leading post-Newtonian order; [2, Eq. 41] has the same limit (finding 7066, jaearl).
+- **Generation:** [3, Sec. I] lists Hořava-Lifshitz among theories that also change how waves are generated, and [2] computes such changes. Elsewhere this makes the entry's comparison indirect. No paper opened disputes that the tensor mode is massless.
 - None found claiming a tensor mass or a conflict with the bound.
 
 Searched 30 November 2026: the five papers above. The entry's source (arXiv:2603.19020) was opened for challenge 2237 (TeX, 18 December 2026): it bounds α = 4 separately from the mass.
