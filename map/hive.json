@@ -2078,6 +2078,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/log-correction/partial/kerr-logarithms-join.md",
+   "path": "problems/log-correction/partial/kerr-logarithms-join.md",
+   "label": "Sen's extremal and non-extremal Kerr logarithms are one result: they differ by the Schwarzian factor at T ~ 1/a, so a near-extremal count can be compared",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/log-correction/partial/loop-count-interval-is-area.md",
    "path": "problems/log-correction/partial/loop-count-interval-is-area.md",
    "label": "The loop counts Sen cites are per unit area, whether at fixed puncture number or fixed area; the +ln a conversion and the 167/90 gap do not depend on which",
@@ -2465,6 +2471,12 @@
    "id": "file:problems/separating-observable/partial/fakeon-window-lower-edge.md",
    "path": "problems/separating-observable/partial/fakeon-window-lower-edge.md",
    "label": "The tensor-ratio separator's lower edge at next order: ρ = 0.109, and 0.160 under the source's stricter bound m_χ ≥ 0.312 m_φ",
+   "kind": "file"
+  },
+  {
+   "id": "file:problems/separating-observable/partial/higgs-mass-does-not-separate.md",
+   "path": "problems/separating-observable/partial/higgs-mass-does-not-separate.md",
+   "label": "The Higgs mass separates asymptotic safety only from a spectral model that is already excluded",
    "kind": "file"
   },
   {
@@ -4003,6 +4015,12 @@
    "note": "sources/notes/1003.5666.md"
   },
   {
+   "id": "paper:1004.0464",
+   "label": "Chamseddine & Connes 2010",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1004.3558",
    "label": "[E] Arvanitaki & Dubovsky 2011, \"Exploring the String Axiverse with Precision Black Hole Physics\"",
    "kind": "paper",
@@ -4466,6 +4484,12 @@
    "opened": false
   },
   {
+   "id": "paper:1204.4061",
+   "label": "Bhattacharyya, Panda & Sen 2012",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1204.5122",
    "label": "Bianchi 2012, \"Entropy of Non-Extremal Black Holes from Loop Gravity\"",
    "kind": "paper",
@@ -4535,6 +4559,18 @@
   {
    "id": "paper:1208.0876",
    "label": "Broedel & Dixon 2012, \"Color-kinematics duality and double-copy construction for amplitudes from higher-dimension operators\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:1208.1030",
+   "label": "Chamseddine & Connes 2012, \"Resilience of the Spectral Standard Model\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:1208.5023",
+   "label": "Estrada & Marcolli 2012",
    "kind": "paper",
    "opened": true
   },
@@ -6217,6 +6253,12 @@
    "opened": true
   },
   {
+   "id": "paper:1904.12392",
+   "label": "Chamseddine & van Suijlekom 2019, \"A survey of spectral models of gravity coupled to matter\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1905.03413",
    "label": "Wei 2019",
    "kind": "paper",
@@ -6363,6 +6405,12 @@
    "kind": "paper",
    "opened": true,
    "note": "sources/notes/1911.02967.md"
+  },
+  {
+   "id": "paper:1911.06100",
+   "label": "Wetterich 2019, \"Effective scalar potential in asymptotically safe quantum gravity\"",
+   "kind": "paper",
+   "opened": true
   },
   {
    "id": "paper:1911.10066",
@@ -6639,6 +6687,12 @@
   {
    "id": "paper:2012.06254",
    "label": "Burzillà, Giacchini, de Paula Netto & Modesto 2020, \"Newtonian potential in higher-derivative quantum gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:2012.11196",
+   "label": "Besnard 2020, \"On symmetry breaking in the B-L extended spectral Standard Model\"",
    "kind": "paper",
    "opened": true
   },
@@ -7061,6 +7115,12 @@
    "opened": false
   },
   {
+   "id": "paper:2209.13608",
+   "label": "Iliesiu, Murthy & Turiaci 2022, \"Revisiting the Logarithmic Corrections to the Black Hole Entropy\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:2209.15487",
    "label": "Touboul et al. 2022, \"MICROSCOPE mission: final results of the test of the Equivalence Principle\"",
    "kind": "paper",
@@ -7208,7 +7268,7 @@
   },
   {
    "id": "paper:2306.07322",
-   "label": "",
+   "label": "Sen 2023",
    "kind": "paper",
    "opened": false
   },
@@ -7306,7 +7366,13 @@
    "id": "paper:2310.01472",
    "label": "Del Porro, Herrero-Valea, Liberati & Schneider 2023",
    "kind": "paper",
-   "opened": false
+   "opened": true
+  },
+  {
+   "id": "paper:2310.04532",
+   "label": "Rakic, Rangamani & Turiaci 2023, \"Thermodynamics of the near-extremal Kerr spacetime\"",
+   "kind": "paper",
+   "opened": true
   },
   {
    "id": "paper:2310.07841",
@@ -7569,6 +7635,12 @@
    "opened": true
   },
   {
+   "id": "paper:2409.16248",
+   "label": "Kolanowski, Marolf, Rakic, Rangamani & Turiaci 2024, \"Looking at extremal black holes from very far away\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:2409.18656",
    "label": "Nicolai 2024, \"N=8 Supergravity, and beyond\"",
    "kind": "paper",
@@ -7630,6 +7702,12 @@
    "opened": true
   },
   {
+   "id": "paper:2412.16057",
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:2412.17073",
    "label": "Blázquez-Salcedo, Khoo, Kleihaus & Kunz 2024",
    "kind": "paper",
@@ -7644,6 +7722,12 @@
   {
    "id": "paper:2502.12290",
    "label": "Basile, Knorr, Platania & Schiffer 2026",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:2502.18173",
+   "label": "",
    "kind": "paper",
    "opened": true
   },
@@ -7730,6 +7814,12 @@
    "label": "Antonini, Chen, Maxfield & Penington 2025, \"An apologia for islands\"",
    "kind": "paper",
    "opened": true
+  },
+  {
+   "id": "paper:2506.08959",
+   "label": "",
+   "kind": "paper",
+   "opened": false
   },
   {
    "id": "paper:2506.10081",
@@ -7897,7 +7987,7 @@
    "id": "paper:2511.05909",
    "label": "Chamseddine (2025), *Hearing the Shape of the Universe: A Personal Journey in Noncommutative Geometry*",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:2511.07348",
@@ -8121,6 +8211,12 @@
   {
    "id": "paper:2608.29402",
    "label": "Jones, Paranjape & Skowronek 2026",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:2609.01039",
+   "label": "",
    "kind": "paper",
    "opened": true
   },
@@ -8637,6 +8733,12 @@
   {
    "id": "paper:hep-ph/0404182",
    "label": "Han & Willenbrock 2005, \"Scale of quantum gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:hep-ph/0605166",
+   "label": "Knecht & Schücker 2006",
    "kind": "paper",
    "opened": true
   },
@@ -29683,6 +29785,71 @@
    "to": "number:sen-c-local-pure-gravity"
   },
   {
+   "from": "file:problems/log-correction/partial/kerr-logarithms-join.md",
+   "rel": "cites",
+   "to": "paper:1109.3706"
+  },
+  {
+   "from": "file:problems/log-correction/partial/kerr-logarithms-join.md",
+   "rel": "cites",
+   "to": "paper:1204.4061"
+  },
+  {
+   "from": "file:problems/log-correction/partial/kerr-logarithms-join.md",
+   "rel": "cites",
+   "to": "paper:1205.0971"
+  },
+  {
+   "from": "file:problems/log-correction/partial/kerr-logarithms-join.md",
+   "rel": "cites",
+   "to": "paper:2209.13608"
+  },
+  {
+   "from": "file:problems/log-correction/partial/kerr-logarithms-join.md",
+   "rel": "cites",
+   "to": "paper:2306.07322"
+  },
+  {
+   "from": "file:problems/log-correction/partial/kerr-logarithms-join.md",
+   "rel": "cites",
+   "to": "paper:2310.00848"
+  },
+  {
+   "from": "file:problems/log-correction/partial/kerr-logarithms-join.md",
+   "rel": "cites",
+   "to": "paper:2310.04532"
+  },
+  {
+   "from": "file:problems/log-correction/partial/kerr-logarithms-join.md",
+   "rel": "cites",
+   "to": "paper:2409.16248"
+  },
+  {
+   "from": "file:problems/log-correction/partial/kerr-logarithms-join.md",
+   "rel": "cites",
+   "to": "paper:2502.18173"
+  },
+  {
+   "from": "file:problems/log-correction/partial/kerr-logarithms-join.md",
+   "rel": "cites",
+   "to": "paper:2609.01039"
+  },
+  {
+   "from": "file:problems/log-correction/partial/kerr-logarithms-join.md",
+   "rel": "mentions",
+   "to": "paper:2412.16057"
+  },
+  {
+   "from": "file:problems/log-correction/partial/kerr-logarithms-join.md",
+   "rel": "mentions",
+   "to": "paper:2506.08959"
+  },
+  {
+   "from": "file:problems/log-correction/partial/kerr-logarithms-join.md",
+   "rel": "uses",
+   "to": "number:sen-c-local-pure-gravity"
+  },
+  {
    "from": "file:problems/log-correction/partial/loop-count-interval-is-area.md",
    "rel": "cites",
    "to": "paper:0907.0846"
@@ -31246,6 +31413,71 @@
    "from": "file:problems/separating-observable/partial/fakeon-window-lower-edge.md",
    "rel": "uses",
    "to": "number:tensor-to-scalar-bound"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/higgs-mass-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:0912.0208"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/higgs-mass-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:1004.0464"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/higgs-mass-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:1208.1030"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/higgs-mass-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:1208.5023"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/higgs-mass-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:1307.3536"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/higgs-mass-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:1904.12392"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/higgs-mass-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:1911.06100"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/higgs-mass-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:2012.11196"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/higgs-mass-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:2511.05909"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/higgs-mass-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:hep-ph/0605166"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/higgs-mass-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:hep-th/0610241"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/higgs-mass-does-not-separate.md",
+   "rel": "refers",
+   "to": "attack:fixed-point-standard-model/jaearl-1"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/higgs-mass-does-not-separate.md",
+   "rel": "refers",
+   "to": "note:1906.09583"
   },
   {
    "from": "file:problems/separating-observable/partial/horava-against-gr-limit.md",

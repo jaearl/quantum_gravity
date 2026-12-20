@@ -841,6 +841,14 @@
   ],
   "published": "2010-03-29"
  },
+ "1004.0464": {
+  "title": "Noncommutative Geometry as a Framework for Unification of all Fundamental Interactions including Gravity. Part I",
+  "authors": [
+   "Ali H. Chamseddine",
+   "Alain Connes"
+  ],
+  "published": "2010-04-03"
+ },
  "1004.3558": {
   "title": "Exploring the String Axiverse with Precision Black Hole Physics",
   "authors": [
@@ -1469,6 +1477,15 @@
   ],
   "published": "2012-03-23"
  },
+ "1204.4061": {
+  "title": "Heat Kernel Expansion and Extremal Kerr-Newmann Black Hole Entropy in Einstein-Maxwell Theory",
+  "authors": [
+   "Sayantani Bhattacharyya",
+   "Binata Panda",
+   "Ashoke Sen"
+  ],
+  "published": "2012-04-18"
+ },
  "1204.5122": {
   "title": "Entropy of Non-Extremal Black Holes from Loop Gravity",
   "authors": [
@@ -1564,6 +1581,22 @@
    "Lance J. Dixon"
   ],
   "published": "2012-08-04"
+ },
+ "1208.1030": {
+  "title": "Resilience of the Spectral Standard Model",
+  "authors": [
+   "Ali H. Chamseddine",
+   "Alain Connes"
+  ],
+  "published": "2012-08-05"
+ },
+ "1208.5023": {
+  "title": "Asymptotic safety, hypergeometric functions, and the Higgs mass in spectral action models",
+  "authors": [
+   "Christopher Estrada",
+   "Matilde Marcolli"
+  ],
+  "published": "2012-08-24"
  },
  "1208.5288": {
   "title": "Strict Limit on CPT Violation from Polarization of Gamma-Ray Bursts",
@@ -4530,6 +4563,14 @@
   ],
   "published": "2019-04-10"
  },
+ "1904.12392": {
+  "title": "A survey of spectral models of gravity coupled to matter",
+  "authors": [
+   "Ali H. Chamseddine",
+   "Walter D. van Suijlekom"
+  ],
+  "published": "2019-04-28"
+ },
  "1905.03413": {
   "title": "New constraints on Lorentz invariance violation with polarized gamma-ray bursts",
   "authors": [
@@ -4732,6 +4773,13 @@
    "John F. Donoghue"
   ],
   "published": "2019-11-07"
+ },
+ "1911.06100": {
+  "title": "Effective scalar potential in asymptotically safe quantum gravity",
+  "authors": [
+   "C. Wetterich"
+  ],
+  "published": "2019-11-14"
  },
  "1911.10066": {
   "title": "Lorentz invariance violations in the interplay of quantum gravity with matter",
@@ -5364,6 +5412,13 @@
    "Leonardo Modesto"
   ],
   "published": "2020-12-11"
+ },
+ "2012.11196": {
+  "title": "On symmetry breaking in the B-L extended spectral Standard Model",
+  "authors": [
+   "Fabien Besnard"
+  ],
+  "published": "2020-12-21"
  },
  "2012.14822": {
   "title": "Addendum: EPRL/FK Asymptotics and the Flatness Problem",
@@ -8133,6 +8188,15 @@
   ],
   "published": "2022-09-06"
  },
+ "2209.13608": {
+  "title": "Revisiting the Logarithmic Corrections to the Black Hole Entropy",
+  "authors": [
+   "Luca V. Iliesiu",
+   "Sameer Murthy",
+   "Gustavo J. Turiaci"
+  ],
+  "published": "2022-09-27"
+ },
  "2209.15487": {
   "title": "MICROSCOPE mission: final results of the test of the Equivalence Principle",
   "authors": [
@@ -8382,6 +8446,16 @@
   ],
   "published": "2023-06-07"
  },
+ "2306.07322": {
+  "title": "Logarithmic Correction to BPS Black Hole Entropy from Supersymmetric Index at Finite Temperature",
+  "authors": [
+   "Anupam A. H.",
+   "P. V. Athira",
+   "Chandramouli Chowdhury",
+   "Ashoke Sen"
+  ],
+  "published": "2023-06-12"
+ },
  "2307.04150": {
   "title": "On Horizon Molecules and Entropy in Causal Sets",
   "authors": [
@@ -8506,6 +8580,15 @@
    "M. Schneider"
   ],
   "published": "2023-10-02"
+ },
+ "2310.04532": {
+  "title": "Thermodynamics of the near-extremal Kerr spacetime",
+  "authors": [
+   "Ilija Rakic",
+   "Mukund Rangamani",
+   "Gustavo J. Turiaci"
+  ],
+  "published": "2023-10-06"
  },
  "2310.07841": {
   "title": "Asymptotic freedom in (3+1)-dimensional projectable Horava gravity: connecting ultraviolet to infrared",
@@ -9121,6 +9204,17 @@
   ],
   "published": "2024-09-06"
  },
+ "2409.16248": {
+  "title": "Looking at extremal black holes from very far away",
+  "authors": [
+   "Maciej Kolanowski",
+   "Donald Marolf",
+   "Ilija Rakic",
+   "Mukund Rangamani",
+   "Gustavo J. Turiaci"
+  ],
+  "published": "2024-09-24"
+ },
  "2409.18656": {
   "title": "N=8 Supergravity, and beyond",
   "authors": [
@@ -9236,6 +9330,15 @@
    "Marc Schiffer"
   ],
   "published": "2025-02-17"
+ },
+ "2502.18173": {
+  "title": "Logarithmic Corrections for Near-extremal Kerr-Newman Black Holes",
+  "authors": [
+   "Ashes Modak",
+   "Aditya Singh",
+   "Binata Panda"
+  ],
+  "published": "2025-02-25"
  },
  "2503.01648": {
   "title": "The Ultraviolet Problem in Supergravity",
@@ -17677,6 +17780,15 @@
   ],
   "published": "2026-08-29"
  },
+ "2609.01039": {
+  "title": "Logarithmic corrections to the entropy of near-extremal rotating black holes",
+  "authors": [
+   "Nabamita Banerjee",
+   "Koustubh Guha",
+   "Muktajyoti Saha"
+  ],
+  "published": "2026-09-01"
+ },
  "2609.22501": {
   "title": "Gravitationally Induced Entanglement of Matter in Quadratic Curvature Gravity and Constraints on Ghost Mass",
   "authors": [
@@ -18352,6 +18464,14 @@
    "Scott Willenbrock"
   ],
   "published": "2004-04-21"
+ },
+ "hep-ph/0605166": {
+  "title": "Spectral action and big desert",
+  "authors": [
+   "Marc Knecht",
+   "Thomas Schucker"
+  ],
+  "published": "2006-05-15"
  },
  "hep-ph/0611184": {
   "title": "Tests of the Gravitational Inverse-Square Law below the Dark-Energy Length Scale",
