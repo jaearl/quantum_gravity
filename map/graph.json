@@ -1927,6 +1927,11 @@
    "label": "The quantum 1/r³ term for two half-BPS black holes in N = 8 supergravity",
    "kind": "file"
   },
+  "file:problems/newton-41/partial/onshell-compton-inputs.md": {
+   "path": "problems/newton-41/partial/onshell-compton-inputs.md",
+   "label": "What an approach must supply for 41/(10π): its low-energy graviton–matter (Compton) amplitude, and nothing off shell",
+   "kind": "file"
+  },
   "file:problems/newton-41/partial/spinfoam-nlo-not-universal.md": {
    "path": "problems/newton-41/partial/spinfoam-nlo-not-universal.md",
    "label": "The one-simplex spin-foam \"one-loop\" term: computed, negative in all five published cases, and not a prediction",
@@ -4037,7 +4042,7 @@
    "opened": false
   },
   "paper:1309.0804": {
-   "label": "Bjerrum-Bohr, Donoghue & Vanhove 2014",
+   "label": "Bjerrum-Bohr, Donoghue & Vanhove 2014, \"On-shell Techniques and Universal Results in Quantum Gravity\"",
    "kind": "paper",
    "opened": true
   },
@@ -6011,7 +6016,7 @@
    "opened": true
   },
   "paper:2210.16072": {
-   "label": "Knorr, Ripken & Saueressig 2022",
+   "label": "Knorr, Ripken & Saueressig 2022, \"Form Factors in Asymptotically Safe Quantum Gravity\"",
    "kind": "paper",
    "opened": false
   },
@@ -6048,7 +6053,7 @@
   "paper:2301.06068": {
    "label": "Gizbert-Studnicki 2023",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:2301.13525": {
    "label": "de Brito, Eichhorn & Pfeiffer 2023, \"Higher-order curvature operators in causal set quantum gravity\"",
@@ -6598,7 +6603,7 @@
   "paper:2506.18745": {
    "label": "Boguñá & Krioukov 2025, \"Local d'Alembertian for causal sets\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:2506.20707": {
    "label": "Camphuis et al. (SPT-3G Collaboration) 2025, \"SPT-3G D1: CMB temperature and polarization power spectra and cosmology from 2019 and 2020 observations of the SPT",
@@ -6782,6 +6787,11 @@
   },
   "paper:2603.10102": {
    "label": "Boyce & Santos 2026, \"Kerr black hole ringdown in effective field theory\"",
+   "kind": "paper",
+   "opened": false
+  },
+  "paper:2603.10168": {
+   "label": "",
    "kind": "paper",
    "opened": false
   },
@@ -28372,6 +28382,41 @@
   },
   {
    "from": "file:problems/newton-41/partial/n8-bps-quantum-term.md",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
+  },
+  {
+   "from": "file:problems/newton-41/partial/onshell-compton-inputs.md",
+   "rel": "cites",
+   "to": "paper:1309.0804"
+  },
+  {
+   "from": "file:problems/newton-41/partial/onshell-compton-inputs.md",
+   "rel": "cites",
+   "to": "paper:2210.16072"
+  },
+  {
+   "from": "file:problems/newton-41/partial/onshell-compton-inputs.md",
+   "rel": "mentions",
+   "to": "paper:2603.10168"
+  },
+  {
+   "from": "file:problems/newton-41/partial/onshell-compton-inputs.md",
+   "rel": "refers",
+   "to": "synthesis:graviton-spin2"
+  },
+  {
+   "from": "file:problems/newton-41/partial/onshell-compton-inputs.md",
+   "rel": "refers",
+   "to": "test:graviton-spin2"
+  },
+  {
+   "from": "file:problems/newton-41/partial/onshell-compton-inputs.md",
+   "rel": "refers",
+   "to": "test:newton-quantum-correction"
+  },
+  {
+   "from": "file:problems/newton-41/partial/onshell-compton-inputs.md",
    "rel": "uses",
    "to": "number:newton-quantum-coefficient"
   },
