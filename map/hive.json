@@ -32225,6 +32225,11 @@
   {
    "from": "file:project/improvement-log.md",
    "rel": "refers",
+   "to": "cell:causal-sets/bh-entropy"
+  },
+  {
+   "from": "file:project/improvement-log.md",
+   "rel": "refers",
    "to": "file:project/agent-performance.md"
   },
   {
