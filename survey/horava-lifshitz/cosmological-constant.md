@@ -20,13 +20,13 @@
 2. Vernieri & Sotiriou 2011, arXiv:1112.3385v2, Secs. II and conclusions. **Opened** in part.
 3. Appignani, Casadio & Shankaranarayanan 2009, arXiv:0907.3121. Abstract opened.
 4. Garattini 2009, arXiv:0912.0136. Abstract opened.
-5. Contillo, Rechenberger & Saueressig 2013, arXiv:1309.7273. Abstract opened.
+5. Contillo, Rechenberger & Saueressig 2013, arXiv:1309.7273, Sec. 5.3. **Opened** in part.
 
 Searched on 1 December 2026: INSPIRE titles for Hořava or Lifshitz gravity with "cosmological constant". Not a full-text search.
 
 ## Special cases and limits
 - The detailed-balance version alone would be in tension with the entry.
-- [5], in a functional flow of the projectable theory, finds trajectories with a tiny positive Λ that also have an anisotropy parameter compatible with experiment. It doesn't explain the value.
+- [5], in a functional flow of the projectable theory, finds trajectories with a tiny positive Λ that also have an anisotropy parameter compatible with experiment. It doesn't explain the value: Λ and λ = 1 at k = 0 are put in as integration constants, and the trajectory is "highly fine-tuned" [5, Sec. 5.3].
 - Mukohyama's review (arXiv:1007.5199, abstract) says the theory mimics general relativity plus dark matter at low energy. That is a separate matter from Λ.
 
 ## Disputes
