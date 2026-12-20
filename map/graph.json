@@ -1862,6 +1862,11 @@
    "label": "In four dimensions the no-triangle rule, without numerators, allows no vacuum graph below six loops, one at six and three at seven",
    "kind": "file"
   },
+  "file:problems/n8-finiteness/partial/six-loop-graphs-in-thirteen-thirds.md": {
+   "path": "problems/n8-finiteness/partial/six-loop-graphs-in-thirteen-thirds.md",
+   "label": "At six loops in D = 13/3 the no-triangle rule allows seven vacuum graphs, two of them without dots, and their poles are computed here",
+   "kind": "file"
+  },
   "file:problems/n8-finiteness/partial/superspace-counting-track-record.md": {
    "path": "problems/n8-finiteness/partial/superspace-counting-track-record.md",
    "label": "Off-shell superspace counting alone has missed every N = 8 onset it was tested on; the seven-loop expectation comes from adding duality",
@@ -28072,6 +28077,11 @@
   },
   {
    "from": "file:problems/n8-finiteness/partial/seven-loop-triangle-free-graphs.md",
+   "rel": "cites",
+   "to": "paper:1804.09311"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/six-loop-graphs-in-thirteen-thirds.md",
    "rel": "cites",
    "to": "paper:1804.09311"
   },
