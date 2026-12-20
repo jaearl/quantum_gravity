@@ -31,7 +31,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from check_quotes import ARXIV, CITED_SEC, MARK, SECTION, fetch, norm, numbers, sources  # noqa: E402
+from check_quotes import ARXIV, CITED_SEC, MARK, SECTION, expand_section_macros, fetch, norm, numbers, sources  # noqa: E402
 
 # Words and phrases that mark a passage about each test. Regular expressions, matched against the
 # lower-cased TeX with math kept, so formulae such as \ln A or 41/10 count. Weight 2 for terms
@@ -88,7 +88,7 @@ def topic_of(path: Path) -> str | None:
 
 def paragraphs(tex: str):
     """(first TeX line, section label, paragraph text) for each paragraph of the body"""
-    lines = tex.splitlines()
+    lines = expand_section_macros(tex).splitlines()
     start = next((i for i, l in enumerate(lines) if "\\begin{document}" in l), 0)
     out, buf, first = [], [], start + 1
     label, num, appendix = "front matter", [0, 0, 0], False

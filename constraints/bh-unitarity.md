@@ -29,7 +29,7 @@ A theory must say what the final state is. Unitarity, or its failure, separates 
 1. Page 1993, Phys. Rev. Lett. 71, 1291, arXiv:gr-qc/9305007v2, whole letter (it has no sections). **Opened.**
 2. Page 1993, arXiv:hep-th/9306083v2, opening and subsystem argument. **Opened** in part.
 3. Mathur 2009, arXiv:0909.1038v2, abstract, Secs. 5.2 (Theorem 1), 6, 7.1, 8; Sec. 9 in part. **Opened** in part.
-4. Almheiri, Marolf, Polchinski & Sully 2013, arXiv:1207.3123v4, abstract, Sec. 1; Sec. 1.2 opening. **Opened** in part.
+4. Almheiri, Marolf, Polchinski & Sully 2013, arXiv:1207.3123v4, abstract, Secs. 1, 2; Sec. 3.2 opening. **Opened** in part.
 5. Penington 2019, arXiv:1905.08255v3, abstract, Sec. 1; Sec. 2.3 in part. **Opened** in part.
 6. Almheiri, Engelhardt, Marolf & Maxfield 2019, arXiv:1905.08762v3, abstract, Secs. 4.5, 4.6; Sec. 6 opening. **Opened** in part.
 7. Almheiri et al. 2020, "The entropy of Hawking radiation", arXiv:2006.06872v1, Secs. 3, 8, 11.2; Sec. 5 in part. Review. **Opened** in part.
@@ -42,7 +42,7 @@ A theory must say what the final state is. Unitarity, or its failure, separates 
 
 **Argued:**
 - [3]: if each emitted pair is within ε of Hawking's state, the entanglement entropy rises by at least ln 2 − 2ε per pair [3, Sec. 5.2], so local evolution and an information-free horizon force mixed states or remnants [3, Sec. 6].
-- [4]: pure radiation, effective field theory outside the horizon, and nothing unusual at the horizon cannot all be true [4, abstract]. It is framed for a hole older than the Page time and builds on [3] [4, Sec. 1].
+- [4]: pure radiation, effective field theory outside the horizon, and nothing unusual there cannot all be true [4, abstract]. It treats a hole older than the Page time [4, Sec. 2] and builds on [3] [4, Sec. 1].
 
 **Calculated:**
 - With gravity coupled to a bath, a new quantum extremal surface appears and the entropy formula gives the Page curve: [5, Sec. 1] in AdS/CFT with absorbing boundaries, [6, Secs. 4.5, 4.6] in two-dimensional gravity with matter.

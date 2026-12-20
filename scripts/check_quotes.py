@@ -175,13 +175,22 @@ def grams(w: list[str], n: int) -> set[tuple]:
 SECTION = re.compile(r"\\(section|subsection|subsubsection|appendix)\*?(?:\{([^{}]*(?:\{[^{}]*\}[^{}]*)*)\})?")
 
 
+def expand_section_macros(t: str) -> str:
+    """\\sect{Title} -> \\section{Title} when the paper defines \\sect as a wrapper round \\section{#1}
+    (1207.3123 does); without this those sections are missed and the rest are misnumbered"""
+    for name, kind in re.findall(r"\\(?:re)?newcommand\*?\{?\\(\w+)\}?\[1\]\{[^\n]*?\\((?:sub){0,2}section)\*?\{#1\}", t):
+        if name != kind:
+            t = re.sub(r"\\" + name + r"(?=\{)", lambda _: "\\" + kind, t)
+    return t
+
+
 def index(t: str):
     """word runs of the whole paper, and of each section, labelled like 'Sec. 2.4 (title)'"""
     def runs(text):
         # two readings: math dropped, and math kept as words (so "flows to z=1" matches "$z=1$")
         kept = words(re.sub(r"\\[a-zA-Z@]+\*?", " ", re.sub(r"(?m)(?<!\\)%.*$", " ", text)))
         return set().union(*(grams(w, n) for w in (tex_to_words(text), kept) for n in (2, N)))
-    body = t.split("\\begin{document}", 1)[-1]
+    body = expand_section_macros(t).split("\\begin{document}", 1)[-1]
     body = re.sub(r"(?m)(?<!\\)%.*$", " ", body)     # a commented-out \section must not shift the numbering
     cuts = list(SECTION.finditer(body))
     secs, num, appendix = [("front matter", runs(body[:cuts[0].start()] if cuts else body))], [0, 0, 0], False
