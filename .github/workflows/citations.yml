@@ -7,7 +7,7 @@ name: citations
 
 on:
   pull_request:
-    paths: ["constraints/**", "survey/**", "proposals/**", "synthesis/**", "replications/**"]
+    paths: ["constraints/**", "survey/**", "proposals/**", "synthesis/**", "replications/**", "problems/**"]
   push:
     branches: [main]
 

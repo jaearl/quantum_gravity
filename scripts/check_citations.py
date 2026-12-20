@@ -40,7 +40,7 @@ GROUPS = {"ligo", "virgo", "kagra", "planck", "fermi", "lhaaso", "hess", "magic"
 
 FOLD = str.maketrans({"ø": "o", "Ø": "O", "ł": "l", "Ł": "L", "æ": "ae", "đ": "d", "ß": "ss"})
 # Words that open a source line without naming an author ("Same authors 2025", "Review of ...").
-NOT_NAMES = {"same", "review", "see", "searched", "also", "ibid", "anonymous", "various"}
+NOT_NAMES = {"repository", "same", "review", "see", "searched", "also", "ibid", "anonymous", "various"}
 
 
 def norm(s: str) -> str:
@@ -51,7 +51,7 @@ def norm(s: str) -> str:
 
 
 def source_files() -> list[Path]:
-    pats = ["constraints/*.md", "survey/*/*.md", "proposals/*/proposal.md", "proposals/*/attacks/*.md",
+    pats = ["constraints/*.md", "survey/*/*.md", "proposals/*/proposal.md", "proposals/*/attacks/*.md", "proposals/*/development/*.md", "problems/*/partial/*.md",
             "synthesis/*.md", "replications/**/*.md", "sources/notes/*.md"]
     out = []
     for p in pats:
@@ -119,6 +119,7 @@ def fetch(ids: list[str]) -> dict[str, dict]:
 def first_surname(label: str) -> str | None:
     label = re.sub(r"^\s*(?:[-*]|\d+\.)\s*", "", label)
     label = label.split('"')[0].split("“")[0]
+    label = re.sub(r"^\s*(?:[A-Z]\.[\s-]*)+", "", label)  # initials: "J. Lewandowski", "J.-P. Luminet"
     m = re.match(r"\s*([^\s,&(]+(?:\s+(?:de|van|der|von|di|da|del|dos|la|le|'t)\s*[^\s,&(]+)*)", label, re.I)
     if not m:
         return None

@@ -91,4 +91,4 @@ near(2*es*math.log(5*Gpc/rS), 9.3e-25, rel=0.01)
 2. Ashtekar & Olmedo 2020, "Properties of a recent quantum extension of the Kruskal geometry", arXiv:2005.02309. **Opened** (TeX): Sec. IV, Secs. IV.A–IV.C, the closing remarks of Sec. IV.
 3. Bjerrum-Bohr, Donoghue & Holstein 2003, "Quantum Corrections to the Schwarzschild and Kerr Metrics", arXiv:hep-th/0211071. **Opened** (TeX): Sec. 1, Eq. sh2; Sec. 8.
 4. Ashtekar, Olmedo & Singh 2018, "Quantum Extension of the Kruskal Space-time", arXiv:1806.02406v3. **Opened** (TeX): footnote 4 (Sec. II), Sec. IV.A Eq. db-dc, Sec. V.B, addendum.
-5. Bouhmadi-López, Brahma, Chen, Chen & Yeom 2019, Comment on "Quantum Transfiguration of Kruskal Black Holes", arXiv:1902.07874. **Not opened**; cited by [2].
+5. Bouhmadi-López, Brahma, Chen, Chen & Yeom 2019, "Asymptotic non-flatness of an effective black hole model based on loop quantum gravity", arXiv:1902.07874. **Not opened**; cited by [2].
