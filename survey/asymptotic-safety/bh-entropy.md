@@ -3,7 +3,7 @@
 - verdict: contested
 
 ## Basis
-Published work argues both that black hole entropy rules the approach out, and that it does not. Shomer argues that any quantum field theory's high-energy spectrum is that of a conformal field theory, while black holes dominate gravity's, so gravity is not a renormalisable field theory [1]. Proponents reply that the scaling argument or its entropy formula fails, or that its black hole dominance is unproven [2–4]. Separately, the area law has been recovered from a truncated effective action [5, 6]. The dispute is not settled; the proponents' own review calls it a tension needing more work [4].
+Published work argues both that black hole entropy rules the approach out, and that it does not. Shomer argues that any quantum field theory's high-energy spectrum is that of a conformal field theory, while black holes dominate gravity's, so gravity is not a renormalisable field theory [1]. Proponents reply that the scaling argument or its entropy formula fails, or that its black hole dominance is unproven [2, 4]; [3] bears on that assumption but counts no states. Separately, the area law has been recovered from a truncated effective action [5, 6]. The dispute is not settled; the proponents' own review calls it a tension needing more work [4].
 
 ## Sources
 1. Shomer 2007, "A pedagogical explanation for the non-renormalizability of gravity", arXiv:0709.3555v2. **Abstract and introduction opened.**
@@ -24,7 +24,7 @@ Published work argues both that black hole entropy rules the approach out, and t
 
 ## Disputes
 - **Scaling:** [2] says [1]'s entropy–energy relation ignores that the radius depends on mass, and finds conformal scaling in the limit of vanishing horizon area, which it identifies with the Cauchy (inner) horizon [2, Secs. IV E, VI].
-- **Dominance:** [3] finds that the argument for mandatory black hole formation fails, without showing that none forms: whether arbitrarily small regions can be probed "depends on the specific numerical values of the couplings" at the fixed point. For experiments far below the Planck length it argues a horizon still forms further out, from general relativity [3, Sec. I]. It assumes spherical symmetry and the hoop conjecture.
+- **Dominance:** [3] finds that the argument for mandatory black hole formation fails, without showing that none forms: whether arbitrarily small regions can be probed "depends on the specific numerical values of the couplings" at the fixed point. For experiments far below the Planck length it argues a horizon still forms further out, from general relativity [3, Sec. I]. It derives its own hoop inequality for spherical symmetry [3, Sec. II], assuming matter momentarily at rest, non-negative energy density and Λ = 0 (finding 7055, jaearl).
 - **Other replies:** [4] lists dimensional reduction and the unproved assumption of black hole dominance.
 - **Both sides:** [7] calls the semi-classical extrapolations of both highly problematic, and shows that a large class of dimensional-reduction scenarios makes the Bekenstein–Hawking entropy blow up.
 
