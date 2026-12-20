@@ -2022,6 +2022,11 @@
    "label": "Page's β and γ recomputed from the barrier transmission, and the target curve for other emitted species",
    "kind": "file"
   },
+  "file:problems/rotating-ringdown/partial/as-cubic-220.md": {
+   "path": "problems/rotating-ringdown/partial/as-cubic-220.md",
+   "label": "Asymptotic safety's predicted Riem³ coefficient gives a gravitational 220 shift to a/M = 0.7, but 99% of it is the logarithm and its sign depends on the regulator",
+   "kind": "file"
+  },
   "file:problems/rotating-ringdown/partial/axial-220-no-spin.md": {
    "path": "problems/rotating-ringdown/partial/axial-220-no-spin.md",
    "label": "The axial gravitational 220 tone on the two model metrics without spin: 11–13% larger shifts than the scalar, and the light ring 15% low",
@@ -6085,6 +6090,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:2303.07358": {
+   "label": "Horowitz, Kolanowski, Remmen & Santos 2023, \"Extremal Kerr black holes as amplifiers of new physics\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:2304.03819": {
    "label": "Das et al. 2023, \"Aspects of Everpresent $\\Lambda$ (I): A Fluctuating Cosmological Constant from Spacetime Discreteness\"",
    "kind": "paper",
@@ -6973,6 +6983,11 @@
    "kind": "paper",
    "opened": true,
    "note": "sources/notes/2611.09056.md"
+  },
+  "paper:2611.15795": {
+   "label": "Eichhorn, Fernandes & Koeder 2026, \"How to find regular black-hole islands in the swamp\"",
+   "kind": "paper",
+   "opened": true
   },
   "paper:2611.30337": {
    "label": "Devecioğlu & Park 2026, \"Rotating Black Holes from Scaling Transformations in Horava Gravity\"",
@@ -28709,6 +28724,46 @@
    "from": "file:problems/page-curve/partial/target-curve-by-emitted-species.md",
    "rel": "cites",
    "to": "paper:1301.4995"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/as-cubic-220.md",
+   "rel": "cites",
+   "to": "paper:1601.01800"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/as-cubic-220.md",
+   "rel": "cites",
+   "to": "paper:2303.07358"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/as-cubic-220.md",
+   "rel": "cites",
+   "to": "paper:2307.07431"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/as-cubic-220.md",
+   "rel": "cites",
+   "to": "paper:2312.03831"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/as-cubic-220.md",
+   "rel": "cites",
+   "to": "paper:2409.04517"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/as-cubic-220.md",
+   "rel": "cites",
+   "to": "paper:2509.07058"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/as-cubic-220.md",
+   "rel": "cites",
+   "to": "paper:2611.15795"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/as-cubic-220.md",
+   "rel": "refers",
+   "to": "attack:frg-two-loop-log/jaearl-1"
   },
   {
    "from": "file:problems/rotating-ringdown/partial/axial-220-no-spin.md",
