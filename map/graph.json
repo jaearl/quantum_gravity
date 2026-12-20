@@ -3989,7 +3989,7 @@
   "paper:1309.7273": {
    "label": "Contillo, Rechenberger & Saueressig 2013",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:1310.2174": {
    "label": "Riello 2013, \"Radiative corrections to the Lorentzian EPRL-FK spinfoam graviton\"",
@@ -4748,6 +4748,11 @@
   },
   "paper:1706.01486": {
    "label": "Bern, Edison, Kosower & Parra-Martinez 2017, \"Curvature-Squared Multiplets, Evanescent Effects and the U(1) Anomaly in N = 4 Supergravity\", Phys. Rev. D 96, 066",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1706.06809": {
+   "label": "Barvinsky, Blas, Herrero-Valea, Sibiryakov & Steinwachs 2017, \"Hořava gravity is asymptotically free (in 2+1 dimensions)\"",
    "kind": "paper",
    "opened": true
   },
@@ -18053,6 +18058,11 @@
   {
    "from": "cell:horava-lifshitz/one-loop-gravity",
    "rel": "cites",
+   "to": "paper:1706.06809"
+  },
+  {
+   "from": "cell:horava-lifshitz/one-loop-gravity",
+   "rel": "cites",
    "to": "paper:1805.10299"
   },
   {
@@ -18144,6 +18154,11 @@
    "from": "cell:horava-lifshitz/two-loop-divergence",
    "rel": "cites",
    "to": "paper:1512.02250"
+  },
+  {
+   "from": "cell:horava-lifshitz/two-loop-divergence",
+   "rel": "cites",
+   "to": "paper:1706.06809"
   },
   {
    "from": "cell:horava-lifshitz/two-loop-divergence",
