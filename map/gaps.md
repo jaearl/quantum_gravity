@@ -65,13 +65,13 @@ Weight: files that rest on the raising file, plus three for each test, file, req
 | 12 | 164 | kill | A non-perturbative effect (for instance in black-hole formation) in which χ appears as a state. | `proposals/quadratic-gravity-fakeon/proposal.md` (What would kill it) | - |
 | 13 | 164 | kill | Evidence that inflation was not driven by φ: prediction 1 then becomes a bound on nothing, and the framework has no number that differs from general relativi... | `proposals/quadratic-gravity-fakeon/proposal.md` (What would kill it) | - |
 | 14 | 164 | kill | Unitarity failing for Λ > 0 in a way the size of Λ does not suppress. | `proposals/quadratic-gravity-fakeon/proposal.md` (What would kill it) | - |
-| 15 | 97 | kill | A complex zero of the dressed propagator that is a state (the open half of [5]; attack tasks on the notes). | `proposals/entire-form-factor-gravity/proposal.md` (What would kill it) | - |
-| 16 | 97 | kill | The continuation from Euclidean momenta failing to give unitary amplitudes in gravity. | `proposals/entire-form-factor-gravity/proposal.md` (What would kill it) | - |
-| 17 | 97 | kill | A measured monotonic or Yukawa-type departure from the inverse-square law. | `proposals/entire-form-factor-gravity/proposal.md` (What would kill it) | - |
-| 18 | 97 | kill | A demonstration that nothing can fix H, or a consistency condition forcing F₃ ≠ 0 or the exponential class. | `proposals/entire-form-factor-gravity/proposal.md` (What would kill it) | - |
-| 19 | 97 | kill | Acausal effects at 1/M in conflict with a measurement. | `proposals/entire-form-factor-gravity/proposal.md` (What would kill it) | - |
-| 20 | 97 | kill | The C² counterterm of matter loops entering otherwise than assumed in form-factor-matter-loops, in a way that gives this class a real pole. | `proposals/entire-form-factor-gravity/proposal.md` (What would kill it) | - |
-| 21 | 97 | kill | Non-linear solutions with horizons below the threshold. | `proposals/entire-form-factor-gravity/proposal.md` (What would kill it) | - |
+| 15 | 98 | kill | A complex zero of the dressed propagator that is a state (the open half of [5]; attack tasks on the notes). | `proposals/entire-form-factor-gravity/proposal.md` (What would kill it) | - |
+| 16 | 98 | kill | The continuation from Euclidean momenta failing to give unitary amplitudes in gravity. | `proposals/entire-form-factor-gravity/proposal.md` (What would kill it) | - |
+| 17 | 98 | kill | A measured monotonic or Yukawa-type departure from the inverse-square law. | `proposals/entire-form-factor-gravity/proposal.md` (What would kill it) | - |
+| 18 | 98 | kill | A demonstration that nothing can fix H, or a consistency condition forcing F₃ ≠ 0 or the exponential class. | `proposals/entire-form-factor-gravity/proposal.md` (What would kill it) | - |
+| 19 | 98 | kill | Acausal effects at 1/M in conflict with a measurement. | `proposals/entire-form-factor-gravity/proposal.md` (What would kill it) | - |
+| 20 | 98 | kill | The C² counterterm of matter loops entering otherwise than assumed in form-factor-matter-loops, in a way that gives this class a real pole. | `proposals/entire-form-factor-gravity/proposal.md` (What would kill it) | - |
+| 21 | 98 | kill | Non-linear solutions with horizons below the threshold. | `proposals/entire-form-factor-gravity/proposal.md` (What would kill it) | - |
 | 22 | 83 | kill | The fixed point failing to exist with Standard Model matter in larger truncations. | `proposals/fixed-point-standard-model/proposal.md` (What would kill it) | - |
 | 23 | 83 | kill | A reliable computation giving a_λ < 0 or a_h > 0. | `proposals/fixed-point-standard-model/proposal.md` (What would kill it) | - |
 | 24 | 83 | kill | m_t and m_H known well enough that λ(k_tr) ≈ 0 is excluded beyond the theory error: with F5, m_t above 173.1 GeV at a theory error of 1.1 GeV is 2σ. | `proposals/fixed-point-standard-model/proposal.md` (What would kill it) | - |

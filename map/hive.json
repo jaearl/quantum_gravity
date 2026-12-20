@@ -31443,6 +31443,11 @@
    "to": "development:zero-action-gravity/riem-box-riem"
   },
   {
+   "from": "file:problems/two-loop-divergence/partial/causality-limits-nonlocal-r3.md",
+   "rel": "refers",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
    "from": "file:problems/two-loop-divergence/partial/cdt-volume-data-blind-to-r3.md",
    "rel": "cites",
    "to": "paper:0712.2485"
