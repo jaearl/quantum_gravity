@@ -1922,6 +1922,11 @@
    "label": "The quantum 1/r³ term for two half-BPS black holes in N = 8 supergravity",
    "kind": "file"
   },
+  "file:problems/newton-41/partial/spinfoam-nlo-not-universal.md": {
+   "path": "problems/newton-41/partial/spinfoam-nlo-not-universal.md",
+   "label": "The one-simplex spin-foam \"one-loop\" term: computed, negative in all five published cases, and not a prediction",
+   "kind": "file"
+  },
   "file:problems/newton-41/partial/target-with-massless-matter.md": {
    "path": "problems/newton-41/partial/target-with-massless-matter.md",
    "label": "The number to reproduce depends on the massless fields in the loop",
@@ -2917,6 +2922,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:0710.0617": {
+   "label": "Christensen, Livine & Speziale 2007, \"Numerical evidence of regularized correlations in spin foam gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:0710.1675": {
    "label": "Sorkin 2007, \"Is the cosmological 'constant' a nonlocal quantum residue of discreteness of the causal set type?\"",
    "kind": "paper",
@@ -3509,6 +3519,11 @@
   },
   "paper:1101.4049": {
    "label": "Bianchi, Krajewski, Rovelli & Vidotto 2011, \"Cosmological constant in spinfoam cosmology\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1102.3130": {
+   "label": "Dupuis & Livine 2011, \"Boundary State Stability under Spinfoam Evolution for the Quantum 4-Simplex\"",
    "kind": "paper",
    "opened": true
   },
@@ -5496,6 +5511,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:2007.01998": {
+   "label": "Han, Huang, Liu & Qu 2020, \"Numerical computations of next-to-leading order corrections in spinfoam large-j asymptotics\"",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:2007.04396": {
    "label": "Draper, Knorr, Ripken & Saueressig 2020, \"Graviton-Mediated Scattering Amplitudes from the Quantum Effective Action\"",
    "kind": "paper",
@@ -7062,9 +7082,9 @@
    "opened": true
   },
   "paper:gr-qc/0604044": {
-   "label": "Bianchi, Modesto, Rovelli & Speziale 2006",
+   "label": "Bianchi, Modesto, Rovelli & Speziale 2006, \"Graviton propagator in loop quantum gravity\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:gr-qc/0605006": {
    "label": "Bombelli, Henson & Sorkin 2006, \"Discreteness without symmetry breaking: a theorem\"",
@@ -28202,6 +28222,36 @@
   },
   {
    "from": "file:problems/newton-41/partial/n8-bps-quantum-term.md",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
+  },
+  {
+   "from": "file:problems/newton-41/partial/spinfoam-nlo-not-universal.md",
+   "rel": "cites",
+   "to": "paper:0710.0617"
+  },
+  {
+   "from": "file:problems/newton-41/partial/spinfoam-nlo-not-universal.md",
+   "rel": "cites",
+   "to": "paper:0908.4476"
+  },
+  {
+   "from": "file:problems/newton-41/partial/spinfoam-nlo-not-universal.md",
+   "rel": "cites",
+   "to": "paper:1102.3130"
+  },
+  {
+   "from": "file:problems/newton-41/partial/spinfoam-nlo-not-universal.md",
+   "rel": "cites",
+   "to": "paper:2007.01998"
+  },
+  {
+   "from": "file:problems/newton-41/partial/spinfoam-nlo-not-universal.md",
+   "rel": "cites",
+   "to": "paper:gr-qc/0604044"
+  },
+  {
+   "from": "file:problems/newton-41/partial/spinfoam-nlo-not-universal.md",
    "rel": "uses",
    "to": "number:newton-quantum-coefficient"
   },
