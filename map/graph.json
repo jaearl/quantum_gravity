@@ -1607,6 +1607,11 @@
    "label": "The binding-energy method tests the 1/r law only through a mass exponent: what the 1996 table shows and what the 2021 exponent constrains",
    "kind": "file"
   },
+  "file:problems/cdt-two-mass-force/partial/cost-of-the-line-correlator.md": {
+   "path": "problems/cdt-two-mass-force/partial/cost-of-the-line-correlator.md",
+   "label": "What the two-line force measurement costs: noise, probe mass and time extent",
+   "kind": "file"
+  },
   "file:problems/cdt-two-mass-force/partial/eight-ising-spins-in-2d-cdt.md": {
    "path": "problems/cdt-two-mass-force/partial/eight-ising-spins-in-2d-cdt.md",
    "label": "Eight Ising spins on two-dimensional causal triangulations: the source behind the d_H = 3 citation, and what it measured",
@@ -4956,6 +4961,11 @@
    "label": "Pagani & Reuter 2018",
    "kind": "paper",
    "opened": false
+  },
+  "paper:1804.03846": {
+   "label": "B. Knorr & F. Saueressig 2018",
+   "kind": "paper",
+   "opened": true
   },
   "paper:1804.09311": {
    "label": "Z. Bern, J. J. Carrasco, W.-M. Chen, A. Edison, H. Johansson, J. Parra-Martinez, R. Roiban and M. Zeng, \"Ultraviolet Properties of N = 8 Supergravity at Five Lo",
@@ -26334,6 +26344,31 @@
    "from": "file:problems/cdt-two-mass-force/partial/binding-method-tests-an-exponent.md",
    "rel": "cites",
    "to": "paper:hep-lat/9604023"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/cost-of-the-line-correlator.md",
+   "rel": "cites",
+   "to": "paper:0807.4481"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/cost-of-the-line-correlator.md",
+   "rel": "cites",
+   "to": "paper:1804.03846"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/cost-of-the-line-correlator.md",
+   "rel": "cites",
+   "to": "paper:2504.11047"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/cost-of-the-line-correlator.md",
+   "rel": "cites",
+   "to": "paper:hep-th/9406163"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/cost-of-the-line-correlator.md",
+   "rel": "refers",
+   "to": "proposal:cdt-spherical-force"
   },
   {
    "from": "file:problems/cdt-two-mass-force/partial/eight-ising-spins-in-2d-cdt.md",
