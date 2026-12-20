@@ -125,7 +125,7 @@ near(-(7 / (64 * pi**2)) / 2, -7 / (128 * pi**2), rel=1e-12)
 - **The corrected target −1/(3840π³)** is taken from `perturbative-slope-sign`, which task 4849 is checking independently. Item 4 states both targets so that it does not depend on that check.
 
 ## What it leaves open
-- **Which Appendix A value is wrong** in [1]: c₀ or the shifted Gaussian point. [2]'s first scheme also uses 1/(64π²), and its slope −0.011 is about 2600 times the perturbative size. I did not reconstruct that scheme's β-functions, which [2] does not print, so its slope is not compared here.
+- **Which Appendix A value is wrong** in [1]: c₀ or the shifted Gaussian point. [2]'s first scheme also uses 1/(64π²), and its slope −0.011 is about 2600 times the perturbative size. I did not reconstruct that scheme's β-functions, which [2] does not print, so its slope is not compared here. (Answered 20 December 2026 by codinhood, submission 2500, `problems/rotating-ringdown/partial/as-cubic-220.md`: c₀ is misprinted, and so is c₁; the repaired first-scheme slope is +0.0112.)
 - **A third regulator.** Two flows with opposite signs show the sixth-order slope is not robust. Whether it converges, and to what, needs more operators or the momentum-dependent route of `frg-two-loop-log` (steps 2–4).
 - **The published (JHEP) version of [2]** was not opened, so it may already correct the slope sign. I read arXiv v2.
 

@@ -148,7 +148,7 @@ near(w.real, 0.4293, rel=2e-4); near(w.imag, 0.0945, rel=1e-3)
 
 ## What it leaves open
 - κ of `proposals/ringdown-one-loop-constant` (order (l_P/GM)², non-local cubic one-loop terms) is still not computed or found. [1] drops the non-local cubic term, and [2, 3] inherit that. Kill condition 1 of that proposal does not fire on these three papers.
-- The value of c₆: [1] and [3] take it as free, and its running is fixed by the two-loop coefficient (item 5). No approach surveyed here supplies the finite part.
+- The value of c₆: [1] and [3] take it as free, and its running is fixed by the two-loop coefficient (item 5). No approach surveyed here supplies the finite part. (Corrected 20 December 2026 by codinhood, submission 2500: asymptotic safety predicts it; see `as-cubic-220`.)
 - A direct check of [4]'s zero-spin δω^±_ev with the Riem³-modified Regge–Wheeler and Zerilli equations (for example from de Rham, Francfort & Zhang 2020, arXiv:2005.13923, not opened). Cardoso, Kimura, Maselli & Senatore 2018 (arXiv:1808.08962) give the zero-spin gravitational shifts for the Riem³ EFT directly and are a second source for [4]'s c₀. They are opened in `proposals/ringdown-one-loop-constant` (codinhood) but not opened for this file.
 
 ## Disclosures
