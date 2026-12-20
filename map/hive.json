@@ -2342,6 +2342,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/page-curve/partial/noncommutative-island-remnant-limit.md",
+   "path": "problems/page-curve/partial/noncommutative-island-remnant-limit.md",
+   "label": "Non-commutative geometry's island Page curve: the remnant plateau holds on exact extremization, but the printed island entropy diverges there",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/page-curve/partial/page-2013-target-curve.md",
    "path": "problems/page-curve/partial/page-2013-target-curve.md",
    "label": "The curve a flat-space derivation has to reproduce: Page's 2013 numbers and what they assume",
@@ -30888,6 +30894,26 @@
    "from": "file:problems/page-curve/partial/matter-only-algebra-curve.md",
    "rel": "cites",
    "to": "paper:2602.06543"
+  },
+  {
+   "from": "file:problems/page-curve/partial/noncommutative-island-remnant-limit.md",
+   "rel": "cites",
+   "to": "paper:2004.05863"
+  },
+  {
+   "from": "file:problems/page-curve/partial/noncommutative-island-remnant-limit.md",
+   "rel": "cites",
+   "to": "paper:2505.09157"
+  },
+  {
+   "from": "file:problems/page-curve/partial/noncommutative-island-remnant-limit.md",
+   "rel": "cites",
+   "to": "paper:gr-qc/0510112"
+  },
+  {
+   "from": "file:problems/page-curve/partial/noncommutative-island-remnant-limit.md",
+   "rel": "refers",
+   "to": "cell:non-commutative-geometry/bh-unitarity"
   },
   {
    "from": "file:problems/page-curve/partial/page-2013-target-curve.md",
