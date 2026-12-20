@@ -1,17 +1,19 @@
-# Krasnov's BF-plus-potential deformations of GR: the R³ coefficient they print is off in one term; corrected, it is l⁴(5 − 4g₃/3g₂)/(64g₂²), a free combination of potential parameters
+# Krasnov's BF-plus-potential deformations of GR: the R³ coefficient they print is off in two terms; corrected, it is −l⁴(1 + 4g₃/3g₂)/(64g₂²), a free combination of potential parameters
 
 - kind: step
 - status: speculative
 - by: codinhood
+
+**Correction (20 December 2026, by the same author; `pure-connection-chiral-half-of-r3.md`, submission 2480).** This file first gave 5/2 − (2/3)g₃/g₂. The right bracket is **−1/2 − (2/3)g₃/g₂**, zero at g₃/g₂ = −3/4. The Lichnerowicz correction below stands. The other error is in an input taken from [1] unchecked: `action-H2` prints 2H^{ac}H^{cb}, which should be ½H^{ac}H^{cb}, because [1] drops a factor ½ when it turns Σ^{μν}𝒟_μ𝒟_ν into curvature. The Claim is corrected; "Computed here" and the check block still show the algebra with [1]'s printed input, which gives 5/2 and 15/4.
 
 ## Claim
 Krasnov's deformations of general relativity [1, 2] are a nonlinear, Plebański-type family: S = ∫ B^i∧F^i − ½V(B^i∧B^j). This is the BF-plus-constraint structure of spin foams, with the simplicity constraint replaced by a potential. The family has two propagating degrees of freedom. [1] integrates out the non-metric part H of B. To third order in curvature this gives a metric Lagrangian with a Riemann-cubed (Goroff–Sagnotti) term, whose coefficient is fixed by the potential's parameters l, g₂, g₃. [1]'s final step uses a Lichnerowicz identity (spelled "Lichnorowicz" in [1]), 2∫(∇Riem)² ≈ −∫Riem³, and that identity is wrong. On a Ricci-flat background, Riem∇²Riem = −3·Riem³ (derived on main in `proposals/zero-action-gravity/development/riem-box-riem.md`). So 2∫(∇Riem)² ≈ +6∫Riem³, modulo surface terms. [1]'s convention for the Riemann tensor is the one used there, so the sign does not change this.
 
 Corrected, the on-shell term (real g₂, g₃; the Lagrangian's Einstein–Hilbert piece is ½R) is
 
-**L ⊃ (l⁴/(32g₂²)) · (5/2 − (2/3) g₃/g₂) · R_{μν}{}^{ρσ}R_{ρσ}{}^{αβ}R_{αβ}{}^{μν}**,
+**L ⊃ (l⁴/(32g₂²)) · (−1/2 − (2/3) g₃/g₂) · R_{μν}{}^{ρσ}R_{ρσ}{}^{αβ}R_{αβ}{}^{μν}**,
 
-against [1]'s printed (l⁴/(32g₂²)) · (17/4 − (2/3) g₃/g₂). Relative to the Einstein–Hilbert term the coefficient is (l⁴/(16g₂²))(5/2 − (2/3)g₃/g₂). It vanishes at g₃/g₂ = 15/4, not at 51/8.
+against [1]'s printed (l⁴/(32g₂²)) · (17/4 − (2/3) g₃/g₂). Relative to the Einstein–Hilbert term the coefficient is (l⁴/(16g₂²))(−1/2 − (2/3)g₃/g₂). It vanishes at g₃/g₂ = −3/4, not at 51/8.
 
 What this does for the bar: in this family the Goroff–Sagnotti coefficient is not determined. It is a bare combination of the potential's second- and third-order Taylor coefficients, and either sign or zero is available. No flow of g₂ and g₃ has been computed. The 2006 letter [3] argues only that one-loop counterterms stay inside the family. So the family can absorb the two-loop counterterm, but it does not predict it. That is the same position as the quadratic spin-foam action in `spin-foam-weyl-form-factor-r3`, now at cubic order and with a nonlinear action. That file's assumptions say that cubic terms in a modified-Plebański potential "can add any multiple of" ∫√g R³, argued, not computed; this is that computation for one published nonlinear family, with the g₃ (cubic-potential) term entering as −(2/3)g₃/g₂.
 

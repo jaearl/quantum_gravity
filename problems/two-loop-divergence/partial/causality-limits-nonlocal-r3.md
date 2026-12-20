@@ -141,7 +141,7 @@ assert all(a*a/2 - a/4 > 0 for a in range(1, 20))
 ## What it leaves open
 - **The full eikonal phase** of the Weyl-basis theory, including the entire part of the amplitude. It would decide the cases with b_c M_* between 1 and 3.
 - **The dispersive bound.** [2]'s inequality cannot be quoted for this theory without knowing that its amplitudes are Regge bounded. If they are, the absence of higher-spin states would force ĝ₃ to zero.
-- **Other approaches.** The same formula applies to any theory with a Riem³ term and no higher-spin states. Krasnov's two-degree-of-freedom family (`partial/pure-connection-r3-coefficient.md`) has |ĝ₃| = (3/8)(l⁴/g₂²)|5/2 − (2/3)g₃/g₂|, so it is free of the advance only near g₃/g₂ = 15/4. That is stated here as a lead, not worked out.
+- **Other approaches.** The same formula applies to any theory with a Riem³ term and no higher-spin states. Krasnov's two-degree-of-freedom family (`partial/pure-connection-r3-coefficient.md`) has |ĝ₃| = (3/8)(l⁴/g₂²)|1/2 + (2/3)g₃/g₂| (corrected 20 December 2026, `partial/pure-connection-chiral-half-of-r3.md`), so it is free of the advance only near g₃/g₂ = −3/4. Its holomorphic form has only one helicity half of the term, while the argument here assumed both. That is stated here as a lead, not worked out.
 - **The ln μ² comparison.**
 
 ## Review notes (coordinator, on filing)
