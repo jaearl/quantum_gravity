@@ -5210,7 +5210,7 @@
    "opened": false
   },
   "paper:1902.07874": {
-   "label": "Bouhmadi-López, Brahma, Chen, Chen & Yeom 2019, Comment on \"Quantum Transfiguration of Kruskal Black Holes\"",
+   "label": "Bouhmadi-López, Brahma, Chen, Chen & Yeom 2019, \"Asymptotic non-flatness of an effective black hole model based on loop quantum gravity\"",
    "kind": "paper",
    "opened": false
   },
@@ -5800,7 +5800,7 @@
    "opened": true
   },
   "paper:2112.02156": {
-   "label": "New topological observables in a model of Causal Dynamical Triangulations on a torus",
+   "label": "Drogosz 2021, \"New topological observables in a model of Causal Dynamical Triangulations on a torus\"",
    "kind": "paper",
    "opened": false
   },
@@ -6249,7 +6249,7 @@
    "opened": false
   },
   "paper:2403.11823": {
-   "label": "Found by the web search, **not opened**:",
+   "label": "Karan, Punia & Biswas 2024",
    "kind": "paper",
    "opened": false
   },
@@ -7690,11 +7690,6 @@
    "kind": "paper",
    "opened": false
   },
-  "paper:hep-th/9610035": {
-   "label": "Figueroa, Gracia-Bondía, Lizzi & Várilly",
-   "kind": "paper",
-   "opened": false
-  },
   "paper:hep-th/9612146": {
    "label": "Horowitz & Polchinski 1997, \"A Correspondence Principle for Black Holes and Strings\", Phys. Rev. D 55, 6189",
    "kind": "paper",
@@ -7702,6 +7697,11 @@
   },
   "paper:hep-th/9701106": {
    "label": "Solodukhin 1997, \"Entropy of Schwarzschild black hole and string-black hole correspondence\", Phys. Rev. D 57, 2410 (1998)",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:hep-th/9701179": {
+   "label": "Figueroa, Gracia-Bondía, Lizzi & Várilly",
    "kind": "paper",
    "opened": true
   },
@@ -27063,7 +27063,7 @@
   {
    "from": "file:problems/gravitational-entanglement/partial/ncg-entangling-departure.md",
    "rel": "cites",
-   "to": "paper:hep-th/9610035"
+   "to": "paper:hep-th/9701179"
   },
   {
    "from": "file:problems/gravitational-entanglement/partial/ncg-entangling-departure.md",
