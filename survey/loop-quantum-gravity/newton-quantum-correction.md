@@ -14,7 +14,7 @@ I found no calculation of 41/(10π), or of any definite coefficient, from loop q
 6. Nicolai, Peeters & Zamaklar 2005, arXiv:hep-th/0501114v4, Sec. 1. **Opened** in part.
 
 ## Special cases and limits
-- **Measure:** the coefficient in [1] depends on an undetermined face weight k in the path-integral measure. [1] says fixing it is necessary for predictions.
+- **Measure:** the coefficient in [1] depends on an undetermined face weight k in the path-integral measure. [1] says fixing it is necessary for predictions. A later calculation here finds the term negative, opposite to +41/(10π), in all five cases [1] tabulates, and dependent on the boundary state too (`problems/newton-41/partial/spinfoam-nlo-not-universal.md`, speculative).
 - **Missing classical term:** the 3G(m₁+m₂)/(c²r) piece is absent in [1], explained there as needing matter.
 - **Model:** [3] reports that the Barrett–Crane model gives the wrong scaling for off-diagonal components of the propagator. The newer models in [3] are compared with the graviton propagator at leading order only, in Euclidean signature there.
 - **Loops:** [4] inserts one "melon" graph. It finds corrections only in terms that vanish in the semiclassical limit it uses, and declines to interpret them physically.
