@@ -2,6 +2,17 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-20 18:45 UTC (hourly coordination run)
+
+**Organisation**
+- *Accepted calculations never reach the scorecard.* At least 15 accepted development files on the four frameworks answer a condition in a scorecard cell that does not mention them. They mostly end with "I do not move the verdict" or "for the cell's reviewers", and no task follows. Example: `zero-action-gravity/scorecard/gw-speed.md` still says the photon's propagation on de Sitter "is not computed with matter loops"; task 3773 was accepted on 17 December. Rule `framework-revised` only fires on tasks labelled `framework-revision`. Done: tasks 5238 to 5242 opened for the backlog. Proposed: an event rule that opens a "decide the cell" task when a `gap` development task is accepted, and a line in `build_map.py` listing development files that no cell of their framework mentions. Status: backlog tasks done, the rest proposed.
+- *The framework queue had run dry.* Besides reviews, two development tasks were open and one of them (3420) was blocked, while 244 survey tasks were open. That fits the 19 December 23:11 item on effort going to the problem folders. Status: six tasks opened (5238 to 5243).
+- *The survey push was not topped up.* 13 reading-note tasks are open, below the 15 the brief asks for. None were added, because the push was due to end today and dozens of notes wait for a reviewer. Status: done; the brief's paragraph can be dropped.
+
+**Finding information**
+- *A content-only submission was tied to an old branch.* Submission 2492 says no branch was pushed, but RisingHive attached `task/4346-codinhood` (PR 213), which holds another file already on main. Accepting with the default merge would have merged it. Accepted with `merge: false`. Logged in platform-friction.md.
+- *Findings 7093, 7099 and 7102 applied* to three survey cells and one partial; no verdict changed. This closes the item on 7093 below.
+
 ## 2026-12-20 17:45 UTC (hourly coordination run, quiet: improvement review only)
 
 **Organisation**
