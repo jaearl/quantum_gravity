@@ -2348,6 +2348,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/page-curve/partial/spinning-hole-target-curve.md",
+   "path": "problems/page-curve/partial/spinning-hole-target-curve.md",
+   "label": "Page's target curve for a spinning hole: photons and gravitons with Kerr grey-body factors",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/page-curve/partial/target-curve-by-emitted-species.md",
    "path": "problems/page-curve/partial/target-curve-by-emitted-species.md",
    "label": "Page's β and γ recomputed from the barrier transmission, and the target curve for other emitted species",
@@ -2519,6 +2525,12 @@
    "id": "file:problems/two-loop-divergence/partial/causal-set-riemann-cube-operator.md",
    "path": "problems/two-loop-divergence/partial/causal-set-riemann-cube-operator.md",
    "label": "Causal sets: Madsen's Riemann reconstruction gives a Goroff–Sagnotti density from counts, but its coefficient is put in by hand",
+   "kind": "file"
+  },
+  {
+   "id": "file:problems/two-loop-divergence/partial/causality-limits-nonlocal-r3.md",
+   "path": "problems/two-loop-divergence/partial/causality-limits-nonlocal-r3.md",
+   "label": "Causality limits the R³ coefficient of non-local gravity: any form factor with W ≠ 0 gives a graviton time advance, including a class a 2018 paper calls safe",
    "kind": "file"
   },
   {
@@ -5860,6 +5872,12 @@
    "opened": true
   },
   {
+   "id": "paper:1803.08748",
+   "label": "Giaccari & Modesto 2018, \"Causality in Nonlocal Gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1803.08827",
    "label": "Briscese & Modesto 2018",
    "kind": "paper",
@@ -6301,6 +6319,12 @@
   {
    "id": "paper:1911.10108",
    "label": "Accettulli Huber, Brandhuber, De Angelis & Travaglini 2019, \"A note on the absence of R² corrections to Newton's potential\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:1912.13474",
+   "label": "Nian 2019, \"Kerr Black Hole Evaporation and Page Curve\"",
    "kind": "paper",
    "opened": true
   },
@@ -6838,6 +6862,12 @@
    "opened": true
   },
   {
+   "id": "paper:2201.06602",
+   "label": "Caron-Huot, Li, Parra-Martinez & Simmons-Duffin 2022, \"Causality constraints on corrections to Einstein gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:2202.02773",
    "label": "LiteBIRD Collaboration 2022, \"Probing Cosmic Inflation with the LiteBIRD Cosmic Microwave Background Polarization Survey\"",
    "kind": "paper",
@@ -7286,6 +7316,12 @@
    "note": "sources/notes/2312.13935.md"
   },
   {
+   "id": "paper:2312.14287",
+   "label": "Nian 2023",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:2401.05524",
    "label": "",
    "kind": "paper",
@@ -7425,6 +7461,12 @@
    "opened": true
   },
   {
+   "id": "paper:2406.13949",
+   "label": "Wang & Li 2024, \"Entanglement island and Page curve of Hawking radiation in rotating Kerr black holes\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:2407.03395",
    "label": "Moradi, Yazdi & Zilhão 2024",
    "kind": "paper",
@@ -7534,6 +7576,12 @@
    "opened": false
   },
   {
+   "id": "paper:2502.04430",
+   "label": "Perez-Gonzalez 2025, \"Page Time of Primordial Black Holes in the Standard Model and Beyond\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:2502.12290",
    "label": "Basile, Knorr, Platania & Schiffer 2026",
    "kind": "paper",
@@ -7632,6 +7680,12 @@
   {
    "id": "paper:2506.10847",
    "label": "Casadio, Noberto Souza & da Rocha 2025, \"Quantum gravitational corrections at third-order curvature, acoustic analog black holes and their quasinormal modes\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:2506.14889",
+   "label": "Alexander, Bernardo & Yunes 2025, \"Can weak-gravity, causality-violation arguments constrain modified gravity?\"",
    "kind": "paper",
    "opened": true
   },
@@ -7829,7 +7883,7 @@
   },
   {
    "id": "paper:2512.18006",
-   "label": "Koshelev, Melichev & Rachwał, \"Cancellation of UV divergences in ghost-free infinite derivative gravity\"",
+   "label": "Repository: `partial/nonlocal-gravity-r3-from-riemann-form-factor.md` (by codinhood; source of y, W and the finite point, from",
    "kind": "paper",
    "opened": true
   },
@@ -30559,6 +30613,31 @@
    "to": "paper:2004.05863"
   },
   {
+   "from": "file:problems/page-curve/partial/spinning-hole-target-curve.md",
+   "rel": "cites",
+   "to": "paper:1301.4995"
+  },
+  {
+   "from": "file:problems/page-curve/partial/spinning-hole-target-curve.md",
+   "rel": "cites",
+   "to": "paper:1912.13474"
+  },
+  {
+   "from": "file:problems/page-curve/partial/spinning-hole-target-curve.md",
+   "rel": "cites",
+   "to": "paper:2312.14287"
+  },
+  {
+   "from": "file:problems/page-curve/partial/spinning-hole-target-curve.md",
+   "rel": "cites",
+   "to": "paper:2406.13949"
+  },
+  {
+   "from": "file:problems/page-curve/partial/spinning-hole-target-curve.md",
+   "rel": "cites",
+   "to": "paper:2502.04430"
+  },
+  {
    "from": "file:problems/page-curve/partial/target-curve-by-emitted-species.md",
    "rel": "cites",
    "to": "paper:1301.4995"
@@ -31332,6 +31411,36 @@
    "from": "file:problems/two-loop-divergence/partial/causal-set-riemann-cube-operator.md",
    "rel": "refers",
    "to": "test:two-loop-divergence"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/causality-limits-nonlocal-r3.md",
+   "rel": "cites",
+   "to": "paper:1407.5597"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/causality-limits-nonlocal-r3.md",
+   "rel": "cites",
+   "to": "paper:1803.08748"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/causality-limits-nonlocal-r3.md",
+   "rel": "cites",
+   "to": "paper:2201.06602"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/causality-limits-nonlocal-r3.md",
+   "rel": "cites",
+   "to": "paper:2506.14889"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/causality-limits-nonlocal-r3.md",
+   "rel": "cites",
+   "to": "paper:2512.18006"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/causality-limits-nonlocal-r3.md",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/riem-box-riem"
   },
   {
    "from": "file:problems/two-loop-divergence/partial/cdt-volume-data-blind-to-r3.md",

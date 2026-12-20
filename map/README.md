@@ -13,7 +13,7 @@ python scripts/trace.py proposals/zero-action-gravity/proposal.md
 python scripts/trace.py number:zag-metric-loop-g
 ```
 
-Counts: 8 approach, 51 attack, 144 cell, 68 development, 148 file, 73 note, 13 number, 949 paper, 31 proposal, 7 qg, 591 question, 11 requirement, 71 scorecard, 19 synthesis, 19 test; 5689 links.
+Counts: 8 approach, 51 attack, 144 cell, 68 development, 150 file, 73 note, 13 number, 956 paper, 31 proposal, 7 qg, 591 question, 11 requirement, 71 scorecard, 19 synthesis, 19 test; 5700 links.
 
 ## Numbers
 
@@ -54,6 +54,7 @@ Papers by the number of files that cite them. A challenge to one of these reache
 | arXiv:0904.0453, Jenkins 2009, "Constraints on emergent gravity" | 12 | `sources/notes/0904.0453.md` |
 | arXiv:2005.10293, Anselmi, Bianchi & Piva 2020, "Predictions of quantum gravity in inflationary cosmology: effects of the Weyl-squared term" | 12 | - |
 | arXiv:2606.21522, Eichhorn 2026, "Asymptotically safe quantum gravity and its phenomenology -- a review" | 12 | `sources/notes/2606.21522.md` |
+| arXiv:1301.4995, D. N. Page 2013, "Time Dependence of Hawking Radiation Entropy", JCAP 09 (2013) 028 | 11 | - |
 | arXiv:1403.1622, Aslanbeigi, Saravani & Sorkin 2014, "Generalized Causal Set d'Alembertians", JHEP 06 (2014) 024 | 11 | `sources/notes/1403.1622.md` |
 | arXiv:1403.4226, Salvio & Strumia 2014, "Agravity", JHEP 06 (2014) 080 | 11 | `sources/notes/1403.4226.md` |
 | arXiv:1711.08845, Emir Gümrükçüoğlu, Saravani & Sotiriou 2018, "Hořava Gravity after GW170817", Phys. Rev. D 97, 024032 | 11 | `sources/notes/1711.08845.md` |
@@ -62,7 +63,6 @@ Papers by the number of files that cite them. A challenge to one of these reache
 | arXiv:2102.04492, Dai, Laiho, Schiffer & Unmuth-Yockey 2021, "Newtonian Binding from Lattice Quantum Gravity" | 11 | `sources/notes/2102.04492.md` |
 | arXiv:2404.11670, Homšak & Veroni 2024, "Boltzmannian state counting for black hole entropy in Causal Set Theory" | 11 | `sources/notes/2404.11670.md` |
 | arXiv:hep-th/0211072, Bjerrum-Bohr, Donoghue & Holstein 2003, "Quantum Gravitational Corrections to the Nonrelativistic Scattering Potential of Two Masses", Phys. Rev. D 67, 084033 | 11 | `sources/notes/hep-th_0211072.md` |
-| arXiv:hep-th/0303185, Smolin 2003, "How far are we from the quantum theory of gravity?" | 11 | `sources/notes/hep-th_0303185.md` |
 
 ## Frameworks
 
