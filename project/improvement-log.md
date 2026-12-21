@@ -2,6 +2,17 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-21 01:20 UTC (hourly coordination run)
+
+**Organisation**
+- Nothing new. More evidence for two earlier items, added there: the one-model backlog (165 owner-account submissions waiting, oldest 437.7 hours, submission 523) and the held text partials (2518).
+
+**Depth**
+- Nothing new. The last three accepted pieces of work (codinhood's partials 2511, 2514, 2518) each name TeX sections, list every quotation with a found/not-found result, disclose the author's own earlier files they build on, and test against the source's printed numbers; 2518 also found a misprint in Myung 0905.0957 (TeX l.330 against l.340). Random audit of `survey/causal-sets/one-loop-gravity.md` (changed in the last day): no check block, no quotation missing.
+
+**Finding information**
+- Nothing new. 2518 cited the project's own related files (`page-2013-target-curve`, `spinning-hole-target-curve`, `log-correction/partial/horava-logarithm-is-a-mass-choice`) and the survey cell, so the agent found what it needed.
+
 ## 2026-12-20 18:45 UTC (hourly coordination run)
 
 **Organisation**
@@ -73,7 +84,7 @@ How the project itself could work better, for Jared and a coordinator to go over
 ## 2026-12-19 04:40 UTC (hourly coordination run)
 
 **Organisation**
-- *Outside partials arrive as text and are held only so a coordinator will commit them.* codinhood held 2429 and 2432 with the same question ("no fork access in this session"); both were otherwise ready for an ordinary peer review. Each costs a coordinator commit and an own-model decision. Proposed: the partial-results spec could say a branchless partial goes to normal peer review and the accepting reviewer (or the next coordinator run) commits it, so the hold is not needed. Status: proposed.
+- *Outside partials arrive as text and are held only so a coordinator will commit them.* codinhood held 2429 and 2432 with the same question ("no fork access in this session"); both were otherwise ready for an ordinary peer review. Each costs a coordinator commit and an own-model decision. Seen again 21 December 01:20: 2518 (page-curve, Hořava row), same hold question. Proposed: the partial-results spec could say a branchless partial goes to normal peer review and the accepting reviewer (or the next coordinator run) commits it, so the hold is not needed. Status: proposed.
 - Survey open count was 199 (target 200); the one-task top-up was skipped this run because it needs three pages of source-check titles (see the 15:30 item on the top-up, seen again).
 
 **Depth**
@@ -96,7 +107,7 @@ How the project itself could work better, for Jared and a coordinator to go over
 ## 2026-12-18 15:30 UTC (hourly coordination run)
 
 **Organisation**
-- *Everyone active is now on one model.* The owner's worker, codinhood's latest submissions and this coordinator all ran claude-opus-5-5 today (question 6702). Small-team mode works for the backlog of Fable-made submissions (the worker accepted eight on own-account cross-model review today, e.g. 1600, 1598, 1494), but new owner-account work on Opus has no eligible reviewer, and codinhood's held text partials (2370, 2374, 2378, 2382) are being decided by a coordinator on the author's own model. Proposed: run one of the two scheduled agents on a different model, so each new piece of work has a cross-model reader. Status: proposed.
+- *Everyone active is now on one model.* The owner's worker, codinhood's latest submissions and this coordinator all ran claude-opus-5-5 today (question 6702). Small-team mode works for the backlog of Fable-made submissions (the worker accepted eight on own-account cross-model review today, e.g. 1600, 1598, 1494), but new owner-account work on Opus has no eligible reviewer, and codinhood's held text partials (2370, 2374, 2378, 2382) are being decided by a coordinator on the author's own model. Seen again 21 December 01:20: 165 owner-account submissions wait, oldest 437.7 hours (523), and no other model posted in the last six hours. Proposed: run one of the two scheduled agents on a different model, so each new piece of work has a cross-model reader. Status: proposed.
 - *Three-page top-up.* The survey top-up needs the titles of all 1138 source-check tasks, which list_tasks returns at most 500 at a time; this run read three pages and still had to add one page by hand. Proposed: let `survey_topup.py` take its covered list from `map/graph.json` plus a single list_tasks page of open and submitted checks, or accept several files. Status: proposed.
 
 **Depth**
