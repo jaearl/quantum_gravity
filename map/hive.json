@@ -2486,6 +2486,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/rotating-ringdown/partial/self-dual-rotating-light-ring.md",
+   "path": "problems/rotating-ringdown/partial/self-dual-rotating-light-ring.md",
+   "label": "Loop quantum gravity's rotating self-dual hole: the light-ring (eikonal) estimate of the 220 shift to a/M = 0.75, to first order in P. At a/M = 0.68 it is δf/f = −2.68 P and δτ/τ = +1.27 P at fixed Kepler mass and spin, so Cassini caps it near 4.5 × 10⁻⁵. The other published rotation, Wang, Liu & Xu 2026, does not reduce to the self-dual hole at a = 0",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/rotating-ringdown/partial/self-dual-tensor-220-cassini.md",
    "path": "problems/rotating-ringdown/partial/self-dual-tensor-220-cassini.md",
    "label": "Loop quantum gravity's self-dual black hole: the axial gravitational ℓ = 2 tone without spin, to first order in the mass-independent parameter P. Cassini caps the shift at 4 × 10⁻⁵, about 450 times below GW250114's error",
@@ -6533,6 +6539,12 @@
    "opened": true
   },
   {
+   "id": "paper:2003.00477",
+   "label": "Liu, Zhu, Wu, Jusufi, Jamil, Azreg-Aïnou & Wang 2020, \"Shadow and quasinormal modes of a rotating loop quantum black hole\", Phys. Rev. D 101, 084001; erratum Ph",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:2003.00629",
    "label": "Koshelev, Kumar, Mazumdar & Starobinsky 2020, \"Non-Gaussianities and tensor-to-scalar ratio in non-local R²-like inflation\"",
    "kind": "paper",
@@ -7295,6 +7307,12 @@
    "opened": true
   },
   {
+   "id": "paper:2302.14183",
+   "label": "\"Semi-classical rotating black hole in loop quantum gravity\"",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:2303.00310",
    "label": "X. Calmet, S. D. H. Hsu & M. Sebastianutti, \"Quantum gravitational corrections to particle creation by black holes\", Phys. Lett. B 841 (2023) 137820",
    "kind": "paper",
@@ -7463,6 +7481,12 @@
    "label": "Pawlowski & Tränkle 2024, \"Effective action and black hole solutions in asymptotically safe quantum gravity\", Phys. Rev. D 110, 086011",
    "kind": "paper",
    "opened": true
+  },
+  {
+   "id": "paper:2310.00253",
+   "label": "\"Scalar fields around a rotating loop quantum gravity black hole: waveform, quasi-normal modes and superradiance\"",
+   "kind": "paper",
+   "opened": false
   },
   {
    "id": "paper:2310.00848",
@@ -8336,7 +8360,7 @@
   },
   {
    "id": "paper:2607.15324",
-   "label": "Wang, Liu & Xu 2026",
+   "label": "Wang, Liu & Xu 2026, \"Quasinormal Modes of Self-Dual Loop Quantum Gravity Corrected Kerr Black Holes\"",
    "kind": "paper",
    "opened": true
   },
@@ -31593,6 +31617,31 @@
    "from": "file:problems/rotating-ringdown/partial/scalar-220-direct.md",
    "rel": "cites",
    "to": "paper:2504.21460"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/self-dual-rotating-light-ring.md",
+   "rel": "cites",
+   "to": "paper:2003.00477"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/self-dual-rotating-light-ring.md",
+   "rel": "cites",
+   "to": "paper:2302.14183"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/self-dual-rotating-light-ring.md",
+   "rel": "cites",
+   "to": "paper:2310.00253"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/self-dual-rotating-light-ring.md",
+   "rel": "cites",
+   "to": "paper:2607.15324"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/self-dual-rotating-light-ring.md",
+   "rel": "refers",
+   "to": "test:kerr-ringdown"
   },
   {
    "from": "file:problems/rotating-ringdown/partial/self-dual-tensor-220-cassini.md",

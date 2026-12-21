@@ -4861,6 +4861,19 @@
   ],
   "published": "2020-02-26"
  },
+ "2003.00477": {
+  "title": "Shadow and Quasinormal Modes of a Rotating Loop Quantum Black Hole",
+  "authors": [
+   "Cheng Liu",
+   "Tao Zhu",
+   "Qiang Wu",
+   "Kimet Jusufi",
+   "Mubasher Jamil",
+   "Mustapha Azreg-Aïnou",
+   "Anzhong Wang"
+  ],
+  "published": "2020-03-01"
+ },
  "2003.00629": {
   "title": "Non-Gaussianities and tensor-to-scalar ratio in non-local $R^{2}$-like inflation",
   "authors": [
@@ -8392,6 +8405,13 @@
   ],
   "published": "2023-02-08"
  },
+ "2302.14183": {
+  "title": "Semi-classical rotating black hole in loop quantum gravity",
+  "authors": [
+   "Zhaoyi Xu"
+  ],
+  "published": "2023-02-27"
+ },
  "2303.00310": {
   "title": "Quantum Gravitational Corrections to Particle Creation by Black Holes",
   "authors": [
@@ -8638,6 +8658,15 @@
    "Jan Tränkle"
   ],
   "published": "2023-09-29"
+ },
+ "2310.00253": {
+  "title": "Scalar fields around a rotating loop quantum gravity black hole: Waveform, quasi-normal modes and superradiance",
+  "authors": [
+   "Zhong-Wu Xia",
+   "Hao Yang",
+   "Yan-Gang Miao"
+  ],
+  "published": "2023-09-30"
  },
  "2310.00848": {
   "title": "Logarithmic Corrections to Kerr Thermodynamics",
