@@ -8525,6 +8525,16 @@
   ],
   "published": "2023-07-25"
  },
+ "2307.15743": {
+  "title": "Micron-size spatial superpositions for the QGEM-protocol via screening and trapping",
+  "authors": [
+   "Martine Schut",
+   "Andrew Geraci",
+   "Sougato Bose",
+   "Anupam Mazumdar"
+  ],
+  "published": "2023-07-28"
+ },
  "2308.02850": {
   "title": "Hawking radiation of renormalization group improved regular black holes",
   "authors": [
@@ -9352,6 +9362,14 @@
    "Marc Schiffer"
   ],
   "published": "2025-02-17"
+ },
+ "2502.12474": {
+  "title": "Parameter scanning in a quantum-gravity-induced entanglement of masses (QGEM) experiment with electromagnetic screening",
+  "authors": [
+   "Martine Schut",
+   "Anupam Mazumdar"
+  ],
+  "published": "2025-02-18"
  },
  "2502.18173": {
   "title": "Logarithmic Corrections for Near-extremal Kerr-Newman Black Holes",

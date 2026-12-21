@@ -1737,6 +1737,11 @@
    "label": "Supergravity's departure from the linearised entangling rate: order one for half-BPS sources, 8 × 10⁻⁶² at one loop for neutral masses, at most 0.84% from the N = 8 graviscalar",
    "kind": "file"
   },
+  "file:problems/gravitational-entanglement/partial/trapped-design-sensitivity.md": {
+   "path": "problems/gravitational-entanglement/partial/trapped-design-sensitivity.md",
+   "label": "The departures against the trapped, screened two-mass design: at 11 to 21 µm the rate is a tidal one",
+   "kind": "file"
+  },
   "file:problems/gravitational-entanglement/partial/what-entanglement-would-show.md": {
    "path": "problems/gravitational-entanglement/partial/what-entanglement-would-show.md",
    "label": "What an observed two-mass entanglement would show: the constraint reading and the locality reading",
@@ -6198,7 +6203,7 @@
    "opened": true
   },
   "paper:2307.15743": {
-   "label": "",
+   "label": "M. Schut, A. Geraci, S. Bose, A. Mazumdar, \"Micron-size spatial superpositions for the QGEM-protocol via screening and trapping\"",
    "kind": "paper",
    "opened": false
   },
@@ -6554,6 +6559,11 @@
    "label": "Basile, Knorr, Platania & Schiffer 2026",
    "kind": "paper",
    "opened": true
+  },
+  "paper:2502.12474": {
+   "label": "M. Schut, A. Mazumdar, Parameter scanning in a quantum-gravity-induced entanglement of masses (QGEM) experiment with electromagnetic screening",
+   "kind": "paper",
+   "opened": false
   },
   "paper:2502.18173": {
    "label": "",
@@ -27374,6 +27384,26 @@
    "from": "file:problems/gravitational-entanglement/partial/supergravity-entangling-departure.md",
    "rel": "uses",
    "to": "number:short-range-lambda"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/trapped-design-sensitivity.md",
+   "rel": "cites",
+   "to": "paper:2002.11761"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/trapped-design-sensitivity.md",
+   "rel": "cites",
+   "to": "paper:2307.15743"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/trapped-design-sensitivity.md",
+   "rel": "cites",
+   "to": "paper:2502.12474"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/trapped-design-sensitivity.md",
+   "rel": "mentions",
+   "to": "paper:2604.22593"
   },
   {
    "from": "file:problems/gravitational-entanglement/partial/what-entanglement-would-show.md",
