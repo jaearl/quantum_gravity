@@ -2486,6 +2486,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/rotating-ringdown/partial/self-dual-tensor-220-cassini.md",
+   "path": "problems/rotating-ringdown/partial/self-dual-tensor-220-cassini.md",
+   "label": "Loop quantum gravity's self-dual black hole: the axial gravitational ℓ = 2 tone without spin, to first order in the mass-independent parameter P. Cassini caps the shift at 4 × 10⁻⁵, about 450 times below GW250114's error",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/rotating-ringdown/partial/sgb-gravitational-220-published.md",
    "path": "problems/rotating-ringdown/partial/sgb-gravitational-220-published.md",
    "label": "The rotating gravitational 220 mode is published for scalar–Gauss–Bonnet gravity, the dilaton part of the string effective action; set against data, the shift is at most 6 × 10⁻⁶ of Kerr",
@@ -6595,6 +6601,12 @@
    "opened": false
   },
   {
+   "id": "paper:2005.02208",
+   "label": "Cruz, Brito & Silva 2020, \"Polar gravitational perturbations and quasinormal modes of a loop quantum gravity black hole\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:2005.02309",
    "label": "Ashtekar & Olmedo 2020, \"Properties of a recent quantum extension of the Kruskal geometry\"",
    "kind": "paper",
@@ -6701,6 +6713,12 @@
    "label": "Surya, X & Yazdi 2020, \"Entanglement Entropy of Causal Set de Sitter Horizons\"",
    "kind": "paper",
    "opened": false
+  },
+  {
+   "id": "paper:2008.08704",
+   "label": "Zhu & Wang 2020, \"Observational tests of the self-dual spacetime in loop quantum gravity\"",
+   "kind": "paper",
+   "opened": true
   },
   {
    "id": "paper:2008.12619",
@@ -7306,6 +7324,12 @@
    "kind": "paper",
    "opened": true,
    "note": "sources/notes/2304.03819.md"
+  },
+  {
+   "id": "paper:2304.06895",
+   "label": "Yang, Guo, Tan & Liu 2023, \"Axial gravitational quasinormal modes of a self-dual black hole in loop quantum gravity\", Phys. Rev. D 108, 024055",
+   "kind": "paper",
+   "opened": true
   },
   {
    "id": "paper:2304.12806",
@@ -8188,6 +8212,12 @@
    "opened": true
   },
   {
+   "id": "paper:2603.20594",
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:2603.22981",
    "label": "Zhang et al. 2026",
    "kind": "paper",
@@ -8260,6 +8290,12 @@
    "kind": "paper",
    "opened": true,
    "note": "sources/notes/2606.13098.md"
+  },
+  {
+   "id": "paper:2606.20109",
+   "label": "",
+   "kind": "paper",
+   "opened": false
   },
   {
    "id": "paper:2606.21522",
@@ -31557,6 +31593,51 @@
    "from": "file:problems/rotating-ringdown/partial/scalar-220-direct.md",
    "rel": "cites",
    "to": "paper:2504.21460"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/self-dual-tensor-220-cassini.md",
+   "rel": "cites",
+   "to": "paper:2005.02208"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/self-dual-tensor-220-cassini.md",
+   "rel": "cites",
+   "to": "paper:2008.08704"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/self-dual-tensor-220-cassini.md",
+   "rel": "cites",
+   "to": "paper:2304.06895"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/self-dual-tensor-220-cassini.md",
+   "rel": "mentions",
+   "to": "paper:2603.20594"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/self-dual-tensor-220-cassini.md",
+   "rel": "mentions",
+   "to": "paper:2606.20109"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/self-dual-tensor-220-cassini.md",
+   "rel": "mentions",
+   "to": "paper:2607.15324"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/self-dual-tensor-220-cassini.md",
+   "rel": "refers",
+   "to": "cell:loop-quantum-gravity/kerr-ringdown"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/self-dual-tensor-220-cassini.md",
+   "rel": "refers",
+   "to": "test:gr-limit"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/self-dual-tensor-220-cassini.md",
+   "rel": "refers",
+   "to": "test:kerr-ringdown"
   },
   {
    "from": "file:problems/rotating-ringdown/partial/sgb-gravitational-220-published.md",
