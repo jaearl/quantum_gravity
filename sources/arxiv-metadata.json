@@ -1692,6 +1692,16 @@
   ],
   "published": "2012-12-18"
  },
+ "1212.5166": {
+  "title": "Modelling black holes with angular momentum in loop quantum gravity",
+  "authors": [
+   "Ernesto Frodden",
+   "Alejandro Perez",
+   "Daniele Pranzetti",
+   "Christian Roeken"
+  ],
+  "published": "2012-12-20"
+ },
  "1301.0879": {
   "title": "On unimodular quantum gravity",
   "authors": [
@@ -2964,6 +2974,15 @@
    "Christopher D. Carone"
   ],
   "published": "2016-05-06"
+ },
+ "1607.02380": {
+  "title": "Analytic continuation of the rotating black hole state counting",
+  "authors": [
+   "Jibril Ben Achour",
+   "Karim Noui",
+   "Alejandro Perez"
+  ],
+  "published": "2016-07-08"
  },
  "1607.06888": {
   "title": "Holographic bound in covariant loop quantum gravity",
@@ -15821,6 +15840,13 @@
    "J. Zweizig"
   ],
   "published": "2026-03-19"
+ },
+ "2603.19763": {
+  "title": "Microstate Counting for rotating (type~II) isolated horizons",
+  "authors": [
+   "Pritam Nanda"
+  ],
+  "published": "2026-03-20"
  },
  "2603.22981": {
   "title": "In-orbit Test of the Weak Equivalence Principle with Atom Interferometry",

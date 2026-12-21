@@ -1797,6 +1797,11 @@
    "label": "Loop quantum gravity at γ = ±i: the published −3/2 ln A is a grand-canonical entropy of a one-colour model, not a count; the counts behind it give −9/4 (one colour) and −2 (every colour allowed)",
    "kind": "file"
   },
+  "file:problems/log-correction/partial/lqg-rotating-horizon-count.md": {
+   "path": "problems/log-correction/partial/lqg-rotating-horizon-count.md",
+   "label": "Loop quantum gravity's rotating-horizon count: with real γ the Kerr leading term falls below A/4 (0.994 at a/M = 0.7) and the logarithm is −½ ln A for every fixed spin, not the −2 the model's authors announce",
+   "kind": "file"
+  },
   "file:problems/log-correction/partial/lqg-values-two-ensembles.md": {
    "path": "problems/log-correction/partial/lqg-values-two-ensembles.md",
    "label": "Loop quantum gravity's −½ ln A and −3/2 ln A are one count in two ensembles; both miss the Euclidean value by the same 167/90 ln A",
@@ -3960,6 +3965,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1212.5166": {
+   "label": "E. Frodden, A. Pérez, D. Pranzetti & C. Röken, \"Modelling black holes with angular momentum in loop quantum gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1301.0879": {
    "label": "Eichhorn 2013, \"On unimodular quantum gravity\"",
    "kind": "paper",
@@ -4715,6 +4725,11 @@
    "label": "",
    "kind": "paper",
    "opened": false
+  },
+  "paper:1607.02380": {
+   "label": "J. Ben Achour, K. Noui & A. Pérez, \"Analytic continuation of the rotating black hole state counting\"",
+   "kind": "paper",
+   "opened": true
   },
   "paper:1607.06888": {
    "label": "Tamaki 2016, \"Holographic bound in covariant loop quantum gravity\"",
@@ -6864,6 +6879,11 @@
    "label": "[G] LIGO–Virgo–KAGRA, GWTC-4.0 tests of general relativity",
    "kind": "paper",
    "opened": false
+  },
+  "paper:2603.19763": {
+   "label": "A. Nanda, \"Microstate Counting for rotating (type II) isolated horizons\"",
+   "kind": "paper",
+   "opened": true
   },
   "paper:2603.22981": {
    "label": "Zhang et al. 2026",
@@ -27774,6 +27794,31 @@
    "from": "file:problems/log-correction/partial/lqg-complex-gamma-logarithm.md",
    "rel": "uses",
    "to": "number:sen-c-local-pure-gravity"
+  },
+  {
+   "from": "file:problems/log-correction/partial/lqg-rotating-horizon-count.md",
+   "rel": "cites",
+   "to": "paper:1205.0971"
+  },
+  {
+   "from": "file:problems/log-correction/partial/lqg-rotating-horizon-count.md",
+   "rel": "cites",
+   "to": "paper:1212.5166"
+  },
+  {
+   "from": "file:problems/log-correction/partial/lqg-rotating-horizon-count.md",
+   "rel": "cites",
+   "to": "paper:1607.02380"
+  },
+  {
+   "from": "file:problems/log-correction/partial/lqg-rotating-horizon-count.md",
+   "rel": "cites",
+   "to": "paper:2603.19763"
+  },
+  {
+   "from": "file:problems/log-correction/partial/lqg-rotating-horizon-count.md",
+   "rel": "refers",
+   "to": "cell:loop-quantum-gravity/bh-entropy"
   },
   {
    "from": "file:problems/log-correction/partial/lqg-values-two-ensembles.md",
