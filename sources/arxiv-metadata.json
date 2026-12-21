@@ -4959,6 +4959,15 @@
   ],
   "published": "2020-05-05"
  },
+ "2005.02208": {
+  "title": "Polar gravitational perturbations and quasinormal modes of a loop quantum gravity black hole",
+  "authors": [
+   "M. B. Cruz",
+   "F. A. Brito",
+   "C. A. S. Silva"
+  ],
+  "published": "2020-05-04"
+ },
  "2005.02309": {
   "title": "Properties of a recent quantum extension of the Kruskal geometry",
   "authors": [
@@ -5115,6 +5124,14 @@
    "Yasaman K. Yazdi"
   ],
   "published": "2020-08-18"
+ },
+ "2008.08704": {
+  "title": "Observational tests of the self-dual spacetime in loop quantum gravity",
+  "authors": [
+   "Tao Zhu",
+   "Anzhong Wang"
+  ],
+  "published": "2020-08-19"
  },
  "2008.12619": {
   "title": "CMB-S4: Forecasting Constraints on Primordial Gravitational Waves",
@@ -8423,6 +8440,16 @@
    "Yasaman K. Yazdi"
   ],
   "published": "2023-04-07"
+ },
+ "2304.06895": {
+  "title": "Axial gravitational quasinormal modes of a self-dual black hole in loop quantum gravity",
+  "authors": [
+   "Sen Yang",
+   "Wen-Di Guo",
+   "Qin Tan",
+   "Yu-Xiao Liu"
+  ],
+  "published": "2023-04-14"
  },
  "2304.12806": {
   "title": "Supergravity EFTs and swampland constraints",
