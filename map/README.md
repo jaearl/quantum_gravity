@@ -13,7 +13,7 @@ python scripts/trace.py proposals/zero-action-gravity/proposal.md
 python scripts/trace.py number:zag-metric-loop-g
 ```
 
-Counts: 8 approach, 51 attack, 144 cell, 68 development, 160 file, 73 note, 13 number, 985 paper, 31 proposal, 7 qg, 591 question, 11 requirement, 71 scorecard, 19 synthesis, 19 test; 5775 links.
+Counts: 8 approach, 51 attack, 144 cell, 68 development, 161 file, 73 note, 13 number, 985 paper, 31 proposal, 7 qg, 591 question, 11 requirement, 71 scorecard, 19 synthesis, 19 test; 5782 links.
 
 ## Numbers
 
@@ -52,9 +52,9 @@ Papers by the number of files that cite them. A challenge to one of these reache
 | arXiv:1002.4618, I. Khavkine, R. Loll & P. Reska, "Coupling a Point-Like Mass to Quantum Gravity with Causal Dynamical Triangulations" | 13 | `sources/notes/1002.4618.md` |
 | arXiv:2604.05641, Ambjørn & Loll 2026, "Causal Dynamical Triangulations: New Lattice Theory of Quantum Gravity" | 13 | `sources/notes/2604.05641.md` |
 | arXiv:0904.0453, Jenkins 2009, "Constraints on emergent gravity" | 12 | `sources/notes/0904.0453.md` |
+| arXiv:1301.4995, D. N. Page 2013, "Time Dependence of Hawking Radiation Entropy", JCAP 09 (2013) 028 | 12 | - |
 | arXiv:2005.10293, Anselmi, Bianchi & Piva 2020, "Predictions of quantum gravity in inflationary cosmology: effects of the Weyl-squared term" | 12 | - |
 | arXiv:2606.21522, Eichhorn 2026, "Asymptotically safe quantum gravity and its phenomenology -- a review" | 12 | `sources/notes/2606.21522.md` |
-| arXiv:1301.4995, D. N. Page 2013, "Time Dependence of Hawking Radiation Entropy", JCAP 09 (2013) 028 | 11 | - |
 | arXiv:1403.1622, Aslanbeigi, Saravani & Sorkin 2014, "Generalized Causal Set d'Alembertians", JHEP 06 (2014) 024 | 11 | `sources/notes/1403.1622.md` |
 | arXiv:1403.4226, Salvio & Strumia 2014, "Agravity", JHEP 06 (2014) 080 | 11 | `sources/notes/1403.4226.md` |
 | arXiv:1701.02422, Bern, Chi, Dixon & Edison 2017, "Two-Loop Renormalization of Quantum Gravity Simplified", Phys. Rev. D 95, 046013 | 11 | - |

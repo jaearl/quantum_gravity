@@ -1977,6 +1977,11 @@
    "label": "How large is quantum hair in the Hawking amplitudes?",
    "kind": "file"
   },
+  "file:problems/page-curve/partial/horava-ks-remnant-target-curve.md": {
+   "path": "problems/page-curve/partial/horava-ks-remnant-target-curve.md",
+   "label": "Hořava–Lifshitz gravity: Page's rule on the Kehagias–Sfetsos hole turns over and ends on a cold remnant",
+   "kind": "file"
+  },
   "file:problems/page-curve/partial/islands-in-the-stream-greybody.md": {
    "path": "problems/page-curve/partial/islands-in-the-stream-greybody.md",
    "label": "The islands-in-the-stream Page curve with a greybody factor: Page's rule with β = ξ, and the printed s-wave coefficients are off by 4π in frequency",
@@ -3162,7 +3167,7 @@
    "opened": true
   },
   "paper:0905.0477": {
-   "label": "Kehagias & Sfetsos 2009, \"The black hole and FRW geometries of non-relativistic gravity\"",
+   "label": "A. Kehagias & K. Sfetsos 2009, \"The black hole and FRW geometries of non-relativistic gravity\"",
    "kind": "paper",
    "opened": true
   },
@@ -3172,7 +3177,7 @@
    "opened": true
   },
   "paper:0905.0957": {
-   "label": "Myung 2009, \"Thermodynamics of black holes in the deformed Hořava-Lifshitz gravity\"",
+   "label": "Y. S. Myung 2009, \"Thermodynamics of black holes in the deformed Hořava-Lifshitz gravity\"",
    "kind": "paper",
    "opened": true
   },
@@ -3273,7 +3278,7 @@
    "opened": true
   },
   "paper:0908.4132": {
-   "label": "Myung 2009/2010, \"Entropy of black holes in the deformed Hořava-Lifshitz gravity\"",
+   "label": "Y. S. Myung 2009, \"Entropy of black holes in the deformed Hořava-Lifshitz gravity\"",
    "kind": "paper",
    "opened": true
   },
@@ -3488,7 +3493,7 @@
    "opened": true
   },
   "paper:1007.3503": {
-   "label": "Blas, Pujolàs & Sibiryakov 2010",
+   "label": "D. Blas, O. Pujolàs & S. Sibiryakov 2010",
    "kind": "paper",
    "opened": true
   },
@@ -5527,7 +5532,7 @@
    "note": "sources/notes/2005.00883.md"
   },
   "paper:2005.02086": {
-   "label": "Xu & Ong 2020",
+   "label": "W. Xu & Y. C. Ong 2020, \"Black Hole Evaporation in Hořava-Lifshitz Gravity\"",
    "kind": "paper",
    "opened": false
   },
@@ -28639,6 +28644,41 @@
    "from": "file:problems/page-curve/partial/hair-amplitudes-size.md",
    "rel": "cites",
    "to": "paper:2412.07807"
+  },
+  {
+   "from": "file:problems/page-curve/partial/horava-ks-remnant-target-curve.md",
+   "rel": "cites",
+   "to": "paper:0905.0477"
+  },
+  {
+   "from": "file:problems/page-curve/partial/horava-ks-remnant-target-curve.md",
+   "rel": "cites",
+   "to": "paper:0905.0957"
+  },
+  {
+   "from": "file:problems/page-curve/partial/horava-ks-remnant-target-curve.md",
+   "rel": "cites",
+   "to": "paper:0908.4132"
+  },
+  {
+   "from": "file:problems/page-curve/partial/horava-ks-remnant-target-curve.md",
+   "rel": "cites",
+   "to": "paper:1007.3503"
+  },
+  {
+   "from": "file:problems/page-curve/partial/horava-ks-remnant-target-curve.md",
+   "rel": "cites",
+   "to": "paper:1301.4995"
+  },
+  {
+   "from": "file:problems/page-curve/partial/horava-ks-remnant-target-curve.md",
+   "rel": "cites",
+   "to": "paper:2005.02086"
+  },
+  {
+   "from": "file:problems/page-curve/partial/horava-ks-remnant-target-curve.md",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/bh-unitarity"
   },
   {
    "from": "file:problems/page-curve/partial/islands-in-the-stream-greybody.md",
