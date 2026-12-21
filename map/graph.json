@@ -1722,6 +1722,11 @@
    "label": "Quadratic gravity's entangling phase: at most 1.3% from Newton's in the Bose et al. setup, zero at the fakeon framework's masses",
    "kind": "file"
   },
+  "file:problems/gravitational-entanglement/partial/screened-design-sensitivity.md": {
+   "path": "problems/gravitational-entanglement/partial/screened-design-sensitivity.md",
+   "label": "The departures against the screened two-mass design: a plate lets short-range forces into the phase",
+   "kind": "file"
+  },
   "file:problems/gravitational-entanglement/partial/string-entangling-departure.md": {
    "path": "problems/gravitational-entanglement/partial/string-entangling-departure.md",
    "label": "String theory's row: how large its published short-range forces can make the departure from the Newtonian entangling phase",
@@ -2030,6 +2035,11 @@
   "file:problems/page-curve/partial/target-curve-by-emitted-species.md": {
    "path": "problems/page-curve/partial/target-curve-by-emitted-species.md",
    "label": "Page's β and γ recomputed from the barrier transmission, and the target curve for other emitted species",
+   "kind": "file"
+  },
+  "file:problems/rotating-ringdown/partial/aos-gravitational-220-no-spin.md": {
+   "path": "problems/rotating-ringdown/partial/aos-gravitational-220-no-spin.md",
+   "label": "Loop quantum gravity's AOS black hole: the gravitational ℓ = 2 tone without spin, to first order in ε ∝ m^(−2/3). At 62.7 M☉ the shift is 0.9–1.3 × 10⁻²⁸ in all four published prescriptions",
    "kind": "file"
   },
   "file:problems/rotating-ringdown/partial/as-cubic-220.md": {
@@ -5460,7 +5470,7 @@
    "opened": true
   },
   "paper:2002.11761": {
-   "label": "Lee, Adelberger, Cook, Fleischer & Heckel 2020, \"New Test of the Gravitational 1/r² Law at Separations down to 52 µm\", Phys. Rev. Lett. 124, 101101",
+   "label": "J. G. Lee, E. G. Adelberger, T. S. Cook, S. M. Fleischer & B. R. Heckel, \"New Test of the Gravitational 1/r² Law at Separations down to 52 µm\", Phys. Rev. Lett.",
    "kind": "paper",
    "opened": true
   },
@@ -5899,6 +5909,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:2201.09584": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:2202.02773": {
    "label": "LiteBIRD Collaboration 2022, \"Probing Cosmic Inflation with the LiteBIRD Cosmic Microwave Background Polarization Survey\"",
    "kind": "paper",
@@ -6163,9 +6178,9 @@
    "opened": true
   },
   "paper:2307.07536": {
-   "label": "",
+   "label": "M. Schut, A. Grinin, A. Dana, S. Bose, A. Geraci & A. Mazumdar, \"Relaxation of experimental parameters in a Quantum-Gravity Induced Entanglement of Masses Proto",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:2307.13099": {
    "label": "Ray et al. 2024, Phys. Rev. D 110, 122001",
@@ -6176,6 +6191,11 @@
    "label": "Das, Nasiri & Yazdi 2023, \"Aspects of Everpresent Λ (II)\"",
    "kind": "paper",
    "opened": true
+  },
+  "paper:2307.15743": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
   },
   "paper:2308.02850": {
    "label": "Konoplya 2023 (revised 2025), \"Hawking radiation of renormalization group improved regular black holes\"",
@@ -6352,6 +6372,11 @@
    "label": "Calmet & Hsu 2024, \"Replica Wormholes and Quantum Hair\"",
    "kind": "paper",
    "opened": true
+  },
+  "paper:2404.04447": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
   },
   "paper:2404.07589": {
    "label": "Pedrotti & Vagnozzi 2024",
@@ -6929,7 +6954,7 @@
    "opened": true
   },
   "paper:2608.11088": {
-   "label": "García-Quismondo, Mena Marugán & Torres-Caballeros 2026",
+   "label": "García-Quismondo, Mena Marugán & Torres-Caballeros 2026, \"Quasinormal modes in effective loop quantum gravity and consequences for isospectrality\"",
    "kind": "paper",
    "opened": true
   },
@@ -27256,6 +27281,31 @@
    "to": "test:inverse-square-short-range"
   },
   {
+   "from": "file:problems/gravitational-entanglement/partial/screened-design-sensitivity.md",
+   "rel": "cites",
+   "to": "paper:1707.06050"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/screened-design-sensitivity.md",
+   "rel": "cites",
+   "to": "paper:2002.11761"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/screened-design-sensitivity.md",
+   "rel": "cites",
+   "to": "paper:2307.07536"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/screened-design-sensitivity.md",
+   "rel": "mentions",
+   "to": "paper:2307.15743"
+  },
+  {
+   "from": "file:problems/gravitational-entanglement/partial/screened-design-sensitivity.md",
+   "rel": "mentions",
+   "to": "paper:2604.22593"
+  },
+  {
    "from": "file:problems/gravitational-entanglement/partial/string-entangling-departure.md",
    "rel": "cites",
    "to": "paper:1105.2107"
@@ -28759,6 +28809,51 @@
    "from": "file:problems/page-curve/partial/target-curve-by-emitted-species.md",
    "rel": "cites",
    "to": "paper:1301.4995"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/aos-gravitational-220-no-spin.md",
+   "rel": "cites",
+   "to": "paper:1806.02406"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/aos-gravitational-220-no-spin.md",
+   "rel": "cites",
+   "to": "paper:2005.02309"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/aos-gravitational-220-no-spin.md",
+   "rel": "cites",
+   "to": "paper:2608.11088"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/aos-gravitational-220-no-spin.md",
+   "rel": "mentions",
+   "to": "paper:1906.04650"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/aos-gravitational-220-no-spin.md",
+   "rel": "mentions",
+   "to": "paper:2201.09584"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/aos-gravitational-220-no-spin.md",
+   "rel": "mentions",
+   "to": "paper:2404.04447"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/aos-gravitational-220-no-spin.md",
+   "rel": "refers",
+   "to": "cell:loop-quantum-gravity/kerr-ringdown"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/aos-gravitational-220-no-spin.md",
+   "rel": "refers",
+   "to": "test:kerr-ringdown"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/aos-gravitational-220-no-spin.md",
+   "rel": "uses",
+   "to": "number:planck-length"
   },
   {
    "from": "file:problems/rotating-ringdown/partial/as-cubic-220.md",
