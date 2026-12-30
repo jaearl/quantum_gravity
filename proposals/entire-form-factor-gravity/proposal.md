@@ -20,7 +20,7 @@
 
 ## The framework
 1. **What is fundamental.** A four-dimensional manifold with a Lorentzian metric and the Standard Model fields, minimally coupled and local. Not assumed: a cutoff, new particles, a rule for extra poles. Given up: locality of the gravitational action below 1/M.
-2. **The rule.** Einstein's action plus terms quadratic in curvature with functions of □ between the curvatures [1, Eq. 27], chosen so that the quadratic action of the fluctuation is Einstein's with □ → a(□)□, the same a in the spin-2 and spin-0 parts [1, Eqs. 11, 13]:
+2. **The rule.** Einstein's action plus terms quadratic in curvature with functions of □ between the curvatures [1, Eq. 27], chosen so that the quadratic action of the fluctuation is Einstein's with □ → a(□)□, the same a in the spin-2 and spin-0 parts (a = c) [1, Eq. 13 and the sentence before it]:
 
 $$ \Pi(k)=\frac{1}{a(-k^2)}\,\Pi_{\rm GR}(k),\qquad a=e^{H},\quad H(z)=\tfrac12\big[\Gamma(0,p^2)+\gamma_E+\ln p^2\big],\quad p=z^{\gamma+1},\ \gamma\ge 3 $$
 
