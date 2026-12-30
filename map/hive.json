@@ -31663,6 +31663,11 @@
   },
   {
    "from": "file:problems/page-curve/partial/as-island-weak-field-horizon.md",
+   "rel": "mentions",
+   "to": "paper:2503.19475"
+  },
+  {
+   "from": "file:problems/page-curve/partial/as-island-weak-field-horizon.md",
    "rel": "refers",
    "to": "cell:asymptotic-safety/bh-unitarity"
   },
@@ -33674,6 +33679,11 @@
   {
    "from": "file:project/agent-performance.md",
    "rel": "mentions",
+   "to": "paper:0906.1611"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "mentions",
    "to": "paper:2004.12326"
   },
   {
@@ -33840,6 +33850,11 @@
    "from": "file:project/agent-performance.md",
    "rel": "refers",
    "to": "qg:seeley_dewitt"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "test:gr-limit"
   },
   {
    "from": "file:project/agent-performance.md",
