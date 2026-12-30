@@ -1061,6 +1061,14 @@
   ],
   "published": "2010-12-23"
  },
+ "1101.3662": {
+  "title": "Statistical description of the black hole degeneracy spectrum",
+  "authors": [
+   "J. Fernando Barbero G.",
+   "Eduardo J. S. Villaseñor"
+  ],
+  "published": "2011-01-19"
+ },
  "1101.4049": {
   "title": "Cosmological constant in spinfoam cosmology",
   "authors": [
@@ -1355,6 +1363,14 @@
   ],
   "published": "2011-11-04"
  },
+ "1111.1975": {
+  "title": "The entropy of large black holes in loop quantum gravity: A combinatorics/analysis approach",
+  "authors": [
+   "Xiangyu Cao",
+   "Aurelien Barrau"
+  ],
+  "published": "2011-11-08"
+ },
  "1111.6436": {
   "title": "A bound on the scale of spacetime noncommutativity from the reheating phase after inflation",
   "authors": [
@@ -1492,6 +1508,13 @@
    "John F. Donoghue"
   ],
   "published": "2012-03-23"
+ },
+ "1204.0702": {
+  "title": "Radiation from quantum weakly dynamical horizons in LQG",
+  "authors": [
+   "Daniele Pranzetti"
+  ],
+  "published": "2012-04-03"
  },
  "1204.4061": {
   "title": "Heat Kernel Expansion and Extremal Kerr-Newmann Black Hole Entropy in Einstein-Maxwell Theory",
@@ -1691,6 +1714,13 @@
    "Xavier Calmet"
   ],
   "published": "2012-11-01"
+ },
+ "1211.2702": {
+  "title": "Dynamical evaporation of quantum horizons",
+  "authors": [
+   "Daniele Pranzetti"
+  ],
+  "published": "2012-11-12"
  },
  "1212.1821": {
   "title": "Black hole thermodynamics under the microscope",
@@ -2549,6 +2579,16 @@
   ],
   "published": "2015-03-30"
  },
+ "1504.05352": {
+  "title": "Black hole spectroscopy from Loop Quantum Gravity models",
+  "authors": [
+   "Aurelien Barrau",
+   "Xiangyu Cao",
+   "Karim Noui",
+   "Alejandro Perez"
+  ],
+  "published": "2015-04-21"
+ },
  "1504.06839": {
   "title": "Entropy bound for the photon gas in noncommutative spacetime",
   "authors": [
@@ -3000,6 +3040,13 @@
    "Christopher D. Carone"
   ],
   "published": "2016-05-06"
+ },
+ "1605.06613": {
+  "title": "Evaporation Spectrum of Black Holes from a Local Quantum Gravity Perspective",
+  "authors": [
+   "Aurélien Barrau"
+  ],
+  "published": "2016-05-21"
  },
  "1607.02380": {
   "title": "Analytic continuation of the rotating black hole state counting",
@@ -4466,6 +4513,15 @@
    "Ningfeng Zhu"
   ],
   "published": "2018-08-22"
+ },
+ "1808.08857": {
+  "title": "A status report on the phenomenology of black holes in loop quantum gravity: Evaporation, tunneling to white holes, dark matter and gravitational waves",
+  "authors": [
+   "Aurélien Barrau",
+   "Killian Martineau",
+   "Flora Moulin"
+  ],
+  "published": "2018-08-27"
  },
  "1808.08962": {
   "title": "Black holes in an Effective Field Theory extension of GR",
@@ -8686,6 +8742,87 @@
    "Taichiro Kugo"
   ],
   "published": "2023-08-17"
+ },
+ "2308.12362": {
+  "title": "The Compton Spectrometer and Imager",
+  "authors": [
+   "John A. Tomsick",
+   "Steven E. Boggs",
+   "Andreas Zoglauer",
+   "Dieter Hartmann",
+   "Marco Ajello",
+   "Eric Burns",
+   "Chris Fryer",
+   "Chris Karwin",
+   "Carolyn Kierans",
+   "Alexander Lowell",
+   "Julien Malzac",
+   "Jarred Roberts",
+   "Pascal Saint-Hilaire",
+   "Albert Shih",
+   "Thomas Siegert",
+   "Clio Sleator",
+   "Tadayuki Takahashi",
+   "Fabrizio Tavecchio",
+   "Eric Wulf",
+   "Jacqueline Beechert",
+   "Hannah Gulick",
+   "Alyson Joens",
+   "Hadar Lazar",
+   "Eliza Neights",
+   "Juan Carlos Martinez Oliveros",
+   "Shigeki Matsumoto",
+   "Tom Melia",
+   "Hiroki Yoneda",
+   "Mark Amman",
+   "Dhruv Bal",
+   "Peter von Ballmoos",
+   "Hugh Bates",
+   "Markus Böttcher",
+   "Andrea Bulgarelli",
+   "Elisabetta Cavazzuti",
+   "Hsiang-Kuang Chang",
+   "Claire Chen",
+   "Che-Yen Chu",
+   "Alex Ciabattoni",
+   "Luigi Costamante",
+   "Lente Dreyer",
+   "Valentina Fioretti",
+   "Francesco Fenu",
+   "Savitri Gallego",
+   "Giancarlo Ghirlanda",
+   "Eric Grove",
+   "Chien-You Huang",
+   "Pierre Jean",
+   "Nikita Khatiya",
+   "Jürgen Knödlseder",
+   "Martin Krause",
+   "Mark Leising",
+   "Tiffany R. Lewis",
+   "Jan Peter Lommler",
+   "Lea Marcotulli",
+   "Israel Martinez-Castellanos",
+   "Saurabh Mittal",
+   "Michela Negro",
+   "Samer Al Nussirat",
+   "Kazuhiro Nakazawa",
+   "Uwe Oberlack",
+   "David Palmore",
+   "Gabriele Panebianco",
+   "Nicolo Parmiggiani",
+   "Tyler Parsotan",
+   "Sean N. Pike",
+   "Field Rogers",
+   "Hester Schutte",
+   "Yong Sheng",
+   "Alan P. Smale",
+   "Jacob Smith",
+   "Aaron Trigg",
+   "Tonia Venters",
+   "Yu Watanabe",
+   "Haocheng Zhang"
+  ],
+  "published": "2023-08-23"
  },
  "2309.00722": {
   "title": "Quasinormal modes of loop quantum black holes near the Planck scale",
@@ -18609,12 +18746,28 @@
   ],
   "published": "1997-02-28"
  },
+ "gr-qc/9703090": {
+  "title": "Matrix Elements of Thiemann's Hamiltonian Constraint in Loop Quantum Gravity",
+  "authors": [
+   "Roumen Borissov",
+   "Roberto De Pietri",
+   "Carlo Rovelli"
+  ],
+  "published": "1997-03-31"
+ },
  "gr-qc/9705019": {
   "title": "QSD V : Quantum Gravity as the Natural Regulator of Matter Quantum Field Theories",
   "authors": [
    "Thomas Thiemann"
   ],
   "published": "1997-05-10"
+ },
+ "gr-qc/9710006": {
+  "title": "Quantum Geometry and Thermal Radiation from Black Holes",
+  "authors": [
+   "Kirill Krasnov"
+  ],
+  "published": "1997-10-01"
  },
  "gr-qc/9710007": {
   "title": "Quantum Geometry and Black Hole Entropy",

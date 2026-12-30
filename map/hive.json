@@ -2604,6 +2604,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/separating-observable/partial/lines-in-hawking-spectrum.md",
+   "path": "problems/separating-observable/partial/lines-in-hawking-spectrum.md",
+   "label": "Lines in the Hawking spectrum separate loop quantum gravity from a smooth spectrum only if one emission changes one puncture",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/separating-observable/partial/litebird-reach-after-cmb-s4.md",
    "path": "problems/separating-observable/partial/litebird-reach-after-cmb-s4.md",
    "label": "The tensor-ratio separator without CMB-S4: LiteBIRD's opened r errors put the fakeon window's lower edge 2.4σ from R² inflation",
@@ -4302,6 +4308,12 @@
    "opened": true
   },
   {
+   "id": "paper:1101.3662",
+   "label": "Barbero & Villaseñor 2011, \"Statistical description of the black hole degeneracy spectrum\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1101.4049",
    "label": "Bianchi, Krajewski, Rovelli & Vidotto 2011, \"Cosmological constant in spinfoam cosmology\"",
    "kind": "paper",
@@ -4475,9 +4487,9 @@
   },
   {
    "id": "paper:1109.4239",
-   "label": "Barrau et al. 2011",
+   "label": "Barrau, Cao, Diaz-Polo, Grain & Cailleteau 2011, \"Probing Loop Quantum Gravity with Evaporating Black Holes\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:1109.6538",
@@ -4522,6 +4534,12 @@
    "label": "Dabholkar, Gomes & Murthy 2011",
    "kind": "paper",
    "opened": false
+  },
+  {
+   "id": "paper:1111.1975",
+   "label": "Cao & Barrau 2011, \"The entropy of large black holes in loop quantum gravity: A combinatorics/analysis approach\"",
+   "kind": "paper",
+   "opened": true
   },
   {
    "id": "paper:1111.6436",
@@ -4624,6 +4642,12 @@
    "label": "Aydemir, Anber & Donoghue 2012, \"Self-healing of unitarity in effective field theories and the onset of new physics\"",
    "kind": "paper",
    "opened": false
+  },
+  {
+   "id": "paper:1204.0702",
+   "label": "Pranzetti 2012, \"Radiation from quantum weakly dynamical horizons in LQG\"",
+   "kind": "paper",
+   "opened": true
   },
   {
    "id": "paper:1204.4061",
@@ -4761,6 +4785,12 @@
   {
    "id": "paper:1211.0281",
    "label": "Atkins & Calmet 2013",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:1211.2702",
+   "label": "Pranzetti 2012, \"Dynamical evaporation of quantum horizons\"",
    "kind": "paper",
    "opened": true
   },
@@ -5381,6 +5411,12 @@
    "opened": true
   },
   {
+   "id": "paper:1504.05352",
+   "label": "Barrau, Cao, Noui & Perez 2015, \"Black hole spectroscopy from Loop Quantum Gravity models\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1504.06839",
    "label": "Nozari, Gorji, Damavandi Kamali & Vakili 2015, \"Entropy bound for the photon gas in noncommutative spacetime\"",
    "kind": "paper",
@@ -5693,6 +5729,12 @@
    "label": "Carone 2016, \"Unitarity and microscopic acausality in a nonlocal theory\"",
    "kind": "paper",
    "opened": false
+  },
+  {
+   "id": "paper:1605.06613",
+   "label": "Barrau 2016, \"Evaporation Spectrum of Black Holes from a Local Quantum Gravity Perspective\"",
+   "kind": "paper",
+   "opened": true
   },
   {
    "id": "paper:1606.01250",
@@ -6305,6 +6347,12 @@
   {
    "id": "paper:1808.07445",
    "label": "The Simons Observatory Collaboration 2019, \"The Simons Observatory: Science goals and forecasts\", JCAP 02 (2019) 056",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:1808.08857",
+   "label": "Barrau, Martineau & Moulin 2018, \"A status report on the phenomenology of black holes in loop quantum gravity\"",
    "kind": "paper",
    "opened": true
   },
@@ -7582,6 +7630,12 @@
    "label": "Kubo & Kugo 2023",
    "kind": "paper",
    "opened": false
+  },
+  {
+   "id": "paper:2308.12362",
+   "label": "Tomsick et al. 2023, \"The Compton Spectrometer and Imager\"",
+   "kind": "paper",
+   "opened": true
   },
   {
    "id": "paper:2309.00722",
@@ -8987,8 +9041,20 @@
    "opened": true
   },
   {
+   "id": "paper:gr-qc/9703090",
+   "label": "Borissov, De Pietri & Rovelli 1997, \"Matrix elements of Thiemann's Hamiltonian constraint in loop quantum gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:gr-qc/9705019",
    "label": "Thiemann 1997, \"QSD V: Quantum Gravity as the Natural Regulator of Matter Quantum Field Theories\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:gr-qc/9710006",
+   "label": "Krasnov 1999, \"Quantum Geometry and Thermal Radiation from Black Holes\"",
    "kind": "paper",
    "opened": true
   },
@@ -32578,6 +32644,61 @@
    "from": "file:problems/separating-observable/partial/horava-against-gr-limit.md",
    "rel": "refers",
    "to": "cell:horava-lifshitz/gr-limit"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/lines-in-hawking-spectrum.md",
+   "rel": "cites",
+   "to": "paper:1101.3662"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/lines-in-hawking-spectrum.md",
+   "rel": "cites",
+   "to": "paper:1109.4239"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/lines-in-hawking-spectrum.md",
+   "rel": "cites",
+   "to": "paper:1111.1975"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/lines-in-hawking-spectrum.md",
+   "rel": "cites",
+   "to": "paper:1204.0702"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/lines-in-hawking-spectrum.md",
+   "rel": "cites",
+   "to": "paper:1211.2702"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/lines-in-hawking-spectrum.md",
+   "rel": "cites",
+   "to": "paper:1504.05352"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/lines-in-hawking-spectrum.md",
+   "rel": "cites",
+   "to": "paper:1605.06613"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/lines-in-hawking-spectrum.md",
+   "rel": "cites",
+   "to": "paper:1808.08857"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/lines-in-hawking-spectrum.md",
+   "rel": "cites",
+   "to": "paper:2308.12362"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/lines-in-hawking-spectrum.md",
+   "rel": "cites",
+   "to": "paper:gr-qc/9703090"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/lines-in-hawking-spectrum.md",
+   "rel": "cites",
+   "to": "paper:gr-qc/9710006"
   },
   {
    "from": "file:problems/separating-observable/partial/litebird-reach-after-cmb-s4.md",
