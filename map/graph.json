@@ -9909,12 +9909,12 @@
    "text": "The reheating history (assumption 3), including the highest temperature reached before T_RH, and an order-one factor in ρ_osc (gradient energy, the precise start of oscillation)."
   },
   "question:development:zero-action-gravity/hidden-scalars#4": {
-   "label": "The pivot-scale background and abundance behind step 4's illustrative limit.",
+   "label": "(Done since: the pivot-scale background and abundance behind step 4's limit, in development/isocurvature.md.)",
    "kind": "question",
    "type": "not-done",
    "path": "proposals/zero-action-gravity/development/hidden-scalars.md",
    "section": "Not done",
-   "text": "The pivot-scale background and abundance behind step 4's illustrative limit."
+   "text": "(Done since: the pivot-scale background and abundance behind step 4's limit, in development/isocurvature.md.)"
   },
   "question:development:zero-action-gravity/hidden-scalars#5": {
    "label": "Fifth forces: none, since the scalars couple to matter only through the metric; with a Higgs portal this would change.",
@@ -10533,12 +10533,12 @@
    "text": "Cloud interactions and level mixing among 70 species (step 3, assumed)."
   },
   "question:development:zero-action-gravity/superradiance#5": {
-   "label": "The isocurvature limit below 6 × 10⁻¹³ eV (open in hidden-scalars.md).",
+   "label": "(Done since: the isocurvature limit, in development/isocurvature.md: m > 2.5 to 6.3 × 10⁻¹⁸ eV × (4.7 × 10¹³ GeV/H_I)⁴ is excluded.)",
    "kind": "question",
    "type": "not-done",
    "path": "proposals/zero-action-gravity/development/superradiance.md",
    "section": "Not done",
-   "text": "The isocurvature limit below 6 × 10⁻¹³ eV (open in hidden-scalars.md)."
+   "text": "(Done since: the isocurvature limit, in development/isocurvature.md: m > 2.5 to 6.3 × 10⁻¹⁸ eV × (4.7 × 10¹³ GeV/H_I)⁴ is excluded.)"
   },
   "question:development:zero-action-gravity/superradiance#6": {
    "label": "How [A]'s exclusion was derived (the spin data and ages used): its Sec. IV was read only in summary.",
@@ -23761,6 +23761,11 @@
   {
    "from": "development:zero-action-gravity/cone-entropy",
    "rel": "bears-on",
+   "to": "development:zero-action-gravity/cone-metric-share"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-entropy",
+   "rel": "bears-on",
    "to": "file:project/framework-cell.md"
   },
   {
@@ -36619,6 +36624,11 @@
    "to": "proposal:zero-action-gravity"
   },
   {
+   "from": "question:development:zero-action-gravity/hidden-scalars#4",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/isocurvature"
+  },
+  {
    "from": "question:development:zero-action-gravity/hidden-scalars#5",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
@@ -37091,7 +37101,7 @@
   {
    "from": "question:development:zero-action-gravity/superradiance#5",
    "rel": "refers",
-   "to": "development:zero-action-gravity/hidden-scalars"
+   "to": "development:zero-action-gravity/isocurvature"
   },
   {
    "from": "question:development:zero-action-gravity/superradiance#6",

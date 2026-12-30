@@ -11667,12 +11667,12 @@
   },
   {
    "id": "question:development:zero-action-gravity/hidden-scalars#4",
-   "label": "The pivot-scale background and abundance behind step 4's illustrative limit.",
+   "label": "(Done since: the pivot-scale background and abundance behind step 4's limit, in development/isocurvature.md.)",
    "kind": "question",
    "type": "not-done",
    "path": "proposals/zero-action-gravity/development/hidden-scalars.md",
    "section": "Not done",
-   "text": "The pivot-scale background and abundance behind step 4's illustrative limit."
+   "text": "(Done since: the pivot-scale background and abundance behind step 4's limit, in development/isocurvature.md.)"
   },
   {
    "id": "question:development:zero-action-gravity/hidden-scalars#5",
@@ -12369,12 +12369,12 @@
   },
   {
    "id": "question:development:zero-action-gravity/superradiance#5",
-   "label": "The isocurvature limit below 6 × 10⁻¹³ eV (open in hidden-scalars.md).",
+   "label": "(Done since: the isocurvature limit, in development/isocurvature.md: m > 2.5 to 6.3 × 10⁻¹⁸ eV × (4.7 × 10¹³ GeV/H_I)⁴ is excluded.)",
    "kind": "question",
    "type": "not-done",
    "path": "proposals/zero-action-gravity/development/superradiance.md",
    "section": "Not done",
-   "text": "The isocurvature limit below 6 × 10⁻¹³ eV (open in hidden-scalars.md)."
+   "text": "(Done since: the isocurvature limit, in development/isocurvature.md: m > 2.5 to 6.3 × 10⁻¹⁸ eV × (4.7 × 10¹³ GeV/H_I)⁴ is excluded.)"
   },
   {
    "id": "question:development:zero-action-gravity/superradiance#6",
@@ -26061,6 +26061,11 @@
   {
    "from": "development:zero-action-gravity/cone-entropy",
    "rel": "bears-on",
+   "to": "development:zero-action-gravity/cone-metric-share"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-entropy",
+   "rel": "bears-on",
    "to": "file:project/framework-cell.md"
   },
   {
@@ -38919,6 +38924,11 @@
    "to": "proposal:zero-action-gravity"
   },
   {
+   "from": "question:development:zero-action-gravity/hidden-scalars#4",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/isocurvature"
+  },
+  {
    "from": "question:development:zero-action-gravity/hidden-scalars#5",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
@@ -39391,7 +39401,7 @@
   {
    "from": "question:development:zero-action-gravity/superradiance#5",
    "rel": "refers",
-   "to": "development:zero-action-gravity/hidden-scalars"
+   "to": "development:zero-action-gravity/isocurvature"
   },
   {
    "from": "question:development:zero-action-gravity/superradiance#6",
