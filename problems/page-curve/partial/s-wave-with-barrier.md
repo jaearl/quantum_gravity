@@ -14,7 +14,7 @@ Hashimoto, Iizuka & Matsuo [1] put evaporation into their four-dimensional islan
 ## Derived in the sources
 - **[1]'s emission.** [1, Eq. 5.6]: dM/dt = −cα/(G_N²M²), "where $\alpha$ is a constant dependent on the spin of the radiating particle". [1, footnote 16]: "in the s-wave approximation which provides $\alpha=\frac{1}{384\pi}$", and "the effect of the graybody factor is not taken into account in this paper".
 - **[1]'s matter.** [1, Sec. 1]: "In this paper, we consider only free massless matter fields." And, for well-separated regions, "only the s-waves can contribute to $I(A;B)$".
-- **Page's hole.** [2, Sec. 1] assumes a hole large enough to emit "essentially only massless particles, which I shall assume are only photons and gravitons", with α ≈ 3.7474 × 10⁻⁵ [2, Eq. 1].
+- **Page's hole.** [2, introduction, before Eq. 1] assumes a hole large enough to emit "essentially only massless particles, which I shall assume are only photons and gravitons", with α ≈ 3.7474 × 10⁻⁵ [2, Eq. 1].
 
 ## Computed here
 From the transmission probabilities (script in `target-curve-by-emitted-species.md`; units G = 1, powers in 1/M² per helicity state):
@@ -63,4 +63,4 @@ near(1 / (192 * pi * a_him), 2, rel=1e-12); near(1 / (192 * pi * P_sc), 22, rel=
 
 ## Sources
 1. Hashimoto, Iizuka & Matsuo 2020, "Islands in Schwarzschild black holes", JHEP 06 (2020) 085, arXiv:2004.05863. Sec. 1 (Eqs. 1.9–1.14), Sec. 5 (Eqs. 5.6–5.10, footnote 16). **Opened** (ar5iv text).
-2. Page 2013, "Time Dependence of Hawking Radiation Entropy", arXiv:1301.4995. Sec. 1, Eq. 1. **Opened** (ar5iv text).
+2. Page 2013, "Time Dependence of Hawking Radiation Entropy", arXiv:1301.4995. Introduction (the paper has no numbered sections), Eq. 1. **Opened** (ar5iv text).
