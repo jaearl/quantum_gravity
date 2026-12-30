@@ -31615,6 +31615,11 @@
   {
    "from": "file:project/agent-performance.md",
    "rel": "refers",
+   "to": "synthesis:hawking-temperature"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
    "to": "test:gr-limit"
   },
   {
@@ -31691,6 +31696,11 @@
    "from": "file:project/improvement-log.md",
    "rel": "refers",
    "to": "scorecard:quadratic-gravity-fakeon/lorentz-violation-photons"
+  },
+  {
+   "from": "file:project/improvement-log.md",
+   "rel": "refers",
+   "to": "synthesis:hawking-temperature"
   },
   {
    "from": "file:project/improvement-log.md",
