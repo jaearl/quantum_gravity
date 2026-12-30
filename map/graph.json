@@ -2012,6 +2012,11 @@
    "label": "Loop quantum gravity's island calculation is eternal and bath-equivalent, its island shift is Planck-suppressed, and its evaporation-rate claim has the wrong sign",
    "kind": "file"
   },
+  "file:problems/page-curve/partial/lqg-self-dual-page-rule-regrowth.md": {
+   "path": "problems/page-curve/partial/lqg-self-dual-page-rule-regrowth.md",
+   "label": "Loop quantum gravity: Page's rule on the self-dual hole turns over, bottoms out at A_min/4 and then grows without bound",
+   "kind": "file"
+  },
   "file:problems/page-curve/partial/matter-only-algebra-curve.md": {
    "path": "problems/page-curve/partial/matter-only-algebra-curve.md",
    "label": "The matter-only algebra at null infinity: the size of its Page curve",
@@ -3231,6 +3236,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:0905.3170": {
+   "label": "L. Modesto & I. Prémont-Schwarz 2009, \"Self-dual black holes in LQG: theory and phenomenology\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:0905.3563": {
    "label": "Mukohyama 2009, \"Dark matter as integration constant in Hořava–Lifshitz gravity\"",
    "kind": "paper",
@@ -3597,6 +3607,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1101.5792": {
+   "label": "E. Alesci & L. Modesto 2011, \"Particle creation by loop black holes\"",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:1102.3130": {
    "label": "Dupuis & Livine 2011, \"Boundary State Stability under Spinfoam Evolution for the Quantum 4-Simplex\"",
    "kind": "paper",
@@ -3819,7 +3834,7 @@
    "opened": false
   },
   "paper:1202.0412": {
-   "label": "Hossenfelder, Modesto & Prémont-Schwarz 2012",
+   "label": "S. Hossenfelder, L. Modesto & I. Prémont-Schwarz 2012",
    "kind": "paper",
    "opened": true
   },
@@ -28870,6 +28885,31 @@
    "from": "file:problems/page-curve/partial/lqg-covariant-island-eternal.md",
    "rel": "refers",
    "to": "cell:loop-quantum-gravity/bh-unitarity"
+  },
+  {
+   "from": "file:problems/page-curve/partial/lqg-self-dual-page-rule-regrowth.md",
+   "rel": "cites",
+   "to": "paper:0905.3170"
+  },
+  {
+   "from": "file:problems/page-curve/partial/lqg-self-dual-page-rule-regrowth.md",
+   "rel": "cites",
+   "to": "paper:1101.5792"
+  },
+  {
+   "from": "file:problems/page-curve/partial/lqg-self-dual-page-rule-regrowth.md",
+   "rel": "cites",
+   "to": "paper:1202.0412"
+  },
+  {
+   "from": "file:problems/page-curve/partial/lqg-self-dual-page-rule-regrowth.md",
+   "rel": "cites",
+   "to": "paper:1301.4995"
+  },
+  {
+   "from": "file:problems/page-curve/partial/lqg-self-dual-page-rule-regrowth.md",
+   "rel": "refers",
+   "to": "cell:loop-quantum-gravity/hawking-temperature"
   },
   {
    "from": "file:problems/page-curve/partial/matter-only-algebra-curve.md",
