@@ -6,7 +6,7 @@
 The almost-commutative spectral Standard Model couples matter to a common spacetime metric [1]; the universal metric force alone gives identical free fall (inference). For composite bodies in canonical noncommutative space, Gnatenko derives universal trajectories in a nonuniform gravitational field if every constituent has the same mass times deformation parameter [2]. Without this condition, equal-mass bodies of different composition can accelerate differently. A κ-Minkowski construction gives a first-order, realization-dependent force involving the test mass [3]. Universal free fall has thus been derived for a restricted model; the three constructions do not supply a common alloy-specific prediction.
 
 ## Sources
-1. Chamseddine, Connes & Marcolli, 2006, Gravity and the Standard Model with neutrino mixing, hep-th/0610241, abstract opened.
+1. Chamseddine, Connes & Marcolli, 2006, Gravity and the Standard Model with neutrino mixing, arXiv:hep-th/0610241, abstract opened.
 2. Gnatenko, 2014, Composite system in noncommutative space and the equivalence principle, arXiv:1405.1353, Eqs. (58–60) and conclusions opened.
 3. Harikumar, Jurić & Meljanac, 2012, Geodesic equation in κ-Minkowski spacetime, arXiv:1203.1564, Newtonian-limit discussion opened.
 4. Chamseddine & Connes, 2005 preprint, Scale Invariance in the Spectral Action, hep-th/0512169, abstract opened.

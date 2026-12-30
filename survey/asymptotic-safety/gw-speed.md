@@ -16,7 +16,7 @@ I found no calculation of the speed of gravitational waves relative to light at 
 **Where I looked (30 November 2026):** one web search on gravitational-wave speed, GW170817 and asymptotic safety, and the text of [1], [3], [5] and [6] for speed and dispersion.
 
 ## Special cases and limits
-- **Background:** the statement is for flat space. In [1] a cosmological constant changes the spectral function only for small spectral values, of order |Λ|. Computed: √Λ is 1.0 × 10⁻²⁶ m⁻¹, against k = 2.1 × 10⁻⁶ m⁻¹ at 100 Hz. The authors describe this part as an off-shell computation.
+- **Background:** the statement is for flat space. In [1] a cosmological constant changes the spectral function only for spectral values below about √|8Λ| [1, Cosmological constant]. Computed: √Λ is 1.0 × 10⁻²⁶ m⁻¹, against k = 2.1 × 10⁻⁶ m⁻¹ at 100 Hz. The authors describe this part as an off-shell computation.
 - **Higher-curvature terms:** for waves in empty space they matter near sources or at wavelengths set by their couplings (judgment). Extra fields, as in scalar–tensor models, could change the speed and would need their own test. I found no asymptotically safe prediction for such a field.
 - **Very short wavelengths:** [3] questions whether nearly Planckian modes propagate at all, and proposes reading them as a form of dark matter. It also finds a second regime with the unusual sign on cosmological scales for trajectories with Λ > 0; I found no speed derived for it.
 - **Dimensional flow:** [5] studies effects of a scale-dependent dimension on wave amplitudes, not speed. Its table gives asymptotic safety an ultraviolet parameter of zero and no near-infrared effect, so [5]'s observable signal does not arise there (my reading).

@@ -6,7 +6,7 @@
 - task: 3339 (opening, requirement 7; bears on 8, 1 and 11)
 
 ## The idea
-`quadratic-gravity-fakeon` counts four gravitational inputs (`proposals/fakeon-finite-inputs`: "the Gauss–Bonnet term, a total derivative", is set aside), and its row 8 says the entropy is "A/4G plus a constant". The constant is the Gauss-Bonnet coupling, and it cannot be set aside: the one-loop counterterm of this action contains it with a fixed coefficient, so it runs [1, Eqs. 38, 40]. On a Schwarzschild hole only the combination of the Weyl and Gauss-Bonnet couplings appears, and its running is a logarithm of the horizon radius in the entropy, with a coefficient the framework fixes: 413/45 from the metric, 7.55 with the Standard Model.
+`quadratic-gravity-fakeon` counts four gravitational inputs (`proposals/fakeon-finite-inputs`: "the Gauss–Bonnet term, a total derivative", is set aside), and row 7 of its requirements table says the entropy is "A/4G plus a constant". The constant is the Gauss-Bonnet coupling, and it cannot be set aside: the one-loop counterterm of this action contains it with a fixed coefficient, so it runs [1, Eqs. 38, 40]. On a Schwarzschild hole only the combination of the Weyl and Gauss-Bonnet couplings appears, and its running is a logarithm of the horizon radius in the entropy, with a coefficient the framework fixes: 413/45 from the metric, 7.55 with the Standard Model.
 
 ## Assumptions
 1. The framework's rules (`proposals/quadratic-gravity-fakeon/proposal.md`); the running is that of the Euclidean theory (`fakeon-finite-inputs`, Step 3).

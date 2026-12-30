@@ -3,7 +3,7 @@
 - verdict: partial
 
 ## Basis
-**Spectral action (Connes' strand).** Linearised about Minkowski space, the spectral action's gravity sector (Einstein–Hilbert plus a Weyl-squared term) gives gravitational waves with a massless mode and an extra massive mode set by β, both quadrupole-sourced [1, Secs. III–IV; 2]. As β → ∞ it reduces to general relativity's massless graviton [2, text after Eq. 4]. A massless mode travels at c, so for that mode Δv = 0 in flat space (inference). The Weyl-squared correction vanishes on FLRW backgrounds [1, 2]. Bounds: β > 7.55 × 10⁻¹³ m⁻¹ from binary pulsars [2]; β ≳ 10⁻⁶ m⁻¹ from Gravity Probe B and β ≳ 10⁴ m⁻¹ from torsion balances [7]. I found no comparison of either mode with GW170817.
+**Spectral action (Connes' strand).** Linearised about Minkowski space, the spectral action's gravity sector (Einstein–Hilbert plus a Weyl-squared term) gives gravitational waves with a massless mode and an extra massive mode set by β, both quadrupole-sourced [1, Secs. III–IV; 2]. As β → ∞ it reduces to general relativity's massless graviton [2, text after Eq. 5]. A massless mode travels at c, so for that mode Δv = 0 in flat space (inference). The Weyl-squared correction vanishes on FLRW backgrounds [1, 2]. Bounds: β > 7.55 × 10⁻¹³ m⁻¹ from binary pulsars [2]; β ≳ 10⁻⁶ m⁻¹ from Gravity Probe B and β ≳ 10⁴ m⁻¹ from torsion balances [7]. I found no comparison of either mode with GW170817.
 
 **Non-commutative spacetimes.** For Moyal-type non-commutativity, published work changes the waveform's phase at 2PN order [3, 4], not propagation speed. For κ-Minkowski, speeds of scalar fields and photons are studied [5, 6], not gravitons.
 
@@ -21,7 +21,7 @@
 Searched 1–2 December 2026 by web search (arXiv); the arXiv search interface refused automated queries, so coverage is partial.
 
 ## Special cases and limits
-- **Massive mode** [1, 2, 7]: only frequencies above 2ω_c = βc propagate [2, Eq. 11]. With β ≳ 10⁴ m⁻¹ [7], βc ≳ 3 × 10¹² s⁻¹ (computed), far above GW170817's band, so there the massive mode does not propagate and only the massless one reaches the detector (inference). Its speed above cutoff is not computed there.
+- **Massive mode** [1, 2, 7]: the critical frequency is 2ω_c = βc [2, Eq. 11]; a wave of the massive mode propagates only above βc (standard for a massive field; not stated in [2]). With β ≳ 10⁴ m⁻¹ [7], βc ≳ 3 × 10¹² s⁻¹ (computed), far above GW170817's band, so there the massive mode does not propagate and only the massless one reaches the detector (inference). Its speed above cutoff is not computed there.
 - **Moyal** [3, 4]: bounds on Λ = |θ⁰ⁱ|/(l_P t_P) come from phase; [4] gets √Λ < 0.46 (95%) from GW190814, so Λ < about 0.21 (computed).
 - **κ-Minkowski, cosmology** [6]: the speed of light varies linearly with E/E_LV, cosmic time and the Hubble rate. A graviton analogue would face this entry (judgment).
 

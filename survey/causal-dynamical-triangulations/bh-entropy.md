@@ -3,7 +3,7 @@
 - verdict: not-addressed
 
 ## Basis
-I found no calculation of a black hole's entropy in this approach, by counting or otherwise. Dittrich and Loll derived a lattice expression for the expansion of light rays as a "horizon finder", and hoped later work would shed light on the origin of horizon entropy [1]. I found no simulation using it. A 2022 account says the first need is an invariant definition of a black hole in the nonperturbative theory, that Planckian analogues of horizons, areas and entropy are not obvious, and that little is known about whether black holes arise dynamically [2].
+I found no calculation of a black hole's entropy in this approach, by counting or otherwise. [1] itself says its counting "has nothing to do with a counting of microstates" (footnote 3). Dittrich and Loll derived a lattice expression for the expansion of light rays as a "horizon finder", and hoped later work would shed light on the origin of horizon entropy [1]. I found no simulation using it. A 2022 account says the first need is an invariant definition of a black hole in the nonperturbative theory, that Planckian analogues of horizons, areas and entropy are not obvious, and that little is known about whether black holes arise dynamically [2].
 
 ## Sources
 1. Dittrich & Loll 2005, "Counting a black hole in Lorentzian product triangulations", arXiv:gr-qc/0506035v1, abstract, Sec. 5. **Opened** in part.

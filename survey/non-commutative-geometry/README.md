@@ -24,3 +24,4 @@ partial 7, consistent 6, contested 2, in-tension 1, not-addressed 2.
 | [tensor-modes](tensor-modes.md) | in-tension | Neither strand fixes a value of r, but in each the published inflation scenario is reported to conflict with data, and I found no published defence: in-tension. |
 | [kerr-ringdown](kerr-ringdown.md) | partial | **Non-commutative spacetimes (twist).** One group computes spectra with a Drinfeld twist. |
 | [cosmological-constant](cosmological-constant.md) | consistent | In the spectral standard model, the leading term in the spectral action scales as the fourth power of the cutoff and multiplies the four-volume [1]. |
+| gravitational-entanglement | open |  |

@@ -8,9 +8,9 @@ Sorkin argued before the 1998 measurements that Λ should fluctuate with size ab
 ## Sources
 1. Surya 2019, Living Rev. Relativ., arXiv:1903.11544, Sec. 7.1. Review by a proponent. **Opened** in part.
 2. Ahmed, Dodelson, Greene & Sorkin 2002, "Everpresent Λ", arXiv:astro-ph/0209274v1. **Abstract opened.**
-3. Sorkin 2007, arXiv:0710.1675v1. **Abstract opened.**
+3. Sorkin 2007, arXiv:0710.1675v1. **Opened**: abstract, introduction and the Ever-present Λ sections (task 3554).
 4. Barrow 2006 (v2 2007), "A Strong Constraint on Ever-Present Lambda", arXiv:gr-qc/0612128v2. **Abstract opened.**
-5. Zuntz 2007, "The CMB in a Causal Set Universe", arXiv:0711.2904v1. **Abstract opened.**
+5. Zuntz 2007, "The CMB in a Causal Set Universe", arXiv:0711.2904v1. **Opened** in full (task 3524).
 6. Zwane, Afshordi & Sorkin 2017, "Cosmological Tests of Everpresent Λ", arXiv:1703.06265. **Abstract opened.**
 7. Das, Nasiri & Yazdi 2023, "Aspects of Everpresent Λ (I)", arXiv:2304.03819v2. **Abstract opened.**
 8. Das, Nasiri & Yazdi 2023, "Aspects of Everpresent Λ (II)", arXiv:2307.13743. **Abstract opened.**
@@ -24,7 +24,7 @@ Sorkin argued before the 1998 measurements that Λ should fluctuate with size ab
 - **Supernovae:** [8] finds that a small fraction of realisations fit better than ΛCDM, with small fluctuations at z < 1.5.
 
 ## Disputes
-- **Against:** [4] says fluctuations allowed by the background's isotropy are far too small to explain late acceleration. [5] concludes that causal set theory cannot explain it without radical alterations to general relativity.
+- **Against:** [4] says fluctuations allowed by the background's isotropy are far too small to explain late acceleration. [5] finds α below 10⁻⁶ or 10⁻⁷ (two assumed closures, read off the low-ℓ spectrum) against at least 10⁻² needed for acceleration, and concludes that causal set theory cannot explain it without radical alterations to general relativity [5, Sec. V].
 - **For:** [6] finds fits as good as ΛCDM, and eased tensions in H₀ and Lyman-α data.
 - **Since:** [8] finds that suppressing Λ near last scattering helps a lot, but χ² stays much larger than ΛCDM's, and the favoured variations are smaller than typical of the models.
 - **On the zero mean:** [9] argues that the mean topological charge, which the everpresent argument takes to vanish, does not, and that the sign of Λ is fixed.

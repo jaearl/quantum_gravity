@@ -66,6 +66,6 @@ If dark energy evolves, the test becomes matching the expansion history.
 
 ## Caveats
 - **Size of mismatch:** a sharp cutoff at the Planck energy E, ρ = E⁴/(16π²) for one massless field, gives about 10¹²¹ times the measured density (computed); 1 TeV gives about 10⁵⁶. [3] says a cutoff on spatial momentum breaks Lorentz invariance. Its renormalised Standard Model estimate is about 54 orders of magnitude too large, not 122, and it sets an electroweak contribution of about −10⁵⁵ times the critical density apart. None of these is a measurement.
-- **Is it constant?** [2] reports a preference for evolving dark energy over ΛCDM: 3.1σ with the CMB, 2.8–4.2σ adding supernovae, depending on the sample, and 2.4σ with simpler early-universe priors. [2] adds that an unknown systematic could be responsible. Not settled.
+- **Is it constant?** [2] reports a preference for evolving dark energy over ΛCDM: 3.1σ with the CMB, 2.8–4.2σ adding supernovae, depending on the sample, and 2.4σ with simpler early-universe priors. [2] adds that an unknown systematic could be responsible. [1] finds w₀ = −1.028 ± 0.031 with supernovae and BAO, assuming w_a = 0 (Sec. 7.4, Eq. 50), consistent with a constant (added after source check 3635). Not settled.
 - **Tension:** [2] finds its data 2.3σ from the CMB in ΛCDM.
 - **Newer values:** later releases may exist; none was opened.

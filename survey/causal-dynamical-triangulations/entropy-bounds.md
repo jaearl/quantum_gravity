@@ -18,7 +18,7 @@ I found no test of the covariant (Bousso) bound or of the holographic principle 
 - **What a test would need:** a notion of a light-sheet and of entropy on it. [4] says there are no obvious renormalised Planckian analogues of horizons, areas and entropy. [5] says observables in pure gravity are necessarily non-local.
 - **Lattice counting:** the path integral sums over triangulations weighted by the action, and their number enters the simulations as an entropy that grows with four-volume. That is a property of the sum over histories. It is not the entropy of a region, and comparing it with A/4 would be a mistake (judgment).
 - **Dimensional reduction:** with fewer effective dimensions at short distance there may be fewer degrees of freedom there. I found no work turning that into an area bound (my inference that it is natural to ask).
-- **Sister approach:** [2] reports 3/2 as consistent in Euclidean triangulations too, and says it could resolve the tension with holographic scaling.
+- **Sister approach:** [2] reports 3/2 as consistent in Euclidean triangulations too (favoured only within its simple fits [2, Sec. V B]), and says it could resolve the tension with holographic scaling.
 
 ## Disputes
 - **Value:** [1] gets about 3/2; [5] quotes about 2. [1] notes that another form of the argument needs 2, in some tension with its own values.

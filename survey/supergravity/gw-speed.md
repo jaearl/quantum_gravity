@@ -3,7 +3,7 @@
 - verdict: consistent
 
 ## Basis
-**Two-derivative theories, flat vacuum.** Supergravity about flat space is Poincaré invariant with a massless graviton. [1] builds the massless amplitudes of such theories from Poincaré invariance. The N = 8 theory has 256 massless states [2], with the graviton and 28 vectors among them (standard content). All travel at one speed in flat vacuum. On a background, the two-derivative Einstein-frame action has the ordinary R term, and scalars coupled through the metric rescale light cones together, so nothing separates the speeds (judgment). I found no such calculation for a cosmological background.
+**Two-derivative theories, flat vacuum.** Supergravity about flat space is Poincaré invariant with a massless graviton. [1] fixes the three-point amplitudes of such massless theories by Poincaré invariance and builds the rest with locality, unitarity and constructibility. The N = 8 theory has 256 massless states [2], with the graviton and 28 vectors among them (standard content). All travel at one speed in flat vacuum. On a background, the two-derivative Einstein-frame action has the ordinary R term, and scalars coupled through the metric rescale light cones together, so nothing separates the speeds (judgment). I found no such calculation for a cosmological background.
 
 **A published N = 1 extension where they can separate.** [3] supersymmetrises, in new-minimal four-dimensional N = 1 supergravity, the coupling of a scalar's kinetic term to the Einstein tensor, G^{ab}∂_aA∂_bĀ (Sec. 4.1, Eqs. 4.10–4.17), without harmful higher derivatives. The coefficient w² is a free scale of either sign (the reviewer reads w² = ±M⁻² after Eq. 4.15).
 

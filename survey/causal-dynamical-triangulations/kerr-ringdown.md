@@ -3,7 +3,7 @@
 - verdict: not-addressed
 
 ## Basis
-I found no work in this approach on quasinormal modes, rotating black holes, mergers or area increase. No black hole has been found in the simulations. A 2005 paper proposes a lattice horizon finder for approximately spherical geometries [1], and a 2022 account says that how to define a black hole nonperturbatively, and whether any arises dynamically, is largely unknown [2]. The entry calls predictions without a computed spectrum vacuous; here there is none.
+I found no work in this approach on quasinormal modes, rotating black holes, mergers or area increase. No black hole has been found in the simulations. A 2005 paper proposes a lattice horizon finder for approximately spherical geometries [1] (a rotating hole would need its general, non-integrated form, which [1, Sec. 5] calls considerably more involved), and a 2022 account says that how to define a black hole nonperturbatively, and whether any arises dynamically, is largely unknown [2]. The entry calls predictions without a computed spectrum vacuous; here there is none.
 
 ## Sources
 1. Dittrich & Loll 2005, "Counting a black hole in Lorentzian product triangulations", arXiv:gr-qc/0506035v1, abstract, Sec. 5. **Opened** in part.

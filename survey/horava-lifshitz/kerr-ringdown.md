@@ -12,7 +12,7 @@ For α = β = 0 (couplings singled out by gravitational-wave, solar-system and m
 4. Devecioğlu & Park 2026, "Rotating Black Holes from Scaling Transformations in Horava Gravity", arXiv:2611.30337v2. Abstract opened.
 5. Lee & Myung 2011, arXiv:1110.0574. Abstract opened.
 6. Varghese & Kuriakose 2009, arXiv:0909.4944v3. Abstract opened.
-7. Barausse, Jacobson & Sotiriou 2011, arXiv:1104.2889v2. Abstract opened.
+7. Barausse, Jacobson & Sotiriou 2011, arXiv:1104.2889v2. **Opened**: abstract, Secs. I, V, VI (task 3512).
 8. Ramos & Barausse 2018, arXiv:1811.07786. Abstract opened.
 9. Kovachik & Sibiryakov 2023, "Slowly moving black holes in khrono-metric model", arXiv:2311.12936v2. Abstract opened.
 
@@ -23,7 +23,7 @@ Searched 1 December 2026: arXiv abstracts with Hořava or khronometric and quasi
 - If light moves at c, GW170817 limits |η| to a few 10⁻¹⁵ (inference), far below the entry's 2%.
 - [2] found no such solution with the aᵢaⁱ term. [4]'s further solutions have null horizons that aren't Killing horizons.
 - With higher-curvature terms (λ = 1, zero Λ_W) Kerr is not a solution [5]. The static hole of the deformed original theory has longer-lived modes than Schwarzschild's [6].
-- Spherical infrared holes differ from Schwarzschild typically by no more than a few percent outside the horizon, for most parameters explored [7].
+- Spherical infrared holes differ from Schwarzschild by "less than 3% in most of the parameter space" in Hořava gravity [7, Sec. V]. [7] notes that the photon-orbit frequency it computes "regulates the frequency of the black hole gravitational quasi-normal modes, at least in the eikonal approximation". The solutions do not rotate.
 - Area increase: not found addressed.
 
 ## Disputes

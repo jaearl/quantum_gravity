@@ -127,7 +127,7 @@ It is the published theory of [1, 2, 6]. Unlike `zero-action-gravity`: no cutoff
 1. **The 56 μm prediction survives, in a changed form.** Below about 13/M the potential departs from Newton's by an oscillating factor: +16% at 2.95/M, −7% at 6/M. A departure that changes sign, with no Yukawa stage, is the signature; revision 1's "no sign change" held for the dropped exponential only. If M is at its floor the first overshoot is at 12.5 μm.
 2. No new particle from gravity on the real axis at any energy.
 3. No mass below 0.73 M_Pl²/M has a horizon (linear theory).
-4. Tree-level graviton scattering is Einstein's at all energies [8].
+4. Tree-level graviton scattering is Einstein's, whatever the form factor [8].
 With M free over 29 orders, 1 is a bound, not a number.
 
 ## What would kill it

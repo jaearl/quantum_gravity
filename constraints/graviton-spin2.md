@@ -50,7 +50,7 @@ A Lorentz-invariant theory with a graviton must couple it universally, with noth
 - Four-dimensional flat space, Poincaré invariance, unitarity, and an S-matrix with a massless spin-2 state and 1/(q·k) poles.
 - Leading order in q only. [1] offers evidence for a subleading theorem, checked at tree level.
 - [2] and [3] assume massless particles and amplitudes built from three-particle ones ("constructible"). Weinberg's soft argument does not need that (judgment).
-- [2] and [3] add that several interacting massless spin-2 species decouple, so one graviton per sector.
+- [2] and [3] add that several interacting massless spin-2 species decouple, so one graviton per sector. [3, Eqs. 37–38] shows it at four points for spin-2 particles alone, and notes that the same conclusion was proved off shell by BRST methods (its reference to Boulanger et al. 2000, not opened here). [3] does not itself derive equal couplings.
 - Not covered: massive gravitons, curved asymptotics, Lorentz-violating theories, and matter that does not couple to gravity at all.
 
 ## How a theory is tested against it

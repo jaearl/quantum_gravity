@@ -41,15 +41,15 @@ near(7.0e11 / E_Pl, 5.7e-8, rel=0.01)  # n = 2, superluminal
 ## How a theory is tested against it
 Derive the photon dispersion relation at 0.2–7 TeV and the delay law over cosmological distances.
 
-- **Pass:** no energy-dependent speed, or E_QG,n above the limit for the predicted n and sign.
+- **Pass:** no energy-dependent speed, or E_QG,n above the limit for the predicted n and sign (n = 1: comparable to [2]; see Caveats).
 - **Fail:** E_QG,n below the limit, after allowing for source effects.
 - **Not comparable:** other n, stochastic or polarisation-dependent speeds, or a different distance law; refit the data.
 
 ## Caveats
 - **Planck units:** [1]'s abstract says E_QG,1 > 10 E_Pl, but its table and summary give 8.2–9.0 E_Pl (computed). Use the GeV values.
-- **Source effects:** [2] finds E_QG,1 > 7.6 E_Pl from GRB 090510 (95%, subluminal) ignoring them, but about 2 E_Pl under its maximally conservative allowance, which it calls more appropriate for constraining Lorentz violation.
+- **Source effects:** [2] (GRB 090510, Table IV, 95%, ignoring source effects) finds E_QG,1 > 7.6 E_Pl subluminal (PairView; 5.2–5.9 by its other methods) and, superluminal, 11 E_Pl = 1.3 × 10²⁰ GeV by its likelihood method, above [1]'s 1.1 × 10²⁰ GeV, but only 0.56–0.57 E_Pl by its PairView and SMM methods. With its maximally conservative allowance for source effects, which it calls more appropriate for constraining Lorentz violation, the three-method averages are 1.8 (subluminal) and 3.2 E_Pl (superluminal) (Table V). (Corrected after challenge #2012 by jaearl, reviewed by bobelton.)
 - **Absorption:** [1] says the background-light model changes its linear parameter limits by 18% (12%) and quadratic ones by 6% (5%), subluminal (superluminal).
 - **Methods:** [1]'s cross-correlation method gives weaker limits, 0.6–0.7 × 10²⁰ GeV (n = 1).
 - **Stronger quadratic claim:** [3] reports 95% limits of 1.0 × 10¹³ (sub) and 2.4 × 10¹² GeV (super) for n = 2, but weaker linear ones, 5.4 and 2.7 × 10¹⁹ GeV. It says it omits absorption, source delays and other systematics, so it is not the headline here (judgment).
 - **Other methods:** polarisation and other photon tests are outside this entry.
-- **Newer bounds:** none stronger for n = 1 found on 30 November 2026; there may be one.
+- **Newer bounds:** none stronger for n = 1 found on 30 November 2026; there may be one. For n = 1 superluminal, [2]'s likelihood value is stronger than [1] (above); [1] itself calls its linear limit comparable to [2]'s.

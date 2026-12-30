@@ -31,7 +31,7 @@ This is the first black-hole number on which the framework's two ways of meeting
 
 ## Calculation
 
-**Step 1: the logarithm from the framework's own rule.** On a hole of size a the proper-time integral is cut below by ℓ² (rule 2) and above by the size of the geometry, s ≈ a², beyond which the expansion in s fails and the non-zero modes are damped [1, Sec. 2.2]. The s⁰ term gives
+**Step 1: the logarithm from the framework's own rule.** On a hole of size a the proper-time integral is cut below by ℓ² (rule 2) and above at s of order a² (in Sen's treatment by subtracting a reference hole of fixed size, so that s/a² stays small and the small-s expansion applies) [1, Sec. 2.3, Eq. 2.19]. The s⁰ term gives
 
 $$\ln Z \supset \tfrac12\int_{\ell^2}^{a^2}\frac{ds}{s}\;\sum_i w_i\!\int\! d^4x\sqrt{g}\,K_0^{(i)} = C\,\ln\frac{a}{\ell},\qquad C=\sum_i w_i\!\int\! d^4x\sqrt g\,K_0^{(i)},$$
 
@@ -113,7 +113,7 @@ assert abs(log(3e3 / (l_over_lp * lp)) - 88) < 0.5
 ## What was tried and not done
 
 - **The unimodular rule.** The 424 is for the full metric fluctuation. The framework integrates only tracefree fluctuations with volume-preserving gauge symmetry. Whether that changes the on-shell one-loop logarithm on a Ricci-flat background is not derived here, and the literature that claims the two agree on shell was not opened. This is the main gap.
-- **Order in 1/N.** The matter terms and the metric loop are the same order as the metric's g = 16 in attack 5; the framework is "defined to this order only", so the metric loop is inside it. That the fluctuation operator is Einstein's below 1/ℓ rests on the induced action; Sen cites an argument that higher-derivative terms do not change the coefficient [1, Sec. 1], not checked.
+- **Order in 1/N.** The matter terms and the metric loop are the same order as the metric's g = 16 in attack 5; the framework is "defined to this order only" (`proposal.md`, rule 2), so the metric loop is inside it. That the fluctuation operator is Einstein's below 1/ℓ rests on the induced action; Sen cites an argument that higher-derivative terms do not change the coefficient [1, Sec. 1], not checked.
 - **Interactions.** Sen's formula is for fields "minimally coupled to gravity without any other interactions", with abelian vectors. The two "every field massless" rows ignore the gauge and Yukawa couplings and are formal; `sources/notes/1205.0971.md` records a later argument that dimensionless couplings shift the coefficient at higher loops (not opened). The astrophysical rows involve only free fields.
 - **Zero modes and the ensemble terms** are taken from Sen, not rederived. Charged or extremal holes, and holes in a universe with Λ > 0 (where Sen finds no ln a from non-zero modes, Sec. 2.6 as recorded in the note), are not treated.
 

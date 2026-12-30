@@ -14,7 +14,7 @@
 2. Chamseddine & Connes 1996, "The Spectral Action Principle", arXiv:hep-th/9606001, Sec. 2, Eqs. 2.25–2.26. **Opened** in part.
 3. Moffat 2000, "Perturbative Noncommutative Quantum Gravity", arXiv:hep-th/0008089. **Opened** in part.
 4. Devastato, Kurkov & Lizzi 2019, "Spectral Noncommutative Geometry, Standard Model and all that", arXiv:1906.09583, Sec. 5.4. Review. **Opened** in part.
-5. Kurkov, Lizzi & Vassilevich 2013, "High energy bosons do not propagate", arXiv:1312.2235. **Abstract opened.**
+5. Kurkov, Lizzi & Vassilevich 2013, "High energy bosons do not propagate", arXiv:1312.2235. **Opened**: TeX checked for the propagators; it does not itself discuss renormalisability (task 3491).
 
 Texts in the ar5iv rendering. Searched 2 December 2026: two web searches and text searches of [1–3].
 
