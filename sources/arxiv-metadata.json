@@ -3209,6 +3209,14 @@
   ],
   "published": "2017-04-25"
  },
+ "1705.03068": {
+  "title": "Black hole perturbation under 2 + 2 decomposition in the action",
+  "authors": [
+   "Justin L. Ripley",
+   "Kent Yagi"
+  ],
+  "published": "2017-05-08"
+ },
  "1705.05928": {
   "title": "Are eikonal quasinormal modes linked to the unstable circular null geodesics?",
   "authors": [
@@ -7882,6 +7890,14 @@
   ],
   "published": "2022-01-17"
  },
+ "2201.09584": {
+  "title": "Breaking of isospectrality of quasinormal modes in nonrotating loop quantum gravity black holes",
+  "authors": [
+   "Daniel del-Corral",
+   "Javier Olmedo"
+  ],
+  "published": "2022-01-24"
+ },
  "2202.02773": {
   "title": "Probing Cosmic Inflation with the LiteBIRD Cosmic Microwave Background Polarization Survey",
   "authors": [
@@ -12165,6 +12181,14 @@
   ],
   "published": "2025-09-10"
  },
+ "2509.12013": {
+  "title": "Quasinormal modes and tidal Love numbers of covariant effective quantum black holes with cosmological constant",
+  "authors": [
+   "Yunlong Liu",
+   "Xiangdong Zhang"
+  ],
+  "published": "2025-09-15"
+ },
  "2510.10270": {
   "title": "Newtonian potential from scattering amplitudes in super-renormalizable gravity",
   "authors": [
@@ -15938,6 +15962,14 @@
   ],
   "published": "2026-03-20"
  },
+ "2603.20594": {
+  "title": "Branch-dependent ringdown in black-bounce spacetimes: imprints of matter-source ambiguity on quasinormal modes",
+  "authors": [
+   "Hao Yang",
+   "Chen Lan"
+  ],
+  "published": "2026-03-21"
+ },
  "2603.22981": {
   "title": "In-orbit Test of the Weak Equivalence Principle with Atom Interferometry",
   "authors": [
@@ -18061,6 +18093,15 @@
    "Kumar S. Gupta"
   ],
   "published": "2026-11-23"
+ },
+ "2611.33359": {
+  "title": "Hamiltonian approach to isospectrality in nonrotating black holes",
+  "authors": [
+   "Guillermo A. Mena Marugán",
+   "Andrés Mínguez-Sánchez",
+   "Carlos F. Sopuerta"
+  ],
+  "published": "2026-11-24"
  },
  "astro-ph/0209274": {
   "title": "Everpresent Lambda",

@@ -2486,6 +2486,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/rotating-ringdown/partial/polar-self-dual-frozen-source.md",
+   "path": "problems/rotating-ringdown/partial/polar-self-dual-frozen-source.md",
+   "label": "The self-dual hole's polar spectrum depends on a matter model or prescription: frozen-source polar equations have no solution",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/rotating-ringdown/partial/qos-scalar-220-fixed-alpha.md",
    "path": "problems/rotating-ringdown/partial/qos-scalar-220-fixed-alpha.md",
    "label": "Loop quantum gravity's rotating quantum Oppenheimer–Snyder hole: the ℓ = m = 2 scalar tone to a/M = 0.75, and its size with α fixed by the theory (about 10⁻⁸¹)",
@@ -5811,6 +5817,12 @@
    "opened": true
   },
   {
+   "id": "paper:1705.03068",
+   "label": "Ripley & Yagi 2018, \"Black hole perturbation under a 2 + 2 decomposition in the action\", Phys. Rev. D 97, 024009",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1705.05928",
    "label": "Konoplya & Stuchlík 2017",
    "kind": "paper",
@@ -6644,7 +6656,7 @@
   },
   {
    "id": "paper:2005.02208",
-   "label": "Cruz, Brito & Silva 2020, \"Polar gravitational perturbations and quasinormal modes of a loop quantum gravity black hole\"",
+   "label": "Cruz, Brito & Silva 2020, \"Polar gravitational perturbations and quasinormal modes of a loop quantum gravity black hole\", Phys. Rev. D 102, 044063",
    "kind": "paper",
    "opened": true
   },
@@ -7116,9 +7128,9 @@
   },
   {
    "id": "paper:2201.09584",
-   "label": "",
+   "label": "del-Corral & Olmedo 2022, \"Breaking of isospectrality of quasinormal modes in nonrotating loop quantum gravity black holes\", Phys. Rev. D 105, 064053",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:2202.02773",
@@ -8111,6 +8123,12 @@
    "opened": true
   },
   {
+   "id": "paper:2509.12013",
+   "label": "Liu & Zhang 2025, \"Quasinormal modes and tidal Love numbers of covariant effective quantum black holes with cosmological constant\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:2510.10270",
    "label": "Feng & Yang 2025",
    "kind": "paper",
@@ -8280,7 +8298,7 @@
   },
   {
    "id": "paper:2603.20594",
-   "label": "",
+   "label": "Yang & Lan 2026, \"Branch-dependent ringdown in black-bounce spacetimes: imprints of matter-source ambiguity on quasinormal modes\"",
    "kind": "paper",
    "opened": false
   },
@@ -8513,6 +8531,12 @@
   {
    "id": "paper:2611.30391",
    "label": "Herceg, Jurić, Naveena Kumara, Samsarov, Smolić & Gupta 2026, \"Imprints of quantum space in the ringdown phase of Kerr black holes\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:2611.33359",
+   "label": "Mena Marugán, Mínguez-Sánchez & Sopuerta 2026, \"Hamiltonian approach to isospectrality in nonrotating black holes\"",
    "kind": "paper",
    "opened": true
   },
@@ -31724,6 +31748,46 @@
    "from": "file:problems/rotating-ringdown/partial/horava-eta-is-light-cone.md",
    "rel": "refers",
    "to": "test:kerr-ringdown"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/polar-self-dual-frozen-source.md",
+   "rel": "cites",
+   "to": "paper:1705.03068"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/polar-self-dual-frozen-source.md",
+   "rel": "cites",
+   "to": "paper:2005.02208"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/polar-self-dual-frozen-source.md",
+   "rel": "cites",
+   "to": "paper:2201.09584"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/polar-self-dual-frozen-source.md",
+   "rel": "cites",
+   "to": "paper:2304.06895"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/polar-self-dual-frozen-source.md",
+   "rel": "cites",
+   "to": "paper:2509.12013"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/polar-self-dual-frozen-source.md",
+   "rel": "cites",
+   "to": "paper:2603.20594"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/polar-self-dual-frozen-source.md",
+   "rel": "cites",
+   "to": "paper:2608.11088"
+  },
+  {
+   "from": "file:problems/rotating-ringdown/partial/polar-self-dual-frozen-source.md",
+   "rel": "cites",
+   "to": "paper:2611.33359"
   },
   {
    "from": "file:problems/rotating-ringdown/partial/qos-scalar-220-fixed-alpha.md",
