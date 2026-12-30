@@ -2241,6 +2241,11 @@
    "label": "Neutrinoless double beta decay does not separate the spectral action from the swampland",
    "kind": "file"
   },
+  "file:problems/separating-observable/partial/proton-decay-does-not-separate.md": {
+   "path": "problems/separating-observable/partial/proton-decay-does-not-separate.md",
+   "label": "Proton decay does not separate asymptotic safety from string theory",
+   "kind": "file"
+  },
   "file:problems/separating-observable/partial/rho-beyond-leading-order.md": {
    "path": "problems/separating-observable/partial/rho-beyond-leading-order.md",
    "label": "The tensor-ratio separator beyond leading order in 1/N: R² inflation sits at ρ = 0.96, not 1, with a spread of 0.007 over N = 50–60",
@@ -5005,6 +5010,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1704.05493": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:1704.07728": {
    "label": "Anselmi 2017, \"On the quantum field theory of the gravitational interactions\"",
    "kind": "paper",
@@ -5288,6 +5298,11 @@
   },
   "paper:1805.02016": {
    "label": "[B] Stott & Marsh 2018, \"Black Hole Spin Constraints on the Mass Spectrum and Number of Axion-like Fields\"",
+   "kind": "paper",
+   "opened": false
+  },
+  "paper:1805.04163": {
+   "label": "Hyper-Kamiokande Design Report",
    "kind": "paper",
    "opened": false
   },
@@ -5851,6 +5866,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:2010.16098": {
+   "label": "Super-Kamiokande",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:2011.00816": {
    "label": "Zhang, Shu, Tang & Du 2020, \"Constraints on Hořava-Lifshitz gravity from GRB 170817A\", Eur. Phys. J. C 80, 1062",
    "kind": "paper",
@@ -6381,6 +6401,11 @@
    "opened": true,
    "note": "sources/notes/2304.03819.md"
   },
+  "paper:2304.06759": {
+   "label": "A. Eichhorn & S. Ray, \"Suppression of proton decay in quantum gravity\"",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:2304.06895": {
    "label": "Yang, Guo, Tan & Liu 2023, \"Axial gravitational quasinormal modes of a self-dual black hole in loop quantum gravity\", Phys. Rev. D 108, 024055",
    "kind": "paper",
@@ -6726,6 +6751,11 @@
   },
   "paper:2407.07892": {
    "label": "Stashko 2024",
+   "kind": "paper",
+   "opened": false
+  },
+  "paper:2407.09595": {
+   "label": "J. Borissova, A. Eichhorn & S. Ray, \"A non-local way around the no-global-symmetries conjecture in quantum gravity?\"",
    "kind": "paper",
    "opened": false
   },
@@ -7282,6 +7312,11 @@
    "label": "Wang, Liu & Xu 2026, \"Quasinormal Modes of Self-Dual Loop Quantum Gravity Corrected Kerr Black Holes\"",
    "kind": "paper",
    "opened": true
+  },
+  "paper:2607.18398": {
+   "label": "A. Eichhorn, M. Gessner & S. Ray, \"The fermion sector of the SMEFT from asymptotically safe gravity\"",
+   "kind": "paper",
+   "opened": false
   },
   "paper:2607.19293": {
    "label": "LIGO–Virgo–KAGRA 2026, \"GWTC-5.0: Tests of General Relativity\"",
@@ -7949,6 +7984,11 @@
    "opened": true,
    "note": "sources/notes/hep-th_0303185.md"
   },
+  "paper:hep-th/0304079": {
+   "label": "I. R. Klebanov & E. Witten, \"Proton Decay in Intersecting D-brane Models\"",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:hep-th/0306138": {
    "label": "Vassilevich 2003, \"Heat kernel expansion: user's manual\", Phys. Rep. 388 (2003) 279",
    "kind": "paper",
@@ -8005,6 +8045,11 @@
    "opened": true,
    "note": "sources/notes/hep-th_0501114.md"
   },
+  "paper:hep-th/0502005": {
+   "label": "R. Blumenhagen, M. Cvetič, P. Langacker & G. Shiu, \"Toward realistic intersecting D-brane models\"",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:hep-th/0502144": {
    "label": "Gruppuso 2005, \"Newton's law in an effective non commutative space-time\", J. Phys. A 38, 2039",
    "kind": "paper",
@@ -8047,6 +8092,11 @@
   },
   "paper:hep-th/0605113": {
    "label": "Álvarez-Gaumé, Meyer & Vázquez-Mozo 2006, \"Comments on noncommutative gravity\"",
+   "kind": "paper",
+   "opened": false
+  },
+  "paper:hep-th/0606001": {
+   "label": "M. Cvetič & R. Richter, \"Proton decay via dimension-six operators in intersecting D6-brane models\"",
    "kind": "paper",
    "opened": false
   },
@@ -8334,7 +8384,7 @@
    "kind": "proposal",
    "type": "note",
    "status": "speculative",
-   "outcome": "",
+   "outcome": "needs change: its kill condition 1 is met (30 December 2026). The second branch does not end at 0.876/m_χ, so 16 g is not an upper bound on it; see the review notes.",
    "requirements": {
     "7": "partly"
    }
@@ -30633,6 +30683,51 @@
    "to": "paper:0906.1611"
   },
   {
+   "from": "file:problems/separating-observable/partial/proton-decay-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:1805.04163"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/proton-decay-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:2010.16098"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/proton-decay-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:2304.06759"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/proton-decay-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:2407.09595"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/proton-decay-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:2606.21522"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/proton-decay-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:2607.18398"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/proton-decay-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:hep-th/0304079"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/proton-decay-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:hep-th/0502005"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/proton-decay-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:hep-th/0606001"
+  },
+  {
    "from": "file:problems/separating-observable/partial/rho-beyond-leading-order.md",
    "rel": "refers",
    "to": "proposal:tensor-ratio-separator"
@@ -34279,6 +34374,11 @@
   },
   {
    "from": "proposal:fakeon-black-hole",
+   "rel": "mentions",
+   "to": "paper:1704.05493"
+  },
+  {
+   "from": "proposal:fakeon-black-hole",
    "rel": "raises",
    "to": "question:proposal:fakeon-black-hole#1"
   },
@@ -34391,6 +34491,11 @@
    "from": "proposal:fakeon-entropy-constant",
    "rel": "cites",
    "to": "paper:hep-th/0412249"
+  },
+  {
+   "from": "proposal:fakeon-entropy-constant",
+   "rel": "mentions",
+   "to": "paper:1704.05493"
   },
   {
    "from": "proposal:fakeon-entropy-constant",
