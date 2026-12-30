@@ -97,7 +97,7 @@ assert 0.02/Pc/cf > 400
 
 ## What it leaves open
 - The rotating case: only Newman–Janis rotating self-dual metrics exist, with scalar modes (Wang, Liu & Xu 2026, arXiv:2607.15324, survey cell [4]). A first-order-in-P coefficient for the 220 tensor mode at a = 0.68 would close the gap. Given this result it would matter only if that coefficient exceeded about 1200.
-- The polar coefficient (from [3]'s potential, with [1]'s fixed-ADM normalisation).
+- The polar coefficient (from [3]'s potential, with [1]'s fixed-ADM normalisation). Settled as a dead end in `polar-self-dual-frozen-source`: [3]'s equations have no solution at O(P) with the source held fixed, so the coefficient needs a matter model.
 - Whether a different matter interpretation changes the axial coefficient by more than O(1).
 
 ## Relation to existing work
