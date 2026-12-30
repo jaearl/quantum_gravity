@@ -3152,9 +3152,9 @@
    "opened": false
   },
   "paper:0808.4112": {
-   "label": "Z. Bern, L. J. Dixon, D. C. Dunbar, M. Perelstein and J. S. Rozowsky, Nucl. Phys. B 530, 401 (1998)",
+   "label": "Z. Bern, J. J. M. Carrasco, L. J. Dixon, H. Johansson and R. Roiban 2008, \"Manifest Ultraviolet Behavior for the Three-Loop Four-Point Amplitude of N=8 Supergra",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:0810.5591": {
    "label": "Philpott, Dowker & Sorkin 2008 (v3 2009), \"Energy-momentum diffusion from spacetime discreteness\"",
@@ -34119,6 +34119,16 @@
    "from": "proposal:fakeon-state-count",
    "rel": "cites",
    "to": "paper:hep-th/0409024"
+  },
+  {
+   "from": "proposal:fakeon-state-count",
+   "rel": "mentions",
+   "to": "paper:1804.09944"
+  },
+  {
+   "from": "proposal:fakeon-state-count",
+   "rel": "mentions",
+   "to": "paper:1809.05037"
   },
   {
    "from": "proposal:fakeon-state-count",
