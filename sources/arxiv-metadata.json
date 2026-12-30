@@ -3080,6 +3080,13 @@
   ],
   "published": "2016-09-17"
  },
+ "1611.02705": {
+  "title": "Heavy Fields and Gravity",
+  "authors": [
+   "Garrett Goon"
+  ],
+  "published": "2016-11-08"
+ },
  "1611.07534": {
   "title": "Soft Photon and Graviton Theorems in Effective Field Theory",
   "authors": [
@@ -9332,6 +9339,16 @@
   ],
   "published": "2024-02-13"
  },
+ "2403.00051": {
+  "title": "Sudden breakdown of effective field theory near cool Kerr-Newman black holes",
+  "authors": [
+   "Gary T. Horowitz",
+   "Maciej Kolanowski",
+   "Grant N. Remmen",
+   "Jorge E. Santos"
+  ],
+  "published": "2024-02-29"
+ },
  "2403.01910": {
   "title": "Status of Birkhoff's theorem in polymerized semiclassical regime of Loop Quantum Gravity",
   "authors": [
@@ -9556,6 +9573,18 @@
    "Hermann Nicolai"
   ],
   "published": "2024-09-27"
+ },
+ "2410.05380": {
+  "title": "NuFit-6.0: Updated global analysis of three-flavor neutrino oscillations",
+  "authors": [
+   "Ivan Esteban",
+   "M. C. Gonzalez-Garcia",
+   "Michele Maltoni",
+   "Ivan Martinez-Soler",
+   "João Paulo Pinheiro",
+   "Thomas Schwetz"
+  ],
+  "published": "2024-10-07"
  },
  "2411.00938": {
   "title": "Asymptotic Safety within on-shell perturbation theory",
@@ -18250,6 +18279,19 @@
    "Luca Bombelli"
   ],
   "published": "2026-11-06"
+ },
+ "2611.12096": {
+  "title": "Two-Loop $n$-Point Identical Helicity Amplitude for Gravity Minimally Coupled to a Chiral Fermion",
+  "authors": [
+   "Zvi Bern",
+   "Calvin",
+   "Chen",
+   "Enrico Herrmann",
+   "Anthony Morales",
+   "Radu Roiban",
+   "Michael S. Ruf"
+  ],
+  "published": "2026-11-09"
  },
  "2611.15795": {
   "title": "How to find regular black-hole islands in the swamp",
