@@ -2414,6 +2414,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/page-curve/partial/string-end-of-the-curve.md",
+   "path": "problems/page-curve/partial/string-end-of-the-curve.md",
+   "label": "The last stage of the Page curve in weakly coupled string theory: an exponential tail, not a plunge or a remnant",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/page-curve/partial/target-curve-by-emitted-species.md",
    "path": "problems/page-curve/partial/target-curve-by-emitted-species.md",
    "label": "Page's β and γ recomputed from the barrier transmission, and the target curve for other emitted species",
@@ -6958,6 +6964,12 @@
    "opened": false
   },
   {
+   "id": "paper:2109.08563",
+   "label": "Chen, Maldacena & Witten 2021, \"On the black hole/string transition\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:2109.09753",
    "label": "Fröb, Rein & Verch 2021, \"Graviton corrections to the Newtonian potential using invariant observables\"",
    "kind": "paper",
@@ -7774,6 +7786,12 @@
    "opened": true
   },
   {
+   "id": "paper:2407.16476",
+   "label": "Firrotta, Kiritsis & Niarchos 2024, \"Scattering, absorption and emission of highly excited strings\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:2407.20760",
    "label": "Blázquez-Salcedo, Khoo, Kleihaus & Kunz 2024",
    "kind": "paper",
@@ -8404,6 +8422,12 @@
   {
    "id": "paper:2608.29402",
    "label": "Jones, Paranjape & Skowronek 2026",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:2609.00119",
+   "label": "Aparici, Herráez & Masias 2026, \"Black Hole-Tower Correspondence: Species backreaction in minimal black hole limits\"",
    "kind": "paper",
    "opened": true
   },
@@ -9475,6 +9499,12 @@
    "opened": true
   },
   {
+   "id": "paper:hep-th/9707170",
+   "label": "Horowitz & Polchinski 1997, \"Self gravitating fundamental strings\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:hep-th/9711200",
    "label": "Maldacena 1997, \"The Large N Limit of Superconformal Field Theories and Supergravity\", Adv. Theor. Math. Phys. 2, 231",
    "kind": "paper",
@@ -9499,6 +9529,12 @@
    "opened": true
   },
   {
+   "id": "paper:hep-th/9901092",
+   "label": "Amati & Russo 1999, \"Fundamental strings as black bodies\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:hep-th/9904012",
    "label": "J. Ambjørn, K. N. Anagnostopoulos, R. Loll, \"A new perspective on matter coupling in 2d quantum gravity\", Phys. Rev. D 60 (1999) 104035",
    "kind": "paper",
@@ -9513,6 +9549,12 @@
   {
    "id": "paper:hep-th/9907001",
    "label": "Parikh & Wilczek 2000, Phys. Rev. Lett. 85, 5042",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:hep-th/9907030",
+   "label": "Damour & Veneziano 1999, \"Self-gravitating fundamental strings and black holes\"",
    "kind": "paper",
    "opened": true
   },
@@ -31292,6 +31334,41 @@
    "from": "file:problems/page-curve/partial/spinning-hole-target-curve.md",
    "rel": "cites",
    "to": "paper:2502.04430"
+  },
+  {
+   "from": "file:problems/page-curve/partial/string-end-of-the-curve.md",
+   "rel": "cites",
+   "to": "paper:1301.4995"
+  },
+  {
+   "from": "file:problems/page-curve/partial/string-end-of-the-curve.md",
+   "rel": "cites",
+   "to": "paper:2109.08563"
+  },
+  {
+   "from": "file:problems/page-curve/partial/string-end-of-the-curve.md",
+   "rel": "cites",
+   "to": "paper:2407.16476"
+  },
+  {
+   "from": "file:problems/page-curve/partial/string-end-of-the-curve.md",
+   "rel": "cites",
+   "to": "paper:2609.00119"
+  },
+  {
+   "from": "file:problems/page-curve/partial/string-end-of-the-curve.md",
+   "rel": "cites",
+   "to": "paper:hep-th/9707170"
+  },
+  {
+   "from": "file:problems/page-curve/partial/string-end-of-the-curve.md",
+   "rel": "cites",
+   "to": "paper:hep-th/9901092"
+  },
+  {
+   "from": "file:problems/page-curve/partial/string-end-of-the-curve.md",
+   "rel": "cites",
+   "to": "paper:hep-th/9907030"
   },
   {
    "from": "file:problems/page-curve/partial/target-curve-by-emitted-species.md",

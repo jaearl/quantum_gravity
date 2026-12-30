@@ -5691,6 +5691,15 @@
   ],
   "published": "2021-09-15"
  },
+ "2109.08563": {
+  "title": "On the black hole/string transition",
+  "authors": [
+   "Yiming Chen",
+   "Juan Maldacena",
+   "Edward Witten"
+  ],
+  "published": "2021-09-17"
+ },
  "2109.09753": {
   "title": "Graviton corrections to the Newtonian potential using invariant observables",
   "authors": [
@@ -9294,6 +9303,15 @@
    "Marina David"
   ],
   "published": "2024-07-16"
+ },
+ "2407.16476": {
+  "title": "Scattering, Absorption and Emission of Highly Excited Strings",
+  "authors": [
+   "Maurizio Firrotta",
+   "Elias Kiritsis",
+   "Vasilis Niarchos"
+  ],
+  "published": "2024-07-23"
  },
  "2407.20760": {
   "title": "Quasinormal modes of rapidly rotating Einstein-Gauss-Bonnet-dilaton black holes",
@@ -17918,6 +17936,15 @@
   ],
   "published": "2026-08-29"
  },
+ "2609.00119": {
+  "title": "Black Hole-Tower Correspondence: Species backreaction in minimal black hole limits",
+  "authors": [
+   "Miquel Aparici",
+   "Alvaro Herráez",
+   "Joaquin Masias"
+  ],
+  "published": "2026-08-31"
+ },
  "2609.01039": {
   "title": "Logarithmic corrections to the entropy of near-extremal rotating black holes",
   "authors": [
@@ -19356,6 +19383,14 @@
   ],
   "published": "1997-03-25"
  },
+ "hep-th/9707170": {
+  "title": "Self Gravitating Fundamental Strings",
+  "authors": [
+   "Gary T. Horowitz",
+   "Joseph Polchinski"
+  ],
+  "published": "1997-07-18"
+ },
  "hep-th/9711200": {
   "title": "The Large N Limit of Superconformal Field Theories and Supergravity",
   "authors": [
@@ -19390,6 +19425,14 @@
   ],
   "published": "1998-10-07"
  },
+ "hep-th/9901092": {
+  "title": "Fundamental Strings as Black Bodies",
+  "authors": [
+   "D. Amati",
+   "J. G. Russo"
+  ],
+  "published": "1999-01-20"
+ },
  "hep-th/9904012": {
   "title": "A new perspective on matter coupling in 2d quantum gravity",
   "authors": [
@@ -19413,6 +19456,14 @@
    "Frank Wilczek"
   ],
   "published": "1999-07-01"
+ },
+ "hep-th/9907030": {
+  "title": "Self-gravitating fundamental strings and black-holes",
+  "authors": [
+   "Thibault Damour",
+   "Gabriele Veneziano"
+  ],
+  "published": "1999-07-06"
  },
  "hep-th/9907110": {
   "title": "Waves on Noncommutative Spacetime and Gamma-Ray Bursts",
