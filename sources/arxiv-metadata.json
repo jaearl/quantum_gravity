@@ -1658,6 +1658,16 @@
   ],
   "published": "2012-10-17"
  },
+ "1210.6057": {
+  "title": "A One-Loop Test of Quantum Supergravity",
+  "authors": [
+   "Sayantani Bhattacharyya",
+   "Alba Grassi",
+   "Marcos Marino",
+   "Ashoke Sen"
+  ],
+  "published": "2012-10-22"
+ },
  "1210.6215": {
   "title": "Pure connection formalism for gravity: Feynman rules and the graviton-graviton scattering",
   "authors": [
@@ -3385,6 +3395,16 @@
    "INTEGRAL"
   ],
   "published": "2017-10-16"
+ },
+ "1711.01076": {
+  "title": "A One-loop Test of Quantum Black Holes in Anti de Sitter Space",
+  "authors": [
+   "James T. Liu",
+   "Leopoldo A. Pando Zayas",
+   "Vimal Rathee",
+   "Wenli Zhao"
+  ],
+  "published": "2017-11-03"
  },
  "1711.01617": {
   "title": "Can we observe fuzzballs or firewalls?",
@@ -7871,6 +7891,16 @@
   ],
   "published": "2021-12-15"
  },
+ "2112.09444": {
+  "title": "Non-topological logarithmic corrections in minimal gauged supergravity",
+  "authors": [
+   "Marina David",
+   "Victor Godet",
+   "Zhihan Liu",
+   "Leopoldo A. Pando Zayas"
+  ],
+  "published": "2021-12-17"
+ },
  "2201.05174": {
   "title": "A mode-sum prescription for the renormalized stress energy tensor on black hole spacetimes",
   "authors": [
@@ -8805,6 +8835,17 @@
    "Benjamin Knorr"
   ],
   "published": "2023-12-06"
+ },
+ "2312.08909": {
+  "title": "A compendium of logarithmic corrections in AdS/CFT",
+  "authors": [
+   "Nikolay Bobev",
+   "Marina David",
+   "Junho Hong",
+   "Valentin Reys",
+   "Xuao Zhang"
+  ],
+  "published": "2023-12-14"
  },
  "2312.09045": {
   "title": "High-energy behavior of scattering amplitudes in theories with purely virtual particles",
@@ -16058,6 +16099,14 @@
    "Emiliano Maria Glaviano"
   ],
   "published": "2026-05-27"
+ },
+ "2606.01167": {
+  "title": "One-loop divergences for KK theories on $\\mathrm{AdS}\\times S$ spaces; a reanalysis of $\\mathrm{AdS}_4 \\times S^7\\,\\big/$ ABJM precision holography",
+  "authors": [
+   "Federico Arrighi",
+   "Lorenzo Casarin"
+  ],
+  "published": "2026-05-31"
  },
  "2606.13098": {
   "title": "The Graviton Propagator in Asymptotically Safe Gravity with Non-Local Form Factors",

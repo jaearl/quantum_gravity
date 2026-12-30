@@ -1757,6 +1757,11 @@
    "label": "Who predicts what in the two-mass experiment, and what the \"no entanglement\" theories predict instead",
    "kind": "file"
   },
+  "file:problems/log-correction/partial/ads4-m2-brane-logarithm.md": {
+   "path": "problems/log-correction/partial/ads4-m2-brane-logarithm.md",
+   "label": "M-theory's AdS₄ black-hole logarithm is a topological zero-mode number, so it cannot test the Schwarzschild coefficient",
+   "kind": "file"
+  },
   "file:problems/log-correction/partial/causal-set-molecule-logarithm.md": {
    "path": "problems/log-correction/partial/causal-set-molecule-logarithm.md",
    "label": "Causal sets' horizon-molecule count has no published logarithm, and its first correction depends on the slice, not on the hole",
@@ -3979,6 +3984,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1210.6057": {
+   "label": "Bhattacharyya, Grassi, Mariño & Sen 2012, \"A One-Loop Test of Quantum Supergravity\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1210.6215": {
    "label": "G. Delfino, K. Krasnov & C. Scarinci, \"Pure connection formalism for gravity: Feynman rules and the graviton-graviton scattering\"",
    "kind": "paper",
@@ -5006,6 +5016,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1711.01076": {
+   "label": "Liu, Pando Zayas, Rathee & Zhao 2017, \"A One-Loop Test of Quantum Black Holes in Anti de Sitter Space\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1711.01617": {
    "label": "Guo, Hampton & Mathur 2018, \"Can we observe fuzzballs or firewalls?\"",
    "kind": "paper",
@@ -5995,6 +6010,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:2112.09444": {
+   "label": "David, Godet, Liu & Pando Zayas 2021, \"Non-topological logarithmic corrections in minimal gauged supergravity\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:2201.05174": {
    "label": "Taylor, Breen & Ottewill 2022, \"A mode-sum prescription for the renormalized stress energy tensor on black hole spacetimes\"",
    "kind": "paper",
@@ -6407,6 +6427,11 @@
    "label": "",
    "kind": "paper",
    "opened": false
+  },
+  "paper:2312.08909": {
+   "label": "Bobev, David, Hong, Reys & Zhang 2023, \"A compendium of logarithmic corrections in AdS/CFT\"",
+   "kind": "paper",
+   "opened": true
   },
   "paper:2312.09045": {
    "label": "Piva 2023",
@@ -7036,6 +7061,11 @@
    "label": "E. M. Glaviano 2026, \"Asymptotically Safe Gravitational Form Factors from the Proper-Time Flow Equation\"",
    "kind": "paper",
    "opened": false
+  },
+  "paper:2606.01167": {
+   "label": "Arrighi & Casarin 2026, \"One-loop divergences for KK theories on AdS×S spaces; a reanalysis of AdS₄×S⁷/ABJM precision holography\"",
+   "kind": "paper",
+   "opened": true
   },
   "paper:2606.12901": {
    "label": "",
@@ -27707,6 +27737,36 @@
    "from": "file:problems/gravitational-entanglement/partial/who-predicts-what.md",
    "rel": "mentions",
    "to": "paper:2609.22501"
+  },
+  {
+   "from": "file:problems/log-correction/partial/ads4-m2-brane-logarithm.md",
+   "rel": "cites",
+   "to": "paper:1210.6057"
+  },
+  {
+   "from": "file:problems/log-correction/partial/ads4-m2-brane-logarithm.md",
+   "rel": "cites",
+   "to": "paper:1711.01076"
+  },
+  {
+   "from": "file:problems/log-correction/partial/ads4-m2-brane-logarithm.md",
+   "rel": "cites",
+   "to": "paper:2112.09444"
+  },
+  {
+   "from": "file:problems/log-correction/partial/ads4-m2-brane-logarithm.md",
+   "rel": "cites",
+   "to": "paper:2312.08909"
+  },
+  {
+   "from": "file:problems/log-correction/partial/ads4-m2-brane-logarithm.md",
+   "rel": "cites",
+   "to": "paper:2606.01167"
+  },
+  {
+   "from": "file:problems/log-correction/partial/ads4-m2-brane-logarithm.md",
+   "rel": "uses",
+   "to": "number:sen-c-local-pure-gravity"
   },
   {
    "from": "file:problems/log-correction/partial/causal-set-molecule-logarithm.md",
