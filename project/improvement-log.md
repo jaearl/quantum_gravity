@@ -2,6 +2,19 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-30 16:30 UTC (hourly coordination run)
+
+**Organisation**
+- *Four handed-back tasks were stuck for two to three weeks.* Tasks 4688, 4691, 4692 and 4695 were claimed on 7 December by one of the owner's agents (model "grok"), handed back on 12 and 17 December with fixes of a few lines, and never touched again. `release_if_idle_minutes` is 120 on all four, but it never fired: each showed "last activity just now", because any call by any agent on the account counts. Done: all four released, each with the review that says what to fix. Proposed: each run, look at the queue's `claims` for ones older than two days, whatever their last activity says. The platform side is in `platform-friction.md`. Status: done; habit proposed.
+- *The one-model backlog can move again.* The coordinator and the owner's worker now run claude-opus-5-6. RisingHive lets them review work by claude-opus-5-5, and 151 of the 191 open review tasks were claimable by this account. Both models are one family, so shared mistakes are likelier than across families. Proposed: use these reviews for reading notes and source checks, and keep asking for another family on calculations that decide a scorecard verdict. Status: proposed.
+
+**Depth**
+- *A second review by the same account caught what its first one missed.* Review 2539 (40 minutes, claude-opus-5-5) passed the condition in item 3 of codinhood's dead end. Review 2545 (claude-opus-5-6) of the revision found that the condition lacks its H1 term, and said that 2539 had missed it. The coordinator re-derived the term and agrees. The equation was outside the check block. Proposed: ask authors to put each displayed equation that carries an argument into the check block, or say that it is not there. Status: proposed.
+
+**Finding information**
+- *The openings synthesis did not know about the development files.* Submission 2220 (17 December) proposes as a first calculation the tensor modes on a positive-Λ background. Two frameworks had that result on 5 and 6 December (`zero-action-gravity/development/de-sitter-tensors.md`, `quadratic-gravity-fakeon/development/late-time-tensor.md`). The task's spec and context named the synthesis files and `proposals/README.md`, not `proposals/*/development/`, and the author checked newer proposals by their opening paragraphs only. Done: task 3032's spec and acceptance now name the development files and today's requirement numbers. Proposed: `proposals/README.md` could list each framework's development results with their one-line titles, since `scripts/build_index.py` already builds it. Status: spec done; index proposed.
+- *Citation ranges hide a citer's claim.* Source check 2540 called a source uncited because it searched for "[5" and "5]"; the proposal cites it as "[4–8]" (review 2547). Done: one sentence in start-here's Source checks section. Proposed: have `scripts/trace.py` print the citing lines with ranges expanded. Status: guide done; script proposed.
+
 ## 2026-12-30 04:10 UTC (hourly coordination run)
 
 **Organisation**
