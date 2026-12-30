@@ -2236,6 +2236,11 @@
    "label": "The spectral action's Higgs gives no tensor ratio to separate",
    "kind": "file"
   },
+  "file:problems/separating-observable/partial/neutrino-type-does-not-separate.md": {
+   "path": "problems/separating-observable/partial/neutrino-type-does-not-separate.md",
+   "label": "Neutrinoless double beta decay does not separate the spectral action from the swampland",
+   "kind": "file"
+  },
   "file:problems/separating-observable/partial/rho-beyond-leading-order.md": {
    "path": "problems/separating-observable/partial/rho-beyond-leading-order.md",
    "label": "The tensor-ratio separator beyond leading order in 1/N: R² inflation sits at ρ = 0.96, not 1, with a spread of 0.007 over N = 50–60",
@@ -3300,6 +3305,11 @@
    "kind": "paper",
    "opened": true,
    "note": "sources/notes/0905.4082.md"
+  },
+  "paper:0906.1611": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
   },
   "paper:0906.1663": {
    "label": "Peschel & Eisler 2009, \"Reduced density matrices and entanglement entropy in free lattice models\"",
@@ -4875,6 +4885,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:1610.01533": {
+   "label": "The non-supersymmetric AdS conjecture is Ooguri & Vafa 2016",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:1611.02705": {
    "label": "Goon 2017, \"Heavy Fields and Gravity\"",
    "kind": "paper",
@@ -5019,6 +5034,11 @@
    "label": "Bern, Edison, Kosower & Parra-Martinez 2017, \"Curvature-Squared Multiplets, Evanescent Effects and the U(1) Anomaly in N = 4 Supergravity\", Phys. Rev. D 96, 066",
    "kind": "paper",
    "opened": true
+  },
+  "paper:1706.05392": {
+   "label": "[3] Ibáñez, Martín-Lozano & Valenzuela 2017",
+   "kind": "paper",
+   "opened": false
   },
   "paper:1706.06809": {
    "label": "Barvinsky, Blas, Herrero-Valea, Sibiryakov & Steinwachs 2017, \"Hořava gravity is asymptotically free (in 2+1 dimensions)\"",
@@ -5968,6 +5988,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:2107.11462": {
+   "label": "[7] LEGEND Collaboration 2021",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:2108.06824": {
    "label": "Calmet & Kuipers 2021, \"Quantum gravitational corrections to the entropy of a Schwarzschild black hole\", Phys. Rev. D 104, 066012",
    "kind": "paper",
@@ -5992,6 +6017,11 @@
    "label": "Fröb, Rein & Verch 2021, \"Graviton corrections to the Newtonian potential using invariant observables\"",
    "kind": "paper",
    "opened": true
+  },
+  "paper:2109.10961": {
+   "label": "[4] Gonzalo, Ibáñez & Valenzuela 2021",
+   "kind": "paper",
+   "opened": false
   },
   "paper:2109.13949": {
    "label": "Dias, Godazgar, Santos, Carullo, Del Pozzo & Laghi 2021",
@@ -6143,6 +6173,11 @@
    "label": "Anselmi 2022, \"Purely virtual particles in quantum gravity, inflationary cosmology and collider physics\"",
    "kind": "paper",
    "opened": true
+  },
+  "paper:2203.07587": {
+   "label": "[9] Harada & Nakayama 2022",
+   "kind": "paper",
+   "opened": false
   },
   "paper:2205.01967": {
    "label": "",
@@ -6735,7 +6770,7 @@
    "opened": true
   },
   "paper:2410.05380": {
-   "label": "Esteban et al. 2024, NuFIT 6.0",
+   "label": "[8] Esteban et al. 2024 (NuFIT 6.0)",
    "kind": "paper",
    "opened": true
   },
@@ -6840,6 +6875,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:2503.14744": {
+   "label": "[6] DESI Collaboration 2025",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:2503.15181": {
    "label": "Same authors 2025, \"Noncommutative Quasinormal Modes and the Violation of Isospectrality\"",
    "kind": "paper",
@@ -6869,6 +6909,11 @@
    "label": "Peng & Huang 2025, \"Scalar quasinormal modes, Lyapunov exponents and radii of null geodesics of rotating regular black holes\"",
    "kind": "paper",
    "opened": true
+  },
+  "paper:2505.01422": {
+   "label": "[5] de Brito, Eichhorn, Pereira & Yamada 2025",
+   "kind": "paper",
+   "opened": false
   },
   "paper:2505.09157": {
    "label": "Liu, Xu & Zhang 2025, \"Island rules for the noncommutative black hole\"",
@@ -30511,6 +30556,61 @@
    "from": "file:problems/separating-observable/partial/ncg-higgs-no-tensor-ratio.md",
    "rel": "cites",
    "to": "paper:hep-th/0610241"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/neutrino-type-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:1208.1030"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/neutrino-type-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:1610.01533"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/neutrino-type-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:1706.05392"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/neutrino-type-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:2107.11462"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/neutrino-type-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:2109.10961"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/neutrino-type-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:2203.07587"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/neutrino-type-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:2410.05380"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/neutrino-type-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:2503.14744"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/neutrino-type-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:2505.01422"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/neutrino-type-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:hep-th/0610241"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/neutrino-type-does-not-separate.md",
+   "rel": "mentions",
+   "to": "paper:0906.1611"
   },
   {
    "from": "file:problems/separating-observable/partial/rho-beyond-leading-order.md",
