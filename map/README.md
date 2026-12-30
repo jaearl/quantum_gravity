@@ -13,7 +13,7 @@ python scripts/trace.py proposals/zero-action-gravity/proposal.md
 python scripts/trace.py number:zag-metric-loop-g
 ```
 
-Counts: 8 approach, 51 attack, 144 cell, 69 development, 169 file, 74 note, 13 number, 1013 paper, 31 proposal, 7 qg, 595 question, 11 requirement, 71 scorecard, 19 synthesis, 19 test; 5854 links.
+Counts: 8 approach, 51 attack, 144 cell, 70 development, 169 file, 74 note, 13 number, 1013 paper, 31 proposal, 7 qg, 600 question, 11 requirement, 71 scorecard, 19 synthesis, 19 test; 5873 links.
 
 ## Numbers
 
@@ -59,15 +59,15 @@ Papers by the number of files that cite them. A challenge to one of these reache
 | arXiv:1403.4226, Salvio & Strumia 2014, "Agravity", JHEP 06 (2014) 080 | 11 | `sources/notes/1403.4226.md` |
 | arXiv:1701.02422, Bern, Chi, Dixon & Edison 2017, "Two-Loop Renormalization of Quantum Gravity Simplified", Phys. Rev. D 95, 046013 | 11 | - |
 | arXiv:1711.08845, Emir Gümrükçüoğlu, Saravani & Sotiriou 2018, "Hořava Gravity after GW170817", Phys. Rev. D 97, 024032 | 11 | `sources/notes/1711.08845.md` |
+| arXiv:1806.03605, `proposals/quadratic-gravity-fakeon/development/ward-real-part.md` (codinhood): the rule as quoted there from Anselmi & Piva | 11 | - |
 | arXiv:1809.05037, Anselmi 2018, "Fakeons, microcausality and the classical limit of quantum gravity" | 11 | `sources/notes/1809.05037.md` |
 | arXiv:1911.02967, Donoghue 2020, "A Critique of the Asymptotic Safety Program", Frontiers in Physics 8, 56 | 11 | `sources/notes/1911.02967.md` |
 | arXiv:2102.04492, Dai, Laiho, Schiffer & Unmuth-Yockey 2021, "Newtonian Binding from Lattice Quantum Gravity" | 11 | `sources/notes/2102.04492.md` |
-| arXiv:2404.11670, Homšak & Veroni 2024, "Boltzmannian state counting for black hole entropy in Causal Set Theory" | 11 | `sources/notes/2404.11670.md` |
 
 ## Frameworks
 
 - **entire-form-factor-gravity** (speculative): 1 attacks (1 pending); 18 of 18 scorecard cells (10 consistent, 4 not-addressed, 4 partial); 3 development files.
 - **fixed-point-standard-model** (speculative): 2 attacks (2 pending); 17 of 18 scorecard cells (11 consistent, 5 not-addressed, 1 partial); 1 development files.
-- **quadratic-gravity-fakeon** (speculative): 2 attacks (2 pending); 18 of 18 scorecard cells (5 consistent, 3 not-addressed, 10 partial); 16 development files.
+- **quadratic-gravity-fakeon** (speculative): 2 attacks (2 pending); 18 of 18 scorecard cells (5 consistent, 3 not-addressed, 10 partial); 17 development files.
 - **zero-action-gravity** (speculative): 7 attacks (4 needs-change, 3 pending); 18 of 18 scorecard cells (6 consistent, 2 not-addressed, 10 partial); 49 development files.
 

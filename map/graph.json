@@ -1352,6 +1352,11 @@
    "label": "The one-loop potential between two masses below m_χ: general relativity's long-range graviton-loop terms, a contact term at order 1/m_χ², and the matter-loop factor, for quadratic-gravity-fakeon",
    "kind": "development"
   },
+  "development:quadratic-gravity-fakeon/ward-graviton-loop": {
+   "path": "proposals/quadratic-gravity-fakeon/development/ward-graviton-loop.md",
+   "label": "The three-graviton identity with the action's own vertices: contracting the χ–graviton loop cancels a propagator, so the identity holds for the real part, for quadratic-gravity-fakeon",
+   "kind": "development"
+  },
   "development:quadratic-gravity-fakeon/ward-identities": {
    "path": "proposals/quadratic-gravity-fakeon/development/ward-identities.md",
    "label": "quadratic-gravity-fakeon: does the purely-virtual prescription keep the diffeomorphism Ward identities?",
@@ -5219,7 +5224,7 @@
    "opened": true
   },
   "paper:1806.03605": {
-   "label": "Anselmi & Piva 2018, \"Quantum Gravity, Fakeons And Microcausality\"",
+   "label": "`proposals/quadratic-gravity-fakeon/development/ward-real-part.md` (codinhood): the rule as quoted there from Anselmi & Piva",
    "kind": "paper",
    "opened": true
   },
@@ -9246,6 +9251,46 @@
    "path": "proposals/quadratic-gravity-fakeon/development/two-mass-one-loop.md",
    "section": "What was tried and not done",
    "text": "[3]. Downloaded, and its abstract page read; it concerns a different action."
+  },
+  "question:development:quadratic-gravity-fakeon/ward-graviton-loop#1": {
+   "label": "Not done: the integrated self-energy and its real part as numbers. The diagram is quartically divergent by power counting, and the argument does not need its...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/ward-graviton-loop.md",
+   "section": "What was tried and not done",
+   "text": "Not done: the integrated self-energy and its real part as numbers. The diagram is quartically divergent by power counting, and the argument does not need its value."
+  },
+  "question:development:quadratic-gravity-fakeon/ward-graviton-loop#2": {
+   "label": "Not done: the closure of the Feynman-amplitude identity itself (seagull, ghost loop, one-point function), which is the standard statement of background-field...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/ward-graviton-loop.md",
+   "section": "What was tried and not done",
+   "text": "Not done: the closure of the Feynman-amplitude identity itself (seagull, ghost loop, one-point function), which is the standard statement of background-field invariance with a regulator that allows shifts; assumed, not recomputed."
+  },
+  "question:development:quadratic-gravity-fakeon/ward-graviton-loop#3": {
+   "label": "Not done: gauges that are not background covariant, where the identity has extra terms with ghosts; a fourth-order gauge-fixing term; two loops; thresholds w...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/ward-graviton-loop.md",
+   "section": "What was tried and not done",
+   "text": "Not done: gauges that are not background covariant, where the identity has extra terms with ghosts; a fourth-order gauge-fixing term; two loops; thresholds with two χ lines (the same identity applies line by line, not run)."
+  },
+  "question:development:quadratic-gravity-fakeon/ward-graviton-loop#4": {
+   "label": "The on-shell test uses test values of f₂² and f₀², not the proposal's (10⁻¹¹): the identity is exact in the couplings.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/ward-graviton-loop.md",
+   "section": "What was tried and not done",
+   "text": "The on-shell test uses test values of f₂² and f₀², not the proposal's (10⁻¹¹): the identity is exact in the couplings."
+  },
+  "question:development:quadratic-gravity-fakeon/ward-graviton-loop#5": {
+   "label": "Tried: reading the cancellation off very close to the shell (l₁² = 10⁻⁶). The matrix inversion loses all digits there (condition number 10¹²); the table stop...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/ward-graviton-loop.md",
+   "section": "What was tried and not done",
+   "text": "Tried: reading the cancellation off very close to the shell (l₁² = 10⁻⁶). The matrix inversion loses all digits there (condition number 10¹²); the table stops at 10⁻⁴."
   },
   "question:development:quadratic-gravity-fakeon/ward-identities#1": {
    "label": "No calculation of a loop diagram was done here; the check block covers only the line identity.",
@@ -23339,6 +23384,76 @@
    "to": "number:newton-quantum-coefficient"
   },
   {
+   "from": "development:quadratic-gravity-fakeon/ward-graviton-loop",
+   "rel": "bears-on",
+   "to": "development:quadratic-gravity-fakeon/ward-real-part"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-graviton-loop",
+   "rel": "bears-on",
+   "to": "file:proposals/quadratic-gravity-fakeon/requirements.md"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-graviton-loop",
+   "rel": "bears-on",
+   "to": "requirement:6"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-graviton-loop",
+   "rel": "bears-on",
+   "to": "scorecard:quadratic-gravity-fakeon/weinberg-witten"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-graviton-loop",
+   "rel": "bears-on",
+   "to": "test:weinberg-witten"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-graviton-loop",
+   "rel": "cites",
+   "to": "paper:1806.03605"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-graviton-loop",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-graviton-loop",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/ward-graviton-loop#1"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-graviton-loop",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/ward-graviton-loop#2"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-graviton-loop",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/ward-graviton-loop#3"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-graviton-loop",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/ward-graviton-loop#4"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-graviton-loop",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/ward-graviton-loop#5"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-graviton-loop",
+   "rel": "refers",
+   "to": "development:quadratic-gravity-fakeon/ward-real-part"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-graviton-loop",
+   "rel": "refers",
+   "to": "scorecard:quadratic-gravity-fakeon/weinberg-witten"
+  },
+  {
    "from": "development:quadratic-gravity-fakeon/ward-identities",
    "rel": "bears-on",
    "to": "file:proposals/quadratic-gravity-fakeon/requirements.md"
@@ -36045,6 +36160,31 @@
   },
   {
    "from": "question:development:quadratic-gravity-fakeon/two-mass-one-loop#5",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/ward-graviton-loop#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/ward-graviton-loop#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/ward-graviton-loop#3",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/ward-graviton-loop#4",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/ward-graviton-loop#5",
    "rel": "on",
    "to": "proposal:quadratic-gravity-fakeon"
   },
