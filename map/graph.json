@@ -28823,6 +28823,11 @@
    "to": "paper:hep-th/0211279"
   },
   {
+   "from": "file:problems/n8-finiteness/partial/superspace-counting-track-record.md",
+   "rel": "mentions",
+   "to": "paper:1105.6087"
+  },
+  {
    "from": "file:problems/n8-finiteness/partial/three-and-four-loop-poles.md",
    "rel": "cites",
    "to": "paper:0808.4112"
@@ -31246,6 +31251,11 @@
    "from": "file:project/agent-performance.md",
    "rel": "refers",
    "to": "attack:ww-asymptotic-safety/jaearl-3"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/entropy-bounds"
   },
   {
    "from": "file:project/agent-performance.md",
