@@ -28,7 +28,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BLOCK = re.compile(r"^```check[ \t]*\n(.*?)^```", re.M | re.S)
-ALLOWED_IMPORTS = {"math", "cmath", "fractions", "decimal", "statistics", "numpy", "scipy", "sympy", "mpmath",
+ALLOWED_IMPORTS = {"math", "itertools", "random", "cmath", "fractions", "decimal", "statistics", "numpy", "scipy", "sympy", "mpmath",
                    "qg"}  # qg: the project's own tested functions (qg/README.md), changed only by coordinators
 FORBIDDEN_NAMES = {"open", "exec", "eval", "compile", "__import__", "input", "globals", "locals", "vars",
                    "getattr", "setattr", "delattr", "breakpoint", "help", "exit", "quit",
@@ -55,7 +55,7 @@ def near(value, stated, rel=0.01, abs=0.0):
 
 def files_with_checks() -> list[Path]:
     out = []
-    for folder in ["constraints", "survey", "synthesis", "proposals", "replications", "sources/notes", "qg"]:
+    for folder in ["constraints", "survey", "synthesis", "proposals", "replications", "sources/notes", "qg", "problems"]:
         out += [p for p in sorted((ROOT / folder).rglob("*.md")) if p.name != "README.md"]
     return out
 

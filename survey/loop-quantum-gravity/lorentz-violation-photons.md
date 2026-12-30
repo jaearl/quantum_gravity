@@ -3,7 +3,7 @@
 - verdict: contested
 
 ## Basis
-Early calculations took a semiclassical ("weave") state of loop quantum gravity and found Maxwell's equations corrected at first order in the Planck length, giving photons a helicity-dependent, energy-dependent speed [1, Eq. 11; 2]. [1] says the result depends on the semiclassical state chosen and vanishes for parity-preserving weaves. Other published work argues that the theory's discreteness does not conflict with Lorentz invariance [3] and that its kinematics and spinfoam dynamics are Lorentz covariant [4]. No opened source derives the dispersion relation from the full dynamics, so whether loop quantum gravity predicts any effect is unsettled.
+Early calculations took a semiclassical ("weave") state of loop quantum gravity and found Maxwell's equations corrected at first order in the Planck length, giving photons a helicity-dependent, energy-dependent speed [1, Eq. 11; 2]. [1] says the result depends on the semiclassical state chosen and vanishes for parity-preserving weaves. Polarisation data exclude parity violation here. Other published work argues that the theory's discreteness does not conflict with Lorentz invariance [3] and that its kinematics and spinfoam dynamics are Lorentz covariant [4]. No opened source derives the dispersion relation from the full dynamics, so whether loop quantum gravity predicts any effect is unsettled.
 
 ## Sources
 1. Gambini & Pullin 1999, "Nonstandard optics from quantum spacetime", arXiv:gr-qc/9809038v1, Eqs. 7–11 and discussion. **Opened.**
@@ -19,6 +19,7 @@ Early calculations took a semiclassical ("weave") state of loop quantum gravity 
 ## Special cases and limits
 - **Form of the effect:** [1] gives Ω± ≈ |k|(1 ∓ 2χ ℓ_P |k|) for the two helicities, with χ "of order one" and of either sign. One helicity is faster, one slower.
 - **Against the entry's limits:** in the entry's notation this is n = 1 with E_QG,1 = E_Pl/(4|χ|) (computed here). If the entry's linear limits, 8.2–9.0 E_Pl, applied to each helicity, they would require |χ| below about 0.03 (computed here). The entry lists polarisation-dependent speeds as not comparable, so this is indicative only.
+- **Polarisation bounds on χ:** linear-polarisation rotation gives χ < 10⁻³ (Gleiser & Kozameh 2001, gr-qc/0102093), |χ| < 5 × 10⁻⁸ (Fan, Wei & Xu 2007, astro-ph/0702006; η = 4χ), |χ| ≲ 10⁻¹⁵ from GRB prompt emission (`proposals/birefringence-separator`). χ ~ 1 is excluded (challenge by codinhood, submission 2231).
 - **Not a prediction of the theory:** [1] treats the effect as a condition on semiclassical states and has a preferred frame because the weave selects a foliation. [2] uses a "would-be semiclassical state" and recovers [1]'s helicity-dependent term.
 - **Approximation:** [7] shows in a simple model that possible Lorentz violations may be blurred as an artifact of the approximation scheme.
 - **Covariance results:** [3] concerns the area spectrum under boosts; [4] concerns the formalism. Neither computes photon propagation.

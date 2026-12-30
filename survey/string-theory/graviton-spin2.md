@@ -17,7 +17,7 @@ Against the entry's checks:
 - **Soft emission:** [2] proves the leading theorem for any number of soft gravitons, and the subleading one for a single soft graviton, for any finite-energy external states. Its argument uses general properties of the one-particle-irreducible effective action.
 - **Dimension:** [2] says its amplitudes are free of ultraviolet and infrared divergences only for five or more non-compact dimensions. Four dimensions needs separate infrared treatment.
 - **Universality:** [2] says the result holds in any theory with finite S-matrix elements order by order and unbroken general coordinate invariance. It is not special to strings.
-- **Tree level:** [3] finds superstring amplitudes at finite α′ obey the same soft theorem as field theory, by explicit low-point examples and a worldsheet analysis for any number of legs. It says this fails for bosonic closed strings because of R² interactions; the abstract ties such changes to sub-subleading order, so the entry's leading statement is not affected (my reading).
+- **Tree level:** [3] finds superstring amplitudes at finite α′ obey the same soft theorem as field theory, by explicit low-point examples and a worldsheet analysis for any number of legs. It says this fails for bosonic closed strings because of the curvature-squared coupling to the dilaton (R²φ), which modifies the sub-subleading term; R³ interactions do not; the abstract ties such changes to sub-subleading order, so the entry's leading statement is not affected (my reading).
 - **Assumption:** a footnote in [2] says that, for superstring field theory, background independence, which would justify one step, had not been proven. [2] instead derives the soft coupling by covariantising the effective action.
 
 ## Disputes

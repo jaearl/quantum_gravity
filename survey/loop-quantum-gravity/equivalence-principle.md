@@ -18,7 +18,7 @@ I found no published derivation of universal free fall from loop quantum gravity
 ## Special cases and limits
 Leads towards an answer, none of which is an η:
 - **Torsion:** with fermions, the Immirzi parameter sets the strength of a four-fermion contact interaction, suppressed by one power of Newton's constant [2]. It is mediated by torsion that does not propagate, so it makes no long-range force between bodies (my inference). [3] finds that contact-interaction bounds then leave a real parameter unconstrained.
-- **Barbero–Immirzi field:** if the parameter becomes a field, it is a light scalar with an effective interaction with fermion currents [4]. Such a field would need its charges for Ti and Pt worked out. This extension is optional.
+- **Barbero–Immirzi field:** if the parameter becomes a field, it is a massless scalar whose effective interaction, for minimal coupling, is ∂_μγ with the axial fermion current [4, Sec. I]. So at leading order it couples to spin, not to mass or composition (my inference); [4, Sec. IV] says the theory passes solar-system and binary-pulsar tests. Charges for Ti and Pt were not found worked out. This extension is optional.
 - **Lorentz violation:** [5] argues that if gravity breaks Lorentz invariance, that sets the size of equivalence-principle violation. Whether loop quantum gravity does so is contested; see `lorentz-violation-photons`.
 - **Matter content:** [6] says the formalism puts no evident restriction on matter couplings. Universality would then come from the action chosen, not be predicted (my inference).
 

@@ -9,8 +9,8 @@ partial 11, consistent 6, contested 1.
 | [gr-limit](gr-limit.md) | partial | Requiring the string worldsheet theory to be conformally invariant forces the background metric to obey R_μν = 0 at leading order [1, Eq. 7.6], and the equations follow from a low-energy action that becomes Einstein–Hilbert plus other… |
 | [graviton-spin2](graviton-spin2.md) | partial | The quantised closed string contains a massless spin-2 state in flat space [1]. |
 | [weinberg-witten](weinberg-witten.md) | consistent | The theorem limits theories that keep all its assumptions. |
-| [bh-entropy](bh-entropy.md) | partial | The area law with its coefficient ¼ is derived by counting states for special black holes: a class of extremal five-dimensional ones [1], and quarter-BPS four-dimensional dyons, where [2] also compares subleading terms. |
-| [hawking-temperature](hawking-temperature.md) | partial | For near-extremal five-dimensional black holes made of D-branes, the emission calculated in string theory agrees with Hawking's: the temperature and rate [1], the low-energy emission rate of scalars [2], and the frequency-dependent… |
+| [bh-entropy](bh-entropy.md) | partial | The area law with its coefficient ¼ is derived by counting states for special black holes: a class of extremal five-dimensional ones [1], and quarter-BPS four-dimensional dyons, where [2] also compares the first subleading term. |
+| [hawking-temperature](hawking-temperature.md) | partial | For near-extremal black holes made of D-branes, in five dimensions with three charges and in four dimensions with four charges, the emission calculated in string theory agrees with Hawking's: the temperature and the thermal form of the… |
 | [bh-unitarity](bh-unitarity.md) | partial | In anti-de Sitter space, AdS/CFT describes the black hole by an ordinary quantum field theory, which evolves unitarily; the conclusion rests on that conjectured duality. |
 | [entropy-bounds](entropy-bounds.md) | partial | The entry asks for a derivation of the area bound on entropy, or of an area's worth of states. |
 | [newton-quantum-correction](newton-quantum-correction.md) | consistent | The correction depends only on the massless particles and their low-energy couplings, so any theory with the same low-energy spectrum gives the same answer [1]. |
@@ -24,3 +24,4 @@ partial 11, consistent 6, contested 1.
 | [tensor-modes](tensor-modes.md) | consistent | String theory contains inflation models, but I found no derivation that picks one, so r is not predicted uniquely. |
 | [kerr-ringdown](kerr-ringdown.md) | consistent | The entry requires stellar-mass remnants to ring like Kerr black holes within a few per cent. |
 | [cosmological-constant](cosmological-constant.md) | contested | Published work argues that string theory has no metastable de Sitter vacua, which would conflict with a constant Λ > 0 [4, 5]. |
+| gravitational-entanglement | open |  |

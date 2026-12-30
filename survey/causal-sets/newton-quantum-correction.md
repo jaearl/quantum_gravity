@@ -9,7 +9,7 @@ I found no published calculation of the potential between two masses in causal s
 1. Surya 2019, "The causal set approach to quantum gravity", Living Rev. Relativ., arXiv:1903.11544. Review by a proponent. **Opened** in part; text searched.
 2. Henson 2006, "The causal set approach to quantum gravity", arXiv:gr-qc/0601121v2. Review by a proponent. Text searched.
 3. Aslanbeigi, Saravani & Sorkin 2014, arXiv:1403.1622v1. **Abstract opened.**
-4. Belenchia, Benincasa & Liberati 2014, arXiv:1411.6513v2, abstract, Sec. 5.3. **Opened** in part.
+4. Belenchia, Benincasa & Liberati 2014, arXiv:1411.6513v2, abstract, Secs. 5, 6. **Opened** in part.
 5. Sorkin 2007, "Does Locality Fail at Intermediate Length-Scales" (chapter), arXiv:gr-qc/0703099, closing pages. **Opened** in part.
 
 **Where I looked (30 November 2026):** INSPIRE title searches for "causal set(s)" or "causet" with "Newton", "Newtonian" and "inverse square" (0 results each); the word "Newton" in the full texts of [1] and [2] (0 occurrences); a web search for nonlocal operators and the Newtonian potential, which found continuum nonlocal gravity only.

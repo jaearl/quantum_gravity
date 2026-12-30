@@ -16,7 +16,7 @@ I found no published loop-quantum-gravity prediction of a departure from the inv
 **Where I looked (30 November 2026):** web searches for loop-quantum-gravity or polymer corrections to Newton's law, fifth-force and Yukawa bounds on loop parameters; they returned effective-field-theory work, which is for `newton-quantum-correction`.
 
 ## Special cases and limits
-- **Scaling:** in the older Barrett–Crane model, [3] calls the leading correlations consistent with a 1/r² force. They peak at some multiple of the Planck scale instead of diverging. The newer models are compared with the graviton propagator at leading order [4]. Neither includes heavy test masses.
+- **Scaling:** in the older Barrett–Crane model, [3] calls the leading correlations consistent with a 1/r² force. They peak at some multiple of the Planck scale instead of diverging, in a single 4-simplex and at a position that depends on the boundary state and the measure [3, Sec. V]. The newer models are compared with the graviton propagator at leading order [4]. Neither includes heavy test masses.
 - **Scale:** [6] argues that discreteness sets in at about the Planck length, while noting possible running of Newton's constant that it expects to be small unless there are very many particles.
 - **Extra dimensions:** none are needed, so the entry's extra-dimension bound has nothing to act on (my inference).
 - **Light fields:** the Barbero–Immirzi parameter can be promoted to a field, which without fermions is a massless scalar canonically coupled to gravity [5]. This is an optional extension. I found no fifth-force bound worked out for it, and its effective coupling to fermions would have to be tested here.

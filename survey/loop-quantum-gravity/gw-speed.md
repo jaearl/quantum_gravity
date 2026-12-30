@@ -3,12 +3,12 @@
 - verdict: consistent
 
 ## Basis
-Two calculations in the full theory, on semiclassical states built on cubic lattices, find that gravitational waves travel at the speed of light when their wavelength is long compared with the lattice spacing, and slightly slower otherwise [1, 2]. The correction is of order (kμ)², with μ the spacing. Computed: at 100 Hz, k = 2.1 × 10⁻⁶ m⁻¹; if μ is the Planck length, (kμ)² ≈ 10⁻⁸¹, far inside the entry's window. But μ is an assumption, and these papers do not compute light's speed on the same state. I chose `consistent`.
+Two calculations in the full theory, on semiclassical states built on cubic lattices, find that gravitational waves travel at the speed of light when their wavelength is long compared with the lattice spacing, and slightly slower otherwise [1, 2]. The correction is of order (kμ)², with μ the spacing. Computed: at 100 Hz, k = 2.1 × 10⁻⁶ m⁻¹; if μ were the Planck length, (kμ)² ≈ 10⁻⁸¹, but [2]'s expansion assumes ℓ_P ≪ μ and kμ ≪ 1 [2, Sec. 6]; any μ below about 1 cm keeps (kμ)² under 10⁻¹⁵. [2] also finds tensor–vector mixing at finite μ [2, Eqs. 6.8–6.9]. μ is an assumption, and these papers do not compute light's speed on the same state. I chose `consistent`.
 
 ## Sources
 1. Dapor & Liegener 2020, "Modifications to Gravitational Wave Equation from Canonical Quantum Gravity", arXiv:2002.00834, Eq. 29, Sec. VII. **Opened** in part.
 2. Han, Li & Liu 2020, "Manifestly Gauge-Invariant Cosmological Perturbation Theory from Full Loop Quantum Gravity", arXiv:2005.00883v3, Sec. 6.1, Eqs. 6.3–6.7. **Opened** in part.
-3. Bojowald & Hossain 2007, "Loop quantum gravity corrections to gravitational wave dispersion", arXiv:0709.2365v1, Eq. 70, Sec. 8. **Opened** in part.
+3. Bojowald & Hossain 2007, "Loop quantum gravity corrections to gravitational wave dispersion", arXiv:0709.2365v1, Eqs. 68–70, Sec. 6. **Opened** in part.
 4. Hinterleitner 2024 (revised 2025), arXiv:2403.11864v2, abstract, closing pages. **Opened** in part.
 5. Garcia-Chung et al. 2023, "Constraining the quantum gravity polymer scale using LIGO data", arXiv:2305.18192, abstract, Sec. IV. **Opened** in part.
 6. Arzano & Calcagni 2016, arXiv:1604.00541v3. **Abstract opened.**

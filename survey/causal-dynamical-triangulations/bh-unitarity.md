@@ -19,7 +19,7 @@ I found no work in this approach on black hole evaporation, the entropy of radia
 - **What unitarity here would mean:** [3] says reflection positivity virtually guarantees unitarity in the continuum limit, if that limit exists (`two-loop-divergence`). For a black hole that evaporates, it would suggest no loss for the whole system, while not saying where the information is (my inference).
 - **The time used:** the Hamiltonian evolves in the lattice's proper time across spatial slices that cannot change topology. Evaporation that pinched off a region, or a baby universe in time, is excluded by construction in the standard version (my inference from [3]).
 - **Variant:** for the version without a preferred foliation, [3] says the status of unitarity is less clear.
-- **Outside view:** [6] cites the two-step transfer matrix as an indicator, provided it survives the continuum limit.
+- **Outside view:** [6] cites the two-step transfer matrix as an indicator, provided it survives the continuum limit and the lattice theory indeed probes the same fixed point.
 - **Horizon finder:** [4] proposes detecting apparent horizons, and names the resolution of the central singularity as a later goal.
 - **Generic model:** [5] finds that evaporation stops when space-time becomes effectively three-dimensional at the horizon scale, in a continuum model with a falling spectral dimension. A remnant of that kind would need the entry's accounting; [5] is not a lattice result.
 

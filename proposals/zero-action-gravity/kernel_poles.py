@@ -6,7 +6,7 @@ N1 = Ns(1 - 6 xi) + Nw - 4 Nv    matter's share of 1/G = (N1 - g)/(12 pi l^2)
 N2 = Ns + 3 Nw + 12 Nv           weights of the induced Weyl-squared term
 g  = the metric's own loop. Not computed for the proposal's rule; published benchmarks only:
      unimodular gravity 20 (cutoff on Delta_s, Eichhorn arXiv:1501.05848 Eq. 51) or 14 (cutoff on
-     the bare Laplacian, sentence after Eq. 51); ordinary gravity 46 (type II) or 22 (type Ia),
+     the bare Laplacian, Sec. V after Eq. 52); ordinary gravity 46 (type II) or 22 (type Ia),
      Dona-Eichhorn-Percacci arXiv:1311.2898 Eqs. 35, 46; 0 to leave it out.
 
 Weyl-squared kernel per species (proper-time cutoff s >= l^2), from the non-local heat-kernel

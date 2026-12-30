@@ -61,7 +61,7 @@ This is [1, Eqs. 143, 144]. The review states that it cannot be read as entangle
 
 **Step 5: a gauge vector.** The gauge-fixed operator acts on four components with E = −Ric, less two scalar ghosts. Four scalar-like components minus two ghosts leave the two polarisations, 2 units. The trace of Ric over the vector index is R, so Step 4 applies with ξ = 1: −6. Kabat's result is the same: βF_gauge = (d − 2) βF_scalar + A(2π − β) ∫ ds/(4πs)^{d/2} [2, Sec. 3], a contact term "which appears in the black hole entropy but not in the entropy of entanglement" [2, abstract]. Total −4.
 
-**Step 6: the matter sum.** Adding Steps 2 to 5, S_matter = N₁ A/(48πℓ²): 74 for the first content and 55.6 for the second. This had to happen: for small deficit only the term of Γ linear in curvature contributes [2, Sec. 1], and ∫√g R = 2A(2π − β) on the cone.
+**Step 6: the matter sum.** Adding Steps 2 to 5, S_matter = N₁ A/(48πℓ²): 74 for the first content and 55.6 for the second. This had to happen: for small deficit only the term of Γ linear in curvature contributes ([2, Sec. 1], after Susskind and Uglum), and ∫√g R = 2A(2π − β) on the cone.
 
 **Step 7: the metric's share.** Two facts and one assumption.
 

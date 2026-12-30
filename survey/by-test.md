@@ -55,7 +55,7 @@ Library entry: [bh-entropy](../constraints/bh-entropy.md) (established-calculati
 
 | Approach | Verdict | In brief |
 |---|---|---|
-| [String theory](string-theory/bh-entropy.md) | partial | The area law with its coefficient ¼ is derived by counting states for special black holes: a class of extremal five-dimensional ones [1], and quarter-BPS four-dimensional dyons, where [2] also compares subleading terms. |
+| [String theory](string-theory/bh-entropy.md) | partial | The area law with its coefficient ¼ is derived by counting states for special black holes: a class of extremal five-dimensional ones [1], and quarter-BPS four-dimensional dyons, where [2] also compares the first subleading term. |
 | [Loop quantum gravity](loop-quantum-gravity/bh-entropy.md) | partial | Loop quantum gravity counts horizon states directly: the horizon degrees of freedom are a Chern–Simons theory, and the entropy of a large non-rotating black hole comes out proportional to its area [1]. |
 | [Asymptotic safety](asymptotic-safety/bh-entropy.md) | contested | Published work argues both that black hole entropy rules the approach out, and that it does not. |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/bh-entropy.md) | not-addressed | I found no calculation of a black hole's entropy in this approach, by counting or otherwise. |
@@ -70,12 +70,12 @@ Library entry: [hawking-temperature](../constraints/hawking-temperature.md) (est
 
 | Approach | Verdict | In brief |
 |---|---|---|
-| [String theory](string-theory/hawking-temperature.md) | partial | For near-extremal five-dimensional black holes made of D-branes, the emission calculated in string theory agrees with Hawking's: the temperature and rate [1], the low-energy emission rate of scalars [2], and the frequency-dependent… |
+| [String theory](string-theory/hawking-temperature.md) | partial | For near-extremal black holes made of D-branes, in five dimensions with three charges and in four dimensions with four charges, the emission calculated in string theory agrees with Hawking's: the temperature and the thermal form of the… |
 | [Loop quantum gravity](loop-quantum-gravity/hawking-temperature.md) | partial | I found no emission calculation from the full theory. |
 | [Asymptotic safety](asymptotic-safety/hawking-temperature.md) | partial | The temperature is obtained for model metrics, not from the full theory. |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/hawking-temperature.md) | not-addressed | I found no calculation or measurement of Hawking radiation, or of a horizon temperature, in this approach. |
 | [Causal sets](causal-sets/hawking-temperature.md) | partial | I found no calculation of emission from a black hole on a causal set. |
-| [Hořava-Lifshitz gravity](horava-lifshitz/hawking-temperature.md) | contested | Black holes here have a Killing horizon and, inside it, a universal horizon that traps signals of any speed. |
+| [Hořava-Lifshitz gravity](horava-lifshitz/hawking-temperature.md) | contested | Black holes here have a Killing horizon and, inside it, a universal horizon trapping signals of any speed. |
 | [Non-commutative geometry](non-commutative-geometry/hawking-temperature.md) | partial | Non-commutative spacetimes, Moyal type: [1] solves Einstein's equations with a point mass smeared into a Gaussian of width √θ and takes the temperature from the surface gravity [1, Eq. 11]. |
 | [Supergravity](supergravity/hawking-temperature.md) | partial | **The gravitino.** [1] treats emission of spin-3/2 particles as tunnelling through the horizon. |
 
@@ -150,7 +150,7 @@ Library entry: [two-loop-divergence](../constraints/two-loop-divergence.md) (est
 | [Asymptotic safety](asymptotic-safety/two-loop-divergence.md) | contested | Asymptotic safety accepts that perturbative general relativity needs the two-loop counterterm, and claims the theory is nonetheless well defined because its couplings run to a fixed point at high energy with only finitely many free… |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/two-loop-divergence.md) | consistent | The approach starts from the failure of perturbation theory: a 2026 review says that expanding in G is not renormalisable and calls for a nonperturbative definition, which the lattice sum provides [1]. |
 | [Causal sets](causal-sets/two-loop-divergence.md) | not-addressed | I found no published work that says what becomes of general relativity's two-loop divergence in causal set theory. |
-| [Hořava-Lifshitz gravity](horava-lifshitz/two-loop-divergence.md) | partial | Anisotropic scaling with z = 3 makes the theory power-counting renormalisable [1], with counterterms that include the kinetic terms (K²'s coefficient can run) as well as spatial-curvature terms. |
+| [Hořava-Lifshitz gravity](horava-lifshitz/two-loop-divergence.md) | partial | Anisotropic scaling with z = 3 makes the theory power-counting renormalisable [1], though [1, Sec. 2.4] notes that for λ other than 1 or 1/3 this needs the extra scalar mode removed by a further gauge symmetry or given extra… |
 | [Non-commutative geometry](non-commutative-geometry/two-loop-divergence.md) | consistent | **Spectral action (Connes' strand).** No two-loop gravity calculation was found. |
 | [Supergravity](supergravity/two-loop-divergence.md) | contested | **Two loops.** Supersymmetry forbids the entry's R³ counterterm. |
 
@@ -182,7 +182,7 @@ Library entry: [graviton-mass](../constraints/graviton-mass.md) (observational-b
 | [Causal sets](causal-sets/graviton-mass.md) | not-addressed | I found no published dispersion relation for gravitational waves or gravitons in causal set theory, so no mass to compare with the bound. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/graviton-mass.md) | partial | The published dispersion relations of the tensor graviton have no mass term. |
 | [Non-commutative geometry](non-commutative-geometry/graviton-mass.md) | partial | **Spectral action (Connes' strand).** Linearised about Minkowski space, the spectral action's gravity sector obeys (□ − β²)□h^{μν} = β²(16πG/c⁴)T^{μν} [1, Eq. 13], with β² = −1/(32πGα₀) [1, Eq. 15]. |
-| [Supergravity](supergravity/graviton-mass.md) | partial | Propagation passes: in flat space the graviton is a massless state whose amplitudes [1] builds from Poincaré invariance, so E² = p²c². |
+| [Supergravity](supergravity/graviton-mass.md) | partial | Propagation passes: in flat space the graviton is a massless state whose three-point amplitudes [1] fixes by Poincaré invariance (the rest follow from locality, unitarity and constructibility; masslessness is assumed), so E² = p²c². |
 
 ## Energy-dependent photon speed from gamma-ray bursts
 
@@ -272,4 +272,19 @@ Library entry: [cosmological-constant](../constraints/cosmological-constant.md) 
 | [Causal sets](causal-sets/cosmological-constant.md) | contested | Sorkin argued before the 1998 measurements that Λ should fluctuate with size about 1/√V, where V is the space-time volume of the visible universe, giving about 10⁻¹²⁰ in Planck units [1, Sec. 7.1]. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/cosmological-constant.md) | consistent | **Without detailed balance, Λ is free.** In the general theory, the potential includes a constant term g₀ that controls the cosmological constant [1]. |
 | [Non-commutative geometry](non-commutative-geometry/cosmological-constant.md) | consistent | In the spectral standard model, the leading term in the spectral action scales as the fourth power of the cutoff and multiplies the four-volume [1]. |
-| [Supergravity](supergravity/cosmological-constant.md) | contested | **Unbroken supersymmetry doesn't help directly.** With equal bosons and fermions the one-loop contribution to the cosmological constant cancels [1, footnote 6]. |
+| [Supergravity](supergravity/cosmological-constant.md) | contested | **Unbroken supersymmetry doesn't help directly.** With equal numbers of bosonic and fermionic degrees of freedom there is no one-loop renormalisation of the cosmological constant [1, footnote 6, a remark about the leading divergence]. |
+
+## Entanglement of two masses through gravity alone
+
+Library entry: [gravitational-entanglement](../constraints/gravitational-entanglement.md) (widely-held-expectation, reviewed).
+
+| Approach | Verdict | In brief |
+|---|---|---|
+| String theory | open |  |
+| Loop quantum gravity | open |  |
+| Asymptotic safety | open |  |
+| Causal dynamical triangulations | open |  |
+| Causal sets | open |  |
+| Hořava-Lifshitz gravity | open |  |
+| Non-commutative geometry | open |  |
+| Supergravity | open |  |

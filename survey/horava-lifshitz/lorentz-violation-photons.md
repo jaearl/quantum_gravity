@@ -10,7 +10,7 @@
 
 **Against the entry.** For κ > 0 the k⁴ term is the entry's superluminal n = 2 form with E_QG,2 = M/√κ (computed by matching), so the limit reads M/√κ > 7.0 × 10¹¹ GeV; for κ < 0 the subluminal limit, 6.9 × 10¹¹ GeV, applies to M/√|κ|. M and κ are free, so the limit can be met.
 
-**If photons are Lorentz invariant at tree level.** Gravity loops carry violation into matter [7, 8]. A universal scale is excluded by Crab electrons: M_LV > 2 × 10¹⁶ GeV against the theory's M⋆ < 10¹⁶ GeV [8]. With CPT and P, only even powers appear [8], so the entry's n = 1 limit isn't engaged. [7] puts the induced violation at order (Λ_HL/M_Pl)², with extra terms, fine for Λ_HL below about 10¹⁰ GeV.
+**If photons are Lorentz invariant at tree level.** Gravity loops carry violation into matter [7, 8]. A universal scale is excluded by Crab electrons: M_LV > 2 × 10¹⁶ GeV against the theory's M⋆ < 10¹⁶ GeV [8]. With CPT and P, only even powers appear [8], so the entry's n = 1 limit isn't engaged. [7] puts the induced violation at order (Λ_HL/M_Pl)², with extra terms, fine for Λ_HL below about 10¹⁰ GeV; this counts divergences only (see Disputes, [11]).
 
 **So:** laws exist, their scale is chosen, and nothing predicted is contradicted. Consistent.
 
@@ -25,7 +25,7 @@
 8. Liberati, Maccione & Sotiriou 2012, arXiv:1207.0670v2. **Opened** in part.
 9. Gümrükçüoğlu, Saravani & Sotiriou 2017, arXiv:1711.08845v2, Sec. III. **Opened** in part.
 10. Coates, Melby-Thompson & Mukohyama 2018, arXiv:1805.10299. Abstract opened.
-11. Kimpton & Padilla 2013, arXiv:1301.6950v2. Abstract opened.
+11. Kimpton & Padilla 2013, arXiv:1301.6950v2, Secs. IV, V. **Opened** in part.
 
 Searched on 1 December 2026: INSPIRE titles; the reviewer found [1], [3]–[5]. Not exhaustive.
 
@@ -35,4 +35,4 @@ Searched on 1 December 2026: INSPIRE titles; the reviewer found [1], [3]–[5]. 
 
 ## Disputes
 - [10] finds the suppression mechanism of [7] spoiled in the minimal theory; [7] adds terms. [9] says it is "not clear how well this works".
-- [11] finds large one-loop corrections to the light cone of matter at low energy, from the scalar graviton's coupling.
+- [11] finds large one-loop corrections to the light cone of matter at low energy, from the scalar graviton's coupling: of order 1/α ≳ 10⁷, estimated for a scalar, not a photon. It is harmless if equal for every species, which [11] leaves open; [11, Sec. V] says [7] missed it "since they only focussed on divergences".

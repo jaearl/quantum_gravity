@@ -17,7 +17,7 @@ Against the entry's checks:
 - **Finite with matter:** [1] says ultraviolet finiteness holds for all one-loop amplitudes, giving a one-loop finite theory of gravity with matter in higher dimensions. Thin tori, which look like the ultraviolet region, are equivalent to fat ones, so any would-be ultraviolet divergence can be read as infrared.
 - **Bosonic string:** has tachyon and dilaton divergences at one loop, which [2] says type II strings do not.
 - **Definition:** [2] says the integral for four massless states converges absolutely only for imaginary momenta. It constructs the analytic continuation to real ones and finds the expected poles and cuts.
-- **Low-energy agreement:** [3] separates the type II amplitude into analytic terms and non-analytic threshold terms, and the leading threshold is that of one-loop maximal supergravity. That is general relativity with much more matter, so the pure-gravity logarithms are not isolated.
+- **Low-energy agreement:** [3] separates the type II amplitude into analytic terms and non-analytic threshold terms, and the leading threshold is that of one-loop maximal supergravity in ten dimensions (the box term s log(−s) R⁴, [3, Sec. 4]; Sec. 5 goes to nine), not the four-dimensional ln q². That is general relativity with much more matter, so the pure-gravity logarithms are not isolated.
 - **External states:** [2] and [3] treat massless states of the supergravity multiplet. The entry's divergence needs external matter; in these theories matter is in the same multiplet, and I found no separate calculation with non-supersymmetric matter.
 - **Infrared:** [4] says amplitudes are free of all divergences with more than four non-compact dimensions, and have the usual infrared divergences in four or fewer.
 

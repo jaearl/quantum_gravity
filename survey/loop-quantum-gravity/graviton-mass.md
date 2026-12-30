@@ -19,7 +19,7 @@ Where a spin-2 mode has been derived it is massless at long wavelength: two full
 - **Environment:** [3]'s mass depends on the background energy density, so it is not the constant mass the entry's headline bound assumes. [3] says it could matter in the early universe. It quotes a pulsar-timing bound of order 10⁻²⁴ eV, and concludes C < O(10¹³⁶), "too loose".
 - **Not a mass:** [7] points out that energy-dependent quantum-gravity corrections differ in kind from a graviton mass. [1, 2]'s k⁴ term is of this sort.
 - **Spurious mode:** [1]'s relation also vanishes at a second, short-wavelength k. The authors call it spurious, and trust the result only at long wavelength.
-- **Propagators:** [6] compares spin-foam correlations with the graviton propagator at leading order at large distance. It does not extract a mass.
+- **Propagators:** [6] compares spin-foam correlations on one 4-simplex with the graviton propagator, at leading order in the vertex and large-spin expansions (not at large distance). It does not extract a mass.
 
 ## Disputes
 - **Extra modes:** [5] finds that Lorentzian area-metric actions have wrong-sign kinetic and mass terms for the non-length components. It concludes that the linearised dynamics is stable for a subclass, the same type found in effective spin foams.

@@ -21,7 +21,7 @@ Calculations in this approach find a massless graviton. Fehre and others compute
 
 ## Disputes
 - **Propagators or physics?** [4] proves the background graviton's spectral function must have negative parts, and argues that the fluctuating one enters cross sections. [5] says unitarity is "currently unclear" and that gauge-field spectral functions need not be positive.
-- **Continuation:** [6] warns that truncations without tachyons will likely have poles that obstruct continuation from Euclidean to Lorentzian signature. [1] works in Lorentzian signature and reports none.
+- **Continuation:** [6] warns that truncations without tachyons will likely have poles that obstruct continuation from Euclidean to Lorentzian signature. [1] works in Lorentzian signature and reports no propagator poles in its on-shell flows at Λ = 0; in its off-shell AdS computation the flow of f_h diverges, a continuum effect the authors expect to vanish on-shell.
 - I found no published claim that asymptotic safety predicts a nonzero graviton mass.
 
 Searched 30 November 2026.

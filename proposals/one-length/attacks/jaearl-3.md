@@ -12,7 +12,7 @@ Assumption 4 takes Λ and V as conjugate and the relation as saturated. Its sour
 
 The proposal's μ multiplies α at fixed ℓ: α = μ/(8σ√v). At v = 1, δΛ δV/(8πG) = μ/2. So μ = 1 is the minimum the relation allows; μ = 1/160 puts the product 160 times below it. Per element, [1, Eqs. 3.10–3.11] give an action of ±αℓ²/ℓ_p²: ±½ at saturation, ±0.003 at the fitted α with ℓ = 0.603 ℓ_p.
 
-So the reading "the mismatch is a value for μ" is not open while assumption 4 stands. A μ below 1 needs Λ and V not to be conjugate, or the per-element picture of [2] in place of the uncertainty argument. The proposal uses both derivations at once.
+So the reading that the mismatch is a value for μ is not open while assumption 4 stands. A μ below 1 needs Λ and V not to be conjugate, or the per-element ansatz of [2] in place of the saturated uncertainty relation; [2] offers that ansatz only to realise ΔΛ ∼ V^{-1/2} to order of magnitude, so it fixes no factor. The proposal uses both derivations at once.
 
 With assumption 4 kept, only v is left, and the relation does predict something: horizon molecules, conjugacy and Model 1 together need a volume 162² = 26,000 times the past light cone's, or one of the three goes.
 

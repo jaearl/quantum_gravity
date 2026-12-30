@@ -19,7 +19,7 @@ The first kill condition is met. No opened paper since 1999 commits loop quantum
 | Gambini, Rastgoo & Pullin 2011 [5] | Loop quantum gravity "may generate deviations of Lorentz invariance of a different type", which "do not necessarily imply observational consequences at low energy". |
 | Li & Ma 2022 [6] | Photon speed from loop quantum gravity in an "energy-dependent form"; the abstract gives helicity dependence for neutrinos only. |
 
-One paper treats the effect as the theory's: Shao & Ma 2011 [7] open with "In the electromagnetism of loop quantum gravity, two helicities of a photon have different phase velocities" and bound χ from Cygnus X-1. That is a phenomenological use of [1], not a new derivation (abstract only).
+One paper treats the effect as the theory's: Shao & Ma 2011 [7] open with "In the electromagnetism of loop quantum gravity, two helicities of a photon have different phase velocities" and bound χ from Cygnus X-1. That is a phenomenological use of [1], not a new derivation. The body lists loop quantum gravity as one of several possible origins, notes that an effective field theory with dimension-5 operators gives the same dispersion relation, and says there are still debates on the theoretical predictions of the two velocities; its limit, 8.7 × 10⁻¹², assumes a wave-packet width and full polarisation at the source (source check 4214).
 
 So the approach has neither computed χ nor withdrawn the calculation: χ is a property of a chosen state, with χ = 0 allowed.
 
@@ -51,4 +51,4 @@ As an answer to task 757 (an observable separating two approaches) it fails: the
 4. Bojowald, Morales-Técotl & Sahlmann 2005, arXiv:gr-qc/0411101, introduction, Sec. III, conclusion. **Opened.**
 5. Gambini, Rastgoo & Pullin 2011, arXiv:1106.1417. **Abstract opened.**
 6. Li & Ma 2022, arXiv:2212.04220. **Abstract opened.**
-7. Shao & Ma 2011, arXiv:1104.4438. **Abstract opened** (via arXiv search listing).
+7. Shao & Ma 2011, arXiv:1104.4438. **Opened in part** (short version TeX: abstract through the peak-doubling discussion, including the table and figure captions; source check 4214).

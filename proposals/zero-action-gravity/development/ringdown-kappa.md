@@ -18,7 +18,7 @@ What can be said:
 |---|---|---|
 | scaling | δω/ω = (l_P/GM)² Σ_species n_s k_s | derived (dimensional, one loop, fields lighter than 1/GM) |
 | factorisation Σ n_s k_s = κ N₂ᴸ/(120π) | a normalisation only | N₂ weights are those of the quadratic term; nothing fixes the ratios k_s beyond it |
-| static part, one conformal scalar, Hartle–Hawking state | 8πG ρ r² at the light ring = 7 × 10⁻⁴ (l_P/GM)², that is κ_static ≈ 0.3 in the units of `ringdown-220.md` | estimate; Page's formula **from memory, not opened** |
+| static part, one conformal scalar, Hartle–Hawking state | 8πG ρ r² at the light ring = 7 × 10⁻⁴ (l_P/GM)², that is κ_static ≈ 0.3 in the units of `ringdown-220.md` | estimate, order of magnitude (0.02 to 0.7, Step 5); Page's formula as reprinted in [7, 8] |
 | response part | not available | blocking |
 | photon | not available | blocking (no opened source for a vector's stress tensor) |
 | local Riemann³ term (heavy fields, counterterm) | (l_P/GM)⁴: metric and test-field modes published [4, Eqs. 14–16; 5] | a different, smaller effect |
@@ -42,7 +42,7 @@ What can be said:
 
 **Step 4: the semiclassical form.** The sum of all orders, varied with respect to the metric, is ⟨T_ab⟩ of the fields on the hole. [3] computes it for a scalar of any mass and coupling in the Hartle–Hawking state and solves the linearised back-reaction g_tt = Ψ²(1 − 2𝓜/r) with Ψ = 1 + ħρ(r), 𝓜 = M(1 + ħζ(r)) [3, Eq. 24], confirming York's earlier solution built on Page's approximation.
 
-**Step 5: a rough κ_static.** Page's approximation for a conformal scalar (from memory, not opened): ⟨T^μ_ν⟩ = (π²/90) T_H⁴ {A(x)(δ^μ_ν − 4δ^μ_0δ^0_ν) + 24x⁶(3δ^μ_0δ^0_ν + δ^μ_1δ^1_ν)}, x = 2GM/r, A = [1 − (4 − 3x)²x⁶]/(1 − x)². At the light ring A = 5.84 and the energy density is ρ = 11.2 (π²/90) T_H⁴ = 3.1 × 10⁻⁶/(G⁴M⁴). The fractional change of the metric there is of order 8πGρr² = 7.0 × 10⁻⁴ (l_P/GM)², which is 0.26 of the scalar's unit. So κ_static ≈ 0.3, with the sign and the exact factor needing the perturbed potential.
+**Step 5: a rough κ_static.** Page's approximation for a conformal scalar in the Hartle–Hawking state (Page 1982, as reprinted in [7, Sec. 3] and [8, Eqs. 4–6]; the 1982 paper itself not opened): ⟨T^μ_ν⟩ = (π²/90) T_H⁴ {A(x)(δ^μ_ν − 4δ^μ_0δ^0_ν) + 24x⁶(3δ^μ_0δ^0_ν + δ^μ_1δ^1_ν)}, x = 2GM/r, A = [1 − (4 − 3x)²x⁶]/(1 − x)². At the light ring A = 5.84 and the energy density is ρ = 11.2 (π²/90) T_H⁴ = 3.1 × 10⁻⁶/(G⁴M⁴). The fractional change of the metric there is of order 8πGρr² = 7.0 × 10⁻⁴ (l_P/GM)², which is 0.26 of the scalar's unit. York's linearised solution with this source, as reprinted in [8, Eqs. 12–20], gives at the light ring a fractional change of the mass function of 6.3 × 10⁻⁵ (l_P/GM)² and a redshift term of 1.9 × 10⁻³ (l_P/GM)², up to a constant fixed by the box around the hole; the dimensional estimate lies between. So κ_static is of order 0.3 (0.02 to 0.7 from those two terms), with the sign and the exact factor needing the perturbed potential. (Source check 3784.)
 
 **Step 6: what is missing for κ_response.** A wave h_ab of frequency ω ≈ 0.37/GM changes ⟨T_ab⟩ at first order in h. That change is non-local in time over ~GM, the wave's own period, so it is not a small or adiabatic effect and is of the same order as Step 5. It needs the retarded two-point function of the stress tensor on Schwarzschild. I found no computation of it. Without it κ has no value and no rigorous bound.
 
@@ -55,10 +55,17 @@ assert abs(Tinf / 2.75e-7 - 1) < 0.01
 x = 2 / 3                                  # light ring
 A = (1 - (4 - 3 * x) ** 2 * x ** 6) / (1 - x) ** 2
 assert abs(A - 5.84) < 0.01
-rho = (3 * A - 72 * x ** 6) * Tinf         # energy density, Page's form (from memory)
+rho = (3 * A - 72 * x ** 6) * Tinf         # energy density, Page's form
 assert abs((3 * A - 72 * x ** 6) - 11.2) < 0.05 and abs(rho / 3.1e-6 - 1) < 0.02
 dg = 8 * pi * rho * 9                      # 8 pi G rho r^2 at r = 3GM
 assert abs(dg / 7.0e-4 - 1) < 0.02 and abs(dg / unit - 0.26) < 0.01
+from math import log
+w = 2 / 3                                  # York's solution at the light ring, K = 3840 pi
+Kmu = (2 / 3 / w ** 3 + 2 / w ** 2 + 6 / w - 8 * log(w) - 10 * w - 6 * w ** 2 + 22 * w ** 3 - 44 / 3) / 2
+Krho = (2 / 3 / w ** 2 + 4 / w - 8 * log(w) - 40 / 3 * w - 10 * w ** 2 - 28 / 3 * w ** 3 + 28) / 2
+mass, red = Kmu / (3840 * pi), 2 * Krho / (3840 * pi)
+assert abs(mass / 6.3e-5 - 1) < 0.01 and abs(red / 1.9e-3 - 1) < 0.02
+assert abs(mass / unit - 0.02) < 0.005 and abs(red / unit - 0.7) < 0.02
 for n, R in ((3, 3.0), (4, 3.0), (5, 3.0)):
     assert (1 / R) ** (n - 2) > 0.03       # orders 3 to 5 at the light ring: within a factor 30 of each other
 lP, GM = 1.616255e-35, 1476.625 * 65
@@ -77,7 +84,7 @@ assert (lP / GM) ** 4 < 1e-158             # the local Riemann^3 effect, per uni
 ## What was tried and not done
 
 - Not done: κ_response; the photon's and the Weyl fermion's stress tensors (Jensen & Ottewill and others computed them; not opened); the Unruh state; the sign of κ_static.
-- Not opened: [2] beyond its introduction; Page 1982; York 1985; Candelas 1980. Step 5 rests on a formula from memory and is an estimate.
+- Not opened: [2] beyond its introduction; the bodies of Page 1982 and York 1985 (their formulas are taken from the reprints [7, 8]). Step 5 is an estimate.
 - Searched for the 220 shift from the semiclassical stress tensor of a neutral hole: found only test-field modes on corrected metrics [5] and charged cases (arXiv:0902.1487, 1006.3802, seen in results, not opened).
 - The project checker was not run; the block runs in my own script.
 
@@ -89,3 +96,5 @@ assert (lP / GM) ** 4 < 1e-158             # the local Riemann^3 effect, per uni
 4. Calmet & Kuipers 2021, "Quantum gravitational corrections to the entropy of a Schwarzschild black hole", arXiv:2108.06824. **Opened** (ar5iv): Eqs. 2–4, 14–16.
 5. Dubinsky 2024, "Quantum gravitational corrections to the Schwarzschild spacetime and quasinormal frequencies", arXiv:2405.13552. **Opened** in part (ar5iv): abstract, Tables I, II, VI (test fields of spin 0 and 1 only).
 6. `proposals/zero-action-gravity/development/ringdown-220.md`, `development/kerr.md`, `scorecard/kerr-ringdown.md`, `requirements.md`. Disclosure: I wrote all four and the proposal.
+7. Visser 1996, "Gravitational vacuum polarization I: Energy conditions in the Hartle–Hawking vacuum", arXiv:gr-qc/9604007, Sec. 3. **Opened** in part (source check 3784).
+8. Hochberg, Kephart & York 1993, "Positivity of Entropy in the Semi-Classical Theory of Black Holes and Radiation", arXiv:gr-qc/9211009, Secs. II–III, Eqs. 2–20. **Opened** in part (source check 3784).

@@ -9,7 +9,7 @@ If causal dynamical triangulations contain gravity as we know it, two light part
 ## Assumptions
 1. Quenched scalars: the geometries are generated without matter. [1] argues this does not affect tree-level attraction.
 2. Non-relativistic masses, m well below the Planck mass m_P. Units ħ = c = G = 1.
-3. The background is de Sitter with radius R (= 1/H). I take "17 to 28 Planck lengths in size" [2] as a diameter, so R about 10–14.
+3. The background is de Sitter with radius R (= 1/H). I take the "linear size", "in between 17 and 28 Planck lengths" [2, abstract], as a diameter, so R about 10–14.
 4. Physics after Wick rotation. [3] says relating Euclidean and Lorentzian results for a massive particle is subtle.
 
 ## Mathematical structure
@@ -46,7 +46,7 @@ Non-relativistic requires E₁/m small; a static background requires the fifth c
 
 **Conclusion:** at R = 10–14 only m of about 0.8–0.9 m_P works, where binding is already 10% of the mass and E₁ ∝ m⁵ is not trustworthy. At R of about 30 the window is 0.6–0.8 m_P. A range of masses wide enough to fit an exponent needs R of 60 or so. At fixed spacing the four-volume grows as R⁴: (30/14)⁴ ≈ 21 to (30/10)⁴ = 81 times the present one, and several hundred or more for R = 60.
 
-The Euclidean study worked at spacings of about ¼ to 1/6 of a Planck length [1], i.e. it resolves short distance better. Causal simulations with spacing near the Planck length cannot resolve a = 3.
+The Euclidean study's fiducial spacing was about ¼ of a Planck length and its finest about 1/6; its full ensemble set also had coarser spacings, up to about 0.41 Planck lengths [1, Table I], i.e. it resolves short distance better. Causal simulations with spacing near the Planck length cannot resolve a = 3.
 
 ## Separating signal from background
 1. **Control:** repeat with the Newtonian coupling switched off as far as possible: compute C₂/C₁² on (i) smooth de Sitter triangulations of the same volume, and (ii) factorised averages, G from *different* configurations for the two particles. (ii) has de Sitter and finite-volume effects but no mutual attraction. The signal is the difference. (This control is my suggestion.)

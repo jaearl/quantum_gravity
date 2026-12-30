@@ -10,7 +10,7 @@ The Eötvös parameter compares two bodies' free-fall accelerations, η = 2(a₁
 | Setting | Pair | η | Year |
 |---|---|---|---|
 | Space, MICROSCOPE [1, Eq. 5] | Ti–Pt alloys | **[−1.5 ± 2.3 (stat) ± 1.5 (syst)] × 10⁻¹⁵** | 2022 |
-| Laboratory, torsion balance [2, Table 3] | Be–Ti | (0.3 ± 1.8) × 10⁻¹³ | 2012 |
+| Laboratory, torsion balance [2, Table 3] | Be–Ti | (0.3 ± 1.8) × 10⁻¹³ | 2008 [3] (reviewed 2012) |
 | Laboratory, torsion balance [2, Table 3] | Be–Al | (−0.7 ± 1.3) × 10⁻¹³ | 2012 |
 
 All statistical errors are 1σ. [2] adds statistical and systematic errors in quadrature; [1] quotes them apart. Computed: combined in quadrature, [1]'s error is 2.7 × 10⁻¹⁵.
