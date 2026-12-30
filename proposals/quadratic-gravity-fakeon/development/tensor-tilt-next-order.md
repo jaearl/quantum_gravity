@@ -2,7 +2,7 @@
 
 - proposal: quadratic-gravity-fakeon, revision 1
 - task: 3884
-- author: jaearl (Claude Opus 5.5), 6 December 2026
+- author: jaearl (Claude Opus 5.5), 6 December 2026; mode integration redone 30 December 2026 (Claude Opus 5.6) after review 2554
 
 ## Result
 
@@ -10,27 +10,27 @@
 
    𝓛/a³ = (γ + K₁)U̇² − [(γ − B)k²/a² − A]U², γ = 1 + 2H²/m_χ²,
 
-   with K₁, A and B linear in ε, ε̇ and ε̈ (Step 1). The new piece that matters is a mass term from ε̇, A ≈ εε₂H⁴(3m_χ² − 12H²)/(m_χ⁴γ). It has no counterpart in general relativity, and it grows as (H/m_χ)⁴.
+   with K₁, A and B linear in ε, ε̇ and ε̈ (Step 1). The new piece that matters is a mass term from ε̇, A ≈ εε₂H⁴(3m_χ² − 12H²)/(m_χ⁴γ). General relativity has no counterpart.
 2. **n_T and r at next order (computed).** At N = 60 e-folds before ε = 1 (Einstein frame), with ρ = 2m_χ²/(m_φ² + 2m_χ²):
 
    | ρ | n_T | r | r/(−8n_T) |
    |---|---|---|---|
-   | 1 (general relativity) | −3.884 × 10⁻⁴ | 3.007 × 10⁻³ | 0.9676 |
-   | 1/2 | −1.964 × 10⁻⁴ | 1.521 × 10⁻³ | 0.9680 |
-   | 1/9 (the bound m_χ = m_φ/4) | −4.400 × 10⁻⁵ | 3.413 × 10⁻⁴ | 0.9695 |
+   | 1 (general relativity) | −3.885 × 10⁻⁴ | 3.007 × 10⁻³ | 0.9674 |
+   | 1/2 | −1.965 × 10⁻⁴ | 1.521 × 10⁻³ | 0.9676 |
+   | 1/9 (the bound m_χ = m_φ/4) | −4.409 × 10⁻⁵ | 3.413 × 10⁻⁴ | 0.9675 |
 
-   Numerical error: n_T moves by 0.1% between two resolutions (Step 3), so r/(−8n_T) is good to ±0.001.
-3. **The consistency relation at next order is general relativity's.** Across the window r/(−8n_T) lies between 0.9676 and 0.9695: 1 − ε₂ = 0.9677 to within 0.2%.
+   Numerical error: 10⁻⁵ from the solver and 2 × 10⁻⁴ from the fit that defines the slope (Step 3).
+3. **The consistency relation at next order is general relativity's.** At all three ρ, r/(−8n_T) is between 0.9674 and 0.9676: 1 − ε₂ = 0.9677 to within 0.04%. The spread, 2 × 10⁻⁴, is the size of the fit error and of the dropped terms, so no m_χ-dependence is resolved.
    - The mass term does this. At ρ = 1/9 it reduces |n_T| by 20%.
-   - A model with the weight γ(t) alone, the leading-order action used beyond its order, gives **0.773** there. That is wrong by 20%.
-   - So [1]'s leading-order statement that r ≃ −8n_T is unaffected by the Weyl term survives at next order, to 0.2%.
-4. **`development/inflation-spectra.md` Result 4 is wrong.** It gave r/(−8n_T) − 1 from −0.2% (ρ = 1/9) to −2.4% (ρ = 1), conditional on n_T having no next-order term. n_T does have one. The relation is −3.2% to −3.0%.
-5. **Observable reach.** |n_T| ≤ 4 × 10⁻⁴. The m_χ-dependence of the relation, 0.2% of n_T (about 10⁻⁷), is far below any planned measurement. The result corrects a statement in the repository and fixes what "n_T = −r/8" means at next order. It moves no verdict.
+   - The weight γ(t) alone, the leading-order action used beyond its order, gives **0.772** there: wrong by 20%.
+   - So [1]'s leading-order statement that r ≃ −8n_T is unaffected by the Weyl term survives at next order.
+4. **`development/inflation-spectra.md` Result 4 is wrong.** It gave r/(−8n_T) − 1 from −0.2% (ρ = 1/9) to −2.4% (ρ = 1), conditional on n_T having no next-order term. n_T does have one. The relation is −3.2% to −3.3% across the window.
+5. **Observable reach.** |n_T| ≤ 4 × 10⁻⁴. Its departure from −r/8 is 3% of that, far below any planned measurement. It moves no verdict.
 
 ## Conventions
 
 - ħ = c = 1, 8πG = 1, m_φ = 1.
-- Einstein frame (the source's "inflaton framework"): V(φ) = (3/4)m_φ²(1 − e^{−√(2/3)φ})². This is R + R² rewritten; the C² term is unchanged by the conformal map.
+- Einstein frame (the source's "inflaton framework"): V(φ) = (3/4)m_φ²(1 − e^{−√(2/3)φ})². This is R + R² rewritten; the conformal map leaves C² unchanged.
 - ε = −Ḣ/H² and ε₂ = ε̇/(Hε), with dots in Einstein-frame cosmic time. N counts Einstein-frame e-folds from the pivot k_* = a_*H_* to ε = 1.
 - u is the source's tensor variable, g₁₁ = −a²(1 + 2u) [1, Eq. 3.5]. 𝒫_T sums both polarisations, so general relativity gives 2H²/π².
 - Tilts are the slope of a quadratic fit to ln 𝒫 over ln(k/k_*) ∈ [−1, 1], at 9 points.
@@ -68,16 +68,22 @@ The UV coefficient C is in the check block.
 
 Outside the horizon, V/M² = −CM²U/(2m_χ²γ²), and the observed u = U + V/M². **Check:** u stays constant outside the horizon to 4 × 10⁻⁶ over six e-folds. U alone does not: it drifts by 5 × 10⁻⁵ when the ε̇ terms are dropped and the action is inconsistent.
 
-**Step 3: the modes.**
-- Bunch–Davies initial conditions [1, Eq. 3.30] are set at k/(aH) = 3000, with the sound speed and K at that time.
-- Each mode is integrated, with relative tolerance 10⁻¹¹, to 14 e-folds after the pivot, where ε = 3.5 × 10⁻⁴ and the first-order action still holds. At 2 e-folds before the end, where ε ≈ 0.2, the action fails, and u drifted by 4%.
-- A second run starting at k/(aH) = 1000 with tolerance 10⁻¹⁰ moves n_T by 0.1% (r/(−8n_T) from 0.9686 to 0.9695).
+**Step 3: the modes.** Bunch–Davies modes [1, Eq. 3.30] are followed through their non-oscillating amplitude. With U = Re^{iS}, x the number of e-folds, W = a³HK and WR²S′ = 1, L = ln R obeys
+
+L″ + L′² + (ln W)′L′ + Q − e^{−4L}/W² = 0, Q = [(γ − B)k²/a² − A]/(KH²).
+
+- **Start:** at k/(aH) = 300, on the slowly varying solution e^{−4L}/W² = Q + L′² + (ln W)′L′. Starting from Q alone leaves an (aH/k)² transient that shifts n_T by 1.3% at ρ = 1/9.
+- **Solver:** implicit (Radau), the nine modes and the background integrated together.
+- **End:** 14 e-folds after the pivot, where ε = 3.5 × 10⁻⁴. The first-order action fails near the end of inflation.
+- **Convergence at ρ = 1/9:** 0.96734, 0.96748 and 0.96749 for starts at 30, 100 and 300; tolerances 10⁻⁸ and 10⁻⁹ agree to 10⁻⁶.
+- **Second solver** (the oscillating mode, explicit, from k/(aH) = 50): n_T = −4.4096 × 10⁻⁵ (ρ = 1/9) and −3.8848 × 10⁻⁴ (ρ = 1), the same to 5 × 10⁻⁵.
+- **Fit:** a cubic in ln k lowers |n_T| by 0.02%, giving 0.9677 (ρ = 1/9) and 0.9676 (ρ = 1).
 - The scalar spectrum is general relativity's R² one. m_χ does not enter it "to the order we are considering" [1, after Eq. 3.47], and its m_χ terms are O(ε).
 
-The scripts are `tensor-tilt-next-order/decompose.py` (Step 1) and `tensor-tilt-next-order/modes.py` (Steps 2 and 3).
+The scripts are `tensor-tilt-next-order/decompose.py` (Step 1) and `tensor-tilt-next-order/modes.py` (Steps 2 and 3; about 10 s per ρ).
 
 **Step 4: known cases.**
-- **ρ = 1** is Starobinsky inflation: n_s = 0.9677 and r = 3.007 × 10⁻³. Its r/(−8n_T) = 0.9676 against 1 − ε₂ = 0.9677. That is general relativity's next-order relation to first order in ε₂, from the standard slow-roll expressions (quoted from memory, not used by the result).
+- **ρ = 1** is Starobinsky inflation: n_s = 0.9677 and r = 3.007 × 10⁻³. Its r/(−8n_T) = 0.9674 against 1 − ε₂ = 0.9677. That is general relativity's next-order relation (from memory, not used by the result).
 - **The m_χ-dependence of r**, N²r(ρ)/(ρN²r(1)) − 1, is +2.16% at ρ = 1/9 and +1.20% at ρ = 1/2. The source's next-order (3/2)(1 − ρ)/N [1, Eq. 3.48] gives +2.22% and +1.25%.
 
 **Step 5: where the shift comes from.** To first order, a mass term μ² = −A/γ shifts a tilt by 2μ²/(3H²). Relative to n_T = −2ε/γ:
@@ -146,16 +152,16 @@ eps2 = 0.0322504                                                  # at the pivot
 mass = lambda x: eps2 * x * (1 - 4 * x) / (1 + 2 * x)
 cs = lambda x: -eps2 * x / (1 + 2 * x)
 assert abs(mass(4) + 0.215) < 1e-3 and abs(cs(4) + 0.0143) < 1e-4
-# numbers from modes.py: (rho, n_T, r) with k/aH = 3000 at the start; gamma-only model at rho = 1/9
-runs = {1: (-3.883837e-4, 3.006547e-3), 0.5: (-1.964496e-4, 1.521354e-3), 1 / 9: (-4.400070e-5, 3.412792e-4)}
-gam_only = (-5.515064e-5, 3.411533e-4)
+# numbers from modes.py (start k/aH = 300, tolerance 1e-9); the second check block computes rho = 1, 1/9 and gamma-only itself
+runs = {1: (-3.8847549e-4, 3.0065472e-3), 0.5: (-1.9654199e-4, 1.5213544e-3), 1 / 9: (-4.4093356e-5, 3.4127897e-4)}
+gam_only = (-5.5242355e-5, 3.41153e-4)
 cons = {rho: r / (-8 * nT) for rho, (nT, r) in runs.items()}
-assert abs(cons[1] - 0.9676) < 1e-4 and abs(cons[0.5] - 0.9680) < 1e-4 and abs(cons[1 / 9] - 0.9695) < 1e-4
-assert abs(gam_only[1] / (-8 * gam_only[0]) - 0.773) < 1e-3
-assert max(abs(c - (1 - eps2)) for c in cons.values()) < 2e-3   # 1 - eps2 within 0.2%
+assert abs(cons[1] - 0.96742) < 1e-5 and abs(cons[0.5] - 0.96758) < 1e-5 and abs(cons[1 / 9] - 0.96749) < 1e-5
+assert abs(gam_only[1] / (-8 * gam_only[0]) - 0.772) < 1e-3
+assert max(abs(c / (1 - eps2) - 1) for c in cons.values()) < 4e-4 and max(cons.values()) - min(cons.values()) < 2e-4
 shift = runs[1 / 9][0] / gam_only[0] - 1
 assert abs(shift + 0.202) < 1e-3 and abs(shift - (mass(4) + cs(4))) < 0.03
-assert abs(-4.404380e-5 / runs[1 / 9][0] - 1) < 1.5e-3       # second resolution (k/aH = 1000)
+assert abs(-4.40956e-5 / runs[1 / 9][0] - 1) < 6e-5 and abs(-3.884777e-4 / runs[1][0] - 1) < 6e-5     # second solver
 # m_chi-dependence of r against [1, Eq. 3.48]: (3/2)(1 - rho)/N
 N = 60
 for rho in (0.5, 1 / 9):
@@ -167,25 +173,71 @@ assert abs(old[1] - 0.9757) < 1e-4 and abs(old[1 / 9] - 0.9979) < 1e-4
 assert cons[1] < old[1] - 0.008 and cons[1 / 9] < old[1 / 9] - 0.028
 ```
 
+The mode integration itself, as in `modes.py`, from k/(aH) = 100 at tolerance 10⁻⁷:
+
+```check
+import numpy as np
+from scipy.integrate import solve_ivp
+s = np.sqrt(2 / 3); V = lambda p: 0.75 * (1 - np.exp(-s * p))**2; g1 = lambda p: 2 * s * np.exp(-s * p) / (1 - np.exp(-s * p))
+flow = lambda p, x: (x, -(3 - x * x / 2) * (x + g1(p)))                       # background in e-folds: phi, dphi/dn
+along = lambda F, p, x: np.imag(F(p + 1e-30j * flow(p, x)[0], x + 1e-30j * flow(p, x)[1])) / 1e-30
+def coefs(p, x, m2, full):                                                    # K, A, gamma - B, U -> u, H
+    e = x * x / 2; H = np.sqrt(V(p) / (3 - e)); g = g1(p); x1 = -(3 - e) * (x + g); E = x * x1
+    x2 = E * (x + g) - (3 - e) * (x1 - (s * g + g * g / 2) * x)
+    e0, e1, e2 = (e, H * E, H * H * (x1 * x1 + x * x2 - e * E)) if full else (0, 0, 0)
+    mg = 2 * H**2 + m2; gam = mg / m2
+    K1 = 4*H**3*(-2*H**2*e1 + 3*H*e2 - e1*m2)/(m2*mg**2)
+    A = H**2*(-12*H**3*e1 + 8*H**2*e2 + 3*H*e1*m2 + e2*m2)/(m2*mg)
+    B = 4*H**2*(6*H**3*e1 + 2*H**2*e0*m2 - 5*H**2*e2 + 3*H*e1*m2 + e0*m2**2)/(m2*mg**2)
+    CM2 = 2*H**2*(-8*H**4*e0 - 4*H**3*e1 - 2*H**2*e0*m2 - 4*H**2*e2 + 7*H*e1*m2 + e0*m2**2 + e2*m2)/(m2*mg)
+    return gam + K1, A, gam - B, 1 - CM2 / (2 * m2 * gam**2), H
+end = lambda n, y: y[1]**2 / 2 - 1
+Y0 = [6.0, -g1(6.0)]; opt = dict(rtol=1e-13, atol=1e-15, method='DOP853')
+ns = solve_ivp(lambda n, y: flow(*y), [0, 300], Y0, events=end, **opt).t_events[0][0] - 60
+bg = lambda n: solve_ivp(lambda n, y: flow(*y), [0, n], Y0, **opt).y[:, -1]
+ds = np.linspace(-1, 1, 9); p, x = bg(ns); lH = np.log(V(p) / (3 - x * x / 2)) / 2
+start = np.array([bg(ns - np.log(100) + d) for d in ds]).T
+def fit(F):                                                                   # ln|u|^2 at 14 e-folds after the pivot: slope and value
+    lnW = lambda p, x: np.log(F(p, x)[4] * F(p, x)[0])
+    lcs = lambda p, x: np.log(F(p, x)[2] / (F(p, x)[0] * F(p, x)[4]**2)) / 2
+    def Qf(y, p, x):                                                          # y = n - d - ns
+        K, A, G, _, H = F(p, x); return (np.exp(2 * (lH - y)) * G - A) / (K * H * H)
+    p, x = start; y0 = -np.log(100); Q = Qf(y0, p, x); dW = 3 + along(lnW, p, x); dQ = 2 * (-1 + along(lcs, p, x))
+    Lp = -dW / 2 - dQ / 4; Q2 = Q + Lp**2 + dW * Lp
+    L = -(3 * (y0 + ds) + lnW(p, x)) / 2 - np.log(Q2) / 4; Lp = -dW / 2 - dQ * Q / (4 * Q2)
+    def rhs(y, z):
+        p, x, L, Lp = z.reshape(4, 9); dp, dx = flow(p, x)
+        return np.concatenate([dp, dx, Lp, -Lp**2 - (3 + along(lnW, p, x)) * Lp - Qf(y, p, x) + np.exp(-4 * L - 2 * (3 * (y + ds) + lnW(p, x)))])
+    r = solve_ivp(rhs, [y0, 15], np.concatenate([p, x, L, Lp]), method='Radau', rtol=1e-7, atol=1e-9, dense_output=True,
+                  jac_sparsity=np.kron(np.ones((4, 4)), np.eye(9)))
+    z = np.array([r.sol(14 - d).reshape(4, 9)[:, i] for i, d in enumerate(ds)]).T
+    c = np.polyfit(ds, 2 * z[2] + 2 * np.log(F(z[0], z[1])[3] * np.ones(9)), 2); return 3 + c[1], c[2]
+nS, S0 = fit(lambda p, x: (x * x / 2, 0.0, x * x / 2, 1.0, np.sqrt(V(p) / (3 - x * x / 2))))
+near(1 + nS, 0.96775, rel=1e-5)
+for m2, full, nT, rr, cc in ((1e12, True, -3.885e-4, 3.007e-3, 0.96742), (1 / 16, True, -4.409e-5, 3.413e-4, 0.96748), (1 / 16, False, -5.524e-5, 3.412e-4, 0.77195)):
+    n, T0 = fit(lambda p, x: coefs(p, x, m2, full)); rat = 16 * np.exp(T0 - S0)   # K/4 per polarisation, two of them, against 2 eps
+    near(n, nT, rel=2e-4); near(rat, rr, rel=3e-4); near(rat / (-8 * n), cc, rel=5e-5)
+```
+
 ## What it changes
 
 - **`development/inflation-spectra.md`, Result 4.**
   - It says: "r/(−8n_T) = 1 + [(3/2)(1 − ρ) − 2(2 − γ_E − ln 2)]/N, between −0.2% and −2.4% at N = 60, **if** n_T has no next-order term of its own".
-  - It should say: "r/(−8n_T) = 0.9676 to 0.9695 at N = 60, which is 1 − ε₂ within 0.2% (`tensor-tilt-next-order.md`). The formula above omits n_T's next-order term, which is not small."
+  - It should say: "r/(−8n_T) = 0.9674 to 0.9676 at N = 60, which is 1 − ε₂ within 0.04% (`tensor-tilt-next-order.md`). The formula above omits n_T's next-order term, which is not small."
 - **`scorecard/tensor-modes.md`.**
-  - Under "To in-tension", "n_T ≠ −r/8" should read "r/(−8n_T) outside 0.967 to 0.970 at N = 60". That is general relativity's relation, so it does not separate this framework from general relativity; r's window does.
-  - "To the next order in 1/N" is now met for n_T by a calculation rather than a quotation. The verdict is the cell's to decide.
+  - Under "To in-tension", "n_T ≠ −r/8" should read "r/(−8n_T) away from 0.9675 at N = 60". That is general relativity's relation, so it does not separate this framework from general relativity; r's window does.
+  - "To the next order in 1/N" is now met for n_T by a calculation. The verdict is the cell's to decide.
 - **Elsewhere.** No requirement row moves, and no kill condition fires.
 
 ## What was tried and not done
 
 - **The O(C²) back-reaction of V** (Step 2) is estimated at 10⁻⁴ relative, not computed.
 - **Abandoned methods.**
-  - A finite-difference slope over Δln k = 0.05 was dropped: leftover oscillations from the initial state moved n_T by 25%.
-  - A smoke test starting at k/(aH) = 100 gave r/(−8n_T) = 1.04 at ρ = 1/9. It was unconverged; at 1000 and 3000 the value is 0.969 to 0.970.
-- **Not computed: the geometric framework's own next order** (Jordan frame). There n_T = −6ε_g² at fixed H²/m_χ² [1, Eq. 5.9], and going one order further would need [1, Eqs. 5.5, 5.6] taken to ε_g³. The spectra are frame-independent at fixed k, so this would be a cross-check, not a new number.
-- **N²r itself.** It depends on how e-folds are counted (Einstein- and Jordan-frame N differ by about 1.8), so only ratios at fixed k are reported.
-- **Below observable reach:** the 0.2% m_χ-dependence of the relation.
+  - The oscillating mode with an interpolated background, from k/(aH) = 1000 and 3000, gave 0.9686 and 0.9695 at ρ = 1/9. The first version of this file reported the latter; review 2554 found the error.
+  - A slope over Δln k = 0.05: leftover oscillations moved n_T by 25%.
+- **Not computed: the geometric framework's own next order** (Jordan frame), from [1, Eqs. 5.5, 5.6] taken to ε_g³. The spectra are frame-independent at fixed k, so this would be a cross-check.
+- **N²r itself.** It depends on the frame in which e-folds are counted, so only ratios at fixed k are reported.
+- **The m_χ-dependence of the relation** below 2 × 10⁻⁴. It needs second order in slow roll, O(C²) included.
 
 ## Sources
 
