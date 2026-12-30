@@ -40,7 +40,7 @@ Net polarisation is lost unless θ varies by less than about π/2 across the ban
 | Measured, GRB polarisation [1] | \|ξ\| < 2 × 10⁻¹⁵, so \|χ\| ≲ 10⁻¹⁵ |
 | Best single burst in [5], 68% | < 5.2 × 10⁻¹⁷, so \|χ\| ≲ 3 × 10⁻¹⁷ |
 
-[5] uses [1]'s ξ and formula. Its Table 1 has twelve bursts, from 1.2 × 10⁻¹⁴ down to that value, and only one is below 10⁻¹⁶. It assumes complete polarisation at emission and estimates seven redshifts (as read in attack jaearl-2). [6] reached χ < 10⁻³ from optical and ultraviolet light. For comparison, the two helicities' speeds shift a 1 TeV photon from 1 Gpc by about 34χ s, so arrival times (`lorentz-violation-photons`) are far weaker.
+[5] uses [1]'s ξ and formula. Its Table 1 has twelve bursts, from 1.2 × 10⁻¹⁴ down to that value; only that burst is bounded below 10⁻¹⁶, and one other limit is at 1.0 × 10⁻¹⁶ (corrected by source check 3643). Each entry maps the measured polarisation ± 1σ through a model that assumes complete polarisation at emission, so only the upper edges are bounds. It estimates seven redshifts (as read in attack jaearl-2). [6] reached χ < 10⁻³ from optical and ultraviolet light. For comparison, the two helicities' speeds shift a 1 TeV photon from 1 Gpc by about 34χ s, so arrival times (`lorentz-violation-photons`) are far weaker.
 
 ## Does loop quantum gravity commit to χ?
 No published derivation was found that fixes it (attack jaearl-1; quotations are the attack's reading unless I opened the source):
