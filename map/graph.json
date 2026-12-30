@@ -111,6 +111,13 @@
    "outcome": "",
    "route": ""
   },
+  "attack:fakeon-state-count/jaearl-1": {
+   "path": "proposals/fakeon-state-count/attacks/jaearl-1.md",
+   "label": "Attack 1 on `fakeon-state-count`: the potential and Shomer's exponents hold; prediction 1 and N5's escape do not",
+   "kind": "attack",
+   "outcome": "",
+   "route": ""
+  },
   "attack:fixed-point-standard-model/jaearl-1": {
    "path": "proposals/fixed-point-standard-model/attacks/jaearl-1.md",
    "label": "Attack on `fixed-point-standard-model`: the Higgs-mass number is 3σ off, not 1.6σ, unless the measured top mass is not the pole mass",
@@ -14267,6 +14274,36 @@
    "from": "attack:fakeon-finite-inputs/jaearl",
    "rel": "mentions",
    "to": "paper:2109.06889"
+  },
+  {
+   "from": "attack:fakeon-state-count/jaearl-1",
+   "rel": "attacks",
+   "to": "proposal:fakeon-state-count"
+  },
+  {
+   "from": "attack:fakeon-state-count/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:0709.3555"
+  },
+  {
+   "from": "attack:fakeon-state-count/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:1502.01028"
+  },
+  {
+   "from": "attack:fakeon-state-count/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:1712.09959"
+  },
+  {
+   "from": "attack:fakeon-state-count/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:1804.09944"
+  },
+  {
+   "from": "attack:fakeon-state-count/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:1809.05037"
   },
   {
    "from": "attack:fixed-point-standard-model/jaearl-1",

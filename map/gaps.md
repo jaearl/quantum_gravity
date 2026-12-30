@@ -598,14 +598,14 @@ Weight: files that rest on the raising file, plus three for each test, file, req
 | 545 | 2 | kill | A counterterm that is not diffeomorphism invariant: Step 2 failing through the Ward identities (task 3452). | `proposals/fakeon-finite-inputs/proposal.md` (What would kill it) | - |
 | 546 | 2 | kill | The continuation of Step 3 failing for a real-mass fakeon coupled to a massless graviton. | `proposals/fakeon-finite-inputs/proposal.md` (What would kill it) | - |
 | 547 | 2 | kill | The series not being asymptotic to anything: the requirement read non-perturbatively. | `proposals/fakeon-finite-inputs/proposal.md` (What would kill it) | - |
-| 548 | 0 | kill | n_s measured above 0.970 or below 0.955 with errors of 0.002. | `proposals/fakeon-reheating/proposal.md` (What would kill it) | - |
-| 549 | 0 | kill | Dark matter detected non-gravitationally (kills prediction 2 only). | `proposals/fakeon-reheating/proposal.md` (What would kill it) | - |
-| 550 | 0 | kill | χ shown to be producible, or to change φ's width by a factor of order one. | `proposals/fakeon-reheating/proposal.md` (What would kill it) | - |
-| 551 | 0 | kill | Preheating of the Higgs through ξ ≫ 1 dominating over R1. | `proposals/fakeon-reheating/proposal.md` (What would kill it) | - |
-| 552 | 0 | kill | A demonstration that black-hole states are localised, countable states (for instance a microstate count by horizon fields that the framework's variables cann... | `proposals/fakeon-state-count/proposal.md` (What would kill it) | - |
-| 553 | 0 | kill | Hawking radiation carrying less entropy than A/4G in this framework. | `proposals/fakeon-state-count/proposal.md` (What would kill it) | - |
-| 554 | 0 | kill | The static potential under the purely-virtual rule differing from assumption 4. | `proposals/fakeon-state-count/proposal.md` (What would kill it) | - |
-| 555 | 0 | kill | A non-linear solution with a horizon well below N4's threshold. | `proposals/fakeon-state-count/proposal.md` (What would kill it) | - |
+| 548 | 1 | kill | A demonstration that black-hole states are localised, countable states (for instance a microstate count by horizon fields that the framework's variables cann... | `proposals/fakeon-state-count/proposal.md` (What would kill it) | - |
+| 549 | 1 | kill | Hawking radiation carrying less entropy than A/4G in this framework. | `proposals/fakeon-state-count/proposal.md` (What would kill it) | - |
+| 550 | 1 | kill | The static potential under the purely-virtual rule differing from assumption 4. | `proposals/fakeon-state-count/proposal.md` (What would kill it) | - |
+| 551 | 1 | kill | A non-linear solution with a horizon well below N4's threshold. | `proposals/fakeon-state-count/proposal.md` (What would kill it) | - |
+| 552 | 0 | kill | n_s measured above 0.970 or below 0.955 with errors of 0.002. | `proposals/fakeon-reheating/proposal.md` (What would kill it) | - |
+| 553 | 0 | kill | Dark matter detected non-gravitationally (kills prediction 2 only). | `proposals/fakeon-reheating/proposal.md` (What would kill it) | - |
+| 554 | 0 | kill | χ shown to be producible, or to change φ's width by a factor of order one. | `proposals/fakeon-reheating/proposal.md` (What would kill it) | - |
+| 555 | 0 | kill | Preheating of the Higgs through ξ ≫ 1 dominating over R1. | `proposals/fakeon-reheating/proposal.md` (What would kill it) | - |
 
 ## Parked: below observable reach
 
