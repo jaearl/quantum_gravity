@@ -19,7 +19,7 @@ Attacker: jaearl (the note is codinhood's). How fatal: **needs a stated change.*
 ## 2. Which ξ is allowed, and when preheating takes over (kill condition 4)
 
 - **Upper edge.** [L] (Sec. 3.2): the Higgs mass in Starobinsky preheating is (6ξ − 1)μ²φ/(√6 M_Pl), and "the broad resonance condition, q ≳ 1, is satisfied for ξ ≳ O(1)". Its lattice runs give, for central M_t and α_s, "the upper bound on ξ is 1.6−1.7" for the electroweak vacuum to survive (Sec. 4).
-- **Lower edge.** [L] (Sec. 3.1): for |ξ| ≪ 1 the Higgs fluctuates to H_inf, above the instability scale; this is "suppressed exponentially if ξ > 3/16". So the note's ξ = 0 is disfavoured. The edge is not sharp; I take ξ from about 1/6 to 1.7.
+- **Lower edge.** [L] (Sec. 3.1): for |ξ| ≪ 1 the Higgs fluctuates to H_inf, above the instability scale; this is "suppressed exponentially if ξ > 3/16". So the note's ξ = 0 is disfavoured. The edge is not sharp; I take ξ from about 1/6 to 1.7. (Coordinator, on review 2569: a dedicated calculation, arXiv:2207.00696, puts the edge at ξ ≳ 0.1. The numbers below keep their range, because their minimum is at ξ = 1/6.)
 - **Preheating.** [F] (Sec. III.A, massless spectator, lattice): "for the case when |ξ| is very small, i.e. −1<ξ<2, the resonance efficiency is not enough to fight the expansion". So inside the window preheating does not compete with R1, and where it would the vacuum decays [L]. Kill condition 4 can fire only if the Higgs potential is stabilised (lower M_t or new physics).
 
 ## 3. N and n_s redone with [P, Eq. 47]
