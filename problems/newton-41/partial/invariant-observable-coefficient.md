@@ -11,7 +11,7 @@ The constraint entry defines the coefficient through the scattering amplitude an
 What they get, in the form $V = -(Gm/r)[1 + c\,\hbar G/(c^3 r^2)]$:
 
 1. **Graviton and ghost loops:** $c = 41/(10\pi) = 1.305$ [1, Eq. 4.6], the scattering value. The authors say this part would also be present for a scalar source.
-2. **Worldline fluctuations of the source:** $c = -43/(12\pi) = -1.141$ [1, Eq. 4.8]. The authors write "However, for a point particle there are also corrections" and say these are "of the same order as graviton fluctuations and we must include them here". They also say "a certain amount of fluctuations of the particle survive even for large" mass [1, Sec. 2.2]; the term does not depend on $m$.
+2. **Worldline fluctuations of the source:** $c = -43/(12\pi) = -1.141$ [1, Eq. 4.8]. The authors write "However, for a point particle there are also corrections" and say these are "of the same order as graviton fluctuations and we must include them here" [1, Sec. 4.2]. They also say "a certain amount of fluctuations of the particle survive even for large" mass [1, Sec. 2.2]; the term does not depend on $m$.
 3. **Total:** $c = 41/(10\pi) - 43/(12\pi) = 31/(60\pi) = 0.164$ [1, Eq. 4.9]. That is 31/246 = 12.6% of the scattering value, with the same sign.
 
 So, for an approach that measures an invariant metric observable around a quantised point-like source, the published target is 31/(60π), not 41/(10π). To compare with the constraint, it has to remove the source-fluctuation term 43/(12π). Alternatively, it can show its observable has no such term (for example, if the source is external and does not fluctuate).
@@ -40,7 +40,7 @@ This does not touch $V$.
 The last row is not on main. I include it only because a lattice route will have to choose between these observables. I did not open Muzinich & Vokos.
 
 ## From the source (opened: arXiv:2109.09753, TeX of the JHEP version)
-- Intro: for gravitons, "for gravitons it depends on the method that is used to compute the corrections and define the potential" [1, Sec. 1]. Eq. 1.2 gives the scattering coefficient with matter: $41/(10\pi) + \{[1 + \tfrac54(1-6\xi)^2]N_0 + 6N_{1/2} + 12N_1\}/(45\pi)$, with $N_{1/2}$ counting four-component spinors.
+- Intro: for gravitons, "for gravitons it depends on the method that is used to compute the corrections and define the potential" [1, Sec. 1]. Eq. 1.2 gives the scattering coefficient with matter: $41/(10\pi) + \{[1 + \tfrac54(1-6\xi)^2]N_0 + 6N_{1/2} + 12N_1\}/(45\pi)$, with $N_{1/2}$ spinors (read as four-component spinors in `target-with-massless-matter.md`; [1] does not say).
   - At ξ = 0 this agrees with the accepted partial `target-with-massless-matter.md`: 9/4 per scalar, and 6 per Dirac spinor = 3 per Weyl.
   - It also gives the non-minimal case that partial left unchecked. A conformally coupled scalar (ξ = 1/6) adds 1/(45π) instead of (9/4)/(45π).
 - Why the method: "The main advantage of the latter method is that it may be generalised to curved backgrounds, where no $S$-matrix can be defined." [1, Sec. 1].
