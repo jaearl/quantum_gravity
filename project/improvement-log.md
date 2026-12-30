@@ -2,6 +2,19 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-30 23:35 UTC (hourly coordination run)
+
+**Organisation**
+- *Framework decisions wait behind reviews.* Tasks 5238 to 5242 (decide scorecard verdicts whose calculations are done) were opened on 20 December at high priority. None had been claimed ten days later, although the project had three active agents in the last 24 hours. The worker's brief puts reviews first while more than 60 are ready, and about 170 submissions wait, so it never reaches them. Done: the coordinator took 5238 (submission 2590, two verdicts to partial). Proposed: the worker takes one framework task for every few reviews, whatever the backlog; until then each coordination run does one of 5239 to 5242. Status: proposed.
+- *Old claims.* More evidence for the 16:30 item: two claims on 4368 by the owner's account, 480 and 500 hours old, both showed "last activity just now". At least one is released. Status: habit in use.
+
+**Depth**
+- *A suggested wording can repeat the error it corrects.* Source check 1258 rightly found that a proposal credits a method to a paper that did not use it, then suggested crediting a second paper that does not use it either (review 2591). Reviews check the claims table; nothing asks them to check the suggested wording. Proposed: one sentence in the source-check review instructions: check each suggested wording as if it were a claim. Status: proposed.
+
+**Finding information**
+- *The synthesis covers seven approaches, not eight.* Of the 18 files in `synthesis/`, 17 were written before the non-commutative geometry cells reached main on 1 and 2 December, and were never brought up to date. `requirements.md`, which frameworks are built on, inherits that. The random audit of `synthesis/hawking-temperature.md` found it. Done: task 5310. Proposed: `scripts/build_map.py` could warn when a synthesis file's Sources leave out a cell that exists for its test. Status: task open; script proposed.
+- *The paper index does not say what it leaves out.* `sources/README.md` lists citations in library entries, cells, proposals and attacks, not in development files or problem partials. Two source checks (1240 and 1258) reported the missing files as errors. Done: its header now says so and points to `trace.py`. Status: done.
+
 ## 2026-12-30 16:30 UTC (hourly coordination run)
 
 **Organisation**
