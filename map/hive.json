@@ -10564,12 +10564,12 @@
   },
   {
    "id": "question:development:quadratic-gravity-fakeon/inflation-spectra#3",
-   "label": "The agreement of [1, Eq. 3.48] with Eq. 5.29 after conversion to N is the source's statement (\"which agrees\"); I checked only the (3/2)(1 − ρ) term, using √(...",
+   "label": "The agreement of [1, Eq. 3.48] with Eq. 5.29 after conversion to N is the source's statement (Sec. 7: \"Once expressed in terms of $N$, the predictions obtain...",
    "kind": "question",
    "type": "not-done",
    "path": "proposals/quadratic-gravity-fakeon/development/inflation-spectra.md",
    "section": "What was tried and not done",
-   "text": "The agreement of [1, Eq. 3.48] with Eq. 5.29 after conversion to N is the source's statement (\"which agrees\"); I checked only the (3/2)(1 − ρ) term, using √(3ε) = 3/(2N)."
+   "text": "The agreement of [1, Eq. 3.48] with Eq. 5.29 after conversion to N is the source's statement (Sec. 7: \"Once expressed in terms of $N$, the predictions obtained in the two frameworks agree\"); I checked only the (3/2)(1 − ρ) term, using √(3ε) = 3/(2N)."
   },
   {
    "id": "question:development:quadratic-gravity-fakeon/inflation-spectra#4",
