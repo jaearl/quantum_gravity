@@ -44,7 +44,7 @@ with every term of one sign, so "f₂ is always asymptotically free" [1]. For th
 
 $$A_{\mathcal R} = \frac{m_\phi^2N^2}{3\pi M_{\rm Pl}^2},\qquad r = \frac{24\,m_\chi^2}{N^2(m_\phi^2 + 2m_\chi^2)},\qquad n_T = -\frac{r}{8},$$
 
-and the purely-virtual rule is consistent on the inflating background only if m_χ > m_φ/4 [3, Eq. 4.9]. Hence 4/3 < N²r < 12 [3, Eq. 7.5].
+and the purely-virtual rule is consistent on the inflating background only if m_χ > m_φ/4 [3, Eq. 4.9]. Hence 4/3 < N²r < 12 [3, Eq. 7.5]. That is the condition [3] adopts. If the scalar mode's squared mass must be positive at every k, [3, Eq. 4.15] gives m_χ ≥ 0.312 m_φ instead, which raises the lower edge to N²r ≥ 1.96 (source check 3595).
 
 **Numbers for this framework** (my arithmetic, in the check block). With A_ℛ = 2.1 × 10⁻⁹ and N = 60:
 - m_φ = 2.9 × 10¹³ GeV; m_χ > 7.2 × 10¹² GeV.
@@ -108,7 +108,7 @@ Against `zero-action-gravity`: requirements 9 and 11 move from "not met"; 1 and 
 - From `zero-action-gravity`: the metric has an action, there is no cutoff, and G is an input.
 
 ## What it predicts
-1. **r between 4/(3N²) and 12/N²**, with n_T = −r/8 [3]: 3.7 × 10⁻⁴ to 3.3 × 10⁻³ at N = 60. General relativity with the R² term alone gives the top value; `zero-action-gravity`'s Higgs option gives no tensor modes at a detectable level.
+1. **r between 4/(3N²) and 12/N²**, with n_T = −r/8 [3]: 3.7 × 10⁻⁴ to 3.3 × 10⁻³ at N = 60 (from 5.4 × 10⁻⁴ under [3]'s stricter Eq. 4.15). General relativity with the R² term alone gives the top value; `zero-action-gravity`'s Higgs option gives no tensor modes at a detectable level.
 2. m_χ > 7.2 × 10¹² GeV; no new particle below 10¹³ GeV from gravity.
 3. No departure from the inverse-square law above 10⁻²⁸ m.
 
