@@ -111,6 +111,13 @@
    "outcome": "",
    "route": ""
   },
+  "attack:fakeon-reheating/jaearl-1": {
+   "path": "proposals/fakeon-reheating/attacks/jaearl-1.md",
+   "label": "Attack 1 on `fakeon-reheating`: the factor is right; the Higgs vacuum sets ξ's window; the dark-matter mass is a band",
+   "kind": "attack",
+   "outcome": "",
+   "route": ""
+  },
   "attack:fakeon-state-count/jaearl-1": {
    "path": "proposals/fakeon-state-count/attacks/jaearl-1.md",
    "label": "Attack 1 on `fakeon-state-count`: the potential and Shomer's exponents hold; prediction 1 and N5's escape do not",
@@ -3850,6 +3857,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:1201.3539": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:1201.5366": {
    "label": "Z. Bern, J. J. M. Carrasco, L. J. Dixon, H. Johansson and R. Roiban, \"Simplifying Multiloop Integrands and Ultraviolet Divergences of Gauge Theory and Gravity A",
    "kind": "paper",
@@ -4031,6 +4043,11 @@
    "label": "Becker & Reuter 2012, \"Asymptotic safety and black hole thermodynamics\"",
    "kind": "paper",
    "opened": true
+  },
+  "paper:1212.4466": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
   },
   "paper:1212.5166": {
    "label": "E. Frodden, A. Pérez, D. Pranzetti & C. Röken, \"Modelling black holes with angular momentum in loop quantum gravity\"",
@@ -5443,6 +5460,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1906.00557": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:1906.04650": {
    "label": "Bojowald 2019, a comment on the AOS papers",
    "kind": "paper",
@@ -5751,6 +5773,11 @@
   },
   "paper:2010.09736": {
    "label": "Mayerson 2020, \"Fuzzballs and Observations\", Gen. Rel. Grav. 52, 115",
+   "kind": "paper",
+   "opened": false
+  },
+  "paper:2010.11717": {
+   "label": "",
    "kind": "paper",
    "opened": false
   },
@@ -6086,6 +6113,11 @@
    "label": "Fragkos, Kopp & Pikovski 2022, \"On inference of quantization from gravitationally induced entanglement\"",
    "kind": "paper",
    "opened": true
+  },
+  "paper:2206.05926": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
   },
   "paper:2206.06762": {
    "label": "Loll, Fabiano, Frattulillo & Wagner 2022, \"Quantum Gravity in 30 Questions\"",
@@ -14274,6 +14306,46 @@
    "from": "attack:fakeon-finite-inputs/jaearl",
    "rel": "mentions",
    "to": "paper:2109.06889"
+  },
+  {
+   "from": "attack:fakeon-reheating/jaearl-1",
+   "rel": "attacks",
+   "to": "proposal:fakeon-reheating"
+  },
+  {
+   "from": "attack:fakeon-reheating/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:1009.2448"
+  },
+  {
+   "from": "attack:fakeon-reheating/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:1201.3539"
+  },
+  {
+   "from": "attack:fakeon-reheating/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:1212.4466"
+  },
+  {
+   "from": "attack:fakeon-reheating/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:1807.06211"
+  },
+  {
+   "from": "attack:fakeon-reheating/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:1906.00557"
+  },
+  {
+   "from": "attack:fakeon-reheating/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:2010.11717"
+  },
+  {
+   "from": "attack:fakeon-reheating/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:2206.05926"
   },
   {
    "from": "attack:fakeon-state-count/jaearl-1",
