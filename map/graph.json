@@ -6890,6 +6890,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:2503.19475": {
+   "label": "Saha, Roy Chowdhury & Gangopadhyay 2025, \"Investigating the role of mutual information in the Page curve for a functional renormalization group improved Schwarz",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:2503.19774": {
    "label": "Feng, Vedral & Marletto 2025, \"Collapse-based models for gravity do not violate the entanglement-based witness of non-classicality\"",
    "kind": "paper",
@@ -15725,7 +15730,17 @@
   {
    "from": "cell:asymptotic-safety/bh-unitarity",
    "rel": "cites",
+   "to": "paper:2309.17043"
+  },
+  {
+   "from": "cell:asymptotic-safety/bh-unitarity",
+   "rel": "cites",
    "to": "paper:2412.00322"
+  },
+  {
+   "from": "cell:asymptotic-safety/bh-unitarity",
+   "rel": "cites",
+   "to": "paper:2503.19475"
   },
   {
    "from": "cell:asymptotic-safety/bh-unitarity",
