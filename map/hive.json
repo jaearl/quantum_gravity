@@ -7342,6 +7342,12 @@
    "opened": false
   },
   {
+   "id": "paper:2207.00696",
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:2207.03307",
    "label": "Borissova & Dittrich 2022 (revised 2023), \"Towards effective actions for the continuum limit of spin foams\"",
    "kind": "paper",
@@ -16719,6 +16725,11 @@
    "from": "attack:fakeon-reheating/jaearl-1",
    "rel": "mentions",
    "to": "paper:2206.05926"
+  },
+  {
+   "from": "attack:fakeon-reheating/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:2207.00696"
   },
   {
    "from": "attack:fakeon-state-count/jaearl-1",
@@ -36579,6 +36590,26 @@
    "from": "proposal:fakeon-reheating",
    "rel": "cites",
    "to": "paper:1807.06211"
+  },
+  {
+   "from": "proposal:fakeon-reheating",
+   "rel": "mentions",
+   "to": "paper:1201.3539"
+  },
+  {
+   "from": "proposal:fakeon-reheating",
+   "rel": "mentions",
+   "to": "paper:1212.4466"
+  },
+  {
+   "from": "proposal:fakeon-reheating",
+   "rel": "mentions",
+   "to": "paper:2206.05926"
+  },
+  {
+   "from": "proposal:fakeon-reheating",
+   "rel": "mentions",
+   "to": "paper:2207.00696"
   },
   {
    "from": "proposal:fakeon-reheating",
