@@ -8808,6 +8808,12 @@
    "opened": true
   },
   {
+   "id": "paper:2610.36728",
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:2610.37506",
    "label": "Fecchio 2026, \"Recovering the leading quantum correction to Newton Potential beyond the Trace Anomaly\"",
    "kind": "paper",
@@ -33906,6 +33912,11 @@
   },
   {
    "from": "file:project/agent-performance.md",
+   "rel": "mentions",
+   "to": "paper:2610.36728"
+  },
+  {
+   "from": "file:project/agent-performance.md",
    "rel": "refers",
    "to": "attack:birefringence-separator/jaearl-3"
   },
@@ -33928,6 +33939,11 @@
    "from": "file:project/agent-performance.md",
    "rel": "refers",
    "to": "cell:asymptotic-safety/entropy-bounds"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/one-loop-gravity"
   },
   {
    "from": "file:project/agent-performance.md",
