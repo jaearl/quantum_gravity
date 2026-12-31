@@ -2726,6 +2726,11 @@
    "label": "Graviton-Mediated Scattering Amplitudes from the Quantum Effective Action",
    "kind": "note"
   },
+  "note:2102.02217": {
+   "path": "sources/notes/2102.02217.md",
+   "label": "Reconstructing the graviton",
+   "kind": "note"
+  },
   "note:2102.04492": {
    "path": "sources/notes/2102.04492.md",
    "label": "Newtonian Binding from Lattice Quantum Gravity",
@@ -5949,7 +5954,8 @@
   "paper:2102.02217": {
    "label": "Bonanno, Denz, Pawlowski & Reichert 2021, \"Reconstructing the graviton\"",
    "kind": "paper",
-   "opened": false
+   "opened": true,
+   "note": "sources/notes/2102.02217.md"
   },
   "paper:2102.04492": {
    "label": "Dai, Laiho, Schiffer & Unmuth-Yockey 2021, \"Newtonian Binding from Lattice Quantum Gravity\"",
@@ -33391,6 +33397,26 @@
    "from": "note:2007.04396",
    "rel": "uses",
    "to": "qg:seeley_dewitt"
+  },
+  {
+   "from": "note:2102.02217",
+   "rel": "cites",
+   "to": "paper:2102.02217"
+  },
+  {
+   "from": "note:2102.02217",
+   "rel": "notes",
+   "to": "paper:2102.02217"
+  },
+  {
+   "from": "note:2102.02217",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/graviton-mass"
+  },
+  {
+   "from": "note:2102.02217",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/graviton-spin2"
   },
   {
    "from": "note:2102.04492",
