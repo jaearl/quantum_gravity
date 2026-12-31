@@ -3480,7 +3480,7 @@
   "paper:0912.3305": {
    "label": "Myung 2010, \"ADM mass and quasilocal energy of black hole in the deformed Hořava-Lifshitz gravity\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:0912.3839": {
    "label": "Scargle & Simić 2009, \"Photon dispersion in causal sets\"",
@@ -6329,6 +6329,11 @@
    "label": "J. Lewandowski, Y. Ma, J. Yang & C. Zhang, \"Quantum Oppenheimer-Snyder and Swiss Cheese models\", Phys. Rev. Lett. 130, 101501 (2023)",
    "kind": "paper",
    "opened": true
+  },
+  "paper:2210.12147": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
   },
   "paper:2210.16072": {
    "label": "Knorr, Ripken & Saueressig 2022, \"Form Factors in Asymptotically Safe Quantum Gravity\"",
@@ -31486,6 +31491,11 @@
    "from": "file:project/agent-performance.md",
    "rel": "mentions",
    "to": "paper:2112.09444"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "mentions",
+   "to": "paper:2210.12147"
   },
   {
    "from": "file:project/agent-performance.md",
