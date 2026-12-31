@@ -2057,6 +2057,15 @@
   ],
   "published": "2013-11-12"
  },
+ "1311.3340": {
+  "title": "Spectral dimension of quantum geometries",
+  "authors": [
+   "Gianluca Calcagni",
+   "Daniele Oriti",
+   "Johannes Thürigen"
+  ],
+  "published": "2013-11-13"
+ },
  "1311.6253": {
   "title": "One-loop renormalization in a toy model of Horava-Lifshitz gravity",
   "authors": [
@@ -2480,6 +2489,15 @@
    "Aldo Riello"
   ],
   "published": "2014-12-23"
+ },
+ "1412.8390": {
+  "title": "Dimensional flow in discrete quantum geometries",
+  "authors": [
+   "Gianluca Calcagni",
+   "Daniele Oriti",
+   "Johannes Thürigen"
+  ],
+  "published": "2014-12-29"
  },
  "1501.04625": {
   "title": "Linear mode stability of Kerr-Newman and its quasinormal modes",
@@ -3714,6 +3732,14 @@
    "Vlatko Vedral"
   ],
   "published": "2018-03-24"
+ },
+ "1803.10289": {
+  "title": "Emergence of Spacetime in a restricted Spin-foam model",
+  "authors": [
+   "Sebastian Steinhaus",
+   "Johannes Thürigen"
+  ],
+  "published": "2018-03-27"
  },
  "1804.00012": {
   "title": "Effective universality in quantum gravity",
@@ -5141,6 +5167,18 @@
   ],
   "published": "2019-07-02"
  },
+ "1907.02489": {
+  "title": "Quantum gravity and gravitational-wave astronomy",
+  "authors": [
+   "Gianluca Calcagni",
+   "Sachiko Kuroyanagi",
+   "Sylvain Marsat",
+   "Mairi Sakellariadou",
+   "Nicola Tamanini",
+   "Gianmassimo Tasinato"
+  ],
+  "published": "2019-07-04"
+ },
  "1907.03091": {
   "title": "Analytical model for gravitational-wave echoes from spinning remnants",
   "authors": [
@@ -6146,6 +6184,13 @@
    "Leonardo Modesto"
   ],
   "published": "2020-12-11"
+ },
+ "2012.08251": {
+  "title": "Quantum gravity and gravitational-wave astronomy",
+  "authors": [
+   "Gianluca Calcagni"
+  ],
+  "published": "2020-12-15"
  },
  "2012.11196": {
   "title": "On symmetry breaking in the B-L extended spectral Standard Model",
@@ -9499,6 +9544,15 @@
   "authors": [
    "Niccolò Cribiori",
    "Fotis Farakos"
+  ],
+  "published": "2023-04-25"
+ },
+ "2304.13058": {
+  "title": "Curvature effects in the spectral dimension of spin foams",
+  "authors": [
+   "Alexander Jercher",
+   "Sebastian Steinhaus",
+   "Johannes Thürigen"
   ],
   "published": "2023-04-25"
  },

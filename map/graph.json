@@ -2261,6 +2261,11 @@
    "label": "The tensor-ratio separator beyond leading order in 1/N: R² inflation sits at ρ = 0.96, not 1, with a spread of 0.007 over N = 50–60",
    "kind": "file"
   },
+  "file:problems/separating-observable/partial/siren-distance-does-not-separate.md": {
+   "path": "problems/separating-observable/partial/siren-distance-does-not-separate.md",
+   "label": "Gravitational-wave distances do not separate the approaches by their running dimension",
+   "kind": "file"
+  },
   "file:problems/separating-observable/partial/tensor-power-sign.md": {
    "path": "problems/separating-observable/partial/tensor-power-sign.md",
    "label": "The form-factor tensor power is divided by the operator at the pole: the tensor-form-factor separator's F1 sign settled",
@@ -4291,6 +4296,11 @@
    "opened": true,
    "note": "sources/notes/1311.2938.md"
   },
+  "paper:1311.3340": {
+   "label": "Calcagni, Oriti & Thürigen 2014, \"Spectral dimension of quantum geometries\", Class. Quantum Grav. 31, 135014",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1311.6253": {
    "label": "Benedetti & Guarnieri 2013, \"One-loop renormalization in a toy model of Horava-Lifshitz gravity\"",
    "kind": "paper",
@@ -4539,6 +4549,11 @@
   },
   "paper:1412.7546": {
    "label": "Haggard, Han, Kamiński & Riello 2014",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1412.8390": {
+   "label": "Calcagni, Oriti & Thürigen 2015, \"Dimensional flow in discrete quantum geometries\", Phys. Rev. D 91, 084047",
    "kind": "paper",
    "opened": true
   },
@@ -5286,6 +5301,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1803.10289": {
+   "label": "",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1804.00012": {
    "label": "Eichhorn, Labus, Pawlowski & Reichert 2018",
    "kind": "paper",
@@ -5515,7 +5535,7 @@
    "note": "sources/notes/1903.11544.md"
   },
   "paper:1904.00384": {
-   "label": "Calcagni et al. 2019, \"Gravitational-wave luminosity distance in quantum gravity\"",
+   "label": "Calcagni, Kuroyanagi, Marsat, Sakellariadou, Tamanini & Tasinato 2019, \"Gravitational-wave luminosity distance in quantum gravity\", Phys. Lett. B 798, 135000",
    "kind": "paper",
    "opened": true
   },
@@ -5598,6 +5618,11 @@
   },
   "paper:1907.01568": {
    "label": "Marshman, Mazumdar & Bose 2020, \"Locality & Entanglement in Table-Top Testing of the Quantum Nature of Linearized Gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1907.02489": {
+   "label": "The same authors 2019, \"Quantum gravity and gravitational-wave astronomy\"",
    "kind": "paper",
    "opened": true
   },
@@ -5928,6 +5953,11 @@
   },
   "paper:2012.06254": {
    "label": "Burzillà, Giacchini, de Paula Netto & Modesto 2020, \"Newtonian potential in higher-derivative quantum gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:2012.08251": {
+   "label": "",
    "kind": "paper",
    "opened": true
   },
@@ -6454,6 +6484,11 @@
   },
   "paper:2304.12806": {
    "label": "Cribiori & Farakos 2023",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:2304.13058": {
+   "label": "",
    "kind": "paper",
    "opened": true
   },
@@ -7253,6 +7288,11 @@
   },
   "paper:2603.22981": {
    "label": "Zhang et al. 2026",
+   "kind": "paper",
+   "opened": false
+  },
+  "paper:2603.24593": {
+   "label": "",
    "kind": "paper",
    "opened": false
   },
@@ -30852,6 +30892,46 @@
    "from": "file:problems/separating-observable/partial/rho-beyond-leading-order.md",
    "rel": "refers",
    "to": "proposal:tensor-ratio-separator"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/siren-distance-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:1311.3340"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/siren-distance-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:1412.8390"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/siren-distance-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:1803.10289"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/siren-distance-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:1904.00384"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/siren-distance-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:1907.02489"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/siren-distance-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:2012.08251"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/siren-distance-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:2304.13058"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/siren-distance-does-not-separate.md",
+   "rel": "mentions",
+   "to": "paper:2603.24593"
   },
   {
    "from": "file:problems/separating-observable/partial/tensor-power-sign.md",
