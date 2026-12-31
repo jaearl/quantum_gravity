@@ -1646,6 +1646,11 @@
    "label": "The curve the binding ratio follows for exact Newtonian attraction: what the three-parameter fit returns on a short lattice, and a short-distance form that measures G and the power of 1/r",
    "kind": "file"
   },
+  "file:problems/cdt-two-mass-force/partial/force-free-mass-exponent.md": {
+   "path": "problems/cdt-two-mass-force/partial/force-free-mass-exponent.md",
+   "label": "Why the force-free line signal scales as m¹: a loop-count factor, an exact m⁴ law, and why the mass exponent is not a filter",
+   "kind": "file"
+  },
   "file:problems/cdt-two-mass-force/partial/free-particle-controls.md": {
    "path": "problems/cdt-two-mass-force/partial/free-particle-controls.md",
    "label": "Free particles give a positive \"binding energy\": the estimator on regular lattices and on two-dimensional causal triangulations",
@@ -3326,6 +3331,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:0906.4380": {
+   "label": "Castillo & Larrañaga 2009, \"Entropy for Black Holes in the Deformed Horava-Lifshitz Gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:0906.4529": {
    "label": "Agulló, Barbero, Borja, Díaz-Polo & Villaseñor 2009, \"The combinatorics of the SU(2) black hole entropy in loop quantum gravity\"",
    "kind": "paper",
@@ -4035,6 +4045,11 @@
   },
   "paper:1209.2472": {
    "label": "Bern, Davies, Dennen & Huang 2012, \"Ultraviolet Cancellations in Half-Maximal Supergravity as a Consequence of the Double-Copy Structure\"",
+   "kind": "paper",
+   "opened": false
+  },
+  "paper:1209.4698": {
+   "label": "",
    "kind": "paper",
    "opened": false
   },
@@ -27368,6 +27383,11 @@
    "to": "proposal:cdt-newton-binding"
   },
   {
+   "from": "file:problems/cdt-two-mass-force/partial/force-free-mass-exponent.md",
+   "rel": "cites",
+   "to": "paper:hep-th/9406163"
+  },
+  {
    "from": "file:problems/cdt-two-mass-force/partial/free-particle-controls.md",
    "rel": "cites",
    "to": "paper:2102.04492"
@@ -28306,6 +28326,11 @@
    "from": "file:problems/log-correction/partial/horava-logarithm-is-a-mass-choice.md",
    "rel": "cites",
    "to": "paper:0905.0957"
+  },
+  {
+   "from": "file:problems/log-correction/partial/horava-logarithm-is-a-mass-choice.md",
+   "rel": "cites",
+   "to": "paper:0906.4380"
   },
   {
    "from": "file:problems/log-correction/partial/horava-logarithm-is-a-mass-choice.md",
@@ -29456,6 +29481,16 @@
    "from": "file:problems/page-curve/partial/horava-ks-remnant-target-curve.md",
    "rel": "cites",
    "to": "paper:2005.02086"
+  },
+  {
+   "from": "file:problems/page-curve/partial/horava-ks-remnant-target-curve.md",
+   "rel": "mentions",
+   "to": "paper:0906.4380"
+  },
+  {
+   "from": "file:problems/page-curve/partial/horava-ks-remnant-target-curve.md",
+   "rel": "mentions",
+   "to": "paper:1209.4698"
   },
   {
    "from": "file:problems/page-curve/partial/horava-ks-remnant-target-curve.md",
