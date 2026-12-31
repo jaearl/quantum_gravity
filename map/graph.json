@@ -6926,6 +6926,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:2503.01841": {
+   "label": "Anselmi, Briscese, Calcagni & Modesto 2025, \"Amplitude prescriptions in field theories with complex poles\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:2503.11759": {
    "label": "Chung, Lam & Yunes 2025, \"Quasinormal mode frequencies and gravitational perturbations of spinning black holes in modified gravity through METRICS: The dynamica",
    "kind": "paper",
@@ -16086,6 +16091,11 @@
   {
    "from": "cell:asymptotic-safety/graviton-mass",
    "rel": "refers",
+   "to": "note:2102.02217"
+  },
+  {
+   "from": "cell:asymptotic-safety/graviton-mass",
+   "rel": "refers",
    "to": "test:gw-speed"
   },
   {
@@ -16137,6 +16147,11 @@
    "from": "cell:asymptotic-safety/graviton-spin2",
    "rel": "on",
    "to": "test:graviton-spin2"
+  },
+  {
+   "from": "cell:asymptotic-safety/graviton-spin2",
+   "rel": "refers",
+   "to": "note:2102.02217"
   },
   {
    "from": "cell:asymptotic-safety/gw-speed",
@@ -31606,6 +31621,11 @@
   {
    "from": "file:project/agent-performance.md",
    "rel": "refers",
+   "to": "cell:causal-dynamical-triangulations/one-loop-gravity"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
    "to": "cell:causal-sets/graviton-spin2"
   },
   {
@@ -34427,6 +34447,11 @@
    "from": "proposal:entire-form-factor-gravity",
    "rel": "cites",
    "to": "paper:1803.08827"
+  },
+  {
+   "from": "proposal:entire-form-factor-gravity",
+   "rel": "cites",
+   "to": "paper:2503.01841"
   },
   {
    "from": "proposal:entire-form-factor-gravity",
