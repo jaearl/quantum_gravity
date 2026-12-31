@@ -15,7 +15,7 @@ None of this meets the problem's bar. [1] treats only massless scalars in the s-
 
 ## Read in the source
 - **Hypothesis.** [1, Sec. 1]: "we will use the generalized entropy formalism as a hypothesis in the higher-dimensional case of an evaporating Schwarzschild black hole". The same paragraph says it can be fully justified in JT gravity, where the replica wormholes are found exactly.
-- **Definitions.** [1, Sec. 2], Eq. rry: dS^T_rad/du = −ξ dS_BH/du, with 1 ≤ ξ ≤ 2. Below it: dM/du = −π𝒩ηT²/12, with η = (6/π²)∫₀^∞ dx x Γ̃(x)/(eˣ − 1). α^T is given by Eq. fre and α^R by Γ̃ → 1 − Γ̃. Γ̃ is defined by Γ̃(ω/T) = Γ(ω).
+- **Definitions.** [1, Sec. 1], Eq. rry: dS^T_rad/du = −ξ dS_BH/du, with 1 ≤ ξ ≤ 2. [1, Sec. 2]: dM/du = −π𝒩ηT²/12, with η = (6/π²)∫₀^∞ dx x Γ̃(x)/(eˣ − 1). α^T is given by Eq. fre and α^R by Γ̃ → 1 − Γ̃. Γ̃ is defined by Γ̃(ω/T) = Γ(ω).
 - **Printed numbers.** [1, Sec. 2]: "Numerically for Schwarzschild in the $s$-wave approximation," followed by η = 0.86, α^T = 0.82, α^R = 0.31 and "so $\xi=2\alpha^{\mathbb T}/\eta=1.91$".
 - **Page curve.** [1, Sec. 5.1], Eqs. eq:Page_curve and nur: S(R) = min(S^T_rad(0, u), S_BH(u)) and Z_Page = ξ/(ξ + 1) Z₀. The island saddle has Ĩ = [0⁻, u]. Its point at u = 0⁻ is the origin for Schwarzschild, not a QES.
 - **Lifetime.** [1, appendix on the Schwarzschild back-reaction], Eq. rer: dM/dt = −C/M² with C = 𝒩η/(3·2⁸π), in units G = 1.
@@ -52,7 +52,7 @@ near(aR_p - aT_p - 1, -1.51, rel=1e-3); near(aR - aT - 1, -0.2414, rel=1e-3)
 - Point 3's statement about the QES gradient uses [1]'s Eq. noo2 as printed. I did not rederive it.
 
 ## What it leaves open
-- The same calculation for photons and gravitons: the l = 1 and l = 2 towers with β = 1.4847. [1] says its formula needs only the transmitted and reflected entropy fluxes, so on its hypothesis that row would give Page's 0.538. Nobody has shown this.
+- The same calculation for photons and gravitons: the l = 1 and l = 2 towers with β = 1.4847. [1]'s Page curve for the single interval [0, u] depends on the grey-body factor only through ξ (Eqs. eq:gen3, nur), so on its hypothesis that row would give Page's 0.538. Nobody has shown this.
 - A derivation of the island rule for a four-dimensional asymptotically flat hole. [1] and [2] assume it.
 - Whether a corrected erratum exists. One web search found none.
 

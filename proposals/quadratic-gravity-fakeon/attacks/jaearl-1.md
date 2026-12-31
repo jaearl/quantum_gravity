@@ -39,7 +39,7 @@ So kill condition 6 does not fire, by the source's own claim, **provided** Λ is
 
 ## What was tried
 
-- A statement in [1] to [3] that unitarity or renormalisation fails: none.
+- A statement in [1] to [3] that unitarity or renormalisation fails: none outright. [1, Sec. 9] says the fakeon theory with R, Λ, R_μν² and R² has every expected feature but one: "a nonvanishing cosmological constant, which may predict a small unitarity anomaly", which supports §1. For gravity [1, Sec. 1] gets a pseudounitarity equation that becomes unitarity only after showing the unphysical components are cancelled by Faddeev-Popov ghosts; its all-orders proof (Sec. 7) does not carry out that step. (Added 20 December 2026 from jaearl's finding 7142, reading note task 5040; checked in the TeX.)
 - Not done: [4], [6], [7] beyond abstracts; matter terms of the running.
 
 ```check

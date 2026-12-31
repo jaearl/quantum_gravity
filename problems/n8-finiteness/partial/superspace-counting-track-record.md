@@ -14,8 +14,8 @@ Counting the supersymmetries a quantisation keeps linear ("off-shell") is the ol
 5. **What replaced the counting (read in [5]).** [5] rules out ∂⁴R⁴ and ∂⁶R⁴ in D = 4 by E₇₍₇₎ duality together with the linearised classification. Its Table 4 is built from duality and the computed results for L ≤ 5. It puts the onset at L = 7 (∂⁸R⁴) in D = 4 and at L = 6 (∂¹²R⁴) in D = 5 [5, Sec. 2]. Its conclusion bases the seven-loop candidate on duality: "the first candidate counterterm satisfying all the necessary symmetries appears at seven loops" [5, Sec. 4].
 6. **Track record (argued from items 1–5).**
    - Supersymmetry-only counting has made three tested predictions for N = 8: three loops in D = 4 (the old M = 4 expectation), four loops in D = 5 and five loops in D = 4 (2009). All three failed, each time on the finite side.
-   - [1]'s M = 7 six-loop guess is untested by computation. [5] excludes it in D = 4 by duality, not by counting. [2, Sec. 5.5] reports that the obvious attempt at an off-shell N = 8 with M = 6 (squaring off-shell N = 3 super-Yang–Mills) gives a conformal theory, not Poincaré supergravity.
-   - The seven-loop expectation in the problem's README therefore rests on E₇₍₇₎ duality, not on supersymmetry non-renormalisation. The duality-based Table 4 [5] has not failed at any tested entry: the D ≥ 6 entries are computed, D = 4 is finite through L = 5, and D = 5 through L = 4. At L = 5 in D = 5 the amplitude is not finite (D_c = 24/5 < 5), but no logarithmic four-point counterterm exists there (Computed here, item 4).
+   - [1]'s M = 7 six-loop guess is untested by computation. [5] excludes it in D = 4 by duality, not by counting. [2, Sec. 5.4] reports that the obvious attempt at an off-shell N = 8 with M = 6 (squaring off-shell N = 3 super-Yang–Mills) seems, at linearised level, to give a conformal theory, not Poincaré supergravity.
+   - The seven-loop expectation in the problem's README therefore rests on E₇₍₇₎ duality, not on supersymmetry non-renormalisation. (Seven-loop counterterms were proposed from N = 8 superspace in 1980–81 [2, Sec. 1]. The full-superspace volume was later shown to vanish on shell, and a duality-invariant ∂⁸R⁴ candidate was constructed instead: arXiv:1105.6087, abstract. [2, Secs. 1, 8] also reports string-theory indications of a first divergence at nine loops.) The duality-based Table 4 [5] has not failed at any tested entry: the D ≥ 6 entries are computed, D = 4 is finite through L = 5, and D = 5 through L = 4. At L = 5 in D = 5 the amplitude is not finite (D_c = 24/5 < 5), but no logarithmic four-point counterterm exists there (Computed here, item 4).
    - The counting route's record gives no independent support to a seven-loop divergence. It does not argue for finiteness either: [2]'s own conclusion says full finiteness would need "an infinite set of miracles" [2, Sec. 8].
 
 ## Read in the sources
@@ -29,7 +29,7 @@ Counting the supersymmetries a quantisation keeps linear ("off-shell") is the ol
 - Abstract: the methods "suggest that maximal supergravity is likely to diverge at four loops in $D=5$ and at five loops in $D=4$, unless other infinity suppression mechanisms not involving supersymmetry or gauge invariance are at work".
 - Sec. 1, Table 1, "Current maximal supergravity divergence expectations from Feynman rules and non-renormalization theorems". (D, L, form): (11, 2, ∂¹²R⁴), (10, 2, ∂¹⁰R⁴), (8, 1, R⁴), (7, 2, ∂⁴R⁴), (6, 3, ∂⁶R⁴), (5, 4, ∂⁶R⁴), (4, 5, ∂⁴R⁴).
 - Sec. 1: harmonic superspace gives exactly three linearised BPS counterterms in N = 8, at L = 3 (½-BPS), 5 (¼) and 6 (⅛). A footnote on four loops in D = 4 reads "There is no available counterterm at $L=4$".
-- Sec. 5.5: an off-shell N = 5 formulation "would be sufficient to account for the currently known computational results", postponing D = 4 to five loops. Squaring off-shell N = 3 super-Yang–Mills toward an off-shell N = 6 gives a theory that "seems to be an $\cN=6$ conformal supergravity theory" rather than Poincaré supergravity.
+- Sec. 5.4: an off-shell N = 5 formulation "would be sufficient to account for the currently known computational results", postponing D = 4 to five loops. Squaring off-shell N = 3 super-Yang–Mills toward an off-shell N = 6 gives a theory that "seems to be an $\cN=6$ conformal supergravity theory" rather than Poincaré supergravity.
 - Sec. 7.5: the algebraic method removes the three-loop ½-BPS invariant. [2] assumes, without proof, that the Ward identity has no quantum deformation ("we will nonetheless assume this to be the case").
 - Sec. 8: "protection for $\ft12$ BPS operators, but no further". Full finiteness of D = 4 maximal supergravity would need "an infinite set of miracles".
 
@@ -48,7 +48,7 @@ Counting the supersymmetries a quantisation keeps linear ("off-shell") is the ol
 
 ## Computed here
 1. **Counting.** κ² has mass dimension 2 − D, so an L-loop four-point log divergence with an R⁴ factor is ∂^{2k}R⁴ with (D − 2)L = 6 + 2k. This rule is from the sibling file three-and-four-loop-poles (codinhood) and pending submission #1665. Every (D, L, k) entry of [2]'s Table 1 and of [5]'s Table 4 satisfies it (check block). That shows I have transcribed the tables consistently.
-2. **[1]'s rule in loops.** For D = 4, L = 3 + k. With 2k = 2M − 8 this gives L = M − 1: M = 4, 6, 7 give 3, 5, 6, as [1] states. M = 5 gives ∂²R⁴ at four loops, which has no on-shell four-point invariant ([2], Sec. 1 footnote). So M = 5 also leads to five loops, as [2, Sec. 5.5] says.
+2. **[1]'s rule in loops.** For D = 4, L = 3 + k. With 2k = 2M − 8 this gives L = M − 1: M = 4, 6, 7 give 3, 5, 6, as [1] states. M = 5 gives ∂²R⁴ at four loops, which has no on-shell four-point invariant ([2], Sec. 1 footnote; Sec. 3.2: "It is not possible to construct a $d^2 R^4$ invariant"). So M = 5 also leads to five loops, as [2, Sec. 5.4] says.
 3. **The tests.** A prediction of the first divergence at L loops in dimension D needs the computed critical dimension D_c(L) ≤ D. The computed values are D_c(4) = 11/2 and D_c(5) = 24/5. So D = 5, L = 4 fails (11/2 > 5), and so does D = 4, L = 5 (24/5 > 4). At L = 3, D_c = 6 > 4 refutes the old M = 4 expectation.
 4. **D = 5 at five loops.** D_c(5) = 24/5 < 5, so the five-loop amplitude is not finite in D = 5 (it has power divergences in a cutoff). But (D − 2)L = 15 is odd, so no ∂^{2k}R⁴ log counterterm exists there and dimensional regularisation gives no pole. This is how I read [5]'s Table 4, which lists logarithmic onsets, as consistent with five loops. It is my counting, not a statement of [5].
 
@@ -104,13 +104,13 @@ assert k_of(5, 5).denominator == 2
 - [2]'s algebraic argument assumes no quantum deformation of the Ward identity (Sec. 7.5). [5]'s duality argument assumes no conflict between supersymmetry and duality before the first divergence (Sec. 2). Neither is examined here.
 
 ## What it leaves open
-- Whether any off-shell N = 8 formulation with M ≥ 5 exists. [2] reports a failed construction for M = 6, and none is known to me.
+- Whether any off-shell N = 8 formulation with M ≥ 5 exists. Conventional covariant superspace allows at most 16 linear supercharges, M ≤ 4 [2, Sec. 2]. [2] reports a failed construction for M = 6 (Sec. 5.4) and a 17-supercharge non-covariant formalism built only in D = 2 (Sec. 6.3). No other is known to me.
 - The seven-loop coefficient itself. This file only shows which argument carries the expectation of seven loops.
 - Whether the duality-based table is sharp in D = 5 at six loops. [5] says "We certainly expect a logarithmic divergence at 6 loops in five dimensions", but this has not been computed.
 
 ## Sources
 1. P. S. Howe & K. S. Stelle 2002, "Supersymmetry counterterms revisited", arXiv:hep-th/0211279. **Opened** (TeX, whole paper).
-2. G. Bossard, P. S. Howe & K. S. Stelle 2009, "The ultra-violet question in maximally supersymmetric field theories", Gen. Rel. Grav. 41, 919, arXiv:0901.4661. **Opened** (TeX: abstract, Sec. 1, Secs. 5.5, 7.5, 8).
+2. G. Bossard, P. S. Howe & K. S. Stelle 2009, "The ultra-violet question in maximally supersymmetric field theories", Gen. Rel. Grav. 41, 919, arXiv:0901.4661. **Opened** (TeX: abstract, Sec. 1, Secs. 5.4, 7.5, 8).
 3. Z. Bern, J. J. M. Carrasco, L. J. Dixon, H. Johansson & R. Roiban 2009, "The Ultraviolet Behavior of N = 8 Supergravity at Four Loops", arXiv:0905.2326. **Opened** (TeX, opening and closing paragraphs).
 4. Z. Bern et al. 2018, "Ultraviolet Properties of N = 8 Supergravity at Five Loops", Phys. Rev. D 98, 086021, arXiv:1804.09311. **Opened** in part (TeX, Sec. 1).
 5. G. Bossard & K. S. Stelle 2025, "The Ultraviolet Problem in Supergravity", arXiv:2503.01648. **Opened** (TeX: Secs. 1, 2, 4).

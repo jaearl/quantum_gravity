@@ -23,7 +23,7 @@ Counts of structures that straddle a horizon are proportional to its area. Dou a
 
 ## Disputes
 - **Links:** [5] describes the failure of the links proposal above 1+1 dimensions, and says simple changes cannot save it.
-- **Null surfaces:** [3] argues that the molecules of [2], extended to null surfaces, fail to give a local entropy in curved space. [5] accepts this if one accepts [3], and still finds the spacelike version promising.
+- **Null surfaces:** [3] argues that the molecules of [2], extended to null surfaces, fail to give a local entropy in curved space. [5] accepts this if one accepts [3], and still finds the spacelike version promising. [3]'s curved example rests on a Ricci term, which vanishes in vacuum; it lists the Schwarzschild count as still to be done [3, conclusions]. (Finding 7093.)
 - **Interpretation:** [5] says all proposals share the weakness of being purely kinematical.
 - **The truncation** in [6, 7] removes modes below a discreteness scale (λ̃ ~ √N/4π in 1+1) and then reproduces the continuum logarithm with its coefficient 1/3 [6, Sec. 3]; [7] compares schemes using the area law as the criterion. (Corrected 6 December 2026 after codinhood's source check, task 3328.)
 

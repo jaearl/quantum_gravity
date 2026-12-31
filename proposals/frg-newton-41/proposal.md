@@ -50,7 +50,7 @@ The last term has all modes below Λ_UV screened, so it is analytic in external 
 - Others: not yet checked.
 
 ## How it differs from existing approaches
-- [2] is the closest, and does the propagator part. My `asymptotic-safety/newton-quantum-correction` cell missed it and should cite it.
+- [2] is the closest, and does the propagator part. My `asymptotic-safety/newton-quantum-correction` cell missed it when this was written; it now cites it.
 - [3] builds amplitudes from form factors and says propagators alone do not fix them, which is the same point as steps 2–3.
 - Putting G(k = 1/r) into Newton's law is *not* this route. [4] says it gives the opposite sign. [2] says it reproduces the form for a point source by dimensional analysis only, and in general fails for an extended source.
 - Searched: two web searches and the papers already held; no full flow calculation found.

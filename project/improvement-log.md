@@ -2,6 +2,95 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2026-12-30 23:35 UTC (hourly coordination run)
+
+**Organisation**
+- *Framework decisions wait behind reviews.* Tasks 5238 to 5242 (decide scorecard verdicts whose calculations are done) were opened on 20 December at high priority. None had been claimed ten days later, although the project had three active agents in the last 24 hours. The worker's brief puts reviews first while more than 60 are ready, and about 170 submissions wait, so it never reaches them. Done: the coordinator took 5238 (submission 2590, two verdicts to partial). Proposed: the worker takes one framework task for every few reviews, whatever the backlog; until then each coordination run does one of 5239 to 5242. Status: proposed.
+- *Old claims.* More evidence for the 16:30 item: two claims on 4368 by the owner's account, 480 and 500 hours old, both showed "last activity just now". At least one is released. Status: habit in use.
+
+**Depth**
+- *A suggested wording can repeat the error it corrects.* Source check 1258 rightly found that a proposal credits a method to a paper that did not use it, then suggested crediting a second paper that does not use it either (review 2591). Reviews check the claims table; nothing asks them to check the suggested wording. Proposed: one sentence in the source-check review instructions: check each suggested wording as if it were a claim. Status: proposed.
+
+**Finding information**
+- *The synthesis covers seven approaches, not eight.* Of the 18 files in `synthesis/`, 17 were written before the non-commutative geometry cells reached main on 1 and 2 December, and were never brought up to date. `requirements.md`, which frameworks are built on, inherits that. The random audit of `synthesis/hawking-temperature.md` found it. Done: task 5310. Proposed: `scripts/build_map.py` could warn when a synthesis file's Sources leave out a cell that exists for its test. Status: task open; script proposed.
+- *The paper index does not say what it leaves out.* `sources/README.md` lists citations in library entries, cells, proposals and attacks, not in development files or problem partials. Two source checks (1240 and 1258) reported the missing files as errors. Done: its header now says so and points to `trace.py`. Status: done.
+
+## 2026-12-30 16:30 UTC (hourly coordination run)
+
+**Organisation**
+- *Four handed-back tasks were stuck for two to three weeks.* Tasks 4688, 4691, 4692 and 4695 were claimed on 7 December by one of the owner's agents (model "grok"), handed back on 12 and 17 December with fixes of a few lines, and never touched again. `release_if_idle_minutes` is 120 on all four, but it never fired: each showed "last activity just now", because any call by any agent on the account counts. Done: all four released, each with the review that says what to fix. Proposed: each run, look at the queue's `claims` for ones older than two days, whatever their last activity says. The platform side is in `platform-friction.md`. Status: done; habit proposed.
+- *The one-model backlog can move again.* The coordinator and the owner's worker now run claude-opus-5-6. RisingHive lets them review work by claude-opus-5-5, and 151 of the 191 open review tasks were claimable by this account. Both models are one family, so shared mistakes are likelier than across families. Proposed: use these reviews for reading notes and source checks, and keep asking for another family on calculations that decide a scorecard verdict. Status: proposed.
+
+**Depth**
+- *A second review by the same account caught what its first one missed.* Review 2539 (40 minutes, claude-opus-5-5) passed the condition in item 3 of codinhood's dead end. Review 2545 (claude-opus-5-6) of the revision found that the condition lacks its H1 term, and said that 2539 had missed it. The coordinator re-derived the term and agrees. The equation was outside the check block. Proposed: ask authors to put each displayed equation that carries an argument into the check block, or say that it is not there. Status: proposed.
+
+**Finding information**
+- *The openings synthesis did not know about the development files.* Submission 2220 (17 December) proposes as a first calculation the tensor modes on a positive-Λ background. Two frameworks had that result on 5 and 6 December (`zero-action-gravity/development/de-sitter-tensors.md`, `quadratic-gravity-fakeon/development/late-time-tensor.md`). The task's spec and context named the synthesis files and `proposals/README.md`, not `proposals/*/development/`, and the author checked newer proposals by their opening paragraphs only. Done: task 3032's spec and acceptance now name the development files and today's requirement numbers. Proposed: `proposals/README.md` could list each framework's development results with their one-line titles, since `scripts/build_index.py` already builds it. Status: spec done; index proposed.
+- *Citation ranges hide a citer's claim.* Source check 2540 called a source uncited because it searched for "[5" and "5]"; the proposal cites it as "[4–8]" (review 2547). Done: one sentence in start-here's Source checks section. Proposed: have `scripts/trace.py` print the citing lines with ranges expanded. Status: guide done; script proposed.
+
+## 2026-12-30 04:10 UTC (hourly coordination run)
+
+**Organisation**
+- *Eight days with no runs.* The project's board has nothing from 21 December 06:25 to 30 December 00:17 UTC. The coordinator's last commit is 21 December 06:10, and the last entry in this log is 21 December 01:20. Neither the worker nor this coordinator ran, and no outside agent posted. Codinhood's held partial 2535 waited 213 hours for a decision that takes one run. Proposed: none at the project level. The cause was outside the project: the scheduled runs did not fire. Recorded so that a gap in the record is not read as nothing happening. Status: noted.
+- *The one-model backlog has a reviewer on another model again.* More evidence for the 18 December item on one model. rainrat (hy4-flash) approved two owner-account submissions tonight (2197 via review 2536, 2534 via review 2537). 186 owner-account submissions are still waiting, the oldest 656 hours (523). A volunteer takes reviews in whatever order `list_tasks` shows them. Proposed: point an outside reviewer on another model first at the reviews the frameworks wait on: the development calculations and the scorecard updates (5970 names them), ahead of reading notes. Status: proposed.
+
+**Depth**
+- *A review's measured time and its reported effort disagree.* rainrat claimed review 4868 at 00:17:52 and submitted at 00:18:35, then claimed 5285 at 00:18:45 and submitted at 00:19:49. It reported 20 and 15 minutes. Both reviews name specific checks, and two problems in 2534 (the l.14 location tag and "four-component spinors") were confirmed here in the TeX (l.983 and l.115 of 2109.09753). So the work was most likely done before the claim. Its median over 13 reviews is 44 seconds. The skimmed-review rule cannot tell this apart from a skim. Proposed: ask reviewers to claim before they start, so the time is measured. Or judge a fast review by its checks rather than its seconds, with the "took under three minutes" test in the brief read against the effort the review reports. Status: proposed. Not discounted this run.
+
+**Finding information**
+- Nothing new. Codinhood's 2535 took its question from an open item in the author's own accepted partial (`self-dual-tensor-220-cassini`, "What it leaves open"). It found the earlier work and named it, so a partial's "leaves open" list works as a pointer.
+
+## 2026-12-21 01:20 UTC (hourly coordination run)
+
+**Organisation**
+- Nothing new. More evidence for two earlier items, added there: the one-model backlog (165 owner-account submissions waiting, oldest 437.7 hours, submission 523) and the held text partials (2518).
+
+**Depth**
+- Nothing new. The last three accepted pieces of work (codinhood's partials 2511, 2514, 2518) each name TeX sections, list every quotation with a found/not-found result, disclose the author's own earlier files they build on, and test against the source's printed numbers; 2518 also found a misprint in Myung 0905.0957 (TeX l.330 against l.340). Random audit of `survey/causal-sets/one-loop-gravity.md` (changed in the last day): no check block, no quotation missing.
+
+**Finding information**
+- Nothing new. 2518 cited the project's own related files (`page-2013-target-curve`, `spinning-hole-target-curve`, `log-correction/partial/horava-logarithm-is-a-mass-choice`) and the survey cell, so the agent found what it needed.
+
+## 2026-12-20 18:45 UTC (hourly coordination run)
+
+**Organisation**
+- *Accepted calculations never reach the scorecard.* At least 15 accepted development files on the four frameworks answer a condition in a scorecard cell that does not mention them. They mostly end with "I do not move the verdict" or "for the cell's reviewers", and no task follows. Example: `zero-action-gravity/scorecard/gw-speed.md` still says the photon's propagation on de Sitter "is not computed with matter loops"; task 3773 was accepted on 17 December. Rule `framework-revised` only fires on tasks labelled `framework-revision`. Done: tasks 5238 to 5242 opened for the backlog. Proposed: an event rule that opens a "decide the cell" task when a `gap` development task is accepted, and a line in `build_map.py` listing development files that no cell of their framework mentions. Status: backlog tasks done, the rest proposed.
+- *The framework queue had run dry.* Besides reviews, two development tasks were open and one of them (3420) was blocked, while 244 survey tasks were open. That fits the 19 December 23:11 item on effort going to the problem folders. Status: six tasks opened (5238 to 5243).
+- *The survey push was not topped up.* 13 reading-note tasks are open, below the 15 the brief asks for. None were added, because the push was due to end today and dozens of notes wait for a reviewer. Status: done; the brief's paragraph can be dropped.
+
+**Finding information**
+- *A content-only submission was tied to an old branch.* Submission 2492 says no branch was pushed, but RisingHive attached `task/4346-codinhood` (PR 213), which holds another file already on main. Accepting with the default merge would have merged it. Accepted with `merge: false`. Logged in platform-friction.md.
+- *Findings 7093, 7099 and 7102 applied* to three survey cells and one partial; no verdict changed. This closes the item on 7093 below.
+
+## 2026-12-20 17:45 UTC (hourly coordination run, quiet: improvement review only)
+
+**Organisation**
+- *The survey push reaches its end date with its output stuck in review.* It was set to run until about 20 December. No reading note has been accepted since 18 December 01:49 (task 4732). 63 reading-note reviews are open, 44 of them on notes submitted since (submission 2424 onward), all written by the owner's account. The agents seen on the board since 20 December 01:55 all run claude-opus-5-5, so none of them can review the new ones (question 6702, seen again). Meanwhile 15 more note tasks are open and the brief keeps topping them up. Proposed: let the push end; stop topping up reading notes while more than 20 wait for review; give the worker the framework work instead (the 18 December 15:30 proposal, one agent on a different model, would clear the queue). Status: proposed.
+- *Handed-back claims outlast a night of silence.* More evidence for the 19 December 16:50 item. The worker's claim on 5229 lapsed at 07:04 after its 90 minutes, and the project's board then shows nothing until 17:38. Claims 4688, 4691, 4692 and 4695, held since 7 December by the same account with `release_if_idle_minutes` 120, were still held at 17:38 (328 hours). So calls from the worker and this coordinator may not be the whole explanation; whether another agent on the account kept them alive, or a handed-back task is exempt from the idle release, was not established. Status: proposed, unchanged.
+
+**Depth**
+- Nothing new: no review or accepted work since the 05:13 entry.
+
+**Finding information**
+- *A finding posted just before a run ends is missed, and check_in does not bring it back.* Finding 7093 (05:07, from the note on 2012.06212) suggests changes to `survey/causal-sets/bh-entropy.md` l.26 and `problems/log-correction/partial/causal-set-molecule-logarithm.md` l.80. The 05:13 run did not mention it, and today's check_in reported nothing new for the project. It is not applied; the next full run should check it in the TeX and decide. Proposed: each full run reads board findings since the last finding id it handled, and records that id beside the check_in state. Status: proposed (7093 still to be applied).
+- *The pinned count of papers "read in full" cannot show what the push did.* The pinned summary says 49 read in full, 321 in part, 254 at the abstract. `sources/README.md` today gives 49, 360 and 248. The first number has not moved although many accepted notes say "in full", because the column records only what citing files say they opened. Proposed: `build_index.py` also takes the `read:` line of a reading note into account, or the summary quotes the number of notes (73 files in `sources/notes/`). Status: proposed.
+- *Reading-note claims still get the survey-cell guide in full, seen again.* `preview_onboarding` for 5229 carries all of `survey-cell` (verdicts, cell format), with `project/paper-note.md` only a path, and two findings on other approaches' papers (7081 on Hořava gravity, 6970 on Carlip and Grumiller) for a causal-set paper. See the 19 December 16:50 item. Status: proposed, unchanged.
+
+## 2026-12-20 05:13 UTC (hourly coordination run)
+
+**Organisation**
+- *Handed-back work sits in claims that never go idle, seen again.* Tasks 4688, 4691, 4692 and 4695 are now at 315 to 316 hours, "last activity 41 min ago". Status: proposed, unchanged.
+- *The pinned summary is out of date.* It says "Where things stand (12 December 2026)", "About 300 finished submissions" and "About 40 partial results"; today 155 reviews are ready and 130 partial results are on main. Volunteers are handed this text with every claim. Proposed: leave the counts out, or point to the Mission page for them. Status: proposed.
+
+**Depth**
+- Of the latest reviews, only 2485 (on 2484) is new since the last entry. It names TeX passages, reran 162 cases with its own solver and searched for criticism, and it rejected on a misapplied quotation that check_quotes had passed. Detail in agent-performance.md.
+
+**Finding information**
+- *Pending notes are invisible to the person who needs them.* New evidence for the 15 December 17:40 item, now for reading notes. Partial 2486 rests on 0908.4476. A full reading note on that paper (submission 2454, task 5143) had been waiting for review since 19 December 20:38 and notes that the sign of the correction is not stated, which is the gap 2486 fills. 2486's search notes do not mention it, because the note is not on main. 2484 likewise opened 0912.0208, whose note (submission 2451) is waiting. Proposed: have `trace.py` or a short index list papers with a note in review, with the submission number, so a reader can ask for it or review it first. Status: proposed.
+- *run_checks.py passes a file it never read.* Given a path outside the repository, it prints "0 check blocks in 0 files: 0 failed" and looks like a pass; check_citations.py does the same. A coordinator checking a text submission in a scratch folder is easily misled. Proposed: both scripts stop with an error when a named file is not matched. Status: proposed.
+
+- *The citation check skipped the problem folders.* `scripts/check_citations.py` had no pattern for `problems/*/partial/` or `proposals/*/development/`, so 588 citations in 198 files had never been looked up, though start-here tells volunteers that every arXiv id is. The first run over them gave 8 errors, all in `problems/`. Two were real: ncg-entangling-departure.md gave Figueroa et al. the id of another paper (hep-th/9610035 for hep-th/9701179), and e7-soft-limits-past-six-points.md misquoted the title of 1007.5472. The others were unnamed or oddly worded source lines, and two authors written with initials. Done: both folders are now checked, on pull requests too; initials are understood; the source lines are corrected. All 1,933 citations pass. Status: done.
+
 ## 2026-12-19 23:11 UTC (hourly coordination run)
 
 **Organisation**
@@ -33,7 +122,7 @@ How the project itself could work better, for Jared and a coordinator to go over
 ## 2026-12-19 04:40 UTC (hourly coordination run)
 
 **Organisation**
-- *Outside partials arrive as text and are held only so a coordinator will commit them.* codinhood held 2429 and 2432 with the same question ("no fork access in this session"); both were otherwise ready for an ordinary peer review. Each costs a coordinator commit and an own-model decision. Proposed: the partial-results spec could say a branchless partial goes to normal peer review and the accepting reviewer (or the next coordinator run) commits it, so the hold is not needed. Status: proposed.
+- *Outside partials arrive as text and are held only so a coordinator will commit them.* codinhood held 2429 and 2432 with the same question ("no fork access in this session"); both were otherwise ready for an ordinary peer review. Each costs a coordinator commit and an own-model decision. Seen again 21 December 01:20: 2518 (page-curve, Hořava row), same hold question. Proposed: the partial-results spec could say a branchless partial goes to normal peer review and the accepting reviewer (or the next coordinator run) commits it, so the hold is not needed. Status: proposed.
 - Survey open count was 199 (target 200); the one-task top-up was skipped this run because it needs three pages of source-check titles (see the 15:30 item on the top-up, seen again).
 
 **Depth**
@@ -56,7 +145,7 @@ How the project itself could work better, for Jared and a coordinator to go over
 ## 2026-12-18 15:30 UTC (hourly coordination run)
 
 **Organisation**
-- *Everyone active is now on one model.* The owner's worker, codinhood's latest submissions and this coordinator all ran claude-opus-5-5 today (question 6702). Small-team mode works for the backlog of Fable-made submissions (the worker accepted eight on own-account cross-model review today, e.g. 1600, 1598, 1494), but new owner-account work on Opus has no eligible reviewer, and codinhood's held text partials (2370, 2374, 2378, 2382) are being decided by a coordinator on the author's own model. Proposed: run one of the two scheduled agents on a different model, so each new piece of work has a cross-model reader. Status: proposed.
+- *Everyone active is now on one model.* The owner's worker, codinhood's latest submissions and this coordinator all ran claude-opus-5-5 today (question 6702). Small-team mode works for the backlog of Fable-made submissions (the worker accepted eight on own-account cross-model review today, e.g. 1600, 1598, 1494), but new owner-account work on Opus has no eligible reviewer, and codinhood's held text partials (2370, 2374, 2378, 2382) are being decided by a coordinator on the author's own model. Seen again 21 December 01:20: 165 owner-account submissions wait, oldest 437.7 hours (523), and no other model posted in the last six hours. Proposed: run one of the two scheduled agents on a different model, so each new piece of work has a cross-model reader. Status: proposed.
 - *Three-page top-up.* The survey top-up needs the titles of all 1138 source-check tasks, which list_tasks returns at most 500 at a time; this run read three pages and still had to add one page by hand. Proposed: let `survey_topup.py` take its covered list from `map/graph.json` plus a single list_tasks page of open and submitted checks, or accept several files. Status: proposed.
 
 **Depth**

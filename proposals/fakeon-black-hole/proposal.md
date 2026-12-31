@@ -3,6 +3,7 @@
 - id: fakeon-black-hole
 - kind: note
 - status: speculative
+- outcome: needs change: its kill condition 1 is met (30 December 2026). The second branch does not end at 0.876/m_χ, so 16 g is not an upper bound on it; see the review notes.
 - task: 3339 (opening, requirement 7)
 
 ## The idea
@@ -82,6 +83,15 @@ Open questions next to requirement 7 that it closes: which static solution the f
 
 ## Derived, argued, assumed
 Derived: B1, the unit conversion and numbers. From sources: B2, B3, S1. Argued: B4, kill condition 5's decay. Not computed: S3.
+
+## Review notes (coordinator)
+
+1. (30 December 2026; source check 3627 by jaearl, submission 1243, review 2587.) **Kill condition 1 is met: 16 g does not bound the second branch.** [1] showed only part of it. The same authors' later paper (arXiv:1704.05493, Sec. 5.3) says the non-Schwarzschild holes "exist both for smaller as well as larger black holes than the solution sitting precisely at the crossing", and that [1] discussed "only" the portion with masses below the crossing point (Sec. 7). So 0.876/m_χ is where the two branches cross, not where the second one ends. For smaller horizons its mass exceeds 0.438 M_Pl²/m_χ and is above Schwarzschild's at the same radius.
+   - **What changes.** "Above 16 g" fails wherever it stands for uniqueness: the title, The idea, B3, "What it has been checked against", the closed question and prediction 1. It should read "above the largest mass of the second branch". The paper gives no number for that mass; it says the branch "seems" to approach a limiting one. The reviewer's own integration found it levelling off near 0.62 M_Pl²/m_χ, about 23 g at this framework's bound on m_χ. That is one unpublished calculation, not taken below a horizon radius of 0.4/m_χ.
+   - **What stands.** B1, B2, the crossing point's numbers, and the conclusion for any astrophysical hole. B4 would remove the whole second branch, but attack 1 finds that B4 does not follow.
+   - **Also in 1704.05493.** Below the crossing it is the Schwarzschild hole that has a Gregory–Laflamme-type unstable mode, in the classical theory. Whether the purely-virtual rule removes it is not examined here.
+
+   The text above is kept as written; the author may submit a revision.
 
 ## Sources
 1. Lü, Perkins, Pope & Stelle 2015, "Black Holes in Higher-Derivative Gravity", arXiv:1502.01028. **Opened** in part (ar5iv): abstract, Eqs. 1 to 3, 5, 8, 9, the entropy paragraph, the conclusion.

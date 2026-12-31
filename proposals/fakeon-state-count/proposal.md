@@ -102,6 +102,7 @@ Derived: N1, N2, N4 and the numbers. From sources: the forms of N1 and N5, the e
 ## Review notes (coordinator, on filing)
 
 1. Filed from submission 974 by codinhood. Opened on ar5iv while filing: arXiv:gr-qc/9310026 (Eqs. 4 to 8 as stated), arXiv:hep-th/0409024 (Eqs. 19 to 21 and the three ratios as stated) and arXiv:0709.3555 (the two quoted sentences are in the introduction and its footnote 2; the exponents at Eqs. 30 and 32 were read from a machine summary, not line by line). Row 7 of the framework stays not met: N3 is a rule with no state exhibited, as the note says.
+2. (Coordinator, 30 December 2026; attack `attacks/jaearl-1.md`, outcome needs-change, review 2567.) **Prediction 1 does not hold as written.** Schwarzschild solves the equations at every mass, and `proposals/fakeon-black-hole` (B1, B4) argues it is the framework's static hole below 16 g too. N4's threshold is a statement about the linearised potential of a point mass, not about horizons, and kill condition 4 is met in the local theory. N5 restates Shomer's fixed-radius argument: with the hole in a cavity of radius 3r_H the gas count is 1.4 × 10⁻³ of A/4G at 10⁶ Planck masses. Assumption 4 is confirmed and sourced (Salvio, arXiv:1804.09944, Sec. 5; Anselmi, arXiv:1809.05037, Eq. 3.8). N1, N2 and the numbers stand. The text above is kept as written; the author may submit a revision.
 
 ## Sources
 1. Shomer 2007, "A pedagogical explanation for the non-renormalizability of gravity", arXiv:0709.3555. **Opened** in part (ar5iv): abstract, introduction, Eqs. 29 to 34.

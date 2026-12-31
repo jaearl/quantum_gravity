@@ -77,5 +77,5 @@ for k, v in ((0, 2.356), (1, 1.856), (3, 0.856)):
 1. Barton, Counsell, Dowker, Gould, Jubb & Taylor 2019, "Horizon molecules in causal set theory", arXiv:1909.08620. **Opened** (TeX): Secs. 2, 4.3, 5.1–5.2, 6, 7.
 2. Homšak & Veroni 2024, "Boltzmannian state counting for black hole entropy in Causal Set Theory", arXiv:2404.11670. **Opened** (TeX): Secs. II A, IV B, VI, VII C, App. B.
 3. Dou 2023, "On horizon molecules and entropy in causal sets", arXiv:2307.04150. **Opened** (TeX), searched for subleading terms: none found.
-4. Machet & Wang 2020, arXiv:2012.06212. **Opened** (TeX), searched: the same first-order form, for null Σ.
+4. Machet & Wang 2020, arXiv:2012.06212. **Opened** (TeX), searched: the same area law for null Σ in flat space; in curved space a null segment adds non-local curvature terms (finding 7093). The result here is for spacelike slices and is unaffected.
 5. Sen 2012, arXiv:1205.0971, through `sen-coefficient-by-size`. **Not opened** here.

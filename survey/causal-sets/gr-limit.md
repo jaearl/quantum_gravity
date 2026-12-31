@@ -9,7 +9,7 @@ One part of the limit is derived: the form of the action, when a causal set is s
 1. Benincasa & Dowker 2010, "The Scalar Curvature of a Causal Set", arXiv:1001.2725v4. **Abstract opened.**
 2. Belenchia, Benincasa & Dowker 2015, "The continuum limit of a 4-dimensional causal set scalar d'Alembertian", arXiv:1510.04656. **Abstract opened.**
 3. Machet & Wang 2020, "On the continuum limit of Benincasa-Dowker-Glaser causal set action", arXiv:2007.13192. **Abstract opened.**
-4. Boguñá & Krioukov 2025, "Local d'Alembertian for causal sets", arXiv:2506.18745. **Abstract opened.**
+4. Boguñá & Krioukov 2025, "Local d'Alembertian for causal sets", arXiv:2506.18745, Secs. 3–4. **Opened** in part.
 5. Surya 2019, "The causal set approach to quantum gravity", Living Rev. Relativ., arXiv:1903.11544, Secs. 4.4–4.6, 6. Review by a proponent. **Opened** in part.
 6. Loomis & Carlip 2017, arXiv:1709.00064; Carlip, Carlip & Surya 2022, "Path integral suppression of badly behaved causal sets", arXiv:2209.00327. **Abstracts opened.**
 7. Surya 2011, arXiv:1110.6244. **Abstract opened.**
@@ -23,7 +23,7 @@ One part of the limit is derived: the form of the action, when a causal set is s
 
 ## Disputes
 - **Entropy problem:** almost all large causal sets look like no manifold. Loomis & Carlip call this a potentially fatal flaw, then find that the action strongly suppresses one large class, and say they cannot yet show it for all [6]. The later paper adds the most common kind [6].
-- **Convergence:** [4], from outside the programme, shows that the nonlocal d'Alembertians fail to converge for some basic fields, and proposes a local one. I found no reply; the paper is recent.
+- **Convergence:** [4], from outside the programme, shows in two dimensions that the averaged nonlocal d'Alembertians fail to converge for some fields without compact support; with compact support they converge. Its local alternative is shown to converge in flat space only. I found no reply.
 
 Searched 30 November 2026.
 
