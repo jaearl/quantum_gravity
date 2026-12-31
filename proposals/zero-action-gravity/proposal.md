@@ -159,7 +159,7 @@ Derived here or in `development/`: the pole condition, the table, and the result
 1. Visser 2002, "Sakharov's induced gravity: a modern perspective", arXiv:gr-qc/0204062, Eqs. 7, 18–23, Table 1, Sec. 4. **Opened.**
 2. Calmet, Hsu & Reeb 2008, arXiv:0803.1836, Eq. 15. **Opened** in part.
 3. Calmet, Casadio, Kamenshchik & Teryaev 2017, arXiv:1708.01485, Eqs. 3–15. **Opened** (HTML).
-4. Jacobson 1994, arXiv:gr-qc/9404039. **Abstract opened.**
+4. Jacobson 1994, arXiv:gr-qc/9404039. **Abstract opened**; whole essay read by source check 5054: it claims the entanglement reading with no exception for contact terms (those come from [6, 8]), and it resolves the species problem by letting the Planck length depend on the number of species.
 5. Larsen & Wilczek 1995, arXiv:hep-th/9506066. **Abstract opened.**
 6. Kabat 1995, arXiv:hep-th/9503016. **Abstract opened.**
 7. Donnelly & Wall 2014, arXiv:1412.1895. **Abstract opened.**

@@ -47,7 +47,7 @@ near(0.15574, (8 + 32) / (8 * 32 + 1), rel=2e-3)     # Monte Carlo mean (script)
 ```
 
 ## What it assumes
-- Page's inputs: the radiation's effective Hilbert-space dimension is ln d = β(S₀ − S_BH) (its coarse-grained entropy), β = 1.4847, and the hole's area shrinks as (1 − t/τ)^{2/3}. The rule in [2, 3] does not fix ln d, so this choice is mine.
+- Page's inputs: the radiation's effective Hilbert-space dimension is ln d = β(S₀ − S_BH) (its coarse-grained entropy), β = 1.4847, and the hole's area shrinks as (1 − t/τ)^{2/3}. The rule in [2, 3] does not fix ln d; [4] makes the same choice, with the radiation's effective dimension exp S̃_rad (text before Eq. 13).
 - That x ∼ exp(−S) means x = e^{−S_BH(t)}. The papers say "of order", so a factor in the exponent is not excluded by their words. Claim 2 shows that factor decides the Page time, so it cannot be left at "of order".
 - That the hole has e^{S_BH} states ([3] Sec. 6) and that hole plus radiation is pure, which is the papers' own claim.
 - Rényi-2 is used because the papers' rule is about purity. For a Haar-random state the Rényi-2 and von Neumann Page curves agree at leading order. This is argued, not computed here for the papers' state.

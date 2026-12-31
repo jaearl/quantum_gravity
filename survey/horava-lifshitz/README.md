@@ -10,7 +10,7 @@ partial 8, consistent 5, contested 3, not-addressed 2.
 | [graviton-spin2](graviton-spin2.md) | partial | **The tensor modes are there.** Linearising about flat space, Hořava finds a transverse-traceless tensor with two propagating physical polarisations [1, linearised analysis]. |
 | [weinberg-witten](weinberg-witten.md) | partial | **The theorem's assumptions do not hold.** It needs exact Poincaré invariance and a Lorentz-covariant, conserved T_{μν}. |
 | [bh-entropy](bh-entropy.md) | partial | **Static solutions of the detailed-balance family.** [1] obtains mass and entropy by the Hamiltonian method. |
-| [hawking-temperature](hawking-temperature.md) | contested | Black holes here have a Killing horizon and, inside it, a universal horizon that traps signals of any speed. |
+| [hawking-temperature](hawking-temperature.md) | contested | Black holes here have a Killing horizon and, inside it, a universal horizon trapping signals of any speed. |
 | [bh-unitarity](bh-unitarity.md) | not-addressed | I found no derivation of the radiation's entropy S_R(t), or of the final state of an evaporating black hole, in Hořava-Lifshitz gravity. **Where I looked (1 December 2026):** the text of 52 downloaded papers for "Page time/curve",… |
 | [entropy-bounds](entropy-bounds.md) | partial | **The main statement.** Hořava's conclusions argue that, with a preferred foliation and z > 1 at short distances, the event horizon is an emergent low-energy notion. |
 | [newton-quantum-correction](newton-quantum-correction.md) | not-addressed | I found no calculation of the long-distance quantum correction to the Newtonian potential in Hořava-Lifshitz gravity. **Where I looked (1 December 2026):** - The text of 52 downloaded papers, including three reviews [1, 2, 3], the… |

@@ -89,7 +89,7 @@ assert not (lo10 < hi20)
 ## Sources
 1. J. Ambjørn, Z. Drogosz, J. Gizbert-Studnicki, A. Görlich, J. Jurkiewicz, D. Németh, "Scalar fields in Causal Dynamical Triangulations", arXiv:2105.10086 (2021). **Opened** (TeX e-print): Sec. 5 (opening and 5.1 "Jumps"), Secs. 5.2, 5.3, Sec. 6 (Conclusions), Appendix 3 (Eqs. jax1–jax16a, jax40).
 2. J. Ambjørn et al., arXiv:2103.00198 (the letter [1] cites as LetterQuantum). **Not opened** (seen in a search result).
-3. New topological observables in a model of Causal Dynamical Triangulations on a torus, arXiv:2112.02156. **Not opened** (search-result snippet only).
+3. Drogosz 2021, "New topological observables in a model of Causal Dynamical Triangulations on a torus", arXiv:2112.02156. **Not opened** (search-result snippet only).
 4. I. Khavkine, R. Loll, P. Reska, arXiv:1002.4618. **Not opened in this run**; discussed in `regge-wilson-line-potential`.
 
 ---

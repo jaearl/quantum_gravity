@@ -40,7 +40,7 @@ Not decided by what I opened. The published treatment is a prescription: Modesto
 
 ## 4. Does the unitarity proof cover it? (target 3)
 
-[2] is opened at its abstract only: unitarity "to all perturbative orders in the loop expansion", for a scalar theory, "exported" to gravity. **Argued:** at any fixed order every internal line is the tree propagator; the poles above appear only when the self-energy is summed. At a pole the loop term equals the tree term, so the proof neither covers nor excludes them.
+[2] is opened at its abstract only: unitarity "to all perturbative orders in the loop expansion", for a scalar theory, "exported" to gravity. **Argued:** at any fixed order every internal line is the tree propagator; the poles above appear only when the self-energy is summed. At a pole the loop term equals the tree term, so the proof neither covers nor excludes them. (Added 31 December 2026, source check 3913: the body assumes propagators with no poles beyond the physical ones [2, Sec. I], so it does not reach the poles of the summed propagator.)
 
 ## Changes needed
 
@@ -80,7 +80,7 @@ for x in (-3, -1, 0.5, 2): assert mp.exp(H(mp.mpf(x))) > 0.99                   
 ## Sources
 
 1. Shapiro 2015, arXiv:1502.00106. **Opened** (TeX source), in full.
-2. Briscese & Modesto 2018, arXiv:1803.08827. **Abstract only.**
+2. Briscese & Modesto 2018, arXiv:1803.08827. **Abstract only** for this attack; Secs. I, V, VI by source check 3913.
 3. Modesto & Shapiro 2015, arXiv:1512.07600. **Abstract only.**
 4. Modesto & Rachwał 2015, arXiv:1503.00261. **Abstract only.**
 5. In this repository: the proposal; the note `form-factor-matter-loops` as summarised in its submission (pending, not on main).
