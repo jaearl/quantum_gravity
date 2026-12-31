@@ -5664,6 +5664,12 @@
    "opened": false
   },
   {
+   "id": "paper:1512.01900",
+   "label": "Ding, Wang, Wang & Zhu 2015",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1512.02083",
    "label": "Belenchia, Benincasa, Liberati, Marin, Marino & Ortolan 2015, \"Tests of Quantum Gravity induced non-locality via opto-mechanical quantum oscillators\"",
    "kind": "paper",
@@ -16867,6 +16873,11 @@
    "to": "paper:1803.08827"
   },
   {
+   "from": "attack:entire-form-factor-gravity/jaearl",
+   "rel": "mentions",
+   "to": "paper:2308.09006"
+  },
+  {
    "from": "attack:fakeon-black-hole/jaearl-1",
    "rel": "attacks",
    "to": "proposal:fakeon-black-hole"
@@ -21065,6 +21076,11 @@
    "from": "cell:horava-lifshitz/hawking-temperature",
    "rel": "cites",
    "to": "paper:1505.00332"
+  },
+  {
+   "from": "cell:horava-lifshitz/hawking-temperature",
+   "rel": "cites",
+   "to": "paper:1512.01900"
   },
   {
    "from": "cell:horava-lifshitz/hawking-temperature",
@@ -34009,6 +34025,11 @@
   {
    "from": "file:project/agent-performance.md",
    "rel": "mentions",
+   "to": "paper:1801.00915"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "mentions",
    "to": "paper:2004.12326"
   },
   {
@@ -43658,6 +43679,11 @@
   },
   {
    "from": "scorecard:quadratic-gravity-fakeon/graviton-spin2",
+   "rel": "cites",
+   "to": "paper:1801.00915"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/graviton-spin2",
    "rel": "of",
    "to": "proposal:quadratic-gravity-fakeon"
   },
@@ -44190,6 +44216,11 @@
    "from": "scorecard:quadratic-gravity-fakeon/weinberg-witten",
    "rel": "cites",
    "to": "paper:1803.07777"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/weinberg-witten",
+   "rel": "mentions",
+   "to": "paper:1801.00915"
   },
   {
    "from": "scorecard:quadratic-gravity-fakeon/weinberg-witten",
