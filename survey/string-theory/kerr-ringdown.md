@@ -3,7 +3,7 @@
 - verdict: consistent
 
 ## Basis
-The entry requires stellar-mass remnants to ring like Kerr black holes within a few per cent. String theory's low-energy limit is general relativity with corrections (see the `gr-limit` cell), so Kerr is its leading-order answer. Published departures: higher-derivative terms shift the ringdown frequencies [1, 2], and "fuzzball" proposals replace the horizon with structure that can produce late echoes [3, 4]. Higher-derivative shifts of the rotating 220 mode are published to a/M ≈ 0.7 [9], and a GWTC-3 ringdown fit finds none for the cubic and quartic Riemann terms taken one at a time, |ℓ| ≲ 34 to 39 km at 95% [10, Table I]; scalar–Gauss–Bonnet and parity-violating couplings were not analysed there. For the heterotic truncation [2], |δf/f| < 10⁻⁵ for GW250114 (`problems/rotating-ringdown/partial/heterotic-220-combined.md`). No published argument says the theory conflicts with the measurements. So agreement is not derived and no conflict is known.
+The entry requires stellar-mass remnants to ring like Kerr black holes within a few per cent. String theory's low-energy limit is general relativity with corrections (see the `gr-limit` cell), so Kerr is its leading-order answer. Published departures: higher-derivative terms shift the ringdown frequencies [1, 2], and "fuzzball" proposals replace the horizon with structure that can produce late echoes [3, 4]. Higher-derivative shifts of the rotating 220 mode are published to a/M ≈ 0.7 [9], and a GWTC-3 ringdown fit finds none for the cubic and quartic Riemann terms taken one at a time, |ℓ| ≲ 34 to 39 km at 95% [10, Table I]; scalar–Gauss–Bonnet and parity-violating couplings were not analysed there. For the heterotic truncation [2], |δf/f| < 10⁻⁵ for GW250114 (`problems/rotating-ringdown/partial/heterotic-220-combined.md`). No published argument says the theory conflicts with the measurements. So agreement is not derived.
 
 ## Sources
 1. Cano, Fransen, Hertog & Maenaut 2022, "Gravitational ringing of rotating black holes in higher-derivative gravity", arXiv:2110.11378 (DOI 10.1103/PhysRevD.105.024064). **Abstract opened.**
@@ -23,7 +23,7 @@ The entry requires stellar-mass remnants to ring like Kerr black holes within a 
 - **Fuzzballs, early signal:** [3] studies microstate geometries and finds ringdown modes associated with the photon sphere, "similar to the black-hole case". So the measured part need not differ. [3] evolves a scalar field on particular geometries, not gravitational perturbations.
 - **Fuzzballs, late signal:** [3] finds echoes at later times, which it calls a smoking gun of structure at the horizon scale. The entry notes the LIGO–Virgo–KAGRA analysis no longer searches for echoes.
 - **Multipoles:** [8] computes multipole ratios for string black holes and microstates; no measurement is in the entry.
-- **Area law:** obeyed classically in the low-energy theory (my inference).
+- **Area law:** obeyed classically at low energy (my inference).
 
 ## Disputes
 - **Are echoes there?** [7] reports signals with p-values of order 1% in early events. [6] (Sec. 5.12, read) reports that their significance was questioned and debated in 2019; null results strengthen the Kerr paradigm. The entry's sources find no evidence for physics beyond general relativity.
