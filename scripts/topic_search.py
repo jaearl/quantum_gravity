@@ -89,12 +89,13 @@ def topic_of(path: Path) -> str | None:
 def paragraphs(tex: str):
     """(first TeX line, section label, paragraph text) for each paragraph of the body"""
     lines = expand_section_macros(tex).splitlines()
-    start = next((i for i, l in enumerate(lines) if "\\begin{document}" in l), 0)
+    macro = re.compile(r"^\s*\\(def|let|(re)?newcommand|providecommand)\b")          # \def\bd{\begin{document}}, \let\bm=\bibitem
+    start = next((i for i, l in enumerate(lines) if "\\begin{document}" in l and not macro.match(l)), 0)
     out, buf, first = [], [], start + 1
     label, num, appendix = "front matter", [0, 0, 0], False
     for i in range(start, len(lines)):
         line = re.sub(r"(?<!\\)%.*$", "", lines[i])
-        if re.search(r"\\begin\{thebibliography\}|\\bibitem|\\bibliography\{", line):
+        if re.search(r"\\begin\{thebibliography\}|\\bibitem|\\bibliography\{", line) and not macro.match(line):
             break                                                        # the reference list is not the paper's text
         m = SECTION.search(line)
         if m:

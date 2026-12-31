@@ -25,7 +25,7 @@ In units of A/(48πℓ²), in which a minimal scalar counts 1. The metric's shar
 - Flat cone C_α × R², angle 2πα, entropy S = (1 − α∂_α) ln Z at α = 1; proper time cut at ℓ² (rule 2); ln Z = ½∫ds/s Tr K per real boson.
 - Unimodular one-loop action on S⁴ (attack 5; `cone-metric-share.md`, Step 3): ½ log Det(−∇² + R/6) on transverse-traceless tensors minus ½ log Det(−∇² − R/4) on transverse vectors.
 - "Regular modes": in a Cartesian frame each component obeys −∂² off the tip; a component of plane spin j has Bessel orders |n/α + j|, the solution regular at the tip being kept.
-- Delta-function method: N components of −∇² + κR weigh N(1 − 6κ), from R = 4π(1 − α)δ_Σ [2, Eq. 7.19].
+- Delta-function method: N components of −∇² + κR weigh N(1 − 6κ), from R = 4π(1 − α)δ_Σ [2, Eqs. 7.17, 7.19].
 - N₁ = 74 and 55.6 for the two contents; N₁ − 16 = 58 and 39.6.
 
 ## Calculation
@@ -35,7 +35,7 @@ In units of A/(48πℓ²), in which a minimal scalar counts 1. The metric's shar
 **Step 2: operators and determinants.** Counting components: scalar 1; vector (j = ±1, 0, 0) −2; symmetric tensor (j = ±2; ±1 four times; 0 four times) −14; traceless tensor −15.
 
 - Matter, as a test of the rule: a gauge vector is one vector minus two ghost scalars, −2 − 2 = −4, its weight in N₁. The scalar and Weyl rows are in `cone-entropy.md`.
-- Published forms: the vector's surface term 2(β − 2π) and the rank-2 operator's 2(d + 2)(β − 2π) + 8π [1, Sec. 2] give −6 and −24 beside the 4 and 10 component terms: the same −2 and −14. The 8π is the term that does not vanish at β = 2π; without it the tensor is 10 − 36 = −26, which is the delta-function value of the Lichnerowicz operator, c = d + 2 [2, after Eq. 7.19].
+- Published forms: the vector's surface term 2(β − 2π) and the rank-2 operator's 2(d + 2)(β − 2π) + 8π [1, Sec. 2] give −6 and −24 beside the 4 and 10 component terms: the same −2 and −14. The 8π is the term that does not vanish at β = 2π; without it the tensor is 10 − 36 = −26, which is the delta-function value of the Lichnerowicz operator, c = d + 2 [2, Eq. 7.23].
 - Unimodular determinants on a flat background: transverse-traceless tensors = traceless tensors − vectors; transverse vectors = vectors − scalars. So the action is −½[T₉ − 2V + S], and T₉ − 2V + S = −15 + 4 + 1 = **−10**. (Einstein gravity on a Ricci-flat background, tensor − 2 vectors, gives the same −10.) With the analytic tensor value: −22.
 
 **Step 3: the potentials.** With the delta-function method the same decomposition on S⁴ reads T₉[−∇² + R/6] − 2V[−∇² − R/4] + S[−∇² − R/2] = 0 − 20 + 4 = −16, the framework's value; its two parts are −10 (tensors) and −6 (vectors), as in `cone-metric-share.md`. The longitudinal ghost's operator follows from −∇²∇σ = ∇(−∇²σ) − (R/4)∇σ.

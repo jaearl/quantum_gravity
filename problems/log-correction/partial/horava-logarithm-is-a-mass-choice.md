@@ -75,7 +75,7 @@ assert near(45*pi/212, 0.6668, rel=1e-4)
 ## What it assumes
 - The KS metric of [1] (λ = 1; the lapse is N(r), so non-projectable; detailed balance broken by μ⁴R). Whether this theory has a consistent general-relativity limit is disputed (`survey/horava-lifshitz/gr-limit.md`).
 - Thermodynamics at the Killing horizon with T = f′/4π. In Hořava gravity the causal boundary may instead be a universal horizon (`survey/horava-lifshitz/bh-entropy.md` [2]–[5]). Nothing here addresses it.
-- ω treated as a constant coupling (item 1) or as a state variable (Wang et al., Pradhan). Which mass is the physical energy (m, the 1/r coefficient, or Myung's ADM mass, which [5]'s abstract says comes from the first law with the area-law entropy) is not settled by anything read here. [5] is read by abstract only.
+- ω treated as a constant coupling (item 1) or as a state variable (Wang et al., Pradhan). Which mass is the physical energy is not settled by a derivation. Myung [5] (Secs. 1, 5, 6) argues, by analogy with Einstein–Born–Infeld black holes and isolated horizons, for the area law with the horizon mass (α = 0) or the ADM mass (α = 3π/8). But [5] also identifies m, the 1/r coefficient, with the quasilocal energy at infinity (Sec. 5), and [5]'s ADM mass comes from the first law with S = A/4 assumed, not from the asymptotic metric, so it is no evidence for S = A/4 (source check 5111, submission 2515, and its review 2599).
 
 ## What it leaves open
 - A Wald or Hamiltonian entropy for the KS hole. Myung [7] (end of Sec. 3) obtains no entropy, and says the Wald or entropy-function formalism "may be applied to the Ho\v{r}ava-Lifshitz action", which has R² and R_ijR^ij terms. He applies neither. It would decide between π/ω and 0 without choosing a mass by hand.
@@ -88,7 +88,7 @@ assert near(45*pi/212, 0.6668, rel=1e-4)
 2. Myung 2009/2010, "Entropy of black holes in the deformed Hořava-Lifshitz gravity", arXiv:0908.4132 (TeX e-print), PLB 684, 158. **Opened** (abstract, Secs. 3–5).
 3. Wang, Jing, Ding & Chen 2010, "First laws of thermodynamics in IR Modified Hǒrava-Lifshitz gravity", arXiv:0912.4832 (TeX e-print). **Opened** (whole text: Secs. 1, 3, 4, conclusion).
 4. Pradhan 2016, arXiv:1605.01186 (TeX e-print). **Opened** (abstract, Sec. 2 with its Smarr subsection: Eqs. hl–hl3, etpks, M9, M14–M18, sgd1).
-5. Myung 2010, "ADM mass and quasilocal energy of black hole in the deformed Hořava-Lifshitz gravity", arXiv:0912.3305, PLB 685, 318. Abstract only.
+5. Myung 2010, "ADM mass and quasilocal energy of black hole in the deformed Hořava-Lifshitz gravity", arXiv:0912.3305, PLB 685, 318. **Opened** (whole TeX, by source check 5111).
 6. Liu & Lu 2011, "Logarithmic Entropy of Kehagias-Sfetsos black hole with Self-gravitation in Asymptotically Flat IR Modified Horava Gravity", arXiv:1107.5878. Abstract only.
 7. Myung 2009, "Thermodynamics of black holes in the deformed Hořava-Lifshitz gravity", arXiv:0905.0957 (TeX e-print). **Opened** (end of Sec. 3, the Wald remark).
 8. Sen 2012, arXiv:1205.0971, Eq. 1.2 (212/45). **Not opened this run**; used as checked in `partial/sen-coefficient-by-size.md`.
