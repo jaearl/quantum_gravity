@@ -5107,6 +5107,15 @@
   ],
   "published": "2019-06-11"
  },
+ "1906.05225": {
+  "title": "AdS and the Swampland",
+  "authors": [
+   "Dieter Lust",
+   "Eran Palti",
+   "Cumrun Vafa"
+  ],
+  "published": "2019-06-12"
+ },
  "1906.09583": {
   "title": "Spectral Noncommutative Geometry, Standard Model and all that",
   "authors": [
@@ -9149,6 +9158,14 @@
   ],
   "published": "2022-07-01"
  },
+ "2207.00606": {
+  "title": "Holographic solar systems and hydrogen atoms: non-relativistic physics in AdS and its CFT dual",
+  "authors": [
+   "Henry Maxfield",
+   "Zahra Zahraee"
+  ],
+  "published": "2022-07-01"
+ },
  "2207.03307": {
   "title": "Towards effective actions for the continuum limit of spin foams",
   "authors": [
@@ -9306,6 +9323,14 @@
    "Cong Zhang"
   ],
   "published": "2022-10-05"
+ },
+ "2210.12147": {
+  "title": "Lorentzian inversion in non-relativistic and classical limits",
+  "authors": [
+   "Henry Maxfield",
+   "Zahra Zahraee"
+  ],
+  "published": "2022-10-21"
  },
  "2210.16072": {
   "title": "Form Factors in Asymptotically Safe Quantum Gravity",
@@ -19356,6 +19381,14 @@
    "Carlos F. Sopuerta"
   ],
   "published": "2026-11-24"
+ },
+ "2612.17554": {
+  "title": "A bulk Hamiltonian approach to the analytic conformal bootstrap",
+  "authors": [
+   "R Loganayagam",
+   "Avi Wadhwa"
+  ],
+  "published": "2026-12-10"
  },
  "astro-ph/0209274": {
   "title": "Everpresent Lambda",

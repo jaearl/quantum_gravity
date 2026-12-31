@@ -1966,6 +1966,11 @@
    "label": "The gravitino term needs off-shell data: the 1/r³ weight of a massless field is (120c + 90b)/(45π), and on-shell anomaly tables do not fix it",
    "kind": "file"
   },
+  "file:problems/newton-41/partial/holographic-dimension-target.md": {
+   "path": "problems/newton-41/partial/holographic-dimension-target.md",
+   "label": "The 41/(10π) term as an operator dimension in a holographic CFT",
+   "kind": "file"
+  },
   "file:problems/newton-41/partial/invariant-observable-coefficient.md": {
    "path": "problems/newton-41/partial/invariant-observable-coefficient.md",
    "label": "Without an S-matrix: an invariant metric observable gives 41/(10π) from graviton loops, and 31/(60π) in total around a quantum point source",
@@ -5570,6 +5575,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:1906.05225": {
+   "label": "Lüst, Palti & Vafa 2019, \"AdS and the Swampland\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1906.09583": {
    "label": "Devastato, Kurkov & Lizzi 2019, \"Spectral Noncommutative Geometry, Standard Model and all that\"",
    "kind": "paper",
@@ -6260,6 +6270,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:2207.00606": {
+   "label": "Maxfield & Zahraee 2022, \"Holographic solar systems and hydrogen atoms: non-relativistic physics in AdS and its CFT dual\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:2207.00696": {
    "label": "",
    "kind": "paper",
@@ -6331,9 +6346,9 @@
    "opened": true
   },
   "paper:2210.12147": {
-   "label": "",
+   "label": "Maxfield & Zahraee 2022, \"Lorentzian inversion in non-relativistic and classical limits\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:2210.16072": {
    "label": "Knorr, Ripken & Saueressig 2022, \"Form Factors in Asymptotically Safe Quantum Gravity\"",
@@ -7436,6 +7451,11 @@
   },
   "paper:2611.33359": {
    "label": "Mena Marugán, Mínguez-Sánchez & Sopuerta 2026, \"Hamiltonian approach to isospectrality in nonrotating black holes\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:2612.17554": {
+   "label": "Loganayagam & Wadhwa 2026, \"A bulk Hamiltonian approach to the analytic conformal bootstrap\"",
    "kind": "paper",
    "opened": true
   },
@@ -29184,6 +29204,41 @@
   },
   {
    "from": "file:problems/newton-41/partial/gravitino-term-needs-off-shell-data.md",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
+  },
+  {
+   "from": "file:problems/newton-41/partial/holographic-dimension-target.md",
+   "rel": "cites",
+   "to": "paper:1906.05225"
+  },
+  {
+   "from": "file:problems/newton-41/partial/holographic-dimension-target.md",
+   "rel": "cites",
+   "to": "paper:2207.00606"
+  },
+  {
+   "from": "file:problems/newton-41/partial/holographic-dimension-target.md",
+   "rel": "cites",
+   "to": "paper:2210.12147"
+  },
+  {
+   "from": "file:problems/newton-41/partial/holographic-dimension-target.md",
+   "rel": "cites",
+   "to": "paper:2612.17554"
+  },
+  {
+   "from": "file:problems/newton-41/partial/holographic-dimension-target.md",
+   "rel": "cites",
+   "to": "paper:hep-th/0211072"
+  },
+  {
+   "from": "file:problems/newton-41/partial/holographic-dimension-target.md",
+   "rel": "refers",
+   "to": "cell:string-theory/newton-quantum-correction"
+  },
+  {
+   "from": "file:problems/newton-41/partial/holographic-dimension-target.md",
    "rel": "uses",
    "to": "number:newton-quantum-coefficient"
   },
