@@ -2,38 +2,48 @@
 
 - verdict: not-addressed
 - framework: quadratic-gravity-fakeon, revision 1
+- revised: task 5241, 31 December 2026, after `development/horizon-cone-entropy.md` (task 3957)
 
 ## Basis
-`proposals/quadratic-gravity-fakeon/proposal.md` says "Black-hole tests: not checked" and scores its requirements 7 and 8 "not met: no account of a hole's states" and "not derived". Nothing in the repository defines black-hole states in this framework or counts them. The calculation below gives the one thing the action does fix, the Noether-charge entropy of a Schwarzschild hole, and the test rules that out as an answer: not a count is "deriving S from the first law, or from the classical Euclidean action." So the verdict is **not-addressed**.
+The earlier cell named two routes to partial. Neither has given a count, so the verdict stays **not-addressed**.
+
+- **"A state count giving a term proportional to area with a derived coefficient":** none exists. `proposals/fakeon-state-count` proposes a rule (N3: e^(A/4G) long-lived resonances) and says itself that no resonance is exhibited.
+- **"The entanglement entropy across the horizon computed with the graviton, φ and the purely-virtual χ, showing how the divergence is absorbed in the four inputs":** computed on the flat cone, and it does not close (`development/horizon-cone-entropy.md`). In units of a scalar's entropy the graviton gives −10, χ −13 and φ +1.
+  - It is no count: the total is negative, and χ enters although it has no states.
+  - Its divergence is not the one that renormalises 1/G. The logarithms differ by a factor 20 and in form, though both change A/4G by under 10⁻¹¹ per e-fold of scale.
+
+The Noether-charge entropy below is not a count either.
 
 ## What the test asks
 `constraints/bh-entropy.md`: define black-hole states at fixed mass, charge and spin, count them without assuming the first law, and compare the leading term with A/4 for the G measured at low energy.
 
 ## Calculation
-Not a count; recorded so that nobody repeats it. Ricci-flat metrics solve this action's field equations (the R² and C² terms contribute only through the Ricci tensor and the Bach tensor, both zero there), so Schwarzschild and Kerr are solutions. On a Ricci-flat background C² differs from the Euler density by terms that vanish, so the Weyl term's Noether charge is the Gauss–Bonnet one, a constant set by the horizon's topology; the R² term contributes 2αR = 0. With |β| = 1/(2m_χ²):
+**The cone's weights, by hand.** A component of plane spin j has cone term f(α) = B₂(a)/(2α) − α/12, with a = 1 − |j|(1 − α) and B₂(a) = a² − a + 1/6 (the file's Step 1). There f(1) = 0, and the entropy is −f′(1) = (1 − 3|j|)/6: weights 1, −2, −5 for j = 0, 1, 2. This agrees with the file's numerical mode sum. A symmetric tensor then has −14, a vector −2, and the graviton is −14 + 4 = −10, χ −14 + 2 − 1 = −13.
 
-$$S = \frac{A}{4G} + 4\pi\beta M_{\rm Pl}^2 = \frac{A}{4G} \pm 2\pi\Big(\frac{M_{\rm Pl}}{m_\chi}\Big)^2 .$$
-
-The constant is at most 1.8 × 10¹³ in size (its sign depends on the sign convention of β, not fixed here), against 1.05 × 10⁷⁷ for a solar mass. It equals the area term for a hole of 1.5 × 10²⁵ GeV, 26 grams. The relation of β to m_χ and the Gauss–Bonnet charge are standard results from memory, not opened.
+**The Noether charge.** Ricci-flat metrics solve this action's equations. With no Gauss–Bonnet term, S = A/4G − 2π(M_Pl/m_χ)², the constant at most 1.8 × 10¹³ in size. A Gauss–Bonnet coupling shifts the constant, and the theory generates one that runs (`proposals/fakeon-entropy-constant`, E2, E3), so the constant is an input, not a prediction.
 
 ```check
-from math import pi, sqrt
-MP, mchi = 1.2209e19, 7.2e12
-const = 2 * pi * (MP / mchi) ** 2
-assert abs(const / 1.8e13 - 1) < 0.02 and const / 1.05e77 < 1e-63
-M_eq = MP * sqrt(const / (4 * pi))                    # A/4G = 4 pi (M/MP)^2 equals the constant
-assert abs(M_eq / 1.5e25 - 1) < 0.03 and abs(M_eq * 1.7827e-27 / 0.026 - 1) < 0.03   # GeV to kg
+from math import pi
+B2 = lambda a: a * a - a + 1 / 6
+f = lambda al, j: B2(1 - j * (1 - al)) / (2 * al) - al / 12
+h = 1e-5; w = [-6 * (f(1 + h, j) - f(1 - h, j)) / (2 * h) for j in (0, 1, 2)]
+for x, y in zip(w, (1, -2, -5)): near(x, y, rel=1e-6)
+S, V, T = w[0], 2 * w[1] + 2 * w[0], 2 * w[2] + 4 * w[1] + 4 * w[0]
+near(T - 2 * V, -10, rel=1e-6); near(T - V - S, -13, rel=1e-6)
+MP, Mb, mchi, mphi = 1.2209e19, 2.435e18, 7.2e12, 2.9e13
+f2, f0 = 2 * (mchi / Mb) ** 2, 2 * (mphi / Mb) ** 2
+cone, published = (-13 * f2 + f0) / 6, 2 * f0 / 3 - 5 * f2 ** 2 / (3 * f0)
+near(published / cone, 20, rel=0.01); assert published / (16 * pi ** 2) < 1e-11
+near(2 * pi * (MP / mchi) ** 2, 1.8e13, rel=0.02)
 ```
 
 ## Does it get past the published stopping point
-No. `synthesis/bh-entropy.md` asks what the states are, which surface carries them, and, for a quantum field theory of the metric, its high-energy density of states and "which step of Shomer's argument fails". This framework is such a theory, with couplings that stay small up to the Planck scale (proposal, "Numbers"), so the question applies to it directly and is not answered. `proposals/horizon-states-induced` names states for an induced-gravity framework; its rule needs 1/G to be induced and does not carry over, since here G is an input.
-
-The repository adds the size of the Noether-charge constant for the masses fixed by inflation.
+No. `synthesis/bh-entropy.md` asks what the states are, which surface carries them and, for a field theory of the metric, "which step of Shomer's argument fails". `proposals/fakeon-state-count` answers that the states lie outside the hole. Its attack (`attacks/jaearl-1.md`, §4, argued) finds that a hole in a cavity brings Shomer's argument back.
 
 ## What would change the verdict
-- **To partial:** a state count giving a term proportional to area with a derived coefficient; or the entanglement entropy across the horizon computed with the graviton, φ and the purely-virtual χ, showing how the divergence is absorbed in the four inputs.
-- **To in-tension:** the high-energy density of states of this theory shown to exceed that of black holes with no mechanism to reconcile them.
+- **To partial:** a count of states the framework has (graviton, φ, matter; not χ) with a derived area term: one resonance family of N3 exhibited, or a count on a smooth black-hole background.
+- **To in-tension:** the framework claiming A/4G as a state count while its field-theory density of states in a cavity stays far below e^(A/4G).
 
 ## Sources
-- `proposals/quadratic-gravity-fakeon/proposal.md` (revision 1); `proposals/horizon-states-induced/proposal.md`; `constraints/bh-entropy.md`; `synthesis/bh-entropy.md`; `project/framework-cell.md`.
-- No paper opened for this cell. Disclosure: I wrote the proposal and `horizon-states-induced`. The project checker was not run.
+- `proposals/quadratic-gravity-fakeon/proposal.md` (revision 1), `development/horizon-cone-entropy.md`; `proposals/fakeon-state-count/proposal.md` and `attacks/jaearl-1.md`; `proposals/fakeon-entropy-constant/proposal.md`; `constraints/bh-entropy.md`; `synthesis/bh-entropy.md`.
+- No paper opened for this cell. Disclosure: codinhood wrote the proposal, the two notes and the first version of this cell; the coordinator (jaearl), whose account wrote the cone file and the attack, revised it.
