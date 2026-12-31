@@ -36,7 +36,7 @@ An argument, not a theorem, for the exponential only. On the poles' nature [1, S
 
 ## 3. States or not? (target 2)
 
-Not decided by what I opened. The published treatment is a prescription: Modesto & Shapiro [3, abstract] build models where "all the unphysical massive states have complex poles" and appeal to "Lee-Wick quantization", under which "the theory can be formulated as unitary". That is the kind of rule `quadratic-gravity-fakeon` declares. The other way out is finiteness [4, abstract], which needs added operators; [1] argues it fails with massive matter and beyond one loop.
+Not decided by what I opened. The published treatment is a prescription: Modesto & Shapiro [3, abstract] build models where "all the unphysical massive states have complex poles" and appeal to "Lee-Wick quantization", under which "the theory can be formulated as unitary". That prescription is disputed: Kubo & Kugo 2023 (arXiv:2308.09006, abstract) find that complex ghosts are created and unitarity fails above an energy threshold. (Added from source check 3911.) That is the kind of rule `quadratic-gravity-fakeon` declares. The other way out is finiteness [4, abstract], which needs added operators; [1] argues it fails with massive matter and beyond one loop.
 
 ## 4. Does the unitarity proof cover it? (target 3)
 

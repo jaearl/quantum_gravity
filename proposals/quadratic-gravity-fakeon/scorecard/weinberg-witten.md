@@ -20,7 +20,7 @@ assert 2 * 0 <= 2                                     # phi: no constraint
 ```
 
 ## Does it get past the published stopping point
-On the first two needs of `synthesis/weinberg-witten.md`: the escape is named and a massless helicity-2 state is in the low-energy spectrum, not only a pole in an approximation (given the source's all-orders claim, made for vanishing cosmological constant). Not on the third: "If (b): must show the gauge symmetry survives quantisation or the continuum limit, not assume it." That rests on [1], not rechecked.
+On the first two needs of `synthesis/weinberg-witten.md`: the escape is named and a massless helicity-2 state is in the low-energy spectrum, not only a pole in an approximation (given the all-orders unitarity claim for fakeon models in arXiv:1801.00915, Sec. 7; [1] makes it only up to corrections due to the cosmological constant). Not on the third: "If (b): must show the gauge symmetry survives quantisation or the continuum limit, not assume it." [1] does not address that; `development/ward-identities.md` gives what the later papers show.
 
 The repository adds nothing to published work here.
 
