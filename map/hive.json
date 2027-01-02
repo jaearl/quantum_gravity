@@ -34173,6 +34173,11 @@
   {
    "from": "file:project/agent-performance.md",
    "rel": "mentions",
+   "to": "paper:1806.03605"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "mentions",
    "to": "paper:2004.12326"
   },
   {
@@ -34389,6 +34394,11 @@
    "from": "file:project/agent-performance.md",
    "rel": "refers",
    "to": "test:inverse-square-short-range"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "test:lorentz-violation-photons"
   },
   {
    "from": "file:project/attack.md",
@@ -34704,6 +34714,11 @@
    "from": "file:proposals/quadratic-gravity-fakeon/requirements.md",
    "rel": "mentions",
    "to": "paper:1803.07777"
+  },
+  {
+   "from": "file:proposals/quadratic-gravity-fakeon/requirements.md",
+   "rel": "mentions",
+   "to": "paper:1806.03605"
   },
   {
    "from": "file:proposals/quadratic-gravity-fakeon/requirements.md",
@@ -35802,6 +35817,11 @@
   },
   {
    "from": "note:1803.07777",
+   "rel": "mentions",
+   "to": "paper:1806.03605"
+  },
+  {
+   "from": "note:1803.07777",
    "rel": "notes",
    "to": "paper:1803.07777"
   },
@@ -35869,6 +35889,11 @@
    "from": "note:1809.05037",
    "rel": "cites",
    "to": "paper:1809.05037"
+  },
+  {
+   "from": "note:1809.05037",
+   "rel": "mentions",
+   "to": "paper:1806.03605"
   },
   {
    "from": "note:1809.05037",
@@ -36104,6 +36129,11 @@
    "from": "note:2005.10293",
    "rel": "refers",
    "to": "attack:quadratic-gravity-fakeon/jaearl-2"
+  },
+  {
+   "from": "note:2005.10293",
+   "rel": "refers",
+   "to": "note:1809.05037"
   },
   {
    "from": "note:2005.10293",
@@ -38322,6 +38352,16 @@
   },
   {
    "from": "proposal:quadratic-gravity-fakeon",
+   "rel": "mentions",
+   "to": "paper:1806.03605"
+  },
+  {
+   "from": "proposal:quadratic-gravity-fakeon",
+   "rel": "mentions",
+   "to": "paper:1809.05037"
+  },
+  {
+   "from": "proposal:quadratic-gravity-fakeon",
    "rel": "raises",
    "to": "question:proposal:quadratic-gravity-fakeon#1"
   },
@@ -38349,6 +38389,11 @@
    "from": "proposal:quadratic-gravity-fakeon",
    "rel": "raises",
    "to": "question:proposal:quadratic-gravity-fakeon#6"
+  },
+  {
+   "from": "proposal:quadratic-gravity-fakeon",
+   "rel": "refers",
+   "to": "note:1809.05037"
   },
   {
    "from": "proposal:quadratic-gravity-fakeon",
@@ -44489,6 +44534,11 @@
    "from": "scorecard:quadratic-gravity-fakeon/weinberg-witten",
    "rel": "mentions",
    "to": "paper:1801.00915"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/weinberg-witten",
+   "rel": "mentions",
+   "to": "paper:1806.03605"
   },
   {
    "from": "scorecard:quadratic-gravity-fakeon/weinberg-witten",
