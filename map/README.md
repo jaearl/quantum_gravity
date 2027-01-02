@@ -13,7 +13,7 @@ python scripts/trace.py proposals/zero-action-gravity/proposal.md
 python scripts/trace.py number:zag-metric-loop-g
 ```
 
-Counts: 8 approach, 53 attack, 144 cell, 73 development, 179 file, 85 note, 13 number, 1085 paper, 31 proposal, 7 qg, 607 question, 11 requirement, 71 scorecard, 19 synthesis, 19 test; 6118 links.
+Counts: 8 approach, 53 attack, 144 cell, 73 development, 179 file, 90 note, 13 number, 1089 paper, 31 proposal, 7 qg, 607 question, 11 requirement, 71 scorecard, 19 synthesis, 19 test; 6148 links.
 
 ## Numbers
 
@@ -59,9 +59,9 @@ Papers by the number of files that cite them. A challenge to one of these reache
 | arXiv:2606.21522, Eichhorn 2026, "Asymptotically safe quantum gravity and its phenomenology -- a review" | 13 | `sources/notes/2606.21522.md` |
 | arXiv:hep-th/0211072, Bjerrum-Bohr, Donoghue & Holstein 2003, "Quantum Gravitational Corrections to the Nonrelativistic Scattering Potential of Two Masses", Phys. Rev. D 67, 084033 | 13 | `sources/notes/hep-th_0211072.md` |
 | arXiv:0904.0453, Jenkins 2009, "Constraints on emergent gravity" | 12 | `sources/notes/0904.0453.md` |
+| arXiv:1711.08845, Emir Gümrükçüoğlu, Saravani & Sotiriou 2018, "Hořava Gravity after GW170817", Phys. Rev. D 97, 024032 | 12 | `sources/notes/1711.08845.md` |
 | arXiv:1403.1622, Aslanbeigi, Saravani & Sorkin 2014, "Generalized Causal Set d'Alembertians", JHEP 06 (2014) 024 | 11 | `sources/notes/1403.1622.md` |
 | arXiv:1403.4226, Salvio & Strumia 2014, "Agravity", JHEP 06 (2014) 080 | 11 | `sources/notes/1403.4226.md` |
-| arXiv:1711.08845, Emir Gümrükçüoğlu, Saravani & Sotiriou 2018, "Hořava Gravity after GW170817", Phys. Rev. D 97, 024032 | 11 | `sources/notes/1711.08845.md` |
 | arXiv:1911.02967, Donoghue 2020, "A Critique of the Asymptotic Safety Program", Frontiers in Physics 8, 56 | 11 | `sources/notes/1911.02967.md` |
 
 ## Frameworks

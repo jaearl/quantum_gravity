@@ -1578,6 +1578,14 @@
   ],
   "published": "2012-05-15"
  },
+ "1205.3583": {
+  "title": "Running boundary actions, Asymptotic Safety, and black hole thermodynamics",
+  "authors": [
+   "D. Becker",
+   "M. Reuter"
+  ],
+  "published": "2012-05-16"
+ },
  "1205.4711": {
   "title": "Quantum corrections to broken N = 8 supergravity",
   "authors": [
@@ -3207,6 +3215,22 @@
   ],
   "published": "2016-12-14"
  },
+ "1612.05625": {
+  "title": "Comments on: \"Echoes from the abyss: Evidence for Planck-scale structure at black hole horizons\"",
+  "authors": [
+   "Gregory Ashton",
+   "Ofek Birnholtz",
+   "Miriam Cabero",
+   "Collin Capano",
+   "Thomas Dent",
+   "Badri Krishnan",
+   "Grant David Meadors",
+   "Alex B. Nielsen",
+   "Alex Nitz",
+   "Julian Westerweck"
+  ],
+  "published": "2016-12-16"
+ },
  "1612.06510": {
   "title": "Inconsistency of Minkowski higher-derivative theories",
   "authors": [
@@ -3692,6 +3716,21 @@
   "authors": [
    "Juliusz Doboszewski",
    "Niels Siegbert Linnemann"
+  ],
+  "published": "2017-12-28"
+ },
+ "1712.09966": {
+  "title": "Low significance of evidence for black hole echoes in gravitational wave data",
+  "authors": [
+   "Julian Westerweck",
+   "Alex B. Nielsen",
+   "Ofek Fischer-Birnholtz",
+   "Miriam Cabero",
+   "Collin Capano",
+   "Thomas Dent",
+   "Badri Krishnan",
+   "Grant Meadors",
+   "Alexander H. Nitz"
   ],
   "published": "2017-12-28"
  },
@@ -5013,6 +5052,15 @@
    "Damiano Anselmi"
   ],
   "published": "2018-09-13"
+ },
+ "1809.06192": {
+  "title": "Induced Spatial Geometry from Causal Structure",
+  "authors": [
+   "Astrid Eichhorn",
+   "Sumati Surya",
+   "Fleur Versteegen"
+  ],
+  "published": "2018-09-17"
  },
  "1809.06923": {
   "title": "Cosmological Aspects of Higgs Vacuum Metastability",
@@ -9534,6 +9582,15 @@
    "Jakub Gizbert-Studnicki"
   ],
   "published": "2023-01-15"
+ },
+ "2301.06480": {
+  "title": "Null Geodesics from Ladder Molecules",
+  "authors": [
+   "Anish Bhattacharya",
+   "Abhishek Mathur",
+   "Sumati Surya"
+  ],
+  "published": "2023-01-16"
  },
  "2301.13525": {
   "title": "Higher-order curvature operators in causal set quantum gravity",
@@ -17456,6 +17513,15 @@
    "R. Loll"
   ],
   "published": "2026-04-07"
+ },
+ "2604.24861": {
+  "title": "Hawking radiation with dispersion: reconciling the Bogoliubov and tunneling approaches",
+  "authors": [
+   "Francesco Del Porro",
+   "Stefano Liberati",
+   "Marc Schneider"
+  ],
+  "published": "2026-04-27"
  },
  "2604.25918": {
   "title": "de Sitter in String Theory vs. Gibbons & Hawking",

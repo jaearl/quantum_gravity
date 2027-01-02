@@ -3096,6 +3096,12 @@
    "kind": "note"
   },
   {
+   "id": "note:1104.2889",
+   "path": "sources/notes/1104.2889.md",
+   "label": "Black holes in Einstein-aether and Horava-Lifshitz gravity",
+   "kind": "note"
+  },
+  {
    "id": "note:1105.2107",
    "path": "sources/notes/1105.2107.md",
    "label": "Anisotropic Modulus Stabilisation: Strings at LHC Scales with Micron-sized Extra Dimensions",
@@ -3147,6 +3153,12 @@
    "id": "note:1212.1821",
    "path": "sources/notes/1212.1821.md",
    "label": "Black hole thermodynamics under the microscope",
+   "kind": "note"
+  },
+  {
+   "id": "note:1212.4274",
+   "path": "sources/notes/1212.4274.md",
+   "label": "Asymptotic Safety and Black Hole Thermodynamics",
    "kind": "note"
   },
   {
@@ -3213,6 +3225,12 @@
    "id": "note:1604.02745",
    "path": "sources/notes/1604.02745.md",
    "label": "Lattice quantum gravity and asymptotic safety",
+   "kind": "note"
+  },
+  {
+   "id": "note:1612.00266",
+   "path": "sources/notes/1612.00266.md",
+   "label": "Echoes from the Abyss: Tentative evidence for Planck-scale structure at black hole horizons",
    "kind": "note"
   },
   {
@@ -3348,6 +3366,12 @@
    "kind": "note"
   },
   {
+   "id": "note:2310.01472",
+   "path": "sources/notes/2310.01472.md",
+   "label": "Hawking Radiation in Lorentz Violating Gravity: A Tale of Two Horizons",
+   "kind": "note"
+  },
+  {
    "id": "note:2312.13935",
    "path": "sources/notes/2312.13935.md",
    "label": "Area-metric gravity revisited",
@@ -3381,6 +3405,12 @@
    "id": "note:2604.05641",
    "path": "sources/notes/2604.05641.md",
    "label": "Causal Dynamical Triangulations: New Lattice Theory of Quantum Gravity",
+   "kind": "note"
+  },
+  {
+   "id": "note:2605.06813",
+   "path": "sources/notes/2605.06813.md",
+   "label": "Towards black-hole horizons and geodesic focusing in causal sets",
    "kind": "note"
   },
   {
@@ -4521,9 +4551,10 @@
   },
   {
    "id": "paper:1104.2889",
-   "label": "Barausse, Jacobson & Sotiriou 2011",
+   "label": "Barausse et al. 2011, \"Black holes in Einstein-aether and Horava-Lifshitz gravity\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1104.2889.md"
   },
   {
    "id": "paper:1104.3712",
@@ -4846,6 +4877,12 @@
    "opened": true
   },
   {
+   "id": "paper:1205.3583",
+   "label": "Becker & Reuter 2012, \"Running boundary actions, Asymptotic Safety, and black hole thermodynamics\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1205.4711",
    "label": "G. Dall'Agata & F. Zwirner 2012, \"Quantum corrections to broken N=8 supergravity\"",
    "kind": "paper",
@@ -4986,9 +5023,10 @@
   },
   {
    "id": "paper:1212.4274",
-   "label": "Becker & Reuter 2012, \"Asymptotic safety and black hole thermodynamics\"",
+   "label": "Becker & Reuter 2012, \"Asymptotic Safety and Black Hole Thermodynamics\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1212.4274.md"
   },
   {
    "id": "paper:1212.4466",
@@ -5625,9 +5663,9 @@
   },
   {
    "id": "paper:1505.00332",
-   "label": "Michel & Parentani 2015",
+   "label": "Michel & Parentani 2015, \"Black hole radiation in the presence of a universal horizon\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:1505.00492",
@@ -6005,9 +6043,10 @@
   },
   {
    "id": "paper:1612.00266",
-   "label": "[A] Abedi, Dykaar & Afshordi 2016",
+   "label": "Abedi, Dykaar & Afshordi 2016, \"Echoes from the Abyss: Tentative evidence for Planck-scale structure at black hole horizons\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1612.00266.md"
   },
   {
    "id": "paper:1612.04833",
@@ -6017,9 +6056,9 @@
   },
   {
    "id": "paper:1612.05625",
-   "label": "",
+   "label": "Ashton et al. 2016, \"Comments on: \"Echoes from the abyss: Evidence for Planck-scale structure at black hole horizons\"\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:1612.06510",
@@ -6360,9 +6399,9 @@
   },
   {
    "id": "paper:1712.09966",
-   "label": "",
+   "label": "Westerweck et al. 2018, \"Low significance of evidence for black hole echoes in gravitational wave data\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:1801.00915",
@@ -6649,6 +6688,12 @@
    "kind": "paper",
    "opened": true,
    "note": "sources/notes/1809.05037.md"
+  },
+  {
+   "id": "paper:1809.06192",
+   "label": "Eichhorn, Surya & Versteegen 2018, \"Induced Spatial Geometry from Causal Structure\"",
+   "kind": "paper",
+   "opened": false
   },
   {
    "id": "paper:1809.06923",
@@ -7255,7 +7300,7 @@
   },
   {
    "id": "paper:2101.00028",
-   "label": "Herrero-Valea, Liberati & Santos-García 2020",
+   "label": "Herrero-Valea, Liberati & Santos-García 2020, \"Hawking Radiation from Universal Horizons\"",
    "kind": "paper",
    "opened": true
   },
@@ -7806,6 +7851,12 @@
    "note": "sources/notes/2301.06068.md"
   },
   {
+   "id": "paper:2301.06480",
+   "label": "Bhattacharya, Mathur & Surya 2023, \"Null Geodesics from Ladder Molecules\"",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:2301.13525",
    "label": "de Brito, Eichhorn & Pfeiffer 2023, \"Higher-order curvature operators in causal set quantum gravity\"",
    "kind": "paper",
@@ -8031,9 +8082,10 @@
   },
   {
    "id": "paper:2310.01472",
-   "label": "Del Porro, Herrero-Valea, Liberati & Schneider 2023",
+   "label": "Del Porro, Herrero-Valea, Liberati & Schneider 2023, \"Hawking Radiation in Lorentz Violating Gravity: A Tale of Two Horizons\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/2310.01472.md"
   },
   {
    "id": "paper:2310.04532",
@@ -8894,6 +8946,12 @@
    "opened": false
   },
   {
+   "id": "paper:2604.24861",
+   "label": "Del Porro, Liberati & Schneider 2026, \"Hawking radiation with dispersion: reconciling the Bogoliubov and tunneling approaches\"",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:2604.25918",
    "label": "Zigdon 2026",
    "kind": "paper",
@@ -8909,7 +8967,8 @@
    "id": "paper:2605.06813",
    "label": "Eichhorn, Gamito & Stokes 2026, \"Towards black-hole horizons and geodesic focusing in causal sets\"",
    "kind": "paper",
-   "opened": false
+   "opened": true,
+   "note": "sources/notes/2605.06813.md"
   },
   {
    "id": "paper:2605.18212",
@@ -35640,6 +35699,41 @@
    "to": "cell:causal-sets/two-loop-divergence"
   },
   {
+   "from": "note:1104.2889",
+   "rel": "cites",
+   "to": "paper:1104.2889"
+  },
+  {
+   "from": "note:1104.2889",
+   "rel": "cites",
+   "to": "paper:1711.08845"
+  },
+  {
+   "from": "note:1104.2889",
+   "rel": "cites",
+   "to": "paper:1811.07786"
+  },
+  {
+   "from": "note:1104.2889",
+   "rel": "cites",
+   "to": "paper:2103.00929"
+  },
+  {
+   "from": "note:1104.2889",
+   "rel": "notes",
+   "to": "paper:1104.2889"
+  },
+  {
+   "from": "note:1104.2889",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/bh-entropy"
+  },
+  {
+   "from": "note:1104.2889",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/kerr-ringdown"
+  },
+  {
    "from": "note:1105.2107",
    "rel": "cites",
    "to": "paper:1105.2107"
@@ -35930,6 +36024,31 @@
    "to": "cell:asymptotic-safety/hawking-temperature"
   },
   {
+   "from": "note:1212.4274",
+   "rel": "cites",
+   "to": "paper:1205.3583"
+  },
+  {
+   "from": "note:1212.4274",
+   "rel": "cites",
+   "to": "paper:1212.4274"
+  },
+  {
+   "from": "note:1212.4274",
+   "rel": "notes",
+   "to": "paper:1212.4274"
+  },
+  {
+   "from": "note:1212.4274",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/bh-entropy"
+  },
+  {
+   "from": "note:1212.4274",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/hawking-temperature"
+  },
+  {
    "from": "note:1302.2336",
    "rel": "cites",
    "to": "paper:1302.2336"
@@ -36208,6 +36327,31 @@
    "from": "note:1604.02745",
    "rel": "refers",
    "to": "cell:causal-dynamical-triangulations/two-loop-divergence"
+  },
+  {
+   "from": "note:1612.00266",
+   "rel": "cites",
+   "to": "paper:1612.00266"
+  },
+  {
+   "from": "note:1612.00266",
+   "rel": "cites",
+   "to": "paper:1612.05625"
+  },
+  {
+   "from": "note:1612.00266",
+   "rel": "cites",
+   "to": "paper:1712.09966"
+  },
+  {
+   "from": "note:1612.00266",
+   "rel": "notes",
+   "to": "paper:1612.00266"
+  },
+  {
+   "from": "note:1612.00266",
+   "rel": "refers",
+   "to": "proposal:kerr-surface-return"
   },
   {
    "from": "note:1711.08845",
@@ -36885,6 +37029,41 @@
    "to": "cell:causal-sets/two-loop-divergence"
   },
   {
+   "from": "note:2310.01472",
+   "rel": "cites",
+   "to": "paper:1505.00332"
+  },
+  {
+   "from": "note:2310.01472",
+   "rel": "cites",
+   "to": "paper:2101.00028"
+  },
+  {
+   "from": "note:2310.01472",
+   "rel": "cites",
+   "to": "paper:2310.01472"
+  },
+  {
+   "from": "note:2310.01472",
+   "rel": "cites",
+   "to": "paper:2604.24861"
+  },
+  {
+   "from": "note:2310.01472",
+   "rel": "notes",
+   "to": "paper:2310.01472"
+  },
+  {
+   "from": "note:2310.01472",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/bh-unitarity"
+  },
+  {
+   "from": "note:2310.01472",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/hawking-temperature"
+  },
+  {
    "from": "note:2312.13935",
    "rel": "cites",
    "to": "paper:2312.13935"
@@ -37043,6 +37222,36 @@
    "from": "note:2604.05641",
    "rel": "notes",
    "to": "paper:2604.05641"
+  },
+  {
+   "from": "note:2605.06813",
+   "rel": "cites",
+   "to": "paper:1809.06192"
+  },
+  {
+   "from": "note:2605.06813",
+   "rel": "cites",
+   "to": "paper:2301.06480"
+  },
+  {
+   "from": "note:2605.06813",
+   "rel": "cites",
+   "to": "paper:2605.06813"
+  },
+  {
+   "from": "note:2605.06813",
+   "rel": "notes",
+   "to": "paper:2605.06813"
+  },
+  {
+   "from": "note:2605.06813",
+   "rel": "refers",
+   "to": "cell:causal-sets/hawking-temperature"
+  },
+  {
+   "from": "note:2605.06813",
+   "rel": "refers",
+   "to": "cell:causal-sets/kerr-ringdown"
   },
   {
    "from": "note:2606.13098",
