@@ -3546,6 +3546,12 @@
    "kind": "note"
   },
   {
+   "id": "note:1907.03091",
+   "path": "sources/notes/1907.03091.md",
+   "label": "Analytical model for gravitational-wave echoes from spinning remnants",
+   "kind": "note"
+  },
+  {
    "id": "note:1908.05603",
    "path": "sources/notes/1908.05603.md",
    "label": "A tale of two exponentiations in ${\\cal N}=8$ supergravity",
@@ -7361,9 +7367,10 @@
   },
   {
    "id": "paper:1907.03091",
-   "label": "[M] Maggio, Testa, Bhagwat & Pani 2019",
+   "label": "Maggio et al. 2019, \"Analytical model for gravitational-wave echoes from spinning remnants\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1907.03091.md"
   },
   {
    "id": "paper:1907.05958",
@@ -38524,6 +38531,31 @@
    "from": "note:1907.00993",
    "rel": "refers",
    "to": "proposal:higgs-coupling-content"
+  },
+  {
+   "from": "note:1907.03091",
+   "rel": "cites",
+   "to": "paper:1907.03091"
+  },
+  {
+   "from": "note:1907.03091",
+   "rel": "notes",
+   "to": "paper:1907.03091"
+  },
+  {
+   "from": "note:1907.03091",
+   "rel": "refers",
+   "to": "attack:kerr-surface-return/jaearl-1"
+  },
+  {
+   "from": "note:1907.03091",
+   "rel": "refers",
+   "to": "attack:kerr-surface-return/jaearl-2"
+  },
+  {
+   "from": "note:1907.03091",
+   "rel": "refers",
+   "to": "proposal:kerr-surface-return"
   },
   {
    "from": "note:1908.05603",
