@@ -14,3 +14,6 @@ first_submission,submission,task,author,path,picked,outcome,date,quotes_read
 1861,2573,4492,jaearl,sources/notes/0909.1038.md,yes,waiting,2027-01-02,
 2483,2617,5154,jaearl,sources/notes/1505.00332.md,yes,waiting,2027-01-02,
 2525,2631,5041,jaearl,sources/notes/1904.05363.md,yes,waiting,2027-01-02,
+1911,2665,4692,jaearl,sources/notes/1810.04694.md,no,,2027-01-02,"l.56 is the title of source 2, matched on arXiv"
+2508,2664,5036,jaearl,sources/notes/1307.3536.md,no,,2027-01-02,"l.75 is the title of source 3, matched on arXiv"
+1916,2666,4695,jaearl,sources/notes/2002.00834.md,yes,waiting,2027-01-02,

@@ -5,7 +5,7 @@
 ## Basis
 I found no calculation of the quantum term of the Newtonian potential, the q² ln(−q²) piece, in supergravity.
 
-**The nearest calculation.** [1] computes one-loop scattering of two half-BPS black holes in N = 8 supergravity. Its result (Eq. 3.37) keeps terms up to order t⁰ and lists a log(−t)/t term, and no 1/√(−t) term. It contrasts this with general relativity (Eq. 3.39), which has a triangle contribution. The vanishing triangle makes the classical correction, and the perihelion precession at that order, zero. The entry's quantum term comes from the log(−t) at order t⁰, which the paper's expansion does not give. So the number can't be read off from it.
+**The nearest calculation.** [1] computes one-loop scattering of two half-BPS black holes in N = 8 supergravity. Its result (Eq. 3.37) keeps terms up to order t⁰ and lists a log(−t)/t term, and no 1/√(−t) term. It contrasts this with general relativity (Eq. 3.39), which has a triangle contribution. The vanishing triangle removes the 1/√(−t) term, and with it the perihelion precession at that order (Eqs. 4.11, 4.36); the post-Newtonian Hamiltonian itself is not zero. The entry's quantum term comes from the log(−t) at order t⁰, which the paper's expansion does not give. So the number can't be read off from it.
 
 **Related amplitudes.** [2] and [3] study high-energy and eikonal behaviour of supergravity amplitudes. Their abstracts concern exponentiation and subleading eikonals, not the potential between slow masses.
 

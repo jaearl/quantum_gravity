@@ -4,7 +4,7 @@ Target: `higgs-coupling-content`. **Verdict: weakened. Outcome: needs a stated c
 
 ## 1. The self-coupling is fixed by assumption 1
 
-Assumption 1 makes the Standard Model the whole content, so λ_h at high scales is computed, not chosen. Buttazzo et al. [1, Eq. 61, the λ line] give λ(M_Pl) = −0.0143 − 0.0066 (M_t/GeV − 173.34) + 0.0029 (M_h/GeV − 125.15), and absolute stability needs M_t < 171.53 ± 0.42 GeV [1, Eq. 66]. The LHC combination is 172.52 ± 0.33 GeV [2, abstract]. So λ(M_Pl) = −0.0087, and λ > 0 is 1.9σ away by Eq. 66 (check block). Setting Eq. 61 itself to zero gives M_t = 171.17 GeV at its α₃ = 0.1184, 2.5σ away; the two differ by 0.4 GeV. Row by row:
+Assumption 1 makes the Standard Model the whole content, so λ_h at high scales is computed, not chosen. Buttazzo et al. [1, Eq. 61, the λ line] give λ(M_Pl) = −0.0143 − 0.0066 (M_t/GeV − 173.34) + 0.0029 (M_h/GeV − 125.15), and absolute stability needs M_t < 171.53 ± 0.42 GeV [1, Eq. 66]. The LHC combination is 172.52 ± 0.33 GeV [2, abstract]. So λ(M_Pl) = −0.0087 (this leaves out the line's α₃ term, +0.0018 (α₃(M_Z) − 0.1184)/0.0007; at α₃ = 0.1180 it gives −0.0098, which strengthens the point), and λ > 0 is 1.9σ away by Eq. 66 (check block). Setting Eq. 61 itself to zero gives M_t = 171.17 GeV at its α₃ = 0.1184, 2.5σ away; the two differ by 0.4 GeV. Row by row:
 
 - **λ_h = 0.13.** The electroweak-scale value, not reached at 10¹⁷ GeV for any allowed top mass.
 - **λ_h = 0.01.** [1]'s formula needs M_t = 169.7 GeV, more than 8 experimental errors low.
