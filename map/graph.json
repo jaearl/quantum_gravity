@@ -2921,6 +2921,11 @@
    "label": "Cancellation of Conformal and Chiral Anomalies in $N \\geq 5$ supergravities",
    "kind": "note"
   },
+  "note:1701.06087": {
+   "path": "sources/notes/1701.06087.md",
+   "label": "Hořava Gravity at a Lifshitz Point: A Progress Report",
+   "kind": "note"
+  },
   "note:1704.00261": {
    "path": "sources/notes/1704.00261.md",
    "label": "Quantum Corrections to Schwarzschild Black Hole",
@@ -5508,9 +5513,10 @@
    "opened": true
   },
   "paper:1701.06087": {
-   "label": "Wang 2017",
+   "label": "Wang 2017, \"Hořava Gravity at a Lifshitz Point: A Progress Report\"",
    "kind": "paper",
-   "opened": false
+   "opened": true,
+   "note": "sources/notes/1701.06087.md"
   },
   "paper:1701.06473": {
    "label": "Hardwick, Vennin, Byrnes, Torrado & Wands 2017, \"The stochastic spectator\"",
@@ -35479,6 +35485,36 @@
    "from": "note:1612.08978",
    "rel": "refers",
    "to": "proposal:log-neutral-spectrum"
+  },
+  {
+   "from": "note:1701.06087",
+   "rel": "cites",
+   "to": "paper:1701.06087"
+  },
+  {
+   "from": "note:1701.06087",
+   "rel": "notes",
+   "to": "paper:1701.06087"
+  },
+  {
+   "from": "note:1701.06087",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/entropy-bounds"
+  },
+  {
+   "from": "note:1701.06087",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/gw-speed"
+  },
+  {
+   "from": "note:1701.06087",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/newton-quantum-correction"
+  },
+  {
+   "from": "note:1701.06087",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/weinberg-witten"
   },
   {
    "from": "note:1704.00261",
