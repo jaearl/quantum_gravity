@@ -315,7 +315,8 @@ def build() -> dict[Path, str]:
     sources = load_sources()
     checked = load_checked()
     parts = ["# Sources", "", NOTE, "",
-             f"Every arXiv paper cited in a Sources section: {len(sources)} papers. Before checking a citation, look here: "
+             f"Every arXiv paper cited in the Sources section of a library entry, survey cell, proposal or attack: {len(sources)} papers. "
+             "Development files and problem partials are not listed; `python scripts/trace.py <arXiv id>` finds those. Before checking a citation, look here: "
              "the paper may already have been opened. \"Opened by its citers\" is the furthest any citing file says it went. "
              "\"Checked on review\" lists reviewers' own checks, kept by hand in [checked.csv](checked.csv); add a row when you verify a paper. "
              "A reading note (in [notes/](notes/), guide `project/paper-note.md`) sets out what a paper establishes, "

@@ -24,3 +24,4 @@ partial 5, consistent 8, contested 4, not-addressed 1.
 | [tensor-modes](tensor-modes.md) | partial | Inflation driven by the R² term is natural here, and gives small r. |
 | [kerr-ringdown](kerr-ringdown.md) | consistent | Nobody was found computing the entry's target, the 220 tensor mode of a spinning 60–70 solar-mass remnant, from asymptotic safety. |
 | [cosmological-constant](cosmological-constant.md) | consistent | The measured value can be accommodated but is not predicted. |
+| gravitational-entanglement | open |  |

@@ -5,7 +5,7 @@
 - by: codinhood
 
 ## Claim
-Hashimoto, Iizuka & Matsuo [1] is the published island calculation for a four-dimensional flat-space Schwarzschild hole with no bath. Its footnote 16 gives a Page time of 0.43 of the lifetime and compares it with Page's "∼ 1/2" [2]. I put its formulas into Page's variables. The ratio of the radiation's entropy gain to the hole's entropy loss, which Page calls β, comes out as
+Hashimoto, Iizuka & Matsuo [1] is the published island calculation for a four-dimensional flat-space Schwarzschild hole with no bath. Its footnote 16 gives a Page time of 0.43 of the lifetime and compares it with Page's "∼ 1/2" [2]; [2] itself gives 0.5381 (Eq. 9) and calls the half-entropy description inaccurate unless β = 1. I put its formulas into Page's variables. The ratio of the radiation's entropy gain to the hole's entropy loss, which Page calls β, comes out as
 
 β = 1/(192πα),
 

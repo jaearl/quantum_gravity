@@ -23,7 +23,7 @@ Check: c(1) = −41/10. For ρ = 1 + ε, δc = (7 − 43/15) ε = (62/15) ε ≈
 
 **Is ρ = 1 shown at k = 0 anywhere?** Not that I found.
 - Eichhorn, Labus, Pawlowski & Reichert [3] compute exactly these two couplings, G(3,0) and G(1,2), for scalar–gravity. They find "remarkable quantitative agreement in the scaling regime of the UV fixed point" [3, abstract], but: "We do not compute the explicit STIs that relate them" [3, Sec. II A]; "Effective universality is necessarily broken at a finite cutoff scale ... It may hold at k→0" [3, Sec. IV]. Away from the fixed point their beta functions differ at order G²: coefficients 3.4 and 2.7 [3, Eq. 28]. Nothing is computed at k = 0.
-- Becker & Reuter [4]: in a bi-metric Einstein–Hilbert truncation only "a subset of RG trajectories" restores split symmetry at k = 0 [4, abstract]; it is selected by a condition imposed at k = 0 [4, Sec. 5.3].
+- Becker & Reuter [4]: in a bi-metric Einstein–Hilbert truncation only "a subset of RG trajectories" restores split symmetry at k = 0 [4, abstract]; it is selected by a condition imposed at k = 0 [4, Secs. 5.3, 5.4].
 
 So equality of the couplings at k = 0 is either imposed or left open, never an output.
 

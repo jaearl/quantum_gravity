@@ -31,7 +31,7 @@ or 6.3 × 10⁻¹⁸ eV if the bound is applied at k_low. `hidden-scalars.md` ha
 ## Conventions
 
 - ħ = c = 1; M_P = 2.435 × 10¹⁸ GeV; A = (H_I/2π)²; H_I constant.
-- N_x: e-folds of inflation before today's horizon scale k₀ = a₀H₀ = 2.25 × 10⁻⁴ Mpc⁻¹ left. N_bg(k) = N_x + ln(k/k₀). k_mid = 0.05 and k_low = 0.002 Mpc⁻¹ (Planck's choices, from memory).
+- N_x: e-folds of inflation before today's horizon scale k₀ = a₀H₀ = 2.25 × 10⁻⁴ Mpc⁻¹ left. N_bg(k) = N_x + ln(k/k₀). k_mid = 0.05 and k_low = 0.002 Mpc⁻¹ (Planck's choices [2, Sec. 9.1]).
 - Ω_c h² = 0.120, ln(10¹⁰A_s) = 3.044 [2]; β_iso = P_S/(P_R + P_S) < 0.038, so P_S < 8.3 × 10⁻¹¹.
 - g_* in steps: 3.36 (3.91 for entropy) below 0.5 MeV, 10.75 to 150 MeV, 61.75 above.
 - H_I = 4.7 × 10¹³ GeV is r = 0.036 by H_I = πM_P(A_s r/2)^½.
@@ -46,7 +46,7 @@ or 6.3 × 10⁻¹⁸ eV if the bound is applied at k_low. `hidden-scalars.md` ha
 
 **Step 4: isocurvature (derived).** The hidden density is ½m² Σ_i (φ̄_i + δφ_i)², so S = 2f Σ φ̄_i δφ_i/D_tot with D_tot = n A N_tot on average. The δφ_i are independent with power A, and Σφ̄_i² = n A N_bg on average: P_S = 4f² N_bg/(n N_tot²) = 4f₁² N_bg/n. The term quadratic in δφ adds a constant of order one to N_bg (not computed); for the least history that is a 20 per cent matter.
 
-**Step 5: the bound.** [2, Eq. 89]: "β_iso(k_mid) < 0.038" at 95 % CL (TT,TE,EE+lowE+lensing) for n_II = 1 uncorrelated cold-dark-matter isocurvature. Then f₁ < (n × 8.3 × 10⁻¹¹/(4N_bg))^½ = 1.64 × 10⁻⁵ for N_bg = 5.4, and 2.58 × 10⁻⁵ for N_bg = 2.2 (k_low, where the data are most sensitive [2, Sec. 9.4.1]). [2] gives n_II = 1 − 2ε + 2η_ss; here η_ss = m²/(3H²) and 2ε = r/8 < 0.005.
+**Step 5: the bound.** [2, Eq. 89]: "β_iso(k_mid) < 0.038" at 95 % CL (TT,TE,EE+lowE+lensing) for n_II = 1 uncorrelated cold-dark-matter isocurvature. Then f₁ < (n × 8.3 × 10⁻¹¹/(4N_bg))^½ = 1.64 × 10⁻⁵ for N_bg = 5.4, and 2.58 × 10⁻⁵ for N_bg = 2.2 (k_low; the bound comes from large angular scales, the case being "particularly insensitive to any ℓ ≳ 30 data" [2, Sec. 9.4.1]). [2] gives n_II = 1 − 2ε + 2η_ss; here η_ss = m²/(3H²) and 2ε = r/8 < 0.005.
 
 **Step 6: scatter.** Σφ̄_i²/(A N_bg) follows χ² with 70 degrees of freedom: 48.8 to 95.0 (central 95 %). m at the bound scales as the inverse.
 

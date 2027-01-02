@@ -11,10 +11,10 @@ With the per-state numbers in hand the target can be stated for other emitted co
 
 ## Derived in the sources
 - **The emission constants.** [1, Eq. 1]: photons and gravitons give $\alpha\equiv-M^{2}\frac{dM}{dt}\approx 0.000\,037\,474.$ [1, Eq. 5] has γ ≡ 1/(3α) ≈ 8895.
-- **Entropy rates.** [1, Sec. 1]: "the rate of entropy emission in photons is approximately $0.001\,268\,4/M$ and in gravitons is about $0.000\,130\,0/M$".
+- **Entropy rates.** [1, introduction, before Eq. 2]: "the rate of entropy emission in photons is approximately $0.001\,268\,4/M$ and in gravitons is about $0.000\,130\,0/M$".
 - **β by spin**, which [1] quotes from Page's 1976 paper: "$s=1$ particles increase it by a factor of 1.5003, $s=2$ particles by 1.3481", with 1.6391 for spin 1/2, and for the 1976 set of light species the mix "gives 1.6233 times as much entropy in radiation as the entropy decrease of the hole".
 - **Why β > 1.** [1], same quotation: "There is still some entropy produced by the partial scattering off the gravitational potential barrier surrounding the hole".
-- **When a massive species can be dropped.** [1, Sec. 1]: "one can neglect the radiation from a black hole into particles of mass $m$ if (using Planck units) $8\pi<m/T=8\pi mM$".
+- **When a massive species can be dropped.** [1, introduction, before Eq. 1]: "one can neglect the radiation from a black hole into particles of mass $m$ if (using Planck units) $8\pi<m/T=8\pi mM$".
 
 ## Computed here
 Method (units 2M = 1; my own script, reproduced below). For each spin s and angular momentum the radial equation is ψ″ + (ω² − V)ψ = 0 in the tortoise coordinate, with V = f[l(l+1)/r² + (1 − s²)/r³] for s = 0, 1, 2 (f = 1 − 1/r) and V = W² + dW/dr\*, W = κ√f/r, κ = j + 1/2, for s = 1/2. Starting from a purely ingoing wave at the horizon, the transmission Γ(ω) is read off far away. Per helicity state, with x = ω/T = 4πω and n = Γ/(eˣ ∓ 1):
@@ -129,4 +129,4 @@ def rates(s, ls):
 - An island calculation with greybody factors for each row; `islands-paper-beta-two.md` shows the published four-dimensional one corresponds to β = 2, outside the range found here.
 
 ## Sources
-1. Page 2013, "Time Dependence of Hawking Radiation Entropy", JCAP 09 (2013) 028, arXiv:1301.4995. Sec. 1 (Eqs. 1, 3–11 and the quotation from the 1976 paper). **Opened** (ar5iv text). Page's 1976 papers themselves: **not opened.**
+1. Page 2013, "Time Dependence of Hawking Radiation Entropy", JCAP 09 (2013) 028, arXiv:1301.4995. Introduction and the text after it, unnumbered (Eqs. 1, 3–11 and the quotation from the 1976 paper). **Opened** (ar5iv text). Page's 1976 papers themselves: **not opened.**

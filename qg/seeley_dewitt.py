@@ -26,7 +26,7 @@ values are those of the operator. STATISTICS gives the weight of each operator i
 action relative to a real scalar (+1 for the scalar and for the vector with its ghosts, -1 for a Dirac
 fermion, whose action is -(1/2) ln det of the squared operator).
 
-Vassilevich's Table 1 gives the same a_4 as (Eq. 4.35)
+Vassilevich's Table 1 gives a_4 in the form of Eq. 4.35,
     a_4(x) = (1 / 2880 pi^2) [a C^2 + b (Ric^2 - R^2/3) + c box R + d R^2],
 with rows (a, b, c, d): spin 0 (1, 1, 30 xi - 6, 90 (xi - 1/6)^2), spin 1/2 (-7/2, -11, 6, 0),
 spin 1 (-13, 62, 18, 0). table_row reproduces a, b and d from Eq. 4.28. For the box R column Eq. 4.28 with

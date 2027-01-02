@@ -44,13 +44,13 @@ with every term of one sign, so "f₂ is always asymptotically free" [1]. For th
 
 $$A_{\mathcal R} = \frac{m_\phi^2N^2}{3\pi M_{\rm Pl}^2},\qquad r = \frac{24\,m_\chi^2}{N^2(m_\phi^2 + 2m_\chi^2)},\qquad n_T = -\frac{r}{8},$$
 
-and the purely-virtual rule is consistent on the inflating background only if m_χ > m_φ/4 [3, Eq. 4.9]. Hence 4/3 < N²r < 12 [3, Eq. 7.5].
+and the purely-virtual rule is consistent on the inflating background only if m_χ > m_φ/4 [3, Eq. 4.9]. Hence 4/3 < N²r < 12 [3, Eq. 7.5]. That is the condition [3] adopts. If the scalar mode's squared mass must be positive at every k, [3, Eq. 4.15] gives m_χ ≥ 0.312 m_φ instead, which raises the lower edge to N²r ≥ 1.96 (source check 3595).
 
 **Numbers for this framework** (my arithmetic, in the check block). With A_ℛ = 2.1 × 10⁻⁹ and N = 60:
 - m_φ = 2.9 × 10¹³ GeV; m_χ > 7.2 × 10¹² GeV.
 - f₂² > 1.7 × 10⁻¹¹ and f₀² = 2.8 × 10⁻¹⁰: the gravitational couplings are tiny. Between m_χ and M_Pl, f₂² changes by a fraction below 10⁻¹⁰.
 - r between 3.7 × 10⁻⁴ and 3.3 × 10⁻³ (5.3 × 10⁻⁴ to 4.8 × 10⁻³ at N = 50); n_T between −4.2 × 10⁻⁴ and −4.6 × 10⁻⁵.
-- The Yukawa range 1/m_χ is below 2.8 × 10⁻²⁹ m, and the time over which the purely-virtual rule gives up microcausality (as [3] cites from its refs. 28, 30, not opened) is below 9 × 10⁻³⁸ s.
+- The Yukawa range 1/m_χ is below 2.8 × 10⁻²⁹ m, and the time over which the purely-virtual rule gives up microcausality is of order 1/m_χ in flat space, below 9 × 10⁻³⁸ s. Published support: Anselmi 2018 (arXiv:1809.05037, Eq. 3.7; `sources/notes/1809.05037.md`) gives min(1/m, 2/|Γ|), which is 1/m_χ here. The earlier Anselmi & Piva 2018 (arXiv:1806.03605, Secs. 1 and 7) gives 1/|Γ_χ| instead, about 1.1 × 10⁻²⁵ s at the lower mass bound, some 10¹² times longer. [3]'s text gives no microcausality time and cites refs. 28 and 30 (not opened) only for the fakeon Green function and classical projection. Its one time scale for the fakeon's nonlocal part is 1/(H n_χ) = 4/√(16m_χ² − m_φ²) (Sec. 4.1, after Eq. 4.9), which grows without bound as m_χ → m_φ/4 (finding 7148, jaearl; checked in the TeX by the coordinator).
 
 ```check
 from math import pi, sqrt, log
@@ -108,7 +108,7 @@ Against `zero-action-gravity`: requirements 9 and 11 move from "not met"; 1 and 
 - From `zero-action-gravity`: the metric has an action, there is no cutoff, and G is an input.
 
 ## What it predicts
-1. **r between 4/(3N²) and 12/N²**, with n_T = −r/8 [3]: 3.7 × 10⁻⁴ to 3.3 × 10⁻³ at N = 60. General relativity with the R² term alone gives the top value; `zero-action-gravity`'s Higgs option gives no tensor modes at a detectable level.
+1. **r between 4/(3N²) and 12/N²**, with n_T = −r/8 [3]: 3.7 × 10⁻⁴ to 3.3 × 10⁻³ at N = 60 (from 5.4 × 10⁻⁴ under [3]'s stricter Eq. 4.15). General relativity with the R² term alone gives the top value; `zero-action-gravity`'s Higgs option gives no tensor modes at a detectable level.
 2. m_χ > 7.2 × 10¹² GeV; no new particle below 10¹³ GeV from gravity.
 3. No departure from the inverse-square law above 10⁻²⁸ m.
 
@@ -124,7 +124,7 @@ Against `zero-action-gravity`: requirements 9 and 11 move from "not met"; 1 and 
 Derived here: the numbers in the check block. From sources: the rule, renormalisability, the running, the inflationary formulas and bound. Argued: the requirement table. Assumed: 1 to 4 above.
 
 ## Review notes (coordinator, on filing)
-1. Filed from submission 884 as written. I checked arXiv:2005.10293 on ar5iv: Eq. 1.1 as quoted; the abstract gives m_χ > m_φ/4, "4/3<N²r<12" at leading order in N, and says r ≃ −8n_T is unaffected by the Weyl term. The Eq. 7.3 formulas for A_ℛ, r and n_T match a summary of Sec. 7, not a verbatim reading. The equation numbers 4.9, 7.3 and 7.5 are not confirmed verbatim. That paper also gives a stronger optional bound, m_χ ≥ 0.312 m_φ (Eq. 4.15, per the same summary), which would narrow the window's lower end. The scalar amplitude 2.1 × 10⁻⁹ and r < 0.036 are the author's figures from memory; the second matches `constraints/tensor-modes.md`.
+1. Filed from submission 884 as written. I checked arXiv:2005.10293 on ar5iv: Eq. 1.1 as quoted; the abstract gives m_χ > m_φ/4, "4/3<N²r<12" at leading order in N, and says r ≃ −8n_T is unaffected by the Weyl term. The Eq. 7.3 formulas for A_ℛ, r and n_T match a summary of Sec. 7, not a verbatim reading. Equations 4.9, 7.3, 7.5 and 4.15 were later confirmed in the full TeX (finding 7148, from the reading note of task 5043; the coordinator checked Eqs. 4.9 and 4.15). [3] calls Eq. 4.9 "a necessary condition for the fakeon projection in the inflationary scenario" and leaves the case where it fails to "a separate analysis" (Sec. 8), so kill condition 1's lower edge rests on that choice. That paper also gives a stronger optional bound, m_χ ≥ 0.312 m_φ (Eq. 4.15), which would narrow the window's lower end. The scalar amplitude 2.1 × 10⁻⁹ and r < 0.036 are the author's figures from memory; the second matches `constraints/tensor-modes.md`.
 
 ## Sources
 1. Salvio & Strumia 2014, "Agravity", arXiv:1403.4226. **Opened** in part (ar5iv): abstract, introduction, Eq. 5 and the text after it, Eq. 34.

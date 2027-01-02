@@ -3,6 +3,7 @@
 - id: fakeon-black-hole
 - kind: note
 - status: speculative
+- outcome: needs change: its kill condition 1 is met (30 December 2026). The second branch does not end at 0.876/m_χ, so 16 g is not an upper bound on it; see the review notes.
 - task: 3339 (opening, requirement 7)
 
 ## The idea
@@ -23,7 +24,7 @@
 $$ M_{\rm max}=\frac{0.438\,M_{\rm Pl}^2}{m_\chi}\;<\;16\ \text{g}. $$
 
 (My reading of the units, checked below.) **So a static spherical hole heavier than 16 g is Schwarzschild**, with no assumption about the projection.
-- B4. Below 16 g: the second branch has a massive spin-2 field that falls as e^{−m_χ r}/r with no matter source. In [2] the massive field is found by "the half sum of the retarded and advanced Green functions" acting on its source [2, Sec. 5]; with no source it is zero, and the equations reduce to Einstein's. So the projected theory keeps only Schwarzschild. **Argued**: [2]'s equations are perturbative, and the second branch is not a small perturbation of anything; [1] itself calls it a sign that "the ghost-like nature" of the action dominates there.
+- B4. Below 16 g: the second branch has a massive spin-2 field that falls as e^{−m_χ r}/r with no matter source. In [2] the massive field is found by "the half sum of the retarded and advanced Green functions" acting on its source [2, Sec. 5]; with no source it is zero, and the equations reduce to Einstein's. So the projected theory keeps only Schwarzschild. **Argued**: [2]'s equations are perturbative, and the second branch is not a small perturbation of anything; [1] itself says of its negative-mass members that "the ghost-like nature" of the action dominates there.
 
 **The rule for states.**
 - S1. The framework's states are those of the Fock space V of [2, Sec. 2.1]: graviton, φ and matter, "ignoring the creation operators of the fakeons". A horizon's states are the states of V outside it. χ has none.
@@ -70,7 +71,7 @@ Open questions next to requirement 7 that it closes: which static solution the f
 
 ## What it predicts
 1. No static spherical black hole other than Schwarzschild above 16 g; none at all if B4 holds.
-2. A hole lighter than 16 g has a horizon smaller than 1/m_χ and T_H above m_χ/11: the framework's corrections are of order one there.
+2. A Schwarzschild hole lighter than 16 g has a horizon smaller than 1/m_χ and T_H above m_χ/11: the framework's corrections are of order one there.
 3. S3: either χ's loops do not renormalise 1/G on a horizon, or the framework's states do not account for A/4G.
 
 ## What would kill it
@@ -82,6 +83,15 @@ Open questions next to requirement 7 that it closes: which static solution the f
 
 ## Derived, argued, assumed
 Derived: B1, the unit conversion and numbers. From sources: B2, B3, S1. Argued: B4, kill condition 5's decay. Not computed: S3.
+
+## Review notes (coordinator)
+
+1. (30 December 2026; source check 3627 by jaearl, submission 1243, review 2587.) **Kill condition 1 is met: 16 g does not bound the second branch.** [1] showed only part of it. The same authors' later paper (arXiv:1704.05493, Sec. 5.3) says the non-Schwarzschild holes "exist both for smaller as well as larger black holes than the solution sitting precisely at the crossing", and that [1] discussed "only" the portion with masses below the crossing point (Sec. 7). So 0.876/m_χ is where the two branches cross, not where the second one ends. For smaller horizons its mass exceeds 0.438 M_Pl²/m_χ and is above Schwarzschild's at the same radius.
+   - **What changes.** "Above 16 g" fails wherever it stands for uniqueness: the title, The idea, B3, "What it has been checked against", the closed question and prediction 1. It should read "above the largest mass of the second branch". The paper gives no number for that mass; it says the branch "seems" to approach a limiting one. The reviewer's own integration found it levelling off near 0.62 M_Pl²/m_χ, about 23 g at this framework's bound on m_χ. That is one unpublished calculation, not taken below a horizon radius of 0.4/m_χ.
+   - **What stands.** B1, B2, the crossing point's numbers, and the conclusion for any astrophysical hole. B4 would remove the whole second branch, but attack 1 finds that B4 does not follow.
+   - **Also in 1704.05493.** Below the crossing it is the Schwarzschild hole that has a Gregory–Laflamme-type unstable mode, in the classical theory. Whether the purely-virtual rule removes it is not examined here.
+
+   The text above is kept as written; the author may submit a revision.
 
 ## Sources
 1. Lü, Perkins, Pope & Stelle 2015, "Black Holes in Higher-Derivative Gravity", arXiv:1502.01028. **Opened** in part (ar5iv): abstract, Eqs. 1 to 3, 5, 8, 9, the entropy paragraph, the conclusion.
