@@ -1286,6 +1286,11 @@
    "label": "The horizon threshold at second order in Gm: it moves down from 1.904 to about 1.45, for entire-form-factor-gravity",
    "kind": "development"
   },
+  "development:entire-form-factor-gravity/short-range-torque": {
+   "path": "proposals/entire-form-factor-gravity/development/short-range-torque.md",
+   "label": "The lower bound on M from the 52 μm torsion balance, with the torque computed, for entire-form-factor-gravity",
+   "kind": "development"
+  },
   "development:entire-form-factor-gravity/temperature-first-law": {
    "path": "proposals/entire-form-factor-gravity/development/temperature-first-law.md",
    "label": "Temperature and first law for a hole with GmM ≫ 1 in the effective-source metric, for entire-form-factor-gravity",
@@ -22655,6 +22660,51 @@
    "from": "development:entire-form-factor-gravity/horizon-threshold-second-order",
    "rel": "refers",
    "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/short-range-torque",
+   "rel": "bears-on",
+   "to": "scorecard:entire-form-factor-gravity/inverse-square-short-range"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/short-range-torque",
+   "rel": "bears-on",
+   "to": "test:inverse-square-short-range"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/short-range-torque",
+   "rel": "bears-on",
+   "to": "test:newton-quantum-correction"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/short-range-torque",
+   "rel": "cites",
+   "to": "paper:1604.01989"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/short-range-torque",
+   "rel": "cites",
+   "to": "paper:2002.11761"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/short-range-torque",
+   "rel": "of",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/short-range-torque",
+   "rel": "refers",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/short-range-torque",
+   "rel": "refers",
+   "to": "test:inverse-square-short-range"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/short-range-torque",
+   "rel": "uses",
+   "to": "number:short-range-lambda"
   },
   {
    "from": "development:entire-form-factor-gravity/temperature-first-law",
