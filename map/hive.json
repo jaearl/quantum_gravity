@@ -3096,6 +3096,12 @@
    "kind": "note"
   },
   {
+   "id": "note:1105.2107",
+   "path": "sources/notes/1105.2107.md",
+   "label": "Anisotropic Modulus Stabilisation: Strings at LHC Scales with Micron-sized Extra Dimensions",
+   "kind": "note"
+  },
+  {
    "id": "note:1106.0080",
    "path": "sources/notes/1106.0080.md",
    "label": "Logarithmic Corrections to N=4 and N=8 Black Hole Entropy: A One Loop Test of Quantum Gravity",
@@ -4529,7 +4535,8 @@
    "id": "paper:1105.2107",
    "label": "M. Cicoli, C. P. Burgess & F. Quevedo 2011, \"Anisotropic modulus stabilisation: strings at LHC scales with micron-sized extra dimensions\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1105.2107.md"
   },
   {
    "id": "paper:1105.5149",
@@ -35572,6 +35579,26 @@
    "from": "note:1103.6272",
    "rel": "refers",
    "to": "cell:causal-sets/two-loop-divergence"
+  },
+  {
+   "from": "note:1105.2107",
+   "rel": "cites",
+   "to": "paper:1105.2107"
+  },
+  {
+   "from": "note:1105.2107",
+   "rel": "notes",
+   "to": "paper:1105.2107"
+  },
+  {
+   "from": "note:1105.2107",
+   "rel": "refers",
+   "to": "cell:string-theory/equivalence-principle"
+  },
+  {
+   "from": "note:1105.2107",
+   "rel": "refers",
+   "to": "cell:string-theory/inverse-square-short-range"
   },
   {
    "from": "note:1106.0080",
