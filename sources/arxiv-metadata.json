@@ -839,6 +839,15 @@
   ],
   "published": "2010-02-17"
  },
+ "1002.3805": {
+  "title": "String theory dualities and supergravity divergences",
+  "authors": [
+   "Michael B. Green",
+   "Jorge G. Russo",
+   "Pierre Vanhove"
+  ],
+  "published": "2010-02-19"
+ },
  "1002.3966": {
   "title": "Why all these prejudices against a constant?",
   "authors": [
@@ -2623,6 +2632,13 @@
   ],
   "published": "2015-02-03"
  },
+ "1502.03377": {
+  "title": "$D^6 R^4$ amplitudes in various dimensions",
+  "authors": [
+   "Boris Pioline"
+  ],
+  "published": "2015-02-11"
+ },
  "1502.03758": {
   "title": "Newton constant, contact terms and entropy",
   "authors": [
@@ -2929,6 +2945,15 @@
   ],
   "published": "2015-10-23"
  },
+ "1510.08672": {
+  "title": "Exploring the new phase transition of CDT",
+  "authors": [
+   "D. N. Coumbe",
+   "J. Gizbert-Studnicki",
+   "J. Jurkiewicz"
+  ],
+  "published": "2015-10-29"
+ },
  "1510.08766": {
   "title": "Observational Exclusion of a Consistent Quantum Cosmology Scenario",
   "authors": [
@@ -3116,6 +3141,13 @@
    "Niayesh Afshordi"
   ],
   "published": "2016-04-08"
+ },
+ "1604.02667": {
+  "title": "Non--analytic terms from nested divergences in maximal supergravity",
+  "authors": [
+   "Anirban Basu"
+  ],
+  "published": "2016-04-10"
  },
  "1604.02745": {
   "title": "Lattice Quantum Gravity and Asymptotic Safety",
@@ -5146,6 +5178,13 @@
   ],
   "published": "2018-10-18"
  },
+ "1810.11343": {
+  "title": "String theory integrands and supergravity divergences",
+  "authors": [
+   "Boris Pioline"
+  ],
+  "published": "2018-10-26"
+ },
  "1811.07786": {
   "title": "Constraints on Hořava gravity from binary black hole observations",
   "authors": [
@@ -6583,6 +6622,17 @@
    "Sanjit Shashi"
   ],
   "published": "2021-07-07"
+ },
+ "2107.08009": {
+  "title": "One-loop matrix elements of effective superstring interactions: $α'$-expanding loop integrands",
+  "authors": [
+   "Alex Edison",
+   "Max Guillen",
+   "Henrik Johansson",
+   "Oliver Schlotterer",
+   "Fei Teng"
+  ],
+  "published": "2021-07-16"
  },
  "2107.08485": {
   "title": "One-loop corrections to the spectral action",
@@ -10741,6 +10791,14 @@
   ],
   "published": "2024-07-23"
  },
+ "2407.17583": {
+  "title": "God of the Gaps: Random matrix models and the black hole spectral gap",
+  "authors": [
+   "Clifford V. Johnson",
+   "Mykhaylo Usatyuk"
+  ],
+  "published": "2024-07-24"
+ },
  "2407.20760": {
   "title": "Quasinormal modes of rapidly rotating Einstein-Gauss-Bonnet-dilaton black holes",
   "authors": [
@@ -10876,6 +10934,14 @@
    "Yen Chin Ong"
   ],
   "published": "2024-11-30"
+ },
+ "2412.03697": {
+  "title": "The spectrum of near-BPS Kerr-Newman black holes and the ABJM mass gap",
+  "authors": [
+   "Matthew Heydeman",
+   "Chiara Toldo"
+  ],
+  "published": "2024-12-04"
  },
  "2412.07807": {
   "title": "Black Hole Information, Replica Wormholes, and Macroscopic Entanglement",
@@ -11683,6 +11749,15 @@
    "Erick I. Duque"
   ],
   "published": "2025-04-16"
+ },
+ "2504.21077": {
+  "title": "The evaporation of black holes in supergravity",
+  "authors": [
+   "Guanda Lin",
+   "Luca V. Iliesiu",
+   "Mykhaylo Usatyuk"
+  ],
+  "published": "2025-04-29"
  },
  "2504.21460": {
   "title": "Scalar quasinormal modes, Lyapunov exponents and radii of null geodesics of rotating regular black holes",
@@ -17621,6 +17696,24 @@
   ],
   "published": "2026-04-07"
  },
+ "2604.09400": {
+  "title": "Space- vs Time-dependence in taming the infrared instability of projectable Hořava Gravity",
+  "authors": [
+   "Shinji Mukohyama",
+   "Jury Radkovski",
+   "Sergey Sibiryakov"
+  ],
+  "published": "2026-04-10"
+ },
+ "2604.24834": {
+  "title": "Revisiting near-extremal and near-BPS black holes in AdS3 supergravity",
+  "authors": [
+   "Adam Bac",
+   "Alejandra Castro",
+   "Diksha Jain"
+  ],
+  "published": "2026-04-27"
+ },
  "2604.24861": {
   "title": "Hawking radiation with dispersion: reconciling the Bogoliubov and tunneling approaches",
   "authors": [
@@ -17687,6 +17780,15 @@
    "Lorenzo Casarin"
   ],
   "published": "2026-05-31"
+ },
+ "2606.07868": {
+  "title": "Non-uniqueness of boundary-value problems in Renormalization Group flows",
+  "authors": [
+   "Astrid Eichhorn",
+   "Zois Gyftopoulos",
+   "Aaron Held"
+  ],
+  "published": "2026-06-05"
  },
  "2606.13098": {
   "title": "The Graviton Propagator in Asymptotically Safe Gravity with Non-Local Form Factors",
