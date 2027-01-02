@@ -32975,6 +32975,11 @@
   {
    "from": "file:project/agent-performance.md",
    "rel": "refers",
+   "to": "cell:causal-sets/newton-quantum-correction"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
    "to": "cell:causal-sets/one-loop-gravity"
   },
   {
@@ -38756,6 +38761,11 @@
    "from": "proposal:frg-two-loop-log",
    "rel": "cites",
    "to": "paper:2602.21285"
+  },
+  {
+   "from": "proposal:frg-two-loop-log",
+   "rel": "mentions",
+   "to": "paper:2002.12374"
   },
   {
    "from": "proposal:frg-two-loop-log",
