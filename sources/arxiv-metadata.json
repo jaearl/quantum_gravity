@@ -339,6 +339,14 @@
   ],
   "published": "2009-02-26"
  },
+ "0903.0355": {
+  "title": "On the Naturalness of Higgs Inflation",
+  "authors": [
+   "J. L. F. Barbon",
+   "J. R. Espinosa"
+  ],
+  "published": "2009-03-02"
+ },
  "0903.1520": {
   "title": "Natural inflation mechanism in asymptotic noncommutative geometry",
   "authors": [
@@ -990,6 +998,16 @@
    "Anzhong Wang"
   ],
   "published": "2010-08-21"
+ },
+ "1008.5157": {
+  "title": "Higgs inflation: consistency and generalisations",
+  "authors": [
+   "F. Bezrukov",
+   "A. Magnin",
+   "M. Shaposhnikov",
+   "S. Sibiryakov"
+  ],
+  "published": "2010-08-30"
  },
  "1009.1643": {
   "title": "E7(7) constraints on counterterms in N=8 supergravity",
@@ -1812,6 +1830,14 @@
    "C. Rahmede"
   ],
   "published": "2013-01-17"
+ },
+ "1301.4504": {
+  "title": "Quantum Computation vs. Firewalls",
+  "authors": [
+   "Daniel Harlow",
+   "Patrick Hayden"
+  ],
+  "published": "2013-01-18"
  },
  "1301.4995": {
   "title": "Time Dependence of Hawking Radiation Entropy",
@@ -2652,6 +2678,16 @@
    "Xiangyu Cao",
    "Karim Noui",
    "Alejandro Perez"
+  ],
+  "published": "2015-04-21"
+ },
+ "1504.05557": {
+  "title": "The Hyperbolic Geometry of Cosmological Attractors",
+  "authors": [
+   "John Joseph M. Carrasco",
+   "Renata Kallosh",
+   "Andrei Linde",
+   "Diederik Roest"
   ],
   "published": "2015-04-21"
  },
@@ -5148,6 +5184,15 @@
   ],
   "published": "2019-03-04"
  },
+ "1903.09624": {
+  "title": "Second Quantization and the Spectral Action",
+  "authors": [
+   "Rui Dong",
+   "Masoud Khalkhali",
+   "Walter D. van Suijlekom"
+  ],
+  "published": "2019-03-22"
+ },
  "1903.11544": {
   "title": "The causal set approach to quantum gravity",
   "authors": [
@@ -5449,6 +5494,26 @@
    "Gabriele Travaglini"
   ],
   "published": "2019-11-22"
+ },
+ "1911.11716": {
+  "title": "A tale of two exponentiations in ${\\cal N}=8$ supergravity at subleading level",
+  "authors": [
+   "Paolo Di Vecchia",
+   "Stephen G. Naculich",
+   "Rodolfo Russo",
+   "Gabriele Veneziano",
+   "Chris D. White"
+  ],
+  "published": "2019-11-26"
+ },
+ "1912.09750": {
+  "title": "Unitarity and information in quantum gravity: a simple example",
+  "authors": [
+   "Lautaro Amadei",
+   "Hongguang Liu",
+   "Alejandro Perez"
+  ],
+  "published": "2019-12-20"
  },
  "1912.13474": {
   "title": "Kerr Black Hole Evaporation and Page Curve",
@@ -9351,6 +9416,15 @@
    "Zahra Zahraee"
   ],
   "published": "2022-07-01"
+ },
+ "2207.01080": {
+  "title": "Spacetime Entanglement Entropy: Covariance and Discreteness",
+  "authors": [
+   "Abhishek Mathur",
+   "Sumati Surya",
+   "Nomaan X"
+  ],
+  "published": "2022-07-03"
  },
  "2207.03307": {
   "title": "Towards effective actions for the continuum limit of spin foams",
