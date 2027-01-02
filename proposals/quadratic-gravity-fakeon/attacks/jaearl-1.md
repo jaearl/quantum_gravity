@@ -19,7 +19,7 @@ So kill condition 6 does not fire, by the source's own claim, **provided** Λ is
 
 ## 2. The one-loop running (target 2): confirmed
 
-[3, Sec. 3], computed with the fakeon rule: Δα = −133/10, and "the fakeon prescription does not affect the renormalization, which coincides with the one of the Euclidean version" [3, Sec. 1]. This is the pure-gravity 133/10 of Salvio & Strumia's f₂ equation, which the proposal quotes; its "not rechecked" can be replaced by this citation. Matter terms were not compared.
+[3, Sec. 3]: Δα = −133/10. It is computed without the fakeon rule (corrected 2 January 2027 from the reading note of task 5034; this line said "with"), because "the fakeon prescription does not affect the renormalization, which coincides with the one of the Euclidean version" [3, Sec. 1]. This is the pure-gravity 133/10 of Salvio & Strumia's f₂ equation, which the proposal quotes; its "not rechecked" can be replaced by this citation. Matter terms were not compared.
 
 ## 3. Published objections (target 3)
 
