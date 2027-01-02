@@ -8,22 +8,23 @@ The framework names no black-hole states (requirements row 7, "not met"), so ste
 
 S/(A/4G) = 1 + α{−4F₁(□)G^t_t + 4F₃(□)f′/r} at the horizon,
 
-with α the note's coupling in front of the quadratic terms. With the framework's choice F₃ = 0 the correction is the Einstein tensor at the horizon, of order e^{−(GmM)²} for the linear solution of the exponential form factor; for the power-law class of revision 2 its size is not computed. **Not addressed**: an entropy from the action, no count.
+with α the note's coupling in front of the quadratic terms. With the framework's choice F₃ = 0 the correction is the Einstein tensor at the horizon. `development/temperature-first-law.md` (Step 3) finds dm/T = d(A/4G)/P(x₊) in an approximate metric; that is an entropy from the first law, which the test excludes. **Not addressed**: no count.
 
 ## What the test asks
 `constraints/bh-entropy.md`: define the hole's states within the theory, count them or derive the entropy without the first law, and compare the leading term with A/4 including the coefficient.
 
 ## Calculation
-None new. Two numbers from accepted files, for orientation:
-- A horizon exists in the linear solution only for m above 0.73 M_Pl²/M (revision 2): 4.1 × 10²¹ kg if M is at 0.047 eV. Lighter objects have no horizon and no entropy of this kind.
-- For a solar mass and M = 0.047 eV, GmM = 3.5 × 10⁸, so the horizon is in the regime where the solution is Schwarzschild to exponential accuracy (exponential form factor) and the Wald entropy is A/4G with F₃ = 0.
+No count. Two numbers, for orientation:
+- **Threshold.** The first horizon is at GmM ≈ 1.0 ± 0.2 (second order, revision 2's form factor; computed in `hawking-temperature.md` here), not the linear 0.73: 5.7 × 10²¹ kg at M = 0.047 eV. Lighter objects have no entropy of this kind.
+- **Size of the Wald term, F₃ = 0.** Step 3's derivation holds for any form factor: S/(A/4G) − 1 = −4[1 − f(Mr₊)]/P, with f the proposal's potential function and P = f − r f′ (derived here). From the proposal's table f(20) = 0.999, so it is of order 4 × 10⁻³ at Mr₊ = 20. It falls faster than any power beyond; a solar mass has GmM = 3.5 × 10⁸.
 
 ```check
 hbarc = 1.97327e-7                                # eV m
 GmM = 1476.6 * 0.047 / hbarc                      # G m / c^2 for the Sun in metres, times M
 assert abs(GmM / 3.5e8 - 1) < 0.01
 MPl_kg, MPl_eV = 2.1764e-8, 1.2209e28
-assert abs(0.73 * MPl_kg * MPl_eV / 0.047 / 4.1e21 - 1) < 0.02
+assert abs(1.009 * MPl_kg * MPl_eV / 0.047 / 5.7e21 - 1) < 0.01
+assert abs(4 * (1 - 0.999) / 4e-3 - 1) < 1e-6
 ```
 
 ## Does it get past the published stopping point
@@ -32,9 +33,9 @@ No. Against `synthesis/bh-entropy.md`, "What the failures share": its point 3 ("
 ## What would change the verdict
 - **To partial:** a state space for the hole in the framework's variables with an entropy proportional to area.
 - **To in-tension:** F₃ ≠ 0 forced by consistency with a coefficient that changes the leading term.
-- **Pending attacks (tasks 3466, 3473, 3475):** 3475 is on `form-factor-horizon-entropy` itself (whether [1]'s Eq. 10 is really wrong and F₃ really free). The formula quoted in the Basis depends on its outcome; the verdict does not, since either way there is no count. 3466 and 3473 do not bear on this cell.
+- **Ruled out as a route:** the first law and the Wald formula, however accurate; neither counts states. The accepted attack on the note (`proposals/form-factor-horizon-entropy/attacks/jaearl.md`) confirms the formula, finds it already published, and finds nothing that fixes F₃.
 
 ## Sources
-- `proposals/entire-form-factor-gravity/proposal.md` (revision 2), `requirements.md`; `proposals/form-factor-horizon-entropy/proposal.md`; `constraints/bh-entropy.md`; `synthesis/bh-entropy.md`; `project/framework-cell.md`.
+- `proposals/entire-form-factor-gravity/proposal.md` (revision 2), `requirements.md`, `development/temperature-first-law.md`, `development/horizon-threshold-second-order.md`; `proposals/form-factor-horizon-entropy/proposal.md`; `constraints/bh-entropy.md`; `synthesis/bh-entropy.md`; `project/framework-cell.md`.
 1. Conroy, Mazumdar & Teimouri 2015, arXiv:1503.05568. **Opened** for the note; not reread.
-- Disclosure: I wrote the proposal and the note. The project checker was not run. Committed by the coordinator from submission 1010 with the peer review's two points applied.
+- First version: codinhood, submission 1010. This revision: jaearl, task 5242; jaearl also wrote the attack and the second-order file.
