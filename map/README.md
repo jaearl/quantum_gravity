@@ -13,7 +13,7 @@ python scripts/trace.py proposals/zero-action-gravity/proposal.md
 python scripts/trace.py number:zag-metric-loop-g
 ```
 
-Counts: 8 approach, 53 attack, 144 cell, 71 development, 178 file, 78 note, 13 number, 1077 paper, 31 proposal, 7 qg, 600 question, 11 requirement, 71 scorecard, 19 synthesis, 19 test; 6035 links.
+Counts: 8 approach, 53 attack, 144 cell, 73 development, 178 file, 78 note, 13 number, 1079 paper, 31 proposal, 7 qg, 607 question, 11 requirement, 71 scorecard, 19 synthesis, 19 test; 6074 links.
 
 ## Numbers
 
@@ -21,7 +21,7 @@ Each number the project relies on in more than one file, from the register `map/
 
 | Number | Value | Status | Source | Stated in |
 |---|---|---|---|---|
-| `double-pulsar-ratio`: Double pulsar orbital decay, observed over predicted | 0.999963 | measurement | `constraints/gr-limit.md` | 2 file(s) |
+| `double-pulsar-ratio`: Double pulsar orbital decay, observed over predicted | 0.999963 | measurement | `constraints/gr-limit.md` | 3 file(s) |
 | `graviton-mass-bound`: Upper bound on the graviton mass from gravitational-wave dispersion | 1.92e-23 eV/c^2 | measurement, 90% credible | `constraints/graviton-mass.md` | 1 file(s) |
 | `gw-speed-window`: Allowed fractional difference between the speeds of gravity and light, GW170817 | 3e-15, 7e-16 | measurement | `constraints/gw-speed.md` | 0 file(s) |
 | `newton-quantum-coefficient`: Coefficient of the one-loop quantum correction to Newton's potential, in units of G hbar/(c^3 r^2) | 41 /(10π) | established calculation | `constraints/newton-quantum-correction.md` | 49 file(s) |
@@ -49,8 +49,8 @@ Papers by the number of files that cite them. A challenge to one of these reache
 | arXiv:1806.03605, `proposals/quadratic-gravity-fakeon/development/ward-real-part.md` (codinhood): the rule as quoted there from Anselmi & Piva | 17 | - |
 | arXiv:1903.11544, Surya 2019, "The causal set approach to quantum gravity", Living Rev. Relativ | 17 | `sources/notes/1903.11544.md` |
 | arXiv:1704.07728, Anselmi 2017, "On the quantum field theory of the gravitational interactions" | 15 | - |
+| arXiv:1809.05037, Anselmi 2018, "Fakeons, microcausality and the classical limit of quantum gravity" | 15 | `sources/notes/1809.05037.md` |
 | arXiv:1301.4995, D. N. Page 2013, "Time Dependence of Hawking Radiation Entropy", JCAP 09 (2013) 028 | 14 | - |
-| arXiv:1809.05037, Anselmi 2018, "Fakeons, microcausality and the classical limit of quantum gravity" | 14 | `sources/notes/1809.05037.md` |
 | arXiv:0704.0777, Green, Ooguri & Schwarz 2007, "Decoupling Supergravity from the Superstring" | 13 | - |
 | arXiv:1002.4618, I. Khavkine, R. Loll & P. Reska, "Coupling a Point-Like Mass to Quantum Gravity with Causal Dynamical Triangulations" | 13 | `sources/notes/1002.4618.md` |
 | arXiv:1701.02422, Bern, Chi, Dixon & Edison 2017, "Two-Loop Renormalization of Quantum Gravity Simplified", Phys. Rev. D 95, 046013 | 13 | - |
@@ -66,8 +66,8 @@ Papers by the number of files that cite them. A challenge to one of these reache
 
 ## Frameworks
 
-- **entire-form-factor-gravity** (speculative): 1 attacks (1 pending); 18 of 18 scorecard cells (10 consistent, 4 not-addressed, 4 partial); 4 development files.
+- **entire-form-factor-gravity** (speculative): 1 attacks (1 pending); 18 of 18 scorecard cells (10 consistent, 4 not-addressed, 4 partial); 5 development files.
 - **fixed-point-standard-model** (speculative): 2 attacks (2 pending); 17 of 18 scorecard cells (11 consistent, 5 not-addressed, 1 partial); 1 development files.
-- **quadratic-gravity-fakeon** (speculative): 2 attacks (2 pending); 18 of 18 scorecard cells (5 consistent, 3 not-addressed, 10 partial); 17 development files.
+- **quadratic-gravity-fakeon** (speculative): 2 attacks (2 pending); 18 of 18 scorecard cells (5 consistent, 3 not-addressed, 10 partial); 18 development files.
 - **zero-action-gravity** (speculative): 7 attacks (4 needs-change, 3 pending); 18 of 18 scorecard cells (6 consistent, 2 not-addressed, 10 partial); 49 development files.
 

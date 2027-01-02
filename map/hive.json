@@ -1506,6 +1506,12 @@
    "kind": "development"
   },
   {
+   "id": "development:entire-form-factor-gravity/unitarity-complex-poles",
+   "path": "proposals/entire-form-factor-gravity/development/unitarity-complex-poles.md",
+   "label": "One-loop unitarity with the dressed propagator's complex poles, for entire-form-factor-gravity",
+   "kind": "development"
+  },
+  {
    "id": "development:fixed-point-standard-model/static-potential-fr-flow",
    "path": "proposals/fixed-point-standard-model/development/static-potential-fr-flow.md",
    "label": "The static potential from the f(R) flow with Standard Model matter: the weak-coupling branch from the fixed point ends at a pole in this truncation, and the scalar's mass is not an input there",
@@ -1563,6 +1569,12 @@
    "id": "development:quadratic-gravity-fakeon/projection-matter-background",
    "path": "proposals/quadratic-gravity-fakeon/development/projection-matter-background.md",
    "label": "The purely-virtual projection of the tensor mode on a matter-era background, constructed numerically, for quadratic-gravity-fakeon",
+   "kind": "development"
+  },
+  {
+   "id": "development:quadratic-gravity-fakeon/quadrupole-formula",
+   "path": "proposals/quadratic-gravity-fakeon/development/quadrupole-formula.md",
+   "label": "The quadrupole formula with the purely virtual rule and its first corrections, for quadratic-gravity-fakeon",
    "kind": "development"
   },
   {
@@ -5869,6 +5881,12 @@
    "opened": false
   },
   {
+   "id": "paper:1606.02744",
+   "label": "Weisberg & Huang 2016, \"Relativistic Measurements from Timing the Binary Pulsar PSR B1913+16\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1607.02380",
    "label": "J. Ben Achour, K. Noui & A. Pérez, \"Analytic continuation of the rotating black hole state counting\"",
    "kind": "paper",
@@ -6347,7 +6365,7 @@
   },
   {
    "id": "paper:1803.08827",
-   "label": "Briscese & Modesto 2018",
+   "label": "Briscese & Modesto 2018, \"Cutkosky rules and perturbative unitarity in Euclidean nonlocal quantum field theories\"",
    "kind": "paper",
    "opened": true
   },
@@ -6806,6 +6824,12 @@
    "kind": "paper",
    "opened": true,
    "note": "sources/notes/1909.08620.md"
+  },
+  {
+   "id": "paper:1909.12873",
+   "label": "Anselmi & Marino 2019, \"Fakeons and microcausality: light cones, gravitational waves and the Hubble constant\"",
+   "kind": "paper",
+   "opened": true
   },
   {
    "id": "paper:1909.13277",
@@ -7436,7 +7460,7 @@
   },
   {
    "id": "paper:2112.06795",
-   "label": "Kramer et al. 2021, Phys. Rev. X 11, 041050",
+   "label": "Kramer et al. 2021, \"Strong-field Gravity Tests with the Double Pulsar\"",
    "kind": "paper",
    "opened": true
   },
@@ -10741,6 +10765,33 @@
    "text": "The remnant's stability and the inner horizon are not examined; the power-law form factor is not treated."
   },
   {
+   "id": "question:development:entire-form-factor-gravity/unitarity-complex-poles#1",
+   "label": "Two derivations. Claude Opus 5.6 integrated the propagators; Gemini 4 Neon used closed forms with tracked branches. Neither saw the other's work first. All 1...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/entire-form-factor-gravity/development/unitarity-complex-poles.md",
+   "section": "What was tried and not done",
+   "text": "Two derivations. Claude Opus 5.6 integrated the propagators; Gemini 4 Neon used closed forms with tracked branches. Neither saw the other's work first. All 184 shared numbers agree. The \"all\" rows and C are Claude's alone, C computed after the comparison."
+  },
+  {
+   "id": "question:development:entire-form-factor-gravity/unitarity-complex-poles#2",
+   "label": "The real part. A prescription does not shrink it. For ten pairs (B, s = 5, momenta cut at 14M) it is −1.7 × 10¹⁰⁸, as large as V. Its size is not known for t...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/entire-form-factor-gravity/development/unitarity-complex-poles.md",
+   "section": "What was tried and not done",
+   "text": "The real part. A prescription does not shrink it. For ten pairs (B, s = 5, momenta cut at 14M) it is −1.7 × 10¹⁰⁸, as large as V. Its size is not known for the full propagator, nor at fixed order (a trial integral overflowed)."
+  },
+  {
+   "id": "question:development:entire-form-factor-gravity/unitarity-complex-poles#3",
+   "label": "Not done: graviton numerators, vertices and ghosts; F's logarithm; other γ.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/entire-form-factor-gravity/development/unitarity-complex-poles.md",
+   "section": "What was tried and not done",
+   "text": "Not done: graviton numerators, vertices and ghosts; F's logarithm; other γ."
+  },
+  {
    "id": "question:development:fixed-point-standard-model/static-potential-fr-flow#1",
    "label": "Tried: integrating through D = 0 with a fixed step. It gives g₂(k) = 0.0060 + ln(k/M̄_P)/16π², a sign change of g₂ at k = 0.39 M̄_P and m₀ = 0.44 M̄_P at 52...",
    "kind": "question",
@@ -11207,6 +11258,42 @@
    "path": "proposals/quadratic-gravity-fakeon/development/projection-matter-background.md",
    "section": "What was tried and not done",
    "text": "The remainder from the end of inflation is not estimated."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/quadrupole-formula#1",
+   "label": "Two derivations. Claude and Gemini each derived Results 1 to 5 without seeing the other's work, and agree. The 1/18 and the cancellation above threshold are...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/quadrupole-formula.md",
+   "section": "What was tried and not done",
+   "text": "Two derivations. Claude and Gemini each derived Results 1 to 5 without seeing the other's work, and agree. The 1/18 and the cancellation above threshold are Gemini's points. Eccentric orbits, masses derived again and J0737−3039 are Claude's alone."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/quadrupole-formula#2",
+   "label": "What the linear equations leave out: quadratic terms with 1/m² (inside T and U of [1, Eq. 5.8]; Step 8 argues where they act), β, post-Newtonian corrections...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/quadrupole-formula.md",
+   "section": "What was tried and not done",
+   "text": "What the linear equations leave out: quadratic terms with 1/m² (inside T and U of [1, Eq. 5.8]; Step 8 argues where they act), β, post-Newtonian corrections to the Yukawa force, and the field inside the stars. Loops and the width of χ are not touched."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/quadrupole-formula#3",
+   "label": "Not a timing fit. The bounds compare published parameters. In J0737−3039 the light ray passes the companion at about 0.3/m_χ, so the Shapiro delay would chan...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/quadrupole-formula.md",
+   "section": "What was tried and not done",
+   "text": "Not a timing fit. The bounds compare published parameters. In J0737−3039 the light ray passes the companion at about 0.3/m_χ, so the Shapiro delay would change too. The mass ratio in its place gives 6.3 × 10⁻¹⁵ eV."
+  },
+  {
+   "id": "question:development:quadratic-gravity-fakeon/quadrupole-formula#4",
+   "label": "Below observable reach: every item above, at the framework's masses.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/quadrupole-formula.md",
+   "section": "What was tried and not done",
+   "text": "Below observable reach: every item above, at the framework's masses."
   },
   {
    "id": "question:development:quadratic-gravity-fakeon/soft-factor#1",
@@ -15269,12 +15356,12 @@
   },
   {
    "id": "question:scorecard:quadratic-gravity-fakeon/gr-limit#2",
-   "label": "Firmer partial: β and the quadrupole formula with their leading corrections in (ω/m_χ)² derived with the purely-virtual rule.",
+   "label": "Firmer partial: β derived with the purely-virtual rule. The quadrupole formula is done at linear order.",
    "kind": "question",
    "type": "verdict",
    "path": "proposals/quadratic-gravity-fakeon/scorecard/gr-limit.md",
    "section": "What would change the verdict",
-   "text": "Firmer partial: β and the quadrupole formula with their leading corrections in (ω/m_χ)² derived with the purely-virtual rule."
+   "text": "Firmer partial: β derived with the purely-virtual rule. The quadrupole formula is done at linear order."
   },
   {
    "id": "question:scorecard:quadratic-gravity-fakeon/gr-limit#3",
@@ -25152,6 +25239,56 @@
    "to": "proposal:form-factor-horizon-entropy"
   },
   {
+   "from": "development:entire-form-factor-gravity/unitarity-complex-poles",
+   "rel": "bears-on",
+   "to": "requirement:2"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/unitarity-complex-poles",
+   "rel": "bears-on",
+   "to": "requirement:9"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/unitarity-complex-poles",
+   "rel": "cites",
+   "to": "paper:1803.08827"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/unitarity-complex-poles",
+   "rel": "cites",
+   "to": "paper:2503.01841"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/unitarity-complex-poles",
+   "rel": "of",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/unitarity-complex-poles",
+   "rel": "raises",
+   "to": "question:development:entire-form-factor-gravity/unitarity-complex-poles#1"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/unitarity-complex-poles",
+   "rel": "raises",
+   "to": "question:development:entire-form-factor-gravity/unitarity-complex-poles#2"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/unitarity-complex-poles",
+   "rel": "raises",
+   "to": "question:development:entire-form-factor-gravity/unitarity-complex-poles#3"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/unitarity-complex-poles",
+   "rel": "refers",
+   "to": "file:project/development.md"
+  },
+  {
+   "from": "development:entire-form-factor-gravity/unitarity-complex-poles",
+   "rel": "refers",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
    "from": "development:fixed-point-standard-model/static-potential-fr-flow",
    "rel": "bears-on",
    "to": "requirement:4"
@@ -25930,6 +26067,106 @@
    "from": "development:quadratic-gravity-fakeon/projection-matter-background",
    "rel": "refers",
    "to": "development:quadratic-gravity-fakeon/late-time-tensor"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/quadrupole-formula",
+   "rel": "bears-on",
+   "to": "note:1809.05037"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/quadrupole-formula",
+   "rel": "bears-on",
+   "to": "scorecard:quadratic-gravity-fakeon/gr-limit"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/quadrupole-formula",
+   "rel": "bears-on",
+   "to": "scorecard:quadratic-gravity-fakeon/graviton-mass"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/quadrupole-formula",
+   "rel": "bears-on",
+   "to": "test:gr-limit"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/quadrupole-formula",
+   "rel": "bears-on",
+   "to": "test:graviton-mass"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/quadrupole-formula",
+   "rel": "cites",
+   "to": "paper:1606.02744"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/quadrupole-formula",
+   "rel": "cites",
+   "to": "paper:1809.05037"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/quadrupole-formula",
+   "rel": "cites",
+   "to": "paper:1909.12873"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/quadrupole-formula",
+   "rel": "cites",
+   "to": "paper:2112.06795"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/quadrupole-formula",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/quadrupole-formula",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/quadrupole-formula#1"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/quadrupole-formula",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/quadrupole-formula#2"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/quadrupole-formula",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/quadrupole-formula#3"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/quadrupole-formula",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/quadrupole-formula#4"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/quadrupole-formula",
+   "rel": "refers",
+   "to": "note:1809.05037"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/quadrupole-formula",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/quadrupole-formula",
+   "rel": "refers",
+   "to": "test:gr-limit"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/quadrupole-formula",
+   "rel": "refers",
+   "to": "test:graviton-mass"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/quadrupole-formula",
+   "rel": "refers",
+   "to": "test:inverse-square-short-range"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/quadrupole-formula",
+   "rel": "uses",
+   "to": "number:double-pulsar-ratio"
   },
   {
    "from": "development:quadratic-gravity-fakeon/soft-factor",
@@ -35959,6 +36196,11 @@
   {
    "from": "note:1809.05037",
    "rel": "refers",
+   "to": "development:quadratic-gravity-fakeon/quadrupole-formula"
+  },
+  {
+   "from": "note:1809.05037",
+   "rel": "refers",
    "to": "proposal:quadratic-gravity-fakeon"
   },
   {
@@ -39337,6 +39579,21 @@
    "to": "proposal:entire-form-factor-gravity"
   },
   {
+   "from": "question:development:entire-form-factor-gravity/unitarity-complex-poles#1",
+   "rel": "on",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "question:development:entire-form-factor-gravity/unitarity-complex-poles#2",
+   "rel": "on",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "question:development:entire-form-factor-gravity/unitarity-complex-poles#3",
+   "rel": "on",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
    "from": "question:development:fixed-point-standard-model/static-potential-fr-flow#1",
    "rel": "on",
    "to": "proposal:fixed-point-standard-model"
@@ -39613,6 +39870,26 @@
   },
   {
    "from": "question:development:quadratic-gravity-fakeon/projection-matter-background#3",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/quadrupole-formula#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/quadrupole-formula#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/quadrupole-formula#3",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/quadrupole-formula#4",
    "rel": "on",
    "to": "proposal:quadratic-gravity-fakeon"
   },
@@ -43940,6 +44217,11 @@
    "from": "scorecard:quadratic-gravity-fakeon/gr-limit",
    "rel": "raises",
    "to": "question:scorecard:quadratic-gravity-fakeon/gr-limit#3"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/gr-limit",
+   "rel": "refers",
+   "to": "development:quadratic-gravity-fakeon/quadrupole-formula"
   },
   {
    "from": "scorecard:quadratic-gravity-fakeon/gr-limit",
