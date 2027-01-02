@@ -2561,6 +2561,11 @@
    "label": "LQG propagator from the new spin foams",
    "kind": "note"
   },
+  "note:0908.3683": {
+   "path": "sources/notes/0908.3683.md",
+   "label": "Early Universe models from Noncommutative Geometry",
+   "kind": "note"
+  },
   "note:0909.3525": {
    "path": "sources/notes/0909.3525.md",
    "label": "A healthy extension of Horava gravity",
@@ -3439,7 +3444,8 @@
   "paper:0908.3683": {
    "label": "Marcolli & Pierpaoli (2009), *Early Universe models from Noncommutative Geometry*",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/0908.3683.md"
   },
   "paper:0908.3883": {
    "label": "G. Bossard, P. S. Howe & K. S. Stelle 2009, \"A note on the UV behaviour of maximally supersymmetric Yang-Mills theories\", Phys. Lett. B 682, 137",
@@ -32881,6 +32887,26 @@
    "from": "note:0905.4082",
    "rel": "notes",
    "to": "paper:0905.4082"
+  },
+  {
+   "from": "note:0908.3683",
+   "rel": "cites",
+   "to": "paper:0908.3683"
+  },
+  {
+   "from": "note:0908.3683",
+   "rel": "notes",
+   "to": "paper:0908.3683"
+  },
+  {
+   "from": "note:0908.3683",
+   "rel": "refers",
+   "to": "cell:non-commutative-geometry/cosmological-constant"
+  },
+  {
+   "from": "note:0908.3683",
+   "rel": "refers",
+   "to": "cell:non-commutative-geometry/tensor-modes"
   },
   {
    "from": "note:0909.3525",
