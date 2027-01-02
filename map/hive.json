@@ -2364,6 +2364,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/newton-41/partial/random-lattice-artefacts.md",
+   "path": "problems/newton-41/partial/random-lattice-artefacts.md",
+   "label": "Which lattice artefacts can imitate the 41/(10π) term on a random lattice such as CDT",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/newton-41/partial/spinfoam-nlo-not-universal.md",
    "path": "problems/newton-41/partial/spinfoam-nlo-not-universal.md",
    "label": "The one-simplex spin-foam \"one-loop\" term: computed, negative in all five published cases, and not a prediction",
@@ -6418,6 +6424,12 @@
    "opened": true
   },
   {
+   "id": "paper:1804.10260",
+   "label": "J. Kim & M. Lemm 2018",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1804.11315",
    "label": "Anastopoulos & Hu 2018, comment on [1] and [2]",
    "kind": "paper",
@@ -8192,6 +8204,12 @@
   {
    "id": "paper:2406.03353",
    "label": "Batic & Dutykh 2024, \"Quasinormal Modes in Noncommutative Schwarzschild Black Holes: A Spectral Analysis\", Eur. Phys. J. C 84, 622",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:2406.09909",
+   "label": "M. Duerinckx, M. Lemm & F. Pagano 2024",
    "kind": "paper",
    "opened": true
   },
@@ -32220,6 +32238,36 @@
   },
   {
    "from": "file:problems/newton-41/partial/onshell-compton-inputs.md",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
+  },
+  {
+   "from": "file:problems/newton-41/partial/random-lattice-artefacts.md",
+   "rel": "cites",
+   "to": "paper:0807.4481"
+  },
+  {
+   "from": "file:problems/newton-41/partial/random-lattice-artefacts.md",
+   "rel": "cites",
+   "to": "paper:1804.10260"
+  },
+  {
+   "from": "file:problems/newton-41/partial/random-lattice-artefacts.md",
+   "rel": "cites",
+   "to": "paper:2406.09909"
+  },
+  {
+   "from": "file:problems/newton-41/partial/random-lattice-artefacts.md",
+   "rel": "cites",
+   "to": "paper:2504.11047"
+  },
+  {
+   "from": "file:problems/newton-41/partial/random-lattice-artefacts.md",
+   "rel": "cites",
+   "to": "paper:hep-th/0211072"
+  },
+  {
+   "from": "file:problems/newton-41/partial/random-lattice-artefacts.md",
    "rel": "uses",
    "to": "number:newton-quantum-coefficient"
   },

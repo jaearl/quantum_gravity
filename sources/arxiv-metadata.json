@@ -3848,6 +3848,14 @@
   ],
   "published": "2018-04-26"
  },
+ "1804.10260": {
+  "title": "On the averaged Green's function of an elliptic equation with random coefficients",
+  "authors": [
+   "Jongchon Kim",
+   "Marius Lemm"
+  ],
+  "published": "2018-04-26"
+ },
  "1804.11315": {
   "title": "Comment on \"A Spin Entanglement Witness for Quantum Gravity\" and on \"Gravitationally Induced Entanglement between Two Massive Particles is Sufficient Evidence of Quantum Effects in Gravity\"",
   "authors": [
@@ -10486,6 +10494,15 @@
    "Denys Dutykh"
   ],
   "published": "2024-06-05"
+ },
+ "2406.09909": {
+  "title": "On Bourgain's approach to stochastic homogenization",
+  "authors": [
+   "Mitia Duerinckx",
+   "Marius Lemm",
+   "François Pagano"
+  ],
+  "published": "2024-06-14"
  },
  "2406.11986": {
   "title": "Quasi-normal mode frequencies and gravitational perturbations of black holes with any subextremal spin in modified gravity through METRICS: the scalar-Gauss-Bonnet gravity case",
