@@ -2748,6 +2748,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/two-loop-divergence/partial/photon-curvature-coupling-gives-no-r3-log.md",
+   "path": "problems/two-loop-divergence/partial/photon-curvature-coupling-gives-no-r3-log.md",
+   "label": "The photon's curvature coupling (α/m_e²) Riem·F·F gives the R³ coefficient no logarithm: a proof by Hodge duality",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/two-loop-divergence/partial/planck-to-hole-r3-logarithm.md",
    "path": "problems/two-loop-divergence/partial/planck-to-hole-r3-logarithm.md",
    "label": "With the known particles the R³ logarithm has the opposite sign to pure gravity's and 14 to 16 times its size, and the neutrinos' own R³ term is over 10⁵⁴ times larger",
@@ -7241,6 +7247,12 @@
   {
    "id": "paper:2108.06824",
    "label": "Calmet & Kuipers 2021, \"Quantum gravitational corrections to the entropy of a Schwarzschild black hole\", Phys. Rev. D 104, 066012",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:2109.06191",
+   "label": "Baratella, Haslehner, Ruhdorfer, Serra & Weiler 2021, \"RG of GR from on-shell amplitudes\"",
    "kind": "paper",
    "opened": true
   },
@@ -33749,6 +33761,21 @@
    "from": "file:problems/two-loop-divergence/partial/perturbative-slope-sign.md",
    "rel": "uses",
    "to": "number:two-loop-coefficient"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/photon-curvature-coupling-gives-no-r3-log.md",
+   "rel": "cites",
+   "to": "paper:1701.02422"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/photon-curvature-coupling-gives-no-r3-log.md",
+   "rel": "cites",
+   "to": "paper:2109.06191"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/photon-curvature-coupling-gives-no-r3-log.md",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/de-sitter-photon"
   },
   {
    "from": "file:problems/two-loop-divergence/partial/planck-to-hole-r3-logarithm.md",
