@@ -129,7 +129,7 @@ assert 2 * 15120 * 16 == 483840
 - Local threshold terms need a curvature length above 1/m. That holds for every mass used at a stellar black hole.
 
 ## What it leaves open
-- A direct calculation showing that (α/m_e²) Riem·F·F gives R³ no slope at first order.
+- Done since: the direct calculation showing that (α/m_e²) Riem·F·F gives R³ no slope at first order is in `photon-curvature-coupling-gives-no-r3-log`.
 - The two-loop matching constants of order G at each mass.
 - The one-loop non-local terms of the photon and graviton, which are larger than C_log at a black hole (`as-cubic-220`, item 6).
 - Any approach's own calculation of n(μ) with matter.
