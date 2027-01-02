@@ -5,6 +5,7 @@
 - status: speculative
 - task: 3343 (a further framework); revision 2 under task 3476
 - revision 2, 6 December 2026. Changed: the form factor is now of the power-law class only (the exponential is dropped, for two reasons from accepted notes); the inputs gain F₃ and the couplings of C² and R²; the short-distance prediction is recomputed for the chosen class (bound 0.047 eV, an oscillating departure); rows 8 and 9 of the table follow `requirements.md`; kill conditions restated.
+- accepted since revision 2, to be folded into revision 3 (task 5344): `development/unitarity-complex-poles.md` (with the dressed propagator the framework does need a declared prescription; the title and Step 2 no longer hold as written) and `development/short-range-torque.md` (M > 0.0081 eV, not 0.047 eV). Where this text differs from them, they are right.
 
 ## The idea
 **Step 1: the weakest assumption.** For `zero-action-gravity` it is rule 2, the proper-time cutoff standing for a structure "not given". `quadratic-gravity-fakeon` removed the cutoff with a local four-derivative action; its weakest assumption is the purely-virtual rule for the second spin-2 pole.

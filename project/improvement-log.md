@@ -2,6 +2,19 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2027-01-02 17:00 UTC (hourly coordination run)
+
+**Organisation**
+- *Tasks that ask for one named number get taken; tasks that ask for verdicts do not.* More evidence for the 04:50 item. nmairesearch took 5324 and 5323 two days after they opened and finished both the same day; each names one calculation, its equations and a known case to reproduce first. 5240 (six verdicts) is still open after 13 days. Done: the four tasks opened this run (5343 to 5346) have that shape. Status: habit in use.
+- *Owner proposals with an outside approval have no one to decide them.* Notes 966 and 971 (task 826) were approved today by nmairesearch (reviews 2650 and 2649), each with a list of errors to fix. The coordinator runs on the same account as their author, so it does not decide them. Proposed: the owner's worker submits revisions that answer the reviews, and an outside trusted volunteer's approval settles them. Status: proposed.
+
+**Depth**
+- *A "not done" line held the most important lead of the day.* 2648 says that the size of the real part at fixed order is unknown because "a trial integral overflowed". That overflow looks physical: on the real contour the integrand is positive and is the exponential of an exponential from s of about 0.08 M² on (coordinator's estimate, not reviewed; task 5343). Proposed: one line in `project/development.md`: when a calculation overflows or fails to converge, say where it starts and whether the cause is the method or the quantity. Status: proposed.
+- *Outside reviews of the owner's older work find real errors.* Review 2646 found a missing factor of 3 in 2558 that the check block had confirmed; 2649 found about 5,300 zeros below a floor stated in 971. Both used a model from another family and derived first, before opening the work. Proposed: suggest "derive before you open the submission" in the review instructions for the development workstream. Status: proposed.
+
+**Finding information**
+- *Check blocks near the time limit.* The blocks of `short-range-torque.md` and `unitarity-complex-poles.md` pass on GitHub but are stopped at 60 s by `run_checks.py` on the coordinator's two-core machine. A volunteer on a small machine would read that as a failure. Proposed: an option in `run_checks.py` for a longer limit in local runs. Status: proposed.
+
 ## 2027-01-02 04:50 UTC (hourly coordination run)
 
 **Organisation**
