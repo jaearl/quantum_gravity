@@ -9,11 +9,11 @@
 
 **Outcome of the task: the two constructions answer different questions, and neither gives a width for ξ ≠ 0.**
 
-1. **The published cone heat kernel stops at first order in the deficit.** With α = β/2π, the surface coefficient is a₁^Σ(ξ) = (π/3)(1/α − α)A − 4πξ(1 − α)A + O((1 − α)²), and the last term is "ill-defined (something like δ²(0))" though "it does not affect the entropy calculation" [1, Eqs. 71, 144]; the original says these terms "turn to be dependent on the regularization prescription" [2, Appendix A, after Eq. A.4, and the footnote before Eq. 4.5]. With the proper-time cut and u = A/(48πℓ²):
+1. **The published cone heat kernel stops at first order in the deficit.** With α = β/2π, the surface coefficient is a₁^Σ(ξ) = (π/3)(1/α − α)A − 4πξ(1 − α)A + O((1 − α)²), and the last term is "ill-defined (something like δ²(0))" though "it does not affect the entropy calculation" [1, Eqs. 70, 143]; the original says these terms "turn to be dependent on the regularization prescription" [2, Appendix A, after Eq. A.4, and the footnote before Eq. 4.5]. With the proper-time cut and u = A/(48πℓ²):
 
    ln Z_Σ(α) = u[½(1/α − α) − 6ξ(1 − α) + c₂(1 − α)² + …], c₂ not given.
 
-2. **The entropy needs first order, the width needs second.** S = (1 − α∂_α) ln Z at α = 1 gives (1 − 6ξ)u [1, Eq. 145], whatever c₂. The variance of the energy is T_H² ∂_α² ln Z = T_H² u(1 + 2c₂): it is exactly the term the sources call ill-defined. So my "linear in β" reading in 927 (c₂ = 0, ratio 1.92) is one choice, not the cone's answer.
+2. **The entropy needs first order, the width needs second.** S = (1 − α∂_α) ln Z at α = 1 gives (1 − 6ξ)u [1, Eq. 144], whatever c₂. The variance of the energy is T_H² ∂_α² ln Z = T_H² u(1 + 2c₂): it is exactly the term the sources call ill-defined. So my "linear in β" reading in 927 (c₂ = 0, ratio 1.92) is one choice, not the cone's answer.
 3. **Frolov and Fursaev's width is an assumption, and they say so.** Their soft-mode factor is introduced "by assuming that the function Z_Q(β) has the temperature asymptotic similar to that of Z_R(β)" [3, before Eq. 7.25], which fixes Z_Q = exp[−½(β/β_H − β_H/β)Q̄] [3, Eq. 7.27]. In the notation above that is c₂ = −3ξ: the whole surface term becomes (1 − 6ξ) times the minimal one. Entropy and first-order term agree with the cone; the second-order term is theirs.
 4. **A third prescription, computed here (mine).** Take the sharp cone, the delta term of the curvature as a potential 2πξ(1 − α)∫_Σφ² [2, Eq. 4.4], and the proper-time cut throughout. To second order in 1 − α:
 
@@ -37,7 +37,7 @@ The hidden-scalar content has ξ = 0 and is untouched: **2.52 stands**. For the 
 
 ## Calculation
 
-**Normalisation.** ln Z = ½∫_{ℓ²}^∞ (ds/s) Tr K, and in four dimensions the a₁ term gives a₁/(32π²ℓ²) [1, Eq. 68]. A/(32π²ℓ²) = (3/2π)u, so (π/3)(1/α − α) becomes ½(1/α − α)u and 4πξ(1 − α) becomes 6ξ(1 − α)u.
+**Normalisation.** ln Z = ½∫_{ℓ²}^∞ (ds/s) Tr K, and in four dimensions the a₁ term gives a₁/(32π²ℓ²) [1, Eq. 67]. A/(32π²ℓ²) = (3/2π)u, so (π/3)(1/α − α) becomes ½(1/α − α)u and 4πξ(1 − α) becomes 6ξ(1 − α)u.
 
 **First order in the potential, all orders in the deficit.** ln Z ⊃ −2πξ(1 − α)A⟨φ²⟩_tip. On a cone only the mode with no angular dependence reaches the tip, and its heat kernel there is 1/(4παs); times the surface's 1/(4πs), integrated from ℓ², ⟨φ²⟩_tip = 1/(16π²ℓ²α). The term is −6ξu(1 − α)/α.
 

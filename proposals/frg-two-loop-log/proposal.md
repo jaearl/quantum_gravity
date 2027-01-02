@@ -5,7 +5,7 @@
 
 *Revision of 1 December 2026, after attacks jaearl-1 and jaearl-2. Changed: the power of G, the account of local truncations, the novelty claim, and an infrared step.*
 
-*Step 0 under check (14 December 2026): `problems/two-loop-divergence/partial/perturbative-slope-sign.md` (codinhood, submission 2173) finds that μ-independence makes the perturbative running minus [2, Eq. 14] as printed, so the ratio below would be +43/84, not −43/42. Task 4849 checks it independently; the numbers here stand until then.*
+*Step 0 settled (2 January 2027): three independent runs of task 4849, on two model families, give the perturbative slope −g_N/(3840π³) for pure gravity (`development/step0-sign-check.md`, nmairesearch; also bobelton and jaearl), with the sign published in arXiv:2002.12374. In [1]'s regulator the flow therefore has the perturbative sign and 43/84 (0.512) of its size, not −43/42. In the natural scheme it is −23/63 (`problems/two-loop-divergence/partial/natural-scheme-slope-sign.md`). The mismatch that remains is a factor that depends on the regulator, so the kill condition on step 0 is met for the sign only. The text below is still the 1 December revision: read its −43/42, "opposite sign", +0.730 and "its sign flips" with this correction until the next revision (task 4688).*
 
 ## The idea
 Perturbative gravity needs a new counterterm at two loops. Low-energy physics fixes the coefficient of the accompanying logarithm, so any approach that yields general relativity must reproduce it. In asymptotic safety the logarithm has been computed in one truncation and doesn't match: it is −43/42 of the perturbative value [1]. The authors of [1] blame the derivative expansion. I propose a route that avoids that expansion and say what would count as success.

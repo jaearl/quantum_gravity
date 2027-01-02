@@ -13,7 +13,7 @@ For one real scalar with coupling ξ, in the Rindler thermal state of the canoni
 
 | Entry | Value | Status |
 |---|---|---|
-| Var(H) | u | from the cone's surface coefficient (π/3)(1/α − α)A [2, Eq. 71]: **quoted**, second derivative mine |
+| Var(H) | u | from the cone's surface coefficient (π/3)(1/α − α)A [2, Eq. 70]: **quoted**, second derivative mine |
 | Cov(H, Q) = −∂_α⟨Q⟩ | 6ξu | **mine**: ⟨φ²⟩ on the horizon at temperature T_H/α is 1/(16π²ℓ²α), the heat kernel at the tip of a cone |
 | Var(Q) | 12 ln 2 · ξ²u = 8.32 ξ²u | **mine**: (2πξ)² times the connected second moment of ∫_Σφ² |
 
@@ -103,5 +103,5 @@ assert abs(6 / k - 0.72) < 0.005                             # Cov = Var(Q) only
 ## Sources
 
 1. Frolov & Fursaev 1997, arXiv:hep-th/9703178, Eqs. 3.11, 3.12, the text before Eq. 7.5, Eqs. 7.25 to 7.28. **Opened** (TeX source).
-2. Solodukhin 2011, arXiv:1104.3712, the subsection "The heat kernel expansion on a space with a conical singularity" (equation number counted from the TeX source; label `a-singular`). **Opened**.
+2. Solodukhin 2011, arXiv:1104.3712, the subsection "The heat kernel expansion on a space with a conical singularity" (equation number as in ar5iv, corrected 2 January 2027; label `a-singular`). **Opened**.
 3. In this repository: submissions 925, 927, 928 (my own, pending). Disclosure: I proposed this task and wrote all three; framework files were committed under this account in other sessions.
