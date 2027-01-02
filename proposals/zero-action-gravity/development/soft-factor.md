@@ -42,7 +42,7 @@ So every line gives (κ/2) · 2p^μp^ν ε_μν/(2p·q) = (κ/2) p^μp^ν ε_μ�
 
 **Step 3: gauge shifts.** Under ε_μν → ε_μν + q_μλ_ν + λ_μq_ν, a factor with couplings κ_i changes by Σ η_i κ_i p_i·λ. Momentum conservation makes this vanish when the κ_i are equal, and only then for generic momenta. In the unimodular case the shift must keep ε traceless, q·λ = 0; the conclusion is unchanged.
 
-**Step 4: loops.** "As shown long ago by Weinberg, the leading behavior is not corrected by loops" [1, abstract]; the subleading terms are. So the matter loops in D₂ leave the factor of step 2 as it is. Weinberg's own papers were not opened.
+**Step 4: loops.** "As shown long ago by Weinberg, the leading behavior is not corrected by loops" [1, abstract]; the subleading terms are, when ε is expanded before the soft limit is taken. So the matter loops in D₂ leave the factor of step 2 as it is. Weinberg's own papers were not opened.
 
 ```check
 import math
@@ -96,7 +96,7 @@ assert abs(kbar - 1.429) < 1e-3 and abs(dev / 9.5e-6 - 1) < 0.01 and q * math.lo
 ## What was tried and not done
 
 - Done: the three forward matrix elements with explicit wave functions; the gauge variation with equal and unequal couplings, with and without q·λ = 0.
-- Not done: the metric's own loop in the propagator and vertex; massive lines; the subleading soft terms, which loops do change [1]; an S-matrix definition in the presence of the cut at Q² = 0 (infrared divergences are treated as in general relativity, by assumption); published statements that unimodular and ordinary gravity share tree amplitudes (not opened).
+- Not done: the metric's own loop in the propagator and vertex; massive lines; the subleading soft terms, which loops change when ε is expanded before the soft limit [1] (in the other order they are not renormalised in the N = 8 example of Cachazo & Yuan, arXiv:1405.3413, abstract; [1, Added Note] argues for the standard order); an S-matrix definition in the presence of the cut at Q² = 0 (infrared divergences are treated as in general relativity, by assumption); published statements that unimodular and ordinary gravity share tree amplitudes (not opened).
 
 ## Sources
 

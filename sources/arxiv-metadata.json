@@ -330,6 +330,14 @@
   ],
   "published": "2009-01-29"
  },
+ "0902.0957": {
+  "title": "Barbero-Immirzi field in canonical formalism of pure gravity",
+  "authors": [
+   "Gianluca Calcagni",
+   "Simone Mercuri"
+  ],
+  "published": "2009-02-05"
+ },
  "0902.4630": {
   "title": "Taming perturbative divergences in asymptotically safe gravity",
   "authors": [
@@ -338,6 +346,14 @@
    "Frank Saueressig"
   ],
   "published": "2009-02-26"
+ },
+ "0903.0355": {
+  "title": "On the Naturalness of Higgs Inflation",
+  "authors": [
+   "J. L. F. Barbon",
+   "J. R. Espinosa"
+  ],
+  "published": "2009-03-02"
  },
  "0903.1520": {
   "title": "Natural inflation mechanism in asymptotic noncommutative geometry",
@@ -459,6 +475,21 @@
   ],
   "published": "2009-05-19"
  },
+ "0905.3170": {
+  "title": "Self-dual Black Holes in LQG: Theory and Phenomenology",
+  "authors": [
+   "Leonardo Modesto",
+   "Isabeau Prémont-Schwarz"
+  ],
+  "published": "2009-05-20"
+ },
+ "0905.3427": {
+  "title": "Diffeomorphism-invariant noncommutative gravity with twisted local Lorentz invariance",
+  "authors": [
+   "Archil Kobakhidze"
+  ],
+  "published": "2009-05-21"
+ },
  "0905.3563": {
   "title": "Dark matter as integration constant in Horava-Lifshitz gravity",
   "authors": [
@@ -491,6 +522,14 @@
    "S. Sibiryakov"
   ],
   "published": "2009-06-17"
+ },
+ "0906.4380": {
+  "title": "Entropy for Black Holes in the Deformed Horava-Lifshitz Gravity",
+  "authors": [
+   "Andres Castillo",
+   "Alexis Larranaga"
+  ],
+  "published": "2009-06-24"
  },
  "0906.4529": {
   "title": "The combinatorics of the SU(2) black hole entropy in loop quantum gravity",
@@ -800,6 +839,15 @@
   ],
   "published": "2010-02-17"
  },
+ "1002.3805": {
+  "title": "String theory dualities and supergravity divergences",
+  "authors": [
+   "Michael B. Green",
+   "Jorge G. Russo",
+   "Pierre Vanhove"
+  ],
+  "published": "2010-02-19"
+ },
  "1002.3966": {
   "title": "Why all these prejudices against a constant?",
   "authors": [
@@ -968,6 +1016,16 @@
   ],
   "published": "2010-08-21"
  },
+ "1008.5157": {
+  "title": "Higgs inflation: consistency and generalisations",
+  "authors": [
+   "F. Bezrukov",
+   "A. Magnin",
+   "M. Shaposhnikov",
+   "S. Sibiryakov"
+  ],
+  "published": "2010-08-30"
+ },
  "1009.1643": {
   "title": "E7(7) constraints on counterterms in N=8 supergravity",
   "authors": [
@@ -1053,6 +1111,14 @@
   ],
   "published": "2010-12-23"
  },
+ "1101.3662": {
+  "title": "Statistical description of the black hole degeneracy spectrum",
+  "authors": [
+   "J. Fernando Barbero G.",
+   "Eduardo J. S. Villaseñor"
+  ],
+  "published": "2011-01-19"
+ },
  "1101.4049": {
   "title": "Cosmological constant in spinfoam cosmology",
   "authors": [
@@ -1062,6 +1128,14 @@
    "Francesca Vidotto"
   ],
   "published": "2011-01-20"
+ },
+ "1101.5792": {
+  "title": "Particle Creation by Loop Black Holes",
+  "authors": [
+   "Emanuele Alesci",
+   "Leonardo Modesto"
+  ],
+  "published": "2011-01-30"
  },
  "1102.3130": {
   "title": "Boundary State Stability under Spinfoam Evolution for the Quantum 4-Simplex",
@@ -1269,6 +1343,13 @@
   ],
   "published": "2011-09-16"
  },
+ "1109.3946": {
+  "title": "Parity and reality properties of the EPRL spinfoam",
+  "authors": [
+   "Yasha Neiman"
+  ],
+  "published": "2011-09-19"
+ },
  "1109.4239": {
   "title": "Probing Loop Quantum Gravity with Evaporating Black Holes",
   "authors": [
@@ -1338,6 +1419,14 @@
    "Sameer Murthy"
   ],
   "published": "2011-11-04"
+ },
+ "1111.1975": {
+  "title": "The entropy of large black holes in loop quantum gravity: A combinatorics/analysis approach",
+  "authors": [
+   "Xiangyu Cao",
+   "Aurelien Barrau"
+  ],
+  "published": "2011-11-08"
  },
  "1111.6436": {
   "title": "A bound on the scale of spacetime noncommutativity from the reheating phase after inflation",
@@ -1477,6 +1566,13 @@
   ],
   "published": "2012-03-23"
  },
+ "1204.0702": {
+  "title": "Radiation from quantum weakly dynamical horizons in LQG",
+  "authors": [
+   "Daniele Pranzetti"
+  ],
+  "published": "2012-04-03"
+ },
  "1204.4061": {
   "title": "Heat Kernel Expansion and Extremal Kerr-Newmann Black Hole Entropy in Einstein-Maxwell Theory",
   "authors": [
@@ -1516,6 +1612,22 @@
    "Jerome Martin"
   ],
   "published": "2012-05-15"
+ },
+ "1205.3583": {
+  "title": "Running boundary actions, Asymptotic Safety, and black hole thermodynamics",
+  "authors": [
+   "D. Becker",
+   "M. Reuter"
+  ],
+  "published": "2012-05-16"
+ },
+ "1205.4711": {
+  "title": "Quantum corrections to broken N = 8 supergravity",
+  "authors": [
+   "Gianguido Dall'Agata",
+   "Fabio Zwirner"
+  ],
+  "published": "2012-05-21"
  },
  "1205.6497": {
   "title": "Higgs mass and vacuum stability in the Standard Model at NNLO",
@@ -1642,6 +1754,16 @@
   ],
   "published": "2012-10-17"
  },
+ "1210.6057": {
+  "title": "A One-Loop Test of Quantum Supergravity",
+  "authors": [
+   "Sayantani Bhattacharyya",
+   "Alba Grassi",
+   "Marcos Marino",
+   "Ashoke Sen"
+  ],
+  "published": "2012-10-22"
+ },
  "1210.6215": {
   "title": "Pure connection formalism for gravity: Feynman rules and the graviton-graviton scattering",
   "authors": [
@@ -1665,6 +1787,13 @@
    "Xavier Calmet"
   ],
   "published": "2012-11-01"
+ },
+ "1211.2702": {
+  "title": "Dynamical evaporation of quantum horizons",
+  "authors": [
+   "Daniele Pranzetti"
+  ],
+  "published": "2012-11-12"
  },
  "1212.1821": {
   "title": "Black hole thermodynamics under the microscope",
@@ -1692,6 +1821,16 @@
   ],
   "published": "2012-12-18"
  },
+ "1212.5166": {
+  "title": "Modelling black holes with angular momentum in loop quantum gravity",
+  "authors": [
+   "Ernesto Frodden",
+   "Alejandro Perez",
+   "Daniele Pranzetti",
+   "Christian Roeken"
+  ],
+  "published": "2012-12-20"
+ },
  "1301.0879": {
   "title": "On unimodular quantum gravity",
   "authors": [
@@ -1708,6 +1847,14 @@
    "C. Rahmede"
   ],
   "published": "2013-01-17"
+ },
+ "1301.4504": {
+  "title": "Quantum Computation vs. Firewalls",
+  "authors": [
+   "Daniel Harlow",
+   "Patrick Hayden"
+  ],
+  "published": "2013-01-18"
  },
  "1301.4995": {
   "title": "Time Dependence of Hawking Radiation Entropy",
@@ -1859,6 +2006,16 @@
   ],
   "published": "2013-07-12"
  },
+ "1307.4389": {
+  "title": "On the moduli space of spontaneously broken N = 8 supergravity",
+  "authors": [
+   "Francesca Catino",
+   "Gianguido Dall'Agata",
+   "Gianluca Inverso",
+   "Fabio Zwirner"
+  ],
+  "published": "2013-07-16"
+ },
  "1307.5469": {
   "title": "De Sitter Universe from Causal Dynamical Triangulations without Preferred Foliation",
   "authors": [
@@ -1982,6 +2139,15 @@
    "Laurentiu Rodina"
   ],
   "published": "2013-11-12"
+ },
+ "1311.3340": {
+  "title": "Spectral dimension of quantum geometries",
+  "authors": [
+   "Gianluca Calcagni",
+   "Daniele Oriti",
+   "Johannes Thürigen"
+  ],
+  "published": "2013-11-13"
  },
  "1311.6253": {
   "title": "One-loop renormalization in a toy model of Horava-Lifshitz gravity",
@@ -2407,6 +2573,15 @@
   ],
   "published": "2014-12-23"
  },
+ "1412.8390": {
+  "title": "Dimensional flow in discrete quantum geometries",
+  "authors": [
+   "Gianluca Calcagni",
+   "Daniele Oriti",
+   "Johannes Thürigen"
+  ],
+  "published": "2014-12-29"
+ },
  "1501.04625": {
   "title": "Linear mode stability of Kerr-Newman and its quasinormal modes",
   "authors": [
@@ -2456,6 +2631,13 @@
    "K. S. Stelle"
   ],
   "published": "2015-02-03"
+ },
+ "1502.03377": {
+  "title": "$D^6 R^4$ amplitudes in various dimensions",
+  "authors": [
+   "Boris Pioline"
+  ],
+  "published": "2015-02-11"
  },
  "1502.03758": {
   "title": "Newton constant, contact terms and entropy",
@@ -2512,6 +2694,26 @@
    "Jakub Mielczarek"
   ],
   "published": "2015-03-30"
+ },
+ "1504.05352": {
+  "title": "Black hole spectroscopy from Loop Quantum Gravity models",
+  "authors": [
+   "Aurelien Barrau",
+   "Xiangyu Cao",
+   "Karim Noui",
+   "Alejandro Perez"
+  ],
+  "published": "2015-04-21"
+ },
+ "1504.05557": {
+  "title": "The Hyperbolic Geometry of Cosmological Attractors",
+  "authors": [
+   "John Joseph M. Carrasco",
+   "Renata Kallosh",
+   "Andrei Linde",
+   "Diederik Roest"
+  ],
+  "published": "2015-04-21"
  },
  "1504.06839": {
   "title": "Entropy bound for the photon gas in noncommutative spacetime",
@@ -2743,6 +2945,15 @@
   ],
   "published": "2015-10-23"
  },
+ "1510.08672": {
+  "title": "Exploring the new phase transition of CDT",
+  "authors": [
+   "D. N. Coumbe",
+   "J. Gizbert-Studnicki",
+   "J. Jurkiewicz"
+  ],
+  "published": "2015-10-29"
+ },
  "1510.08766": {
   "title": "Observational Exclusion of a Consistent Quantum Cosmology Scenario",
   "authors": [
@@ -2761,6 +2972,16 @@
    "Ilya Vilensky"
   ],
   "published": "2015-11-11"
+ },
+ "1512.01900": {
+  "title": "Hawking radiation of charged Einstein-aether black holes at both Killing and universal horizons",
+  "authors": [
+   "Chikun Ding",
+   "Anzhong Wang",
+   "Xinwen Wang",
+   "Tao Zhu"
+  ],
+  "published": "2015-12-07"
  },
  "1512.02083": {
   "title": "Tests of Quantum Gravity induced non-locality via opto-mechanical quantum oscillators",
@@ -2921,6 +3142,13 @@
   ],
   "published": "2016-04-08"
  },
+ "1604.02667": {
+  "title": "Non--analytic terms from nested divergences in maximal supergravity",
+  "authors": [
+   "Anirban Basu"
+  ],
+  "published": "2016-04-10"
+ },
  "1604.02745": {
   "title": "Lattice Quantum Gravity and Asymptotic Safety",
   "authors": [
@@ -2965,6 +3193,30 @@
   ],
   "published": "2016-05-06"
  },
+ "1605.06613": {
+  "title": "Evaporation Spectrum of Black Holes from a Local Quantum Gravity Perspective",
+  "authors": [
+   "Aurélien Barrau"
+  ],
+  "published": "2016-05-21"
+ },
+ "1606.02744": {
+  "title": "Relativistic Measurements from Timing the Binary Pulsar PSR B1913+16",
+  "authors": [
+   "Joel M. Weisberg",
+   "Yuping Huang"
+  ],
+  "published": "2016-06-03"
+ },
+ "1607.02380": {
+  "title": "Analytic continuation of the rotating black hole state counting",
+  "authors": [
+   "Jibril Ben Achour",
+   "Karim Noui",
+   "Alejandro Perez"
+  ],
+  "published": "2016-07-08"
+ },
  "1607.06888": {
   "title": "Holographic bound in covariant loop quantum gravity",
   "authors": [
@@ -2987,6 +3239,21 @@
    "N. S. Zuhair"
   ],
   "published": "2016-09-17"
+ },
+ "1610.01533": {
+  "title": "Non-supersymmetric AdS and the Swampland",
+  "authors": [
+   "Hirosi Ooguri",
+   "Cumrun Vafa"
+  ],
+  "published": "2016-10-05"
+ },
+ "1611.02705": {
+  "title": "Heavy Fields and Gravity",
+  "authors": [
+   "Garrett Goon"
+  ],
+  "published": "2016-11-08"
  },
  "1611.07534": {
   "title": "Soft Photon and Graviton Theorems in Effective Field Theory",
@@ -3023,6 +3290,30 @@
    "Oscar Varela"
   ],
   "published": "2016-12-14"
+ },
+ "1612.05625": {
+  "title": "Comments on: \"Echoes from the abyss: Evidence for Planck-scale structure at black hole horizons\"",
+  "authors": [
+   "Gregory Ashton",
+   "Ofek Birnholtz",
+   "Miriam Cabero",
+   "Collin Capano",
+   "Thomas Dent",
+   "Badri Krishnan",
+   "Grant David Meadors",
+   "Alex B. Nielsen",
+   "Alex Nitz",
+   "Julian Westerweck"
+  ],
+  "published": "2016-12-16"
+ },
+ "1612.06510": {
+  "title": "Inconsistency of Minkowski higher-derivative theories",
+  "authors": [
+   "Ugo G. Aglietti",
+   "Damiano Anselmi"
+  ],
+  "published": "2016-12-20"
  },
  "1612.07315": {
   "title": "Towards apparent convergence in asymptotically safe quantum gravity",
@@ -3174,6 +3465,30 @@
   ],
   "published": "2017-04-25"
  },
+ "1705.02685": {
+  "title": "Conformal Anomaly and Off-Shell Extensions of Gravity",
+  "authors": [
+   "Krzysztof A. Meissner",
+   "Hermann Nicolai"
+  ],
+  "published": "2017-05-07"
+ },
+ "1705.03068": {
+  "title": "Black hole perturbation under 2 + 2 decomposition in the action",
+  "authors": [
+   "Justin L. Ripley",
+   "Kent Yagi"
+  ],
+  "published": "2017-05-08"
+ },
+ "1705.03896": {
+  "title": "Agravity up to infinite energy",
+  "authors": [
+   "Alberto Salvio",
+   "Alessandro Strumia"
+  ],
+  "published": "2017-05-10"
+ },
  "1705.05928": {
   "title": "Are eikonal quasinormal modes linked to the unstable circular null geodesics?",
   "authors": [
@@ -3211,6 +3526,15 @@
    "Julio Parra-Martinez"
   ],
   "published": "2017-06-05"
+ },
+ "1706.05392": {
+  "title": "Constraining Neutrino Masses, the Cosmological Constant and BSM Physics from the Weak Gravity Conjecture",
+  "authors": [
+   "Luis E. Ibanez",
+   "Victor Martin-Lozano",
+   "Irene Valenzuela"
+  ],
+  "published": "2017-06-16"
  },
  "1706.06809": {
   "title": "Hořava gravity is asymptotically free (in 2+1 dimensions)",
@@ -3343,6 +3667,16 @@
   ],
   "published": "2017-10-16"
  },
+ "1711.01076": {
+  "title": "A One-loop Test of Quantum Black Holes in Anti de Sitter Space",
+  "authors": [
+   "James T. Liu",
+   "Leopoldo A. Pando Zayas",
+   "Vimal Rathee",
+   "Wenli Zhao"
+  ],
+  "published": "2017-11-03"
+ },
  "1711.01617": {
   "title": "Can we observe fuzzballs or firewalls?",
   "authors": [
@@ -3469,6 +3803,21 @@
   ],
   "published": "2017-12-28"
  },
+ "1712.09966": {
+  "title": "Low significance of evidence for black hole echoes in gravitational wave data",
+  "authors": [
+   "Julian Westerweck",
+   "Alex B. Nielsen",
+   "Ofek Fischer-Birnholtz",
+   "Miriam Cabero",
+   "Collin Capano",
+   "Thomas Dent",
+   "Badri Krishnan",
+   "Grant Meadors",
+   "Alexander H. Nitz"
+  ],
+  "published": "2017-12-28"
+ },
  "1801.00915": {
   "title": "Fakeons And Lee-Wick Models",
   "authors": [
@@ -3573,6 +3922,14 @@
   ],
   "published": "2018-03-24"
  },
+ "1803.10289": {
+  "title": "Emergence of Spacetime in a restricted Spin-foam model",
+  "authors": [
+   "Sebastian Steinhaus",
+   "Johannes Thürigen"
+  ],
+  "published": "2018-03-27"
+ },
  "1804.00012": {
   "title": "Effective universality in quantum gravity",
   "authors": [
@@ -3628,6 +3985,14 @@
   ],
   "published": "2018-04-26"
  },
+ "1804.10260": {
+  "title": "On the averaged Green's function of an elliptic equation with random coefficients",
+  "authors": [
+   "Jongchon Kim",
+   "Marius Lemm"
+  ],
+  "published": "2018-04-26"
+ },
  "1804.11315": {
   "title": "Comment on \"A Spin Entanglement Witness for Quantum Gravity\" and on \"Gravitationally Induced Entanglement between Two Massive Particles is Sufficient Evidence of Quantum Effects in Gravity\"",
   "authors": [
@@ -3643,6 +4008,328 @@
    "David J. E. Marsh"
   ],
   "published": "2018-05-05"
+ },
+ "1805.04163": {
+  "title": "Hyper-Kamiokande Design Report",
+  "authors": [
+   "Hyper-Kamiokande Proto-Collaboration",
+   ":",
+   "K. Abe",
+   "Ke. Abe",
+   "H. Aihara",
+   "A. Aimi",
+   "R. Akutsu",
+   "C. Andreopoulos",
+   "I. Anghel",
+   "L. H. V. Anthony",
+   "M. Antonova",
+   "Y. Ashida",
+   "V. Aushev",
+   "M. Barbi",
+   "G. J. Barker",
+   "G. Barr",
+   "P. Beltrame",
+   "V. Berardi",
+   "M. Bergevin",
+   "S. Berkman",
+   "L. Berns",
+   "T. Berry",
+   "S. Bhadra",
+   "D. Bravo-Berguño",
+   "F. d. M. Blaszczyk",
+   "A. Blondel",
+   "S. Bolognesi",
+   "S. B. Boyd",
+   "A. Bravar",
+   "C. Bronner",
+   "M. Buizza Avanzini",
+   "F. S. Cafagna",
+   "A. Cole",
+   "R. Calland",
+   "S. Cao",
+   "S. L. Cartwright",
+   "M. G. Catanesi",
+   "C. Checchia",
+   "Z. Chen-Wishart",
+   "J. H. Choi",
+   "K. Choi",
+   "J. Coleman",
+   "G. Collazuol",
+   "G. Cowan",
+   "L. Cremonesi",
+   "T. Dealtry",
+   "G. De Rosa",
+   "C. Densham",
+   "D. Dewhurst",
+   "E. L. Drakopoulou",
+   "F. Di Lodovico",
+   "O. Drapier",
+   "J. Dumarchez",
+   "P. Dunne",
+   "M. Dziewiecki",
+   "S. Emery",
+   "A. Esmaili",
+   "A. Evangelisti",
+   "E. Fernandez-Martinez",
+   "T. Feusels",
+   "A. Finch",
+   "A. Fiorentini",
+   "G. Fiorillo",
+   "M. Fitton",
+   "K. Frankiewicz",
+   "M. Friend",
+   "Y. Fujii",
+   "Y. Fukuda",
+   "D. Fukuda",
+   "K. Ganezer",
+   "C. Giganti",
+   "M. Gonin",
+   "N. Grant",
+   "P. Gumplinger",
+   "D. R. Hadley",
+   "B. Hartfiel",
+   "M. Hartz",
+   "Y. Hayato",
+   "K. Hayrapetyan",
+   "J. Hill",
+   "S. Hirota",
+   "S. Horiuchi",
+   "A. K. Ichikawa",
+   "T. Iijima",
+   "M. Ikeda",
+   "J. Imber",
+   "K. Inoue",
+   "J. Insler",
+   "R. A. Intonti",
+   "A. Ioannisian",
+   "T. Ishida",
+   "H. Ishino",
+   "M. Ishitsuka",
+   "Y. Itow",
+   "K. Iwamoto",
+   "A. Izmaylov",
+   "B. Jamieson",
+   "H. I. Jang",
+   "J. S. Jang",
+   "S. H. Jeon",
+   "M. Jiang",
+   "P. Jonsson",
+   "K. K. Joo",
+   "A. Kaboth",
+   "C. Kachulis",
+   "T. Kajita",
+   "J. Kameda",
+   "Y. Kataoka",
+   "T. Katori",
+   "K. Kayrapetyan",
+   "E. Kearns",
+   "M. Khabibullin",
+   "A. Khotjantsev",
+   "J. H. Kim",
+   "J. Y. Kim",
+   "S. B. Kim",
+   "S. Y. Kim",
+   "S. King",
+   "Y. Kishimoto",
+   "T. Kobayashi",
+   "M. Koga",
+   "A. Konaka",
+   "L. L. Kormos",
+   "Y. Koshio",
+   "A. Korzenev",
+   "K. L. Kowalik",
+   "W. R. Kropp",
+   "Y. Kudenko",
+   "R. Kurjata",
+   "T. Kutter",
+   "M. Kuze",
+   "L. Labarga",
+   "J. Lagoda",
+   "P. J. J. Lasorak",
+   "M. Laveder",
+   "M. Lawe",
+   "J. G. Learned",
+   "I. T. Lim",
+   "T. Lindner",
+   "R. P. Litchfield",
+   "A. Longhin",
+   "P. Loverre",
+   "T. Lou",
+   "L. Ludovici",
+   "W. Ma",
+   "L. Magaletti",
+   "K. Mahn",
+   "M. Malek",
+   "L. Maret",
+   "C. Mariani",
+   "K. Martens",
+   "Ll. Marti",
+   "J. F. Martin",
+   "J. Marzec",
+   "S. Matsuno",
+   "E. Mazzucato",
+   "M. McCarthy",
+   "N. McCauley",
+   "K. S. McFarland",
+   "C. McGrew",
+   "A. Mefodiev",
+   "P. Mermod",
+   "C. Metelko",
+   "M. Mezzetto",
+   "J. Migenda",
+   "P. Mijakowski",
+   "H. Minakata",
+   "A. Minamino",
+   "S. Mine",
+   "O. Mineev",
+   "A. Mitra",
+   "M. Miura",
+   "T. Mochizuki",
+   "J. Monroe",
+   "D. H. Moon",
+   "S. Moriyama",
+   "T. Mueller",
+   "F. Muheim",
+   "K. Murase",
+   "F. Muto",
+   "M. Nakahata",
+   "Y. Nakajima",
+   "K. Nakamura",
+   "T. Nakaya",
+   "S. Nakayama",
+   "C. Nantais",
+   "M. Needham",
+   "T. Nicholls",
+   "Y. Nishimura",
+   "E. Noah",
+   "F. Nova",
+   "J. Nowak",
+   "H. Nunokawa",
+   "Y. Obayashi",
+   "H. M. O'Keeffe",
+   "Y. Okajima",
+   "K. Okumura",
+   "Yu. Onishchuk",
+   "E. O'Sullivan",
+   "L. O'Sullivan",
+   "T. Ovsiannikova",
+   "R. A. Owen",
+   "Y. Oyama",
+   "M. Y. Pac",
+   "V. Palladino",
+   "J. L. Palomino",
+   "V. Paolone",
+   "W. Parker",
+   "S. Parsa",
+   "D. Payne",
+   "J. D. Perkin",
+   "C. Pidcott",
+   "E. Pinzon Guerra",
+   "S. Playfer",
+   "B. Popov",
+   "M. Posiadala-Zezula",
+   "J. M. Poutissou",
+   "A. Pritchard",
+   "N. W. Prouse",
+   "G. Pronost",
+   "P. Przewlocki",
+   "B. Quilain",
+   "E. Radicioni",
+   "P. N. Ratoff",
+   "F. Retiere",
+   "C. Riccio",
+   "B. Richards",
+   "E. Rondio",
+   "H. J. Rose",
+   "C. Rott",
+   "S. D. Rountree",
+   "A. C. Ruggeri",
+   "A. Rychter",
+   "R. Sacco",
+   "M. Sakuda",
+   "M. C. Sanchez",
+   "E. Scantamburlo",
+   "M. Scott",
+   "S. M. Sedgwick",
+   "Y. Seiya",
+   "T. Sekiguchi",
+   "H. Sekiya",
+   "S. H. Seo",
+   "D. Sgalaberna",
+   "R. Shah",
+   "A. Shaikhiev",
+   "I. Shimizu",
+   "M. Shiozawa",
+   "Y. Shitov",
+   "S. Short",
+   "C. Simpson",
+   "G. Sinnis",
+   "M. B. Smy",
+   "S. Snow",
+   "J. Sobczyk",
+   "H. W. Sobel",
+   "Y. Sonoda",
+   "R. Spina",
+   "T. Stewart",
+   "J. L. Stone",
+   "Y. Suda",
+   "Y. Suwa",
+   "Y. Suzuki",
+   "A. T. Suzuki",
+   "R. Svoboda",
+   "M. Taani",
+   "R. Tacik",
+   "A. Takeda",
+   "A. Takenaka",
+   "A. Taketa",
+   "Y. Takeuchi",
+   "V. Takhistov",
+   "H. A. Tanaka",
+   "H. K. M. Tanaka",
+   "H. Tanaka",
+   "R. Terri",
+   "M. Thiesse",
+   "L. F. Thompson",
+   "M. Thorpe",
+   "S. Tobayama",
+   "C. Touramanis",
+   "T. Towstego",
+   "T. Tsukamoto",
+   "K. M. Tsui",
+   "M. Tzanov",
+   "Y. Uchida",
+   "M. R. Vagins",
+   "G. Vasseur",
+   "C. Vilela",
+   "R. B. Vogelaar",
+   "J. Walding",
+   "J. Walker",
+   "M. Ward",
+   "D. Wark",
+   "M. O. Wascko",
+   "A. Weber",
+   "R. Wendell",
+   "R. J. Wilkes",
+   "M. J. Wilking",
+   "J. R. Wilson",
+   "T. Xin",
+   "K. Yamamoto",
+   "C. Yanagisawa",
+   "T. Yano",
+   "S. Yen",
+   "N. Yershov",
+   "D. N. Yeum",
+   "M. Yokoyama",
+   "T. Yoshida",
+   "I. Yu",
+   "M. Yu",
+   "J. Zalipska",
+   "K. Zaremba",
+   "M. Ziembicki",
+   "M. Zito",
+   "S. Zsoldos"
+  ],
+  "published": "2018-05-09"
  },
  "1805.09027": {
   "title": "Vacuum energy and the cosmological constant problem in $κ$-Poincaré invariant field theories",
@@ -4404,6 +5091,15 @@
   ],
   "published": "2018-08-22"
  },
+ "1808.08857": {
+  "title": "A status report on the phenomenology of black holes in loop quantum gravity: Evaporation, tunneling to white holes, dark matter and gravitational waves",
+  "authors": [
+   "Aurélien Barrau",
+   "Killian Martineau",
+   "Flora Moulin"
+  ],
+  "published": "2018-08-27"
+ },
  "1808.08962": {
   "title": "Black holes in an Effective Field Theory extension of GR",
   "authors": [
@@ -4441,6 +5137,15 @@
   ],
   "published": "2018-09-13"
  },
+ "1809.06192": {
+  "title": "Induced Spatial Geometry from Causal Structure",
+  "authors": [
+   "Astrid Eichhorn",
+   "Sumati Surya",
+   "Fleur Versteegen"
+  ],
+  "published": "2018-09-17"
+ },
  "1809.06923": {
   "title": "Cosmological Aspects of Higgs Vacuum Metastability",
   "authors": [
@@ -4472,6 +5177,13 @@
    "Matteo Sergola"
   ],
   "published": "2018-10-18"
+ },
+ "1810.11343": {
+  "title": "String theory integrands and supergravity divergences",
+  "authors": [
+   "Boris Pioline"
+  ],
+  "published": "2018-10-26"
  },
  "1811.07786": {
   "title": "Constraints on Hořava gravity from binary black hole observations",
@@ -4526,6 +5238,15 @@
    "Anupam Mazumdar"
   ],
   "published": "2019-03-04"
+ },
+ "1903.09624": {
+  "title": "Second Quantization and the Spectral Action",
+  "authors": [
+   "Rui Dong",
+   "Masoud Khalkhali",
+   "Walter D. van Suijlekom"
+  ],
+  "published": "2019-03-22"
  },
  "1903.11544": {
   "title": "The causal set approach to quantum gravity",
@@ -4634,6 +5355,15 @@
   ],
   "published": "2019-06-11"
  },
+ "1906.05225": {
+  "title": "AdS and the Swampland",
+  "authors": [
+   "Dieter Lust",
+   "Eran Palti",
+   "Cumrun Vafa"
+  ],
+  "published": "2019-06-12"
+ },
  "1906.09583": {
   "title": "Spectral Noncommutative Geometry, Standard Model and all that",
   "authors": [
@@ -4658,6 +5388,18 @@
    "Sougato Bose"
   ],
   "published": "2019-07-02"
+ },
+ "1907.02489": {
+  "title": "Quantum gravity and gravitational-wave astronomy",
+  "authors": [
+   "Gianluca Calcagni",
+   "Sachiko Kuroyanagi",
+   "Sylvain Marsat",
+   "Mairi Sakellariadou",
+   "Nicola Tamanini",
+   "Gianmassimo Tasinato"
+  ],
+  "published": "2019-07-04"
  },
  "1907.03091": {
   "title": "Analytical model for gravitational-wave echoes from spinning remnants",
@@ -4748,6 +5490,14 @@
   ],
   "published": "2019-09-18"
  },
+ "1909.12873": {
+  "title": "Fakeons and microcausality: light cones, gravitational waves and the Hubble constant",
+  "authors": [
+   "Damiano Anselmi",
+   "Antonio Marino"
+  ],
+  "published": "2019-09-27"
+ },
  "1909.13277": {
   "title": "Quantum Gravitational Corrections to a Star Metric and the Black Hole Limit",
   "authors": [
@@ -4800,6 +5550,26 @@
   ],
   "published": "2019-11-22"
  },
+ "1911.11716": {
+  "title": "A tale of two exponentiations in ${\\cal N}=8$ supergravity at subleading level",
+  "authors": [
+   "Paolo Di Vecchia",
+   "Stephen G. Naculich",
+   "Rodolfo Russo",
+   "Gabriele Veneziano",
+   "Chris D. White"
+  ],
+  "published": "2019-11-26"
+ },
+ "1912.09750": {
+  "title": "Unitarity and information in quantum gravity: a simple example",
+  "authors": [
+   "Lautaro Amadei",
+   "Hongguang Liu",
+   "Alejandro Perez"
+  ],
+  "published": "2019-12-20"
+ },
  "1912.13474": {
   "title": "Kerr Black Hole Evaporation and Page Curve",
   "authors": [
@@ -4841,6 +5611,19 @@
    "B. R. Heckel"
   ],
   "published": "2020-02-26"
+ },
+ "2003.00477": {
+  "title": "Shadow and Quasinormal Modes of a Rotating Loop Quantum Black Hole",
+  "authors": [
+   "Cheng Liu",
+   "Tao Zhu",
+   "Qiang Wu",
+   "Kimet Jusufi",
+   "Mubasher Jamil",
+   "Mustapha Azreg-Aïnou",
+   "Anzhong Wang"
+  ],
+  "published": "2020-03-01"
  },
  "2003.00629": {
   "title": "Non-Gaussianities and tensor-to-scalar ratio in non-local $R^{2}$-like inflation",
@@ -4939,6 +5722,15 @@
    "Yen Chin Ong"
   ],
   "published": "2020-05-05"
+ },
+ "2005.02208": {
+  "title": "Polar gravitational perturbations and quasinormal modes of a loop quantum gravity black hole",
+  "authors": [
+   "M. B. Cruz",
+   "F. A. Brito",
+   "C. A. S. Silva"
+  ],
+  "published": "2020-05-04"
  },
  "2005.02309": {
   "title": "Properties of a recent quantum extension of the Kruskal geometry",
@@ -5096,6 +5888,14 @@
    "Yasaman K. Yazdi"
   ],
   "published": "2020-08-18"
+ },
+ "2008.08704": {
+  "title": "Observational tests of the self-dual spacetime in loop quantum gravity",
+  "authors": [
+   "Tao Zhu",
+   "Anzhong Wang"
+  ],
+  "published": "2020-08-19"
  },
  "2008.12619": {
   "title": "CMB-S4: Forecasting Constraints on Primordial Gravitational Waves",
@@ -5356,6 +6156,228 @@
   ],
   "published": "2020-10-19"
  },
+ "2010.16098": {
+  "title": "Search for proton decay via $p\\to e^+π^0$ and $p\\to μ^+π^0$ with an enlarged fiducial volume in Super-Kamiokande I-IV",
+  "authors": [
+   "Super-Kamiokande Collaboration",
+   ":",
+   "A. Takenaka",
+   "K. Abe",
+   "C. Bronner",
+   "Y. Hayato",
+   "M. Ikeda",
+   "S. Imaizumi",
+   "H. Ito",
+   "J. Kameda",
+   "Y. Kataoka",
+   "Y. Kato",
+   "Y. Kishimoto",
+   "Ll. Marti",
+   "M. Miura",
+   "S. Moriyama",
+   "T. Mochizuki",
+   "Y. Nagao",
+   "M. Nakahata",
+   "Y. Nakajima",
+   "S. Nakayama",
+   "T. Okada",
+   "K. Okamoto",
+   "A. Orii",
+   "G. Pronost",
+   "H. Sekiya",
+   "M. Shiozawa",
+   "Y. Sonoda",
+   "Y. Suzuki",
+   "A. Takeda",
+   "Y. Takemoto",
+   "H. Tanaka",
+   "T. Yano",
+   "R. Akutsu",
+   "S. Han",
+   "T. Kajita",
+   "K. Okumura",
+   "T. Tashiro",
+   "R. Wang",
+   "J. Xia",
+   "D. Bravo-Berguno",
+   "L. Labarga",
+   "P. Fernandez",
+   "B. Zaldivar",
+   "F. d. M. Blaszczyk",
+   "E. Kearns",
+   "J. L. Raaf",
+   "J. L. Stone",
+   "L. Wan",
+   "T. Wester",
+   "B. W. Pointon",
+   "J. Bian",
+   "N. J. Griskevich",
+   "W. R. Kropp",
+   "S. Locke",
+   "S. Mine",
+   "M. B. Smy",
+   "H. W. Sobel",
+   "V. Takhistov",
+   "P. Weatherly",
+   "K. S. Ganezer",
+   "J. Hill",
+   "J. Y. Kim",
+   "I. T. Lim",
+   "R. G. Park",
+   "B. Bodur",
+   "K. Scholberg",
+   "C. W. Walter",
+   "A. Coffani",
+   "O. Drapier",
+   "S. El Hedri",
+   "A. Giampaolo",
+   "M. Gonin",
+   "Th. A. Mueller",
+   "P. Paganini",
+   "B. Quilain",
+   "T. Ishizuka",
+   "T. Nakamura",
+   "J. S. Jang",
+   "J. G. Learned",
+   "S. Matsuno",
+   "L. H. V. Anthony",
+   "R. P. Litchfield",
+   "A. A. Sztuc",
+   "Y. Uchida",
+   "V. Berardi",
+   "M. G. Catanesi",
+   "E. Radicioni",
+   "N. F. Calabria",
+   "L. N. Machado",
+   "G. De Rosa",
+   "G. Collazuol",
+   "F. Iacob",
+   "M. Lamoureux",
+   "N. Ospina",
+   "L. Ludovici",
+   "Y. Nishimura",
+   "S. Cao",
+   "M. Friend",
+   "T. Hasegawa",
+   "T. Ishida",
+   "M. Jakkapu",
+   "T. Kobayashi",
+   "T. Matsubara",
+   "T. Nakadaira",
+   "K. Nakamura",
+   "Y. Oyama",
+   "K. Sakashita",
+   "T. Sekiguchi",
+   "T. Tsukamoto",
+   "M. Hasegawa",
+   "Y. Isobe",
+   "H. Miyabe",
+   "Y. Nakano",
+   "T. Shiozawa",
+   "T. Sugimoto",
+   "A. T. Suzuki",
+   "Y. Takeuchi",
+   "S. Yamamoto",
+   "A. Ali",
+   "Y. Ashida",
+   "J. Feng",
+   "S. Hirota",
+   "A. K. Ichikawa",
+   "M. Jiang",
+   "T. Kikawa",
+   "M. Mori",
+   "KE. Nakamura",
+   "T. Nakaya",
+   "R. A. Wendell",
+   "K. Yasutome",
+   "N. McCauley",
+   "P. Mehta",
+   "A. Pritchard",
+   "K. M. Tsui",
+   "Y. Fukuda",
+   "Y. Itow",
+   "H. Menjo",
+   "T. Niwa",
+   "K. Sato",
+   "M. Taani",
+   "M. Tsukada",
+   "P. Mijakowski",
+   "K. Frankiewicz",
+   "C. K. Jung",
+   "G. Santucci",
+   "C. Vilela",
+   "M. J. Wilking",
+   "C. Yanagisawa",
+   "D. Fukuda",
+   "M. Harada",
+   "K. Hagiwara",
+   "T. Horai",
+   "H. Ishino",
+   "S. Ito",
+   "Y. Koshio",
+   "W. Ma",
+   "N. Piplani",
+   "S. Sakai",
+   "M. Sakuda",
+   "Y. Takahira",
+   "C. Xu",
+   "Y. Kuno",
+   "G. Barr",
+   "D. Barrow",
+   "L. Cook",
+   "C. Simpson",
+   "D. Wark",
+   "F. Nova",
+   "T. Boschi",
+   "F. Di Lodovico",
+   "S. Molina Sedgwick",
+   "S. Zsoldos",
+   "J. Y. Yang",
+   "S. J. Jenkins",
+   "J. M. McElwee",
+   "M. D. Thiesse",
+   "L. F. Thompson",
+   "H. Okazawa",
+   "Y. Choi",
+   "S. B. Kim",
+   "I. Yu",
+   "K. Nishijima",
+   "M. Koshiba",
+   "K. Iwamoto",
+   "N. Ogawa",
+   "M. Yokoyama",
+   "A. Goldsack",
+   "K. Martens",
+   "M. R. Vagins",
+   "M. Kuze",
+   "M. Tanaka",
+   "T. Yoshida",
+   "M. Inomoto",
+   "M. Ishitsuka",
+   "R. Matsumoto",
+   "K. Ohta",
+   "M. Shinoki",
+   "J. F. Martin",
+   "C. M. Nantais",
+   "H. A. Tanaka",
+   "T. Towstego",
+   "M. Hartz",
+   "A. Konaka",
+   "P. de Perio",
+   "N. W. Prouse",
+   "S. Chen",
+   "B. D. Xu",
+   "M. Posiadala-Zezula",
+   "B. Richards",
+   "B. Jamieson",
+   "J. Walker",
+   "A. Minamino",
+   "K. Okamoto",
+   "G. Pintaudi",
+   "R. Sasaki"
+  ],
+  "published": "2020-10-30"
+ },
  "2011.00816": {
   "title": "Constraints on Hořava-Lifshitz gravity from GRB 170817A",
   "authors": [
@@ -5412,6 +6434,13 @@
    "Leonardo Modesto"
   ],
   "published": "2020-12-11"
+ },
+ "2012.08251": {
+  "title": "Quantum gravity and gravitational-wave astronomy",
+  "authors": [
+   "Gianluca Calcagni"
+  ],
+  "published": "2020-12-15"
  },
  "2012.11196": {
   "title": "On symmetry breaking in the B-L extended spectral Standard Model",
@@ -5474,6 +6503,14 @@
    "A. Görlich",
    "J. Jurkiewicz",
    "D. Németh"
+  ],
+  "published": "2021-02-27"
+ },
+ "2103.00353": {
+  "title": "Non-unitarity of Minkowskian non-local quantum field theories",
+  "authors": [
+   "Fabio Briscese",
+   "Leonardo Modesto"
   ],
   "published": "2021-02-27"
  },
@@ -5586,6 +6623,17 @@
   ],
   "published": "2021-07-07"
  },
+ "2107.08009": {
+  "title": "One-loop matrix elements of effective superstring interactions: $α'$-expanding loop integrands",
+  "authors": [
+   "Alex Edison",
+   "Max Guillen",
+   "Henrik Johansson",
+   "Oliver Schlotterer",
+   "Fei Teng"
+  ],
+  "published": "2021-07-16"
+ },
  "2107.08485": {
   "title": "One-loop corrections to the spectral action",
   "authors": [
@@ -5603,6 +6651,276 @@
   ],
   "published": "2021-07-19"
  },
+ "2107.11462": {
+  "title": "LEGEND-1000 Preconceptual Design Report",
+  "authors": [
+   "LEGEND Collaboration",
+   "N. Abgrall",
+   "I. Abt",
+   "M. Agostini",
+   "A. Alexander",
+   "C. Andreoiu",
+   "G. R. Araujo",
+   "F. T. Avignone",
+   "W. Bae",
+   "A. Bakalyarov",
+   "M. Balata",
+   "M. Bantel",
+   "I. Barabanov",
+   "A. S. Barabash",
+   "P. S. Barbeau",
+   "C. J. Barton",
+   "P. J. Barton",
+   "L. Baudis",
+   "C. Bauer",
+   "E. Bernieri",
+   "L. Bezrukov",
+   "K. H. Bhimani",
+   "V. Biancacci",
+   "E. Blalock",
+   "A. Bolozdynya",
+   "S. Borden",
+   "B. Bos",
+   "E. Bossio",
+   "A. Boston",
+   "V. Bothe",
+   "R. Bouabid",
+   "S. Boyd",
+   "R. Brugnera",
+   "N. Burlac",
+   "M. Busch",
+   "A. Caldwell",
+   "T. S. Caldwell",
+   "R. Carney",
+   "C. Cattadori",
+   "Y. -D. Chan",
+   "A. Chernogorov",
+   "C. D. Christofferson",
+   "P. -H. Chu",
+   "M. Clark",
+   "T. Cohen",
+   "D. Combs",
+   "T. Comellato",
+   "R. J. Cooper",
+   "I. A. Costa",
+   "V. D'Andrea",
+   "J. A. Detwiler",
+   "A. Di Giacinto",
+   "N. Di Marco",
+   "J. Dobson",
+   "A. Drobizhev",
+   "M. R. Durand",
+   "F. Edzards",
+   "Yu. Efremenko",
+   "S. R. Elliott",
+   "A. Engelhardt",
+   "L. Fajt",
+   "N. Faud",
+   "M. T. Febbraro",
+   "F. Ferella",
+   "D. E. Fields",
+   "F. Fischer",
+   "M. Fomina",
+   "H. Fox",
+   "J. Franchi",
+   "R. Gala",
+   "A. Galindo-Uribarri",
+   "A. Gangapshev",
+   "A. Garfagnini",
+   "A. Geraci",
+   "C. Gilbert",
+   "M. Gold",
+   "C. Gooch",
+   "K. P. Gradwohl",
+   "M. P. Green",
+   "G. F. Grinyer",
+   "A. Grobov",
+   "J. Gruszko",
+   "I. Guinn",
+   "V. E. Guiseppe",
+   "V. Gurentsov",
+   "Y. Gurov",
+   "K. Gusev",
+   "B. Hacket",
+   "F. Hagemann",
+   "J. Hakenmüeller",
+   "M. Haranczyk",
+   "L. Hauertmann",
+   "C. R. Haufe",
+   "C. Hayward",
+   "B. Heffron",
+   "F. Henkes",
+   "R. Henning",
+   "D. Hervas Aguilar",
+   "J. Hinton",
+   "R. Hodak",
+   "H. Hoffmann",
+   "W. Hofmann",
+   "A. Hostiuc",
+   "J. Huang",
+   "M. Hult",
+   "M. Ibrahim Mirza",
+   "J. Jochum",
+   "R. Jones",
+   "D. Judson",
+   "M. Junker",
+   "J. Kaizer",
+   "V. Kazalov",
+   "Y. Kermaïdic",
+   "H. Khushbakht",
+   "M. Kidd",
+   "T. Kihm",
+   "K. Kilgus",
+   "I. Kim",
+   "A. Klimenko",
+   "K. T. Knöpfle",
+   "O. Kochetov",
+   "S. I. Konovalov",
+   "I. Kontul",
+   "K. Kool",
+   "L. L. Kormos",
+   "V. N. Kornoukhov",
+   "M. Korosec",
+   "P. Krause",
+   "V. V. Kuzminov",
+   "J. M. López-Castaño",
+   "K. Lang",
+   "M. Laubenstein",
+   "E. León",
+   "B. Lehnert",
+   "A. Leonhardt",
+   "A. Li",
+   "M. Lindner",
+   "I. Lippi",
+   "X. Liu",
+   "J. Liu",
+   "D. Loomba",
+   "A. Lubashevskiy",
+   "B. Lubsandorzhiev",
+   "N. Lusardi",
+   "Y. Müller",
+   "M. Macko",
+   "C. Macolino",
+   "B. Majorovits",
+   "F. Mamedov",
+   "W. Maneschg",
+   "L. Manzanillas",
+   "G. Marshall",
+   "R. D. Martin",
+   "E. L. Martin",
+   "R. Massarczyk",
+   "D. Mei",
+   "S. J. Meijer",
+   "S. Mertens",
+   "M. Misiaszek",
+   "E. Mondragon",
+   "M. Morella",
+   "B. Morgan",
+   "T. Mroz",
+   "D. Muenstermann",
+   "C. J. Nave",
+   "I. Nemchenok",
+   "M. Neuberger",
+   "T. K. Oli",
+   "G. Orebi Gann",
+   "G. Othman",
+   "V. Palušova",
+   "R. Panth",
+   "L. Papp",
+   "L. S. Paudel",
+   "K. Pelczar",
+   "J. Perez Perez",
+   "L. Pertoldi",
+   "W. Pettus",
+   "P. Piseri",
+   "A. W. P. Poon",
+   "P. Povinec",
+   "A. Pullia",
+   "D. C. Radford",
+   "Y. A. Ramachers",
+   "C. Ransom",
+   "L. Rauscher",
+   "M. Redchuk",
+   "A. L. Reine",
+   "S. Riboldi",
+   "K. Rielage",
+   "S. Rozov",
+   "E. Rukhadze",
+   "N. Rumyantseva",
+   "J. Runge",
+   "N. W. Ruof",
+   "R. Saakyan",
+   "S. Sailer",
+   "G. Salamanna",
+   "F. Salamida",
+   "D. J. Salvat",
+   "V. Sandukovsky",
+   "S. Schönert",
+   "A. Schültz",
+   "M. Schütt",
+   "D. C. Schaper",
+   "J. Schreiner",
+   "O. Schulz",
+   "M. Schuster",
+   "M. Schwarz",
+   "B. Schwingenheuer",
+   "O. Selivanenko",
+   "M. Shafiee",
+   "E. Shevchik",
+   "M. Shirchenko",
+   "Y. Shitov",
+   "H. Simgen",
+   "F. Simkovic",
+   "M. Skorokhvatov",
+   "M. Slavickova",
+   "K. Smolek",
+   "A. Smolnikov",
+   "J. A. Solomon",
+   "G. Song",
+   "K. Starosta",
+   "I. Stekl",
+   "M. Stommel",
+   "D. Stukov",
+   "R. R. Sumathi",
+   "D. A. Sweigart",
+   "K. Szczepaniec",
+   "L. Taffarello",
+   "D. Tagnani",
+   "R. Tayloe",
+   "D. Tedeschi",
+   "M. Turqueti",
+   "R. L. Varner",
+   "S. Vasilyev",
+   "A. Veresnikova",
+   "K. Vetter",
+   "C. Vignoli",
+   "C. Vogl",
+   "K. von Sturm",
+   "D. Waters",
+   "J. C. Waters",
+   "W. Wei",
+   "C. Wiesinger",
+   "J. F. Wilkerson",
+   "M. Willers",
+   "C. Wiseman",
+   "M. Wojcik",
+   "V. H. -S. Wu",
+   "W. Xu",
+   "E. Yakushev",
+   "T. Ye",
+   "C. -H. Yu",
+   "V. Yumatov",
+   "N. Zaretski",
+   "J. Zeman",
+   "I. Zhitnikov",
+   "D. Zinatulina",
+   "A. -K. Zschocke",
+   "A. J. Zsigmond",
+   "K. Zuber",
+   "G. Zuzel"
+  ],
+  "published": "2021-07-23"
+ },
  "2108.06824": {
   "title": "Quantum Gravitational Corrections to the Entropy of a Schwarzschild Black Hole",
   "authors": [
@@ -5610,6 +6928,17 @@
    "Folkert Kuipers"
   ],
   "published": "2021-08-15"
+ },
+ "2109.06191": {
+  "title": "RG of GR from On-shell Amplitudes",
+  "authors": [
+   "Pietro Baratella",
+   "Dominik Haslehner",
+   "Maximilian Ruhdorfer",
+   "Javi Serra",
+   "Andreas Weiler"
+  ],
+  "published": "2021-09-13"
  },
  "2109.06889": {
   "title": "Diagrammar of physical and fake particles and spectral optical theorem",
@@ -5626,6 +6955,15 @@
   ],
   "published": "2021-09-15"
  },
+ "2109.08563": {
+  "title": "On the black hole/string transition",
+  "authors": [
+   "Yiming Chen",
+   "Juan Maldacena",
+   "Edward Witten"
+  ],
+  "published": "2021-09-17"
+ },
  "2109.09753": {
   "title": "Graviton corrections to the Newtonian potential using invariant observables",
   "authors": [
@@ -5634,6 +6972,15 @@
    "R. Verch"
   ],
   "published": "2021-09-20"
+ },
+ "2109.10961": {
+  "title": "Swampland Constraints on Neutrino Masses",
+  "authors": [
+   "E. Gonzalo",
+   "L. E. Ibáñez",
+   "I. Valenzuela"
+  ],
+  "published": "2021-09-22"
  },
  "2109.13949": {
   "title": "Eigenvalue repulsions in the quasinormal spectra of the Kerr-Newman black hole",
@@ -7789,6 +9136,16 @@
   ],
   "published": "2021-12-15"
  },
+ "2112.09444": {
+  "title": "Non-topological logarithmic corrections in minimal gauged supergravity",
+  "authors": [
+   "Marina David",
+   "Victor Godet",
+   "Zhihan Liu",
+   "Leopoldo A. Pando Zayas"
+  ],
+  "published": "2021-12-17"
+ },
  "2201.05174": {
   "title": "A mode-sum prescription for the renormalized stress energy tensor on black hole spacetimes",
   "authors": [
@@ -7807,6 +9164,14 @@
    "David Simmons-Duffin"
   ],
   "published": "2022-01-17"
+ },
+ "2201.09584": {
+  "title": "Breaking of isospectrality of quasinormal modes in nonrotating loop quantum gravity black holes",
+  "authors": [
+   "Daniel del-Corral",
+   "Javier Olmedo"
+  ],
+  "published": "2022-01-24"
  },
  "2202.02773": {
   "title": "Probing Cosmic Inflation with the LiteBIRD Cosmic Microwave Background Polarization Survey",
@@ -8037,6 +9402,14 @@
   ],
   "published": "2022-03-04"
  },
+ "2203.07587": {
+  "title": "Further swampland constraint on Dirac Neutrino",
+  "authors": [
+   "Taiga Harada",
+   "Yu Nakayama"
+  ],
+  "published": "2022-03-15"
+ },
  "2205.01967": {
   "title": "Complementarity-Entanglement Tradeoff in Quantum Gravity",
   "authors": [
@@ -8109,6 +9482,23 @@
    "Jieru Shan"
   ],
   "published": "2022-07-01"
+ },
+ "2207.00606": {
+  "title": "Holographic solar systems and hydrogen atoms: non-relativistic physics in AdS and its CFT dual",
+  "authors": [
+   "Henry Maxfield",
+   "Zahra Zahraee"
+  ],
+  "published": "2022-07-01"
+ },
+ "2207.01080": {
+  "title": "Spacetime Entanglement Entropy: Covariance and Discreteness",
+  "authors": [
+   "Abhishek Mathur",
+   "Sumati Surya",
+   "Nomaan X"
+  ],
+  "published": "2022-07-03"
  },
  "2207.03307": {
   "title": "Towards effective actions for the continuum limit of spin foams",
@@ -8268,6 +9658,14 @@
   ],
   "published": "2022-10-05"
  },
+ "2210.12147": {
+  "title": "Lorentzian inversion in non-relativistic and classical limits",
+  "authors": [
+   "Henry Maxfield",
+   "Zahra Zahraee"
+  ],
+  "published": "2022-10-21"
+ },
  "2210.16072": {
   "title": "Form Factors in Asymptotically Safe Quantum Gravity",
   "authors": [
@@ -8333,6 +9731,15 @@
   ],
   "published": "2023-01-15"
  },
+ "2301.06480": {
+  "title": "Null Geodesics from Ladder Molecules",
+  "authors": [
+   "Anish Bhattacharya",
+   "Abhishek Mathur",
+   "Sumati Surya"
+  ],
+  "published": "2023-01-16"
+ },
  "2301.13525": {
   "title": "Higher-order curvature operators in causal set quantum gravity",
   "authors": [
@@ -8355,6 +9762,13 @@
    "Alessia Platania"
   ],
   "published": "2023-02-08"
+ },
+ "2302.14183": {
+  "title": "Semi-classical rotating black hole in loop quantum gravity",
+  "authors": [
+   "Zhaoyi Xu"
+  ],
+  "published": "2023-02-27"
  },
  "2303.00310": {
   "title": "Quantum Gravitational Corrections to Particle Creation by Black Holes",
@@ -8405,11 +9819,38 @@
   ],
   "published": "2023-04-07"
  },
+ "2304.06759": {
+  "title": "Suppression of proton decay in quantum gravity",
+  "authors": [
+   "Astrid Eichhorn",
+   "Shouryya Ray"
+  ],
+  "published": "2023-04-13"
+ },
+ "2304.06895": {
+  "title": "Axial gravitational quasinormal modes of a self-dual black hole in loop quantum gravity",
+  "authors": [
+   "Sen Yang",
+   "Wen-Di Guo",
+   "Qin Tan",
+   "Yu-Xiao Liu"
+  ],
+  "published": "2023-04-14"
+ },
  "2304.12806": {
   "title": "Supergravity EFTs and swampland constraints",
   "authors": [
    "Niccolò Cribiori",
    "Fotis Farakos"
+  ],
+  "published": "2023-04-25"
+ },
+ "2304.13058": {
+  "title": "Curvature effects in the spectral dimension of spin foams",
+  "authors": [
+   "Alexander Jercher",
+   "Sebastian Steinhaus",
+   "Johannes Thürigen"
   ],
   "published": "2023-04-25"
  },
@@ -8491,6 +9932,18 @@
   ],
   "published": "2023-07-14"
  },
+ "2307.07536": {
+  "title": "Relaxation of experimental parameters in a Quantum-Gravity Induced Entanglement of Masses Protocol using electromagnetic screening",
+  "authors": [
+   "Martine Schut",
+   "Alexey Grinin",
+   "Andrew Dana",
+   "Sougato Bose",
+   "Andrew Geraci",
+   "Anupam Mazumdar"
+  ],
+  "published": "2023-07-14"
+ },
  "2307.13099": {
   "title": "Measuring Gravitational Wave Speed and Lorentz Violation with the First Three Gravitational-Wave Catalogs",
   "authors": [
@@ -8513,6 +9966,16 @@
   ],
   "published": "2023-07-25"
  },
+ "2307.15743": {
+  "title": "Micron-size spatial superpositions for the QGEM-protocol via screening and trapping",
+  "authors": [
+   "Martine Schut",
+   "Andrew Geraci",
+   "Sougato Bose",
+   "Anupam Mazumdar"
+  ],
+  "published": "2023-07-28"
+ },
  "2308.02850": {
   "title": "Hawking radiation of renormalization group improved regular black holes",
   "authors": [
@@ -8527,6 +9990,87 @@
    "Taichiro Kugo"
   ],
   "published": "2023-08-17"
+ },
+ "2308.12362": {
+  "title": "The Compton Spectrometer and Imager",
+  "authors": [
+   "John A. Tomsick",
+   "Steven E. Boggs",
+   "Andreas Zoglauer",
+   "Dieter Hartmann",
+   "Marco Ajello",
+   "Eric Burns",
+   "Chris Fryer",
+   "Chris Karwin",
+   "Carolyn Kierans",
+   "Alexander Lowell",
+   "Julien Malzac",
+   "Jarred Roberts",
+   "Pascal Saint-Hilaire",
+   "Albert Shih",
+   "Thomas Siegert",
+   "Clio Sleator",
+   "Tadayuki Takahashi",
+   "Fabrizio Tavecchio",
+   "Eric Wulf",
+   "Jacqueline Beechert",
+   "Hannah Gulick",
+   "Alyson Joens",
+   "Hadar Lazar",
+   "Eliza Neights",
+   "Juan Carlos Martinez Oliveros",
+   "Shigeki Matsumoto",
+   "Tom Melia",
+   "Hiroki Yoneda",
+   "Mark Amman",
+   "Dhruv Bal",
+   "Peter von Ballmoos",
+   "Hugh Bates",
+   "Markus Böttcher",
+   "Andrea Bulgarelli",
+   "Elisabetta Cavazzuti",
+   "Hsiang-Kuang Chang",
+   "Claire Chen",
+   "Che-Yen Chu",
+   "Alex Ciabattoni",
+   "Luigi Costamante",
+   "Lente Dreyer",
+   "Valentina Fioretti",
+   "Francesco Fenu",
+   "Savitri Gallego",
+   "Giancarlo Ghirlanda",
+   "Eric Grove",
+   "Chien-You Huang",
+   "Pierre Jean",
+   "Nikita Khatiya",
+   "Jürgen Knödlseder",
+   "Martin Krause",
+   "Mark Leising",
+   "Tiffany R. Lewis",
+   "Jan Peter Lommler",
+   "Lea Marcotulli",
+   "Israel Martinez-Castellanos",
+   "Saurabh Mittal",
+   "Michela Negro",
+   "Samer Al Nussirat",
+   "Kazuhiro Nakazawa",
+   "Uwe Oberlack",
+   "David Palmore",
+   "Gabriele Panebianco",
+   "Nicolo Parmiggiani",
+   "Tyler Parsotan",
+   "Sean N. Pike",
+   "Field Rogers",
+   "Hester Schutte",
+   "Yong Sheng",
+   "Alan P. Smale",
+   "Jacob Smith",
+   "Aaron Trigg",
+   "Tonia Venters",
+   "Yu Watanabe",
+   "Haocheng Zhang"
+  ],
+  "published": "2023-08-23"
  },
  "2309.00722": {
   "title": "Quasinormal modes of loop quantum black holes near the Planck scale",
@@ -8570,6 +10114,15 @@
    "Jan Tränkle"
   ],
   "published": "2023-09-29"
+ },
+ "2310.00253": {
+  "title": "Scalar fields around a rotating loop quantum gravity black hole: Waveform, quasi-normal modes and superradiance",
+  "authors": [
+   "Zhong-Wu Xia",
+   "Hao Yang",
+   "Yan-Gang Miao"
+  ],
+  "published": "2023-09-30"
  },
  "2310.00848": {
   "title": "Logarithmic Corrections to Kerr Thermodynamics",
@@ -8668,6 +10221,17 @@
   ],
   "published": "2023-12-06"
  },
+ "2312.08909": {
+  "title": "A compendium of logarithmic corrections in AdS/CFT",
+  "authors": [
+   "Nikolay Bobev",
+   "Marina David",
+   "Junho Hong",
+   "Valentin Reys",
+   "Xuao Zhang"
+  ],
+  "published": "2023-12-14"
+ },
  "2312.09045": {
   "title": "High-energy behavior of scattering amplitudes in theories with purely virtual particles",
   "authors": [
@@ -8690,6 +10254,14 @@
    "Jun Nian"
   ],
   "published": "2023-12-21"
+ },
+ "2401.02480": {
+  "title": "One-loop effective potential in Scherk-Schwarz compactifications of pure d=5 supergravities",
+  "authors": [
+   "Gianguido Dall'Agata",
+   "Fabio Zwirner"
+  ],
+  "published": "2024-01-04"
  },
  "2401.09399": {
   "title": "Causal Dynamical Triangulations: Gateway to Nonperturbative Quantum Gravity",
@@ -9016,6 +10588,16 @@
   ],
   "published": "2024-02-13"
  },
+ "2403.00051": {
+  "title": "Sudden breakdown of effective field theory near cool Kerr-Newman black holes",
+  "authors": [
+   "Gary T. Horowitz",
+   "Maciej Kolanowski",
+   "Grant N. Remmen",
+   "Jorge E. Santos"
+  ],
+  "published": "2024-02-29"
+ },
  "2403.01910": {
   "title": "Status of Birkhoff's theorem in polymerized semiclassical regime of Loop Quantum Gravity",
   "authors": [
@@ -9132,6 +10714,15 @@
   ],
   "published": "2024-06-05"
  },
+ "2406.09909": {
+  "title": "On Bourgain's approach to stochastic homogenization",
+  "authors": [
+   "Mitia Duerinckx",
+   "Marius Lemm",
+   "François Pagano"
+  ],
+  "published": "2024-06-14"
+ },
  "2406.11986": {
   "title": "Quasi-normal mode frequencies and gravitational perturbations of black holes with any subextremal spin in modified gravity through METRICS: the scalar-Gauss-Bonnet gravity case",
   "authors": [
@@ -9174,6 +10765,15 @@
   ],
   "published": "2024-07-10"
  },
+ "2407.09595": {
+  "title": "A non-local way around the no-global-symmetries conjecture in quantum gravity?",
+  "authors": [
+   "Johanna Borissova",
+   "Astrid Eichhorn",
+   "Shouryya Ray"
+  ],
+  "published": "2024-07-12"
+ },
  "2407.12080": {
   "title": "Isospectrality in Effective Field Theory Extensions of General Relativity",
   "authors": [
@@ -9181,6 +10781,23 @@
    "Marina David"
   ],
   "published": "2024-07-16"
+ },
+ "2407.16476": {
+  "title": "Scattering, Absorption and Emission of Highly Excited Strings",
+  "authors": [
+   "Maurizio Firrotta",
+   "Elias Kiritsis",
+   "Vasilis Niarchos"
+  ],
+  "published": "2024-07-23"
+ },
+ "2407.17583": {
+  "title": "God of the Gaps: Random matrix models and the black hole spectral gap",
+  "authors": [
+   "Clifford V. Johnson",
+   "Mykhaylo Usatyuk"
+  ],
+  "published": "2024-07-24"
  },
  "2407.20760": {
   "title": "Quasinormal modes of rapidly rotating Einstein-Gauss-Bonnet-dilaton black holes",
@@ -9231,6 +10848,18 @@
    "Hermann Nicolai"
   ],
   "published": "2024-09-27"
+ },
+ "2410.05380": {
+  "title": "NuFit-6.0: Updated global analysis of three-flavor neutrino oscillations",
+  "authors": [
+   "Ivan Esteban",
+   "M. C. Gonzalez-Garcia",
+   "Michele Maltoni",
+   "Ivan Martinez-Soler",
+   "João Paulo Pinheiro",
+   "Thomas Schwetz"
+  ],
+  "published": "2024-10-07"
  },
  "2411.00938": {
   "title": "Asymptotic Safety within on-shell perturbation theory",
@@ -9306,6 +10935,14 @@
   ],
   "published": "2024-11-30"
  },
+ "2412.03697": {
+  "title": "The spectrum of near-BPS Kerr-Newman black holes and the ABJM mass gap",
+  "authors": [
+   "Matthew Heydeman",
+   "Chiara Toldo"
+  ],
+  "published": "2024-12-04"
+ },
  "2412.07807": {
   "title": "Black Hole Information, Replica Wormholes, and Macroscopic Entanglement",
   "authors": [
@@ -9341,6 +10978,14 @@
   ],
   "published": "2025-02-17"
  },
+ "2502.12474": {
+  "title": "Parameter scanning in a quantum-gravity-induced entanglement of masses (QGEM) experiment with electromagnetic screening",
+  "authors": [
+   "Martine Schut",
+   "Anupam Mazumdar"
+  ],
+  "published": "2025-02-18"
+ },
  "2502.18173": {
   "title": "Logarithmic Corrections for Near-extremal Kerr-Newman Black Holes",
   "authors": [
@@ -9355,6 +11000,16 @@
   "authors": [
    "G. Bossard",
    "K. S. Stelle"
+  ],
+  "published": "2025-03-03"
+ },
+ "2503.01841": {
+  "title": "Amplitude prescriptions in field theories with complex poles",
+  "authors": [
+   "Damiano Anselmi",
+   "Fabio Briscese",
+   "Gianluca Calcagni",
+   "Leonardo Modesto"
   ],
   "published": "2025-03-03"
  },
@@ -9912,6 +11567,131 @@
   ],
   "published": "2025-03-18"
  },
+ "2503.14744": {
+  "title": "Constraints on Neutrino Physics from DESI DR2 BAO and DR1 Full Shape",
+  "authors": [
+   "W. Elbers",
+   "A. Aviles",
+   "H. E. Noriega",
+   "D. Chebat",
+   "A. Menegas",
+   "C. S. Frenk",
+   "C. Garcia-Quintero",
+   "D. Gonzalez",
+   "M. Ishak",
+   "O. Lahav",
+   "K. Naidoo",
+   "G. Niz",
+   "C. Yèche",
+   "M. Abdul-Karim",
+   "S. Ahlen",
+   "O. Alves",
+   "U. Andrade",
+   "E. Armengaud",
+   "J. Behera",
+   "S. BenZvi",
+   "D. Bianchi",
+   "S. Brieden",
+   "A. Brodzeller",
+   "D. Brooks",
+   "E. Burtin",
+   "R. Calderon",
+   "R. Canning",
+   "A. Carnero Rosell",
+   "L. Casas",
+   "F. J. Castander",
+   "M. Charles",
+   "E. Chaussidon",
+   "J. Chaves-Montero",
+   "T. Claybaugh",
+   "S. Cole",
+   "A. P. Cooper",
+   "A. Cuceu",
+   "K. S. Dawson",
+   "A. de la Macorra",
+   "A. de Mattia",
+   "N. Deiosso",
+   "A. Dey",
+   "B. Dey",
+   "Z. Ding",
+   "P. Doel",
+   "D. J. Eisenstein",
+   "S. Ferraro",
+   "A. Font-Ribera",
+   "J. E. Forero-Romero",
+   "L. H. Garrison",
+   "E. Gaztañaga",
+   "H. Gil-Marín",
+   "S. Gontcho A Gontcho",
+   "A. X. Gonzalez-Morales",
+   "G. Gutierrez",
+   "S. He",
+   "M. Herbold",
+   "H. K. Herrera-Alcantar",
+   "C. Howlett",
+   "D. Huterer",
+   "S. Juneau",
+   "R. Kehoe",
+   "D. Kirkby",
+   "T. Kisner",
+   "A. Kremin",
+   "C. Lamman",
+   "M. Landriau",
+   "L. Le Guillou",
+   "A. Leauthaud",
+   "M. E. Levi",
+   "Q. Li",
+   "K. Lodha",
+   "C. Magneville",
+   "M. Manera",
+   "P. Martini",
+   "W. L. Matthewson",
+   "A. Meisner",
+   "J. Mena-Fernández",
+   "R. Miquel",
+   "J. Moustakas",
+   "S. Nadathur",
+   "J. A. Newman",
+   "E. Paillas",
+   "N. Palanque-Delabrouille",
+   "W. J. Percival",
+   "M. M. Pieri",
+   "C. Poppett",
+   "F. Prada",
+   "I. Pérez-Ràfols",
+   "D. Rabinowitz",
+   "C. Ramírez-Pérez",
+   "M. Rashkovetskyi",
+   "C. Ravoux",
+   "H. Rivera-Morales",
+   "J. Rohlf",
+   "A. J. Ross",
+   "G. Rossi",
+   "V. Ruhlmann-Kleider",
+   "L. Samushia",
+   "E. Sanchez",
+   "D. Schlegel",
+   "M. Schubnell",
+   "H. Seo",
+   "F. Sinigaglia",
+   "D. Sprayberry",
+   "T. Tan",
+   "G. Tarlé",
+   "P. Taylor",
+   "W. Turner",
+   "M. Vargas-Magaña",
+   "L. Verde",
+   "M. Walther",
+   "B. A. Weaver",
+   "A. Whitford",
+   "M. Wolfson",
+   "P. Zarrouk",
+   "C. Zhao",
+   "R. Zhou",
+   "H. Zou"
+  ],
+  "published": "2025-03-18"
+ },
  "2503.15181": {
   "title": "Noncommutative Quasinormal Modes and the Violation of Isospectrality",
   "authors": [
@@ -9932,6 +11712,15 @@
    "Nicolás Yunes"
   ],
   "published": "2025-03-19"
+ },
+ "2503.19475": {
+  "title": "Investigating the role of mutual information in the Page curve for a functional renormalization group improved Schwarzschild black hole",
+  "authors": [
+   "Ashis Saha",
+   "Anirban Roy Chowdhury",
+   "Sunandan Gangopadhyay"
+  ],
+  "published": "2025-03-25"
  },
  "2503.19774": {
   "title": "Collapse-based models for gravity do not violate the entanglement-based witness of non-classicality",
@@ -9961,6 +11750,15 @@
   ],
   "published": "2025-04-16"
  },
+ "2504.21077": {
+  "title": "The evaporation of black holes in supergravity",
+  "authors": [
+   "Guanda Lin",
+   "Luca V. Iliesiu",
+   "Mykhaylo Usatyuk"
+  ],
+  "published": "2025-04-29"
+ },
  "2504.21460": {
   "title": "Scalar quasinormal modes, Lyapunov exponents and radii of null geodesics of rotating regular black holes",
   "authors": [
@@ -9968,6 +11766,16 @@
    "Jia-Hui Huang"
   ],
   "published": "2025-04-30"
+ },
+ "2505.01422": {
+  "title": "Neutrino mass generation in asymptotically safe gravity",
+  "authors": [
+   "Gustavo P. de Brito",
+   "Astrid Eichhorn",
+   "Antonio D. Pereira",
+   "Masatoshi Yamada"
+  ],
+  "published": "2025-05-02"
  },
  "2505.09157": {
   "title": "Island rules for the noncommutative black hole",
@@ -10133,6 +11941,22 @@
   ],
   "published": "2025-06-25"
  },
+ "2507.02037": {
+  "title": "An M-theory dS maximum from Casimir energies on Riemann-flat manifolds",
+  "authors": [
+   "Bruno Valeixo Bento",
+   "Miguel Montero"
+  ],
+  "published": "2025-07-02"
+ },
+ "2507.02339": {
+  "title": "Supersymmetry-breaking compactifications on Riemann-flat manifolds",
+  "authors": [
+   "Gianguido Dall'Agata",
+   "Fabio Zwirner"
+  ],
+  "published": "2025-07-03"
+ },
  "2507.12459": {
   "title": "The BAO-CMB Tension and Implications for Inflation",
   "authors": [
@@ -10161,6 +11985,15 @@
    "Voja Radovanović"
   ],
   "published": "2025-07-23"
+ },
+ "2507.22169": {
+  "title": "Self-consistent graviton spectral function in Lorentzian quantum gravity",
+  "authors": [
+   "Jan M. Pawlowski",
+   "Manuel Reichert",
+   "Jonas Wessely"
+  ],
+  "published": "2025-07-29"
  },
  "2507.23442": {
   "title": "Gravitational-wave constraints on noncommutative spacetime from GW190814",
@@ -12026,6 +13859,14 @@
   ],
   "published": "2025-09-10"
  },
+ "2509.12013": {
+  "title": "Quasinormal modes and tidal Love numbers of covariant effective quantum black holes with cosmological constant",
+  "authors": [
+   "Yunlong Liu",
+   "Xiangdong Zhang"
+  ],
+  "published": "2025-09-15"
+ },
  "2510.10270": {
   "title": "Newtonian potential from scattering amplitudes in super-renormalizable gravity",
   "authors": [
@@ -12207,6 +14048,15 @@
   "authors": [
    "William L. Boyce",
    "Jorge E. Santos"
+  ],
+  "published": "2026-03-10"
+ },
+ "2603.10168": {
+  "title": "Towards Two-to-Two Scattering of Scalars in Asymptotically Safe Quantum Gravity",
+  "authors": [
+   "Angelo P. Chiesa",
+   "Jan M. Pawlowski",
+   "Manuel Reichert"
   ],
   "published": "2026-03-10"
  },
@@ -15792,6 +17642,21 @@
   ],
   "published": "2026-03-19"
  },
+ "2603.19763": {
+  "title": "Microstate Counting for rotating (type~II) isolated horizons",
+  "authors": [
+   "Pritam Nanda"
+  ],
+  "published": "2026-03-20"
+ },
+ "2603.20594": {
+  "title": "Branch-dependent ringdown in black-bounce spacetimes: imprints of matter-source ambiguity on quasinormal modes",
+  "authors": [
+   "Hao Yang",
+   "Chen Lan"
+  ],
+  "published": "2026-03-21"
+ },
  "2603.22981": {
   "title": "In-orbit Test of the Weak Equivalence Principle with Atom Interferometry",
   "authors": [
@@ -15830,6 +17695,33 @@
    "R. Loll"
   ],
   "published": "2026-04-07"
+ },
+ "2604.09400": {
+  "title": "Space- vs Time-dependence in taming the infrared instability of projectable Hořava Gravity",
+  "authors": [
+   "Shinji Mukohyama",
+   "Jury Radkovski",
+   "Sergey Sibiryakov"
+  ],
+  "published": "2026-04-10"
+ },
+ "2604.24834": {
+  "title": "Revisiting near-extremal and near-BPS black holes in AdS3 supergravity",
+  "authors": [
+   "Adam Bac",
+   "Alejandra Castro",
+   "Diksha Jain"
+  ],
+  "published": "2026-04-27"
+ },
+ "2604.24861": {
+  "title": "Hawking radiation with dispersion: reconciling the Bogoliubov and tunneling approaches",
+  "authors": [
+   "Francesco Del Porro",
+   "Stefano Liberati",
+   "Marc Schneider"
+  ],
+  "published": "2026-04-27"
  },
  "2604.25918": {
   "title": "de Sitter in String Theory vs. Gibbons & Hawking",
@@ -15880,6 +17772,23 @@
    "Emiliano Maria Glaviano"
   ],
   "published": "2026-05-27"
+ },
+ "2606.01167": {
+  "title": "One-loop divergences for KK theories on $\\mathrm{AdS}\\times S$ spaces; a reanalysis of $\\mathrm{AdS}_4 \\times S^7\\,\\big/$ ABJM precision holography",
+  "authors": [
+   "Federico Arrighi",
+   "Lorenzo Casarin"
+  ],
+  "published": "2026-05-31"
+ },
+ "2606.07868": {
+  "title": "Non-uniqueness of boundary-value problems in Renormalization Group flows",
+  "authors": [
+   "Astrid Eichhorn",
+   "Zois Gyftopoulos",
+   "Aaron Held"
+  ],
+  "published": "2026-06-05"
  },
  "2606.13098": {
   "title": "The Graviton Propagator in Asymptotically Safe Gravity with Non-Local Form Factors",
@@ -15940,6 +17849,15 @@
    "Haiguang Xu"
   ],
   "published": "2026-07-16"
+ },
+ "2607.18398": {
+  "title": "The fermion sector of the SMEFT from asymptotically safe gravity",
+  "authors": [
+   "Astrid Eichhorn",
+   "Moritz Gessner",
+   "Shouryya Ray"
+  ],
+  "published": "2026-07-20"
  },
  "2607.19293": {
   "title": "GWTC-5.0: Tests of General Relativity",
@@ -17790,6 +19708,15 @@
   ],
   "published": "2026-08-29"
  },
+ "2609.00119": {
+  "title": "Black Hole-Tower Correspondence: Species backreaction in minimal black hole limits",
+  "authors": [
+   "Miquel Aparici",
+   "Alvaro Herráez",
+   "Joaquin Masias"
+  ],
+  "published": "2026-08-31"
+ },
  "2609.01039": {
   "title": "Logarithmic corrections to the entropy of near-extremal rotating black holes",
   "authors": [
@@ -17798,6 +19725,15 @@
    "Muktajyoti Saha"
   ],
   "published": "2026-09-01"
+ },
+ "2609.16169": {
+  "title": "A $dS_4$ maximum in M-theory from Casimir energies on Riemann-flat manifolds",
+  "authors": [
+   "Miquel Aparici",
+   "Bruno Valeixo Bento",
+   "Miguel Montero"
+  ],
+  "published": "2026-09-14"
  },
  "2609.22501": {
   "title": "Gravitationally Induced Entanglement of Matter in Quadratic Curvature Gravity and Constraints on Ghost Mass",
@@ -17817,6 +19753,14 @@
   ],
   "published": "2026-09-29"
  },
+ "2610.03247": {
+  "title": "Sampling biases in sprinkled causal sets",
+  "authors": [
+   "Marián Boguñá",
+   "Dmitri Krioukov"
+  ],
+  "published": "2026-10-02"
+ },
  "2610.16054": {
   "title": "Quasinormal modes of rotating black holes with ultralight scalar fields",
   "authors": [
@@ -17831,6 +19775,16 @@
    "Christian Noberto de Souza"
   ],
   "published": "2026-10-14"
+ },
+ "2610.27058": {
+  "title": "Scale-separated AdS vacua on Riemann-Flat Manifolds",
+  "authors": [
+   "Miquel Aparici",
+   "Ivano Basile",
+   "Bruno Valeixo Bento",
+   "Miguel Montero"
+  ],
+  "published": "2026-10-19"
  },
  "2610.36695": {
   "title": "Reconstruction of the Riemann tensor from causal order and element counts",
@@ -17878,6 +19832,19 @@
   ],
   "published": "2026-11-06"
  },
+ "2611.12096": {
+  "title": "Two-Loop $n$-Point Identical Helicity Amplitude for Gravity Minimally Coupled to a Chiral Fermion",
+  "authors": [
+   "Zvi Bern",
+   "Calvin",
+   "Chen",
+   "Enrico Herrmann",
+   "Anthony Morales",
+   "Radu Roiban",
+   "Michael S. Ruf"
+  ],
+  "published": "2026-11-09"
+ },
  "2611.15795": {
   "title": "How to find regular black-hole islands in the swamp",
   "authors": [
@@ -17906,6 +19873,23 @@
    "Kumar S. Gupta"
   ],
   "published": "2026-11-23"
+ },
+ "2611.33359": {
+  "title": "Hamiltonian approach to isospectrality in nonrotating black holes",
+  "authors": [
+   "Guillermo A. Mena Marugán",
+   "Andrés Mínguez-Sánchez",
+   "Carlos F. Sopuerta"
+  ],
+  "published": "2026-11-24"
+ },
+ "2612.17554": {
+  "title": "A bulk Hamiltonian approach to the analytic conformal bootstrap",
+  "authors": [
+   "R Loganayagam",
+   "Avi Wadhwa"
+  ],
+  "published": "2026-12-10"
  },
  "astro-ph/0209274": {
   "title": "Everpresent Lambda",
@@ -18364,12 +20348,28 @@
   ],
   "published": "1997-02-28"
  },
+ "gr-qc/9703090": {
+  "title": "Matrix Elements of Thiemann's Hamiltonian Constraint in Loop Quantum Gravity",
+  "authors": [
+   "Roumen Borissov",
+   "Roberto De Pietri",
+   "Carlo Rovelli"
+  ],
+  "published": "1997-03-31"
+ },
  "gr-qc/9705019": {
   "title": "QSD V : Quantum Gravity as the Natural Regulator of Matter Quantum Field Theories",
   "authors": [
    "Thomas Thiemann"
   ],
   "published": "1997-05-10"
+ },
+ "gr-qc/9710006": {
+  "title": "Quantum Geometry and Thermal Radiation from Black Holes",
+  "authors": [
+   "Kirill Krasnov"
+  ],
+  "published": "1997-10-01"
  },
  "gr-qc/9710007": {
   "title": "Quantum Geometry and Black Hole Entropy",
@@ -18793,6 +20793,14 @@
   ],
   "published": "2003-03-20"
  },
+ "hep-th/0304079": {
+  "title": "Proton Decay in Intersecting D-brane Models",
+  "authors": [
+   "Igor R. Klebanov",
+   "Edward Witten"
+  ],
+  "published": "2003-04-08"
+ },
  "hep-th/0306138": {
   "title": "Heat kernel expansion: user's manual",
   "authors": [
@@ -18887,6 +20895,16 @@
   ],
   "published": "2005-01-14"
  },
+ "hep-th/0502005": {
+  "title": "Toward Realistic Intersecting D-Brane Models",
+  "authors": [
+   "Ralph Blumenhagen",
+   "Mirjam Cvetic",
+   "Paul Langacker",
+   "Gary Shiu"
+  ],
+  "published": "2005-01-31"
+ },
  "hep-th/0502144": {
   "title": "Newton's law in an effective non commutative space-time",
   "authors": [
@@ -18968,6 +20986,14 @@
   ],
   "published": "2006-05-11"
  },
+ "hep-th/0606001": {
+  "title": "Proton decay via dimension-six operators in intersecting D6-brane models",
+  "authors": [
+   "Mirjam Cvetic",
+   "Robert Richter"
+  ],
+  "published": "2006-06-01"
+ },
  "hep-th/0606019": {
   "title": "Transverse Fierz-Pauli symmetry",
   "authors": [
@@ -19022,6 +21048,16 @@
    "Kirill Krasnov"
   ],
   "published": "2006-11-16"
+ },
+ "hep-th/0701014": {
+  "title": "On the Consistency of Twisted Gauge Theory",
+  "authors": [
+   "S. Giller",
+   "C. Gonera",
+   "P. Kosinski",
+   "P. Maslanka"
+  ],
+  "published": "2007-01-02"
  },
  "hep-th/0702112": {
   "title": "Three-Loop Superfiniteness of N=8 Supergravity",
@@ -19228,6 +21264,14 @@
   ],
   "published": "1997-03-25"
  },
+ "hep-th/9707170": {
+  "title": "Self Gravitating Fundamental Strings",
+  "authors": [
+   "Gary T. Horowitz",
+   "Joseph Polchinski"
+  ],
+  "published": "1997-07-18"
+ },
  "hep-th/9711200": {
   "title": "The Large N Limit of Superconformal Field Theories and Supergravity",
   "authors": [
@@ -19262,6 +21306,14 @@
   ],
   "published": "1998-10-07"
  },
+ "hep-th/9901092": {
+  "title": "Fundamental Strings as Black Bodies",
+  "authors": [
+   "D. Amati",
+   "J. G. Russo"
+  ],
+  "published": "1999-01-20"
+ },
  "hep-th/9904012": {
   "title": "A new perspective on matter coupling in 2d quantum gravity",
   "authors": [
@@ -19285,6 +21337,14 @@
    "Frank Wilczek"
   ],
   "published": "1999-07-01"
+ },
+ "hep-th/9907030": {
+  "title": "Self-gravitating fundamental strings and black-holes",
+  "authors": [
+   "Thibault Damour",
+   "Gabriele Veneziano"
+  ],
+  "published": "1999-07-06"
  },
  "hep-th/9907110": {
   "title": "Waves on Noncommutative Spacetime and Gamma-Ray Bursts",

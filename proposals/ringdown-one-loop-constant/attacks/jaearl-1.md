@@ -25,7 +25,7 @@ The note: "Schwarzschild stays an exact solution [1, Sec. 3, Eqs. 6, 12]. The mo
 
 1. The variation of the logarithm itself is dropped. It contributes "terms cubic in curvatures", and the footnote adds that these "are of the same order in derivatives as the ones considered here" [1, Sec. 2, footnote 5].
 2. The surviving term, $\mathrm{Riem}\times\int L\,\mathrm{Riem}$ [1, Eq. 14], is shown to vanish only with the flat-space kernel: $L = L^{\rm flat} + \mathcal{O}(\partial g)$ [1, Eq. 16]. The $\mathcal{O}(\partial g)$ part is not evaluated.
-3. Where the local $c_6$ term is shown to move the metric, the footnote says "there are several local as well as non-local operators at cubic order that would contribute similarly" [1, footnote 8]. The non-local Gauss–Bonnet identity that removes $\gamma$ holds only up to $\mathcal{O}(R^3)$ [2, Eq. 7].
+3. Where the local $c_6$ term is shown to move the metric, the footnote says "there are several local as well as non-local operators at cubic order that would contribute similarly" [1, footnote 8]. The non-local Gauss–Bonnet identity that removes $\gamma$ holds only up to $\mathcal{O}(R^3)$ and boundary terms [2, Eq. 4].
 
 So [1] proves no correction at quadratic order in curvature. The note's step 3 places κ at "second order in curvature in the equation, the same order as the non-local terms cubic in curvature in the action". At that order the background equation reads
 
@@ -44,7 +44,7 @@ Parameter-freeness may well survive: the operators that shift the background hav
 
 ## 4. Step 4 holds, with one unmeasured input
 
-At $r = 2GM$ the local term gives $5\pi c_6 (l_P/GM)^4$ [2, Eq. 14] and, in the other normalisation, $9\pi (c_6/l_P^2)(l_P/GM)^4$ [1, Eq. 26]: one order later, as claimed, for a Planckian coefficient. But $N_2^L$ counts fields lighter than $1/GM$, which is $2\times10^{-12}$ eV for 65 solar masses. Whether the lightest neutrino is below that is not known, so the matter count is 12 or 15. The note should say so.
+At $r = 2GM$ the local term gives $5\pi c_6 (l_P/GM)^4$ [2, Eq. 14] in either normalisation (the 9π that [1, Eq. 26] would give is superseded): one order later, as claimed, for a Planckian coefficient. But $N_2^L$ counts fields lighter than $1/GM$, which is $2\times10^{-12}$ eV for 65 solar masses. Whether the lightest neutrino is below that is not known, so the matter count is 12 or 15. The note should say so.
 
 ```check
 from math import pi

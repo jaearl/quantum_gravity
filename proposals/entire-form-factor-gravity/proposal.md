@@ -5,6 +5,7 @@
 - status: speculative
 - task: 3343 (a further framework); revision 2 under task 3476
 - revision 2, 6 December 2026. Changed: the form factor is now of the power-law class only (the exponential is dropped, for two reasons from accepted notes); the inputs gain F₃ and the couplings of C² and R²; the short-distance prediction is recomputed for the chosen class (bound 0.047 eV, an oscillating departure); rows 8 and 9 of the table follow `requirements.md`; kill conditions restated.
+- accepted since revision 2, to be folded into revision 3 (task 5344): `development/unitarity-complex-poles.md` (with the dressed propagator the framework does need a declared prescription; the title and Step 2 no longer hold as written) and `development/short-range-torque.md` (M > 0.0081 eV, not 0.047 eV). Where this text differs from them, they are right.
 
 ## The idea
 **Step 1: the weakest assumption.** For `zero-action-gravity` it is rule 2, the proper-time cutoff standing for a structure "not given". `quadratic-gravity-fakeon` removed the cutoff with a local four-derivative action; its weakest assumption is the purely-virtual rule for the second spin-2 pole.
@@ -20,7 +21,7 @@
 
 ## The framework
 1. **What is fundamental.** A four-dimensional manifold with a Lorentzian metric and the Standard Model fields, minimally coupled and local. Not assumed: a cutoff, new particles, a rule for extra poles. Given up: locality of the gravitational action below 1/M.
-2. **The rule.** Einstein's action plus terms quadratic in curvature with functions of □ between the curvatures [1, Eq. 27], chosen so that the quadratic action of the fluctuation is Einstein's with □ → a(□)□, the same a in the spin-2 and spin-0 parts [1, Eqs. 11, 13]:
+2. **The rule.** Einstein's action plus terms quadratic in curvature with functions of □ between the curvatures [1, Eq. 27], chosen so that the quadratic action of the fluctuation is Einstein's with □ → a(□)□, the same a in the spin-2 and spin-0 parts (a = c) [1, Eq. 13 and the sentence before it]:
 
 $$ \Pi(k)=\frac{1}{a(-k^2)}\,\Pi_{\rm GR}(k),\qquad a=e^{H},\quad H(z)=\tfrac12\big[\Gamma(0,p^2)+\gamma_E+\ln p^2\big],\quad p=z^{\gamma+1},\ \gamma\ge 3 $$
 
@@ -35,7 +36,7 @@ $$ \Pi(k)=\frac{1}{a(-k^2)}\,\Pi_{\rm GR}(k),\qquad a=e^{H},\quad H(z)=\tfrac12\
 - The couplings of C² and R². With local matter they run at every loop order [6, Sec. 3]; 1/f₂² runs with b = 0.0299 for the Standard Model (`form-factor-matter-loops`, Step 2). Two numbers.
 
 ## Assumptions
-1. The continuation from Euclidean momenta defines unitary amplitudes at every loop order. **From [4], abstract only.**
+1. The continuation from Euclidean momenta defines unitary amplitudes at every loop order. Proved in [4, Secs. II to IV] for a non-local scalar theory whose propagators have no poles besides the physical ones; for gauge theories and gravity it is argued from BRST invariance and Ward identities taken from elsewhere [4, Sec. V]. With complex poles (assumption 2) it does not follow: this continuation then violates the optical theorem, and another prescription has to be declared [10, Secs. 1, 5]. [10] speaks of non-local theories with a finite number of poles; the case of infinitely many is **not shown**. (Source check 3913, jaearl, submission 2412.)
 2. Loops do not add poles that are states. On the real axis this now holds for the chosen class with local matter (`form-factor-matter-loops`, Step 5); complex zeros are **not examined**, and [5] and [6, end of Sec. 2.5] say there are infinitely many in the dressed propagator.
 3. ħ = c = 1; G = 1/M_Pl².
 
@@ -146,9 +147,10 @@ Derived here: the potential table, 0.689, the bound, the threshold. From the not
 1. Biswas, Gerwick, Koivisto & Mazumdar 2012, arXiv:1110.5249. **Opened** (ar5iv): Eqs. 10, 11, 13, 19 to 21, 27 to 33.
 2. Modesto 2012, "Super-renormalizable quantum gravity", arXiv:1107.2403. **Opened** in part: abstract, Eqs. 21, 31, 32, 41, 42.
 3. Edholm, Koshelev & Mazumdar 2016, arXiv:1604.01989. **Opened** in part: abstract, Eqs. 7 to 10.
-4. Briscese & Modesto 2018, arXiv:1803.08827. **Opened**: abstract only.
+4. Briscese & Modesto 2018, arXiv:1803.08827. **Opened** in part (TeX source, by source check 3913): Secs. I, V, VI, the openings of II and IV.
 5. Shapiro 2015, arXiv:1502.00106. **Opened**: abstract only.
 6. Modesto & Rachwał 2015, arXiv:1503.00261. **Opened** in part: abstract, end of Sec. 2.5, Sec. 3, Eq. 22.
 7. Biswas & Okada 2015, arXiv:1407.3331. **Opened**: abstract only.
 8. Donà, Giaccari, Modesto, Rachwał & Zhu 2015, arXiv:1506.04589. **Opened**: abstract only.
 9. In this repository: `proposals/form-factor-matter-loops`, `form-factor-observable-content`, `form-factor-horizon-entropy`; `proposals/entire-form-factor-gravity/requirements.md`. Disclosure: I wrote all of them and revision 1. The project checker was not run.
+10. Anselmi, Briscese, Calcagni & Modesto 2025, "Amplitude prescriptions in field theories with complex poles", arXiv:2503.01841. **Opened** in part (TeX source, by source check 3913): Secs. 1, 5.

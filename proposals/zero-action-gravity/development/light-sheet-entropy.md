@@ -54,7 +54,7 @@ $$
 **Step 5: where the count can be trusted.**
 - Length: Tλ_c = π/(8R) for the unrestricted gas, so R ≥ 1 means λ_c ≤ 0.39/T, against a typical thermal wavelength 2π/(2.7T) = 2.3/T. With the restriction, λ_c falls as T rises and is 2.67ℓ (2.59ℓ) at T\*, against a shortest wavelength 2πℓ; at the peak it is 0.45ℓ (0.56ℓ).
 - Flanagan, Marolf & Wald prove the bound from two pointwise conditions [1, Eqs. 1.10–1.12]; the first is (s_a k^a)² ≤ T_kk/(16πG). For the gas, s_a k^a = s and T_kk = sT, so it reads s ≤ T/(16πG), that is T ≤ T\*/8.
-- They also argue that a description by an entropy current fails for modes not contained in the sheet [1, text after Eq. 1.11].
+- They also note that entropy is described by a current only in certain regimes and over certain scales [1, Sec. I.B]: not on scales short compared with the wavelength of the modes that carry it [1, after Eq. 1.12]. For their first set of hypotheses, modes only partly through the sheet are not counted [1, after Eq. 1.9].
 - For free fields with small backreaction, the bound is proved for the vacuum-subtracted von Neumann entropy on the sheet [2, abstract]. That entropy is not the fluid count on a short sheet. Here the backreaction is not small (the sheet is closed by focusing), so the theorem does not apply directly.
 
 **Step 6: horizon.** In units of A/(48πℓ²), the bulk entanglement entropies are 1 per scalar, 1 per Weyl fermion, 2 per vector (`proposals/sector-entropy-positivity/proposal.md`): 146 and 76 for the two contents, against N₁ − g = 58 and 39.6.

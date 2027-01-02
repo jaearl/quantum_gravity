@@ -8,7 +8,7 @@ I found no work in this approach on quasinormal modes, rotating black holes, mer
 ## Sources
 1. Dittrich & Loll 2005, "Counting a black hole in Lorentzian product triangulations", arXiv:gr-qc/0506035v1, abstract, Sec. 5. **Opened** in part.
 2. Loll, Fabiano, Frattulillo & Wagner 2022, "Quantum Gravity in 30 Questions", arXiv:2206.06762v1, observables discussion. **Opened** in part; text searched.
-3. Loll 2019, "Quantum Gravity from Causal Dynamical Triangulations: A Review", arXiv:1905.08669v1, Secs. 2, 9. Review. **Opened** in part; text searched.
+3. Loll 2019, "Quantum Gravity from Causal Dynamical Triangulations: A Review", arXiv:1905.08669v1, Secs. 3, 9. Review. **Opened** in part; text searched.
 4. Ambjørn & Loll 2026, arXiv:2604.05641, Sec. 10. Review. **Opened** in part; text searched.
 5. Khavkine, Loll & Reska 2010, arXiv:1002.4618v2, abstract, Sec. 5. **Opened** in part.
 

@@ -24,7 +24,7 @@
 
 ## Calculation
 
-**Step 1: the star's correction, as published.** Outside the star, G^L_μν = α(16πG)²(∇_μ∇_ν − g_μν□) ∫_S d⁴x′ √g L(x, x′; μ) T, "where the integral extends only over the source region", T = ρ₀ − 3P [1, Eq. 29]. For constant density and to lowest order in G the integral is 2πρ₀[R_S/r + ln((r + R_S)/(r − R_S))] [1, Eq. 31], and far away g^q_tt = (18α l_P²/R_S²)(2GM/r), g^q_rr = 12GMα l_P²/r³ [1, Eq. 33], with R_S the star's radius. The paper adds that the hole "by taking the limit R_S = 0" cannot be recovered, "as this limit is ill-defined" [1, Sec. 5], and asks in its conclusions how to treat a star that collapses [1, Sec. 6].
+**Step 1: the star's correction, as published.** Outside the star, G^L_μν = α(16πG)²(∇_μ∇_ν − g_μν□) ∫_S d⁴x′ √g L(x, x′; μ) T, "where the integral extends only over the source region", T = ρ₀ − 3P [1, Eq. 29]. For constant density and to lowest order in G the integral is 2πρ₀[R_S/r + ln((r + R_S)/(r − R_S))] [1, Eq. 31], and far away g^q_tt = (18α l_P²/R_S²)(2GM/r), g^q_rr = 12GMα l_P²/r³ [1, Eq. 33], with R_S the star's radius. **Corrected since:** Calmet, Casadio & Kuipers 2019 (arXiv:1909.13277) say Eq. 31 lacks a factor 2 on R_S/r and a sign on the logarithm. The bracket is then 2R_S/r − ln((r + R_S)/(r − R_S)), which starts at −(2/3)(R_S/r)³, so there is no 1/r term and the far-field correction falls as 1/r³ in both components. The paper adds that the hole "by taking the limit R_S = 0" cannot be recovered, "as this limit is ill-defined" [1, Sec. 5], and asks in its conclusions how to treat a star that collapses [1, Sec. 7].
 
 **Step 2: the kernel in time.** The static kernel is L = −(1/2π) P(1/|x − x′|³) plus a local term [1, Eq. 21]. For a spatially uniform source the in-in calculation gives 𝔏(t − t′) = −2 P θ(t − t′)/(t − t′), "clearly causal and real" [2, Eq. 38]. My inference, not in either paper: both are projections of one kernel supported on the past light cone, −(1/2π) θ(t − t′) δ(t − t′ − |x − x′|)/|x − x′|³ suitably regularised. Integrated over time it gives the first; over space, −(1/2π) × 4π/(t − t′), the second. Support on the cone alone is what massless loops in flat four-dimensional space give.
 
@@ -61,7 +61,7 @@ assert abs(1.20 * x / 8.5e-81 - 1) < 0.01 and 1.20 * x * (1e6 * yr / tM) ** -p <
 
 ## What it changes
 
-- **`scorecard/kerr-ringdown.md`: consistent, unchanged.** Basis sentence "Kerr is not exact but holds to parts in 10⁸⁰, at first order in the mass" should read: the 1/r³ tail belongs to matter sources; for the merger remnants the test uses, the exterior is Schwarzschild or Kerr through quadratic order [1], and the first correction is of third and higher order in curvature, of nominal size (l_P/r)², coefficient not derived. (Submission 844, task 3338, already rewrites the cell this way.)
+- **`scorecard/kerr-ringdown.md`: consistent, unchanged.** Basis sentence "Kerr is not exact but holds to parts in 10⁸⁰, at first order in the mass" should read: the 1/r³ tail belongs to matter sources; for the merger remnants the test uses, the exterior is Schwarzschild through quadratic order [1] (Kerr is not treated there; that step is this project's), and the first correction is of third and higher order in curvature, of nominal size (l_P/r)², coefficient not derived. (Submission 844, task 3338, already rewrites the cell this way.)
 - **`development/kerr.md`**: Results 2 and 3 ("at the horizon of a 65 solar-mass hole") should say "outside a star of that mass"; Result 4 is replaced by `ringdown-220.md` (the edits are in submission 844).
 - **`development/ppn-gamma.md`**, **`static-potential.md`**: unaffected; their sources are matter.
 - **`requirements.md`, row 3: partly, unchanged.**
@@ -83,7 +83,7 @@ assert abs(1.20 * x / 8.5e-81 - 1) < 0.01 and 1.20 * x * (1e6 * yr / tM) ** -p <
 
 ## Sources
 
-1. Calmet & El-Menoufi 2017, "Quantum corrections to Schwarzschild black hole", arXiv:1704.00261. **Opened** (ar5iv): Secs. 1, 3, 5, 6; Eqs. 3, 21, 29–33.
+1. Calmet & El-Menoufi 2017, "Quantum corrections to Schwarzschild black hole", arXiv:1704.00261. **Opened** (ar5iv): Secs. 1, 3, 5, 7; Eqs. 3, 21, 29–33. Eq. 31 is corrected in arXiv:1909.13277 (**Opened** for task 3601).
 2. Donoghue & El-Menoufi 2014, "Non-local quantum effects in cosmology 1: quantum memory, non-local FLRW equations and singularity avoidance", arXiv:1402.3252. **Opened** (ar5iv): Sec. 3, Eqs. 38, 39.
 3. Kokkotas & Schmidt 1999, "Quasi-normal modes of stars and black holes", arXiv:gr-qc/9909058. **Opened** (ar5iv): the passage with Eq. 29 (Price's tails).
 4. `proposals/zero-action-gravity/development/kerr.md`, `ppn-gamma.md`, `static-potential.md`; `scorecard/kerr-ringdown.md`. Disclosure: I wrote all four.

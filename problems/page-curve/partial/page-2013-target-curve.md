@@ -70,7 +70,7 @@ near(2 * r * 4 * pi, 15.018, rel=1e-4)
 
 ## What it leaves open
 - A derivation. This file states the target; it derives nothing about why the entropy follows the smaller branch.
-- The corrections near the kink, where neither branch is exact. [1] has more on this that I did not read.
+- The corrections near the kink, where neither branch is exact. [1] expects the kink to be rounded over a time of order M₀² and the peak lowered by O(M₀), from fluctuations in the emission rate and in the hole's position (text after Fig. 1; added from source check 4852).
 - β and γ for the Standard Model's actual massless content, and for a hole hot enough to emit massive particles.
 - Whether any published island calculation reproduces 0.538 rather than 0.646. Not searched.
 - Which observables at null infinity this entropy refers to. Page's curve is for "the radiation"; whether that is an algebra with or without the mass is the subject of a separate dispute this file does not enter.

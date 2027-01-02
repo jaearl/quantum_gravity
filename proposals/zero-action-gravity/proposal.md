@@ -42,7 +42,7 @@ The metric's own Weyl term adds 31 to 108 to the right-hand side if its kernel a
 
 Obligations:
 - **(a)** D₂ has a Euclidean zero at q = 1.02 (1.004 for the Higgs option). For hidden scalars only the metric's own loop can remove it (`smooth-cutoff.md`): kept, it adds an undecaying −2.9 cos(1.01 r/ℓ) to the static force (`static-potential.md`, Result 3).
-- **(b)** Tree-level exchange violates partial-wave unitarity at 0.5/ℓ (0.13/ℓ in the Higgs option's spin-0 channel) [18, Eq. 6]. From there to 1/ℓ everything relies on the whole resummed kernel, which rule 2 uses: unitary in the singlet channel at leading order (`unitarity.md`, Results 1–3).
+- **(b)** Tree-level exchange violates partial-wave unitarity at 0.5/ℓ (0.13/ℓ in the Higgs option's spin-0 channel) [18, Eqs. 6, 7]. From there to 1/ℓ everything relies on the whole resummed kernel, which rule 2 uses: unitary in the singlet channel at leading order (`unitarity.md`, Results 1–3).
 
 | Content beyond SM+3ν (N_s = 4, N_w = 48, N_v = 12), g = 16 | N₁ − g | Left side − 160 | Verdict |
 |---|---|---|---|
@@ -95,7 +95,7 @@ Verdicts: `scorecard/README.md`. File names are in `development/`.
 - `kerr-ringdown`, `newton-quantum-correction`: matter corrects the exterior potential by 3.21 (l_P/r)² if all species are massless, the spin-0 part conditional; the 220 shift is estimated below 10⁻⁸⁰ (`kerr.md`).
 - `two-loop-divergence`: a finite matter-induced Riem³ term; the order-one term not computed (`induced-r3.md`).
 - `entropy-bounds`: no bound derived (`light-sheet-entropy.md`).
-- `bh-entropy`: induced A/4G is entanglement entropy up to contact terms [4–8]; on the flat cone the matter part is derived, the metric's −16 argued (`cone-entropy.md`, `cone-metric-share.md`, `log-coefficient.md`).
+- `bh-entropy`: induced A/4G is entanglement entropy up to contact terms [4, 6–8] ([5] has none: it equates the whole conical entropy with the shift of 1/G); on the flat cone the matter part is derived, the metric's −16 argued (`cone-entropy.md`, `cone-metric-share.md`, `log-coefficient.md`).
 - `hawking-temperature`: a large hole's temperature and flux are unchanged, on a Euclidean reading of rule 2 (`hawking-temperature.md`).
 - `lorentz-violation-photons`: the proper-time cut keeps the photon's dispersion Lorentz invariant; the metric's loop is argued (`photon-dispersion.md`, Results 1–3).
 - `weinberg-witten`: argued, escape (b); attack 3 found it holds.
@@ -159,7 +159,7 @@ Derived here or in `development/`: the pole condition, the table, and the result
 1. Visser 2002, "Sakharov's induced gravity: a modern perspective", arXiv:gr-qc/0204062, Eqs. 7, 18–23, Table 1, Sec. 4. **Opened.**
 2. Calmet, Hsu & Reeb 2008, arXiv:0803.1836, Eq. 15. **Opened** in part.
 3. Calmet, Casadio, Kamenshchik & Teryaev 2017, arXiv:1708.01485, Eqs. 3–15. **Opened** (HTML).
-4. Jacobson 1994, arXiv:gr-qc/9404039. **Abstract opened.**
+4. Jacobson 1994, arXiv:gr-qc/9404039. **Abstract opened**; whole essay read by source check 5054: it claims the entanglement reading with no exception for contact terms (those come from [6, 8]), and it resolves the species problem by letting the Planck length depend on the number of species.
 5. Larsen & Wilczek 1995, arXiv:hep-th/9506066. **Abstract opened.**
 6. Kabat 1995, arXiv:hep-th/9503016. **Abstract opened.**
 7. Donnelly & Wall 2014, arXiv:1412.1895. **Abstract opened.**

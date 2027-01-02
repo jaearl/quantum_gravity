@@ -35,7 +35,7 @@ Each element of the test is published, and the note cites none of these.
 - Kabat [3, Sec. 1]: "a spin one field makes a negative contribution to the coefficient of the Einstein-Hilbert term and also, therefore, to the black hole entropy"; [3, Sec. 3]: the entropy "can and does come out negative"; [3, Sec. 5]: the contact term "does not have a thermal or state counting interpretation within quantum field theory". That is the vector row and horn (i), in 1995.
 - Larsen & Wilczek [4, abstract]: the conical entropy "does not yield an intrinsically positive quantity".
 - Donnelly & Wall 2012 [5], titled "Do gauge fields really contribute negatively to black hole entropy?": in two dimensions the negative term comes from the treatment of zero modes, and a gauge-invariant quantisation gives a contribution "positive, finite, and equal to the entanglement entropy" [5, abstract]. That is horn (ii), computed in $d = 2$.
-- The induced-gravity setting, where no bare term absorbs the mismatch: Jacobson [6, abstract] asks for exactly that; Frolov & Fursaev [7, abstract] answer with $S^{BH} = S_R - Q$, $Q$ a Noether charge of the non-minimal constituents. That is horn (i) as a worked model.
+- The induced-gravity setting, where no bare term absorbs the mismatch: Jacobson [6, abstract] asks for exactly that, and says each field's entanglement entropy enters A/4G in proportion to its share of 1/G, "independent of their number and the nature of their interactions" [6, concluding paragraph]. Kabat [3] is the counterexample for vectors, and Frolov & Fursaev [7] for non-minimal scalars (added from source check 5054 and its review); Frolov & Fursaev [7, abstract] answer with $S^{BH} = S_R - Q$, $Q$ a Noether charge of the non-minimal constituents. That is horn (i) as a worked model.
 
 What remains the note's own is the budget table.
 
@@ -66,7 +66,7 @@ Changes needed: cite [3]–[7] and limit the novelty claim to the budget table; 
 3. Kabat 1995, "Black Hole Entropy and Entropy of Entanglement", arXiv:hep-th/9503016. **Opened** (ar5iv, whole text).
 4. Larsen & Wilczek 1996, "Renormalization of Black Hole Entropy and of the Gravitational Coupling Constant", arXiv:hep-th/9506066. **Abstract opened.**
 5. Donnelly & Wall 2012, arXiv:1206.5831. **Abstract opened.**
-6. Jacobson 1994, "Black Hole Entropy and Induced Gravity", arXiv:gr-qc/9404039. **Abstract opened.**
+6. Jacobson 1994, "Black Hole Entropy and Induced Gravity", arXiv:gr-qc/9404039. **Abstract opened**; whole essay read by source check 5054.
 7. Frolov & Fursaev 1997, "Mechanism of Generation of Black Hole Entropy in Sakharov's Induced Gravity", arXiv:hep-th/9703178. **Abstract opened.**
 8. Casini, Huerta & Rosabal 2014, "Remarks on entanglement entropy for gauge fields", arXiv:1312.1183. **Abstract opened.**
 9. Casini & Huerta 2014, "Entanglement entropy for a Maxwell field: Numerical calculation on a two dimensional lattice", arXiv:1406.2991. **Abstract opened.**

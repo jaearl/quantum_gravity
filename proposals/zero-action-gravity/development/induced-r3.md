@@ -28,7 +28,7 @@ $$\Gamma \supset -\frac{N_b - N_f}{483840\,\pi^2}\left(\int_{\ell^2}^{\infty}\! 
 
 ## Calculation
 
-**1. Reproduce something known: the a₂ coefficient on Ricci-flat backgrounds.** [V, Eq. 4.28] gives 2 Riem² + 30 tr Ω² over 360. With tr Ω² = −Riem² for a vector and −½ Riem² for a Dirac spinor, the weights scalar : Weyl : vector are 1 : 7/4 : −13, the known values (Christensen and Duff; from memory, not opened). The check block recomputes them.
+**1. Reproduce something known: the a₂ coefficient on Ricci-flat backgrounds.** [V, Eq. 4.28] gives 2 Riem² + 30 tr Ω² over 360. With tr Ω² = −Riem² for a vector and −½ Riem² for a Dirac spinor, the weights scalar : Weyl : vector are 1 : 7/4 : −13, the known values ([V, Table 1, column a], which follows Christensen and Duff). The check block recomputes them.
 
 **2. The pure-geometry part of [V, Eq. 4.29].** With R_{μν} = 0 and total derivatives dropped, 9(∇Riem)² + 12 Riem ∇²Riem → 3 Riem ∇²Riem, and
 

@@ -11,7 +11,7 @@ Ema's running of the $R^2$ coefficient is $d\alpha_1/d\ln\mu=-N_s(1+6\xi)^2/(115
 
 $$m_s^2=\frac{4\pi^2M_P^2}{3\,\xi^2\ln(\Lambda^2/\mu^2)} ,$$
 
-the note's $M^2=4\pi^2M_P^2/(3\xi_h^2L)$ with $L\leftrightarrow\ln(\Lambda^2/\mu^2)$. [3, Eq. 1.2] gives the same running and "α_μ ∼ 10^{-2} ξ² ln(Λ/μ) (for N=4)"; $1/(8\pi^2)=0.0127$. The sign convention of assumption 2 matches [1, Eq. 1]. So the leading logarithm is right and is Ema's.
+the note's $M^2=4\pi^2M_P^2/(3\xi_h^2L)$ with $L\leftrightarrow\ln(\Lambda^2/\mu^2)$. [3, Eq. 1.2] gives the same running and "α_μ ∼ 10^{-2} ξ² ln(Λ/μ) (for N=4)"; $1/(8\pi^2)=0.0127$. The sign convention of assumption 2 matches [1, Eq. 1]. So the leading logarithm is right and is published, by Ema and in earlier papers.
 
 One difference, and it is the note's real addition: in [3] Λ is "the scale at which α vanishes", a boundary value. The note fixes it, $\Lambda=e^{0.71}/\ell$. I did not check the constant 1.42.
 

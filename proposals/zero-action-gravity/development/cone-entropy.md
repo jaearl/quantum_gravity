@@ -14,7 +14,7 @@ Apply rule 2 (proper time cut at ℓ²) to the flat cone of angle β and take S 
 | real scalar | 1 | −6ξ | 1 − 6ξ | 1 − 6ξ |
 | Weyl fermion | 1 | 0 | 1 | 1 |
 | gauge vector | 2 | −6 | −4 | −4 |
-| metric, unimodular rule | 2 (assumed) | −18 (by subtraction) | −16 (assumed) | −g = −16 |
+| metric, unimodular rule | 2 (counted: 5 − 3 polarisations, `cone-metric-share.md`, Step 3) | −18 (c = 3, same step) | −16 (argued, `cone-metric-share.md`, Step 4) | −g = −16 |
 
 The matter rows are derived: each species' cone entropy equals its weight in N₁, so the matter total is N₁ A/(48πℓ²). If the metric's loop enters the cone as it enters S⁴, the sum is (N₁ − g) A/(48πℓ²) = A/4G: the ¼ comes out with nothing chosen, and ℓ cancels. It is not a count of states. For the two contents:
 
@@ -63,11 +63,11 @@ This is [1, Eqs. 143, 144]. The review states that it cannot be read as entangle
 
 **Step 6: the matter sum.** Adding Steps 2 to 5, S_matter = N₁ A/(48πℓ²): 74 for the first content and 55.6 for the second. This had to happen: for small deficit only the term of Γ linear in curvature contributes ([2, Sec. 1], after Susskind and Uglum), and ∫√g R = 2A(2π − β) on the cone.
 
-**Step 7: the metric's share.** Two facts and one assumption.
+**Step 7: the metric's share.** Two facts and one step that was an assumption here and is now argued in `development/cone-metric-share.md`.
 
 - In ordinary gravity (de Donder gauge, conformal mode kept) the review finds the weight 𝒟₂ − 6c(4) = 2 − 48 = −46 [1, Eq. 150]. This is the "46" benchmark of the proposal's table, obtained from the same heat-kernel coefficient.
 - For the unimodular rule, attack 5 finds g = 16 on S⁴, where the background is on shell and the value is gauge-independent.
-- **Assumed:** that the same coefficient multiplies ∫R on the cone. The cone is not an Einstein space, the decomposition used in attack 5 does not exist on it, and the first-order deficit is an off-shell deformation; I did not compute the unimodular determinants on the cone. If the two gravitational polarisations carry bulk entropy 2 as the review's counting gives [1, Eq. 130], the metric's contact part is −18.
+- **Argued** (`development/cone-metric-share.md`, Step 4; assumed when this file was written): that the same coefficient multiplies ∫R on the cone. The cone is not an Einstein space, the decomposition used in attack 5 does not exist on it, and the first-order deficit is an off-shell deformation; I did not compute the unimodular determinants on the cone. If the two gravitational polarisations carry bulk entropy 2 as the review's counting gives [1, Eq. 130], the metric's contact part is −18.
 
 **Step 8: Step 6 of `light-sheet-entropy.md`.** That file found the bulk entanglement alone to be 146 and 76 units, 2.52 and 1.92 times A/4G. The table above is the reconciliation: the cone entropy is smaller than the bulk entropy by the vector and metric contact terms, and for the ξ option it is the Higgs contact term, +51.6, that is the largest single entry, larger than the total.
 
@@ -107,10 +107,10 @@ assert 4 * contact(xi) > totB                         # the Higgs contact term e
 ## What it changes
 
 - **`scorecard/bh-entropy.md`: consistent → partial (recommended).** `project/framework-cell.md` asks for a derivation in the repository; the cell named this file as its route up. The matter part is now derived with sources opened, and the ¼ follows with no parameter chosen, by a method that does not use the first law (the partition function is taken off shell in β).
-- **Why not reproduces.** (i) The metric's share on the cone is assumed, not computed. (ii) The entropy is not a count: the propagating modes carry 2.5 or 1.9 times A/4G, and the balance is contact terms that the review says have no statistical meaning; for the ξ option the Higgs contact term alone exceeds the total. (iii) Only the flat cone, the leading area term; for a black hole the review says the leading term is the same [1, after Eq. 81], which I did not recheck on Schwarzschild.
+- **Why not reproduces.** (i) The metric's share on the cone is argued (`cone-metric-share.md`, Step 4), not computed on the cone itself. (ii) The entropy is not a count: the propagating modes carry 2.5 or 1.9 times A/4G, and the balance is contact terms that the review says have no statistical meaning; for the ξ option the Higgs contact term alone exceeds the total. (iii) Only the flat cone, the leading area term; for a black hole the review says the leading term is the same [1, after Eq. 81], which I did not recheck on Schwarzschild.
 - **Requirement 7 stays not met:** no state space. This file shows what a state space would have to account for.
 - **`proposals/sector-entropy-positivity`:** the table agrees with that note's budget row by row. Its dilemma stands, and this file sits on one horn: with the proper-time cutoff the horizon entropy of the framework is the Gibbons–Hawking kind, not a von Neumann entropy of the fields.
-- **Requirements row 1** lists "the entropy's ¼" as not fixed or declared. With the assumption of Step 7 it is fixed.
+- **Requirements row 1** lists "the entropy's ¼" as not fixed or declared. With Step 7, now argued, it is fixed.
 
 ## What was tried and not done
 
@@ -121,6 +121,7 @@ assert 4 * contact(xi) > totB                         # the Higgs contact term e
 
 1. The check block passes the project checker. Recomputed by hand: the regulated sums Σn e^{−εn} − 1/ε² → −1/12 and Σ(n + ½)e^{−ε(n+½)} − 1/ε² → +1/24 (ζ(−1) and the Hurwitz value), so the spinor component carries −½ of the scalar's cone term, as Step 3 says; and 146 − 72 − 16 = 58.
 2. **Decision on the held question** (partial or consistent). Partial. `project/framework-cell.md` scores partial for a derivation in a special case, and the repository already scored `newton-quantum-correction` partial with the matter part derived and the metric's part not computed. The same holds here: the matter part on the flat cone is derived, the metric's −16 is assumed, and the cell must say so in its basis. Reproduces needs the metric's share on the cone and a state count.
+3. (Task 3356, 7 December 2026, from `development/cone-metric-share.md`.) Step 7's "assumed" is now "argued": under the unimodular rule the coefficient of ∫R is gauge independent off shell, so the cone gives the metric −16 through ∫R = α∫R_reg + 4π(1 − α)A (that file's Step 4), and its Step 3 counts the two polarisations and the contact term −18 directly. The result table, Step 7, "Why not reproduces" and the remark on requirement 1 were changed. `bh-entropy` stays partial. The coordinator's decision note above is left as written.
 
 ## Sources
 

@@ -28,7 +28,7 @@ where N₂ᴸ counts, with the weights of N₂, only fields lighter than 1/GM. F
 ## Conventions
 
 - ħ = c = 1, l_P² = G; GM is the hole's mass in length units, 96.0 km for 65 solar masses; r_s = 2GM = 192 km.
-- N₂ = N_s + 3N_f + 12N_V over real scalars, two-component fermions and vectors: 74 + 3 × 48 + 12 × 12 = 362. This is the N of [1, Eq. 27].
+- N₂ = N_s + 3N_f + 12N_V over real scalars, two-component fermions and vectors: 74 + 3 × 48 + 12 × 12 = 362. This is the N of [1, Eq. 27]; "two-component" is this file's reading, [1] does not say.
 - 1/G = (N₁ − g)/(12πℓ²), with N₁ − g = 58 (hidden scalars) or 39.6 (Higgs ξ).
 - [2] writes ε_i = 1/(M⁶Λ_i⁶) [2, Eq. 3] and δ_l = (Re δω/(ε Re ω₀), Im δω/(ε Im ω₀)) [2, Eq. 18].
 

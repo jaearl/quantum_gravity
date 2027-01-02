@@ -10,7 +10,7 @@ I found no calculation of the speed of gravitational waves in this approach. Gra
 2. Mielczarek 2015 (revised 2018), "From Causal Dynamical Triangulations To Astronomical Observations", arXiv:1503.08794v2, abstract, astrophysics section, conclusions. **Opened** in part.
 3. Coumbe 2015, "Quantum gravity without vacuum dispersion", arXiv:1512.02519, abstract, closing section. **Opened** in part.
 4. Reitz, Németh, Rajbhandari, Görlich & Gizbert-Studnicki 2022, "Generalised spectral dimensions in non-perturbative quantum gravity", arXiv:2207.05117, abstract, Secs. 1, 5. **Opened** in part.
-5. Loll 2019, arXiv:1905.08669v1, Sec. 4. Review. **Opened** in part.
+5. Loll 2019, arXiv:1905.08669v1, Sec. 5, footnote 10. Review. **Opened** in part.
 
 **Where I looked (30 November 2026, local date):** a web search for gravitational waves, dispersion and phenomenology in causal dynamical triangulations, and the text of [1–5].
 

@@ -68,7 +68,7 @@ assert abs(mneg * g / 26.1 - 1) < 0.01 and abs(0.438 * MPl ** 2 / m * g / 16.2 -
 | 1, 11 | partly | five gravitational inputs, not four |
 
 ## How it differs from existing approaches
-[1] computes the running; [2] notes the freedom. Reading the running as the entropy's logarithm for this framework, the count of inputs, and the 26 g figure are this note's.
+[1] recomputes the one-loop running, with the Gauss-Bonnet coupling, and confirms an earlier four-dimensional result (Avramidi and Barvinsky); [2] notes the freedom. Reading the running as the entropy's logarithm for this framework, the count of inputs, and the 26 g figure are this note's.
 
 ## What it predicts
 1. S − A/4G is not a constant: below 16 g it grows as 7.55 ln r_H.
@@ -82,6 +82,10 @@ assert abs(mneg * g / 26.1 - 1) < 0.01 and abs(0.438 * MPl ** 2 / m * g / 16.2 -
 
 ## Derived, argued, assumed
 Derived: E3, E4, the numbers. From sources: E1, E2. Argued: E5, assumption 3. From memory: assumption 4, the 1/45 and 212.
+
+## Review notes (coordinator)
+
+1. (30 December 2026; source check 3627 by jaearl, submission 1243, review 2587.) **16 g is not an upper bound on the second branch.** The branch of static holes in [2] continues past the point where [2] stops, to smaller horizons and larger masses (arXiv:1704.05493, Sec. 5.3; see the review notes of `proposals/fakeon-black-hole`). So assumption 2's "above 16 g by [2]", E3's "the 16 g below which a second branch exists" and prediction 2's "the only static solutions there" are not established. Uniqueness holds only above the second branch's largest mass, about 23 g by the reviewer's unpublished calculation. The entropy constant, its running, the 26 g and the use of 16 g as the scale r_H ≈ 1/m_χ do not depend on this.
 
 ## Sources
 1. de Berredo-Peixoto & Shapiro 2005, "Higher Derivative Quantum Gravity with Gauss-Bonnet Term", arXiv:hep-th/0412249. **Opened** in part (ar5iv): abstract, Eqs. 1, 38 to 40, 79.

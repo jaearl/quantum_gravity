@@ -14,12 +14,12 @@ Attacker: jaearl (I did not write the note). Verdict: **weakened; needs a change
 
 Lü, Perkins, Pope & Stelle, letter [1] (TeX source): with α = ½ "for each choice of r₀ > r₀^min, where r₀^min ≈ 0.876, we can find a non-Schwarzschild static black hole"; its mass "decreases as r₀ increases", vanishes at r₀ ≈ 1.143 and is negative beyond; "M^max = ½ r₀^min ≈ 0.438". The trace argument is as B2 states, assuming "D_iR goes to zero sufficiently rapidly at spatial infinity". The conversion to 16 g is right (check block).
 
-- The numerics cover "r₀^min ≈ 0.876 < r₀ < 1.5" only. Beyond 1.5 nothing is shown.
+- The numerics cover "r₀^min ≈ 0.876 < r₀ < 1.5" only. That is the range of the fit; beyond it, Fig. 2 shows one solution, at r₀ = 2.
 - **Prediction 2 is wrong for the second branch.** There the horizon grows as the mass falls: the massless member has r₀ = 1.14/m_χ.
 
 ## 2. B4 does not follow (target 2)
 
-**(a) The source is not zero in vacuum.** By the repository's reading note of [3] (not reopened), the projected equations have the fakeon average acting on T − U, with U "at least quadratic in the perturbation". In vacuum T = 0 but U ≠ 0, so "no source, hence zero" holds at first order in κ only, and the second branch exists "owing to nonlinear dependence" on its parameter [2, Conclusion].
+**(a) The source is not zero in vacuum.** By the repository's reading note of [3] (not reopened), the projected equations have the fakeon average acting on T − U, with U collecting "the corrections that are at least quadratic in $h_{\mu \nu }$" [3, Sec. 5, after Eq. 5.6; quotation corrected by source check 3594]. In vacuum T = 0 but U ≠ 0, so "no source, hence zero" holds at first order in κ only, and the second branch exists "owing to nonlinear dependence" on its parameter [2, Conclusion].
 
 **(b) With a source, the projected field is there.** For a static source the half sum of the retarded and advanced Green functions is the static Yukawa function, so the projection changes nothing. For a point mass [2, Sec. 4.3.1] gives
 

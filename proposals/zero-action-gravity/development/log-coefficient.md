@@ -25,7 +25,7 @@ This is the first black-hole number on which the framework's two ways of meeting
 ## Conventions
 
 - Euclidean signature; ħ = c = 1; a is the horizon radius, A = 4πa² for Schwarzschild, so ln a = ½ ln A up to a constant.
-- Heat kernel of −(∇² + E) with bundle curvature Ω: its s⁰ coefficient in four dimensions is K₀ = (16π²)⁻¹ tr[(1/180) Riem² + (1/12) Ω_μν Ω^μν + ½E²] on a Ricci-flat background (the terms with Ricci or □ dropped; Vassilevich's a₄, quoted from `development/induced-r3.md`, not reopened).
+- Heat kernel of −(∇² + E) with bundle curvature Ω: its s⁰ coefficient in four dimensions is K₀ = (16π²)⁻¹ tr[(1/180) Riem² + (1/12) Ω_μν Ω^μν + ½E²] on a Ricci-flat background (the terms with Ricci or □ dropped; Vassilevich's a₄, arXiv:hep-th/0306138, Eq. 4.28, quoted from `development/induced-r3.md`, not reopened).
 - Rule 2 of the proposal: ln Z = ½ ∫ ds/s Tr K for a real boson, with the lower limit s = ℓ²; a Dirac field enters as −½ ∫ ds/s Tr K of the squared operator, a Weyl field with half that.
 - Sen's n_F counts Dirac fields [1, Eq. 1.2]; N_w = 2n_F.
 

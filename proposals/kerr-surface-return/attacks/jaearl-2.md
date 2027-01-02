@@ -84,7 +84,7 @@ assert abs((1 + zmax)**-0.5 - 0.99996) < 1e-6
 
 ## What was tried
 
-- Not tried: a numerical amplification factor at ωM = 0.31 (Teukolsky solver); the fit coefficients in [B, Table VIII] (not reached); a time-domain comparison.
+- Not tried: a numerical amplification factor at ωM = 0.31 (Teukolsky solver); (the fit coefficients were later found in [B, Table VIII] and match); a time-domain comparison.
 
 ## Sources
 

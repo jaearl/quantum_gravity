@@ -8,7 +8,7 @@ One aspect of general relativity is recovered in simulations. The quantum univer
 ## Sources
 1. Ambjørn, Görlich, Jurkiewicz & Loll 2007 (revised 2009), "Planckian Birth of the Quantum de Sitter Universe", arXiv:0712.2485v2. **Abstract opened.**
 2. Klitgaard & Loll 2020, "How round is the quantum de Sitter universe?", arXiv:2006.06263v1. **Abstract opened.**
-3. Loll 2019, "Quantum Gravity from Causal Dynamical Triangulations: A Review", arXiv:1905.08669v1, Secs. 2, 4, 8, 9. Review. **Opened** in part.
+3. Loll 2019, "Quantum Gravity from Causal Dynamical Triangulations: A Review", arXiv:1905.08669v1, Secs. 3, 5, 8, 9. Review. **Opened** in part.
 4. Cooperman 2014, "Making the case for causal dynamical triangulations", arXiv:1410.0670. **Opened** in part.
 5. Ambjørn & Loll 2026, "Causal Dynamical Triangulations: New Lattice Theory of Quantum Gravity", arXiv:2604.05641, Secs. 6–10. Review. **Opened** in part.
 6. Khavkine, Loll & Reska 2010, "Coupling a Point-Like Mass to Quantum Gravity", arXiv:1002.4618v2, abstract, Sec. 5. **Opened** in part.
@@ -23,8 +23,8 @@ Against the entry's five parts:
 - **Size and signature:** about 20 Planck lengths, after Wick rotation. [3] says that Euclidean and Lorentzian results for a massive particle are subtle to relate.
 
 ## Disputes
-- **Status:** [4] calls the evidence for the classical limit "convincing", but says the approach must still show whether Newtonian gravity emerges, "arguably the most important test". [3] lists strengthening the evidence for a classical limit as an open issue.
-- **Foliation:** [3] argues that the lattice time layers are an artefact that breaks no symmetry. [7] finds a de Sitter universe without a preferred foliation, in 2+1 dimensions only.
+- **Status:** [4] calls the evidence for the classical limit "convincing", but says the approach must still show whether Newtonian gravity emerges, which it calls, with an "arguably", "the most important test of any theory of gravity". [3] lists strengthening the evidence for a classical limit as an open issue.
+- **Foliation:** [3] argues that the lattice time layers are an artefact that breaks no symmetry. [7] finds a de Sitter universe without a preferred foliation, in 2+1 dimensions only. [4] calls a distinguished foliation "definitely cause for concern", and finds "scant evidence" that it persists in the continuum limit above 1+1 dimensions.
 - **Outside critics:** I found no published claim that the classical limit fails. Doubts I found come from within the field.
 
 Searched 1 December 2026 (site time; 30 November locally).

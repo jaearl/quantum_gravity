@@ -24,7 +24,7 @@ Unit: u = A/(48πℓ²), a minimal scalar's entropy, so A/4G = (N₁ − g) u. F
 $$S = \int \mathcal{D}E_\perp\, p(E_\perp)\,\big[-\ln p(E_\perp) + S(\rho_{E_\perp})\big].$$
 
 - **R2, weight.** The state is thermal in the boost Hamiltonian H at the Hawking temperature; the edge modes are "thermally populated according to their boost energy" [2, before Eq. 4].
-- **R3, what is counted.** States of fixed energy E, where E = H − T_H Q and Q = 2π Σ_s ξ_s ∫_Σ φ_s² [1, Eqs. 3.11, 3.12]. The number of them at the peak of the distribution is exp(S_R − Q̄), S_R the entropy of the modes of R1 [1, Eq. 1.1].
+- **R3, what is counted.** States of fixed energy E, where E = H − T_H Q and Q = 2π Σ_s ξ_s ∫_Σ φ_s² [1, Eqs. 1.2, 3.11, 3.12]. The number of them at the peak of the distribution is exp(S_R − Q̄), S_R the entropy of the modes of R1 [1, Eqs. 1.1, 7.23].
 
 **The count** (derived from the weights of `cone-entropy.md`; arithmetic in the check block):
 
@@ -32,7 +32,7 @@ $$S = \int \mathcal{D}E_\perp\, p(E_\perp)\,\big[-\ln p(E_\perp) + S(\rho_{E_\pe
 |---|---|---|---|
 | scalar, fermion and vector bulk modes | 74 + 48 + 24 = 146 | 4 + 48 + 24 = 76 | entanglement of propagating modes |
 | vector edge modes, 12 × (−6) | −72 | −72 | −∫ p ln p of E⊥ [2] |
-| horizon charge, −Q̄ = −6ξ per scalar | 0 | +51.6 | not an entropy [1] |
+| horizon charge, −Q̄ = −6ξ per scalar | 0 | +51.6 | minus the soft-mode entropy [1, Eq. 7.18]; no states of R1 |
 | metric | −16 | −16 | assumption 5 |
 | total | 58 = N₁ − g | 39.6 = N₁ − g | A/4G |
 
