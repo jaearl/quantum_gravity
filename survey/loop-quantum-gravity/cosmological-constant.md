@@ -3,11 +3,11 @@
 - verdict: consistent
 
 ## Basis
-A cosmological constant can be put into spin foams, and its value is an input. A simple change to the vertex amplitude gives the de Sitter solution in spin-foam cosmology, at large distance [1]. An SL(2,C) Chern–Simons construction gives, for one 4-simplex, the Regge action with a cosmological term [2]. Both leave the measured number free, which is the entry's weak pass at best. I found no model with the observed matter and Λ together, and nothing from the full theory that predicts 10⁻¹²², so `consistent`.
+A cosmological constant can be put into spin foams, and its value is an input. A simple change to the vertex amplitude gives the de Sitter solution in spin-foam cosmology, at large distance [1]. An SL(2,C) Chern–Simons construction gives, for one 4-simplex, the Regge action with a cosmological term [2]. Both take Λ as an input and select no value, the entry's weak pass at best; [2] allows only discrete values, 12π/(Λγ) an integer [2, Eq. 3.37], a spacing far too fine to test. I found no model with the observed matter and Λ together, and nothing from the full theory that predicts 10⁻¹²², so `consistent`.
 
 ## Sources
 1. Bianchi, Krajewski, Rovelli & Vidotto 2011, "Cosmological constant in spinfoam cosmology", arXiv:1101.4049, abstract, Secs. I, IV. **Opened** in part.
-2. Haggard, Han, Kamiński & Riello 2014, arXiv:1412.7546. **Abstract opened.**
+2. Haggard, Han, Kamiński & Riello 2014, arXiv:1412.7546, abstract, Sec. 3.2 (Eqs. 3.31–3.38). **Opened** in part.
 3. Han, Huang & Zipfel 2017, "Spin foam propagator", arXiv:1711.11162, abstract, Sec. I. **Opened** in part.
 4. Bianchi & Rovelli 2010, "Why all these prejudices against a constant?", arXiv:1002.3966, abstract, vacuum-energy section. **Opened** in part.
 5. Perez & Sudarsky 2017, "Dark energy from quantum gravity discreteness", arXiv:1711.05183, abstract, estimate. **Opened** in part.

@@ -23,6 +23,6 @@ I found no emission calculation from the full theory. In simplified settings Haw
 - **Rotating holes:** none found in this search.
 
 ## Disputes
-- **Thermal or discrete:** [4] finds area levels so dense that Hawking's spectrum is effectively recovered. [5] argues against [4]: still discrete, and truncated below some frequency. [8] simulates evaporation and expects observable departures.
+- **Thermal or discrete:** [4] finds area levels so dense that Hawking's spectrum is effectively recovered for macroscopic holes. [5] argues against [4]: still discrete, and truncated below some frequency. [8] simulates evaporation and expects observable departures.
 - **Does it last?** [6] quantises matter by the polymer method used in loop quantum gravity. It finds that the effect disappears, after milliseconds for a solar-mass hole. This opposes [1]'s conclusion that black-body radiation is robust. The settings differ, and I found no paper settling it.
 - **Other effective models:** [2] says earlier proposals that changed the temperature or entropy had not imposed all the consistency conditions.

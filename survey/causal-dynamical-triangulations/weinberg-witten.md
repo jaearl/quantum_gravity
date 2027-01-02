@@ -6,7 +6,7 @@
 I found no published paper that applies the Weinberg–Witten theorem to causal dynamical triangulations. The theorem concerns massless particles in flat space with a Lorentz-covariant stress tensor. This approach sums over curved lattice geometries without a background, has not identified a graviton (`graviton-spin2`), and has not reached questions of local Lorentz invariance [1]. So its assumptions cannot yet be checked one by one, and the likely escapes below are my inference.
 
 ## Sources
-1. Loll 2019, "Quantum Gravity from Causal Dynamical Triangulations: A Review", arXiv:1905.08669v1, Sec. 4, footnote 10, Sec. 9. Review. **Opened** in part; text searched.
+1. Loll 2019, "Quantum Gravity from Causal Dynamical Triangulations: A Review", arXiv:1905.08669v1, Secs. 4, 5 (footnote 10), 9. Review. **Opened** in part; text searched.
 2. Ambjørn & Loll 2026, arXiv:2604.05641, Secs. 1–2, 4, 8, 10. Review. **Opened** in part; text searched.
 3. Loll, Fabiano, Frattulillo & Wagner 2022, "Quantum Gravity in 30 Questions", arXiv:2206.06762v1. **Opened** in part; text searched.
 4. Jenkins 2009, "Constraints on emergent gravity", arXiv:0904.0453v2, Sec. III. Essay. **Opened.**

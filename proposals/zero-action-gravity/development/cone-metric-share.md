@@ -21,7 +21,7 @@ In units of A/(48πℓ²), in which a minimal scalar counts 1:
 
 ## Conventions
 
-- 1/G = (N₁ − g)/(12πℓ²), so A/4G = (N₁ − g) A/(48πℓ²). [1] and [2] write a field's share as (𝒟_s/6 − c_s) with 𝒟_s its on-shell degrees of freedom [2, Eqs. 2.7, 2.8]; a weight here is 6 times that.
+- 1/G = (N₁ − g)/(12πℓ²), so A/4G = (N₁ − g) A/(48πℓ²). [1] and [2] write a field's share as (𝒟_s/6 − c_s) with 𝒟_s its on-shell degrees of freedom [2, Eqs. 2.6 to 2.8]; a weight here is 6 times that.
 - Cone of angle 2πα about the horizon surface Σ; entropy S = (α∂_α − 1)W at α = 1 [2, Eq. 7.2].
 - "Entanglement entropy": the curvature's delta function at the tip is left out of the operators. "Cone entropy": it is kept, to first order in 1 − α [2, Secs. 7.1, 7.2].
 

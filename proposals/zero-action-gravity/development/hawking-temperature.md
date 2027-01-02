@@ -83,7 +83,7 @@ assert abs((1 / 10)**2 - 0.01) < 1e-15
 
 ## Not done
 
-- The Lorentzian question. If the cutoff is applied to the Lorentzian kernel, the local expansion of step 1 is not available [4, Sec. 2.3], and the outgoing modes trace back to trans-Planckian frequencies at the horizon. Whether the flux survives is then the trans-Planckian problem; [3] argues from its abstract that high-frequency changes need not alter evaporation, in a different (fluid) model. Nothing here decides it for rule 2.
+- The Lorentzian question. If the cutoff is applied to the Lorentzian kernel, the local expansion of step 1 is not available as an asymptotic series [4, Sec. 2.3] (the same coefficients still define the counterterms), and the outgoing modes trace back to trans-Planckian frequencies at the horizon. Whether the flux survives is then the trans-Planckian problem; [3] argues from its abstract that high-frequency changes need not alter evaporation, in a different (fluid) model. Nothing here decides it for rule 2.
 - The non-perturbative remainder of the Euclidean expansion (Result item 2), and partial waves with L ≳ r_s/ℓ.
 - A derivation that the spectrum is thermal, as opposed to just the flux. That would need the Bogoliubov coefficients with the cutoff, or the Unruh argument that high-frequency changes do not alter evaporation [3, abstract]. It is not done here.
 - Greybody factors for the framework's 194-state content.

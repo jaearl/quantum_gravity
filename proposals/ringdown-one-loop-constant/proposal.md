@@ -18,14 +18,14 @@ Write the shift of the 220 quasinormal frequency as
 
 $$\frac{\delta\omega}{\omega} = \big(\kappa\,N_2^{L} + \kappa_g\big)\,\frac{1}{120\pi}\Big(\frac{l_P}{GM}\Big)^2 ,$$
 
-with N₂ᴸ = N_s + 3N_f + 12N_V counting light real scalars, two-component fermions and vectors (the N of [1, Eq. 27]), κ a complex number from matter loops and κ_g from the graviton's own loop. The claim is that κ and κ_g are fixed numbers. Four steps:
+with N₂ᴸ = N_s + 3N_f + 12N_V counting light real scalars, two-component fermions and vectors (the N of [1, Eq. 27]; "two-component" is this note's reading, [1] does not say), κ a complex number from matter loops and κ_g from the graviton's own loop. The claim is that κ and κ_g are fixed numbers. Four steps:
 
 1. **Background.** With the local terms c₁R² + c₂R_μν² + c₃Riemann² and the non-local αR ln□R + βR_μν ln□R^μν + γRiemann ln□Riemann, Schwarzschild stays an exact solution [1, Sec. 3, Eqs. 6, 12]. The modes are perturbations of the same metric as in general relativity.
 2. **Free coefficients drop out.** After the Gauss–Bonnet identity the local field equation carries a Ricci factor in every term [1, Eqs. 4, 6]. Linearised about a Ricci-flat background it is linear in δR_μν, so the modes of general relativity, which have δR_μν = 0, remain solutions for any c₁, c₂. The scale μ in the logarithms multiplies the same local terms, so the answer cannot depend on μ. (My step; [1] makes the μ argument for the background.)
 3. **What is left.** The variation of γRiemann ln□Riemann at first order in the perturbation, with δR_μν = 0, reduces by the Bianchi identity to commutators of derivatives with ln□: background curvature times δRiemann. That is second order in curvature in the equation, the same order as the non-local terms cubic in curvature in the action, whose coefficients for massless fields are dimensionless and known in principle (the third-order form factors of covariant perturbation theory; not opened). Their relative size is G × curvature × N₂ᴸ/(120π), the combination in [1, Eq. 27].
 4. **What cannot compete.** The local Riemann³ term has a free coefficient, but of dimension length²: with a Planckian value it enters at (l_P/GM)⁴. A field of mass m gives a fixed local Riemann³ term, (N_b − N_f)/15120 per unit 1/(16π²m²) on Ricci-flat backgrounds (`proposals/zero-action-gravity/development/induced-r3.md`), smaller by (m GM)⁻². The quartic terms treated in [3] are smaller still.
 
-The route to κ: (a) the retarded kernel of ln□ acting on a rank-four tensor on Schwarzschild; (b) the third-order form factors, reduced on a Ricci-flat background; (c) the first-order formula δω = −⟨ψ̃|δV|ψ⟩/(2ω⟨ψ̃|ψ⟩) with the mode functions of general relativity, as [3] does for its local potentials [3, Eqs. 18, 19].
+The route to κ: (a) the retarded kernel of ln□ acting on a rank-four tensor on Schwarzschild; (b) the third-order form factors, reduced on a Ricci-flat background; (c) the first-order formula δω = −⟨ψ̃|δV|ψ⟩/(2ω⟨ψ̃|ψ⟩) with the mode functions of general relativity. [3] does not use this formula: for its local potentials it integrates the corrected master equations directly [3, Eqs. 18, 19]; to first order the two must agree. (Corrected 30 December 2026: source check 3615 by jaearl, submission 1258, review 2591.)
 
 ```mermaid
 flowchart LR

@@ -10,7 +10,7 @@
 
 ## Assumptions
 1. Inflation is driven by the R² scalar, at leading order in 1/N, with n_s − 1 = −2/N [1, Eq. 7.3]. All approaches compared here are used with that or with their own stated model.
-2. The fakeon framework's condition m_χ > m_φ/4 [1, Eq. 4.9], which sets the lower edge. It is under attack in task 3411.
+2. The fakeon framework's condition m_χ > m_φ/4 [1, Eq. 4.9], which sets the lower edge. [1, Eq. 4.15] is a stricter alternative, m_χ ≥ 0.312 m_φ, which would raise the edge to ρ ≥ 0.163. It is under attack in task 3411.
 3. The measured tilt is 0.9649 ± 0.0042, the value quoted in [1].
 4. Each survey cell's number is what its source says; I took them from the cells and did not reopen those sources.
 
@@ -29,7 +29,7 @@ the lower edge from x > 1/16 and the upper from x → ∞ [1, Eq. 7.5]. ρ is a 
 
 | Approach, model | r | ρ | Source of the number |
 |---|---|---|---|
-| quadratic-gravity-fakeon | 4.1 × 10⁻⁴ to 3.7 × 10⁻³ | 1/9 to 1 | [1, Eq. 7.5]; its N = 60 example is 0.4 to 3 × 10⁻³ |
+| quadratic-gravity-fakeon | 4.1 × 10⁻⁴ to 3.7 × 10⁻³ | 1/9 (0.163 under [1, Eq. 4.15]) to 1 | [1, Eq. 7.5]; its N = 60 example is 0.4 to 3 × 10⁻³ |
 | asymptotic safety, flow to Starobinsky | 12/N²: 3.7 × 10⁻³ | 1 | `survey/asymptotic-safety/tensor-modes.md`, its refs. 1, 4 |
 | loop quantum cosmology, Starobinsky potential | 4.3 × 10⁻³ | 1 (the cell: "the standard inflationary value") | `survey/loop-quantum-gravity/tensor-modes.md`, its ref. 1 |
 | asymptotic safety, Bonanno & Platania | 0.0050 to 0.0076 for N = 60 to 50 | 1.5 to 1.6 (as N²r/12) | same cell, its ref. 2 |

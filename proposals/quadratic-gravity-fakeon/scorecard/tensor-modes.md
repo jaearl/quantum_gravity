@@ -10,7 +10,7 @@
 `constraints/tensor-modes.md`: scalar and tensor spectra at 0.05 Mpc⁻¹ from the theory's own initial state. Pass: r < 0.036 with a scalar spectrum that fits.
 
 ## Calculation
-From [1, Eq. 7.3], with x = m_χ²/m_φ² > 1/16 [1, Eq. 4.9]:
+From [1, Eq. 7.3], with x = m_χ²/m_φ² > 1/16 [1, Eq. 4.9] (x ≥ 0.097 under the stricter Eq. 4.15):
 
 $$r = \frac{24x}{N^2(1 + 2x)},\qquad n_{\mathcal R} - 1 = -\frac{2}{N},\qquad n_T = -\frac{r}{8}.$$
 

@@ -16,7 +16,7 @@ I found no published work that identifies a massless helicity-±2 state in causa
 
 ## Special cases and limits
 - **Nearest work, scalars:** [3] and [4] study the nonlocal wave operator for a scalar field. [3] finds evidence that the original four-dimensional version is unstable. [4] finds a continuum of massive modes, which it says do not propagate in the asymptotic states of the free theory, but the four-dimensional Hamiltonian is not positive definite. In four dimensions it also has a pair of complex-mass modes. They are kept out of the asymptotic states by its choice of quantisation (the Wheeler propagator), which it says "arises by construction" [4, Sec. 5.2]. If a graviton obeyed a similar operator, the entry's "no ghosts" condition would be the question (my inference).
-- **Nearest work, gravitational waves:** [5] sprinkles causal sets into a given linearised plane wave and asks whether curvature can be read back. It estimates that about 10⁸ elements are needed, against the 10⁶ it can simulate. The wave is put in, not derived.
+- **Nearest work, gravitational waves:** [5] sprinkles causal sets into a given linearised plane wave and asks whether curvature can be read back. It estimates that at least 10⁸ elements are needed (about 10⁹ for the paper's expected chain parameter), against the 10⁶ it can simulate (precision from audit #2011). The wave is put in, not derived.
 - **Entry's parts:** spectrum, soft emission and equality of couplings: none computed.
 
 ## Disputes

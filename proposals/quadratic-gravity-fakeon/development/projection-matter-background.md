@@ -18,7 +18,7 @@
 
 - ħ = c = 1; conformal time η, a′/a = 𝓗 = aH, ε = −Ḣ/H²; D = d²/dη² + k²; u one polarisation of the tensor mode with comoving wavenumber k.
 - Tensor action as in `late-time-tensor.md`, Step 2: 8πG S = ∫dη [a²(u′² − k²u²) − (Du)²/m_χ²]. The scalar φ sits at its minimum.
-- The rule: [1] solves its fakeon equation "by means of the arithmetic average of the retarded and advanced potentials" [1, Sec. 3], for an approximate equation valid at large k|τ| on de Sitter, and matches to flat space there. Applying the same average to a general classical background is this file's step (Step 2), not the source's.
+- The rule: [1] solves its fakeon equation "by means of the arithmetic average of the retarded and advanced potentials" [1, Sec. 4, before Eq. 4.6], for an approximate equation valid at large k|τ| on de Sitter, and matches to flat space there. Applying the same average to a general classical background is this file's step (Step 2), not the source's.
 - Numerical units: matter era a = η², 𝓗 = 2/η; m = 30, k = 12 in units of the inverse of the conformal time at a = 1.
 
 ## Calculation

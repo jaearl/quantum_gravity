@@ -11,7 +11,7 @@ I found no calculation of the long-distance quantum correction to the Newtonian 
 
 The text search can miss hits broken across lines, and titles miss much; this is not an exhaustive search.
 
-**What exists instead.** Quantum calculations concern divergences: renormalisability is proved for the projectable theory [4] and the non-projectable one [8], and beta functions are computed for the projectable theory [5]. These give running couplings at high energy, not the q² ln(−q²) term in low-energy scattering.
+**What exists instead.** Quantum calculations concern divergences: renormalisability is proved for the projectable theory [4] and claimed for the non-projectable one [8, abstract], and beta functions are computed for the projectable theory [5]. These give running couplings at high energy, not the q² ln(−q²) term in low-energy scattering.
 
 **Would the number apply?** (judgment) The entry's 41/(10π) assumes only massless gravitons in the loop and a Lorentz-invariant low-energy theory. Hořava gravity has an extra light scalar in general, a preferred frame, and G runs as in [6], vanishing at both ends of the flow (the infrared fall is a trend of the one-loop flow of marginal couplings, which [6] calls "unlikely" to give a free theory, not a controlled limit). If the infrared limit is general relativity with the scalar decoupled (in the projectable theory the scalar has "a tachyonic instability at low energies" [6]), the effective-theory argument gives 41/(10π) automatically; if the scalar stays light and coupled, it adds its own term. No source read works this out, so it is neither a success nor a failure.
 

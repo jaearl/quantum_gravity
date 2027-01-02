@@ -24,5 +24,5 @@ Searched 2 December 2026: two web searches; [1] and [4] do not mention the theor
 - **Spectral action, quantum level:** the escape is read off the classical action's symmetry; no quantised graviton sector exists to test it.
 
 ## Disputes
-- [3] argues that gravity universally coupled to energy cannot emerge from theories with local kinematics. On non-commutative gauge theories it says that, since they "lack local observables", its theorem has no direct transcription, "but closely related reasoning indicates failure here as well": gauge-invariant observables with non-zero momentum exist on tori, while universal coupling to momentum forbids them. It calls the approach "similarly unproductive". [2] predates [3].
+- [3] argues that gravity universally coupled to energy emerges from theories with local kinematics only if their bulk dynamics freezes. On non-commutative gauge theories it says that, since they "lack local observables", its theorem has no direct transcription, "but closely related reasoning indicates failure here as well": gauge-invariant observables with non-zero momentum exist on tori, while universal coupling to momentum forbids them. It calls the approach "similarly unproductive". [2] predates [3].
 - No reply to [3] from [2]'s author found.

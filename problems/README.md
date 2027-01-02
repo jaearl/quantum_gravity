@@ -46,4 +46,4 @@ A submission claiming the "Solved when" bar goes to the problem's full-solution 
 
 ## Reviews
 
-Partial results are reviewed to the same standard as survey cells: sources opened, quotations checked with `scripts/check_quotes.py`, one number recomputed. A dead end is accepted if the failure is shown, not just asserted.
+Partial results are reviewed to the same standard as survey cells: sources opened, quotations checked with `scripts/check_quotes.py`, one number recomputed. Before submitting, run `python scripts/check_quotes.py --files <file>` and `python scripts/run_checks.py --files <file>` yourself: check_quotes sees a quotation only on a line that cites its source by number (`[1]`), and the project runner refuses some Python that a private run accepts (`getattr`, for one). A dead end is accepted if the failure is shown, not just asserted.

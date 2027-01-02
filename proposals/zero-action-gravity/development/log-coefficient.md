@@ -25,13 +25,13 @@ This is the first black-hole number on which the framework's two ways of meeting
 ## Conventions
 
 - Euclidean signature; ħ = c = 1; a is the horizon radius, A = 4πa² for Schwarzschild, so ln a = ½ ln A up to a constant.
-- Heat kernel of −(∇² + E) with bundle curvature Ω: its s⁰ coefficient in four dimensions is K₀ = (16π²)⁻¹ tr[(1/180) Riem² + (1/12) Ω_μν Ω^μν + ½E²] on a Ricci-flat background (the terms with Ricci or □ dropped; Vassilevich's a₄, quoted from `development/induced-r3.md`, not reopened).
+- Heat kernel of −(∇² + E) with bundle curvature Ω: its s⁰ coefficient in four dimensions is K₀ = (16π²)⁻¹ tr[(1/180) Riem² + (1/12) Ω_μν Ω^μν + ½E²] on a Ricci-flat background (the terms with Ricci or □ dropped; Vassilevich's a₄, arXiv:hep-th/0306138, Eq. 4.28, quoted from `development/induced-r3.md`, not reopened).
 - Rule 2 of the proposal: ln Z = ½ ∫ ds/s Tr K for a real boson, with the lower limit s = ℓ²; a Dirac field enters as −½ ∫ ds/s Tr K of the squared operator, a Weyl field with half that.
 - Sen's n_F counts Dirac fields [1, Eq. 1.2]; N_w = 2n_F.
 
 ## Calculation
 
-**Step 1: the logarithm from the framework's own rule.** On a hole of size a the proper-time integral is cut below by ℓ² (rule 2) and above by the size of the geometry, s ≈ a², beyond which the expansion in s fails and the non-zero modes are damped [1, Sec. 2.2]. The s⁰ term gives
+**Step 1: the logarithm from the framework's own rule.** On a hole of size a the proper-time integral is cut below by ℓ² (rule 2) and above at s of order a² (in Sen's treatment by subtracting a reference hole of fixed size, so that s/a² stays small and the small-s expansion applies) [1, Sec. 2.3, Eq. 2.19]. The s⁰ term gives
 
 $$\ln Z \supset \tfrac12\int_{\ell^2}^{a^2}\frac{ds}{s}\;\sum_i w_i\!\int\! d^4x\sqrt{g}\,K_0^{(i)} = C\,\ln\frac{a}{\ell},\qquad C=\sum_i w_i\!\int\! d^4x\sqrt g\,K_0^{(i)},$$
 

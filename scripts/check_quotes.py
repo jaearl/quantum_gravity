@@ -41,6 +41,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / ".quote-cache"
+CACHE_MARK = "%% assembled-v3\n"
 ARXIV = re.compile(r"arXiv:\s*([a-z-]+(?:\.[A-Z]{2})?/\d{7}|\d{4}\.\d{4,5})", re.IGNORECASE)
 QMARK = re.compile(r"[\"“”]")
 REPO = re.compile(r"`[^`]+\.(md|py|lean|json)`[^\"“”\[]{0,60}$")
@@ -83,7 +84,8 @@ def fetch(ident: str) -> str | None:
     f = CACHE / (ident.replace("/", "_") + ".txt")
     if f.exists():
         t = f.read_text(encoding="utf-8")
-        return t or None
+        if t.startswith(CACHE_MARK):                                     # older caches joined files unordered
+            return t[len(CACHE_MARK):] or None
     req = urllib.request.Request(f"https://arxiv.org/e-print/{ident}", headers={"User-Agent": "quote-check/1.0"})
     try:
         with urllib.request.urlopen(req, timeout=60) as r:
@@ -102,13 +104,42 @@ def fetch(ident: str) -> str | None:
         with tarfile.open(fileobj=io.BytesIO(data)) as tar:              # read members, never extract
             for m in tar.getmembers():
                 if m.isfile() and m.name.lower().endswith((".tex", ".ltx")) and m.size < 5_000_000:
-                    texts.append(tar.extractfile(m).read().decode("latin-1"))
+                    texts.append((m.name, tar.extractfile(m).read().decode("latin-1")))
     except tarfile.TarError:
         if data[:4] != b"%PDF":
-            texts.append(data.decode("latin-1"))
-    t = "\n".join(texts)
-    f.write_text(t, encoding="utf-8")
+            texts.append(("main.tex", data.decode("latin-1")))
+    t = assemble(texts)
+    f.write_text(CACHE_MARK + t, encoding="utf-8")
     return t or None
+
+
+def assemble(files: list[tuple[str, str]]) -> str:
+    """one TeX text in reading order: the main file with its \\input and \\include files put in place
+    (archive order alone puts a split paper's sections before its preamble or after its bibliography)"""
+    by_name = {}
+    for name, text in files:
+        stem = name.rsplit(".", 1)[0]
+        by_name[stem] = by_name[stem.split("/")[-1]] = text
+    main = next((n for n, t in files if "\\begin{document}" in t), None)
+    if main is None:
+        return "\n".join(t for _, t in files)
+    used = set()
+
+    def inline(text: str, depth: int) -> str:
+        def put(m):
+            key = (m.group(2) or m.group(3)).strip().removesuffix(".tex").removeprefix("./")
+            if depth > 5 or key in used or key not in by_name:
+                return m.group(0)
+            used.add(key)
+            return "\n" + inline(by_name[key], depth + 1) + "\n"
+        # both \input{name} and the brace-less \input name.tex
+        return re.sub(r"(?<!%)\\(input|include)(?:\s*\{([^}]*)\}|\s+([\w./-]+))", put, text)
+
+    body = inline(dict(files)[main], 0)
+    # never drop text: files the main file did not pull in go at the end
+    rest = [t for n, t in files if n != main and n.rsplit(".", 1)[0] not in used
+            and n.rsplit(".", 1)[0].split("/")[-1] not in used]
+    return "\n".join([body] + rest)
 
 
 def sources(lines: list[str]) -> dict[int, str]:
@@ -144,14 +175,26 @@ def grams(w: list[str], n: int) -> set[tuple]:
 SECTION = re.compile(r"\\(section|subsection|subsubsection|appendix)\*?(?:\{([^{}]*(?:\{[^{}]*\}[^{}]*)*)\})?")
 
 
+def expand_section_macros(t: str) -> str:
+    """\\sect{Title} -> \\section{Title} when the paper defines \\sect as a wrapper round \\section{#1}
+    (1207.3123 does); without this those sections are missed and the rest are misnumbered"""
+    for name, kind in re.findall(r"\\(?:re)?newcommand\*?\{?\\(\w+)\}?\[1\]\{[^\n]*?\\((?:sub){0,2}section)\*?\{#1\}", t):
+        if name != kind:
+            t = re.sub(r"\\" + name + r"(?=\{)", lambda _: "\\" + kind, t)
+    return t
+
+
 def index(t: str):
     """word runs of the whole paper, and of each section, labelled like 'Sec. 2.4 (title)'"""
     def runs(text):
         # two readings: math dropped, and math kept as words (so "flows to z=1" matches "$z=1$")
         kept = words(re.sub(r"\\[a-zA-Z@]+\*?", " ", re.sub(r"(?m)(?<!\\)%.*$", " ", text)))
         return set().union(*(grams(w, n) for w in (tex_to_words(text), kept) for n in (2, N)))
-    body = t.split("\\begin{document}", 1)[-1]
+    body = expand_section_macros(t).split("\\begin{document}", 1)[-1]
+    body = re.sub(r"(?m)(?<!\\)%.*$", " ", body)     # a commented-out \section must not shift the numbering
     cuts = list(SECTION.finditer(body))
+    starred = lambda m: re.match(r"\\[a-z]+\*", m.group(0)) is not None
+    numbered = any(m.group(1) == "section" and not starred(m) for m in cuts)   # else a letter: count them all
     secs, num, appendix = [("front matter", runs(body[:cuts[0].start()] if cuts else body))], [0, 0, 0], False
     for i, m in enumerate(cuts):
         kind, title = m.group(1), (m.group(2) or "").strip()
@@ -159,10 +202,13 @@ def index(t: str):
             appendix, num = True, [0, 0, 0]
             continue
         level = ("section", "subsection", "subsubsection").index(kind)
-        num[level] += 1
-        num[level + 1:] = [0] * (2 - level)
-        first = chr(64 + num[0]) if appendix else str(num[0])
-        label = ".".join([first] + [str(x) for x in num[1:level + 1]])
+        if numbered and starred(m):                  # \section*{Notation} has no number and must not shift the others
+            label = "unnumbered"
+        else:
+            num[level] += 1
+            num[level + 1:] = [0] * (2 - level)
+            first = chr(64 + num[0]) if appendix else str(num[0])
+            label = ".".join([first] + [str(x) for x in num[1:level + 1]])
         end = cuts[i + 1].start() if i + 1 < len(cuts) else len(body)
         title = re.sub(r"\\[a-zA-Z@]+\*?|[{}$]", "", title)[:40]
         secs.append((f"{'App.' if appendix else 'Sec.'} {label} ({title})", runs(body[m.end():end])))

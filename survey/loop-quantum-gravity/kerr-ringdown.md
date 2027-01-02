@@ -16,11 +16,11 @@ No published work I found computes the entry's target, the 220 gravitational mod
 8. Barreira, Carfora & Rovelli 1996, arXiv:gr-qc/9603064v1. **Opened** in part.
 
 ## Special cases and limits
-- **Rotation:** [3–5] build rotating metrics with the Newman–Janis algorithm and study *scalar* modes. In [3] larger corrections lower the fundamental frequency and damping rate; in [4] the polymeric parameter lowers the frequency.
+- **Rotation:** [3–5] build rotating metrics with the Newman–Janis algorithm and study *scalar* modes. In [3] larger corrections lower the fundamental frequency and damping rate; in [4] the polymeric parameter lowers the frequency, but its printed metric misses the self-dual hole at a = 0 (codinhood, partial self-dual-rotating-light-ring).
 - **Data:** [5] runs a ringdown fit but calls it methodological, not a physical constraint, because its spectrum is scalar and the waveform tensor.
 - **Free parameters:** in the self-dual metric the polymeric parameter does not depend on mass and is a free choice, so it could matter for astrophysical holes [2]. Ringdown data could bound it once tensor modes of a rotating version exist (judgment).
 - **Isospectrality:** [1] finds axial and polar modes differ slightly, recovering Schwarzschild at large mass. It says more rigorous work is needed on negligibility for astrophysical holes.
-- **Area spectrum:** [7] shows that Bekenstein's area quantisation could change absorption and cause echoes, and calls for predictions from specific theories. With loop quantum gravity's spectrum, [8] finds level spacing exponentially small in the area, so [7]'s effects may not carry over (my inference).
+- **Area spectrum:** [7] shows that Bekenstein's area quantisation could change absorption and cause echoes, and calls for predictions from specific theories. With loop quantum gravity's spectrum, [8] finds level spacing exponentially small in the square root of the area, so in the mass [8, Eqs. 12, 13], so [7]'s effects may not carry over (my inference).
 - **Area increase:** I found no loop-quantum-gravity calculation for mergers.
 
 ## Disputes

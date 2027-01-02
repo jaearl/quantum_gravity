@@ -22,7 +22,7 @@ So in the proposal's stated convention the equation is ∂_tσ = 2σ + β̂ g. R
 
 Gies et al. define σ = σ̄ k² with σ̄ the bare coefficient of ∫√g C³ ([1], Eqs. 5, 7): the unrescaled convention. By section 1 the universal number sits at order g¹ in β_σ. The g-independent term could never hold it, whatever its loop type: (b) is true but empty.
 
-The order-g¹ term exists in the local truncation. [1], Eqs. 12–13: β_σ = c₀ + (2 + c₁)σ + c₂σ² + c₃σ³, where c₀ depends on g through η_N, and η_N = gB₁/(1 − gB₂) (Eqs. 10–11). At λ = 0, B₁ = (5 − 9 − 5)/(3π) = −3/π, and c₀ = [7 − (3/2 + 5/378) η_N]/(64π²), so c₀ = 7/(64π²) + (143/2016) g/π³ + O(g²) (computed). That is a one-loop result fed back into the trace, the proposal's own account of where two-loop terms arise. 143/2016 is about 270 times section 1's 1/3840 for pure gravity (computed). [4], Appendix A, reports "some inaccuracies" in this β_σ, so the number is illustrative only.
+The order-g¹ term exists in the local truncation. [1], Eqs. 12–13: β_σ = c₀ + (2 + c₁)σ + c₂σ² + c₃σ³, where c₀ depends on g through η_N, and η_N = gB₁/(1 − gB₂) (Eqs. 10–11). At λ = 0, B₁ = (5 − 9 − 5)/(3π) = −3/π, and c₀ = [7 − (3/2 + 5/378) η_N]/(64π²), so c₀ = 7/(64π²) + (143/2016) g/π³ + O(g²) (computed). That is a one-loop result fed back into the trace, the proposal's own account of where two-loop terms arise. 143/2016 is about 270 times section 1's 1/3840 for pure gravity (computed). [4], Appendix A, reports "some inaccuracies" in this β_σ: its footnote makes the last term of B₁ −7, so B₁ = −11/(3π) and 143/2016 becomes 1573/18144. The number is illustrative only.
 
 The essential-scheme flow of [4] has no g-independent term at all, and its order-g_N term is −43/42 of the perturbative one ([4], Eqs. 44, 45; see attack 1). So local truncations do contain this order; the question is why the coefficient is wrong.
 
@@ -30,7 +30,7 @@ The essential-scheme flow of [4] has no g-independent term at all, and its order
 
 Supported: [2] says "simple dimensional analysis relates the coefficient of lnμ²" to those of the logarithms of the invariants. So the logarithm of E with the universal coefficient is real.
 
-Not supported: that every ln k in c_k is that logarithm. [3] subtracts "the well-known infrared singularities" from the two-loop amplitude. With a cutoff k those appear as k-dependence. For E ≪ k the vertex is analytic in s, t, u. At cubic order, with s + t + u = 0, the only symmetric polynomial is stu (s³ + t³ + u³ = 3stu; computed). So an infrared-origin ln k at this order has R³'s kinematics, and step 4 would read off the sum. [5] reports that flow-derived amplitudes show "unphysical IR divergences" that "obstruct the vanishing-cutoff limit" (for scalar scattering). Its size is not computed here; it may vanish.
+Not supported: that every ln k in c_k is that logarithm. [3] subtracts "the well-known infrared singularities" from the two-loop amplitude. With a cutoff k those appear as k-dependence. For E ≪ k the vertex is analytic in s, t, u. At cubic order, with s + t + u = 0, the only symmetric polynomial is stu (s³ + t³ + u³ = 3stu; computed). So an infrared-origin ln k at this order has R³'s kinematics, and step 4 would read off the sum. [5] recalls that flow-derived amplitudes showed "unphysical IR divergences" that "obstruct the vanishing-cutoff limit", and traces them to the derivative expansion (for scalar scattering; its own amplitude is finite). Its size is not computed here; it may vanish.
 
 ## 4. The quoted numbers
 

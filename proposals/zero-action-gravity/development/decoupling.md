@@ -26,7 +26,7 @@
 ## Conventions
 
 - ħ = c = 1; x = 4m²/s; y = mr. S = N_s(1 − 6ξ)², the spin-0 weight, conditional as in `kerr.md`. δΦ/Φ = (N₂/45 + S/36)(l_P/r)²/π for massless content.
-- [1, 2] write the one-loop term as ½ C (… + k_W(a)) C + R (… + k_R(a)) R inside 1/(4π)², with A = 1 − (1/a) ln((2+a)/(2−a)), a² = 4∇²/(∇² − 4m²) [1, Eqs. 3.5, 3.6].
+- [1, 2] write the one-loop term as ½ C (… + k_W(a)) C + R (… + k_R(a)) R inside 1/(2(4π)²) (prefactor corrected from 1/(4π)² after source check 3619; the ratios below are unaffected), with A = 1 − (1/a) ln((2+a)/(2−a)), a² = 4∇²/(∇² − 4m²) [1, Eqs. 3.5, 3.6].
 - N₂ weights: real scalar 1, Dirac fermion 6, vector 12; a massive vector has 13 (its longitudinal scalar included) [2, Eq. 4.29, the 13/60].
 
 ## Calculation
