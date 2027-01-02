@@ -1,11 +1,14 @@
 """Tensor tilt at next order for R + R^2 + C^2 with the fakeon (Einstein frame, Starobinsky potential).
 Tensor action (8 pi G = 1, m_phi = 1):  L/a^3 = K U_dot^2 + (A - q (gamma - B)) U^2,  q = k^2/a^2,
 K = gamma + K1, gamma = 1 + 2H^2/m^2; K1, A, B linear in eps, eps', eps'' (decompose.py).
-Observed mode u = U (1 - C M^2/(2 m^2 gamma^2)) outside the horizon.
+Observed mode outside the horizon: u = (1 + s) U, s = V/(M^2 U) solved to first order in {eps, eps', eps''}:
+s = -[eps H^2 (m^2 - 4H^2) + 4 H^3 eps']/Mg^2 + 12 H^4 eps''/Mg^3, Mg = m^2 gamma. The algebraic inverse
+s_alg = -C M^2/(2 m^2 gamma^2) misses terms of order eps'; drifts are printed for U alone, s_alg and s.
 Solver: the amplitude R of U = R e^{iS}, not the oscillating mode. With x = e-folds, W = a^3 H K and W R^2 S' = 1,
 L = ln R obeys L'' + L'^2 + (ln W)' L' + Q - e^{-4L}/W^2 = 0, Q = (q G - A)/(K H^2). Radau, about 10 s per rho.
 The background is integrated with the mode; derivatives along it are complex-step, so nothing is interpolated.
 variant: 'full' (all terms), 'lo' (eps terms only: the source's Eq. 3.25), 'gam' (K = gamma, B = A = 0).
+fit: quadratic in ln k; the cubic fit's values are printed too (nT3, cons3).
 usage: python modes.py KIN RTOL NPTS variant rho...     (KIN = k/(aH) at the start; the file quotes 300 1e-9 9)
 """
 import sys
@@ -40,7 +43,8 @@ def coefs(p, x, m2, variant):
     A = H**2*(-12*H**3*e1 + 8*H**2*e2 + 3*H*e1*m**2 + e2*m**2)/(m**2*mg)
     B = 4*H**2*(6*H**3*e1 + 2*H**2*e0*m**2 - 5*H**2*e2 + 3*H*e1*m**2 + e0*m**4)/(m**2*mg**2)
     CM2 = 2*H**2*(-8*H**4*e0 - 4*H**3*e1 - 2*H**2*e0*m**2 - 4*H**2*e2 + 7*H*e1*m**2 + e0*m**4 + e2*m**2)/(m**2*mg)
-    return gam + K1, A, gam - B, 1 - CM2 / (2 * m2 * gam * gam), H
+    s_ = -(e0 * H**2 * (m2 - 4 * H**2) + 4 * H**3 * e1) / mg**2 + 12 * H**4 * e2 / mg**3
+    return gam + K1, A, gam - B, 1 + s_, H, 1 - CM2 / (2 * m2 * gam * gam)
 
 P0 = 6.0
 Y0 = [P0, -g1(P0)]
@@ -55,18 +59,19 @@ def background(n):
 def setup(kind, m2, variant):
     """K, sound-speed factor G, mass term A, H and the conversion U -> observed"""
     if kind == 'S':
-        return lambda p, x: (x * x / 2, 0.0, x * x / 2, 1.0, np.sqrt(V(p) / (3 - x * x / 2)))
+        return lambda p, x: (x * x / 2, 0.0, x * x / 2, 1.0, np.sqrt(V(p) / (3 - x * x / 2)), 1.0)
     return lambda p, x: coefs(p, x, m2, variant)
 
 def amplitude(kind, ds, lH, m2, variant, nstar, kin, rtol):
-    """ln |observed mode|^2 at nstar + 14 for k = k_* e^d, up to a constant, and its drift over the last 6 e-folds.
+    """ln |observed mode|^2 at nstar + 14 for k = k_* e^d, up to a constant, and the drift
+    over the last 6 e-folds of U alone, of (1 + s_alg) U and of u = (1 + s) U.
     All modes are integrated together in x = n - d, so they leave the horizon at the same x and share every step:
     what step error there is varies smoothly with k and does not enter the slope."""
     F = setup(kind, m2, variant); npt = len(ds); x0 = nstar - np.log(kin)
     lnW = lambda p, x: np.log(F(p, x)[4] * F(p, x)[0])
     lcs = lambda p, x: np.log(F(p, x)[2] / (F(p, x)[0] * F(p, x)[4] ** 2)) / 2
     def Qf(xx, p, x):
-        K, A, G, _, H = F(p, x)
+        K, A, G, _, H, _ = F(p, x)
         return (np.exp(2 * (lH - (xx - nstar))) * G - A) / (K * H * H)            # k/a = e^{lH + d - (n - nstar)}
     b = np.array([background(x0 + d) for d in ds]).T; p, x = b; n = x0 + ds - nstar
     # slowly varying solution to second order in aH/k: e^{-4L}/W^2 = Q + L'^2 + (ln W)' L' (L'' is O(eps)).
@@ -83,9 +88,10 @@ def amplitude(kind, ds, lH, m2, variant, nstar, kin, rtol):
                   atol=rtol * 1e-2, dense_output=True, jac_sparsity=sp)
     def obs(nn):
         y = np.array([r.sol(nn - d).reshape(4, npt)[:, i] for i, d in enumerate(ds)]).T
-        return y[2] + np.log(F(y[0], y[1])[3] * np.ones(npt))
+        c = F(y[0], y[1])
+        return np.array([y[2], y[2] + np.log(c[5] * np.ones(npt)), y[2] + np.log(c[3] * np.ones(npt))])
     o8, o14 = obs(nstar + 8), obs(nstar + 14)
-    return 2 * o14, np.max(np.abs(np.expm1(o8 - o14)))
+    return 2 * o14[2], np.max(np.abs(np.expm1(o8 - o14)), axis=1)
 
 def run(rho, kin=300.0, rtol=1e-10, npts=9, variant='full', N=60.0):
     nstar = NEND - N; p, x = background(nstar); e0, e1, e2, H = slow(p, x); lH = np.log(H)
@@ -95,9 +101,12 @@ def run(rho, kin=300.0, rtol=1e-10, npts=9, variant='full', N=60.0):
     S, _ = amplitude('S', ds, lH, m2, variant, nstar, kin, rtol)
     cT = np.polyfit(ds, T, 2); cS = np.polyfit(ds, S, 2)
     # P_T = 2 k^3 |U|^2/(2 pi^2) with K/4 per polarisation; P_S = k^3 |z|^2/(2 pi^2) with 2 eps: ratio 2*4/(1/1)
+    c3 = np.polyfit(ds, T, 3)
     r = 8 * np.exp(cT[2] - cS[2]) * NORM; nT = 3 + cT[1]
     return dict(variant=variant, rho=rho, eps=e0, eps2=e1 / (H * e0), r=r, nT=nT, ns=4 + cS[1],
-                cons=r / (-8 * nT), drift=drift)
+                cons=r / (-8 * nT), nT3=3 + c3[2],
+                cons3=8 * np.exp(c3[3] - np.polyfit(ds, S, 3)[3]) * NORM / (-8 * (3 + c3[2])),
+                drift_U=drift[0], drift_alg=drift[1], drift=drift[2])
 
 # amplitude normalisation: tensor weight K/4 against scalar weight 2 eps/2 = eps, both as W above
 NORM = 2.0

@@ -131,7 +131,7 @@ sol2 = {k: sp.sympify(v).subs(hsrc).subs({c: 0 for c in free}) for k, v in solfr
 Ks = sp.simplify((res[('U1', 'U1')][1].subs(sol2)).subs({e[1]: 0, e[2]: 0}))
 Ps = sp.simplify((res[('U0', 'U0')][1].subs(sol2)).subs({e[1]: 0, e[2]: 0}))
 Ss = sp.simplify((res[('U0', 'V0')][1].subs(sol2)).subs({e[1]: 0, e[2]: 0}))
-print('source check: K1 =', Ks, '; P1 + 4 e q H^2/(m^2 gam) =', sp.simplify(Ps + 4 * e[0] * q * H**2 / (m**2 * gam)))
+print('source check: K1 =', Ks, '; P1 - 4 e q H^2/(m^2 gam) =', sp.simplify(Ps - 4 * e[0] * q * H**2 / (m**2 * gam)))
 # source: (8piG) L'/(a^3 gam) has 2 sigma/(m^2 M^2) UV with sigma gam = eps H^2 (m^2 - 4H^2 + 4k^2/(gam a^2))
 print('sigma check:', sp.simplify(Ss - gam * 2 * (e[0] * H**2 * (m**2 - 4 * H**2 + 4 * q / gam) / gam) / (m**2 * M**2)))
 full = {}
@@ -143,3 +143,22 @@ for c in sorted(sol2, key=str):
     v = sp.factor(sp.sympify(sol2[c]))
     if v != 0:
         print(c, '=', v)
+
+# --- the source's exact split, Eqs. 3.14 and 3.15: constant H0, no expansion in eps
+H0 = sp.symbols('H0', positive=True)
+basis.clear()
+bx, fx, hx = M**2 + m**2 + 2 * H0**2, 3 * H, M**2 + m**2 + H0**2 + H**2 * (1 + e[0]) + q
+Sx = V[0] + bx * U[0]
+ellx = sp.expand(u1**2 - q * u0**2 - (u2**2 - 2 * (H**2 - e[0] * H**2 / 2 + q) * u1**2 + q**2 * u0**2) / m**2
+                 + (Sx - u2 - fx * u1 - hx * u0)**2 / m**2)
+for mon, c in sp.Poly(ellx, *[sym[v] for v in vars_]).terms():
+    fac = [v for v, p in zip(vars_, mon) for _ in range(p)]
+    red(fac[0], fac[1], c.subs(lam, 1))
+bx_ = {k: sp.simplify(sp.expand(v).subs(lam, 1)) for k, v in basis.items()}
+gx = 1 + 2 * H0**2 / m**2; E0, E1, E2 = e[:3]
+sgx = ((1 + E0) * (1 - 2 * E0) * (1 - 3 * E0) * H**4 + E1 * (1 - 6 * E0) * H**3
+       + (m**2 * (1 + E0) + E2 + 4 * E0 * q) * H**2 - H0**2 * (H0**2 + m**2)) / gx
+om2 = hx - M**2 - sgx / m**2 - m**2 * gx; Om2 = hx - M**2 + sgx / m**2
+target = {('U1', 'U1'): gx, ('U0', 'U0'): -gx * om2, ('V1', 'V1'): -gx / M**4, ('V0', 'V0'): gx * Om2 / M**4,
+          ('U0', 'V0'): 2 * gx * sgx / (m**2 * M**2)}
+print('exact split (zeros):', {k: sp.simplify(bx_.get(k, 0) - target.get(k, 0)) for k in set(bx_) | set(target)})
