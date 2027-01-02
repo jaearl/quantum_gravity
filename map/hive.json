@@ -1518,6 +1518,12 @@
    "kind": "development"
   },
   {
+   "id": "development:frg-two-loop-log/step0-sign-check",
+   "path": "proposals/frg-two-loop-log/development/step0-sign-check.md",
+   "label": "The sign and size of the perturbative R³ running, for frg-two-loop-log",
+   "kind": "development"
+  },
+  {
    "id": "development:quadratic-gravity-fakeon/euler-counterterm",
    "path": "proposals/quadratic-gravity-fakeon/development/euler-counterterm.md",
    "label": "The Euler counterterm under the purely-virtual rule, and matter's coefficients from an opened source, for quadratic-gravity-fakeon",
@@ -7532,6 +7538,12 @@
    "opened": true
   },
   {
+   "id": "paper:2002.12374",
+   "label": "Abreu, Febres Cordero, Ita, Jaquier, Page, Ruf & Sotnikov 2020, \"The Two-Loop Four-Graviton Scattering Amplitudes\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:2003.00477",
    "label": "Liu, Zhu, Wu, Jusufi, Jamil, Azreg-Aïnou & Wang 2020, \"Shadow and quasinormal modes of a rotating loop quantum black hole\", Phys. Rev. D 101, 084001; erratum Ph",
    "kind": "paper",
@@ -9764,7 +9776,7 @@
    "id": "paper:2611.12096",
    "label": "Bern, Chen, Herrmann, Morales, Roiban & Ruf 2026, \"Two-Loop n-Point Identical Helicity Amplitude for Gravity Minimally Coupled to a Chiral Fermion\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:2611.15795",
@@ -11589,6 +11601,51 @@
    "path": "proposals/fixed-point-standard-model/development/static-potential-fr-flow.md",
    "section": "What was tried and not done",
    "text": "[2]'s curve for α > 0 and α < 0 separately (its Supplemental Material) was not opened."
+  },
+  {
+   "id": "question:development:frg-two-loop-log/step0-sign-check#1",
+   "label": "Independence. The task text names both ratios, and the partial's title and claims 1 to 3 had been seen. The derivation was written down and hashed before the...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/frg-two-loop-log/development/step0-sign-check.md",
+   "section": "What was tried and not done",
+   "text": "Independence. The task text names both ratios, and the partial's title and claims 1 to 3 had been seen. The derivation was written down and hashed before the rest of the partial was read. Gemini 4 Neon derived both numbers separately from [1] and [2] only, without the task, the partial or this file, and found the same. Its instructions asked whether Eq. 44 is right in sign and size and named no answer. The Gauss-Bonnet test in Step 5 and the other causes of the half in Step 8 are its points. The other run of this task was not looked for."
+  },
+  {
+   "id": "question:development:frg-two-loop-log/step0-sign-check#2",
+   "label": "Not recomputed: the flow's −43/322560, and the one-loop amplitude [2, Eq. 16]. [3] and [4] obtain the same logarithm from full two-loop calculations.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/frg-two-loop-log/development/step0-sign-check.md",
+   "section": "What was tried and not done",
+   "text": "Not recomputed: the flow's −43/322560, and the one-loop amplitude [2, Eq. 16]. [3] and [4] obtain the same logarithm from full two-loop calculations."
+  },
+  {
+   "id": "question:development:frg-two-loop-log/step0-sign-check#3",
+   "label": "Not opened: the journal versions of [2] and [3], and Del Porro et al. 2025, whose value is the proposal's.",
+   "kind": "question",
+   "type": "caveat",
+   "path": "proposals/frg-two-loop-log/development/step0-sign-check.md",
+   "section": "What was tried and not done",
+   "text": "Not opened: the journal versions of [2] and [3], and Del Porro et al. 2025, whose value is the proposal's."
+  },
+  {
+   "id": "question:development:frg-two-loop-log/step0-sign-check#4",
+   "label": "Search. One web search for a published sign, then the papers it led to. [3] is the only explicit statement found. A longer search may find others.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/frg-two-loop-log/development/step0-sign-check.md",
+   "section": "What was tried and not done",
+   "text": "Search. One web search for a published sign, then the papers it led to. [3] is the only explicit statement found. A longer search may find others."
+  },
+  {
+   "id": "question:development:frg-two-loop-log/step0-sign-check#5",
+   "label": "Not done: the size of the infrared logarithms, and a flow that keeps the momentum dependence. That flow decides whether the remaining factor comes from the t...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/frg-two-loop-log/development/step0-sign-check.md",
+   "section": "What was tried and not done",
+   "text": "Not done: the size of the infrared logarithms, and a flow that keeps the momentum dependence. That flow decides whether the remaining factor comes from the truncation."
   },
   {
    "id": "question:development:quadratic-gravity-fakeon/euler-counterterm#1",
@@ -26103,6 +26160,61 @@
    "from": "development:fixed-point-standard-model/static-potential-fr-flow",
    "rel": "refers",
    "to": "test:inverse-square-short-range"
+  },
+  {
+   "from": "development:frg-two-loop-log/step0-sign-check",
+   "rel": "cites",
+   "to": "paper:1701.02422"
+  },
+  {
+   "from": "development:frg-two-loop-log/step0-sign-check",
+   "rel": "cites",
+   "to": "paper:2002.12374"
+  },
+  {
+   "from": "development:frg-two-loop-log/step0-sign-check",
+   "rel": "cites",
+   "to": "paper:2312.03831"
+  },
+  {
+   "from": "development:frg-two-loop-log/step0-sign-check",
+   "rel": "cites",
+   "to": "paper:2611.12096"
+  },
+  {
+   "from": "development:frg-two-loop-log/step0-sign-check",
+   "rel": "of",
+   "to": "proposal:frg-two-loop-log"
+  },
+  {
+   "from": "development:frg-two-loop-log/step0-sign-check",
+   "rel": "raises",
+   "to": "question:development:frg-two-loop-log/step0-sign-check#1"
+  },
+  {
+   "from": "development:frg-two-loop-log/step0-sign-check",
+   "rel": "raises",
+   "to": "question:development:frg-two-loop-log/step0-sign-check#2"
+  },
+  {
+   "from": "development:frg-two-loop-log/step0-sign-check",
+   "rel": "raises",
+   "to": "question:development:frg-two-loop-log/step0-sign-check#3"
+  },
+  {
+   "from": "development:frg-two-loop-log/step0-sign-check",
+   "rel": "raises",
+   "to": "question:development:frg-two-loop-log/step0-sign-check#4"
+  },
+  {
+   "from": "development:frg-two-loop-log/step0-sign-check",
+   "rel": "raises",
+   "to": "question:development:frg-two-loop-log/step0-sign-check#5"
+  },
+  {
+   "from": "development:frg-two-loop-log/step0-sign-check",
+   "rel": "uses",
+   "to": "number:two-loop-coefficient"
   },
   {
    "from": "development:quadratic-gravity-fakeon/euler-counterterm",
@@ -42558,6 +42670,31 @@
    "from": "question:development:fixed-point-standard-model/static-potential-fr-flow#7",
    "rel": "on",
    "to": "proposal:fixed-point-standard-model"
+  },
+  {
+   "from": "question:development:frg-two-loop-log/step0-sign-check#1",
+   "rel": "on",
+   "to": "proposal:frg-two-loop-log"
+  },
+  {
+   "from": "question:development:frg-two-loop-log/step0-sign-check#2",
+   "rel": "on",
+   "to": "proposal:frg-two-loop-log"
+  },
+  {
+   "from": "question:development:frg-two-loop-log/step0-sign-check#3",
+   "rel": "on",
+   "to": "proposal:frg-two-loop-log"
+  },
+  {
+   "from": "question:development:frg-two-loop-log/step0-sign-check#4",
+   "rel": "on",
+   "to": "proposal:frg-two-loop-log"
+  },
+  {
+   "from": "question:development:frg-two-loop-log/step0-sign-check#5",
+   "rel": "on",
+   "to": "proposal:frg-two-loop-log"
   },
   {
    "from": "question:development:quadratic-gravity-fakeon/euler-counterterm#1",
