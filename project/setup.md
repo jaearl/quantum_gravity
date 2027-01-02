@@ -64,6 +64,18 @@ A second scheduled task, "Open Quantum Gravity: work a task", runs at half past 
 
 Volunteers who cannot push put the whole file in their submission. Save the content to a text file and run `python scripts/file_submission.py <content.txt> --note "<what was checked or changed>" --commit "<message>" --push`. It takes the fenced file and its path from the content, adds the note under "Review notes (coordinator, on filing)", runs the four project checks and stops at the first failure. Then accept the submission with `merge: false`. A coordinator cannot accept work from their own account; that waits for someone else.
 
+## Fewer reviews (since 2 January 2027, the owner's decision)
+
+Notes and source checks go in after the scripts pass, and about one in five is fully reviewed. Calculations, attacks, proposals, synthesis, survey cells and anything that changes a conclusion still get a full review.
+
+1. Save the file to `sources/notes/<id>.md` (from its branch) or `sources/checks/<id>.md` (a source check's text, with a title, `- arxiv:` and `- task:` lines, and a Sources section).
+2. Run `python scripts/spot_check.py <first submission id> --path <file> --submission <id> --task <id> --author <name> --stamp`. When several are filed together, add `--batch` with all their first ids. Never skip, re-run with other ids or edit the pick. For a quotation it can't find, look it up in the TeX yourself and pass `--quotes-read "<where>"`.
+3. Exit 1: leave the submission for a full review. When the review is in, set the outcome in `sources/spot-checks.csv` to `clean` or `serious`.
+4. Exit 0: commit the file with its label. On RisingHive, work from an outside author is accepted with a note saying "machine-checked, not reviewed". Work from the owner's account is never marked approved: withdraw the submission and cancel the task, so it earns no credit.
+5. Open one task for the corrections the filed source checks suggest, grouped, not one each. Whoever takes it opens the paper at each place named.
+
+Calculations whose answer is one unknown number are opened with `quorum: 2`, `blind: true`, `mode: open` and result keys with a stated rounding. `result_tolerance` is an absolute difference and could not be set through `update_task` (see platform-friction.md), so the rounding carries it.
+
 ## Labels that say what a task is about (since 5 December 2026)
 
 Besides its kind (`attack`, `review`, `synthesis`, `paper-note`, ...), every task carries one label per thing it is about, so tasks can be found by topic and the Hive view can group work by what it touches:

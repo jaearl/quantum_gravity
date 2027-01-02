@@ -13,7 +13,7 @@ python scripts/trace.py proposals/zero-action-gravity/proposal.md
 python scripts/trace.py number:zag-metric-loop-g
 ```
 
-Counts: 8 approach, 53 attack, 144 cell, 74 development, 181 file, 148 note, 13 number, 1118 paper, 31 proposal, 7 qg, 612 question, 11 requirement, 71 scorecard, 19 synthesis, 19 test; 6531 links.
+Counts: 8 approach, 53 attack, 144 cell, 74 development, 181 file, 150 note, 13 number, 1131 paper, 31 proposal, 7 qg, 612 question, 11 requirement, 71 scorecard, 10 source-check, 19 synthesis, 19 test; 6597 links.
 
 ## Numbers
 
@@ -48,10 +48,10 @@ Papers by the number of files that cite them. A challenge to one of these reache
 | arXiv:1905.08669, [L] Loll 2019, "Quantum Gravity from Causal Dynamical Triangulations: A Review" | 20 | `sources/notes/1905.08669.md` |
 | arXiv:1806.03605, `proposals/quadratic-gravity-fakeon/development/ward-real-part.md` (codinhood): the rule as quoted there from Anselmi & Piva | 17 | - |
 | arXiv:1903.11544, Surya 2019, "The causal set approach to quantum gravity", Living Rev. Relativ | 17 | `sources/notes/1903.11544.md` |
+| arXiv:1301.4995, D. N. Page 2013, "Time Dependence of Hawking Radiation Entropy", JCAP 09 (2013) 028 | 15 | - |
 | arXiv:1704.07728, Anselmi 2017, "On the quantum field theory of the gravitational interactions" | 15 | - |
 | arXiv:1809.05037, Anselmi 2018, "Fakeons, microcausality and the classical limit of quantum gravity" | 15 | `sources/notes/1809.05037.md` |
 | arXiv:0704.0777, Green, Ooguri & Schwarz 2007, "Decoupling Supergravity from the Superstring" | 14 | `sources/notes/0704.0777.md` |
-| arXiv:1301.4995, D. N. Page 2013, "Time Dependence of Hawking Radiation Entropy", JCAP 09 (2013) 028 | 14 | - |
 | arXiv:1701.02422, Bern, Chi, Dixon & Edison 2017, "Two-Loop Renormalization of Quantum Gravity Simplified", Phys. Rev. D 95, 046013 | 14 | - |
 | arXiv:1002.4618, I. Khavkine, R. Loll & P. Reska, "Coupling a Point-Like Mass to Quantum Gravity with Causal Dynamical Triangulations" | 13 | `sources/notes/1002.4618.md` |
 | arXiv:1711.08845, Emir Gümrükçüoğlu, Saravani & Sotiriou 2018, "Hořava Gravity after GW170817", Phys. Rev. D 97, 024032 | 13 | `sources/notes/1711.08845.md` |

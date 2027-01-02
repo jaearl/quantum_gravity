@@ -2,6 +2,20 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2027-01-02 19:30 UTC (coordinator session; Jared: "do all 4", on reducing the need for reviews)
+
+**Organisation**
+- *Reviews are the bottleneck, and most waiting work is by the owner's account.* **Done**, steps in `project/setup.md`, "Fewer reviews":
+  1. Spot checks. Reading notes and source checks go in once the scripts pass, labelled "machine-checked, not reviewed"; about one in five is picked for a full review (`scripts/spot_check.py`, record in `sources/spot-checks.csv`). `check_format.py` fails any conclusion file that names an unreviewed one.
+  2. One submission per paper (note and source check together) and one per calculation (with the cell it changes).
+  3. Old partial results: 4 withdrawn as overtaken (548, 863, 1657, 1677); 7 merged into 3 (2661, 2662, 2663).
+  4. Calculations 5348, 5401 and 5403 need two matching blind runs; their review is then the method only.
+- *First batch.* 15 pieces waited. 12 were filed unreviewed (2 notes, 10 source checks) and 3 picked: 0909.1038, 1505.00332, 1904.05363. The hash alone picked none of the 15, so a minimum of one in five per batch was added after seeing that. It can only add reviews.
+- *Risk to watch.* All 15 had been sent back once for a real error that the scripts had passed. The revisions answer those reviews, but nobody has checked the answers. If the three picked ones show a serious error, the owner's account goes back to full review by rule. Judge the change on `sources/spot-checks.csv` after about 20 picked reviews.
+
+**Finding information**
+- *A check that could not fail.* The first version of `spot_check.py` looked for MISSING at the start of a line, where check_quotes never prints it, so all 12 files passed. Found by reading the raw output. Fixed, with a test that an invented quotation is caught (`qg/tests/test_spot_check.py`). It then found one stale statement, in the note on 2012.06212.
+
 ## 2027-01-02 18:00 UTC (coordinator session; Jared: "go ahead and do what you think is right")
 
 **Organisation**

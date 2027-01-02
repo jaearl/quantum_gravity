@@ -1,4 +1,5 @@
-"""Check that library entries and survey cells follow the project's formats.
+"""Check that library entries and survey cells follow the project's formats, and that nothing
+rests on a note or source check labelled "machine-checked, not reviewed" (scripts/spot_check.py).
 
 Run from the repository root:  python scripts/check_format.py
 Exits 1 and lists every problem if any file is malformed. Standard library only.
@@ -100,6 +101,30 @@ def check_survey(path: Path) -> list[str]:
     return problems
 
 
+NOT_REVIEWED = "machine-checked, not reviewed"
+CONCLUSIONS = ["constraints", "survey", "synthesis", "proposals", "problems", "qg"]
+
+
+def check_unreviewed() -> list[str]:
+    """Bad '- review:' lines, and files that name an unreviewed note or source check."""
+    problems = []
+    unreviewed = set()
+    for path in sorted(p for d in ("notes", "checks") for p in (ROOT / "sources" / d).glob("*.md")):
+        rel = path.relative_to(ROOT).as_posix()
+        value = field(path.read_text(encoding="utf-8"), "review")
+        if value == NOT_REVIEWED:
+            unreviewed.add(rel)
+        elif value is not None:
+            problems.append(f"{rel}: review '{value}' must be '{NOT_REVIEWED}', or the line must go")
+    for path in sorted(p for d in CONCLUSIONS for p in (ROOT / d).rglob("*.md")):
+        text = path.read_text(encoding="utf-8")
+        for rel in sorted(unreviewed):
+            if rel.split("/", 1)[1] in text:
+                problems.append(f"{path.relative_to(ROOT).as_posix()}: names {rel}, which is not reviewed; "
+                                "cite the paper, or have that file reviewed first")
+    return problems
+
+
 def main() -> int:
     failures = 0
     checked = 0
@@ -110,6 +135,9 @@ def main() -> int:
         for problem in check(path):
             failures += 1
             print(f"{path.relative_to(ROOT).as_posix()}: {problem}")
+    for problem in check_unreviewed():
+        failures += 1
+        print(problem)
     print(f"checked {checked} file(s), {failures} problem(s)")
     return 1 if failures else 0
 

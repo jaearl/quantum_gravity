@@ -115,7 +115,10 @@ def classify(path: Path, text: str) -> tuple[str, dict]:
         if p[2] == "development":
             return f"development:{pid}/{path.stem}", {**head, "kind": "development"}
     if p[0] == "sources" and len(p) == 3 and p[1] == "notes":
-        return f"note:{path.stem}", {**head, "kind": "note"}
+        unread = strip(field(text, "review") or "") == "machine-checked, not reviewed"
+        return f"note:{path.stem}", {**head, "kind": "note", **({"reviewed": False} if unread else {})}
+    if p[0] == "sources" and len(p) == 3 and p[1] == "checks":
+        return f"check:{path.stem}", {**head, "kind": "source-check", "reviewed": False}
     return f"file:{rp}", {**head, "kind": "file"}
 
 
@@ -332,8 +335,9 @@ def render(graph: dict, problems: list[str]) -> str:
     papers = sorted((n for n in nodes if n.startswith("paper:")), key=lambda p: (-len(into[p]), p))
     for p in papers[:20]:
         note = nodes[p].get("note")
+        unread = " (not reviewed)" if any(n.get("path") == note and n.get("reviewed") is False for n in nodes.values()) else ""
         label = nodes[p]["label"].replace("|", "\\|") or "(no label)"
-        out.append(f"| arXiv:{p.split(':', 1)[1]}, {label} | {len(into[p])} | {'`' + note + '`' if note else '-'} |")
+        out.append(f"| arXiv:{p.split(':', 1)[1]}, {label} | {len(into[p])} | {'`' + note + '`' + unread if note else '-'} |")
     out += [""]
 
     out += ["## Frameworks", ""]

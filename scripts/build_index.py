@@ -327,7 +327,10 @@ def build() -> dict[Path, str]:
         if len(s["files"]) > 6:
             cited += f", and {len(s['files']) - 6} more"
         note = ROOT / "sources" / "notes" / (ident.replace("/", "_") + ".md")
-        note_link = f"[note](notes/{note.name})" if note.exists() else ""
+        note_link = ""
+        if note.exists():
+            unread = re.search(r"^- review: machine-checked, not reviewed", read(note), re.M)
+            note_link = f"[note](notes/{note.name})" + (" (not reviewed)" if unread else "")
         rows.append([f"[{ident}](https://arxiv.org/abs/{ident})", s["label"].replace("|", "\\|")[:120], str(len(s["files"])),
                      s["level"], "; ".join(checked.get(ident, [])).replace("|", "\\|"), note_link, cited])
     parts += [table(["arXiv", "Cited as", "Files", "Opened by its citers", "Checked on review", "Reading note", "Cited in"], rows), ""]

@@ -5,7 +5,7 @@
 - by: codinhood
 
 ## Claim
-Hartman, Shaghoulian & Strominger [1] compute the island-rule entropy for a black hole that forms and evaporates in the large-N RST model of two-dimensional dilaton gravity: asymptotically flat, no bath, radiation collected at ℐ⁺. They give the curve only to leading order in the mass M (dropping terms of order ln M): S_I = (N/24) min[2σ̃, σ̃_EP − σ̃], turning over at one third of the lifetime. Pending submission #1976 (rst-evaporating-island.md, by @jaearl) records that leading-order curve. This file keeps every term that does not vanish as M → ∞, from [1]'s own exact formulas (Eq. he with the Lambert-W extremum, Eq. domQES):
+Hartman, Shaghoulian & Strominger [1] compute the island-rule entropy for a black hole that forms and evaporates in the large-N RST model of two-dimensional dilaton gravity: asymptotically flat, no bath, radiation collected at ℐ⁺. They give the curve only to leading order in the mass M (dropping terms of order ln M): S_I = (N/24) min[2σ̃, σ̃_EP − σ̃], turning over at one third of the lifetime. Pending submission #2663 (was #1976) (rst-evaporating-island.md, by @jaearl) records that leading-order curve. This file keeps every term that does not vanish as M → ∞, from [1]'s own exact formulas (Eq. he with the Lambert-W extremum, Eq. domQES):
 
 - Hawking branch: (N/12)(σ̃ + ln M) once σ̃ + ln M ≫ 1.
 - Island branch: (N/24)(σ̃_EP − σ̃) + (N/6) c, with c = ln(4/3) + (1/4) ln 3 − 1/2 = 0.062335.
@@ -129,6 +129,6 @@ near(isl/6, 0.1395, rel=1e-3)   # in units of N
 
 ## Sources
 1. T. Hartman, E. Shaghoulian and A. Strominger, "Islands in Asymptotically Flat 2D Gravity", arXiv:2004.13857; JHEP 07 (2020) 022. **Opened** (TeX e-print: Secs. 1, 2.3, 3.1–3.4).
-2. F. F. Gautason, L. Schneiderbauer, W. Sybesma and L. Thorlacius, "Page Curve for an Evaporating Black Hole", arXiv:2004.00598 (cited by [1] as overlapping). **Not opened** (covered by pending #1989).
-3. Pending submission #1976, problems/page-curve/partial/rst-evaporating-island.md (by @jaearl): the leading-order curve of [1]. **Read** in its submission summary only.
+2. F. F. Gautason, L. Schneiderbauer, W. Sybesma and L. Thorlacius, "Page Curve for an Evaporating Black Hole", arXiv:2004.00598 (cited by [1] as overlapping). **Not opened** (covered by pending #2663 (was #1989)).
+3. Pending submission #2663 (was #1976), problems/page-curve/partial/flat-space-islands-against-the-bar.md (by @jaearl): the leading-order curve of [1]. **Read** in its submission summary only.
 

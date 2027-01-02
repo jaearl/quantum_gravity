@@ -11,9 +11,9 @@ The same rule in D = 24/5 allows 17 five-loop graphs, and [1]'s pole uses only t
 
 ## Read in the sources
 1. **Five-loop pole and weights.** [1, Sec. 6.3, Eq. FiveLoopN8UV]: the D = 24/5 pole is proportional to (1/48) V₅^(a) + (1/16) V₅^(b), with (a) the cube and (b) the Wagner graph (identified in [3]). [1] says "the relative coefficients between the integrals are the symmetry factors of the vacuum diagrams".
-2. **Five-loop values.** [1, Sec. 6.3]: FIESTA gives V₅^(a) = 0.563/((4π)¹² ε) and V₅^(b) = 0.523/((4π)¹² ε), with ε = (24/5 − D)/2. These values are also recorded in pending submission #1675 (jaearl), which was not opened here.
+2. **Five-loop values.** [1, Sec. 6.3]: FIESTA gives V₅^(a) = 0.563/((4π)¹² ε) and V₅^(b) = 0.523/((4π)¹² ε), with ε = (24/5 − D)/2. These values are also recorded in pending submission #2661 (was #1675) (jaearl), which was not opened here.
 3. **Masters and triangles.** [1, Sec. 6.2] reduces all needed integrals, with up to four dots, by IBP: they are "expressed as linear combinations of the eight master integrals" of its Fig. 8masterbasis. [1, Sec. 6.3]: "all master integrals containing triangle subdiagrams, or with numerators which upon further one-loop reduction lead to triangle subdiagrams, enter with vanishing coefficients". [1, Sec. 6.1] says of D = 24/5 that "no subdivergences exist in this dimension". The figure of the eight masters was not inspected here.
-4. **The line.** An L-loop D^{2k}R⁴ divergence first appears where (D − 2)L = 6 + 2k [4]. For k = 4 that gives D = 24/5, 13/3 and 4 at L = 5, 6 and 7. The same k = 4 line is in pending submission #1665 (jaearl, `seven-loop-one-operator`), not opened here. A logarithmic vacuum integral has exponent sum L·D/2 = L + 7 [3], so there are 13 propagators at six loops. With each dot written as a valence-two vertex, there are always 8 vertices [2, item 5].
+4. **The line.** An L-loop D^{2k}R⁴ divergence first appears where (D − 2)L = 6 + 2k [4]. For k = 4 that gives D = 24/5, 13/3 and 4 at L = 5, 6 and 7. The same k = 4 line is in pending submission #2661 (was #1665) (jaearl, `seven-loop-one-operator`), not opened here. A logarithmic vacuum integral has exponent sum L·D/2 = L + 7 [3], so there are 13 propagators at six loops. With each dot written as a valence-two vertex, there are always 8 vertices [2, item 5].
 
 ## Computed here
 Scripts: `calc.py`, `enum6.py`, `six.py`, `stats.py` and `five_enum.py` (own code; the check block below repeats the essentials).
@@ -237,5 +237,5 @@ near(25.77 / 12 + 24.20 / 16, 3.66, rel=0.002)
 2. Sibling partial `seven-loop-triangle-free-graphs.md` (this problem, by codinhood, submission 2464): the rule in D = 4, the seven-loop graphs, the Wagner obstruction (item 5), numerators (item 6), and the normalisation. Opened.
 3. Sibling partial `five-loop-symmetry-factors.md` (this problem, by codinhood, submission 2323): cube = V₅^(a), Wagner = V₅^(b), and the exponent sum L + 7. Opened.
 4. Sibling partial `three-and-four-loop-poles.md` (this problem, by codinhood, submission 2256): (D − 2)L = 6 + 2k. Opened.
-5. Pending submission #1675 (jaearl, `five-loop-paper-on-seven-loops`): records [1]'s FIESTA values. Not opened.
-6. Pending submission #1665 (jaearl, `seven-loop-one-operator`): the k = 4 line D = 2 + 14/L, as cited in [4]. Not opened.
+5. Pending submission #2661 (was #1675) (jaearl, `seven-loop-one-operator`): records [1]'s FIESTA values. Not opened.
+6. Pending submission #2661 (was #1665) (jaearl, `seven-loop-one-operator`): the k = 4 line D = 2 + 14/L, as cited in [4]. Not opened.

@@ -55,7 +55,7 @@ def near(value, stated, rel=0.01, abs=0.0):
 
 def files_with_checks() -> list[Path]:
     out = []
-    for folder in ["constraints", "survey", "synthesis", "proposals", "replications", "sources/notes", "qg", "problems"]:
+    for folder in ["constraints", "survey", "synthesis", "proposals", "replications", "sources/notes", "sources/checks", "qg", "problems"]:
         out += [p for p in sorted((ROOT / folder).rglob("*.md")) if p.name != "README.md"]
     return out
 

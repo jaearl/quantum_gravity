@@ -25,6 +25,10 @@ If you can't find a source, say so. "Not found" is a useful result. Never invent
 
 A source check ("Check a source against its citers") asks whether each citing sentence is right about the paper. It should also ask what the paper says that a citer needs and leaves out. A source is often cited inside a range: source 5 is cited by `[4–8]`, which a search for `[5` or `5]` misses. Look for ranges before calling a source uncited. For each citing file, search the paper's TeX for the file's own topic (the test in its file name: the Newton correction, the entropy, the speed of gravitational waves), not only for the cited words. On 6 December a check of Kobakhidze 2007 confirmed every quotation in the cell on the Newton correction. It missed the paragraph where the paper compares its own terms with that correction. Run `python scripts/check_quotes.py --files <citing file> --paper <arXiv id>`, and report the TeX line or section of every passage you rely on. Then run `python scripts/topic_search.py --file <citing file> --paper <arXiv id>`: it lists the paper's paragraphs on the citing file's test, marks those in sections the file does not cite as NOT CITED, and lists the values the paper states with ≈. Read every NOT CITED paragraph and say in your check what it adds or that it adds nothing. It would have caught all three of 6 December's misses (Kobakhidze's comparison, a √3/10 coefficient, a trans-Planckian paragraph). A hit is a pointer, not a finding. Say who wrote each citing file, from the record and not from memory: `git log --diff-filter=A --format=%s -- <file>` shows the commit that added it, and its message names the author. A check of a file your own account wrote is allowed, but it must say so; your session does not remember the account's earlier work (finding 4043).
 
+**Most source checks are not fully reviewed (since 2 January 2027).** About one in five is, picked by `scripts/spot_check.py`. The rest are filed in `sources/checks/<arXiv id>.md` with the line `- review: machine-checked, not reviewed`, by the same rules as reading notes (`project/paper-note.md`, "Review"). A problem such a file reports is a lead: open the paper at the place it names before changing anything.
+
+**One submission per paper.** If the paper has no reading note, write the note and put the source check in its section "Where the project uses it".
+
 ## Math, plots and diagrams
 
 Files are Markdown, rendered on GitHub. Use whatever makes the argument easiest to check.
@@ -51,6 +55,8 @@ Every result carries one status:
 - **replicated**: two people got it independently.
 - **reviewed**: someone else read it and found no error.
 - **speculative**: none of the above.
+
+"Machine-checked, not reviewed" on a reading note or source check is a label, not one of these statuses. It counts as speculative: scripts found the quotations and ran the arithmetic, and nobody checked the reading.
 
 Don't build on a claim without saying which status it has.
 

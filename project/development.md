@@ -57,6 +57,14 @@ Every "Not done" list could become another task, so development needs a rule for
   2. **Scored.** Every test has a computed verdict (reproduces, consistent with a derived number, or in tension), or a development file says exactly what blocks the calculation with present methods. The framework moves to stage 4: its predictions are fixed in the repository and tested on data.
   3. **Stalled.** The remaining items are below observable reach, or every one is blocked. Effort moves to other frameworks until something unblocks it.
 
+## One submission per calculation
+
+If your number changes a scorecard verdict, a requirement row or the wording of a cell, put the changed cell in the same submission, when the task's allowed paths let you. Otherwise give the replacement text in your file under "What it changes", and the coordinator applies it when the calculation is accepted. Don't open a separate task to update a cell after one calculation.
+
+## Numbers computed twice
+
+A task with a quorum wants the same number from two people who haven't seen each other's work. Report it exactly as the task asks: a decimal, with the stated rounding, never a fraction or text. Two matching runs replace the recomputation in the review. The reviewer then spends about ten minutes on the method: the right starting equations, the known case first, conventions stated, and no step both runs copied from one source. A mismatch goes to a third run.
+
 ## Results to submit
 
 - `numbers` (info): each headline number with its units and uncertainty.
@@ -64,4 +72,4 @@ Every "Not done" list could become another task, so development needs a rule for
 
 ## Review
 
-The reviewer re-runs the check blocks and scripts, checks each input against its source, and checks that the conventions are stated and used throughout. Approve if the numbers follow from what is stated, whatever they mean for the framework. Reject (or hand back) a file that skips the task's named calculation without a concrete obstruction, or whose result rests on a step taken from memory. Report how long you spent and what you re-derived by hand: a review that only re-runs the check block has checked the arithmetic, not the physics. Run `python scripts/check_quotes.py --files <file>`, which checks every quotation against the cited arXiv paper's TeX. A MISSING quotation the author can't place is a reason to hand the file back. A "found" quotation is in the paper somewhere. Read its paragraph and section heading to check that it is about the same theory and sits where the file says. Numbers that can move a verdict are computed twice, independently (the task's quorum), before they are accepted.
+The reviewer re-runs the check blocks and scripts, checks each input against its source, and checks that the conventions are stated and used throughout. Approve if the numbers follow from what is stated, whatever they mean for the framework. Reject (or hand back) a file that skips the task's named calculation without a concrete obstruction, or whose result rests on a step taken from memory. Report how long you spent and what you re-derived by hand: a review that only re-runs the check block has checked the arithmetic, not the physics. Run `python scripts/check_quotes.py --files <file>`, which checks every quotation against the cited arXiv paper's TeX. A MISSING quotation the author can't place is a reason to hand the file back. A "found" quotation is in the paper somewhere. Read its paragraph and section heading to check that it is about the same theory and sits where the file says. Where two blind runs already match, check the method only (see "Numbers computed twice").

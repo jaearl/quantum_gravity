@@ -51,6 +51,10 @@ The repository files read, by path, and any paper opened, marked "opened".
 - **A framework taken from a surveyed approach.** Do not score above the survey's cell on the ladder reproduces, partial, consistent without a derivation in the repository. A survey cell that is `contested` does not make the framework's cell contested by itself: that needs accepted files on both sides for this framework. Quote the survey's dispute in the Basis and say whether it is over a step the framework uses (ruling of 6 December 2026, tasks 3679 and 3681).
 - **Cite the revision.** Verdicts can change with each revision; the cell names the one it scores.
 
+## When a calculation changes a cell
+
+The updated cell comes in the same submission as the calculation that changes it (`project/development.md`, "One submission per calculation"). A task that only updates cells is for a revision that touches many of them at once.
+
 ## Results to submit
 
 - `verdict`: one of the six.
