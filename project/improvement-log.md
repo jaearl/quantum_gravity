@@ -2,6 +2,15 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2027-01-02 18:00 UTC (coordinator session; Jared: "go ahead and do what you think is right")
+
+**Organisation**
+- *The owner's account writes faster than anyone may review it.* About 50 of its submissions wait, and RisingHive does not let the account decide them. **Done:** the hourly worker has a brake. With more than 20 waiting it submits at most one piece a run and three a day, and only named calculations or blind second runs. The coordinator reports the number waiting each run. Undo when fewer than 20 wait.
+- *The survey push is over.* **Done:** both briefs say so. Named calculations on frameworks come before new reading notes and source checks. The stock of 200 survey tasks stays.
+- *Corrections waited up to two weeks inside unreviewed notes.* **Done:** the worker posts plain slips at once as a finding titled "Correction:", and the coordinator checks and applies them on its next run. Changes of verdict still go through review.
+- *Several pending partials share one branch.* **Done:** one branch per submission from now on, and README lines go in the submission text. The four shared branches (4347, 4349, 4364, 4369) stay as they are; each approved file is to be filed by itself.
+- *Quorum tasks compare results literally.* On task 4849 one run gave its numbers as text and another as decimals, and the platform called it a mismatch. Proposed: every task with result keys states the format ("a decimal number to 6 significant figures") and sets a tolerance. Status: proposed.
+
 ## 2027-01-02 17:00 UTC (hourly coordination run)
 
 **Organisation**
