@@ -193,6 +193,8 @@ def index(t: str):
     body = expand_section_macros(t).split("\\begin{document}", 1)[-1]
     body = re.sub(r"(?m)(?<!\\)%.*$", " ", body)     # a commented-out \section must not shift the numbering
     cuts = list(SECTION.finditer(body))
+    starred = lambda m: re.match(r"\\[a-z]+\*", m.group(0)) is not None
+    numbered = any(m.group(1) == "section" and not starred(m) for m in cuts)   # else a letter: count them all
     secs, num, appendix = [("front matter", runs(body[:cuts[0].start()] if cuts else body))], [0, 0, 0], False
     for i, m in enumerate(cuts):
         kind, title = m.group(1), (m.group(2) or "").strip()
@@ -200,10 +202,13 @@ def index(t: str):
             appendix, num = True, [0, 0, 0]
             continue
         level = ("section", "subsection", "subsubsection").index(kind)
-        num[level] += 1
-        num[level + 1:] = [0] * (2 - level)
-        first = chr(64 + num[0]) if appendix else str(num[0])
-        label = ".".join([first] + [str(x) for x in num[1:level + 1]])
+        if numbered and starred(m):                  # \section*{Notation} has no number and must not shift the others
+            label = "unnumbered"
+        else:
+            num[level] += 1
+            num[level + 1:] = [0] * (2 - level)
+            first = chr(64 + num[0]) if appendix else str(num[0])
+            label = ".".join([first] + [str(x) for x in num[1:level + 1]])
         end = cuts[i + 1].start() if i + 1 < len(cuts) else len(body)
         title = re.sub(r"\\[a-zA-Z@]+\*?|[{}$]", "", title)[:40]
         secs.append((f"{'App.' if appendix else 'Sec.'} {label} ({title})", runs(body[m.end():end])))

@@ -24,8 +24,8 @@ Sorkin argued before the 1998 measurements that Λ should fluctuate with size ab
 - **Supernovae:** [8] finds that a small fraction of realisations fit better than ΛCDM, with small fluctuations at z < 1.5.
 
 ## Disputes
-- **Against:** [4] says fluctuations allowed by the background's isotropy are far too small to explain late acceleration. [5] finds α below 10⁻⁶ or 10⁻⁷ (two assumed closures, read off the low-ℓ spectrum) against at least 10⁻² needed for acceleration, and concludes that causal set theory cannot explain it without radical alterations to general relativity [5, Sec. V].
-- **For:** [6] finds fits as good as ΛCDM, and eased tensions in H₀ and Lyman-α data.
+- **Against:** [4] estimates that if Λ also varies in space, the background's isotropy forces α ≲ 10⁻⁵, far too small for late acceleration [4, Eqs. 5–6]. [5] finds α below 10⁻⁶ or 10⁻⁷ (two assumed closures, read off the low-ℓ spectrum) against at least 10⁻² needed for acceleration, and concludes that causal set theory cannot explain it without radical alterations to general relativity [5, Sec. V].
+- **For:** [6] finds fits as good as ΛCDM, easing tensions in H₀ and Lyman-α data. It disputes [4, 5] for lacking a consistent covariant model [6, Sec. 2.3].
 - **Since:** [8] finds that suppressing Λ near last scattering helps a lot, but χ² stays much larger than ΛCDM's, and the favoured variations are smaller than typical of the models.
 - **On the zero mean:** [9] argues that the mean topological charge, which the everpresent argument takes to vanish, does not, and that the sign of Λ is fixed.
 - **Evolving dark energy:** I found no published fit of these models to DESI's 2025 data (searched 30 November 2026).
