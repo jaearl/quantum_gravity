@@ -3180,6 +3180,12 @@
    "kind": "note"
   },
   {
+   "id": "note:1803.07777",
+   "path": "sources/notes/1803.07777.md",
+   "label": "The Ultraviolet Behavior Of Quantum Gravity",
+   "kind": "note"
+  },
+  {
    "id": "note:1805.10299",
    "path": "sources/notes/1805.10299.md",
    "label": "Revisiting Lorentz violation in Hořava gravity",
@@ -6037,6 +6043,12 @@
    "opened": true
   },
   {
+   "id": "paper:1705.03896",
+   "label": "Salvio et al. 2017, \"Agravity up to infinite energy\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1705.05928",
    "label": "Konoplya & Stuchlík 2017",
    "kind": "paper",
@@ -6299,7 +6311,8 @@
    "id": "paper:1803.07777",
    "label": "`proposals/quadratic-gravity-fakeon/development/ward-identities.md` (task 3452), which opened",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1803.07777.md"
   },
   {
    "id": "paper:1803.08748",
@@ -35721,6 +35734,56 @@
    "from": "note:1711.08845",
    "rel": "refers",
    "to": "cell:horava-lifshitz/lorentz-violation-photons"
+  },
+  {
+   "from": "note:1803.07777",
+   "rel": "cites",
+   "to": "paper:1705.03896"
+  },
+  {
+   "from": "note:1803.07777",
+   "rel": "cites",
+   "to": "paper:1803.07777"
+  },
+  {
+   "from": "note:1803.07777",
+   "rel": "notes",
+   "to": "paper:1803.07777"
+  },
+  {
+   "from": "note:1803.07777",
+   "rel": "refers",
+   "to": "attack:fakeon-finite-inputs/jaearl"
+  },
+  {
+   "from": "note:1803.07777",
+   "rel": "refers",
+   "to": "attack:quadratic-gravity-fakeon/jaearl-1"
+  },
+  {
+   "from": "note:1803.07777",
+   "rel": "refers",
+   "to": "development:quadratic-gravity-fakeon/ward-identities"
+  },
+  {
+   "from": "note:1803.07777",
+   "rel": "refers",
+   "to": "development:quadratic-gravity-fakeon/ward-real-part"
+  },
+  {
+   "from": "note:1803.07777",
+   "rel": "refers",
+   "to": "proposal:fakeon-content-cost"
+  },
+  {
+   "from": "note:1803.07777",
+   "rel": "refers",
+   "to": "proposal:fakeon-finite-inputs"
+  },
+  {
+   "from": "note:1803.07777",
+   "rel": "refers",
+   "to": "scorecard:quadratic-gravity-fakeon/equivalence-principle"
   },
   {
    "from": "note:1805.10299",
