@@ -9,7 +9,7 @@
 
 **S(L) ≤ A/4**, that is k_B c³A/(4Għ).
 
-**Stronger form** [3, Eq. 1.2]: if L stops at area A′, then S ≤ (A − A′)/4.
+**Stronger form** [3, Eq. 1.2; 5, Eq. 1.8]: if L stops at area A′, then S ≤ (A − A′)/4.
 
 **Holographic principle** [2, 4]: for a region in asymptotically flat space bounded by a sphere of area A, about A/4 degrees of freedom suffice ([2]; [4, Sec. III.F]). [4, Sec. VIII.B] states it covariantly: the degrees of freedom describing a light-sheet L(B) must not exceed A(B)/4.
 
@@ -31,7 +31,7 @@ A local field theory has degrees of freedom per unit volume; these bounds allow 
 - "Entropy on L" is clear for ordinary matter, and subtle for quantum fields (judgment).
 
 **Proved, under hypotheses:**
-- [5]: the classical bound, from either of two sets of hypotheses on an entropy flux.
+- [5]: the classical bound, from either of two sets of hypotheses on an entropy flux; under the first set (Eq. 1.9), also the stronger form [5, Eq. 1.8].
 - [3]: S ≤ (A − A′)/4G for **free fields**, with weak gravitational back-reaction, where S is the difference of von Neumann entropies between the state and the vacuum on the light-sheet. The null energy condition is not assumed.
 
 **Conjectured:** everything else, including strong back-reaction and quantum gravity itself. [3] says a general proof may have to wait for a more fundamental theory.

@@ -16,7 +16,7 @@
 
 - ħ = c = 1; G Newton's constant; ε = −Ḣ/H² in the inflaton framework (Einstein frame with the scalar φ of mass m_φ), where N ≃ √3/(2√ε); in the geometric framework ε_g ≃ 1/(2N) [1, Sec. 7].
 - 𝒫_T = 16𝒫_u for one polarisation variable u, the source's convention [1, before Eq. 3.35]; r = A_T/A_ℛ.
-- ρ = 2m_χ²/(m_φ² + 2m_χ²); the consistency bound m_χ > m_φ/4 [1, Eq. 4.9] is ρ > 1/9.
+- ρ = 2m_χ²/(m_φ² + 2m_χ²); the consistency bound m_χ > m_φ/4 [1, Eq. 4.9] is ρ > 1/9. [1]'s stricter alternative, m_χ ≥ 0.312 m_φ [1, Eq. 4.15], is ρ ≥ 0.163.
 - C = 2 − γ_E − ln 2 = 0.7296.
 
 ## Calculation
@@ -88,7 +88,7 @@ assert hi / N ** 2 < 0.036
 
 - Not re-derived: [1]'s next-order coefficients (the change of variables of its Eq. 5.6, the 3ε_gξ term), the scalar sector's independence of m_χ (quoted), V off de Sitter.
 - n_T at next order is not in [1]'s formulas that I opened; Step 5 is conditional.
-- The agreement of [1, Eq. 3.48] with Eq. 5.29 after conversion to N is the source's statement ("which agrees"); I checked only the (3/2)(1 − ρ) term, using √(3ε) = 3/(2N).
+- The agreement of [1, Eq. 3.48] with Eq. 5.29 after conversion to N is the source's statement (Sec. 7: "Once expressed in terms of $N$, the predictions obtained in the two frameworks agree"); I checked only the (3/2)(1 − ρ) term, using √(3ε) = 3/(2N).
 - Attack 3411 concerns the same window; I did not look up whether it has reported (it targets my own work).
 
 ## Sources

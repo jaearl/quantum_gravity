@@ -29,12 +29,12 @@ Third kill condition: "A published calculation that already does this, or shows 
 ## Tried, did not break it
 
 - Looked for a later paper recovering the coefficient: none found. [2] fits the logarithm's slope (Eqs. 5, 10–12) to flows built on [1]'s beta functions at Λ = 0, in [1]'s regulator and in a variant with natural endomorphisms in all regulators (beta functions from Knorr, in the paper's notebook). It makes no comparison with perturbation theory. (Wording corrected after source check 3919, Gies et al. being cited there only as earlier work.)
-- Looked for a published statement that the matching fails through infrared divergences: [3] reports unphysical infrared divergences that obstruct the vanishing-cutoff limit in flow-derived amplitudes, but for a scalar 2→2 process, not four gravitons. Not shown fatal; it bears on the route's step 4.
+- Looked for a published statement that the matching fails through infrared divergences: [3] recalls earlier findings of unphysical infrared divergences that obstruct the vanishing-cutoff limit, and shows that they come from the derivative expansion (its own amplitude is finite), for a scalar 2→2 process, not four gravitons. Not shown fatal; it bears on the route's step 4.
 - Did not check Eq. 44 against the library entry's −K/4. [1] cites only the two Bern et al. papers for it. Open.
 - Three web searches, 30 November 2026.
 
 ## Sources
 
-1. Baldazzi, Falls, Kluth & Knorr 2023, arXiv:2312.03831v1, abstract, Secs. II.2, III.1–III.4, Eqs. 37, 38, 42–45, Appendix A, Eqs. 48–53. **Opened** in part.
+1. Baldazzi, Falls, Kluth & Knorr 2023, arXiv:2312.03831v1, abstract, Secs. II.2, III.1–III.4, Eqs. 37, 38, 42–45, Appendix A, Eqs. A1–A6. **Opened** in part.
 2. Del Porro, Ferrarin & Platania 2025, arXiv:2509.07058v2, Secs. II–III, conclusions. **Opened** in part.
 3. Knorr 2026, arXiv:2602.21285v2, abstract, introduction, Sec. 2. **Opened** in part; middle sections not read.

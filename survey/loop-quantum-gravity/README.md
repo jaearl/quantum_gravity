@@ -24,3 +24,4 @@ partial 5, consistent 8, contested 3, not-addressed 2.
 | [tensor-modes](tensor-modes.md) | partial | Tensor spectra are computed in loop quantum cosmology, a symmetry-reduced model, with an inflaton and potential put in by hand. |
 | [kerr-ringdown](kerr-ringdown.md) | consistent | No published work I found computes the entry's target, the 220 gravitational mode of a spinning 60–70 solar-mass remnant, from loop quantum gravity. |
 | [cosmological-constant](cosmological-constant.md) | consistent | A cosmological constant can be put into spin foams, and its value is an input. |
+| gravitational-entanglement | open |  |

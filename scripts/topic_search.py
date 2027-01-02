@@ -19,7 +19,7 @@ proposals/<id>/scorecard/<test>.md). --terms adds words or phrases of your own (
 --all lists every matching paragraph, not only the strongest twelve per paper.
 
 A hit is a pointer, not a finding: read the paragraph in the TeX before you report it. TeX line
-numbers count lines in .quote-cache/<id>.txt, the paper's TeX files joined in archive order (the
+numbers count lines of the paper's TeX as check_quotes.fetch assembles it, main file with its \\input files in place (the
 same cache check_quotes.py uses). Section labels follow check_quotes.py: numbered from the TeX's
 section commands, which can differ from the PDF's numbering. Standard library only.
 """
@@ -31,7 +31,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from check_quotes import ARXIV, CITED_SEC, MARK, SECTION, fetch, norm, numbers, sources  # noqa: E402
+from check_quotes import ARXIV, CITED_SEC, MARK, SECTION, expand_section_macros, fetch, norm, numbers, sources  # noqa: E402
 
 # Words and phrases that mark a passage about each test. Regular expressions, matched against the
 # lower-cased TeX with math kept, so formulae such as \ln A or 41/10 count. Weight 2 for terms
@@ -88,13 +88,14 @@ def topic_of(path: Path) -> str | None:
 
 def paragraphs(tex: str):
     """(first TeX line, section label, paragraph text) for each paragraph of the body"""
-    lines = tex.splitlines()
-    start = next((i for i, l in enumerate(lines) if "\\begin{document}" in l), 0)
+    lines = expand_section_macros(tex).splitlines()
+    macro = re.compile(r"^\s*\\(def|let|(re)?newcommand|providecommand)\b")          # \def\bd{\begin{document}}, \let\bm=\bibitem
+    start = next((i for i, l in enumerate(lines) if "\\begin{document}" in l and not macro.match(l)), 0)
     out, buf, first = [], [], start + 1
     label, num, appendix = "front matter", [0, 0, 0], False
     for i in range(start, len(lines)):
         line = re.sub(r"(?<!\\)%.*$", "", lines[i])
-        if re.search(r"\\begin\{thebibliography\}|\\bibitem|\\bibliography\{", line):
+        if re.search(r"\\begin\{thebibliography\}|\\bibitem|\\bibliography\{", line) and not macro.match(line):
             break                                                        # the reference list is not the paper's text
         m = SECTION.search(line)
         if m:

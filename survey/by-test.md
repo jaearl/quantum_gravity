@@ -70,12 +70,12 @@ Library entry: [hawking-temperature](../constraints/hawking-temperature.md) (est
 
 | Approach | Verdict | In brief |
 |---|---|---|
-| [String theory](string-theory/hawking-temperature.md) | partial | For near-extremal five-dimensional black holes made of D-branes, the emission calculated in string theory agrees with Hawking's: the temperature and rate [1], the low-energy emission rate of scalars [2], and the frequency-dependent… |
+| [String theory](string-theory/hawking-temperature.md) | partial | For near-extremal black holes made of D-branes, in five dimensions with three charges and in four dimensions with four charges, the emission calculated in string theory agrees with Hawking's: the temperature and the thermal form of the… |
 | [Loop quantum gravity](loop-quantum-gravity/hawking-temperature.md) | partial | I found no emission calculation from the full theory. |
 | [Asymptotic safety](asymptotic-safety/hawking-temperature.md) | partial | The temperature is obtained for model metrics, not from the full theory. |
 | [Causal dynamical triangulations](causal-dynamical-triangulations/hawking-temperature.md) | not-addressed | I found no calculation or measurement of Hawking radiation, or of a horizon temperature, in this approach. |
 | [Causal sets](causal-sets/hawking-temperature.md) | partial | I found no calculation of emission from a black hole on a causal set. |
-| [Hořava-Lifshitz gravity](horava-lifshitz/hawking-temperature.md) | contested | Black holes here have a Killing horizon and, inside it, a universal horizon that traps signals of any speed. |
+| [Hořava-Lifshitz gravity](horava-lifshitz/hawking-temperature.md) | contested | Black holes here have a Killing horizon and, inside it, a universal horizon trapping signals of any speed. |
 | [Non-commutative geometry](non-commutative-geometry/hawking-temperature.md) | partial | Non-commutative spacetimes, Moyal type: [1] solves Einstein's equations with a point mass smeared into a Gaussian of width √θ and takes the temperature from the surface gravity [1, Eq. 11]. |
 | [Supergravity](supergravity/hawking-temperature.md) | partial | **The gravitino.** [1] treats emission of spin-3/2 particles as tunnelling through the horizon. |
 
@@ -272,4 +272,19 @@ Library entry: [cosmological-constant](../constraints/cosmological-constant.md) 
 | [Causal sets](causal-sets/cosmological-constant.md) | contested | Sorkin argued before the 1998 measurements that Λ should fluctuate with size about 1/√V, where V is the space-time volume of the visible universe, giving about 10⁻¹²⁰ in Planck units [1, Sec. 7.1]. |
 | [Hořava-Lifshitz gravity](horava-lifshitz/cosmological-constant.md) | consistent | **Without detailed balance, Λ is free.** In the general theory, the potential includes a constant term g₀ that controls the cosmological constant [1]. |
 | [Non-commutative geometry](non-commutative-geometry/cosmological-constant.md) | consistent | In the spectral standard model, the leading term in the spectral action scales as the fourth power of the cutoff and multiplies the four-volume [1]. |
-| [Supergravity](supergravity/cosmological-constant.md) | contested | **Unbroken supersymmetry doesn't help directly.** With equal bosons and fermions the one-loop contribution to the cosmological constant cancels [1, footnote 6]. |
+| [Supergravity](supergravity/cosmological-constant.md) | contested | **Unbroken supersymmetry doesn't help directly.** With equal numbers of bosonic and fermionic degrees of freedom there is no one-loop renormalisation of the cosmological constant [1, footnote 6, a remark about the leading divergence]. |
+
+## Entanglement of two masses through gravity alone
+
+Library entry: [gravitational-entanglement](../constraints/gravitational-entanglement.md) (widely-held-expectation, reviewed).
+
+| Approach | Verdict | In brief |
+|---|---|---|
+| String theory | open |  |
+| Loop quantum gravity | open |  |
+| Asymptotic safety | open |  |
+| Causal dynamical triangulations | open |  |
+| Causal sets | open |  |
+| Hořava-Lifshitz gravity | open |  |
+| Non-commutative geometry | open |  |
+| Supergravity | open |  |

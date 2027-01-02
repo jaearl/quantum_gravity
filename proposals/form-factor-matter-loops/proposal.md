@@ -91,7 +91,7 @@ assert 1e57 < Mb ** 2 / (2 * 0.013 ** 2) < 1e59      # F needed for a real zero 
 Open question it closes: whether the content matters. It does: row 1 gains two inputs; row 2's kill condition 1 fires on the real axis for the exponential form factor with local matter.
 
 ## How it differs from existing approaches
-[1] proposes a non-local Standard Model; [3] counts complex poles in pure gravity. The pole position m = M√W for the exponential form factor with the Standard Model's coefficient, and the split between the two classes of H, are this note's.
+[1] proposes a non-local Standard Model; [3] argues that matter loops, and it expects pure-gravity loops too, give the exponential form factor infinitely many complex poles. The pole position m = M√W for the exponential form factor with the Standard Model's coefficient, and the split between the two classes of H, are this note's.
 
 ## What it predicts
 1. Exponential H with local matter: a negative-residue spin-2 pole at 0.14 to 0.15 eV if M sits at its floor.

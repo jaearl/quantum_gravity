@@ -3,7 +3,7 @@
 - verdict: consistent
 
 ## Basis
-The approach gives the sign but not the size. Two reviews say that it predicts a positive renormalised cosmological constant, because of the convergence of the path integral and its additive renormalisation, and that it does not predict any particular value [1, 2]. A de Sitter-like universe emerges in simulations, 17 to 28 Planck lengths in size [3]. A positive Λ of unfixed size is the entry's weak pass, so far without matter. The measured 10⁻¹²² is neither derived nor simulated, so `consistent`.
+The approach gives the sign but not the size. Two reviews say that it predicts a positive renormalised cosmological constant, because of the convergence of the path integral and the renormalisation of the constant, and that it does not predict any particular value [1, 2]. A de Sitter-like universe emerges in simulations, 17 to 28 Planck lengths in size [3]. A positive Λ of unfixed size is the entry's weak pass, so far without matter. The measured 10⁻¹²² is neither derived nor simulated, so `consistent`.
 
 ## Sources
 1. Loll 2019, "Quantum Gravity from Causal Dynamical Triangulations: A Review", arXiv:1905.08669v1, Secs. 2, 8. Review. **Opened** in part.

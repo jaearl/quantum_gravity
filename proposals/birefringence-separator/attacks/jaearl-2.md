@@ -20,7 +20,7 @@ One loose step: "χ ≲ 4 × 10⁻¹⁵" sets θ itself to one radian, where the
 ## 3. Wei 2019 uses the same ξ: the unchecked point holds, the description needs correcting
 [5, Eq. 1] is E±² = p² ± (2ξ/M_pl) p³ with M_pl ≈ 1.22 × 10¹⁹ GeV, and [5, Eq. 2] is [1]'s rotation formula. Same parameter, same normalisation. But Table 1 is not "10⁻¹⁶–10⁻¹⁷":
 
-- Twelve bursts, from 1.2 × 10⁻¹⁴ (GRB 100826A) down to < 5.2 × 10⁻¹⁷ (GRB 061122); only that one is below 10⁻¹⁶.
+- Twelve bursts, from 1.2 × 10⁻¹⁴ (GRB 100826A) down to < 5.2 × 10⁻¹⁷ (GRB 061122); only that one is bounded below 10⁻¹⁶ (GRB 140206A is at < 1.0 × 10⁻¹⁶, and GRB 160509A has a central value of 0.8 × 10⁻¹⁶ with an upper edge of 3.0 × 10⁻¹⁶; corrected by source check 3643).
 - Values are at 68% confidence, most given as central values with errors.
 - [5] assumes "the photon beam is initially completely polarized"; seven redshifts are estimated.
 

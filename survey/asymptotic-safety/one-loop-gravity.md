@@ -10,7 +10,7 @@ This approach answers the matter problem directly. Benedetti, Machado and Sauere
 2. Donà, Eichhorn & Percacci 2013, "Matter matters in asymptotically safe quantum gravity", arXiv:1311.2898. **Abstract and introduction opened.**
 3. Eichhorn & Schiffer 2022, "Asymptotic safety of gravity with matter", arXiv:2212.07456v1, abstract, matter-bounds section. Review. **Opened** in part.
 4. Eichhorn 2026, arXiv:2606.21522, abstract. Review. **Opened** in part.
-5. Bonanno et al. 2020, "Critical reflections", arXiv:2004.06810, Secs. VI A, VII A. Review by proponents. **Opened** in part.
+5. Bonanno et al. 2020, "Critical reflections", arXiv:2004.06810, Secs. V A, VII A. Review by proponents. **Opened** in part.
 6. Donoghue 2020, "A Critique of the Asymptotic Safety Program", arXiv:1911.02967v3, Sec. V. **Opened** in part.
 7. Draper et al. 2020, arXiv:2007.04396v1, Sec. 5.1. **Opened** in part.
 

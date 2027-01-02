@@ -9,13 +9,13 @@
 - **Asymptotic safety** (consistent): a massless pole, but these are "truncated, gauge-fixed results", with "no general derivation or test against the bound".
 - **Causal dynamical triangulations** (not-addressed): nobody has done the work; "The graviton has not been identified in the simulations".
 - **Causal sets** (not-addressed): nobody has done the work; "The approach has no identified graviton".
-- **Hořava–Lifshitz** (partial): the tensor dispersion relations "have no mass term", but generation as in general relativity is not derived: "[2] finds the quadrupole formula altered".
+- **Hořava–Lifshitz** (partial): the tensor dispersion relations "have no mass term", but generation as in general relativity is not derived: "[2] finds the quadrupole formula altered" for generic couplings; it returns at leading order as α, β → 0.
 - **Supergravity** (partial): flat-space propagation passes; generation is "shown only in sectors", and N = 8 radiates differently at order G³ ("8 against 35/8").
 
 ## What the failures share
 1. **Masslessness is derived only about flat space, or in truncations, not in the vacuum we live in.** String theory (flat, perturbative), asymptotic safety (truncated flat-space expansions), Hořava–Lifshitz ("[1] is about flat space") and supergravity (flat space); loop quantum gravity's lattice states are not general. Sourced (each cell).
 2. **The zero mass rests on a symmetry assumed to survive quantisation.** String theory: "Lorentz invariance requires the spin-2 state to be massless". Asymptotic safety: diffeomorphism invariance forbids a mass "if it survives the regulated flow", and the controlling Ward identities lack "a satisfactory solution". Supergravity: the graviton stays massless "while diffeomorphisms are unbroken". Sourced, though the cells mark these as judgment or inference; the grouping is my judgment.
-3. **Generation as in general relativity is not shown.** The entry's pass needs it. Hořava–Lifshitz alters the quadrupole formula; supergravity differs at O(G³). The other cells do not address generation. Sourced (those two cells).
+3. **Generation as in general relativity is not shown.** The entry's pass needs it. Hořava–Lifshitz alters the quadrupole formula unless α and β vanish; supergravity differs at O(G³). The other cells do not address generation. Sourced (those two cells).
 
 ## What is particular
 - **Loop quantum gravity:** its mass-like term depends on background density and an unfixed C; the entry calls that not directly comparable.

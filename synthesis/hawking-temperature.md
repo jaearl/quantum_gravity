@@ -5,7 +5,7 @@
 
 ## Where each approach stops
 
-- **String theory — partial.** Near-extremal five-dimensional D-brane systems reproduce the temperature, emission rates and frequency-dependent greybody factors in specified regimes. The cell finds no corresponding radiation calculation for a large four-dimensional Schwarzschild or Kerr hole.
+- **String theory — partial.** Near-extremal D-brane systems (five-dimensional with three charges, four-dimensional with four) reproduce the temperature, emission rates and frequency-dependent greybody factors in specified regimes. The cell finds no corresponding radiation calculation for a large four-dimensional Schwarzschild or Kerr hole.
 - **Loop quantum gravity — partial.** A test scalar on a quantum spherical geometry gives the leading temperature with a small correction. The local Rindler result does not give flux at infinity, and the cell finds no full-theory emission calculation. Simplified models disagree about spectral lines and duration.
 - **Asymptotic safety — partial.** Renormalization-group-improved metrics recover the large-mass temperature and support test-field greybody calculations. The metric and scale choice are model inputs; a first-principles black-hole radiation calculation remains open.
 - **Causal dynamical triangulations — not-addressed.** The cell finds a proposed horizon finder but no simulated horizon temperature or radiation measurement. Identifying a dynamical black hole large enough for the test is a prerequisite.

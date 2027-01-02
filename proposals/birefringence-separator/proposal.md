@@ -40,7 +40,7 @@ Net polarisation is lost unless θ varies by less than about π/2 across the ban
 | Measured, GRB polarisation [1] | \|ξ\| < 2 × 10⁻¹⁵, so \|χ\| ≲ 10⁻¹⁵ |
 | Best single burst in [5], 68% | < 5.2 × 10⁻¹⁷, so \|χ\| ≲ 3 × 10⁻¹⁷ |
 
-[5] uses [1]'s ξ and formula. Its Table 1 has twelve bursts, from 1.2 × 10⁻¹⁴ down to that value, and only one is below 10⁻¹⁶. It assumes complete polarisation at emission and estimates seven redshifts (as read in attack jaearl-2). [6] reached χ < 10⁻³ from optical and ultraviolet light. For comparison, the two helicities' speeds shift a 1 TeV photon from 1 Gpc by about 34χ s, so arrival times (`lorentz-violation-photons`) are far weaker.
+[5] uses [1]'s ξ and formula. Its Table 1 has twelve bursts, from 1.2 × 10⁻¹⁴ down to that value; only that burst is bounded below 10⁻¹⁶, and one other limit is at 1.0 × 10⁻¹⁶ (corrected by source check 3643). Each entry maps the measured polarisation ± 1σ through a model that assumes complete polarisation at emission, so only the upper edges are bounds. It estimates seven redshifts (as read in attack jaearl-2). [6] reached χ < 10⁻³ from optical and ultraviolet light. For comparison, the two helicities' speeds shift a 1 TeV photon from 1 Gpc by about 34χ s, so arrival times (`lorentz-violation-photons`) are far weaker.
 
 ## Does loop quantum gravity commit to χ?
 No published derivation was found that fixes it (attack jaearl-1; quotations are the attack's reading unless I opened the source):
@@ -49,8 +49,8 @@ No published derivation was found that fixes it (attack jaearl-1; quotations are
 |---|---|
 | Gambini & Pullin 1999 [2] | χ of order one, either sign; the term vanishes for parity-invariant weaves |
 | Alfaro et al. 2002 [7] | recovers the term, "with respect to a would-be semiclassical state"; its coefficients "cannot be calculated" |
-| Sahlmann & Thiemann 2002 [8] | explicit numbers that "should … not be taken too seriously" |
-| Bojowald et al. 2005 [9] | possible violations "may be blurred as an artifact of the approximation scheme" |
+| Sahlmann & Thiemann 2002 [8] | derive a helicity-dependent, isotropic term in the photon dispersion, of the same structure as [2, 7] [8, Sec. 5.2, Eq. 5.10]. Its coefficient is a moment of an unfixed random-graph prescription and does not scale with an integer power of ℓ_P. The numbers "should … not be taken too seriously" |
+| Bojowald et al. 2005 [9] | possible violations "may be blurred as an artifact of the approximation scheme"; it names Gambini & Pullin 1999 [2] among the calculations it questions |
 | Gambini, Rastgoo & Pullin 2011 [10] | deviations "of a different type", which "do not necessarily imply" observational consequences at low energy |
 
 So ξ = 0 selects parity-invariant states, for which the two approaches agree.

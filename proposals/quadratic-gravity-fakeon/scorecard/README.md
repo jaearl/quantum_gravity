@@ -10,7 +10,7 @@ The framework `proposals/quadratic-gravity-fakeon/proposal.md` (revision 1) scor
 | `inverse-square-short-range` | partial | the static limit derived with the purely-virtual rule itself |
 | `graviton-mass` | partial | derived on de Sitter (`../development/late-time-tensor.md`); the projection constructed off de Sitter |
 | `gw-speed` | partial | c_T² = 1 − 4εH²/m_χ² at first order; the projection constructed off de Sitter |
-| `gr-limit` | partial | β and the quadrupole formula with corrections in (ω/m_χ)²; reproduces is closed while G and the coupling are inputs |
+| `gr-limit` | partial | β with the purely-virtual rule (the quadrupole formula is done at linear order); reproduces is closed while G and the coupling are inputs |
 | `graviton-spin2` | partial | soft factor derived at tree level (`../development/soft-factor.md`); one loop with the Ward identities (task 3452) |
 | `newton-quantum-correction` | partial | 41/(10π) derived at one loop (`../development/mixed-diagrams.md`); two loops and an opened propagator source |
 | `weinberg-witten` | partial | Ward identities checked at one loop in the absorptive self-energy (`../development/ward-identities.md`); the real part with a χ line next |

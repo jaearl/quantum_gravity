@@ -7,7 +7,7 @@ I found no derivation of universal free fall in this approach, and no prediction
 
 ## Sources
 1. Ambjørn & Loll 2024, "Causal Dynamical Triangulations: Gateway to Nonperturbative Quantum Gravity", arXiv:2401.09399, Sec. 3.3. Review. **Opened** in part.
-2. Loll 2019, arXiv:1905.08669v1, Secs. 2, 4, 9. Review. **Opened** in part; text searched.
+2. Loll 2019, arXiv:1905.08669v1, Sec. 5, footnote 10. Review. **Opened** in part; text searched.
 3. Reitz et al. 2022, "Generalised spectral dimensions in non-perturbative quantum gravity", arXiv:2207.05117, abstract, Sec. 5. **Opened** in part.
 4. Khavkine, Loll & Reska 2010, arXiv:1002.4618v2, abstract, Sec. 5. **Opened** in part.
 5. Dai, Laiho, Schiffer & Unmuth-Yockey 2021, arXiv:2102.04492, abstract, conclusions. *Euclidean* triangulations. **Opened** in part.

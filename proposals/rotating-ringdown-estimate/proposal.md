@@ -32,7 +32,7 @@ Equatorial plane: g_tt = −(1 − 2m/r), g_tφ = −2am/r, g_φφ = r² + a² +
 
 **How good is the light ring?** Against the exact Kerr 220 mode at a = 0.68 (attack jaearl-2) it is off by 5.6% in frequency and 7.8% in damping rate; its spin derivatives are good to 1% and 16%.
 
-**Against published test-field modes.** This script matches the fundamental ℓ = m = 1 scalar mode of the same rotating Hayward metric [6, Sec. 4.1] at a = 0.2, g = 0.7 to 0.04 points in frequency and 0.3 in damping rate (attack jaearl-1); [6]'s own eikonal table (Sec. 5, Table 6) gives the damping shift directly. [7] verifies the eikonal link for rotating Hayward holes.
+**Against published test-field modes.** This script matches the fundamental ℓ = m = 1 scalar mode of the same rotating Hayward metric [6, Sec. 4.1] at a = 0.2, g = 0.7 to 0.04 points in frequency and 0.3 in damping rate (attack jaearl-1); [6]'s own eikonal table (Sec. 5, Table 6) gives the damping shift directly. [7] verifies, for a scalar test field at ℓ = 12 and to about 1%, that the real part of the eikonal frequencies of rotating Hayward holes reproduces the shadow radius; the damping part and gravitational modes are not tested there.
 
 ## Size at 65 solar masses
 M = 5.9 × 10³⁹ Planck masses, 1/M² = 2.8 × 10⁻⁸⁰.

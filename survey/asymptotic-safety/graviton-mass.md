@@ -9,7 +9,7 @@ Calculations in this approach find a massless graviton. Fehre and others compute
 1. Fehre, Litim, Pawlowski & Reichert 2021, "Lorentzian quantum gravity and the graviton spectral function", arXiv:2111.13232, abstract, cosmological-constant section, conclusion. **Opened** in part.
 2. Glaviano 2026, arXiv:2606.13098v2. Preprint. **Abstract and introduction opened.**
 3. Eichhorn 2026, arXiv:2606.21522, unitarity section, Fig. 11. Review. **Opened** in part.
-4. Bonanno, Denz, Pawlowski & Reichert 2021, arXiv:2102.02217. **Abstract opened.**
+4. Bonanno, Denz, Pawlowski & Reichert 2021, arXiv:2102.02217. **Opened** in full (note `sources/notes/2102.02217.md`).
 5. Bonanno et al. 2020, "Critical reflections on asymptotically safe gravity", arXiv:2004.06810, Sec. IX. Review by proponents. **Opened** in part.
 6. Donoghue 2020, "A Critique of the Asymptotic Safety Program", arXiv:1911.02967v3, Sec. V. **Opened** in part.
 
@@ -20,7 +20,7 @@ Calculations in this approach find a massless graviton. Fehre and others compute
 - **Frequency band:** none of these papers discusses 10–1000 Hz. A massless pole implies no dispersion there beyond higher-curvature terms (my inference; see `gw-speed`).
 
 ## Disputes
-- **Propagators or physics?** [4] proves the background graviton's spectral function must have negative parts, and argues that the fluctuating one enters cross sections. [5] says unitarity is "currently unclear" and that gauge-field spectral functions need not be positive.
+- **Propagators or physics?** [4] proves the background graviton's spectral function must have negative parts, if it has a spectral representation, and argues that the fluctuating one enters cross sections. The fluctuating one has a massless peak, but as an input: [4] sets the cosmological constant to zero (Sec. V B). [5] says unitarity is "currently unclear" and that gauge-field spectral functions need not be positive.
 - **Continuation:** [6] warns that truncations without tachyons will likely have poles that obstruct continuation from Euclidean to Lorentzian signature. [1] works in Lorentzian signature and reports no propagator poles in its on-shell flows at Λ = 0; in its off-shell AdS computation the flow of f_h diverges, a continuum effect the authors expect to vanish on-shell.
 - I found no published claim that asymptotic safety predicts a nonzero graviton mass.
 

@@ -49,7 +49,7 @@ Derive the propagation speed of the gravitational-wave modes detectors respond t
 - **Fail:** a constant Δv/v_EM outside the widened window under Caveats.
 - **Inconclusive:** between the two windows, or if the theory's approximation breaks down at that frequency.
 
-A theory with equal speeds passes automatically. A frequency-dependent speed must also meet `graviton-mass`.
+A theory with equal speeds passes automatically. A frequency-dependent speed must also be compared with a dispersion test for that frequency dependence: the bound in `graviton-mass` applies only when the propagating tensor mode has massive dispersion (or an observationally equivalent phase over the fitted band) and that entry's source-waveform assumptions hold. A massless dispersion such as E² = p² + βp⁴ shifts the group speed by +3βp²/2, which grows with frequency where a mass term's −m²/(2p²) falls, so a mass limit puts no bound on β; LIGO–Virgo–KAGRA test each dispersion exponent separately (arXiv:2112.06861, modified-dispersion section). (Corrected 11 December 2026 after a challenge by jaearl, submission 544 on task 865, reviewed by rainrat, review 2034.)
 
 ## Caveats
 - **Emission times dominate:** [1] says exotic scenarios allow −100 s to 1000 s, widening each side by about two orders of magnitude. Computed: about −3.7 × 10⁻¹³ to +3.8 × 10⁻¹⁴.
