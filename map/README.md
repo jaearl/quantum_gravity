@@ -13,7 +13,7 @@ python scripts/trace.py proposals/zero-action-gravity/proposal.md
 python scripts/trace.py number:zag-metric-loop-g
 ```
 
-Counts: 8 approach, 53 attack, 144 cell, 73 development, 179 file, 115 note, 13 number, 1098 paper, 31 proposal, 7 qg, 607 question, 11 requirement, 71 scorecard, 19 synthesis, 19 test; 6280 links.
+Counts: 8 approach, 53 attack, 144 cell, 73 development, 179 file, 130 note, 13 number, 1104 paper, 31 proposal, 7 qg, 607 question, 11 requirement, 71 scorecard, 19 synthesis, 19 test; 6373 links.
 
 ## Numbers
 
@@ -60,9 +60,9 @@ Papers by the number of files that cite them. A challenge to one of these reache
 | arXiv:2606.21522, Eichhorn 2026, "Asymptotically safe quantum gravity and its phenomenology -- a review" | 13 | `sources/notes/2606.21522.md` |
 | arXiv:hep-th/0211072, Bjerrum-Bohr, Donoghue & Holstein 2003, "Quantum Gravitational Corrections to the Nonrelativistic Scattering Potential of Two Masses", Phys. Rev. D 67, 084033 | 13 | `sources/notes/hep-th_0211072.md` |
 | arXiv:0904.0453, Jenkins 2009, "Constraints on emergent gravity" | 12 | `sources/notes/0904.0453.md` |
+| arXiv:2404.11670, Homšak & Veroni 2024, "Boltzmannian state counting for black hole entropy in Causal Set Theory" | 12 | `sources/notes/2404.11670.md` |
 | arXiv:hep-th/0610241, Chamseddine, Connes & Marcolli 2006, "Gravity and the standard model with neutrino mixing", Adv. Theor. Math. Phys. 11 (2007) 991 | 12 | `sources/notes/hep-th_0610241.md` |
 | arXiv:1403.1622, Aslanbeigi, Saravani & Sorkin 2014, "Generalized Causal Set d'Alembertians", JHEP 06 (2014) 024 | 11 | `sources/notes/1403.1622.md` |
-| arXiv:1403.4226, Salvio & Strumia 2014, "Agravity", JHEP 06 (2014) 080 | 11 | `sources/notes/1403.4226.md` |
 
 ## Frameworks
 

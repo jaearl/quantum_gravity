@@ -330,6 +330,14 @@
   ],
   "published": "2009-01-29"
  },
+ "0902.0957": {
+  "title": "Barbero-Immirzi field in canonical formalism of pure gravity",
+  "authors": [
+   "Gianluca Calcagni",
+   "Simone Mercuri"
+  ],
+  "published": "2009-02-05"
+ },
  "0902.4630": {
   "title": "Taming perturbative divergences in asymptotically safe gravity",
   "authors": [
@@ -3425,6 +3433,14 @@
   ],
   "published": "2017-04-25"
  },
+ "1705.02685": {
+  "title": "Conformal Anomaly and Off-Shell Extensions of Gravity",
+  "authors": [
+   "Krzysztof A. Meissner",
+   "Hermann Nicolai"
+  ],
+  "published": "2017-05-07"
+ },
  "1705.03068": {
   "title": "Black hole perturbation under 2 + 2 decomposition in the action",
   "authors": [
@@ -6448,6 +6464,14 @@
    "A. Görlich",
    "J. Jurkiewicz",
    "D. Németh"
+  ],
+  "published": "2021-02-27"
+ },
+ "2103.00353": {
+  "title": "Non-unitarity of Minkowskian non-local quantum field theories",
+  "authors": [
+   "Fabio Briscese",
+   "Leonardo Modesto"
   ],
   "published": "2021-02-27"
  },
@@ -11886,6 +11910,15 @@
    "Voja Radovanović"
   ],
   "published": "2025-07-23"
+ },
+ "2507.22169": {
+  "title": "Self-consistent graviton spectral function in Lorentzian quantum gravity",
+  "authors": [
+   "Jan M. Pawlowski",
+   "Manuel Reichert",
+   "Jonas Wessely"
+  ],
+  "published": "2025-07-29"
  },
  "2507.23442": {
   "title": "Gravitational-wave constraints on noncommutative spacetime from GW190814",

@@ -2546,14 +2546,34 @@
    "label": "The Standard Model Higgs boson as the inflaton",
    "kind": "note"
   },
+  "note:0711.2904": {
+   "path": "sources/notes/0711.2904.md",
+   "label": "The CMB in a Causal Set Universe",
+   "kind": "note"
+  },
   "note:0712.2485": {
    "path": "sources/notes/0712.2485.md",
    "label": "Planckian Birth of the Quantum de Sitter Universe",
    "kind": "note"
   },
+  "note:0801.3583": {
+   "path": "sources/notes/0801.3583.md",
+   "label": "Noncommutative Black Hole Thermodynamics",
+   "kind": "note"
+  },
   "note:0810.5591": {
    "path": "sources/notes/0810.5591.md",
    "label": "Energy-momentum diffusion from spacetime discreteness",
+   "kind": "note"
+  },
+  "note:0811.1998": {
+   "path": "sources/notes/0811.1998.md",
+   "label": "Remarks on Barbero-Immirzi parameter as a field",
+   "kind": "note"
+  },
+  "note:0811.4235": {
+   "path": "sources/notes/0811.4235.md",
+   "label": "A Causal Set Black Hole",
    "kind": "note"
   },
   "note:0901.3775": {
@@ -2564,6 +2584,11 @@
   "note:0904.0453": {
    "path": "sources/notes/0904.0453.md",
    "label": "Constraints on emergent gravity",
+   "kind": "note"
+  },
+  "note:0905.0751": {
+   "path": "sources/notes/0905.0751.md",
+   "label": "Thermodynamics of Black Holes in Horava-Lifshitz Gravity",
    "kind": "note"
   },
   "note:0905.4082": {
@@ -2806,6 +2831,16 @@
    "label": "Entanglement entropy of electromagnetic edge modes",
    "kind": "note"
   },
+  "note:1502.00106": {
+   "path": "sources/notes/1502.00106.md",
+   "label": "Counting ghosts in the \"ghost-free\" non-local gravity",
+   "kind": "note"
+  },
+  "note:1502.01028": {
+   "path": "sources/notes/1502.01028.md",
+   "label": "Black Holes in Higher-Derivative Gravity",
+   "kind": "note"
+  },
   "note:1503.00261": {
    "path": "sources/notes/1503.00261.md",
    "label": "Universally Finite Gravitational & Gauge Theories",
@@ -2831,6 +2866,16 @@
    "label": "Echoes from the Abyss: Tentative evidence for Planck-scale structure at black hole horizons",
    "kind": "note"
   },
+  "note:1612.08978": {
+   "path": "sources/notes/1612.08978.md",
+   "label": "Cancellation of Conformal and Chiral Anomalies in $N \\geq 5$ supergravities",
+   "kind": "note"
+  },
+  "note:1704.00261": {
+   "path": "sources/notes/1704.00261.md",
+   "label": "Quantum Corrections to Schwarzschild Black Hole",
+   "kind": "note"
+  },
   "note:1711.08845": {
    "path": "sources/notes/1711.08845.md",
    "label": "Hořava Gravity after GW170817",
@@ -2844,6 +2889,11 @@
   "note:1803.07777": {
    "path": "sources/notes/1803.07777.md",
    "label": "The Ultraviolet Behavior Of Quantum Gravity",
+   "kind": "note"
+  },
+  "note:1803.08827": {
+   "path": "sources/notes/1803.08827.md",
+   "label": "Cutkosky rules and perturbative unitarity in Euclidean nonlocal quantum field theories",
    "kind": "note"
   },
   "note:1805.10299": {
@@ -2874,6 +2924,11 @@
   "note:1906.09583": {
    "path": "sources/notes/1906.09583.md",
    "label": "Spectral Noncommutative Geometry, Standard Model and all that",
+   "kind": "note"
+  },
+  "note:1907.00993": {
+   "path": "sources/notes/1907.00993.md",
+   "label": "Dynamical Emergence of Scalaron in Higgs Inflation",
    "kind": "note"
   },
   "note:1908.05603": {
@@ -2941,6 +2996,11 @@
    "label": "String gravity in D = 4",
    "kind": "note"
   },
+  "note:2111.13232": {
+   "path": "sources/notes/2111.13232.md",
+   "label": "Lorentzian quantum gravity and the graviton spectral function",
+   "kind": "note"
+  },
   "note:2206.06762": {
    "path": "sources/notes/2206.06762.md",
    "label": "Quantum Gravity in 30 Questions",
@@ -2989,6 +3049,11 @@
   "note:2506.18745": {
    "path": "sources/notes/2506.18745.md",
    "label": "Local d'Alembertian for causal sets",
+   "kind": "note"
+  },
+  "note:2602.21285": {
+   "path": "sources/notes/2602.21285.md",
+   "label": "Asymptotically (un)safe scattering amplitudes from scratch: a deep dive into the IR jungle",
    "kind": "note"
   },
   "note:2603.10168": {
@@ -3091,6 +3156,11 @@
    "label": "The String Dilaton and a Least Coupling Principle",
    "kind": "note"
   },
+  "note:hep-th_9503016": {
+   "path": "sources/notes/hep-th_9503016.md",
+   "label": "Black Hole Entropy and Entropy of Entanglement",
+   "kind": "note"
+  },
   "note:hep-th_9506066": {
    "path": "sources/notes/hep-th_9506066.md",
    "label": "Renormalization of Black Hole Entropy and of the Gravitational Coupling Constant",
@@ -3109,6 +3179,11 @@
   "note:hep-th_9606001": {
    "path": "sources/notes/hep-th_9606001.md",
    "label": "The Spectral Action Principle",
+   "kind": "note"
+  },
+  "note:hep-th_9703178": {
+   "path": "sources/notes/hep-th_9703178.md",
+   "label": "Mechanism of Generation of Black Hole Entropy in Sakharov's Induced Gravity",
    "kind": "note"
   },
   "number:double-pulsar-ratio": {
@@ -3331,7 +3406,8 @@
   "paper:0711.2904": {
    "label": "Zuntz 2007, \"The CMB in a Causal Set Universe\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/0711.2904.md"
   },
   "paper:0712.0607": {
    "label": "Schlamminger et al. 2008, Phys. Rev. Lett. 100, 041101",
@@ -3362,7 +3438,8 @@
   "paper:0801.3583": {
    "label": "Banerjee, Majhi & Samanta 2008, \"Noncommutative Black Hole Thermodynamics\"",
    "kind": "paper",
-   "opened": false
+   "opened": true,
+   "note": "sources/notes/0801.3583.md"
   },
   "paper:0801.4074": {
    "label": "Nozari & Mehdipour 2008, \"Hawking Radiation as Quantum Tunneling from Noncommutative Schwarzschild Black Hole\"",
@@ -3441,14 +3518,16 @@
    "note": "sources/notes/0810.5591.md"
   },
   "paper:0811.1998": {
-   "label": "Torres-Gomez & Krasnov 2009, \"Remarks on Barbero-Immirzi parameter as a field\"",
+   "label": "Torres-Gomez & Krasnov 2008, \"Remarks on Barbero-Immirzi parameter as a field\"",
    "kind": "paper",
-   "opened": false
+   "opened": true,
+   "note": "sources/notes/0811.1998.md"
   },
   "paper:0811.4235": {
    "label": "He & Rideout 2008 (v2 2009), \"A Causal Set Black Hole\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/0811.4235.md"
   },
   "paper:0812.0165": {
    "label": "Chamseddine & Connes (2008), *The Uncanny Precision of the Spectral Action*",
@@ -3463,6 +3542,11 @@
   },
   "paper:0901.4661": {
    "label": "G. Bossard, P. S. Howe & K. S. Stelle 2009, \"The ultra-violet question in maximally supersymmetric field theories\", Gen. Rel. Grav. 41, 919",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:0902.0957": {
+   "label": "Calcagni & Mercuri 2009, \"Barbero-Immirzi field in canonical formalism of pure gravity\"",
    "kind": "paper",
    "opened": true
   },
@@ -3502,6 +3586,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:0904.3670": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:0904.4565": {
    "label": "Chen & Huang 2009",
    "kind": "paper",
@@ -3518,9 +3607,10 @@
    "opened": true
   },
   "paper:0905.0751": {
-   "label": "Cai, Cao & Ohta 2009",
+   "label": "Cai, Cao & Ohta 2009, \"Thermodynamics of Black Holes in Horava-Lifshitz Gravity\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/0905.0751.md"
   },
   "paper:0905.0957": {
    "label": "Y. S. Myung 2009, \"Thermodynamics of black holes in the deformed Hořava-Lifshitz gravity\"",
@@ -4283,7 +4373,7 @@
    "opened": true
   },
   "paper:1206.5831": {
-   "label": "Donnelly & Wall 2012",
+   "label": "Donnelly & Wall 2012, \"Do gauge fields really contribute negatively to black hole entropy?\"",
    "kind": "paper",
    "opened": false
   },
@@ -4563,6 +4653,11 @@
    "label": "Riello 2013, \"Radiative corrections to the Lorentzian EPRL-FK spinfoam graviton\"",
    "kind": "paper",
    "opened": true
+  },
+  "paper:1310.7410": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
   },
   "paper:1311.0472": {
    "label": "Kallosh, Linde & Roest 2013, \"Superconformal Inflationary $\\alpha$-Attractors\"",
@@ -4876,14 +4971,16 @@
    "opened": false
   },
   "paper:1502.00106": {
-   "label": "Shapiro 2015",
+   "label": "Shapiro 2015, \"Counting ghosts in the \"ghost-free\" non-local gravity\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1502.00106.md"
   },
   "paper:1502.01028": {
    "label": "Lü, Perkins, Pope & Stelle 2015, \"Black Holes in Higher-Derivative Gravity\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1502.01028.md"
   },
   "paper:1502.03758": {
    "label": "Solodukhin 2015, \"Newton constant, contact terms and entropy\"",
@@ -5288,7 +5385,8 @@
   "paper:1612.08978": {
    "label": "R. Kallosh 2017, \"Cancellation of Conformal and Chiral Anomalies in N ≥ 5 supergravities\", Phys. Rev. D 95, 041701",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1612.08978.md"
   },
   "paper:1701.02422": {
    "label": "Bern, Chi, Dixon & Edison 2017, \"Two-Loop Renormalization of Quantum Gravity Simplified\", Phys. Rev. D 95, 046013",
@@ -5363,7 +5461,8 @@
   "paper:1704.00261": {
    "label": "Calmet & El-Menoufi 2017, \"Quantum corrections to Schwarzschild black hole\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1704.00261.md"
   },
   "paper:1704.05493": {
    "label": "",
@@ -5372,6 +5471,11 @@
   },
   "paper:1704.07728": {
    "label": "Anselmi 2017, \"On the quantum field theory of the gravitational interactions\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1705.02685": {
+   "label": "Meissner & Nicolai 2017, \"Conformal Anomaly and Off-Shell Extensions of Gravity\"",
    "kind": "paper",
    "opened": true
   },
@@ -5621,7 +5725,8 @@
   "paper:1803.08827": {
    "label": "Briscese & Modesto 2018, \"Cutkosky rules and perturbative unitarity in Euclidean nonlocal quantum field theories\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1803.08827.md"
   },
   "paper:1803.09124": {
    "label": "Marletto & Vedral 2018, \"When can gravity path-entangle two spatially superposed masses?\"",
@@ -5957,7 +6062,8 @@
   "paper:1907.00993": {
    "label": "Ema 2019, \"Dynamical Emergence of Scalaron in Higgs Inflation\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1907.00993.md"
   },
   "paper:1907.01568": {
    "label": "Marshman, Mazumdar & Bose 2020, \"Locality & Entanglement in Table-Top Testing of the Quantum Nature of Linearized Gravity\"",
@@ -6359,6 +6465,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:2103.00353": {
+   "label": "Briscese & Modesto 2021, \"Non-unitarity of Minkowskian non-local quantum field theories\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:2103.00929": {
    "label": "Franchini, Herrero-Valea & Barausse 2021, \"The relation between general relativity and a class of Hořava gravity theories\", Phys. Rev. D 103, 084012",
    "kind": "paper",
@@ -6550,7 +6661,8 @@
   "paper:2111.13232": {
    "label": "Fehre, Litim, Pawlowski & Reichert 2021 (published 2023), \"Lorentzian quantum gravity and the graviton spectral function\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/2111.13232.md"
   },
   "paper:2112.02156": {
    "label": "Drogosz 2021, \"New topological observables in a model of Causal Dynamical Triangulations on a torus\"",
@@ -7492,6 +7604,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:2507.22169": {
+   "label": "Pawlowski, Reichert & Wessely 2025, \"Self-consistent graviton spectral function in Lorentzian quantum gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:2507.23442": {
    "label": "Song, Li, Lyu, Zhu, Wang & Ji 2025, \"Gravitational-wave constraints on noncommutative spacetime from GW190814\"",
    "kind": "paper",
@@ -7653,9 +7770,10 @@
    "opened": true
   },
   "paper:2602.21285": {
-   "label": "Knorr 2026",
+   "label": "Knorr 2026, \"Asymptotically (un)safe scattering amplitudes from scratch: a deep dive into the IR jungle\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/2602.21285.md"
   },
   "paper:2603.10102": {
    "label": "Boyce & Santos 2026, \"Kerr black hole ringdown in effective field theory\"",
@@ -8710,7 +8828,8 @@
   "paper:hep-th/9503016": {
    "label": "Kabat 1995, \"Black Hole Entropy and Entropy of Entanglement\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/hep-th_9503016.md"
   },
   "paper:hep-th/9504022": {
    "label": "Solodukhin 1995, \"One-loop renormalization of black hole entropy due to non-minimally coupled matter\"",
@@ -8789,7 +8908,8 @@
   "paper:hep-th/9703178": {
    "label": "Frolov & Fursaev 1997, \"Mechanism of generation of black hole entropy in Sakharov's induced gravity\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/hep-th_9703178.md"
   },
   "paper:hep-th/9707170": {
    "label": "Horowitz & Polchinski 1997, \"Self gravitating fundamental strings\"",
@@ -33145,6 +33265,26 @@
    "to": "proposal:higgs-coupling-content"
   },
   {
+   "from": "note:0711.2904",
+   "rel": "cites",
+   "to": "paper:0711.2904"
+  },
+  {
+   "from": "note:0711.2904",
+   "rel": "notes",
+   "to": "paper:0711.2904"
+  },
+  {
+   "from": "note:0711.2904",
+   "rel": "refers",
+   "to": "cell:causal-sets/cosmological-constant"
+  },
+  {
+   "from": "note:0711.2904",
+   "rel": "refers",
+   "to": "proposal:one-length"
+  },
+  {
    "from": "note:0712.2485",
    "rel": "cites",
    "to": "paper:0712.2485"
@@ -33170,6 +33310,26 @@
    "to": "proposal:cdt-newton-binding"
   },
   {
+   "from": "note:0801.3583",
+   "rel": "cites",
+   "to": "paper:0801.3583"
+  },
+  {
+   "from": "note:0801.3583",
+   "rel": "notes",
+   "to": "paper:0801.3583"
+  },
+  {
+   "from": "note:0801.3583",
+   "rel": "refers",
+   "to": "cell:non-commutative-geometry/bh-entropy"
+  },
+  {
+   "from": "note:0801.3583",
+   "rel": "refers",
+   "to": "cell:non-commutative-geometry/hawking-temperature"
+  },
+  {
    "from": "note:0810.5591",
    "rel": "cites",
    "to": "paper:0810.5591"
@@ -33188,6 +33348,56 @@
    "from": "note:0810.5591",
    "rel": "refers",
    "to": "cell:causal-sets/lorentz-violation-photons"
+  },
+  {
+   "from": "note:0811.1998",
+   "rel": "cites",
+   "to": "paper:0811.1998"
+  },
+  {
+   "from": "note:0811.1998",
+   "rel": "cites",
+   "to": "paper:0902.0957"
+  },
+  {
+   "from": "note:0811.1998",
+   "rel": "notes",
+   "to": "paper:0811.1998"
+  },
+  {
+   "from": "note:0811.1998",
+   "rel": "refers",
+   "to": "cell:loop-quantum-gravity/equivalence-principle"
+  },
+  {
+   "from": "note:0811.1998",
+   "rel": "refers",
+   "to": "cell:loop-quantum-gravity/inverse-square-short-range"
+  },
+  {
+   "from": "note:0811.4235",
+   "rel": "cites",
+   "to": "paper:0811.4235"
+  },
+  {
+   "from": "note:0811.4235",
+   "rel": "cites",
+   "to": "paper:2404.11670"
+  },
+  {
+   "from": "note:0811.4235",
+   "rel": "notes",
+   "to": "paper:0811.4235"
+  },
+  {
+   "from": "note:0811.4235",
+   "rel": "refers",
+   "to": "cell:causal-sets/hawking-temperature"
+  },
+  {
+   "from": "note:0811.4235",
+   "rel": "refers",
+   "to": "cell:causal-sets/kerr-ringdown"
   },
   {
    "from": "note:0901.3775",
@@ -33243,6 +33453,36 @@
    "from": "note:0904.0453",
    "rel": "refers",
    "to": "proposal:ww-asymptotic-safety"
+  },
+  {
+   "from": "note:0905.0751",
+   "rel": "cites",
+   "to": "paper:0905.0751"
+  },
+  {
+   "from": "note:0905.0751",
+   "rel": "mentions",
+   "to": "paper:0904.3670"
+  },
+  {
+   "from": "note:0905.0751",
+   "rel": "notes",
+   "to": "paper:0905.0751"
+  },
+  {
+   "from": "note:0905.0751",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/bh-entropy"
+  },
+  {
+   "from": "note:0905.0751",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/entropy-bounds"
+  },
+  {
+   "from": "note:0905.0751",
+   "rel": "refers",
+   "to": "cell:horava-lifshitz/gr-limit"
   },
   {
    "from": "note:0905.4082",
@@ -34480,6 +34720,66 @@
    "to": "proposal:zero-action-gravity"
   },
   {
+   "from": "note:1502.00106",
+   "rel": "cites",
+   "to": "paper:1502.00106"
+  },
+  {
+   "from": "note:1502.00106",
+   "rel": "mentions",
+   "to": "paper:1512.07600"
+  },
+  {
+   "from": "note:1502.00106",
+   "rel": "notes",
+   "to": "paper:1502.00106"
+  },
+  {
+   "from": "note:1502.00106",
+   "rel": "refers",
+   "to": "attack:entire-form-factor-gravity/jaearl"
+  },
+  {
+   "from": "note:1502.00106",
+   "rel": "refers",
+   "to": "proposal:entire-form-factor-gravity"
+  },
+  {
+   "from": "note:1502.00106",
+   "rel": "refers",
+   "to": "proposal:form-factor-matter-loops"
+  },
+  {
+   "from": "note:1502.01028",
+   "rel": "cites",
+   "to": "paper:1502.01028"
+  },
+  {
+   "from": "note:1502.01028",
+   "rel": "mentions",
+   "to": "paper:1508.00010"
+  },
+  {
+   "from": "note:1502.01028",
+   "rel": "notes",
+   "to": "paper:1502.01028"
+  },
+  {
+   "from": "note:1502.01028",
+   "rel": "refers",
+   "to": "attack:fakeon-black-hole/jaearl-1"
+  },
+  {
+   "from": "note:1502.01028",
+   "rel": "refers",
+   "to": "proposal:fakeon-black-hole"
+  },
+  {
+   "from": "note:1502.01028",
+   "rel": "refers",
+   "to": "proposal:fakeon-entropy-constant"
+  },
+  {
    "from": "note:1503.00261",
    "rel": "cites",
    "to": "paper:1503.00261"
@@ -34625,6 +34925,101 @@
    "to": "proposal:kerr-surface-return"
   },
   {
+   "from": "note:1612.08978",
+   "rel": "cites",
+   "to": "paper:1607.07312"
+  },
+  {
+   "from": "note:1612.08978",
+   "rel": "cites",
+   "to": "paper:1612.08978"
+  },
+  {
+   "from": "note:1612.08978",
+   "rel": "cites",
+   "to": "paper:1703.03879"
+  },
+  {
+   "from": "note:1612.08978",
+   "rel": "cites",
+   "to": "paper:1705.02685"
+  },
+  {
+   "from": "note:1612.08978",
+   "rel": "notes",
+   "to": "paper:1612.08978"
+  },
+  {
+   "from": "note:1612.08978",
+   "rel": "refers",
+   "to": "attack:log-neutral-spectrum/codinhood-1-ensemble"
+  },
+  {
+   "from": "note:1612.08978",
+   "rel": "refers",
+   "to": "cell:supergravity/one-loop-gravity"
+  },
+  {
+   "from": "note:1612.08978",
+   "rel": "refers",
+   "to": "note:1205.0971"
+  },
+  {
+   "from": "note:1612.08978",
+   "rel": "refers",
+   "to": "proposal:log-neutral-spectrum"
+  },
+  {
+   "from": "note:1704.00261",
+   "rel": "cites",
+   "to": "paper:1704.00261"
+  },
+  {
+   "from": "note:1704.00261",
+   "rel": "cites",
+   "to": "paper:1909.13277"
+  },
+  {
+   "from": "note:1704.00261",
+   "rel": "cites",
+   "to": "paper:2108.06824"
+  },
+  {
+   "from": "note:1704.00261",
+   "rel": "notes",
+   "to": "paper:1704.00261"
+  },
+  {
+   "from": "note:1704.00261",
+   "rel": "refers",
+   "to": "attack:ringdown-one-loop-constant/jaearl-1"
+  },
+  {
+   "from": "note:1704.00261",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/collapse-exterior"
+  },
+  {
+   "from": "note:1704.00261",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/kerr"
+  },
+  {
+   "from": "note:1704.00261",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/ringdown-220"
+  },
+  {
+   "from": "note:1704.00261",
+   "rel": "refers",
+   "to": "proposal:ringdown-one-loop-constant"
+  },
+  {
+   "from": "note:1704.00261",
+   "rel": "refers",
+   "to": "proposal:rotating-ringdown-estimate"
+  },
+  {
    "from": "note:1711.08845",
    "rel": "cites",
    "to": "paper:1711.08845"
@@ -34758,6 +35153,46 @@
    "from": "note:1803.07777",
    "rel": "refers",
    "to": "scorecard:quadratic-gravity-fakeon/equivalence-principle"
+  },
+  {
+   "from": "note:1803.08827",
+   "rel": "cites",
+   "to": "paper:1803.08827"
+  },
+  {
+   "from": "note:1803.08827",
+   "rel": "cites",
+   "to": "paper:2103.00353"
+  },
+  {
+   "from": "note:1803.08827",
+   "rel": "cites",
+   "to": "paper:2503.01841"
+  },
+  {
+   "from": "note:1803.08827",
+   "rel": "notes",
+   "to": "paper:1803.08827"
+  },
+  {
+   "from": "note:1803.08827",
+   "rel": "refers",
+   "to": "attack:entire-form-factor-gravity/jaearl"
+  },
+  {
+   "from": "note:1803.08827",
+   "rel": "refers",
+   "to": "attack:proper-time-all-orders/jaearl-2"
+  },
+  {
+   "from": "note:1803.08827",
+   "rel": "refers",
+   "to": "file:proposals/entire-form-factor-gravity/requirements.md"
+  },
+  {
+   "from": "note:1803.08827",
+   "rel": "refers",
+   "to": "proposal:entire-form-factor-gravity"
   },
   {
    "from": "note:1805.10299",
@@ -34933,6 +35368,41 @@
    "from": "note:1906.09583",
    "rel": "refers",
    "to": "cell:non-commutative-geometry/two-loop-divergence"
+  },
+  {
+   "from": "note:1907.00993",
+   "rel": "cites",
+   "to": "paper:1907.00993"
+  },
+  {
+   "from": "note:1907.00993",
+   "rel": "cites",
+   "to": "paper:2002.11739"
+  },
+  {
+   "from": "note:1907.00993",
+   "rel": "mentions",
+   "to": "paper:1203.5153"
+  },
+  {
+   "from": "note:1907.00993",
+   "rel": "mentions",
+   "to": "paper:1310.7410"
+  },
+  {
+   "from": "note:1907.00993",
+   "rel": "mentions",
+   "to": "paper:1701.07665"
+  },
+  {
+   "from": "note:1907.00993",
+   "rel": "notes",
+   "to": "paper:1907.00993"
+  },
+  {
+   "from": "note:1907.00993",
+   "rel": "refers",
+   "to": "proposal:higgs-coupling-content"
   },
   {
    "from": "note:1908.05603",
@@ -35305,6 +35775,41 @@
    "to": "cell:string-theory/kerr-ringdown"
   },
   {
+   "from": "note:2111.13232",
+   "rel": "cites",
+   "to": "paper:2111.13232"
+  },
+  {
+   "from": "note:2111.13232",
+   "rel": "cites",
+   "to": "paper:2507.22169"
+  },
+  {
+   "from": "note:2111.13232",
+   "rel": "notes",
+   "to": "paper:2111.13232"
+  },
+  {
+   "from": "note:2111.13232",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/graviton-mass"
+  },
+  {
+   "from": "note:2111.13232",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/graviton-spin2"
+  },
+  {
+   "from": "note:2111.13232",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/gw-speed"
+  },
+  {
+   "from": "note:2111.13232",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/weinberg-witten"
+  },
+  {
    "from": "note:2206.06762",
    "rel": "cites",
    "to": "paper:2206.06762"
@@ -35598,6 +36103,21 @@
    "from": "note:2506.18745",
    "rel": "refers",
    "to": "cell:causal-sets/one-loop-gravity"
+  },
+  {
+   "from": "note:2602.21285",
+   "rel": "cites",
+   "to": "paper:2602.21285"
+  },
+  {
+   "from": "note:2602.21285",
+   "rel": "notes",
+   "to": "paper:2602.21285"
+  },
+  {
+   "from": "note:2602.21285",
+   "rel": "refers",
+   "to": "proposal:frg-two-loop-log"
   },
   {
    "from": "note:2603.10168",
@@ -36100,6 +36620,41 @@
    "to": "cell:string-theory/inverse-square-short-range"
   },
   {
+   "from": "note:hep-th_9503016",
+   "rel": "cites",
+   "to": "paper:1206.5831"
+  },
+  {
+   "from": "note:hep-th_9503016",
+   "rel": "cites",
+   "to": "paper:1412.1895"
+  },
+  {
+   "from": "note:hep-th_9503016",
+   "rel": "cites",
+   "to": "paper:hep-th/9503016"
+  },
+  {
+   "from": "note:hep-th_9503016",
+   "rel": "notes",
+   "to": "paper:hep-th/9503016"
+  },
+  {
+   "from": "note:hep-th_9503016",
+   "rel": "refers",
+   "to": "attack:sector-entropy-positivity/jaearl-1"
+  },
+  {
+   "from": "note:hep-th_9503016",
+   "rel": "refers",
+   "to": "proposal:horizon-states-induced"
+  },
+  {
+   "from": "note:hep-th_9503016",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
+  },
+  {
    "from": "note:hep-th_9506066",
    "rel": "cites",
    "to": "paper:1412.1895"
@@ -36198,6 +36753,36 @@
    "from": "note:hep-th_9606001",
    "rel": "refers",
    "to": "cell:non-commutative-geometry/weinberg-witten"
+  },
+  {
+   "from": "note:hep-th_9703178",
+   "rel": "cites",
+   "to": "paper:hep-th/9703178"
+  },
+  {
+   "from": "note:hep-th_9703178",
+   "rel": "notes",
+   "to": "paper:hep-th/9703178"
+  },
+  {
+   "from": "note:hep-th_9703178",
+   "rel": "refers",
+   "to": "attack:horizon-states-induced/jaearl-1"
+  },
+  {
+   "from": "note:hep-th_9703178",
+   "rel": "refers",
+   "to": "attack:sector-entropy-positivity/jaearl-1"
+  },
+  {
+   "from": "note:hep-th_9703178",
+   "rel": "refers",
+   "to": "proposal:horizon-states-induced"
+  },
+  {
+   "from": "note:hep-th_9703178",
+   "rel": "refers",
+   "to": "proposal:zero-action-gravity"
   },
   {
    "from": "number:double-pulsar-ratio",
