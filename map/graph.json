@@ -2171,6 +2171,11 @@
    "label": "The curve a flat-space derivation has to reproduce: Page's 2013 numbers and what they assume",
    "kind": "file"
   },
+  "file:problems/page-curve/partial/page-corner-width.md": {
+   "path": "problems/page-curve/partial/page-corner-width.md",
+   "label": "How sharp the turn-over is: emission fluctuations round the Page corner by 1.70 √S₀",
+   "kind": "file"
+  },
   "file:problems/page-curve/partial/quantum-hair-purity-rule.md": {
    "path": "problems/page-curve/partial/quantum-hair-purity-rule.md",
    "label": "Quantum hair gives a purity rule, not a curve, and its stated correction size e^{−S} puts the turn-over at 0.72 of the lifetime and breaks the unitarity bound after the Page time",
@@ -2867,6 +2872,12 @@
    "label": "Constraints on NonCommutative Spectral Action from Gravity Probe B and Torsion Balance Experiments",
    "kind": "note"
   },
+  "note:1307.3536": {
+   "path": "sources/notes/1307.3536.md",
+   "label": "Investigating the near-criticality of the Higgs boson",
+   "kind": "note",
+   "reviewed": false
+  },
   "note:1307.5469": {
    "path": "sources/notes/1307.5469.md",
    "label": "De Sitter Universe from Causal Dynamical Triangulations without Preferred Foliation",
@@ -3051,6 +3062,12 @@
    "path": "sources/notes/1809.05037.md",
    "label": "Fakeons, Microcausality and the Classical Limit of Quantum Gravity",
    "kind": "note"
+  },
+  "note:1810.04694": {
+   "path": "sources/notes/1810.04694.md",
+   "label": "Integrability of Black Hole Orbits in Maximal Supergravity",
+   "kind": "note",
+   "reviewed": false
   },
   "note:1903.11544": {
    "path": "sources/notes/1903.11544.md",
@@ -4787,7 +4804,8 @@
   "paper:1307.3536": {
    "label": "Buttazzo et al. 2013, \"Investigating the near-criticality of the Higgs boson\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1307.3536.md"
   },
   "paper:1307.4389": {
    "label": "F. Catino, G. Dall'Agata, G. Inverso & F. Zwirner 2013, \"On the moduli space of spontaneously broken N = 8 supergravity\"",
@@ -5038,6 +5056,11 @@
    "label": "",
    "kind": "paper",
    "opened": false
+  },
+  "paper:1408.0292": {
+   "label": "Andreassen, Frost & Schwartz 2014, \"Consistent Use of the Standard Model Effective Potential\"",
+   "kind": "paper",
+   "opened": true
   },
   "paper:1409.2509": {
    "label": "Marolf 2014, \"Emergent Gravity requires (kinematic) non-locality\"",
@@ -5336,6 +5359,11 @@
   },
   "paper:1507.06308": {
    "label": "Codello & Jain 2016",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1507.08833": {
+   "label": "Bednyakov et al. 2015, \"Stability of the Electroweak Vacuum: Gauge Independence and Advanced Precision\"",
    "kind": "paper",
    "opened": true
   },
@@ -6159,7 +6187,8 @@
   "paper:1810.04694": {
    "label": "Caron-Huot & Zahraee 2018, \"Integrability of Black Hole Orbits in Maximal Supergravity\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1810.04694.md"
   },
   "paper:1810.07971": {
    "label": "Knorr 2018, \"Lorentz symmetry is relevant\"",
@@ -6263,7 +6292,7 @@
    "opened": false
   },
   "paper:1905.08255": {
-   "label": "Penington 2019",
+   "label": "G. Penington 2020, \"Entanglement Wedge Reconstruction and the Information Paradox\", JHEP 09 (2020) 002",
    "kind": "paper",
    "opened": true
   },
@@ -6531,6 +6560,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:2005.04236": {
+   "label": "Parra-Martinez, Ruf & Zeng 2020, \"Extremal black hole scattering at O(G^3): graviton dominance, eikonal exponentiation, and differential equations\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:2005.10293": {
    "label": "Anselmi, Bianchi & Piva 2020, \"Predictions of quantum gravity in inflationary cosmology: effects of the Weyl-squared term\"",
    "kind": "paper",
@@ -6554,6 +6588,11 @@
   },
   "paper:2006.06872": {
    "label": "Almheiri et al. 2020, \"The entropy of Hawking radiation\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:2006.10089": {
+   "label": "D. Marolf, S. Wang & Z. Wang 2020, \"Probing phase transitions of holographic entanglement entropy with fixed area states\"",
    "kind": "paper",
    "opened": true
   },
@@ -7323,6 +7362,11 @@
    "label": "Das, Nasiri & Yazdi 2023, \"Aspects of Everpresent Λ (II)\"",
    "kind": "paper",
    "opened": true
+  },
+  "paper:2307.13920": {
+   "label": "R. Bousso & M. Miyaji 2023, \"Fluctuations in the entropy of Hawking radiation\"",
+   "kind": "paper",
+   "opened": false
   },
   "paper:2307.15743": {
    "label": "M. Schut, A. Geraci, S. Bose, A. Mazumdar, \"Micron-size spatial superpositions for the QGEM-protocol via screening and trapping\"",
@@ -8273,7 +8317,7 @@
    "opened": true
   },
   "paper:2608.29402": {
-   "label": "Jones, Paranjape & Skowronek 2026",
+   "label": "Jones, Paranjape & Skowronek 2026, \"Bound States in Perturbative Quantum Gravity with Hydrogen-like Degeneracy\"",
    "kind": "paper",
    "opened": true
   },
@@ -31372,6 +31416,26 @@
    "to": "paper:1301.4995"
   },
   {
+   "from": "file:problems/page-curve/partial/page-corner-width.md",
+   "rel": "cites",
+   "to": "paper:1301.4995"
+  },
+  {
+   "from": "file:problems/page-curve/partial/page-corner-width.md",
+   "rel": "cites",
+   "to": "paper:1905.08255"
+  },
+  {
+   "from": "file:problems/page-curve/partial/page-corner-width.md",
+   "rel": "cites",
+   "to": "paper:2006.10089"
+  },
+  {
+   "from": "file:problems/page-curve/partial/page-corner-width.md",
+   "rel": "cites",
+   "to": "paper:2307.13920"
+  },
+  {
    "from": "file:problems/page-curve/partial/quantum-hair-purity-rule.md",
    "rel": "cites",
    "to": "paper:1301.4995"
@@ -33384,6 +33448,11 @@
   {
    "from": "file:project/agent-performance.md",
    "rel": "refers",
+   "to": "cell:non-commutative-geometry/cosmological-constant"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
    "to": "cell:non-commutative-geometry/gw-speed"
   },
   {
@@ -35312,6 +35381,46 @@
    "to": "paper:1302.2336"
   },
   {
+   "from": "note:1307.3536",
+   "rel": "cites",
+   "to": "paper:1307.3536"
+  },
+  {
+   "from": "note:1307.3536",
+   "rel": "cites",
+   "to": "paper:1408.0292"
+  },
+  {
+   "from": "note:1307.3536",
+   "rel": "cites",
+   "to": "paper:1507.08833"
+  },
+  {
+   "from": "note:1307.3536",
+   "rel": "notes",
+   "to": "paper:1307.3536"
+  },
+  {
+   "from": "note:1307.3536",
+   "rel": "refers",
+   "to": "attack:fixed-point-standard-model/jaearl-1"
+  },
+  {
+   "from": "note:1307.3536",
+   "rel": "refers",
+   "to": "attack:higgs-coupling-content/jaearl-2"
+  },
+  {
+   "from": "note:1307.3536",
+   "rel": "refers",
+   "to": "file:proposals/fixed-point-standard-model/requirements.md"
+  },
+  {
+   "from": "note:1307.3536",
+   "rel": "refers",
+   "to": "proposal:fixed-point-standard-model"
+  },
+  {
    "from": "note:1307.5469",
    "rel": "cites",
    "to": "paper:1307.5469"
@@ -36500,6 +36609,41 @@
    "from": "note:1809.05037",
    "rel": "refers",
    "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "note:1810.04694",
+   "rel": "cites",
+   "to": "paper:1810.04694"
+  },
+  {
+   "from": "note:1810.04694",
+   "rel": "cites",
+   "to": "paper:2005.04236"
+  },
+  {
+   "from": "note:1810.04694",
+   "rel": "cites",
+   "to": "paper:2608.29402"
+  },
+  {
+   "from": "note:1810.04694",
+   "rel": "notes",
+   "to": "paper:1810.04694"
+  },
+  {
+   "from": "note:1810.04694",
+   "rel": "refers",
+   "to": "cell:string-theory/newton-quantum-correction"
+  },
+  {
+   "from": "note:1810.04694",
+   "rel": "refers",
+   "to": "cell:supergravity/gr-limit"
+  },
+  {
+   "from": "note:1810.04694",
+   "rel": "refers",
+   "to": "cell:supergravity/newton-quantum-correction"
   },
   {
    "from": "note:1903.11544",

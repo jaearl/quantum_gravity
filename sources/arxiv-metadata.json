@@ -2404,6 +2404,15 @@
   ],
   "published": "2014-07-30"
  },
+ "1408.0292": {
+  "title": "Consistent Use of the Standard Model Effective Potential",
+  "authors": [
+   "Anders Andreassen",
+   "William Frost",
+   "Matthew D. Schwartz"
+  ],
+  "published": "2014-08-01"
+ },
  "1409.2509": {
   "title": "Emergent Gravity requires (kinematic) non-locality",
   "authors": [
@@ -2885,6 +2894,16 @@
    "Rajeev Kumar Jain"
   ],
   "published": "2015-07-22"
+ },
+ "1507.08833": {
+  "title": "Stability of the Electroweak Vacuum: Gauge Independence and Advanced Precision",
+  "authors": [
+   "A. V. Bednyakov",
+   "B. A. Kniehl",
+   "A. F. Pikelner",
+   "O. L. Veretin"
+  ],
+  "published": "2015-07-31"
  },
  "1508.00010": {
   "title": "Spherically Symmetric Solutions in Higher-Derivative Gravity",
@@ -5766,6 +5785,15 @@
   ],
   "published": "2020-05-06"
  },
+ "2005.04236": {
+  "title": "Extremal black hole scattering at O(G^3): graviton dominance, eikonal exponentiation, and differential equations",
+  "authors": [
+   "Julio Parra-Martinez",
+   "Michael S. Ruf",
+   "Mao Zeng"
+  ],
+  "published": "2020-05-08"
+ },
  "2005.10293": {
   "title": "Predictions of quantum gravity in inflationary cosmology: effects of the Weyl-squared term",
   "authors": [
@@ -5801,6 +5829,15 @@
    "Amirhossein Tajdini"
   ],
   "published": "2020-06-11"
+ },
+ "2006.10089": {
+  "title": "Probing phase transitions of holographic entanglement entropy with fixed area states",
+  "authors": [
+   "Donald Marolf",
+   "Shannon Wang",
+   "Zhencheng Wang"
+  ],
+  "published": "2020-06-17"
  },
  "2006.10750": {
   "title": "A New Window into Black Holes",
@@ -9978,6 +10015,14 @@
    "Yasaman K. Yazdi"
   ],
   "published": "2023-07-25"
+ },
+ "2307.13920": {
+  "title": "Fluctuations in the Entropy of Hawking Radiation",
+  "authors": [
+   "Raphael Bousso",
+   "Masamichi Miyaji"
+  ],
+  "published": "2023-07-26"
  },
  "2307.15743": {
   "title": "Micron-size spatial superpositions for the QGEM-protocol via screening and trapping",
