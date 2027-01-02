@@ -1701,6 +1701,11 @@
    "label": "With a lapse that depends only on time, the two-mass estimator does not see Newton's force",
    "kind": "file"
   },
+  "file:problems/cdt-two-mass-force/partial/whole-universe-line-signal.md": {
+   "path": "problems/cdt-two-mass-force/partial/whole-universe-line-signal.md",
+   "label": "The two-mass line signal on a whole de Sitter-shaped CDT universe",
+   "kind": "file"
+  },
   "file:problems/cdt-two-mass-force/partial/wilson-line-without-a-force.md": {
    "path": "problems/cdt-two-mass-force/partial/wilson-line-without-a-force.md",
    "label": "The Wilson-line potential without a force: heavy-particle loops on two-dimensional causal triangulations",
@@ -28684,6 +28689,26 @@
   },
   {
    "from": "file:problems/cdt-two-mass-force/partial/static-masses-need-a-local-lapse.md",
+   "rel": "refers",
+   "to": "proposal:cdt-spherical-force"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/whole-universe-line-signal.md",
+   "rel": "cites",
+   "to": "paper:0807.4481"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/whole-universe-line-signal.md",
+   "rel": "cites",
+   "to": "paper:2504.11047"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/whole-universe-line-signal.md",
+   "rel": "refers",
+   "to": "attack:cdt-spherical-force/jaearl-1"
+  },
+  {
+   "from": "file:problems/cdt-two-mass-force/partial/whole-universe-line-signal.md",
    "rel": "refers",
    "to": "proposal:cdt-spherical-force"
   },
