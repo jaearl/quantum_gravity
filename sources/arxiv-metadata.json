@@ -1564,6 +1564,14 @@
   ],
   "published": "2012-05-15"
  },
+ "1205.4711": {
+  "title": "Quantum corrections to broken N = 8 supergravity",
+  "authors": [
+   "Gianguido Dall'Agata",
+   "Fabio Zwirner"
+  ],
+  "published": "2012-05-21"
+ },
  "1205.6497": {
   "title": "Higgs mass and vacuum stability in the Standard Model at NNLO",
   "authors": [
@@ -1932,6 +1940,16 @@
    "Alessandro Strumia"
   ],
   "published": "2013-07-12"
+ },
+ "1307.4389": {
+  "title": "On the moduli space of spontaneously broken N = 8 supergravity",
+  "authors": [
+   "Francesca Catino",
+   "Gianguido Dall'Agata",
+   "Gianluca Inverso",
+   "Fabio Zwirner"
+  ],
+  "published": "2013-07-16"
  },
  "1307.5469": {
   "title": "De Sitter Universe from Causal Dynamical Triangulations without Preferred Foliation",
@@ -9967,6 +9985,14 @@
   ],
   "published": "2023-12-21"
  },
+ "2401.02480": {
+  "title": "One-loop effective potential in Scherk-Schwarz compactifications of pure d=5 supergravities",
+  "authors": [
+   "Gianguido Dall'Agata",
+   "Fabio Zwirner"
+  ],
+  "published": "2024-01-04"
+ },
  "2401.09399": {
   "title": "Causal Dynamical Triangulations: Gateway to Nonperturbative Quantum Gravity",
   "authors": [
@@ -11610,6 +11636,22 @@
    "J. A. Zebrowski"
   ],
   "published": "2025-06-25"
+ },
+ "2507.02037": {
+  "title": "An M-theory dS maximum from Casimir energies on Riemann-flat manifolds",
+  "authors": [
+   "Bruno Valeixo Bento",
+   "Miguel Montero"
+  ],
+  "published": "2025-07-02"
+ },
+ "2507.02339": {
+  "title": "Supersymmetry-breaking compactifications on Riemann-flat manifolds",
+  "authors": [
+   "Gianguido Dall'Agata",
+   "Fabio Zwirner"
+  ],
+  "published": "2025-07-03"
  },
  "2507.12459": {
   "title": "The BAO-CMB Tension and Implications for Inflation",
@@ -19326,6 +19368,15 @@
   ],
   "published": "2026-09-01"
  },
+ "2609.16169": {
+  "title": "A $dS_4$ maximum in M-theory from Casimir energies on Riemann-flat manifolds",
+  "authors": [
+   "Miquel Aparici",
+   "Bruno Valeixo Bento",
+   "Miguel Montero"
+  ],
+  "published": "2026-09-14"
+ },
  "2609.22501": {
   "title": "Gravitationally Induced Entanglement of Matter in Quadratic Curvature Gravity and Constraints on Ghost Mass",
   "authors": [
@@ -19358,6 +19409,16 @@
    "Christian Noberto de Souza"
   ],
   "published": "2026-10-14"
+ },
+ "2610.27058": {
+  "title": "Scale-separated AdS vacua on Riemann-Flat Manifolds",
+  "authors": [
+   "Miquel Aparici",
+   "Ivano Basile",
+   "Bruno Valeixo Bento",
+   "Miguel Montero"
+  ],
+  "published": "2026-10-19"
  },
  "2610.36695": {
   "title": "Reconstruction of the Riemann tensor from causal order and element counts",

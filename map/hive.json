@@ -2196,6 +2196,12 @@
    "kind": "file"
   },
   {
+   "id": "file:problems/n8-finiteness/partial/broken-n8-vacuum-energy-sign.md",
+   "path": "problems/n8-finiteness/partial/broken-n8-vacuum-energy-sign.md",
+   "label": "Broken N = 8 supergravity: the one-loop vacuum energy is negative, with a proof",
+   "kind": "file"
+  },
+  {
    "id": "file:problems/n8-finiteness/partial/e7-anomaly-freedom-scope.md",
    "path": "problems/n8-finiteness/partial/e7-anomaly-freedom-scope.md",
    "label": "What the E₇₍₇₎ anomaly-freedom proof establishes, and what it leaves to seven loops",
@@ -4735,6 +4741,12 @@
    "opened": true
   },
   {
+   "id": "paper:1205.4711",
+   "label": "G. Dall'Agata & F. Zwirner 2012, \"Quantum corrections to broken N=8 supergravity\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:1205.6497",
    "label": "Degrassi et al. 2012",
    "kind": "paper",
@@ -4997,6 +5009,12 @@
   {
    "id": "paper:1307.3536",
    "label": "Buttazzo et al. 2013",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:1307.4389",
+   "label": "F. Catino, G. Dall'Agata, G. Inverso & F. Zwirner 2013, \"On the moduli space of spontaneously broken N = 8 supergravity\"",
    "kind": "paper",
    "opened": true
   },
@@ -7958,6 +7976,12 @@
    "opened": true
   },
   {
+   "id": "paper:2401.02480",
+   "label": "G. Dall'Agata & F. Zwirner 2024, \"One-Loop Effective Potential in Scherk–Schwarz Compactifications of Pure d=5 Supergravities\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:2401.05524",
    "label": "",
    "kind": "paper",
@@ -8422,6 +8446,18 @@
    "opened": true
   },
   {
+   "id": "paper:2507.02037",
+   "label": "B. Valeixo Bento & M. Montero 2025, \"An M-theory dS maximum from Casimir energies on Riemann-flat manifolds\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:2507.02339",
+   "label": "G. Dall'Agata & F. Zwirner 2025, \"Supersymmetry-breaking compactifications on Riemann-flat manifolds\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:2507.12459",
    "label": "\"The BAO-CMB Tension and Implications for Inflation\"",
    "kind": "paper",
@@ -8845,6 +8881,12 @@
    "opened": true
   },
   {
+   "id": "paper:2609.16169",
+   "label": "M. Aparici, B. Valeixo Bento & M. Montero 2026, \"A dS₄ maximum in M-theory from Casimir energies on Riemann-flat manifolds\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
    "id": "paper:2609.22501",
    "label": "L. M. van Manen, T. Blankenstein & A. Mazumdar, \"Gravitationally Induced Entanglement of Matter in Quadratic Curvature Gravity and Constraints on Ghost Mass\"",
    "kind": "paper",
@@ -8865,6 +8907,12 @@
   {
    "id": "paper:2610.20996",
    "label": "C. Noberto de Souza 2026, \"Quantum-Corrected and Hairy Black Holes via Analogue Gravity\" (PhD thesis, supervisor R. da Rocha)",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:2610.27058",
+   "label": "M. Aparici, I. Basile, B. Valeixo Bento & M. Montero 2026, \"Scale-separated AdS vacua on Riemann-Flat Manifolds\"",
    "kind": "paper",
    "opened": true
   },
@@ -31203,6 +31251,41 @@
    "to": "number:sen-c-local-pure-gravity"
   },
   {
+   "from": "file:problems/n8-finiteness/partial/broken-n8-vacuum-energy-sign.md",
+   "rel": "cites",
+   "to": "paper:1205.4711"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/broken-n8-vacuum-energy-sign.md",
+   "rel": "cites",
+   "to": "paper:1307.4389"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/broken-n8-vacuum-energy-sign.md",
+   "rel": "cites",
+   "to": "paper:2401.02480"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/broken-n8-vacuum-energy-sign.md",
+   "rel": "cites",
+   "to": "paper:2507.02037"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/broken-n8-vacuum-energy-sign.md",
+   "rel": "cites",
+   "to": "paper:2507.02339"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/broken-n8-vacuum-energy-sign.md",
+   "rel": "cites",
+   "to": "paper:2609.16169"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/broken-n8-vacuum-energy-sign.md",
+   "rel": "cites",
+   "to": "paper:2610.27058"
+  },
+  {
    "from": "file:problems/n8-finiteness/partial/e7-anomaly-freedom-scope.md",
    "rel": "cites",
    "to": "paper:1007.5472"
@@ -34090,6 +34173,11 @@
   {
    "from": "file:project/agent-performance.md",
    "rel": "refers",
+   "to": "cell:causal-dynamical-triangulations/weinberg-witten"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
    "to": "cell:causal-sets/graviton-spin2"
   },
   {
@@ -34281,6 +34369,11 @@
    "from": "file:project/improvement-log.md",
    "rel": "refers",
    "to": "file:project/agent-performance.md"
+  },
+  {
+   "from": "file:project/improvement-log.md",
+   "rel": "refers",
+   "to": "file:project/development.md"
   },
   {
    "from": "file:project/improvement-log.md",
