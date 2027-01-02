@@ -9,7 +9,7 @@
 `scorecard/graviton-spin2.md` names as its route upward "the soft factor at one loop with the purely-virtual rule, with the Ward identities of task 3452". This file gives the one-loop statement from an opened source and says what has to be added for this action. No amplitude is computed.
 
 1. **Leading factor: unchanged and universal.** S⁽⁰⁾ = (κ/2) Σᵢ ε_μν pᵢ^μ pᵢ^ν/(pᵢ·q) receives no one-loop correction. The source: "As shown long ago by Weinberg, the leading behavior is not corrected by loops" [1, abstract].
-2. **Subleading factor: corrected, as in general relativity.** "the subleading behavior is anomalous and modified by loop effects" [1, abstract]. The correction comes from the infrared region of massless-graviton loops, which in this framework is that of general relativity.
+2. **Subleading factor: corrected, as in general relativity, with ε expanded before the soft limit.** "the subleading behavior is anomalous and modified by loop effects" [1, abstract]. The correction comes from the infrared region of massless-graviton loops, which in this framework is that of general relativity.
 3. **What the framework adds.** For centre-of-mass energy below m_χ no loop with a purely-virtual line is above its threshold, so the rule coincides with Feynman's. χ and φ then contribute only terms analytic in the soft momentum q, suppressed by (E/m_χ)²: they cannot produce a pole in q or change its residue.
 4. **A caveat on the source's argument.** [1] uses the dimension of κ to show that loop corrections are pushed one power of q down. This action also has the dimensionless couplings f₂² and f₀², so that argument is replaced here by decoupling (Step 3). That step is argued, not computed.
 5. **Status.** Source plus argument. I do not move the cell's verdict.
@@ -77,7 +77,7 @@ The fifth momentum is off shell with an arbitrary mass; the identity checked use
 
 ## What was tried and not done
 
-- No one-loop amplitude with a soft graviton was computed in this action; the explicit form of the corrected S⁽¹⁾ is in [1] and is not copied.
+- No one-loop amplitude with a soft graviton was computed in this action; the infrared-divergent part of the corrected S⁽¹⁾ is in [1, Sec. III.B] and is not copied; [1] leaves the finite part for later work.
 - Step 4's claim that χ and φ loops add no infrared singularity is by inspection of which lines are massless.
 - The effect of the dimension-six operators on S⁽²⁾ is not worked out.
 - [3] (Bern, Davies, Di Vecchia & Nohle, the gauge-invariance derivation named by the task) was downloaded but not read for this file.

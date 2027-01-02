@@ -109,7 +109,7 @@ near(hbarc / 2.31 * lc ** 0.25, 7.20, rel=1e-3)
 - Newtonian branch phases, as in the cited partial; Casimir–Polder (12.6% there) is not included.
 
 ## What it leaves open
-- A string vacuum that fixes a modulus' strength and mass together. [2]'s benchmark is excluded, and no opened source gives an allowed pair.
+- A string vacuum that fixes a modulus' strength and mass together. [2]'s 10⁻³ eV benchmark (Sec. 3.1) is excluded. Its loop-corrected one (Table 10: 0.01 eV with ζ ∼ 1, a range of 20 µm) is allowed by the |α| = 1 limit of 38.6 µm; the phase would change by about 10⁻⁴|α|, inside the envelope.
 - Which strength the entry's toroidal radius of 30 µm uses (α = 2 or 8/3).
 - Whether the dark dimension's l could lie between 10 µm and the torsion bound of about 30 µm. [3]'s argument allows up to Λ^{−1/4} for λ ≤ 1, but its central range ends at 10 µm.
 - A calculation of the entangling rate inside string theory, rather than its low-energy field content. None was found (`who-predicts-what.md`).

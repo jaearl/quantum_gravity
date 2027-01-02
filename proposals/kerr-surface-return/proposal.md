@@ -37,7 +37,7 @@ assert abs(delays(65)[1] - a65 - 0.00021) < 2e-5                 # pole against 
 assert abs(delays(67.8)[0] - 0.2936) < 2e-4                      # [A, Eq. D7] has 0.29559
 G = 65*4.92549e-6
 f_thr = chi/p/(2*pi*G)                                           # m = 2 threshold, m Omega_H / 2 pi
-f_220 = (1.5251 - 1.1568*(1 - chi)**0.1292)/(2*pi*G)             # fit, coefficients from memory
+f_220 = (1.5251 - 1.1568*(1 - chi)**0.1292)/(2*pi*G)             # fit: gr-qc/0512160, Table VIII (max error 1.85 %)
 assert abs(f_thr - 195.0) < 0.1 and abs(f_220/f_thr - 1.34) < 0.01 and int(f_thr*a65) == 54
 assert abs(1e5*G - 32.0) < 0.1 and abs(2*G*(p/s)*log(4) - 0.00210) < 1e-5
 ```

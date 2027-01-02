@@ -4,13 +4,13 @@ Target: `higgs-coupling-content`. **Verdict: weakened. Outcome: needs a stated c
 
 ## 1. The self-coupling is fixed by assumption 1
 
-Assumption 1 makes the Standard Model the whole content, so λ_h at high scales is computed, not chosen. Buttazzo et al. [1, Eq. 61, the λ line] give λ(M_Pl) = −0.0143 − 0.0066 (M_t/GeV − 173.34) + 0.0029 (M_h/GeV − 125.15), and absolute stability needs M_t < 171.53 ± 0.42 GeV [1, Eq. 66]. The LHC combination is 172.52 ± 0.33 GeV [2, abstract]. So λ(M_Pl) = −0.0087, and λ > 0 is 1.9σ away (check block). Row by row:
+Assumption 1 makes the Standard Model the whole content, so λ_h at high scales is computed, not chosen. Buttazzo et al. [1, Eq. 61, the λ line] give λ(M_Pl) = −0.0143 − 0.0066 (M_t/GeV − 173.34) + 0.0029 (M_h/GeV − 125.15), and absolute stability needs M_t < 171.53 ± 0.42 GeV [1, Eq. 66]. The LHC combination is 172.52 ± 0.33 GeV [2, abstract]. So λ(M_Pl) = −0.0087, and λ > 0 is 1.9σ away by Eq. 66 (check block). Setting Eq. 61 itself to zero gives M_t = 171.17 GeV at its α₃ = 0.1184, 2.5σ away; the two differ by 0.4 GeV. Row by row:
 
 - **λ_h = 0.13.** The electroweak-scale value, not reached at 10¹⁷ GeV for any allowed top mass.
 - **λ_h = 0.01.** [1]'s formula needs M_t = 169.7 GeV, more than 8 experimental errors low.
 - **λ_h negative, ξ_h = +6.9 × 10⁴.** The note's source for the amplitude finds inflation in three cases only: (a) ξ_h > 0, λ_h > 0; (b) ξ_h < 0, λ_h > 0; (c) ξ_h < 0, λ_h < 0 [3, Sec. V]. In (c) the Higgs "stays at h = 0 during inflation", and after inflation the vacuum survives only for |ξ_h| ≲ O(10) [3, Eqs. 54–55]. The note needs ξ_h > 0 to get G > 0, so with λ_h < 0 it is in none of the three cases: the origin is unstable during inflation and the quartic term does not stop the field. `attacks/codinhood-7.md` (Sec. 2) argued the same for ξ = −2.06.
 
-What is left is 0 < λ_h ≲ 0.005, the 1.9σ corner. There ξ_h ≲ 3.2 × 10³ and 1/ℓ ≳ 2.7 × 10¹⁷ GeV. The note's range "4 × 10³ to 7 × 10⁴" becomes "below about 3 × 10³, if the vacuum is stable". Not checked: threshold corrections near M_P/ξ_h; they would be new parameters.
+What is left is 0 < λ_h ≲ 0.005, the 1.9σ corner (λ_h = 0.005 needs M_t ≈ 170.4 GeV by Eq. 61). There ξ_h ≲ 3.2 × 10³ and 1/ℓ ≳ 2.7 × 10¹⁷ GeV. The note's range "4 × 10³ to 7 × 10⁴" becomes "below about 3 × 10³, if the vacuum is stable". Not checked: threshold corrections near M_P/ξ_h; they would be new parameters.
 
 ## 2. Unitarity: consistent, at leading order in 1/4
 

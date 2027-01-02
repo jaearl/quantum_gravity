@@ -20,7 +20,7 @@
 
 ## Inputs
 - Gravity: G, Λ and one curvature-squared coupling. In the f(R) truncation to order 35 "the theory has three relevant (negative) eigenvalues" [4]; with Standard Model matter G and Λ stay relevant (θ₁ = 3.96, θ₂ = 1.64 [2, Table III]).
-- Matter: the gauge and Yukawa couplings and the Higgs mass term, which gravity makes relevant if a_g, a_h < 0 [1].
+- Matter: the gauge and Yukawa couplings, which gravity makes relevant if a_g, a_h < 0, and the Higgs mass term, whose relevance depends on its own gravitational term A_μ [1].
 - **Not an input:** λ. Possibly not: the top Yukawa [3] and g₁ [1, Eq. 10].
 
 ## Assumptions

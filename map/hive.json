@@ -5786,6 +5786,12 @@
    "opened": false
   },
   {
+   "id": "paper:1405.3413",
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:1405.4585",
    "label": "Ambjørn, Görlich, Jurkiewicz, Kreienbuehl & Loll 2014, \"Renormalization Group Flow in CDT\"",
    "kind": "paper",
@@ -6184,7 +6190,7 @@
    "id": "paper:1507.01232",
    "label": "Barnett & Smolin 2015, \"Fermion Doubling in Loop Quantum Gravity\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   {
    "id": "paper:1507.01281",
@@ -12048,12 +12054,12 @@
   },
   {
    "id": "question:development:quadratic-gravity-fakeon/soft-factor-one-loop#1",
-   "label": "No one-loop amplitude with a soft graviton was computed in this action; the explicit form of the corrected S⁽¹⁾ is in [1] and is not copied.",
+   "label": "No one-loop amplitude with a soft graviton was computed in this action; the infrared-divergent part of the corrected S⁽¹⁾ is in [1, Sec. III.B] and is not co...",
    "kind": "question",
    "type": "not-done",
    "path": "proposals/quadratic-gravity-fakeon/development/soft-factor-one-loop.md",
    "section": "What was tried and not done",
-   "text": "No one-loop amplitude with a soft graviton was computed in this action; the explicit form of the corrected S⁽¹⁾ is in [1] and is not copied."
+   "text": "No one-loop amplitude with a soft graviton was computed in this action; the infrared-divergent part of the corrected S⁽¹⁾ is in [1, Sec. III.B] and is not copied; [1] leaves the finite part for later work."
   },
   {
    "id": "question:development:quadratic-gravity-fakeon/soft-factor-one-loop#2",
@@ -12858,12 +12864,12 @@
   },
   {
    "id": "question:development:zero-action-gravity/hawking-temperature#1",
-   "label": "The Lorentzian question. If the cutoff is applied to the Lorentzian kernel, the local expansion of step 1 is not available [4, Sec. 2.3], and the outgoing mo...",
+   "label": "The Lorentzian question. If the cutoff is applied to the Lorentzian kernel, the local expansion of step 1 is not available as an asymptotic series [4, Sec. 2...",
    "kind": "question",
    "type": "not-done",
    "path": "proposals/zero-action-gravity/development/hawking-temperature.md",
    "section": "Not done",
-   "text": "The Lorentzian question. If the cutoff is applied to the Lorentzian kernel, the local expansion of step 1 is not available [4, Sec. 2.3], and the outgoing modes trace back to trans-Planckian frequencies at the horizon. Whether the flux survives is then the trans-Planckian problem; [3] argues from its abstract that high-frequency changes need not alter evaporation, in a different (fluid) model. Nothing here decides it for rule 2."
+   "text": "The Lorentzian question. If the cutoff is applied to the Lorentzian kernel, the local expansion of step 1 is not available as an asymptotic series [4, Sec. 2.3] (the same coefficients still define the counterterms), and the outgoing modes trace back to trans-Planckian frequencies at the horizon. Whether the flux survives is then the trans-Planckian problem; [3] argues from its abstract that high-frequency changes need not alter evaporation, in a different (fluid) model. Nothing here decides it for rule 2."
   },
   {
    "id": "question:development:zero-action-gravity/hawking-temperature#2",
@@ -13578,12 +13584,12 @@
   },
   {
    "id": "question:development:zero-action-gravity/soft-factor#1",
-   "label": "Not done: the metric's own loop in the propagator and vertex; massive lines; the subleading soft terms, which loops do change [1]; an S-matrix definition in...",
+   "label": "Not done: the metric's own loop in the propagator and vertex; massive lines; the subleading soft terms, which loops change when ε is expanded before the soft...",
    "kind": "question",
    "type": "not-done",
    "path": "proposals/zero-action-gravity/development/soft-factor.md",
    "section": "What was tried and not done",
-   "text": "Not done: the metric's own loop in the propagator and vertex; massive lines; the subleading soft terms, which loops do change [1]; an S-matrix definition in the presence of the cut at Q² = 0 (infrared divergences are treated as in general relativity, by assumption); published statements that unimodular and ordinary gravity share tree amplitudes (not opened)."
+   "text": "Not done: the metric's own loop in the propagator and vertex; massive lines; the subleading soft terms, which loops change when ε is expanded before the soft limit [1] (in the other order they are not renormalised in the N = 8 example of Cachazo & Yuan, arXiv:1405.3413, abstract; [1, Added Note] argues for the standard order); an S-matrix definition in the presence of the cut at Q² = 0 (infrared divergences are treated as in general relativity, by assumption); published statements that unimodular and ordinary gravity share tree amplitudes (not opened)."
   },
   {
    "id": "question:development:zero-action-gravity/static-potential#1",
@@ -20466,6 +20472,11 @@
    "from": "cell:causal-dynamical-triangulations/lorentz-violation-photons",
    "rel": "cites",
    "to": "paper:2207.05117"
+  },
+  {
+   "from": "cell:causal-dynamical-triangulations/lorentz-violation-photons",
+   "rel": "mentions",
+   "to": "paper:2111.05659"
   },
   {
    "from": "cell:causal-dynamical-triangulations/lorentz-violation-photons",
@@ -27610,6 +27621,11 @@
   {
    "from": "development:zero-action-gravity/collapse-exterior",
    "rel": "cites",
+   "to": "paper:1909.13277"
+  },
+  {
+   "from": "development:zero-action-gravity/collapse-exterior",
+   "rel": "cites",
    "to": "paper:gr-qc/9909058"
   },
   {
@@ -29634,6 +29650,11 @@
   },
   {
    "from": "development:zero-action-gravity/log-coefficient",
+   "rel": "mentions",
+   "to": "paper:hep-th/0306138"
+  },
+  {
+   "from": "development:zero-action-gravity/log-coefficient",
    "rel": "of",
    "to": "proposal:zero-action-gravity"
   },
@@ -30266,6 +30287,11 @@
    "from": "development:zero-action-gravity/soft-factor",
    "rel": "cites",
    "to": "paper:1405.1015"
+  },
+  {
+   "from": "development:zero-action-gravity/soft-factor",
+   "rel": "mentions",
+   "to": "paper:1405.3413"
   },
   {
    "from": "development:zero-action-gravity/soft-factor",

@@ -24,7 +24,7 @@
 $$ M_{\rm max}=\frac{0.438\,M_{\rm Pl}^2}{m_\chi}\;<\;16\ \text{g}. $$
 
 (My reading of the units, checked below.) **So a static spherical hole heavier than 16 g is Schwarzschild**, with no assumption about the projection.
-- B4. Below 16 g: the second branch has a massive spin-2 field that falls as e^{−m_χ r}/r with no matter source. In [2] the massive field is found by "the half sum of the retarded and advanced Green functions" acting on its source [2, Sec. 5]; with no source it is zero, and the equations reduce to Einstein's. So the projected theory keeps only Schwarzschild. **Argued**: [2]'s equations are perturbative, and the second branch is not a small perturbation of anything; [1] itself calls it a sign that "the ghost-like nature" of the action dominates there.
+- B4. Below 16 g: the second branch has a massive spin-2 field that falls as e^{−m_χ r}/r with no matter source. In [2] the massive field is found by "the half sum of the retarded and advanced Green functions" acting on its source [2, Sec. 5]; with no source it is zero, and the equations reduce to Einstein's. So the projected theory keeps only Schwarzschild. **Argued**: [2]'s equations are perturbative, and the second branch is not a small perturbation of anything; [1] itself says of its negative-mass members that "the ghost-like nature" of the action dominates there.
 
 **The rule for states.**
 - S1. The framework's states are those of the Fock space V of [2, Sec. 2.1]: graviton, φ and matter, "ignoring the creation operators of the fakeons". A horizon's states are the states of V outside it. χ has none.
@@ -71,7 +71,7 @@ Open questions next to requirement 7 that it closes: which static solution the f
 
 ## What it predicts
 1. No static spherical black hole other than Schwarzschild above 16 g; none at all if B4 holds.
-2. A hole lighter than 16 g has a horizon smaller than 1/m_χ and T_H above m_χ/11: the framework's corrections are of order one there.
+2. A Schwarzschild hole lighter than 16 g has a horizon smaller than 1/m_χ and T_H above m_χ/11: the framework's corrections are of order one there.
 3. S3: either χ's loops do not renormalise 1/G on a horizon, or the framework's states do not account for A/4G.
 
 ## What would kill it

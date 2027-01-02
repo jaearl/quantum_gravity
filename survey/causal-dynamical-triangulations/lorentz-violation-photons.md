@@ -11,7 +11,7 @@ Published work argues both ways about whether light's speed depends on energy he
 3. Coumbe 2015 (text dated 2018), "Quantum gravity without vacuum dispersion", arXiv:1512.02519, abstract, closing section. **Opened** in part.
 4. Coumbe 2015, "Hypothesis on the Nature of Time", arXiv:1502.04320. **Abstract opened.**
 5. Reitz et al. 2022, arXiv:2207.05117, abstract, Sec. 5. **Opened** in part.
-6. Loll 2019, arXiv:1905.08669v1, Sec. 4, footnote 10. Review. **Opened** in part.
+6. Loll 2019, arXiv:1905.08669v1, Sec. 5, footnote 10. Review. **Opened** in part.
 7. Jordan & Loll 2013, arXiv:1307.5469v1. **Abstract opened.**
 
 ## Special cases and limits
@@ -22,7 +22,7 @@ Published work argues both ways about whether light's speed depends on energy he
 
 ## Disputes
 - **Is the question answerable?** [6] says that statements about local Lorentz invariance are far from reach, needing local frames and an invariant observable.
-- **Foliation:** lattice time layers resemble theories with a preferred time. [6] argues they are an artefact and no symmetry is broken; [7] removes them in 2+1 dimensions and still finds de Sitter behaviour.
-- **Between [1] and [3]:** I found no paper comparing them.
+- **Foliation:** lattice time layers resemble theories with a preferred time. [6] argues they are an artefact and no symmetry is broken; [7] drops the requirement in 2+1 dimensions, where weak layering survives, and still finds de Sitter behaviour.
+- **Between [1] and [3]:** [3] cites [1] and takes over its step from a running dimension to a deformed dispersion relation, which gives a quadratic superluminal speed [3, Eq. 17], before proposing its remedy. The review of Addazi et al. 2022 (arXiv:2111.05659) compares the two.
 
 Searched 30 November 2026, local date.

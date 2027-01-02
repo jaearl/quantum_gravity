@@ -29,7 +29,7 @@ Inputs, **opened** (Particle Data Group, 2026 edition [5]): m_t = 172.60 ± 0.27
 
 **Computed** (check block): the central value hardly moves, but the theory error falls from 2.2 to 0.3 GeV. With [4], in quadrature (0.3 theory, 0.54 from m_t, 0.64 from α_s, 0.6 from the top mass's definition, 0.11 from m_H), m_min − m_H = 3.28 ± 1.08 GeV: 3.0σ.
 
-Read the other way: m_H = 125.13 GeV needs m_t = 170.96 ± 0.36 GeV, not 170.8 ± 1.1 ([4], with its inputs: "M_t < (171.53 ± 0.42) GeV").
+Read the other way: m_H = 125.13 GeV needs m_t = 170.96 ± 0.36 GeV, not 170.8 ± 1.1 (from [4, Eq. 64]; [4, Eq. 66] states "M_t < (171.53 ± 0.42) GeV" with its own inputs, which would give about 2.3σ).
 
 Cross-check [4]: "λ(M_Pl) = −0.0143 − 0.0066 (M_t/GeV − 173.34) + 0.0018 (α_3(M_Z) − 0.1184)/0.0007 + 0.0029 (M_h/GeV − 125.15)". Today: −0.0105 ± 0.0029 (parametric), zero at m_t = 171.0 GeV.
 

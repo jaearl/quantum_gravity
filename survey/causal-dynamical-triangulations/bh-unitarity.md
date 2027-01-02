@@ -8,7 +8,7 @@ I found no work in this approach on black hole evaporation, the entropy of radia
 ## Sources
 1. Loll, Fabiano, Frattulillo & Wagner 2022, "Quantum Gravity in 30 Questions", arXiv:2206.06762v1, observables discussion. **Opened** in part; text searched.
 2. Ambjørn, Jurkiewicz & Loll 2000, "A non-perturbative Lorentzian path integral for gravity", arXiv:hep-th/0002050v3, abstract; text searched. **Opened** in part.
-3. Loll 2019, arXiv:1905.08669v1, Secs. 2, 4. Review. **Opened** in part.
+3. Loll 2019, arXiv:1905.08669v1, Secs. 3, 5. Review. **Opened** in part.
 4. Dittrich & Loll 2005, "Counting a black hole in Lorentzian product triangulations", arXiv:gr-qc/0506035v1, Sec. 5. **Opened** in part.
 5. Carlip & Grumiller 2011, arXiv:1108.4686v1. Not specific to this approach. **Abstract opened.**
 6. Bonanno et al. 2020, arXiv:2004.06810, Sec. IX A. **Opened** in part.

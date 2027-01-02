@@ -68,7 +68,7 @@ assert abs(mneg * g / 26.1 - 1) < 0.01 and abs(0.438 * MPl ** 2 / m * g / 16.2 -
 | 1, 11 | partly | five gravitational inputs, not four |
 
 ## How it differs from existing approaches
-[1] computes the running; [2] notes the freedom. Reading the running as the entropy's logarithm for this framework, the count of inputs, and the 26 g figure are this note's.
+[1] recomputes the one-loop running, with the Gauss-Bonnet coupling, and confirms an earlier four-dimensional result (Avramidi and Barvinsky); [2] notes the freedom. Reading the running as the entropy's logarithm for this framework, the count of inputs, and the 26 g figure are this note's.
 
 ## What it predicts
 1. S − A/4G is not a constant: below 16 g it grows as 7.55 ln r_H.

@@ -49,8 +49,8 @@ No published derivation was found that fixes it (attack jaearl-1; quotations are
 |---|---|
 | Gambini & Pullin 1999 [2] | χ of order one, either sign; the term vanishes for parity-invariant weaves |
 | Alfaro et al. 2002 [7] | recovers the term, "with respect to a would-be semiclassical state"; its coefficients "cannot be calculated" |
-| Sahlmann & Thiemann 2002 [8] | explicit numbers that "should … not be taken too seriously" |
-| Bojowald et al. 2005 [9] | possible violations "may be blurred as an artifact of the approximation scheme" |
+| Sahlmann & Thiemann 2002 [8] | derive a helicity-dependent, isotropic term in the photon dispersion, of the same structure as [2, 7] [8, Sec. 5.2, Eq. 5.10]. Its coefficient is a moment of an unfixed random-graph prescription and does not scale with an integer power of ℓ_P. The numbers "should … not be taken too seriously" |
+| Bojowald et al. 2005 [9] | possible violations "may be blurred as an artifact of the approximation scheme"; it names Gambini & Pullin 1999 [2] among the calculations it questions |
 | Gambini, Rastgoo & Pullin 2011 [10] | deviations "of a different type", which "do not necessarily imply" observational consequences at low energy |
 
 So ξ = 0 selects parity-invariant states, for which the two approaches agree.

@@ -76,6 +76,6 @@ No simulation was run. The R-dependence of the background is classical and crude
 ## Sources
 1. Dai, Laiho, Schiffer & Unmuth-Yockey 2021, "Newtonian Binding from Lattice Quantum Gravity", arXiv:2102.04492, abstract, Secs. II–III, V, Eqs. 8–23, Table I. **Opened** in part.
 2. Ambjørn, Görlich, Jurkiewicz & Loll 2007, arXiv:0712.2485v2. **Abstract opened** for the survey.
-3. Loll 2019, arXiv:1905.08669v1, Secs. 2 and on Wilson loops. Review. **Opened** in part.
+3. Loll 2019, arXiv:1905.08669v1, Secs. 3, 7.2. Review. **Opened** in part.
 4. Khavkine, Loll & Reska 2010, arXiv:1002.4618v2, abstract, Sec. 5. **Opened** in part.
 5. Cooperman 2014, arXiv:1410.0670, closing pages. **Opened** in part for the survey.

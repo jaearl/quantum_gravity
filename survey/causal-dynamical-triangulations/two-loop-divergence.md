@@ -10,7 +10,7 @@ The approach starts from the failure of perturbation theory: a 2026 review says 
 2. Ambjørn, Gizbert-Studnicki, Görlich & Németh 2024, "IR and UV limits of CDT and their relations to FRG", arXiv:2411.02330v1, abstract, Secs. 1, 5, 7. Lectures. **Opened** in part.
 3. Ambjørn, Görlich, Jurkiewicz, Kreienbuehl & Loll 2014, "Renormalization Group Flow in CDT", arXiv:1405.4585, abstract, Sec. 6. **Opened** in part.
 4. Gizbert-Studnicki 2023, arXiv:2301.06068, the section on phase transitions. **Opened** in part.
-5. Loll 2019, arXiv:1905.08669v1, Sec. 9. Review. **Opened** in part.
+5. Loll 2019, arXiv:1905.08669v1, Secs. 5, 9. Review. **Opened** in part.
 6. Laiho, Bassler, Coumbe, Du & Neelakanta 2016 (revised 2017), arXiv:1604.02745v3. Euclidean triangulations. **Abstract opened.**
 
 ## Special cases and limits

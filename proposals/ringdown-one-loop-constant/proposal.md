@@ -18,7 +18,7 @@ Write the shift of the 220 quasinormal frequency as
 
 $$\frac{\delta\omega}{\omega} = \big(\kappa\,N_2^{L} + \kappa_g\big)\,\frac{1}{120\pi}\Big(\frac{l_P}{GM}\Big)^2 ,$$
 
-with N₂ᴸ = N_s + 3N_f + 12N_V counting light real scalars, two-component fermions and vectors (the N of [1, Eq. 27]), κ a complex number from matter loops and κ_g from the graviton's own loop. The claim is that κ and κ_g are fixed numbers. Four steps:
+with N₂ᴸ = N_s + 3N_f + 12N_V counting light real scalars, two-component fermions and vectors (the N of [1, Eq. 27]; "two-component" is this note's reading, [1] does not say), κ a complex number from matter loops and κ_g from the graviton's own loop. The claim is that κ and κ_g are fixed numbers. Four steps:
 
 1. **Background.** With the local terms c₁R² + c₂R_μν² + c₃Riemann² and the non-local αR ln□R + βR_μν ln□R^μν + γRiemann ln□Riemann, Schwarzschild stays an exact solution [1, Sec. 3, Eqs. 6, 12]. The modes are perturbations of the same metric as in general relativity.
 2. **Free coefficients drop out.** After the Gauss–Bonnet identity the local field equation carries a Ricci factor in every term [1, Eqs. 4, 6]. Linearised about a Ricci-flat background it is linear in δR_μν, so the modes of general relativity, which have δR_μν = 0, remain solutions for any c₁, c₂. The scale μ in the logarithms multiplies the same local terms, so the answer cannot depend on μ. (My step; [1] makes the μ argument for the background.)

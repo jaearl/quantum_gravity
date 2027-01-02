@@ -108,5 +108,5 @@ near(2.1e-9 * 24 * math.pi**2 * (res[55][0] / 16) / (p**4 / f**2), 6.3e-12, rel=
 ## Sources
 1. Buck, Fairbairn & Sakellariadou 2010, "Inflation in models with Conformally Coupled Scalar fields: An application to the Noncommutative Spectral Action", arXiv:1005.1188 (Phys. Rev. D 82, 043509). **Opened** (arXiv TeX: abstract, Introduction, Secs. 2.1–2.2).
 2. Nelson & Sakellariadou 2009, "Natural inflation mechanism in asymptotic noncommutative geometry", arXiv:0903.1520. **Opened** (arXiv TeX, Sec. 2.2, eq:action1 through the end of the inflation discussion).
-3. Bezrukov & Shaposhnikov 2008, arXiv:0710.3755. **Not opened**; its plateau, 44700 and r ≈ 0.003 are taken as [2] quotes them.
+3. Bezrukov & Shaposhnikov 2008, arXiv:0710.3755. **Not opened**; its plateau and r ≈ 0.003 are taken as [2] quotes them. 44700 is [2]'s number; this paper has 49000√λ (reading note).
 4. Chamseddine, Connes & Marcolli 2007, arXiv:hep-th/0610241. **Not opened**; the sign and value of ξ₀ are taken from [2]'s Eq. eq:action1 and [1]'s statement of the conformal value.
