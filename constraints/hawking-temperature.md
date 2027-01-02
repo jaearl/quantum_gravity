@@ -9,7 +9,7 @@ A stationary black hole radiates as a black body at T = κ/2π (G = c = ħ = k_B
 
 **T = ħc³ / (8πG M k_B)**.
 
-Computed: 6.2 × 10⁻⁸ K for one solar mass; it equals the 2.7255 K microwave background at about 4.5 × 10²² kg. The flux at infinity is a Planck spectrum multiplied by a frequency-dependent transmission (greybody) factor [2, Eq. 11].
+Computed: 6.2 × 10⁻⁸ K for one solar mass; it equals the 2.7255 K microwave background at about 4.5 × 10²² kg. For a scalar field, each outgoing mode contributes a thermal flux weighted by its absorption probability (the greybody factor) [4, Sec. 4, p. 218; 2, Eq. 11].
 
 ```check
 from math import log10, pi
@@ -37,8 +37,8 @@ The result uses only quantum fields outside the horizon and no gravitational fie
 1. Wald 2001, Living Rev. Relativ., arXiv:gr-qc/9912119, Sec. 3, Eq. 10. Review. **Opened.**
 2. Parikh & Wilczek 2000, Phys. Rev. Lett. 85, 5042, arXiv:hep-th/9907001v3, Eqs. 10–11. **Opened.**
 3. Unruh & Schützhold 2005, Phys. Rev. D 71, 024028, arXiv:gr-qc/0408009v2, abstract, Sec. I. **Opened** in part.
-4. Hawking 1975, Commun. Math. Phys. 43, 199. **Not opened.**
-5. Muñoz de Nova et al. 2019, Nature 569, 688 (analogue). **Not opened**; from search results.
+4. Hawking 1975, [“Particle Creation by Black Holes”](https://doi.org/10.1007/BF02345020), Commun. Math. Phys. 43, 199–220. **Opened** in part, Sec. 4, pp. 217–218, derivation of the outgoing energy flux.
+5. Muñoz de Nova et al. 2019, [“Observation of thermal Hawking radiation and its temperature in an analogue black hole”](https://doi.org/10.1038/s41586-019-1241-0), Nature 569, 688–691. **Opened** in part, including the experimental analysis in the [authors’ preprint](https://arxiv.org/pdf/1809.00913), Figs. 2–4.
 
 ## Assumptions and scope
 **Derived** (semiclassical) [1]:
@@ -63,6 +63,6 @@ Compute emission from a large, slowly evolving black hole without assuming the s
 
 ## Caveats
 - **Not observed:** I found no detection from an astrophysical black hole. The value above is far below the microwave background, so stellar black holes absorb more than they emit.
-- **Analogues:** [5] reports a thermal spectrum at the predicted temperature in a Bose–Einstein condensate. That tests the field-theory mechanism with sound, not gravity (judgment).
+- **Analogues:** In a Bose–Einstein condensate, [5] used the sound-speed and flow profiles to predict a horizon temperature of 0.35 nK (preprint Fig. 2). The authors measured density correlations across the sonic horizon and found that the spectrum of paired sound modes agreed with the thermal prediction (preprint Figs. 3–4).
 - **Disagreement:** [1] reports that models with modified high-frequency dispersion all agreed with Hawking, and sees strong reasons to believe the effect. [3] gives three conditions that are enough for it, but shows counter-examples that it does not consider unphysical, and concludes that whether real black holes radiate is an open question.
 - **Settled:** the semiclassical calculation is agreed. That nature follows it is expected, not shown.
