@@ -18,7 +18,7 @@ None of this meets the problem's bar. The island rule stays a hypothesis for thi
 - **ξ.** [1, Sec. 1, Eq. rry]: dS^T_rad/du = −ξ dS_BH/du. The transmitted occupation is N̄^T_ω = Γ(ω)/(e^{ω/T} − 1) (Eq. hrr, also Sec. 1). The transmitted entropy coefficient α^T (Sec. 2, Eq. fre) is the integral of (n + 1) ln(n + 1) − n ln n with n = Γ̃(x)/(eˣ − 1). α^R is the same with Γ̃ → 1 − Γ̃, and ξ = 2α^T/η.
 - **QES equations.** [1, Sec. 4.1]: the pair of equations for λ_a and μ_a. The first has coefficient (Ṡ^R_rad − Ṡ^T_rad − Ṡ_rad). The second is −4π𝒩Tλ_aμ_a/s + Ṡ_BH + Ṡ_rad − Ṡ^R_rad = 0. Eq. cuy is Θ(λ_a − 1) = (Ṡ_rad − Ṡ^R_rad + Ṡ_BH)/(Ṡ_rad − Ṡ^R_rad + Ṡ^T_rad). Eq. puy is the existence condition Ṡ_rad − Ṡ^R_rad + Ṡ_BH > 0. On puy, [1] writes that "the combined integrand is manifestly positive for any $\Gamma(\omega)$" and gives no proof.
 - **Page curve.** [1, Sec. 5.1, Eq. nur]: Z_Page = ξ/(ξ + 1) Z₀ (as read in `islands-in-the-stream-greybody.md`).
-- **Page's values.** [2, Sec. 1], as quoted in `target-curve-by-emitted-species.md`: 1.5003 for spin 1, 1.3481 for spin 2 and 1.4847 for photons with gravitons. The photon entropy rate is 0.0012684/M and the graviton rate 0.0001300/M.
+- **Page's values.** [2, introduction, before Eq. 2], as quoted in `target-curve-by-emitted-species.md`: 1.5003 for spin 1, 1.3481 for spin 2 and 1.4847 for photons with gravitons. The photon entropy rate is 0.0012684/M and the graviton rate 0.0001300/M.
 
 ## Computed here
 **ξ = β for the tower (algebra).** Sum [1]'s per-mode fluxes over modes (s, l, m, helicity), each with its own Γ_{sl}(ω). The transmitted entropy rate is Ṡ^T = Σ (2l+1) ∫ s(Γ n₀) dω/2π, with s(n) = (1+n)ln(1+n) − n ln n and n₀ = 1/(e^{ω/T} − 1). The power is |Ṁ| = Σ (2l+1) ∫ ω Γ n₀ dω/2π. With S_BH = 4πM² and T = 1/(8πM) in units G = 1, dS_BH = dM/T. So ξ = Ṡ^T/(−Ṡ_BH) = T Ṡ^T/|Ṁ|. That is Page's β as defined in `target-curve-by-emitted-species.md`. For one mode it is [1]'s 2α^T/η. The Γ = 1 one-mode value is ξ = 2, from ∫₀^∞ s(n₀) dx = π²/3 = 2 ∫₀^∞ x n₀ dx.
@@ -88,5 +88,5 @@ for L, v in ((2, 7.97708), (4, 23.97708), (8, 79.97708)):
 
 ## Sources
 1. T. J. Hollowood, S. P. Kumar, A. Legramandi & N. Talwar 2022, "Grey-body Factors, Irreversibility and Multiple Island Saddles", JHEP 03 (2022) 110, arXiv:2111.02248. Sec. 1 (Eqs. rry, hrr); Sec. 2 (the mode-by-mode and s-wave sentences, Eq. fre); Sec. 4.1 "Proving extremality" (the λ_a, μ_a equations, Eqs. cuy, puy, noo2); Sec. 5.1 (Eq. nur). **Opened** (arXiv TeX).
-2. D. N. Page 2013, "Time Dependence of Hawking Radiation Entropy", JCAP 09 (2013) 028, arXiv:1301.4995, Sec. 1. **Not opened this run**; values as quoted in `target-curve-by-emitted-species.md`, where it was opened.
+2. D. N. Page 2013, "Time Dependence of Hawking Radiation Entropy", JCAP 09 (2013) 028, arXiv:1301.4995, introduction. **Not opened this run**; values as quoted in `target-curve-by-emitted-species.md`, where it was opened.
 3. N. Talwar, PhD thesis, Swansea University (2024), chapter "Islands, irreversibility, and greybody factors". **Not opened** (seen in a search result only).

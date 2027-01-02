@@ -16,7 +16,7 @@ I found no measurement or derivation of the force between two masses in causal d
 **Where I looked (30 November 2026, local date):** two web searches, on Newtonian potential and binding in dynamical triangulations and on short-range gravity and phenomenology of the causal version, and the text of [1–3] and [6].
 
 ## Special cases and limits
-- **Suggested change of distance:** [3] uses a scale transformation with leading correction B l_P²/r². At r = 38.6 µm, l_P²/r² ≈ 1.8 × 10⁻⁶¹ (computed), so any B of order one is invisible. It is a power law, not a Yukawa form.
+- **Suggested change of distance:** [3] uses a scale transformation with leading correction B l_P²/(2πr²) (Sec. 4.1). At r = 38.6 µm, l_P²/r² ≈ 1.8 × 10⁻⁶¹ (computed), so any B of order one is invisible. It is a power law, not a Yukawa form.
 - **Sister approach:** [5] finds binding energies of two scalars compatible with Newton's potential in a continuum limit of *Euclidean* triangulations. Its scales are lattice scales of order the Planck length, and it has no causal structure, so it neither tests the entry nor belongs to this approach.
 - **Point mass:** [4] gives the classical comparison for a mass in de Sitter space and reports no measured deviation.
 - **Light fields or extra dimensions:** pure gravity on the lattice has neither as input, and the large-scale dimension is measured as four [2]. A light scalar is not expected but not excluded by calculation (my inference).

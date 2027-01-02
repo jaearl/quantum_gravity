@@ -22,7 +22,7 @@ Eleven of the twelve vectors are non-abelian. There the reduced state is block d
 
 ## 5. The metric
 
-Solodukhin's graviton contact term is 8, or 48 units [3, Sec. 5.3], and he notes it "may depend on the gauge" [3, Sec. 6, remark 7]. Gonçalves et al.'s Einstein-term coefficient is −23/3 (linear) and −11/3 (exponential parametrisation) [4, Eq. 84]: contact terms 48 and 24, against the note's 18. A number of states cannot depend on the integration variable. Kill condition 2 is not fired (its on-shell argument is not attacked here), but no published edge construction supports any of the three.
+Solodukhin's graviton contact term is 8, or 48 units [3, Sec. 5.3], and he notes it "may depend on the gauge" [3, Sec. 6, remark 7]. Gonçalves et al.'s Einstein-term coefficient is −23/3 (linear) and −11/3 (exponential parametrisation) [4, Eq. 84]: contact terms 48 and 24 (with [3]'s split, Eq. 2.6, and 𝒟 = 2), against the note's 18. A number of states cannot depend on the integration variable. Kill condition 2 is not fired (its on-shell argument is not attacked here), but no published edge construction supports any of the three.
 
 ```check
 from math import pi, log, sqrt, exp

@@ -13,7 +13,7 @@ python scripts/trace.py proposals/zero-action-gravity/proposal.md
 python scripts/trace.py number:zag-metric-loop-g
 ```
 
-Counts: 8 approach, 51 attack, 144 cell, 69 development, 168 file, 74 note, 13 number, 1008 paper, 31 proposal, 7 qg, 595 question, 11 requirement, 71 scorecard, 19 synthesis, 19 test; 5848 links.
+Counts: 8 approach, 53 attack, 144 cell, 70 development, 178 file, 78 note, 13 number, 1077 paper, 31 proposal, 7 qg, 600 question, 11 requirement, 71 scorecard, 19 synthesis, 19 test; 6026 links.
 
 ## Numbers
 
@@ -24,13 +24,13 @@ Each number the project relies on in more than one file, from the register `map/
 | `double-pulsar-ratio`: Double pulsar orbital decay, observed over predicted | 0.999963 | measurement | `constraints/gr-limit.md` | 2 file(s) |
 | `graviton-mass-bound`: Upper bound on the graviton mass from gravitational-wave dispersion | 1.92e-23 eV/c^2 | measurement, 90% credible | `constraints/graviton-mass.md` | 1 file(s) |
 | `gw-speed-window`: Allowed fractional difference between the speeds of gravity and light, GW170817 | 3e-15, 7e-16 | measurement | `constraints/gw-speed.md` | 0 file(s) |
-| `newton-quantum-coefficient`: Coefficient of the one-loop quantum correction to Newton's potential, in units of G hbar/(c^3 r^2) | 41 /(10π) | established calculation | `constraints/newton-quantum-correction.md` | 48 file(s) |
+| `newton-quantum-coefficient`: Coefficient of the one-loop quantum correction to Newton's potential, in units of G hbar/(c^3 r^2) | 41 /(10π) | established calculation | `constraints/newton-quantum-correction.md` | 49 file(s) |
 | `one-loop-scalar-coefficient`: One-loop R^2 counterterm coefficient for gravity with a minimally coupled scalar ('t Hooft-Veltman) | 203 /80 | established calculation | `constraints/one-loop-gravity.md` | 5 file(s) |
 | `planck-length`: Planck length | 1.616255e-35 m | CODATA 2018 | `qg/constants.py` | 8 file(s) |
-| `sen-c-local-pure-gravity`: Sen's local coefficient C_local for pure gravity in four dimensions (212/45); the Schwarzschild entropy's ln a coefficient is C_local - k by ensemble | 212 /45 | reviewed (Sen 2012, arXiv:1205.0971, Eq. 1.2) | `sources/notes/1205.0971.md` | 15 file(s) |
+| `sen-c-local-pure-gravity`: Sen's local coefficient C_local for pure gravity in four dimensions (212/45); the Schwarzschild entropy's ln a coefficient is C_local - k by ensemble | 212 /45 | reviewed (Sen 2012, arXiv:1205.0971, Eq. 1.2) | `sources/notes/1205.0971.md` | 16 file(s) |
 | `short-range-lambda`: Largest range of a gravitational-strength Yukawa force allowed (|alpha| = 1) | 38.6 µm | measurement, 95% confidence | `constraints/inverse-square-short-range.md` | 6 file(s) |
 | `sm-weyl-weight`: Weyl-squared weight N2 = Ns + 3 Nw + 12 Nv of the Standard Model (283) and with three right-handed neutrinos (292) | 283, 292 | computed (qg.fields.n2, tested) | `qg/fields.py` | 1 file(s) |
-| `tensor-to-scalar-bound`: Upper bound on the tensor-to-scalar ratio r at 0.05/Mpc | 0.036, 0.032, 0.034 | measurement, 95% confidence (BICEP/Keck 2021; with Planck PR4 and BAO 2022; with SPT and ACT 2025) | `constraints/tensor-modes.md` | 20 file(s) |
+| `tensor-to-scalar-bound`: Upper bound on the tensor-to-scalar ratio r at 0.05/Mpc | 0.036, 0.032, 0.034 | measurement, 95% confidence (BICEP/Keck 2021; with Planck PR4 and BAO 2022; with SPT and ACT 2025) | `constraints/tensor-modes.md` | 21 file(s) |
 | `two-loop-coefficient`: Two-loop counterterm coefficient of pure gravity (Goroff-Sagnotti, van de Ven) | 209 /1440 or /2880, by normalisation | established calculation | `constraints/two-loop-divergence.md` | 10 file(s) |
 | `zag-hidden-scalars`: Hidden minimal scalars zero-action-gravity needs beyond the Standard Model (range over g benchmarks) | 67, 110 scalars | speculative: computed in kernel_poles.py for revision 3 | `proposals/zero-action-gravity/proposal.md` | 6 file(s) |
 | `zag-metric-loop-g`: The metric's own loop g in zero-action-gravity's 1/G = (N1 - g)/(12 pi l^2): published benchmarks only, not computed for the proposal's rule | 0, 14, 16, 20, 22, 46 | speculative: benchmarks from other theories (unimodular 14 or 20, ordinary gravity 22 or 46; 16 from attack 1050) | `proposals/zero-action-gravity/proposal.md` | 24 file(s) |
@@ -46,28 +46,28 @@ Papers by the number of files that cite them. A challenge to one of these reache
 | arXiv:1205.0971, `problems/log-correction/partial/loop-count-interval-is-area.md` and `lqg-values-two-ensembles.md` (this account's accepted partials, submissions 2354 and 1801) | 30 | `sources/notes/1205.0971.md` |
 | arXiv:2004.06810, Bonanno, Eichhorn, Gies, Pawlowski, Percacci, Reuter, Saueressig & Vacca 2020, "Critical reflections on asymptotically safe gravity" | 21 | `sources/notes/2004.06810.md` |
 | arXiv:1905.08669, [L] Loll 2019, "Quantum Gravity from Causal Dynamical Triangulations: A Review" | 20 | `sources/notes/1905.08669.md` |
+| arXiv:1806.03605, `proposals/quadratic-gravity-fakeon/development/ward-real-part.md` (codinhood): the rule as quoted there from Anselmi & Piva | 17 | - |
 | arXiv:1903.11544, Surya 2019, "The causal set approach to quantum gravity", Living Rev. Relativ | 17 | `sources/notes/1903.11544.md` |
+| arXiv:1704.07728, Anselmi 2017, "On the quantum field theory of the gravitational interactions" | 15 | - |
 | arXiv:1301.4995, D. N. Page 2013, "Time Dependence of Hawking Radiation Entropy", JCAP 09 (2013) 028 | 14 | - |
-| arXiv:1704.07728, Anselmi 2017, "On the quantum field theory of the gravitational interactions" | 14 | - |
+| arXiv:1809.05037, Anselmi 2018, "Fakeons, microcausality and the classical limit of quantum gravity" | 14 | `sources/notes/1809.05037.md` |
 | arXiv:0704.0777, Green, Ooguri & Schwarz 2007, "Decoupling Supergravity from the Superstring" | 13 | - |
 | arXiv:1002.4618, I. Khavkine, R. Loll & P. Reska, "Coupling a Point-Like Mass to Quantum Gravity with Causal Dynamical Triangulations" | 13 | `sources/notes/1002.4618.md` |
+| arXiv:1701.02422, Bern, Chi, Dixon & Edison 2017, "Two-Loop Renormalization of Quantum Gravity Simplified", Phys. Rev. D 95, 046013 | 13 | - |
+| arXiv:2005.10293, Anselmi, Bianchi & Piva 2020, "Predictions of quantum gravity in inflationary cosmology: effects of the Weyl-squared term" | 13 | `sources/notes/2005.10293.md` |
 | arXiv:2604.05641, Ambjørn & Loll 2026, "Causal Dynamical Triangulations: New Lattice Theory of Quantum Gravity" | 13 | `sources/notes/2604.05641.md` |
+| arXiv:2606.21522, Eichhorn 2026, "Asymptotically safe quantum gravity and its phenomenology -- a review" | 13 | `sources/notes/2606.21522.md` |
 | arXiv:0904.0453, Jenkins 2009, "Constraints on emergent gravity" | 12 | `sources/notes/0904.0453.md` |
-| arXiv:2005.10293, Anselmi, Bianchi & Piva 2020, "Predictions of quantum gravity in inflationary cosmology: effects of the Weyl-squared term" | 12 | - |
-| arXiv:2606.21522, Eichhorn 2026, "Asymptotically safe quantum gravity and its phenomenology -- a review" | 12 | `sources/notes/2606.21522.md` |
+| arXiv:hep-th/0211072, Bjerrum-Bohr, Donoghue & Holstein 2003, "Quantum Gravitational Corrections to the Nonrelativistic Scattering Potential of Two Masses", Phys. Rev. D 67, 084033 | 12 | `sources/notes/hep-th_0211072.md` |
 | arXiv:1403.1622, Aslanbeigi, Saravani & Sorkin 2014, "Generalized Causal Set d'Alembertians", JHEP 06 (2014) 024 | 11 | `sources/notes/1403.1622.md` |
 | arXiv:1403.4226, Salvio & Strumia 2014, "Agravity", JHEP 06 (2014) 080 | 11 | `sources/notes/1403.4226.md` |
-| arXiv:1701.02422, Bern, Chi, Dixon & Edison 2017, "Two-Loop Renormalization of Quantum Gravity Simplified", Phys. Rev. D 95, 046013 | 11 | - |
 | arXiv:1711.08845, Emir Gümrükçüoğlu, Saravani & Sotiriou 2018, "Hořava Gravity after GW170817", Phys. Rev. D 97, 024032 | 11 | `sources/notes/1711.08845.md` |
-| arXiv:1809.05037, Anselmi 2018, "Fakeons, microcausality and the classical limit of quantum gravity" | 11 | `sources/notes/1809.05037.md` |
 | arXiv:1911.02967, Donoghue 2020, "A Critique of the Asymptotic Safety Program", Frontiers in Physics 8, 56 | 11 | `sources/notes/1911.02967.md` |
-| arXiv:2102.04492, Dai, Laiho, Schiffer & Unmuth-Yockey 2021, "Newtonian Binding from Lattice Quantum Gravity" | 11 | `sources/notes/2102.04492.md` |
-| arXiv:2404.11670, Homšak & Veroni 2024, "Boltzmannian state counting for black hole entropy in Causal Set Theory" | 11 | `sources/notes/2404.11670.md` |
 
 ## Frameworks
 
 - **entire-form-factor-gravity** (speculative): 1 attacks (1 pending); 18 of 18 scorecard cells (10 consistent, 4 not-addressed, 4 partial); 3 development files.
 - **fixed-point-standard-model** (speculative): 2 attacks (2 pending); 17 of 18 scorecard cells (11 consistent, 5 not-addressed, 1 partial); 1 development files.
-- **quadratic-gravity-fakeon** (speculative): 2 attacks (2 pending); 18 of 18 scorecard cells (5 consistent, 3 not-addressed, 10 partial); 16 development files.
+- **quadratic-gravity-fakeon** (speculative): 2 attacks (2 pending); 18 of 18 scorecard cells (5 consistent, 3 not-addressed, 10 partial); 17 development files.
 - **zero-action-gravity** (speculative): 7 attacks (4 needs-change, 3 pending); 18 of 18 scorecard cells (6 consistent, 2 not-addressed, 10 partial); 49 development files.
 

@@ -15,10 +15,10 @@ Published work argues both ways about whether light's speed depends on energy he
 7. Jordan & Loll 2013, arXiv:1307.5469v1. **Abstract opened.**
 
 ## Special cases and limits
-- **Bounds:** from GRB 090510, [1] gets E* > 0.7√(4 − d_UV) × 10¹⁰ GeV for the scale of dimensional reduction. [2], an earlier proceedings, quotes 6.7 × 10¹⁰ GeV. The scale is presumed near 10¹⁹ GeV, so the test is nine orders away.
+- **Bounds:** from GRB 090510, [1] gets E* > 0.7√(4 − d_UV) × 10¹⁰ GeV for the scale of dimensional reduction. [2], an earlier proceedings, quotes 6.7 × 10¹⁰ GeV, the figure of [1]'s first version, which the 2018 revision replaced. The scale is presumed near 10¹⁹ GeV, so the test is nine orders away.
 - **With the entry's limit:** matching [1]'s arrival-time formula to the entry's n = 2 superluminal limit, 7.0 × 10¹¹ GeV, gives E* ≳ 3.6 × 10¹¹ GeV for d_UV = 2 (computed; assumes the same distance law).
 - **Linear term:** [1]'s effect is quadratic, so the entry's n = 1 limit is not touched.
-- **Assumptions:** [1] treats a massless field with a dispersion read off from the Laplacian. [4] reports fictitious diffusing particles exceeding light speed at small scales, which [3] seeks to reconcile.
+- **Assumptions:** [1] treats a massless field with a dispersion read off from the Laplacian, a reconstruction it calls "a highly ambiguous problem in general" (Sec. 2). [4] reports fictitious diffusing particles exceeding light speed at small scales, which [3] seeks to reconcile.
 
 ## Disputes
 - **Is the question answerable?** [6] says that statements about local Lorentz invariance are far from reach, needing local frames and an invariant observable.

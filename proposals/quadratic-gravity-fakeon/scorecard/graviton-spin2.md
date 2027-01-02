@@ -4,7 +4,7 @@
 - framework: quadratic-gravity-fakeon, revision 1
 
 ## Basis
-`proposals/quadratic-gravity-fakeon/proposal.md` (rule 2; requirement rows 2 and 4) gives the spectrum about flat space: a massless graviton, a scalar φ of mass m_φ, and a spin-2 pole χ that is purely virtual, so that "only the graviton propagates in the cutting equations" [1, abstract]. The calculation below checks that the massless pole of the propagator [1, Eq. 6.2] has exactly Einstein's residue. With zero cosmological constant the S matrix is Lorentz invariant and unitary per [1], so the premises of the theorem hold and the soft factor follows. `development/soft-factor.md` (task 3453) computes the tree-level soft factor for emission from a scalar, a fermion, a graviton and φ: it is Weinberg's with one coefficient for all, no diagram with a χ or φ line has the pole, and the R² and C² vertices leave a remainder of relative size (p·q)/m². Equal couplings still come from coupling all matter to one metric (rule 1, "minimal coupling"). **Partial**: derived at tree level; the graviton vertex's normalisation is quoted and loops are not treated.
+`proposals/quadratic-gravity-fakeon/proposal.md` (rule 2; requirement rows 2 and 4) gives the spectrum about flat space: a massless graviton, a scalar φ of mass m_φ, and a spin-2 pole χ that is purely virtual, so that "only the graviton propagates in the cutting equations" [1, abstract]. The calculation below checks that the massless pole of the propagator [1, Eq. 6.2] has exactly Einstein's residue. With zero cosmological constant the S matrix is unitary per [1]. Lorentz invariance of the prescription is stated in [2], not in [1]. So the premises of the theorem hold and the soft factor follows. `development/soft-factor.md` (task 3453) computes the tree-level soft factor for emission from a scalar, a fermion, a graviton and φ: it is Weinberg's with one coefficient for all, no diagram with a χ or φ line has the pole, and the R² and C² vertices leave a remainder of relative size (p·q)/m². Equal couplings still come from coupling all matter to one metric (rule 1, "minimal coupling"). **Partial**: derived at tree level; the graviton vertex's normalisation is quoted and loops are not treated.
 
 ## What the test asks
 `constraints/graviton-spin2.md`: one massless helicity-±2 state with no ghosts, soft emission computed from each kind of matter and from gravitons, the couplings equal and the pole of the stated form.
@@ -30,7 +30,7 @@ assert (h_eV * f / mchi_eV) ** 2 < 1e-68
 ```
 
 ## Does it get past the published stopping point
-Partly. `synthesis/graviton-spin2.md`, points 1 to 3: soft emission is computed at tree level (`development/soft-factor.md`); equal coupling is put in by coupling matter to one metric; the statement is perturbative about flat space. This framework sits where asymptotic safety's cell does on point 2. It differs on one thing: the theory has an S matrix defined to all orders [1], so the theorem's premise is a claim of the framework, not a hope. Infrared divergences in four dimensions are not treated.
+Partly. `synthesis/graviton-spin2.md`, points 1 to 3: soft emission is computed at tree level (`development/soft-factor.md`); equal coupling is put in by coupling matter to one metric; the statement is perturbative about flat space. This framework sits where asymptotic safety's cell does on point 2. It differs on one thing: perturbative unitarity is claimed to all orders for fakeon models [2, Sec. 7], so the theorem's premise is a claim of the framework, not a hope. For this Lagrangian [1, Sec. 6] claims it only up to corrections due to the cosmological constant, which loops switch on. Infrared divergences in four dimensions are not treated.
 
 The repository adds the partial fractions with the residue checked, nothing else.
 
@@ -40,5 +40,6 @@ The repository adds the partial fractions with the residue checked, nothing else
 
 ## Sources
 - `proposals/quadratic-gravity-fakeon/proposal.md` (revision 1); `proposals/quadratic-gravity-fakeon/development/soft-factor.md`; `constraints/graviton-spin2.md`; `synthesis/graviton-spin2.md`; `project/framework-cell.md`.
-1. Anselmi 2017, "On the quantum field theory of the gravitational interactions", arXiv:1704.07728. **Opened** in part (ar5iv): abstract, introduction, Eqs. 6.1, 6.2.
+1. Anselmi 2017, "On the quantum field theory of the gravitational interactions", arXiv:1704.07728. **Opened** in part (ar5iv): abstract, introduction, Eqs. 6.1, 6.2; more by source check 3576.
+2. Anselmi 2018, "Fakeons and Lee-Wick models", arXiv:1801.00915. **Opened** in part (TeX): introduction, Sec. 7 opening and close, conclusions. For gravity the step from its cutting equations to unitarity is cited to another paper.
 - Disclosure: I wrote the proposal. The project checker was not run.

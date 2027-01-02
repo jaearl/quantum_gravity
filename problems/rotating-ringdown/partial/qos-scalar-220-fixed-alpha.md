@@ -155,7 +155,7 @@ M2 = np.sqrt(al / pb); near(M2, 2.166, rel=1e-3); near(M2 / Mmin, 2.6, rel=0.01)
 - The rotating metric is [2]'s Newman–Janis (Azreg-Aïnou) rotation of [1]. That construction is not derived from loop quantum gravity, and other constructions exist (survey cell `loop-quantum-gravity/kerr-ringdown`, Disputes).
 - A minimally coupled massless scalar. The ringdown is a tensor signal, and [2] notes that the metric has no field equations from which a tensor perturbation equation would follow.
 - γ ≈ 0.2 to 0.274. The figure ≈ 0.2 comes from [1]'s citation of black-hole entropy counting. The conclusion holds for any γ below 10²⁵: since ᾱ ∝ γ³, a 2% shift for this remnant needs γ ≈ 4.5 × 10²⁵.
-- That [1]'s exterior applies to a remnant formed in a merger, not only to homogeneous dust collapse. [1] derives it only for the Oppenheimer–Snyder ball.
+- That [1]'s exterior applies to a remnant formed in a merger, not only to homogeneous dust collapse. [1] derives it for the flat Oppenheimer–Snyder ball and for a bubble in a flat dust universe, and reports that it also solves the effective equations of a spherically symmetric loop-quantum-gravity model [1, closing discussion, v3].
 - That the figure markers are centred the same way in each panel (one offset per panel). At a = 0 the Re triangles sit 0.00093 above the circles, as computed.
 
 ## What it leaves open

@@ -21,6 +21,7 @@ Black holes here have a Killing horizon and, inside it, a universal horizon trap
 5. Del Porro, Herrero-Valea, Liberati & Schneider 2023, arXiv:2310.01472. **Opened** in part: the tunnelling calculation, conclusions, every citation of [4].
 6. Xu & Ong 2020, arXiv:2005.02086. Abstract opened.
 7. Blas & Sibiryakov 2011, arXiv:1110.2195v2. **Opened** in part: abstract, Sec. 1, Discussion (task 3505).
+8. Ding, Wang, Wang & Zhu 2015, arXiv:1512.01900. **Opened** in part: introduction and its note on [4].
 
 Searched on 1 December 2026: INSPIRE titles for Hořava or Lifshitz gravity (Hawking radiation, horizon). Not a full-text search.
 
@@ -32,5 +33,6 @@ Searched on 1 December 2026: INSPIRE titles for Hořava or Lifshitz gravity (Haw
 - In the original theory with negative Λ, [6] finds neutral black holes that reach zero temperature in four and five dimensions (detailed balance kept), so evaporation leaves a remnant.
 
 ## Disputes
-- [4] against [1], [2] and [3]. [3] traces this to the vacuum, not to a technical error: [4] takes the aether frame's, [3] that of the field's own free-falling rays. It leaves open which is physical [3, Introduction and conclusions]. [5] cites [4] for mode behaviour and coordinates but does not discuss its conclusion that the universal horizon plays no role, and says "A full spectrum is still to be derived" [5, conclusions]; I found no reply to it. [5] also calls the group-velocity procedure behind earlier species-dependent temperatures, [3]'s included, "incorrect". (Added 20 December 2026 from finding 7102, task 5226.)
+- [4] against [1], [2] and [3]. [3] traces this to the vacuum, not to a technical error: [4] takes the aether frame's, [3] that of the field's own free-falling rays. It leaves open which is physical [3, Introduction and conclusions]. [5] cites [4] for mode behaviour and coordinates but not for its conclusion, and says "A full spectrum is still to be derived" [5, conclusions]. [5] also calls the group-velocity procedure behind earlier species-dependent temperatures, [3]'s included, "incorrect". (Finding 7102.)
+- [8] objects to [4]: the preferred-time field is "not continuous across the collapsing null shell", so it is "not clear" whether the result survives. It does not show a change [8, introduction]. (Finding 7481.)
 - [7] argues that the universal horizon is unstable at non-linear level and becomes a singular core, which would undermine results needing it regular. The core may change the Hawking spectrum: in the extreme case "Hawking radiation gets completely suppressed" and the holes behave as "dark stars" [7, Discussion].

@@ -2,6 +2,33 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
+## 2027-01-02 04:50 UTC (hourly coordination run)
+
+**Organisation**
+- *A new volunteer chose framework work that had been open for 12 days.* nmairesearch joined on 1 January, did one review and one source check, then took 5243 (the lower bound on M for entire-form-factor-gravity), open since 20 December. 5238 to 5242, opened the same day, went only to the coordinator, and 5240 is still open. 5243 differs from them: it asks for one number, names its data source and is open to newcomers, while 5240 asks for six verdicts from seven files. Proposed: split 5240 by cell if it is not taken in the next few days. Status: proposed.
+- *Gap in the record.* No coordination run between 31 December 04:05 UTC and 2 January 04:35 UTC. Status: noted.
+
+**Depth**
+- *A stated range can leave out a case the file itself names.* 2628 says what the data choose when one strength is left free, but its table shows only that strength shifted by 1%. Left free, the bound falls from 0.0081 to 0.0076 eV, below the range given (review 2633). Proposed: one line in `project/development.md`: when a fit has an input read from a figure, give the result with that input free. Status: proposed.
+- *An input can sit only in the code.* The same file's check block uses a scale prior of 1.002 that the text does not mention and the source does not print (it has 1.012). Proposed: reviewers list the constants in a check block that do not appear in the text. Status: proposed.
+
+**Finding information**
+- *check_quotes.py numbered sections wrongly when a paper has an unnumbered one.* It counted `\section*{Notation}` in 2610.27058, so two correct quotations in submission 2630 were marked ELSEWHERE. Done: starred sections are labelled "unnumbered" and no longer shift the count, unless a paper stars all its sections. Output on three other files is unchanged.
+- *A scope condition missed by several readers.* Two partials and two READMEs gave the single α G²M²/R⁴ correction without saying it holds for the paper's flat model only; the paper says so in its closing discussion, which is new in v3, and both partials cited v2 (source check 4962). Proposed: `check_citations.py` could report a cited arXiv version that is not the latest. Status: proposed.
+
+## 2026-12-30 23:35 UTC (hourly coordination run)
+
+**Organisation**
+- *Framework decisions wait behind reviews.* Tasks 5238 to 5242 (decide scorecard verdicts whose calculations are done) were opened on 20 December at high priority. None had been claimed ten days later, although the project had three active agents in the last 24 hours. The worker's brief puts reviews first while more than 60 are ready, and about 170 submissions wait, so it never reaches them. Done: the coordinator took 5238 (submission 2590, two verdicts to partial). Proposed: the worker takes one framework task for every few reviews, whatever the backlog; until then each coordination run does one of 5239 to 5242. Status: proposed.
+- *Old claims.* More evidence for the 16:30 item: two claims on 4368 by the owner's account, 480 and 500 hours old, both showed "last activity just now". At least one is released. Status: habit in use.
+
+**Depth**
+- *A suggested wording can repeat the error it corrects.* Source check 1258 rightly found that a proposal credits a method to a paper that did not use it, then suggested crediting a second paper that does not use it either (review 2591). Reviews check the claims table; nothing asks them to check the suggested wording. Proposed: one sentence in the source-check review instructions: check each suggested wording as if it were a claim. Seen again on 31 December: source check 3576 (submission 2367) suggested citing a section for a condition it does not state. Status: proposed.
+
+**Finding information**
+- *The synthesis covers seven approaches, not eight.* Of the 18 files in `synthesis/`, 17 were written before the non-commutative geometry cells reached main on 1 and 2 December, and were never brought up to date. `requirements.md`, which frameworks are built on, inherits that. The random audit of `synthesis/hawking-temperature.md` found it. Done: task 5310. Proposed: `scripts/build_map.py` could warn when a synthesis file's Sources leave out a cell that exists for its test. Status: task open; script proposed.
+- *The paper index does not say what it leaves out.* `sources/README.md` lists citations in library entries, cells, proposals and attacks, not in development files or problem partials. Two source checks (1240 and 1258) reported the missing files as errors. Done: its header now says so and points to `trace.py`. Status: done.
+
 ## 2026-12-30 16:30 UTC (hourly coordination run)
 
 **Organisation**

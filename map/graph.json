@@ -111,6 +111,20 @@
    "outcome": "",
    "route": ""
   },
+  "attack:fakeon-reheating/jaearl-1": {
+   "path": "proposals/fakeon-reheating/attacks/jaearl-1.md",
+   "label": "Attack 1 on `fakeon-reheating`: the factor is right; the Higgs vacuum sets ξ's window; the dark-matter mass is a band",
+   "kind": "attack",
+   "outcome": "",
+   "route": ""
+  },
+  "attack:fakeon-state-count/jaearl-1": {
+   "path": "proposals/fakeon-state-count/attacks/jaearl-1.md",
+   "label": "Attack 1 on `fakeon-state-count`: the potential and Shomer's exponents hold; prediction 1 and N5's escape do not",
+   "kind": "attack",
+   "outcome": "",
+   "route": ""
+  },
   "attack:fixed-point-standard-model/jaearl-1": {
    "path": "proposals/fixed-point-standard-model/attacks/jaearl-1.md",
    "label": "Attack on `fixed-point-standard-model`: the Higgs-mass number is 3σ off, not 1.6σ, unless the measured top mass is not the pole mass",
@@ -1352,6 +1366,11 @@
    "label": "The one-loop potential between two masses below m_χ: general relativity's long-range graviton-loop terms, a contact term at order 1/m_χ², and the matter-loop factor, for quadratic-gravity-fakeon",
    "kind": "development"
   },
+  "development:quadratic-gravity-fakeon/ward-graviton-loop": {
+   "path": "proposals/quadratic-gravity-fakeon/development/ward-graviton-loop.md",
+   "label": "The three-graviton identity with the action's own vertices: contracting the χ–graviton loop cancels a propagator, so the identity holds for the real part, for quadratic-gravity-fakeon",
+   "kind": "development"
+  },
   "development:quadratic-gravity-fakeon/ward-identities": {
    "path": "proposals/quadratic-gravity-fakeon/development/ward-identities.md",
    "label": "quadratic-gravity-fakeon: does the purely-virtual prescription keep the diffeomorphism Ward identities?",
@@ -1627,6 +1646,11 @@
    "label": "The curve the binding ratio follows for exact Newtonian attraction: what the three-parameter fit returns on a short lattice, and a short-distance form that measures G and the power of 1/r",
    "kind": "file"
   },
+  "file:problems/cdt-two-mass-force/partial/force-free-mass-exponent.md": {
+   "path": "problems/cdt-two-mass-force/partial/force-free-mass-exponent.md",
+   "label": "Why the force-free line signal scales as m¹: a loop-count factor, an exact m⁴ law, and why the mass exponent is not a filter",
+   "kind": "file"
+  },
   "file:problems/cdt-two-mass-force/partial/free-particle-controls.md": {
    "path": "problems/cdt-two-mass-force/partial/free-particle-controls.md",
    "label": "Free particles give a positive \"binding energy\": the estimator on regular lattices and on two-dimensional causal triangulations",
@@ -1757,6 +1781,11 @@
    "label": "Who predicts what in the two-mass experiment, and what the \"no entanglement\" theories predict instead",
    "kind": "file"
   },
+  "file:problems/log-correction/partial/ads4-m2-brane-logarithm.md": {
+   "path": "problems/log-correction/partial/ads4-m2-brane-logarithm.md",
+   "label": "M-theory's AdS₄ black-hole logarithm is a topological zero-mode number, so it cannot test the Schwarzschild coefficient",
+   "kind": "file"
+  },
   "file:problems/log-correction/partial/causal-set-molecule-logarithm.md": {
    "path": "problems/log-correction/partial/causal-set-molecule-logarithm.md",
    "label": "Causal sets' horizon-molecule count has no published logarithm, and its first correction depends on the slice, not on the hole",
@@ -1840,6 +1869,11 @@
   "file:problems/log-correction/partial/supergravity-schwarzschild-logarithm.md": {
    "path": "problems/log-correction/partial/supergravity-schwarzschild-logarithm.md",
    "label": "Supergravity: the Schwarzschild logarithm for every N, and its tie to the counted BPS logarithm",
+   "kind": "file"
+  },
+  "file:problems/n8-finiteness/partial/broken-n8-vacuum-energy-sign.md": {
+   "path": "problems/n8-finiteness/partial/broken-n8-vacuum-energy-sign.md",
+   "label": "Broken N = 8 supergravity: the one-loop vacuum energy is negative, with a proof",
    "kind": "file"
   },
   "file:problems/n8-finiteness/partial/e7-anomaly-freedom-scope.md": {
@@ -1935,6 +1969,11 @@
   "file:problems/newton-41/partial/gravitino-term-needs-off-shell-data.md": {
    "path": "problems/newton-41/partial/gravitino-term-needs-off-shell-data.md",
    "label": "The gravitino term needs off-shell data: the 1/r³ weight of a massless field is (120c + 90b)/(45π), and on-shell anomaly tables do not fix it",
+   "kind": "file"
+  },
+  "file:problems/newton-41/partial/holographic-dimension-target.md": {
+   "path": "problems/newton-41/partial/holographic-dimension-target.md",
+   "label": "The 41/(10π) term as an operator dimension in a holographic CFT",
    "kind": "file"
   },
   "file:problems/newton-41/partial/invariant-observable-coefficient.md": {
@@ -2187,6 +2226,11 @@
    "label": "Hořava gravity against approaches with the general-relativity limit: every low-energy difference has an allowed range that reaches zero",
    "kind": "file"
   },
+  "file:problems/separating-observable/partial/lines-in-hawking-spectrum.md": {
+   "path": "problems/separating-observable/partial/lines-in-hawking-spectrum.md",
+   "label": "Lines in the Hawking spectrum separate loop quantum gravity from a smooth spectrum only if one emission changes one puncture",
+   "kind": "file"
+  },
   "file:problems/separating-observable/partial/litebird-reach-after-cmb-s4.md": {
    "path": "problems/separating-observable/partial/litebird-reach-after-cmb-s4.md",
    "label": "The tensor-ratio separator without CMB-S4: LiteBIRD's opened r errors put the fakeon window's lower edge 2.4σ from R² inflation",
@@ -2207,9 +2251,24 @@
    "label": "The spectral action's Higgs gives no tensor ratio to separate",
    "kind": "file"
   },
+  "file:problems/separating-observable/partial/neutrino-type-does-not-separate.md": {
+   "path": "problems/separating-observable/partial/neutrino-type-does-not-separate.md",
+   "label": "Neutrinoless double beta decay does not separate the spectral action from the swampland",
+   "kind": "file"
+  },
+  "file:problems/separating-observable/partial/proton-decay-does-not-separate.md": {
+   "path": "problems/separating-observable/partial/proton-decay-does-not-separate.md",
+   "label": "Proton decay does not separate asymptotic safety from string theory",
+   "kind": "file"
+  },
   "file:problems/separating-observable/partial/rho-beyond-leading-order.md": {
    "path": "problems/separating-observable/partial/rho-beyond-leading-order.md",
    "label": "The tensor-ratio separator beyond leading order in 1/N: R² inflation sits at ρ = 0.96, not 1, with a spread of 0.007 over N = 50–60",
+   "kind": "file"
+  },
+  "file:problems/separating-observable/partial/siren-distance-does-not-separate.md": {
+   "path": "problems/separating-observable/partial/siren-distance-does-not-separate.md",
+   "label": "Gravitational-wave distances do not separate the approaches by their running dimension",
    "kind": "file"
   },
   "file:problems/separating-observable/partial/tensor-power-sign.md": {
@@ -2270,6 +2329,16 @@
   "file:problems/two-loop-divergence/partial/perturbative-slope-sign.md": {
    "path": "problems/two-loop-divergence/partial/perturbative-slope-sign.md",
    "label": "The perturbative R³ slope in asymptotic-safety units: −G/(3840π³), so the flow's −43/(322560π³) has the right sign and 43/84 of the size",
+   "kind": "file"
+  },
+  "file:problems/two-loop-divergence/partial/photon-curvature-coupling-gives-no-r3-log.md": {
+   "path": "problems/two-loop-divergence/partial/photon-curvature-coupling-gives-no-r3-log.md",
+   "label": "The photon's curvature coupling (α/m_e²) Riem·F·F gives the R³ coefficient no logarithm: a proof by Hodge duality",
+   "kind": "file"
+  },
+  "file:problems/two-loop-divergence/partial/planck-to-hole-r3-logarithm.md": {
+   "path": "problems/two-loop-divergence/partial/planck-to-hole-r3-logarithm.md",
+   "label": "With the known particles the R³ logarithm has the opposite sign to pure gravity's and 14 to 16 times its size, and the neutrinos' own R³ term is over 10⁵⁴ times larger",
    "kind": "file"
   },
   "file:problems/two-loop-divergence/partial/pure-connection-chiral-half-of-r3.md": {
@@ -2622,6 +2691,16 @@
    "label": "Hořava Gravity after GW170817",
    "kind": "note"
   },
+  "note:1801.00915": {
+   "path": "sources/notes/1801.00915.md",
+   "label": "Fakeons and Lee-Wick models",
+   "kind": "note"
+  },
+  "note:1803.07777": {
+   "path": "sources/notes/1803.07777.md",
+   "label": "The Ultraviolet Behavior Of Quantum Gravity",
+   "kind": "note"
+  },
   "note:1805.10299": {
    "path": "sources/notes/1805.10299.md",
    "label": "Revisiting Lorentz violation in Hořava gravity",
@@ -2667,9 +2746,19 @@
    "label": "Manifestly Gauge-Invariant Cosmological Perturbation Theory from Full Loop Quantum Gravity",
    "kind": "note"
   },
+  "note:2005.10293": {
+   "path": "sources/notes/2005.10293.md",
+   "label": "Predictions of Quantum Gravity in Inflationary Cosmology: Effects of the Weyl-squared Term",
+   "kind": "note"
+  },
   "note:2007.04396": {
    "path": "sources/notes/2007.04396.md",
    "label": "Graviton-Mediated Scattering Amplitudes from the Quantum Effective Action",
+   "kind": "note"
+  },
+  "note:2102.02217": {
+   "path": "sources/notes/2102.02217.md",
+   "label": "Reconstructing the graviton",
    "kind": "note"
   },
   "note:2102.04492": {
@@ -3135,9 +3224,9 @@
    "opened": false
   },
   "paper:0808.4112": {
-   "label": "Z. Bern, L. J. Dixon, D. C. Dunbar, M. Perelstein and J. S. Rozowsky, Nucl. Phys. B 530, 401 (1998)",
+   "label": "Z. Bern, J. J. M. Carrasco, L. J. Dixon, H. Johansson and R. Roiban 2008, \"Manifest Ultraviolet Behavior for the Three-Loop Four-Point Amplitude of N=8 Supergra",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:0810.5591": {
    "label": "Philpott, Dowker & Sorkin 2008 (v3 2009), \"Energy-momentum diffusion from spacetime discreteness\"",
@@ -3267,6 +3356,11 @@
    "opened": true,
    "note": "sources/notes/0905.4082.md"
   },
+  "paper:0906.1611": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:0906.1663": {
    "label": "Peschel & Eisler 2009, \"Reduced density matrices and entanglement entropy in free lattice models\"",
    "kind": "paper",
@@ -3276,6 +3370,11 @@
    "label": "Blas, Pujolàs & Sibiryakov 2009",
    "kind": "paper",
    "opened": false
+  },
+  "paper:0906.4380": {
+   "label": "Castillo & Larrañaga 2009, \"Entropy for Black Holes in the Deformed Horava-Lifshitz Gravity\"",
+   "kind": "paper",
+   "opened": true
   },
   "paper:0906.4529": {
    "label": "Agulló, Barbero, Borja, Díaz-Polo & Villaseñor 2009, \"The combinatorics of the SU(2) black hole entropy in loop quantum gravity\"",
@@ -3421,7 +3520,7 @@
   "paper:0912.3305": {
    "label": "Myung 2010, \"ADM mass and quasilocal energy of black hole in the deformed Hořava-Lifshitz gravity\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:0912.3839": {
    "label": "Scargle & Simić 2009, \"Photon dispersion in causal sets\"",
@@ -3617,6 +3716,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1101.3662": {
+   "label": "Barbero & Villaseñor 2011, \"Statistical description of the black hole degeneracy spectrum\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1101.4049": {
    "label": "Bianchi, Krajewski, Rovelli & Vidotto 2011, \"Cosmological constant in spinfoam cosmology\"",
    "kind": "paper",
@@ -3762,9 +3866,9 @@
    "opened": true
   },
   "paper:1109.4239": {
-   "label": "Barrau et al. 2011",
+   "label": "Barrau, Cao, Diaz-Polo, Grain & Cailleteau 2011, \"Probing Loop Quantum Gravity with Evaporating Black Holes\"",
    "kind": "paper",
-   "opened": false
+   "opened": true
   },
   "paper:1109.6538": {
    "label": "Bianchi & Ding 2012, \"Lorentzian spinfoam propagator\"",
@@ -3803,6 +3907,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:1111.1975": {
+   "label": "Cao & Barrau 2011, \"The entropy of large black holes in loop quantum gravity: A combinatorics/analysis approach\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1111.6436": {
    "label": "Horvat & Trampetić 2011, \"A bound on the scale of spacetime noncommutativity from the reheating phase after inflation\"",
    "kind": "paper",
@@ -3830,6 +3939,11 @@
   },
   "paper:1201.1590": {
    "label": "J. Ambjørn, A. Görlich, J. Jurkiewicz, H.-G. Zhang, \"Pseudo-topological transitions in 2D gravity models coupled to massless scalar fields\", Nucl. Phys. B 863 (",
+   "kind": "paper",
+   "opened": false
+  },
+  "paper:1201.3539": {
+   "label": "",
    "kind": "paper",
    "opened": false
   },
@@ -3883,6 +3997,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:1204.0702": {
+   "label": "Pranzetti 2012, \"Radiation from quantum weakly dynamical horizons in LQG\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1204.4061": {
    "label": "Bhattacharyya, Panda & Sen 2012",
    "kind": "paper",
@@ -3906,6 +4025,11 @@
   },
   "paper:1205.3365": {
    "label": "Martin 2012",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1205.4711": {
+   "label": "G. Dall'Agata & F. Zwirner 2012, \"Quantum corrections to broken N=8 supergravity\"",
    "kind": "paper",
    "opened": true
   },
@@ -3969,6 +4093,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:1209.4698": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:1209.5461": {
    "label": "Witten 2012, \"Superstring Perturbation Theory Revisited\"",
    "kind": "paper",
@@ -3976,6 +4105,11 @@
   },
   "paper:1210.4940": {
    "label": "Berglund, Bhattacharyya & Mattingly 2012",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1210.6057": {
+   "label": "Bhattacharyya, Grassi, Mariño & Sen 2012, \"A One-Loop Test of Quantum Supergravity\"",
    "kind": "paper",
    "opened": true
   },
@@ -3994,6 +4128,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1211.2702": {
+   "label": "Pranzetti 2012, \"Dynamical evaporation of quantum horizons\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1212.1821": {
    "label": "Falls & Litim 2012, \"Black hole thermodynamics under the microscope\", Phys. Rev. D 89, 084002 (2014)",
    "kind": "paper",
@@ -4009,6 +4148,11 @@
    "label": "Becker & Reuter 2012, \"Asymptotic safety and black hole thermodynamics\"",
    "kind": "paper",
    "opened": true
+  },
+  "paper:1212.4466": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
   },
   "paper:1212.5166": {
    "label": "E. Frodden, A. Pérez, D. Pranzetti & C. Röken, \"Modelling black holes with angular momentum in loop quantum gravity\"",
@@ -4111,6 +4255,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1307.4389": {
+   "label": "F. Catino, G. Dall'Agata, G. Inverso & F. Zwirner 2013, \"On the moduli space of spontaneously broken N = 8 supergravity\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1307.5469": {
    "label": "Jordan & Loll 2013, \"De Sitter Universe from Causal Dynamical Triangulations without Preferred Foliation\"",
    "kind": "paper",
@@ -4181,6 +4330,11 @@
    "kind": "paper",
    "opened": true,
    "note": "sources/notes/1311.2938.md"
+  },
+  "paper:1311.3340": {
+   "label": "Calcagni, Oriti & Thürigen 2014, \"Spectral dimension of quantum geometries\", Class. Quantum Grav. 31, 135014",
+   "kind": "paper",
+   "opened": true
   },
   "paper:1311.6253": {
    "label": "Benedetti & Guarnieri 2013, \"One-loop renormalization in a toy model of Horava-Lifshitz gravity\"",
@@ -4433,6 +4587,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1412.8390": {
+   "label": "Calcagni, Oriti & Thürigen 2015, \"Dimensional flow in discrete quantum geometries\", Phys. Rev. D 91, 084047",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1501.04625": {
    "label": "Dias, Godazgar & Santos 2015, \"Linear mode stability of Kerr-Newman and its quasinormal modes\"",
    "kind": "paper",
@@ -4501,6 +4660,11 @@
   },
   "paper:1503.08794": {
    "label": "Mielczarek 2015 (revised 2018), \"From Causal Dynamical Triangulations To Astronomical Observations\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1504.05352": {
+   "label": "Barrau, Cao, Noui & Perez 2015, \"Black hole spectroscopy from Loop Quantum Gravity models\"",
    "kind": "paper",
    "opened": true
   },
@@ -4650,6 +4814,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:1512.01900": {
+   "label": "Ding, Wang, Wang & Zhu 2015",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1512.02083": {
    "label": "Belenchia, Benincasa, Liberati, Marin, Marino & Ortolan 2015, \"Tests of Quantum Gravity induced non-locality via opto-mechanical quantum oscillators\"",
    "kind": "paper",
@@ -4766,6 +4935,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:1605.06613": {
+   "label": "Barrau 2016, \"Evaporation Spectrum of Black Holes from a Local Quantum Gravity Perspective\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1606.01250": {
    "label": "",
    "kind": "paper",
@@ -4796,6 +4970,16 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:1610.01533": {
+   "label": "The non-supersymmetric AdS conjecture is Ooguri & Vafa 2016",
+   "kind": "paper",
+   "opened": false
+  },
+  "paper:1611.02705": {
+   "label": "Goon 2017, \"Heavy Fields and Gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:1611.07534": {
    "label": "Elvang, Jones & Naculich 2016, \"Soft Photon and Graviton Theorems in Effective Field Theory\"",
    "kind": "paper",
@@ -4818,6 +5002,11 @@
   },
   "paper:1612.05625": {
    "label": "",
+   "kind": "paper",
+   "opened": false
+  },
+  "paper:1612.06510": {
+   "label": "Aglietti & Anselmi 2017, \"Inconsistency of Minkowski higher-derivative theories\"",
    "kind": "paper",
    "opened": false
   },
@@ -4906,6 +5095,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1704.05493": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:1704.07728": {
    "label": "Anselmi 2017, \"On the quantum field theory of the gravitational interactions\"",
    "kind": "paper",
@@ -4913,6 +5107,11 @@
   },
   "paper:1705.03068": {
    "label": "Ripley & Yagi 2018, \"Black hole perturbation under a 2 + 2 decomposition in the action\", Phys. Rev. D 97, 024009",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1705.03896": {
+   "label": "Salvio et al. 2017, \"Agravity up to infinite energy\"",
    "kind": "paper",
    "opened": true
   },
@@ -4935,6 +5134,11 @@
    "label": "Bern, Edison, Kosower & Parra-Martinez 2017, \"Curvature-Squared Multiplets, Evanescent Effects and the U(1) Anomaly in N = 4 Supergravity\", Phys. Rev. D 96, 066",
    "kind": "paper",
    "opened": true
+  },
+  "paper:1706.05392": {
+   "label": "[3] Ibáñez, Martín-Lozano & Valenzuela 2017",
+   "kind": "paper",
+   "opened": false
   },
   "paper:1706.06809": {
    "label": "Barvinsky, Blas, Herrero-Valea, Sibiryakov & Steinwachs 2017, \"Hořava gravity is asymptotically free (in 2+1 dimensions)\"",
@@ -5003,6 +5207,11 @@
   },
   "paper:1710.05834": {
    "label": "LIGO, Virgo, Fermi GBM and INTEGRAL 2017, \"Gravitational Waves and Gamma-Rays from a Binary Neutron Star Merger: GW170817 and GRB 170817A\", ApJL 848, L13",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1711.01076": {
+   "label": "Liu, Pando Zayas, Rathee & Zhao 2017, \"A One-Loop Test of Quantum Black Holes in Anti de Sitter Space\"",
    "kind": "paper",
    "opened": true
   },
@@ -5085,7 +5294,8 @@
   "paper:1801.00915": {
    "label": "Anselmi 2018, \"Fakeons and Lee-Wick models\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1801.00915.md"
   },
   "paper:1801.01479": {
    "label": "D. Oriti, D. Pranzetti & L. Sindoni, \"Black Holes as Quantum Gravity Condensates\"",
@@ -5125,7 +5335,8 @@
   "paper:1803.07777": {
    "label": "`proposals/quadratic-gravity-fakeon/development/ward-identities.md` (task 3452), which opened",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1803.07777.md"
   },
   "paper:1803.08748": {
    "label": "Giaccari & Modesto 2018, \"Causality in Nonlocal Gravity\"",
@@ -5139,6 +5350,11 @@
   },
   "paper:1803.09124": {
    "label": "Marletto & Vedral 2018, \"When can gravity path-entangle two spatially superposed masses?\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1803.10289": {
+   "label": "",
    "kind": "paper",
    "opened": true
   },
@@ -5182,6 +5398,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:1805.04163": {
+   "label": "Hyper-Kamiokande Design Report",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:1805.09027": {
    "label": "Jurić, Poulain & Wallet (2019), *Vacuum energy and the cosmological constant problem in κ-Poincaré invariant field theories*",
    "kind": "paper",
@@ -5204,7 +5425,7 @@
    "opened": true
   },
   "paper:1806.03605": {
-   "label": "Anselmi & Piva 2018, \"Quantum Gravity, Fakeons And Microcausality\"",
+   "label": "`proposals/quadratic-gravity-fakeon/development/ward-real-part.md` (codinhood): the rule as quoted there from Anselmi & Piva",
    "kind": "paper",
    "opened": true
   },
@@ -5270,6 +5491,11 @@
   },
   "paper:1808.07445": {
    "label": "The Simons Observatory Collaboration 2019, \"The Simons Observatory: Science goals and forecasts\", JCAP 02 (2019) 056",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1808.08857": {
+   "label": "Barrau, Martineau & Moulin 2018, \"A status report on the phenomenology of black holes in loop quantum gravity\"",
    "kind": "paper",
    "opened": true
   },
@@ -5361,7 +5587,7 @@
    "note": "sources/notes/1903.11544.md"
   },
   "paper:1904.00384": {
-   "label": "Calcagni et al. 2019, \"Gravitational-wave luminosity distance in quantum gravity\"",
+   "label": "Calcagni, Kuroyanagi, Marsat, Sakellariadou, Tamanini & Tasinato 2019, \"Gravitational-wave luminosity distance in quantum gravity\", Phys. Lett. B 798, 135000",
    "kind": "paper",
    "opened": true
   },
@@ -5416,10 +5642,20 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:1906.00557": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:1906.04650": {
    "label": "Bojowald 2019, a comment on the AOS papers",
    "kind": "paper",
    "opened": false
+  },
+  "paper:1906.05225": {
+   "label": "Lüst, Palti & Vafa 2019, \"AdS and the Swampland\"",
+   "kind": "paper",
+   "opened": true
   },
   "paper:1906.09583": {
    "label": "Devastato, Kurkov & Lizzi 2019, \"Spectral Noncommutative Geometry, Standard Model and all that\"",
@@ -5434,6 +5670,11 @@
   },
   "paper:1907.01568": {
    "label": "Marshman, Mazumdar & Bose 2020, \"Locality & Entanglement in Table-Top Testing of the Quantum Nature of Linearized Gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:1907.02489": {
+   "label": "The same authors 2019, \"Quantum gravity and gravitational-wave astronomy\"",
    "kind": "paper",
    "opened": true
   },
@@ -5629,7 +5870,8 @@
   "paper:2005.10293": {
    "label": "Anselmi, Bianchi & Piva 2020, \"Predictions of quantum gravity in inflationary cosmology: effects of the Weyl-squared term\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/2005.10293.md"
   },
   "paper:2005.13923": {
    "label": "",
@@ -5727,6 +5969,16 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:2010.11717": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
+  "paper:2010.16098": {
+   "label": "Super-Kamiokande",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:2011.00816": {
    "label": "Zhang, Shu, Tang & Du 2020, \"Constraints on Hořava-Lifshitz gravity from GRB 170817A\", Eur. Phys. J. C 80, 1062",
    "kind": "paper",
@@ -5757,6 +6009,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:2012.08251": {
+   "label": "",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:2012.11196": {
    "label": "Besnard 2020, \"On symmetry breaking in the B-L extended spectral Standard Model\"",
    "kind": "paper",
@@ -5780,7 +6037,8 @@
   "paper:2102.02217": {
    "label": "Bonanno, Denz, Pawlowski & Reichert 2021, \"Reconstructing the graviton\"",
    "kind": "paper",
-   "opened": false
+   "opened": true,
+   "note": "sources/notes/2102.02217.md"
   },
   "paper:2102.04492": {
    "label": "Dai, Laiho, Schiffer & Unmuth-Yockey 2021, \"Newtonian Binding from Lattice Quantum Gravity\"",
@@ -5864,8 +6122,18 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:2107.11462": {
+   "label": "[7] LEGEND Collaboration 2021",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:2108.06824": {
    "label": "Calmet & Kuipers 2021, \"Quantum gravitational corrections to the entropy of a Schwarzschild black hole\", Phys. Rev. D 104, 066012",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:2109.06191": {
+   "label": "Baratella, Haslehner, Ruhdorfer, Serra & Weiler 2021, \"RG of GR from on-shell amplitudes\"",
    "kind": "paper",
    "opened": true
   },
@@ -5888,6 +6156,11 @@
    "label": "Fröb, Rein & Verch 2021, \"Graviton corrections to the Newtonian potential using invariant observables\"",
    "kind": "paper",
    "opened": true
+  },
+  "paper:2109.10961": {
+   "label": "[4] Gonzalo, Ibáñez & Valenzuela 2021",
+   "kind": "paper",
+   "opened": false
   },
   "paper:2109.13949": {
    "label": "Dias, Godazgar, Santos, Carullo, Del Pozzo & Laghi 2021",
@@ -5995,6 +6268,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:2112.09444": {
+   "label": "David, Godet, Liu & Pando Zayas 2021, \"Non-topological logarithmic corrections in minimal gauged supergravity\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:2201.05174": {
    "label": "Taylor, Breen & Ottewill 2022, \"A mode-sum prescription for the renormalized stress energy tensor on black hole spacetimes\"",
    "kind": "paper",
@@ -6035,6 +6313,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:2203.07587": {
+   "label": "[9] Harada & Nakayama 2022",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:2205.01967": {
    "label": "",
    "kind": "paper",
@@ -6055,6 +6338,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:2206.05926": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:2206.06762": {
    "label": "Loll, Fabiano, Frattulillo & Wagner 2022, \"Quantum Gravity in 30 Questions\"",
    "kind": "paper",
@@ -6073,6 +6361,16 @@
   },
   "paper:2207.00408": {
    "label": "Lin, Maldacena, Rozenberg & Shan 2022, \"Looking at supersymmetric black holes for a very long time\"",
+   "kind": "paper",
+   "opened": false
+  },
+  "paper:2207.00606": {
+   "label": "Maxfield & Zahraee 2022, \"Holographic solar systems and hydrogen atoms: non-relativistic physics in AdS and its CFT dual\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:2207.00696": {
+   "label": "",
    "kind": "paper",
    "opened": false
   },
@@ -6138,6 +6436,11 @@
   },
   "paper:2210.02253": {
    "label": "J. Lewandowski, Y. Ma, J. Yang & C. Zhang, \"Quantum Oppenheimer-Snyder and Swiss Cheese models\", Phys. Rev. Lett. 130, 101501 (2023)",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:2210.12147": {
+   "label": "Maxfield & Zahraee 2022, \"Lorentzian inversion in non-relativistic and classical limits\"",
    "kind": "paper",
    "opened": true
   },
@@ -6227,6 +6530,11 @@
    "opened": true,
    "note": "sources/notes/2304.03819.md"
   },
+  "paper:2304.06759": {
+   "label": "A. Eichhorn & S. Ray, \"Suppression of proton decay in quantum gravity\"",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:2304.06895": {
    "label": "Yang, Guo, Tan & Liu 2023, \"Axial gravitational quasinormal modes of a self-dual black hole in loop quantum gravity\", Phys. Rev. D 108, 024055",
    "kind": "paper",
@@ -6234,6 +6542,11 @@
   },
   "paper:2304.12806": {
    "label": "Cribiori & Farakos 2023",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:2304.13058": {
+   "label": "",
    "kind": "paper",
    "opened": true
   },
@@ -6317,6 +6630,11 @@
    "label": "Kubo & Kugo 2023",
    "kind": "paper",
    "opened": false
+  },
+  "paper:2308.12362": {
+   "label": "Tomsick et al. 2023, \"The Compton Spectrometer and Imager\"",
+   "kind": "paper",
+   "opened": true
   },
   "paper:2309.00722": {
    "label": "Gingrich 2023, \"Quasinormal modes of loop quantum black holes near the Planck scale\"",
@@ -6408,6 +6726,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:2312.08909": {
+   "label": "Bobev, David, Hong, Reys & Zhang 2023, \"A compendium of logarithmic corrections in AdS/CFT\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:2312.09045": {
    "label": "Piva 2023",
    "kind": "paper",
@@ -6421,6 +6744,11 @@
   },
   "paper:2312.14287": {
    "label": "Nian 2023",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:2401.02480": {
+   "label": "G. Dall'Agata & F. Zwirner 2024, \"One-Loop Effective Potential in Scherk–Schwarz Compactifications of Pure d=5 Supergravities\"",
    "kind": "paper",
    "opened": true
   },
@@ -6453,6 +6781,11 @@
    "label": "ATLAS and CMS 2024",
    "kind": "paper",
    "opened": false
+  },
+  "paper:2403.00051": {
+   "label": "Horowitz, Kolanowski, Remmen & Santos 2024",
+   "kind": "paper",
+   "opened": true
   },
   "paper:2403.01910": {
    "label": "Cafaro & Lewandowski 2024, \"Status of Birkhoff's theorem in polymerized semiclassical regime of Loop Quantum Gravity\"",
@@ -6560,6 +6893,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:2407.09595": {
+   "label": "J. Borissova, A. Eichhorn & S. Ray, \"A non-local way around the no-global-symmetries conjecture in quantum gravity?\"",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:2407.12080": {
    "label": "Cano & David 2024, \"Isospectrality in Effective Field Theory Extensions of General Relativity\"",
    "kind": "paper",
@@ -6597,6 +6935,11 @@
   },
   "paper:2409.18656": {
    "label": "Nicolai 2024, \"N=8 Supergravity, and beyond\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:2410.05380": {
+   "label": "[8] Esteban et al. 2024 (NuFIT 6.0)",
    "kind": "paper",
    "opened": true
   },
@@ -6681,6 +7024,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:2503.01841": {
+   "label": "Anselmi, Briscese, Calcagni & Modesto 2025, \"Amplitude prescriptions in field theories with complex poles\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:2503.11759": {
    "label": "Chung, Lam & Yunes 2025, \"Quasinormal mode frequencies and gravitational perturbations of spinning black holes in modified gravity through METRICS: The dynamica",
    "kind": "paper",
@@ -6701,6 +7049,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:2503.14744": {
+   "label": "[6] DESI Collaboration 2025",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:2503.15181": {
    "label": "Same authors 2025, \"Noncommutative Quasinormal Modes and the Violation of Isospectrality\"",
    "kind": "paper",
@@ -6710,6 +7063,11 @@
    "label": "Li, Wagle, Chen & Yunes, \"Perturbations of spinning black holes in dynamical Chern-Simons gravity: Slow rotation quasinormal modes\"",
    "kind": "paper",
    "opened": false
+  },
+  "paper:2503.19475": {
+   "label": "Saha, Roy Chowdhury & Gangopadhyay 2025, \"Investigating the role of mutual information in the Page curve for a functional renormalization group improved Schwarz",
+   "kind": "paper",
+   "opened": true
   },
   "paper:2503.19774": {
    "label": "Feng, Vedral & Marletto 2025, \"Collapse-based models for gravity do not violate the entanglement-based witness of non-classicality\"",
@@ -6730,6 +7088,11 @@
    "label": "Peng & Huang 2025, \"Scalar quasinormal modes, Lyapunov exponents and radii of null geodesics of rotating regular black holes\"",
    "kind": "paper",
    "opened": true
+  },
+  "paper:2505.01422": {
+   "label": "[5] de Brito, Eichhorn, Pereira & Yamada 2025",
+   "kind": "paper",
+   "opened": false
   },
   "paper:2505.09157": {
    "label": "Liu, Xu & Zhang 2025, \"Island rules for the noncommutative black hole\"",
@@ -6773,6 +7136,16 @@
   },
   "paper:2506.20707": {
    "label": "Camphuis et al. (SPT-3G Collaboration) 2025, \"SPT-3G D1: CMB temperature and polarization power spectra and cosmology from 2019 and 2020 observations of the SPT",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:2507.02037": {
+   "label": "B. Valeixo Bento & M. Montero 2025, \"An M-theory dS maximum from Casimir energies on Riemann-flat manifolds\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:2507.02339": {
+   "label": "G. Dall'Agata & F. Zwirner 2025, \"Supersymmetry-breaking compactifications on Riemann-flat manifolds\"",
    "kind": "paper",
    "opened": true
   },
@@ -6991,6 +7364,11 @@
    "kind": "paper",
    "opened": false
   },
+  "paper:2603.24593": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:2604.05641": {
    "label": "Ambjørn & Loll 2026, \"Causal Dynamical Triangulations: New Lattice Theory of Quantum Gravity\"",
    "kind": "paper",
@@ -7036,6 +7414,11 @@
    "label": "E. M. Glaviano 2026, \"Asymptotically Safe Gravitational Form Factors from the Proper-Time Flow Equation\"",
    "kind": "paper",
    "opened": false
+  },
+  "paper:2606.01167": {
+   "label": "Arrighi & Casarin 2026, \"One-loop divergences for KK theories on AdS×S spaces; a reanalysis of AdS₄×S⁷/ABJM precision holography\"",
+   "kind": "paper",
+   "opened": true
   },
   "paper:2606.12901": {
    "label": "",
@@ -7089,6 +7472,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:2607.18398": {
+   "label": "A. Eichhorn, M. Gessner & S. Ray, \"The fermion sector of the SMEFT from asymptotically safe gravity\"",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:2607.19293": {
    "label": "LIGO–Virgo–KAGRA 2026, \"GWTC-5.0: Tests of General Relativity\"",
    "kind": "paper",
@@ -7114,6 +7502,11 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:2609.16169": {
+   "label": "M. Aparici, B. Valeixo Bento & M. Montero 2026, \"A dS₄ maximum in M-theory from Casimir energies on Riemann-flat manifolds\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:2609.22501": {
    "label": "L. M. van Manen, T. Blankenstein & A. Mazumdar, \"Gravitationally Induced Entanglement of Matter in Quadratic Curvature Gravity and Constraints on Ghost Mass\"",
    "kind": "paper",
@@ -7134,10 +7527,20 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:2610.27058": {
+   "label": "M. Aparici, I. Basile, B. Valeixo Bento & M. Montero 2026, \"Scale-separated AdS vacua on Riemann-Flat Manifolds\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:2610.36695": {
    "label": "Madsen 2026, \"Reconstruction of the Riemann tensor from causal order and element counts\"",
    "kind": "paper",
    "opened": true
+  },
+  "paper:2610.36728": {
+   "label": "",
+   "kind": "paper",
+   "opened": false
   },
   "paper:2610.37506": {
    "label": "Fecchio 2026, \"Recovering the leading quantum correction to Newton Potential beyond the Trace Anomaly\"",
@@ -7165,6 +7568,11 @@
    "opened": true,
    "note": "sources/notes/2611.09056.md"
   },
+  "paper:2611.12096": {
+   "label": "Bern, Chen, Herrmann, Morales, Roiban & Ruf 2026, \"Two-Loop n-Point Identical Helicity Amplitude for Gravity Minimally Coupled to a Chiral Fermion\"",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:2611.15795": {
    "label": "Eichhorn, Fernandes & Koeder 2026, \"How to find regular black-hole islands in the swamp\"",
    "kind": "paper",
@@ -7182,6 +7590,11 @@
   },
   "paper:2611.33359": {
    "label": "Mena Marugán, Mínguez-Sánchez & Sopuerta 2026, \"Hamiltonian approach to isospectrality in nonrotating black holes\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:2612.17554": {
+   "label": "Loganayagam & Wadhwa 2026, \"A bulk Hamiltonian approach to the analytic conformal bootstrap\"",
    "kind": "paper",
    "opened": true
   },
@@ -7479,8 +7892,18 @@
    "kind": "paper",
    "opened": true
   },
+  "paper:gr-qc/9703090": {
+   "label": "Borissov, De Pietri & Rovelli 1997, \"Matrix elements of Thiemann's Hamiltonian constraint in loop quantum gravity\"",
+   "kind": "paper",
+   "opened": true
+  },
   "paper:gr-qc/9705019": {
    "label": "Thiemann 1997, \"QSD V: Quantum Gravity as the Natural Regulator of Matter Quantum Field Theories\"",
+   "kind": "paper",
+   "opened": true
+  },
+  "paper:gr-qc/9710006": {
+   "label": "Krasnov 1999, \"Quantum Geometry and Thermal Radiation from Black Holes\"",
    "kind": "paper",
    "opened": true
   },
@@ -7740,6 +8163,11 @@
    "opened": true,
    "note": "sources/notes/hep-th_0303185.md"
   },
+  "paper:hep-th/0304079": {
+   "label": "I. R. Klebanov & E. Witten, \"Proton Decay in Intersecting D-brane Models\"",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:hep-th/0306138": {
    "label": "Vassilevich 2003, \"Heat kernel expansion: user's manual\", Phys. Rep. 388 (2003) 279",
    "kind": "paper",
@@ -7796,6 +8224,11 @@
    "opened": true,
    "note": "sources/notes/hep-th_0501114.md"
   },
+  "paper:hep-th/0502005": {
+   "label": "R. Blumenhagen, M. Cvetič, P. Langacker & G. Shiu, \"Toward realistic intersecting D-brane models\"",
+   "kind": "paper",
+   "opened": false
+  },
   "paper:hep-th/0502144": {
    "label": "Gruppuso 2005, \"Newton's law in an effective non commutative space-time\", J. Phys. A 38, 2039",
    "kind": "paper",
@@ -7838,6 +8271,11 @@
   },
   "paper:hep-th/0605113": {
    "label": "Álvarez-Gaumé, Meyer & Vázquez-Mozo 2006, \"Comments on noncommutative gravity\"",
+   "kind": "paper",
+   "opened": false
+  },
+  "paper:hep-th/0606001": {
+   "label": "M. Cvetič & R. Richter, \"Proton decay via dimension-six operators in intersecting D6-brane models\"",
    "kind": "paper",
    "opened": false
   },
@@ -8125,7 +8563,7 @@
    "kind": "proposal",
    "type": "note",
    "status": "speculative",
-   "outcome": "",
+   "outcome": "needs change: its kill condition 1 is met (30 December 2026). The second branch does not end at 0.876/m_χ, so 16 g is not an upper bound on it; see the review notes.",
    "requirements": {
     "7": "partly"
    }
@@ -8762,12 +9200,12 @@
    "text": "n_T at next order is not in [1]'s formulas that I opened; Step 5 is conditional."
   },
   "question:development:quadratic-gravity-fakeon/inflation-spectra#3": {
-   "label": "The agreement of [1, Eq. 3.48] with Eq. 5.29 after conversion to N is the source's statement (\"which agrees\"); I checked only the (3/2)(1 − ρ) term, using √(...",
+   "label": "The agreement of [1, Eq. 3.48] with Eq. 5.29 after conversion to N is the source's statement (Sec. 7: \"Once expressed in terms of $N$, the predictions obtain...",
    "kind": "question",
    "type": "not-done",
    "path": "proposals/quadratic-gravity-fakeon/development/inflation-spectra.md",
    "section": "What was tried and not done",
-   "text": "The agreement of [1, Eq. 3.48] with Eq. 5.29 after conversion to N is the source's statement (\"which agrees\"); I checked only the (3/2)(1 − ρ) term, using √(3ε) = 3/(2N)."
+   "text": "The agreement of [1, Eq. 3.48] with Eq. 5.29 after conversion to N is the source's statement (Sec. 7: \"Once expressed in terms of $N$, the predictions obtained in the two frameworks agree\"); I checked only the (3/2)(1 − ρ) term, using √(3ε) = 3/(2N)."
   },
   "question:development:quadratic-gravity-fakeon/inflation-spectra#4": {
    "label": "Attack 3411 concerns the same window; I did not look up whether it has reported (it targets my own work).",
@@ -9216,6 +9654,46 @@
    "path": "proposals/quadratic-gravity-fakeon/development/two-mass-one-loop.md",
    "section": "What was tried and not done",
    "text": "[3]. Downloaded, and its abstract page read; it concerns a different action."
+  },
+  "question:development:quadratic-gravity-fakeon/ward-graviton-loop#1": {
+   "label": "Not done: the integrated self-energy and its real part as numbers. The diagram is quartically divergent by power counting, and the argument does not need its...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/ward-graviton-loop.md",
+   "section": "What was tried and not done",
+   "text": "Not done: the integrated self-energy and its real part as numbers. The diagram is quartically divergent by power counting, and the argument does not need its value."
+  },
+  "question:development:quadratic-gravity-fakeon/ward-graviton-loop#2": {
+   "label": "Not done: the closure of the Feynman-amplitude identity itself (seagull, ghost loop, one-point function), which is the standard statement of background-field...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/ward-graviton-loop.md",
+   "section": "What was tried and not done",
+   "text": "Not done: the closure of the Feynman-amplitude identity itself (seagull, ghost loop, one-point function), which is the standard statement of background-field invariance with a regulator that allows shifts; assumed, not recomputed."
+  },
+  "question:development:quadratic-gravity-fakeon/ward-graviton-loop#3": {
+   "label": "Not done: gauges that are not background covariant, where the identity has extra terms with ghosts; a fourth-order gauge-fixing term; two loops; thresholds w...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/ward-graviton-loop.md",
+   "section": "What was tried and not done",
+   "text": "Not done: gauges that are not background covariant, where the identity has extra terms with ghosts; a fourth-order gauge-fixing term; two loops; thresholds with two χ lines (the same identity applies line by line, not run)."
+  },
+  "question:development:quadratic-gravity-fakeon/ward-graviton-loop#4": {
+   "label": "The on-shell test uses test values of f₂² and f₀², not the proposal's (10⁻¹¹): the identity is exact in the couplings.",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/ward-graviton-loop.md",
+   "section": "What was tried and not done",
+   "text": "The on-shell test uses test values of f₂² and f₀², not the proposal's (10⁻¹¹): the identity is exact in the couplings."
+  },
+  "question:development:quadratic-gravity-fakeon/ward-graviton-loop#5": {
+   "label": "Tried: reading the cancellation off very close to the shell (l₁² = 10⁻⁶). The matrix inversion loses all digits there (condition number 10¹²); the table stop...",
+   "kind": "question",
+   "type": "not-done",
+   "path": "proposals/quadratic-gravity-fakeon/development/ward-graviton-loop.md",
+   "section": "What was tried and not done",
+   "text": "Tried: reading the cancellation off very close to the shell (l₁² = 10⁻⁶). The matrix inversion loses all digits there (condition number 10¹²); the table stops at 10⁻⁴."
   },
   "question:development:quadratic-gravity-fakeon/ward-identities#1": {
    "label": "No calculation of a loop diagram was done here; the check block covers only the line identity.",
@@ -9834,12 +10312,12 @@
    "text": "The reheating history (assumption 3), including the highest temperature reached before T_RH, and an order-one factor in ρ_osc (gradient energy, the precise start of oscillation)."
   },
   "question:development:zero-action-gravity/hidden-scalars#4": {
-   "label": "The pivot-scale background and abundance behind step 4's illustrative limit.",
+   "label": "(Done since: the pivot-scale background and abundance behind step 4's limit, in development/isocurvature.md.)",
    "kind": "question",
    "type": "not-done",
    "path": "proposals/zero-action-gravity/development/hidden-scalars.md",
    "section": "Not done",
-   "text": "The pivot-scale background and abundance behind step 4's illustrative limit."
+   "text": "(Done since: the pivot-scale background and abundance behind step 4's limit, in development/isocurvature.md.)"
   },
   "question:development:zero-action-gravity/hidden-scalars#5": {
    "label": "Fifth forces: none, since the scalars couple to matter only through the metric; with a Higgs portal this would change.",
@@ -10458,12 +10936,12 @@
    "text": "Cloud interactions and level mixing among 70 species (step 3, assumed)."
   },
   "question:development:zero-action-gravity/superradiance#5": {
-   "label": "The isocurvature limit below 6 × 10⁻¹³ eV (open in hidden-scalars.md).",
+   "label": "(Done since: the isocurvature limit, in development/isocurvature.md: m > 2.5 to 6.3 × 10⁻¹⁸ eV × (4.7 × 10¹³ GeV/H_I)⁴ is excluded.)",
    "kind": "question",
    "type": "not-done",
    "path": "proposals/zero-action-gravity/development/superradiance.md",
    "section": "Not done",
-   "text": "The isocurvature limit below 6 × 10⁻¹³ eV (open in hidden-scalars.md)."
+   "text": "(Done since: the isocurvature limit, in development/isocurvature.md: m > 2.5 to 6.3 × 10⁻¹⁸ eV × (4.7 × 10¹³ GeV/H_I)⁴ is excluded.)"
   },
   "question:development:zero-action-gravity/superradiance#6": {
    "label": "How [A]'s exclusion was derived (the spin data and ages used): its Sec. IV was read only in summary.",
@@ -14109,6 +14587,11 @@
    "to": "paper:1803.08827"
   },
   {
+   "from": "attack:entire-form-factor-gravity/jaearl",
+   "rel": "mentions",
+   "to": "paper:2308.09006"
+  },
+  {
    "from": "attack:fakeon-black-hole/jaearl-1",
    "rel": "attacks",
    "to": "proposal:fakeon-black-hole"
@@ -14192,6 +14675,81 @@
    "from": "attack:fakeon-finite-inputs/jaearl",
    "rel": "mentions",
    "to": "paper:2109.06889"
+  },
+  {
+   "from": "attack:fakeon-reheating/jaearl-1",
+   "rel": "attacks",
+   "to": "proposal:fakeon-reheating"
+  },
+  {
+   "from": "attack:fakeon-reheating/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:1009.2448"
+  },
+  {
+   "from": "attack:fakeon-reheating/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:1201.3539"
+  },
+  {
+   "from": "attack:fakeon-reheating/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:1212.4466"
+  },
+  {
+   "from": "attack:fakeon-reheating/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:1807.06211"
+  },
+  {
+   "from": "attack:fakeon-reheating/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:1906.00557"
+  },
+  {
+   "from": "attack:fakeon-reheating/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:2010.11717"
+  },
+  {
+   "from": "attack:fakeon-reheating/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:2206.05926"
+  },
+  {
+   "from": "attack:fakeon-reheating/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:2207.00696"
+  },
+  {
+   "from": "attack:fakeon-state-count/jaearl-1",
+   "rel": "attacks",
+   "to": "proposal:fakeon-state-count"
+  },
+  {
+   "from": "attack:fakeon-state-count/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:0709.3555"
+  },
+  {
+   "from": "attack:fakeon-state-count/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:1502.01028"
+  },
+  {
+   "from": "attack:fakeon-state-count/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:1712.09959"
+  },
+  {
+   "from": "attack:fakeon-state-count/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:1804.09944"
+  },
+  {
+   "from": "attack:fakeon-state-count/jaearl-1",
+   "rel": "mentions",
+   "to": "paper:1809.05037"
   },
   {
    "from": "attack:fixed-point-standard-model/jaearl-1",
@@ -15406,7 +15964,17 @@
   {
    "from": "cell:asymptotic-safety/bh-unitarity",
    "rel": "cites",
+   "to": "paper:2309.17043"
+  },
+  {
+   "from": "cell:asymptotic-safety/bh-unitarity",
+   "rel": "cites",
    "to": "paper:2412.00322"
+  },
+  {
+   "from": "cell:asymptotic-safety/bh-unitarity",
+   "rel": "cites",
+   "to": "paper:2503.19475"
   },
   {
    "from": "cell:asymptotic-safety/bh-unitarity",
@@ -15651,6 +16219,11 @@
   {
    "from": "cell:asymptotic-safety/graviton-mass",
    "rel": "refers",
+   "to": "note:2102.02217"
+  },
+  {
+   "from": "cell:asymptotic-safety/graviton-mass",
+   "rel": "refers",
    "to": "test:gw-speed"
   },
   {
@@ -15702,6 +16275,11 @@
    "from": "cell:asymptotic-safety/graviton-spin2",
    "rel": "on",
    "to": "test:graviton-spin2"
+  },
+  {
+   "from": "cell:asymptotic-safety/graviton-spin2",
+   "rel": "refers",
+   "to": "note:2102.02217"
   },
   {
    "from": "cell:asymptotic-safety/gw-speed",
@@ -18212,6 +18790,11 @@
    "from": "cell:horava-lifshitz/hawking-temperature",
    "rel": "cites",
    "to": "paper:1505.00332"
+  },
+  {
+   "from": "cell:horava-lifshitz/hawking-temperature",
+   "rel": "cites",
+   "to": "paper:1512.01900"
   },
   {
    "from": "cell:horava-lifshitz/hawking-temperature",
@@ -23309,6 +23892,76 @@
    "to": "number:newton-quantum-coefficient"
   },
   {
+   "from": "development:quadratic-gravity-fakeon/ward-graviton-loop",
+   "rel": "bears-on",
+   "to": "development:quadratic-gravity-fakeon/ward-real-part"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-graviton-loop",
+   "rel": "bears-on",
+   "to": "file:proposals/quadratic-gravity-fakeon/requirements.md"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-graviton-loop",
+   "rel": "bears-on",
+   "to": "requirement:6"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-graviton-loop",
+   "rel": "bears-on",
+   "to": "scorecard:quadratic-gravity-fakeon/weinberg-witten"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-graviton-loop",
+   "rel": "bears-on",
+   "to": "test:weinberg-witten"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-graviton-loop",
+   "rel": "cites",
+   "to": "paper:1806.03605"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-graviton-loop",
+   "rel": "of",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-graviton-loop",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/ward-graviton-loop#1"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-graviton-loop",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/ward-graviton-loop#2"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-graviton-loop",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/ward-graviton-loop#3"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-graviton-loop",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/ward-graviton-loop#4"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-graviton-loop",
+   "rel": "raises",
+   "to": "question:development:quadratic-gravity-fakeon/ward-graviton-loop#5"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-graviton-loop",
+   "rel": "refers",
+   "to": "development:quadratic-gravity-fakeon/ward-real-part"
+  },
+  {
+   "from": "development:quadratic-gravity-fakeon/ward-graviton-loop",
+   "rel": "refers",
+   "to": "scorecard:quadratic-gravity-fakeon/weinberg-witten"
+  },
+  {
    "from": "development:quadratic-gravity-fakeon/ward-identities",
    "rel": "bears-on",
    "to": "file:proposals/quadratic-gravity-fakeon/requirements.md"
@@ -23612,6 +24265,11 @@
    "from": "development:zero-action-gravity/collapse-exterior",
    "rel": "refers",
    "to": "test:kerr-ringdown"
+  },
+  {
+   "from": "development:zero-action-gravity/cone-entropy",
+   "rel": "bears-on",
+   "to": "development:zero-action-gravity/cone-metric-share"
   },
   {
    "from": "development:zero-action-gravity/cone-entropy",
@@ -26909,6 +27567,11 @@
    "to": "proposal:cdt-newton-binding"
   },
   {
+   "from": "file:problems/cdt-two-mass-force/partial/force-free-mass-exponent.md",
+   "rel": "cites",
+   "to": "paper:hep-th/9406163"
+  },
+  {
    "from": "file:problems/cdt-two-mass-force/partial/free-particle-controls.md",
    "rel": "cites",
    "to": "paper:2102.04492"
@@ -27709,6 +28372,36 @@
    "to": "paper:2609.22501"
   },
   {
+   "from": "file:problems/log-correction/partial/ads4-m2-brane-logarithm.md",
+   "rel": "cites",
+   "to": "paper:1210.6057"
+  },
+  {
+   "from": "file:problems/log-correction/partial/ads4-m2-brane-logarithm.md",
+   "rel": "cites",
+   "to": "paper:1711.01076"
+  },
+  {
+   "from": "file:problems/log-correction/partial/ads4-m2-brane-logarithm.md",
+   "rel": "cites",
+   "to": "paper:2112.09444"
+  },
+  {
+   "from": "file:problems/log-correction/partial/ads4-m2-brane-logarithm.md",
+   "rel": "cites",
+   "to": "paper:2312.08909"
+  },
+  {
+   "from": "file:problems/log-correction/partial/ads4-m2-brane-logarithm.md",
+   "rel": "cites",
+   "to": "paper:2606.01167"
+  },
+  {
+   "from": "file:problems/log-correction/partial/ads4-m2-brane-logarithm.md",
+   "rel": "uses",
+   "to": "number:sen-c-local-pure-gravity"
+  },
+  {
    "from": "file:problems/log-correction/partial/causal-set-molecule-logarithm.md",
    "rel": "cites",
    "to": "paper:1205.0971"
@@ -27817,6 +28510,11 @@
    "from": "file:problems/log-correction/partial/horava-logarithm-is-a-mass-choice.md",
    "rel": "cites",
    "to": "paper:0905.0957"
+  },
+  {
+   "from": "file:problems/log-correction/partial/horava-logarithm-is-a-mass-choice.md",
+   "rel": "cites",
+   "to": "paper:0906.4380"
   },
   {
    "from": "file:problems/log-correction/partial/horava-logarithm-is-a-mass-choice.md",
@@ -28219,6 +28917,41 @@
    "to": "number:sen-c-local-pure-gravity"
   },
   {
+   "from": "file:problems/n8-finiteness/partial/broken-n8-vacuum-energy-sign.md",
+   "rel": "cites",
+   "to": "paper:1205.4711"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/broken-n8-vacuum-energy-sign.md",
+   "rel": "cites",
+   "to": "paper:1307.4389"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/broken-n8-vacuum-energy-sign.md",
+   "rel": "cites",
+   "to": "paper:2401.02480"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/broken-n8-vacuum-energy-sign.md",
+   "rel": "cites",
+   "to": "paper:2507.02037"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/broken-n8-vacuum-energy-sign.md",
+   "rel": "cites",
+   "to": "paper:2507.02339"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/broken-n8-vacuum-energy-sign.md",
+   "rel": "cites",
+   "to": "paper:2609.16169"
+  },
+  {
+   "from": "file:problems/n8-finiteness/partial/broken-n8-vacuum-energy-sign.md",
+   "rel": "cites",
+   "to": "paper:2610.27058"
+  },
+  {
    "from": "file:problems/n8-finiteness/partial/e7-anomaly-freedom-scope.md",
    "rel": "cites",
    "to": "paper:1007.5472"
@@ -28444,6 +29177,11 @@
    "to": "paper:hep-th/0211279"
   },
   {
+   "from": "file:problems/n8-finiteness/partial/superspace-counting-track-record.md",
+   "rel": "mentions",
+   "to": "paper:1105.6087"
+  },
+  {
    "from": "file:problems/n8-finiteness/partial/three-and-four-loop-poles.md",
    "rel": "cites",
    "to": "paper:0808.4112"
@@ -28660,6 +29398,41 @@
   },
   {
    "from": "file:problems/newton-41/partial/gravitino-term-needs-off-shell-data.md",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
+  },
+  {
+   "from": "file:problems/newton-41/partial/holographic-dimension-target.md",
+   "rel": "cites",
+   "to": "paper:1906.05225"
+  },
+  {
+   "from": "file:problems/newton-41/partial/holographic-dimension-target.md",
+   "rel": "cites",
+   "to": "paper:2207.00606"
+  },
+  {
+   "from": "file:problems/newton-41/partial/holographic-dimension-target.md",
+   "rel": "cites",
+   "to": "paper:2210.12147"
+  },
+  {
+   "from": "file:problems/newton-41/partial/holographic-dimension-target.md",
+   "rel": "cites",
+   "to": "paper:2612.17554"
+  },
+  {
+   "from": "file:problems/newton-41/partial/holographic-dimension-target.md",
+   "rel": "cites",
+   "to": "paper:hep-th/0211072"
+  },
+  {
+   "from": "file:problems/newton-41/partial/holographic-dimension-target.md",
+   "rel": "refers",
+   "to": "cell:string-theory/newton-quantum-correction"
+  },
+  {
+   "from": "file:problems/newton-41/partial/holographic-dimension-target.md",
    "rel": "uses",
    "to": "number:newton-quantum-coefficient"
   },
@@ -28885,6 +29658,11 @@
   },
   {
    "from": "file:problems/page-curve/partial/as-island-weak-field-horizon.md",
+   "rel": "mentions",
+   "to": "paper:2503.19475"
+  },
+  {
+   "from": "file:problems/page-curve/partial/as-island-weak-field-horizon.md",
    "rel": "refers",
    "to": "cell:asymptotic-safety/bh-unitarity"
   },
@@ -28957,6 +29735,16 @@
    "from": "file:problems/page-curve/partial/horava-ks-remnant-target-curve.md",
    "rel": "cites",
    "to": "paper:2005.02086"
+  },
+  {
+   "from": "file:problems/page-curve/partial/horava-ks-remnant-target-curve.md",
+   "rel": "mentions",
+   "to": "paper:0906.4380"
+  },
+  {
+   "from": "file:problems/page-curve/partial/horava-ks-remnant-target-curve.md",
+   "rel": "mentions",
+   "to": "paper:1209.4698"
   },
   {
    "from": "file:problems/page-curve/partial/horava-ks-remnant-target-curve.md",
@@ -29984,6 +30772,61 @@
    "to": "cell:horava-lifshitz/gr-limit"
   },
   {
+   "from": "file:problems/separating-observable/partial/lines-in-hawking-spectrum.md",
+   "rel": "cites",
+   "to": "paper:1101.3662"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/lines-in-hawking-spectrum.md",
+   "rel": "cites",
+   "to": "paper:1109.4239"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/lines-in-hawking-spectrum.md",
+   "rel": "cites",
+   "to": "paper:1111.1975"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/lines-in-hawking-spectrum.md",
+   "rel": "cites",
+   "to": "paper:1204.0702"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/lines-in-hawking-spectrum.md",
+   "rel": "cites",
+   "to": "paper:1211.2702"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/lines-in-hawking-spectrum.md",
+   "rel": "cites",
+   "to": "paper:1504.05352"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/lines-in-hawking-spectrum.md",
+   "rel": "cites",
+   "to": "paper:1605.06613"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/lines-in-hawking-spectrum.md",
+   "rel": "cites",
+   "to": "paper:1808.08857"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/lines-in-hawking-spectrum.md",
+   "rel": "cites",
+   "to": "paper:2308.12362"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/lines-in-hawking-spectrum.md",
+   "rel": "cites",
+   "to": "paper:gr-qc/9703090"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/lines-in-hawking-spectrum.md",
+   "rel": "cites",
+   "to": "paper:gr-qc/9710006"
+  },
+  {
    "from": "file:problems/separating-observable/partial/litebird-reach-after-cmb-s4.md",
    "rel": "cites",
    "to": "paper:2008.12619"
@@ -30074,9 +30917,149 @@
    "to": "paper:hep-th/0610241"
   },
   {
+   "from": "file:problems/separating-observable/partial/neutrino-type-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:1208.1030"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/neutrino-type-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:1610.01533"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/neutrino-type-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:1706.05392"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/neutrino-type-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:2107.11462"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/neutrino-type-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:2109.10961"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/neutrino-type-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:2203.07587"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/neutrino-type-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:2410.05380"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/neutrino-type-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:2503.14744"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/neutrino-type-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:2505.01422"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/neutrino-type-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:hep-th/0610241"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/neutrino-type-does-not-separate.md",
+   "rel": "mentions",
+   "to": "paper:0906.1611"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/proton-decay-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:1805.04163"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/proton-decay-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:2010.16098"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/proton-decay-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:2304.06759"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/proton-decay-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:2407.09595"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/proton-decay-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:2606.21522"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/proton-decay-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:2607.18398"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/proton-decay-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:hep-th/0304079"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/proton-decay-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:hep-th/0502005"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/proton-decay-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:hep-th/0606001"
+  },
+  {
    "from": "file:problems/separating-observable/partial/rho-beyond-leading-order.md",
    "rel": "refers",
    "to": "proposal:tensor-ratio-separator"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/siren-distance-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:1311.3340"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/siren-distance-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:1412.8390"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/siren-distance-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:1803.10289"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/siren-distance-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:1904.00384"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/siren-distance-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:1907.02489"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/siren-distance-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:2012.08251"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/siren-distance-does-not-separate.md",
+   "rel": "cites",
+   "to": "paper:2304.13058"
+  },
+  {
+   "from": "file:problems/separating-observable/partial/siren-distance-does-not-separate.md",
+   "rel": "mentions",
+   "to": "paper:2603.24593"
   },
   {
    "from": "file:problems/separating-observable/partial/tensor-power-sign.md",
@@ -30434,6 +31417,56 @@
    "to": "number:two-loop-coefficient"
   },
   {
+   "from": "file:problems/two-loop-divergence/partial/photon-curvature-coupling-gives-no-r3-log.md",
+   "rel": "cites",
+   "to": "paper:1701.02422"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/photon-curvature-coupling-gives-no-r3-log.md",
+   "rel": "cites",
+   "to": "paper:2109.06191"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/photon-curvature-coupling-gives-no-r3-log.md",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/de-sitter-photon"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/planck-to-hole-r3-logarithm.md",
+   "rel": "cites",
+   "to": "paper:1611.02705"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/planck-to-hole-r3-logarithm.md",
+   "rel": "cites",
+   "to": "paper:1701.02422"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/planck-to-hole-r3-logarithm.md",
+   "rel": "cites",
+   "to": "paper:2303.07358"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/planck-to-hole-r3-logarithm.md",
+   "rel": "cites",
+   "to": "paper:2403.00051"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/planck-to-hole-r3-logarithm.md",
+   "rel": "cites",
+   "to": "paper:2410.05380"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/planck-to-hole-r3-logarithm.md",
+   "rel": "cites",
+   "to": "paper:2611.12096"
+  },
+  {
+   "from": "file:problems/two-loop-divergence/partial/planck-to-hole-r3-logarithm.md",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/induced-r3"
+  },
+  {
    "from": "file:problems/two-loop-divergence/partial/pure-connection-chiral-half-of-r3.md",
    "rel": "cites",
    "to": "paper:0911.4903"
@@ -30751,7 +31784,37 @@
   {
    "from": "file:project/agent-performance.md",
    "rel": "mentions",
+   "to": "paper:0906.1611"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "mentions",
+   "to": "paper:1801.00915"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "mentions",
+   "to": "paper:1806.03605"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "mentions",
    "to": "paper:2004.12326"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "mentions",
+   "to": "paper:2112.09444"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "mentions",
+   "to": "paper:2210.12147"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "mentions",
+   "to": "paper:2610.36728"
   },
   {
    "from": "file:project/agent-performance.md",
@@ -30776,7 +31839,27 @@
   {
    "from": "file:project/agent-performance.md",
    "rel": "refers",
+   "to": "cell:asymptotic-safety/entropy-bounds"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/one-loop-gravity"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
    "to": "cell:causal-dynamical-triangulations/newton-quantum-correction"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "cell:causal-dynamical-triangulations/one-loop-gravity"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "cell:causal-dynamical-triangulations/weinberg-witten"
   },
   {
    "from": "file:project/agent-performance.md",
@@ -30911,6 +31994,16 @@
   {
    "from": "file:project/agent-performance.md",
    "rel": "refers",
+   "to": "synthesis:hawking-temperature"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "test:gr-limit"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
    "to": "test:graviton-mass"
   },
   {
@@ -30922,6 +32015,11 @@
    "from": "file:project/agent-performance.md",
    "rel": "refers",
    "to": "test:inverse-square-short-range"
+  },
+  {
+   "from": "file:project/agent-performance.md",
+   "rel": "refers",
+   "to": "test:lorentz-violation-photons"
   },
   {
    "from": "file:project/attack.md",
@@ -30966,6 +32064,11 @@
   {
    "from": "file:project/improvement-log.md",
    "rel": "refers",
+   "to": "file:project/development.md"
+  },
+  {
+   "from": "file:project/improvement-log.md",
+   "rel": "refers",
    "to": "file:project/paper-note.md"
   },
   {
@@ -30982,6 +32085,11 @@
    "from": "file:project/improvement-log.md",
    "rel": "refers",
    "to": "scorecard:quadratic-gravity-fakeon/lorentz-violation-photons"
+  },
+  {
+   "from": "file:project/improvement-log.md",
+   "rel": "refers",
+   "to": "synthesis:hawking-temperature"
   },
   {
    "from": "file:project/improvement-log.md",
@@ -31227,6 +32335,11 @@
    "from": "file:proposals/quadratic-gravity-fakeon/requirements.md",
    "rel": "mentions",
    "to": "paper:1803.07777"
+  },
+  {
+   "from": "file:proposals/quadratic-gravity-fakeon/requirements.md",
+   "rel": "mentions",
+   "to": "paper:1806.03605"
   },
   {
    "from": "file:proposals/quadratic-gravity-fakeon/requirements.md",
@@ -32279,6 +33392,96 @@
    "to": "cell:horava-lifshitz/lorentz-violation-photons"
   },
   {
+   "from": "note:1801.00915",
+   "rel": "cites",
+   "to": "paper:1612.06510"
+  },
+  {
+   "from": "note:1801.00915",
+   "rel": "cites",
+   "to": "paper:1704.07728"
+  },
+  {
+   "from": "note:1801.00915",
+   "rel": "cites",
+   "to": "paper:1801.00915"
+  },
+  {
+   "from": "note:1801.00915",
+   "rel": "notes",
+   "to": "paper:1801.00915"
+  },
+  {
+   "from": "note:1801.00915",
+   "rel": "refers",
+   "to": "attack:fakeon-finite-inputs/jaearl"
+  },
+  {
+   "from": "note:1801.00915",
+   "rel": "refers",
+   "to": "attack:quadratic-gravity-fakeon/jaearl-1"
+  },
+  {
+   "from": "note:1801.00915",
+   "rel": "refers",
+   "to": "proposal:fakeon-finite-inputs"
+  },
+  {
+   "from": "note:1803.07777",
+   "rel": "cites",
+   "to": "paper:1705.03896"
+  },
+  {
+   "from": "note:1803.07777",
+   "rel": "cites",
+   "to": "paper:1803.07777"
+  },
+  {
+   "from": "note:1803.07777",
+   "rel": "mentions",
+   "to": "paper:1806.03605"
+  },
+  {
+   "from": "note:1803.07777",
+   "rel": "notes",
+   "to": "paper:1803.07777"
+  },
+  {
+   "from": "note:1803.07777",
+   "rel": "refers",
+   "to": "attack:fakeon-finite-inputs/jaearl"
+  },
+  {
+   "from": "note:1803.07777",
+   "rel": "refers",
+   "to": "attack:quadratic-gravity-fakeon/jaearl-1"
+  },
+  {
+   "from": "note:1803.07777",
+   "rel": "refers",
+   "to": "development:quadratic-gravity-fakeon/ward-identities"
+  },
+  {
+   "from": "note:1803.07777",
+   "rel": "refers",
+   "to": "development:quadratic-gravity-fakeon/ward-real-part"
+  },
+  {
+   "from": "note:1803.07777",
+   "rel": "refers",
+   "to": "proposal:fakeon-content-cost"
+  },
+  {
+   "from": "note:1803.07777",
+   "rel": "refers",
+   "to": "proposal:fakeon-finite-inputs"
+  },
+  {
+   "from": "note:1803.07777",
+   "rel": "refers",
+   "to": "scorecard:quadratic-gravity-fakeon/equivalence-principle"
+  },
+  {
    "from": "note:1805.10299",
    "rel": "cites",
    "to": "paper:1805.10299"
@@ -32307,6 +33510,11 @@
    "from": "note:1809.05037",
    "rel": "cites",
    "to": "paper:1809.05037"
+  },
+  {
+   "from": "note:1809.05037",
+   "rel": "mentions",
+   "to": "paper:1806.03605"
   },
   {
    "from": "note:1809.05037",
@@ -32529,6 +33737,41 @@
    "to": "cell:loop-quantum-gravity/tensor-modes"
   },
   {
+   "from": "note:2005.10293",
+   "rel": "cites",
+   "to": "paper:2005.10293"
+  },
+  {
+   "from": "note:2005.10293",
+   "rel": "notes",
+   "to": "paper:2005.10293"
+  },
+  {
+   "from": "note:2005.10293",
+   "rel": "refers",
+   "to": "attack:quadratic-gravity-fakeon/jaearl-2"
+  },
+  {
+   "from": "note:2005.10293",
+   "rel": "refers",
+   "to": "note:1809.05037"
+  },
+  {
+   "from": "note:2005.10293",
+   "rel": "refers",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "note:2005.10293",
+   "rel": "refers",
+   "to": "proposal:tensor-ratio-separator"
+  },
+  {
+   "from": "note:2005.10293",
+   "rel": "uses",
+   "to": "number:tensor-to-scalar-bound"
+  },
+  {
    "from": "note:2007.04396",
    "rel": "cites",
    "to": "paper:2007.04396"
@@ -32557,6 +33800,26 @@
    "from": "note:2007.04396",
    "rel": "uses",
    "to": "qg:seeley_dewitt"
+  },
+  {
+   "from": "note:2102.02217",
+   "rel": "cites",
+   "to": "paper:2102.02217"
+  },
+  {
+   "from": "note:2102.02217",
+   "rel": "notes",
+   "to": "paper:2102.02217"
+  },
+  {
+   "from": "note:2102.02217",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/graviton-mass"
+  },
+  {
+   "from": "note:2102.02217",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/graviton-spin2"
   },
   {
    "from": "note:2102.04492",
@@ -33570,6 +34833,11 @@
   },
   {
    "from": "proposal:entire-form-factor-gravity",
+   "rel": "cites",
+   "to": "paper:2503.01841"
+  },
+  {
+   "from": "proposal:entire-form-factor-gravity",
    "rel": "raises",
    "to": "question:proposal:entire-form-factor-gravity#1"
   },
@@ -33662,6 +34930,11 @@
    "from": "proposal:fakeon-black-hole",
    "rel": "cites",
    "to": "paper:1809.05037"
+  },
+  {
+   "from": "proposal:fakeon-black-hole",
+   "rel": "mentions",
+   "to": "paper:1704.05493"
   },
   {
    "from": "proposal:fakeon-black-hole",
@@ -33780,6 +35053,11 @@
   },
   {
    "from": "proposal:fakeon-entropy-constant",
+   "rel": "mentions",
+   "to": "paper:1704.05493"
+  },
+  {
+   "from": "proposal:fakeon-entropy-constant",
    "rel": "raises",
    "to": "question:proposal:fakeon-entropy-constant#1"
   },
@@ -33860,6 +35138,26 @@
   },
   {
    "from": "proposal:fakeon-reheating",
+   "rel": "mentions",
+   "to": "paper:1201.3539"
+  },
+  {
+   "from": "proposal:fakeon-reheating",
+   "rel": "mentions",
+   "to": "paper:1212.4466"
+  },
+  {
+   "from": "proposal:fakeon-reheating",
+   "rel": "mentions",
+   "to": "paper:2206.05926"
+  },
+  {
+   "from": "proposal:fakeon-reheating",
+   "rel": "mentions",
+   "to": "paper:2207.00696"
+  },
+  {
+   "from": "proposal:fakeon-reheating",
    "rel": "raises",
    "to": "question:proposal:fakeon-reheating#1"
   },
@@ -33897,6 +35195,16 @@
    "from": "proposal:fakeon-state-count",
    "rel": "cites",
    "to": "paper:hep-th/0409024"
+  },
+  {
+   "from": "proposal:fakeon-state-count",
+   "rel": "mentions",
+   "to": "paper:1804.09944"
+  },
+  {
+   "from": "proposal:fakeon-state-count",
+   "rel": "mentions",
+   "to": "paper:1809.05037"
   },
   {
    "from": "proposal:fakeon-state-count",
@@ -34665,6 +35973,16 @@
   },
   {
    "from": "proposal:quadratic-gravity-fakeon",
+   "rel": "mentions",
+   "to": "paper:1806.03605"
+  },
+  {
+   "from": "proposal:quadratic-gravity-fakeon",
+   "rel": "mentions",
+   "to": "paper:1809.05037"
+  },
+  {
+   "from": "proposal:quadratic-gravity-fakeon",
    "rel": "raises",
    "to": "question:proposal:quadratic-gravity-fakeon#1"
   },
@@ -34692,6 +36010,11 @@
    "from": "proposal:quadratic-gravity-fakeon",
    "rel": "raises",
    "to": "question:proposal:quadratic-gravity-fakeon#6"
+  },
+  {
+   "from": "proposal:quadratic-gravity-fakeon",
+   "rel": "refers",
+   "to": "note:1809.05037"
   },
   {
    "from": "proposal:quadratic-gravity-fakeon",
@@ -35989,6 +37312,31 @@
    "to": "proposal:quadratic-gravity-fakeon"
   },
   {
+   "from": "question:development:quadratic-gravity-fakeon/ward-graviton-loop#1",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/ward-graviton-loop#2",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/ward-graviton-loop#3",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/ward-graviton-loop#4",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
+   "from": "question:development:quadratic-gravity-fakeon/ward-graviton-loop#5",
+   "rel": "on",
+   "to": "proposal:quadratic-gravity-fakeon"
+  },
+  {
    "from": "question:development:quadratic-gravity-fakeon/ward-identities#1",
    "rel": "on",
    "to": "proposal:quadratic-gravity-fakeon"
@@ -36412,6 +37760,11 @@
    "from": "question:development:zero-action-gravity/hidden-scalars#4",
    "rel": "on",
    "to": "proposal:zero-action-gravity"
+  },
+  {
+   "from": "question:development:zero-action-gravity/hidden-scalars#4",
+   "rel": "refers",
+   "to": "development:zero-action-gravity/isocurvature"
   },
   {
    "from": "question:development:zero-action-gravity/hidden-scalars#5",
@@ -36886,7 +38239,7 @@
   {
    "from": "question:development:zero-action-gravity/superradiance#5",
    "rel": "refers",
-   "to": "development:zero-action-gravity/hidden-scalars"
+   "to": "development:zero-action-gravity/isocurvature"
   },
   {
    "from": "question:development:zero-action-gravity/superradiance#6",
@@ -40260,6 +41613,11 @@
   },
   {
    "from": "scorecard:quadratic-gravity-fakeon/graviton-spin2",
+   "rel": "cites",
+   "to": "paper:1801.00915"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/graviton-spin2",
    "rel": "of",
    "to": "proposal:quadratic-gravity-fakeon"
   },
@@ -40792,6 +42150,16 @@
    "from": "scorecard:quadratic-gravity-fakeon/weinberg-witten",
    "rel": "cites",
    "to": "paper:1803.07777"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/weinberg-witten",
+   "rel": "mentions",
+   "to": "paper:1801.00915"
+  },
+  {
+   "from": "scorecard:quadratic-gravity-fakeon/weinberg-witten",
+   "rel": "mentions",
+   "to": "paper:1806.03605"
   },
   {
    "from": "scorecard:quadratic-gravity-fakeon/weinberg-witten",

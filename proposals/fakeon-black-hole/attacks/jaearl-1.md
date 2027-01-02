@@ -19,7 +19,7 @@ Lü, Perkins, Pope & Stelle, letter [1] (TeX source): with α = ½ "for each cho
 
 ## 2. B4 does not follow (target 2)
 
-**(a) The source is not zero in vacuum.** By the repository's reading note of [3] (not reopened), the projected equations have the fakeon average acting on T − U, with U "at least quadratic in the perturbation". In vacuum T = 0 but U ≠ 0, so "no source, hence zero" holds at first order in κ only, and the second branch exists "owing to nonlinear dependence" on its parameter [2, Conclusion].
+**(a) The source is not zero in vacuum.** By the repository's reading note of [3] (not reopened), the projected equations have the fakeon average acting on T − U, with U collecting "the corrections that are at least quadratic in $h_{\mu \nu }$" [3, Sec. 5, after Eq. 5.6; quotation corrected by source check 3594]. In vacuum T = 0 but U ≠ 0, so "no source, hence zero" holds at first order in κ only, and the second branch exists "owing to nonlinear dependence" on its parameter [2, Conclusion].
 
 **(b) With a source, the projected field is there.** For a static source the half sum of the retarded and advanced Green functions is the static Yukawa function, so the projection changes nothing. For a point mass [2, Sec. 4.3.1] gives
 
