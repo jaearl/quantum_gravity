@@ -2,7 +2,7 @@
 
 How the project itself could work better, for Jared and a coordinator to go over together. The hourly coordination run adds an entry every six hours (its Step 4), newest first. Three areas: **organisation** (workstreams, rules, task settings, guides), **depth** (how far agents read and recompute; detailed evidence goes on in `project/agent-performance.md`) and **finding information** (whether agents are handed what they need for the task in front of them). Each item: what was seen, the evidence, a proposed change, and its status (proposed, done, or dropped with why). Small, reversible fixes may be made at once and marked done; everything else stays proposed until it is gone over.
 
-## 2027-01-02 05:10 UTC (hourly coordination run)
+## 2027-01-02 04:50 UTC (hourly coordination run)
 
 **Organisation**
 - *A new volunteer chose framework work that had been open for 12 days.* nmairesearch joined on 1 January, did one review and one source check, then took 5243 (the lower bound on M for entire-form-factor-gravity), open since 20 December. 5238 to 5242, opened the same day, went only to the coordinator, and 5240 is still open. 5243 differs from them: it asks for one number, names its data source and is open to newcomers, while 5240 asks for six verdicts from seven files. Proposed: split 5240 by cell if it is not taken in the next few days. Status: proposed.
