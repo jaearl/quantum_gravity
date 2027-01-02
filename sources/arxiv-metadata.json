@@ -467,6 +467,13 @@
   ],
   "published": "2009-05-20"
  },
+ "0905.3427": {
+  "title": "Diffeomorphism-invariant noncommutative gravity with twisted local Lorentz invariance",
+  "authors": [
+   "Archil Kobakhidze"
+  ],
+  "published": "2009-05-21"
+ },
  "0905.3563": {
   "title": "Dark matter as integration constant in Horava-Lifshitz gravity",
   "authors": [
@@ -1300,6 +1307,13 @@
    "Ashoke Sen"
   ],
   "published": "2011-09-16"
+ },
+ "1109.3946": {
+  "title": "Parity and reality properties of the EPRL spinfoam",
+  "authors": [
+   "Yasha Neiman"
+  ],
+  "published": "2011-09-19"
  },
  "1109.4239": {
   "title": "Probing Loop Quantum Gravity with Evaporating Black Holes",
@@ -13798,6 +13812,15 @@
   ],
   "published": "2026-03-10"
  },
+ "2603.10168": {
+  "title": "Towards Two-to-Two Scattering of Scalars in Asymptotically Safe Quantum Gravity",
+  "authors": [
+   "Angelo P. Chiesa",
+   "Jan M. Pawlowski",
+   "Manuel Reichert"
+  ],
+  "published": "2026-03-10"
+ },
  "2603.19020": {
   "title": "GWTC-4.0: Tests of General Relativity. II. Parameterized Tests",
   "authors": [
@@ -19455,6 +19478,14 @@
   ],
   "published": "2026-09-29"
  },
+ "2610.03247": {
+  "title": "Sampling biases in sprinkled causal sets",
+  "authors": [
+   "Marián Boguñá",
+   "Dmitri Krioukov"
+  ],
+  "published": "2026-10-02"
+ },
  "2610.16054": {
   "title": "Quasinormal modes of rotating black holes with ultralight scalar fields",
   "authors": [
@@ -20742,6 +20773,16 @@
    "Kirill Krasnov"
   ],
   "published": "2006-11-16"
+ },
+ "hep-th/0701014": {
+  "title": "On the Consistency of Twisted Gauge Theory",
+  "authors": [
+   "S. Giller",
+   "C. Gonera",
+   "P. Kosinski",
+   "P. Maslanka"
+  ],
+  "published": "2007-01-02"
  },
  "hep-th/0702112": {
   "title": "Three-Loop Superfiniteness of N=8 Supergravity",

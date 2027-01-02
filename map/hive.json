@@ -3120,6 +3120,12 @@
    "kind": "note"
   },
   {
+   "id": "note:1109.6538",
+   "path": "sources/notes/1109.6538.md",
+   "label": "Lorentzian spinfoam propagator",
+   "kind": "note"
+  },
+  {
    "id": "note:1110.2195",
    "path": "sources/notes/1110.2195.md",
    "label": "Horava gravity vs. thermodynamics: the black hole case",
@@ -3324,6 +3330,12 @@
    "kind": "note"
   },
   {
+   "id": "note:2301.06068",
+   "path": "sources/notes/2301.06068.md",
+   "label": "Semiclassical and Continuum Limits of Four-Dimensional CDT",
+   "kind": "note"
+  },
+  {
    "id": "note:2304.03819",
    "path": "sources/notes/2304.03819.md",
    "label": "Aspects of Everpresent $\\Lambda$ (I): A Fluctuating Cosmological Constant from Spacetime Discreteness",
@@ -3351,6 +3363,18 @@
    "id": "note:2411.13574",
    "path": "sources/notes/2411.13574.md",
    "label": "Renormalization group flow of projectable Hořava gravity in (3+1) dimensions",
+   "kind": "note"
+  },
+  {
+   "id": "note:2506.18745",
+   "path": "sources/notes/2506.18745.md",
+   "label": "Local d'Alembertian for causal sets",
+   "kind": "note"
+  },
+  {
+   "id": "note:2603.10168",
+   "path": "sources/notes/2603.10168.md",
+   "label": "Towards Two-to-Two Scattering of Scalars in Asymptotically Safe Quantum Gravity",
    "kind": "note"
   },
   {
@@ -3441,6 +3465,12 @@
    "id": "note:hep-th_0501114",
    "path": "sources/notes/hep-th_0501114.md",
    "label": "Loop quantum gravity: an outside view",
+   "kind": "note"
+  },
+  {
+   "id": "note:hep-th_0605113",
+   "path": "sources/notes/hep-th_0605113.md",
+   "label": "Comments on noncommutative gravity",
    "kind": "note"
   },
   {
@@ -3983,6 +4013,12 @@
    "label": "L. Modesto & I. Prémont-Schwarz 2009, \"Self-dual black holes in LQG: theory and phenomenology\"",
    "kind": "paper",
    "opened": true
+  },
+  {
+   "id": "paper:0905.3427",
+   "label": "Kobakhidze 2009, \"Diffeomorphism-invariant noncommutative gravity with twisted local Lorentz invariance\"",
+   "kind": "paper",
+   "opened": false
   },
   {
    "id": "paper:0905.3563",
@@ -4608,6 +4644,12 @@
    "opened": true
   },
   {
+   "id": "paper:1109.3946",
+   "label": "Neiman 2011, \"Parity and reality properties of the EPRL spinfoam\"",
+   "kind": "paper",
+   "opened": false
+  },
+  {
    "id": "paper:1109.4239",
    "label": "Barrau, Cao, Diaz-Polo, Grain & Cailleteau 2011, \"Probing Loop Quantum Gravity with Evaporating Black Holes\"",
    "kind": "paper",
@@ -4615,9 +4657,10 @@
   },
   {
    "id": "paper:1109.6538",
-   "label": "Bianchi & Ding 2012, \"Lorentzian spinfoam propagator\"",
+   "label": "Bianchi & Ding 2011, \"Lorentzian spinfoam propagator\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/1109.6538.md"
   },
   {
    "id": "paper:1110.0574",
@@ -7757,9 +7800,10 @@
   },
   {
    "id": "paper:2301.06068",
-   "label": "Gizbert-Studnicki 2023",
+   "label": "Gizbert-Studnicki 2023, \"Semiclassical and Continuum Limits of Four-Dimensional CDT\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/2301.06068.md"
   },
   {
    "id": "paper:2301.13525",
@@ -8544,7 +8588,8 @@
    "id": "paper:2506.18745",
    "label": "Boguñá & Krioukov 2025, \"Local d'Alembertian for causal sets\"",
    "kind": "paper",
-   "opened": true
+   "opened": true,
+   "note": "sources/notes/2506.18745.md"
   },
   {
    "id": "paper:2506.20707",
@@ -8788,9 +8833,10 @@
   },
   {
    "id": "paper:2603.10168",
-   "label": "",
+   "label": "Chiesa, Pawlowski & Reichert 2026, \"Towards Two-to-Two Scattering of Scalars in Asymptotically Safe Quantum Gravity\"",
    "kind": "paper",
-   "opened": false
+   "opened": true,
+   "note": "sources/notes/2603.10168.md"
   },
   {
    "id": "paper:2603.19020",
@@ -9002,6 +9048,12 @@
   {
    "id": "paper:2609.37179",
    "label": "Bruno, Donà & Sreeram 2026, \"Closing the Loop\"",
+   "kind": "paper",
+   "opened": true
+  },
+  {
+   "id": "paper:2610.03247",
+   "label": "Boguñá & Krioukov 2026, \"Sampling biases in sprinkled causal sets\"",
    "kind": "paper",
    "opened": true
   },
@@ -9909,7 +9961,8 @@
    "id": "paper:hep-th/0605113",
    "label": "Álvarez-Gaumé, Meyer & Vázquez-Mozo 2006, \"Comments on noncommutative gravity\"",
    "kind": "paper",
-   "opened": false
+   "opened": true,
+   "note": "sources/notes/hep-th_0605113.md"
   },
   {
    "id": "paper:hep-th/0606001",
@@ -9959,6 +10012,12 @@
    "label": "K. Krasnov, \"Renormalizable Non-Metric Quantum Gravity?\"",
    "kind": "paper",
    "opened": true
+  },
+  {
+   "id": "paper:hep-th/0701014",
+   "label": "Giller et al. 2007, \"On the Consistency of Twisted Gauge Theory\"",
+   "kind": "paper",
+   "opened": false
   },
   {
    "id": "paper:hep-th/0702112",
@@ -35696,6 +35755,41 @@
    "to": "scorecard:entire-form-factor-gravity/inverse-square-short-range"
   },
   {
+   "from": "note:1109.6538",
+   "rel": "cites",
+   "to": "paper:1109.3946"
+  },
+  {
+   "from": "note:1109.6538",
+   "rel": "cites",
+   "to": "paper:1109.6538"
+  },
+  {
+   "from": "note:1109.6538",
+   "rel": "mentions",
+   "to": "paper:0905.4082"
+  },
+  {
+   "from": "note:1109.6538",
+   "rel": "notes",
+   "to": "paper:1109.6538"
+  },
+  {
+   "from": "note:1109.6538",
+   "rel": "refers",
+   "to": "cell:loop-quantum-gravity/graviton-spin2"
+  },
+  {
+   "from": "note:1109.6538",
+   "rel": "refers",
+   "to": "cell:loop-quantum-gravity/weinberg-witten"
+  },
+  {
+   "from": "note:1109.6538",
+   "rel": "refers",
+   "to": "note:0905.4082"
+  },
+  {
    "from": "note:1110.2195",
    "rel": "cites",
    "to": "paper:1110.2195"
@@ -36701,6 +36795,36 @@
    "to": "cell:causal-dynamical-triangulations/bh-unitarity"
   },
   {
+   "from": "note:2301.06068",
+   "rel": "cites",
+   "to": "paper:2301.06068"
+  },
+  {
+   "from": "note:2301.06068",
+   "rel": "cites",
+   "to": "paper:2411.02330"
+  },
+  {
+   "from": "note:2301.06068",
+   "rel": "mentions",
+   "to": "paper:1405.4585"
+  },
+  {
+   "from": "note:2301.06068",
+   "rel": "notes",
+   "to": "paper:2301.06068"
+  },
+  {
+   "from": "note:2301.06068",
+   "rel": "refers",
+   "to": "cell:causal-dynamical-triangulations/one-loop-gravity"
+  },
+  {
+   "from": "note:2301.06068",
+   "rel": "refers",
+   "to": "cell:causal-dynamical-triangulations/two-loop-divergence"
+  },
+  {
    "from": "note:2304.03819",
    "rel": "cites",
    "to": "paper:0711.2904"
@@ -36857,6 +36981,56 @@
   },
   {
    "from": "note:2411.13574",
+   "rel": "uses",
+   "to": "number:newton-quantum-coefficient"
+  },
+  {
+   "from": "note:2506.18745",
+   "rel": "cites",
+   "to": "paper:2506.18745"
+  },
+  {
+   "from": "note:2506.18745",
+   "rel": "cites",
+   "to": "paper:2610.03247"
+  },
+  {
+   "from": "note:2506.18745",
+   "rel": "notes",
+   "to": "paper:2506.18745"
+  },
+  {
+   "from": "note:2506.18745",
+   "rel": "refers",
+   "to": "cell:causal-sets/gr-limit"
+  },
+  {
+   "from": "note:2506.18745",
+   "rel": "refers",
+   "to": "cell:causal-sets/one-loop-gravity"
+  },
+  {
+   "from": "note:2603.10168",
+   "rel": "cites",
+   "to": "paper:2603.10168"
+  },
+  {
+   "from": "note:2603.10168",
+   "rel": "notes",
+   "to": "paper:2603.10168"
+  },
+  {
+   "from": "note:2603.10168",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/graviton-spin2"
+  },
+  {
+   "from": "note:2603.10168",
+   "rel": "refers",
+   "to": "cell:asymptotic-safety/newton-quantum-correction"
+  },
+  {
+   "from": "note:2603.10168",
    "rel": "uses",
    "to": "number:newton-quantum-coefficient"
   },
@@ -37209,6 +37383,41 @@
    "from": "note:hep-th_0501114",
    "rel": "notes",
    "to": "paper:hep-th/0501114"
+  },
+  {
+   "from": "note:hep-th_0605113",
+   "rel": "cites",
+   "to": "paper:0905.3427"
+  },
+  {
+   "from": "note:hep-th_0605113",
+   "rel": "cites",
+   "to": "paper:hep-th/0504183"
+  },
+  {
+   "from": "note:hep-th_0605113",
+   "rel": "cites",
+   "to": "paper:hep-th/0605113"
+  },
+  {
+   "from": "note:hep-th_0605113",
+   "rel": "cites",
+   "to": "paper:hep-th/0701014"
+  },
+  {
+   "from": "note:hep-th_0605113",
+   "rel": "notes",
+   "to": "paper:hep-th/0605113"
+  },
+  {
+   "from": "note:hep-th_0605113",
+   "rel": "refers",
+   "to": "cell:non-commutative-geometry/gr-limit"
+  },
+  {
+   "from": "note:hep-th_0605113",
+   "rel": "refers",
+   "to": "cell:non-commutative-geometry/graviton-spin2"
   },
   {
    "from": "note:hep-th_0610241",
